@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_FunctorialResolution_Blowup_exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor
 -- name    : FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T13:24:54.614336+00:00
 -- url     : https://prove2.me/theorems/635a1bdc-de5d-42f9-879e-f1cbdcd6ae41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d8.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_nsmul_local_cohomology_D
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.nsmul_local_cohomology_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:14.758424+00:00
 -- url     : https://prove2.me/theorems/52d86490-6287-5ef0-9bb3-cdecfcaa907e

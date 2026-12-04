@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_15.Thm_GlobalTheory_ExpImage_PolyTaylor_poly_taylor
 -- name    : GlobalTheory.ExpImage.PolyTaylor.poly_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:44:57.183008+00:00
 -- url     : https://prove2.me/theorems/fa150ad6-4801-5be7-a24a-a47281527839

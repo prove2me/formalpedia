@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b4.Thm_GlobalTheory_PDivGroup_dvd_of_forall_omega_dvd
 -- name    : GlobalTheory.PDivGroup.dvd_of_forall_omega_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:51.218481+00:00
 -- url     : https://prove2.me/theorems/dbb4ba5a-3be6-586b-b12a-ec50cdf51918

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2f.Thm_GlobalTheory_Mem_SingleQ_isUnrM_one
 -- name    : GlobalTheory.Mem.SingleQ.isUnrM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:22.144612+00:00
 -- url     : https://prove2.me/theorems/a32f624c-5179-50bc-9721-d70e97c62278

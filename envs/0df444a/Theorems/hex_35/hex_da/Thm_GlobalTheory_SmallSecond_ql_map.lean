@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_da.Thm_GlobalTheory_SmallSecond_ql_map
 -- name    : GlobalTheory.SmallSecond.ql_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:07.941602+00:00
 -- url     : https://prove2.me/theorems/35da04e9-9f34-5f94-9b7e-95683ff27017

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a2.Thm_Formalism_L2_KerInert_stdInt
 -- name    : Formalism.L2.KerInert.stdInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:39:29.146639+00:00
 -- url     : https://prove2.me/theorems/aaa2e789-4584-520d-a885-313943c06a97

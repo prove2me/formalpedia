@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_32.Thm_GlobalTheory_HookDiagram_hookOf_eq
 -- name    : GlobalTheory.HookDiagram.hookOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:05:20.120583+00:00
 -- url     : https://prove2.me/theorems/fe324ac3-feb1-5778-9ab2-4fd651cbd5ef

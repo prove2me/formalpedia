@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_modConst_of_cut
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.modConst_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:26.710592+00:00
 -- url     : https://prove2.me/theorems/2c5af657-1d29-51e0-9382-9cc7e70a1e6b

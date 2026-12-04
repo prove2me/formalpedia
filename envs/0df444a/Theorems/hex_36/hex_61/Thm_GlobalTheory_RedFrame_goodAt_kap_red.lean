@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_RedFrame_goodAt_kap_red
 -- name    : GlobalTheory.RedFrame.goodAt_kap_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:27.028352+00:00
 -- url     : https://prove2.me/theorems/36612505-4534-5189-8ec3-c6e8db12c6ad

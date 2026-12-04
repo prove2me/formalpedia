@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_97.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_eig_vec
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.eig_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:04.743428+00:00
 -- url     : https://prove2.me/theorems/8997fa76-3255-58ef-99e6-71b84d3953c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a9.Thm_GlobalTheory_KerLaw_leftE_mem
 -- name    : GlobalTheory.KerLaw.leftE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:39.759805+00:00
 -- url     : https://prove2.me/theorems/daa99c1b-b166-53da-a44c-dcc40957ebb9

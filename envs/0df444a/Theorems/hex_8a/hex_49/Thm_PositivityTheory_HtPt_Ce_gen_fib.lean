@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_49.Thm_PositivityTheory_HtPt_Ce_gen_fib
 -- name    : PositivityTheory.HtPt.Ce.gen_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:49:44.607482+00:00
 -- url     : https://prove2.me/theorems/8a49a465-7182-53cf-975f-b70439f56d20

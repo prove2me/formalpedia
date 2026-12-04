@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_12.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_nv
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.nv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:49:53.453749+00:00
 -- url     : https://prove2.me/theorems/aa12f02e-4028-597f-acff-94dd13d06655

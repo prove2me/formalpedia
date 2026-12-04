@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0a.Thm_GlobalTheory_PSer_lam_hasSum_norm_le_frob
 -- name    : GlobalTheory.PSer.lam_hasSum_norm_le_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:44:08.321048+00:00
 -- url     : https://prove2.me/theorems/710a69f9-0a43-5226-aa52-e2fd0508e2bc

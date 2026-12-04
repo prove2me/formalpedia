@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ca.Thm_GlobalTheory_LFCompare_matInv_mem
 -- name    : GlobalTheory.LFCompare.matInv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:18.610852+00:00
 -- url     : https://prove2.me/theorems/45caf668-d5f1-5602-9f28-f300fa1f2e88

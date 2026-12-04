@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_43.Thm_GlobalTheory_PsCo_Pc3_Polar_muCD_inv
 -- name    : GlobalTheory.PsCo.Pc3.Polar.muCD_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:12.399483+00:00
 -- url     : https://prove2.me/theorems/cc430f5a-e8a7-561f-9633-88bdedcbaf00

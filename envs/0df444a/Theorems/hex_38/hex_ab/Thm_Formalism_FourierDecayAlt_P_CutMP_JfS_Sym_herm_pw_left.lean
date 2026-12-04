@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ab.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_herm_pw_left
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.herm_pw_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:16.943467+00:00
 -- url     : https://prove2.me/theorems/38ab214b-a3fe-51e2-aa4b-a42f9d1cd7b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_50.Thm_GlobalTheory_MemLoc_exists_locTheory_tied
 -- name    : GlobalTheory.MemLoc.exists_locTheory_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:38.869565+00:00
 -- url     : https://prove2.me/theorems/265096c8-463d-5f9d-97eb-dcb1b6a7df1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0c.Thm_GlobalTheory_OneMapRef_pureTensorL_rename
 -- name    : GlobalTheory.OneMapRef.pureTensorL_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:07.907483+00:00
 -- url     : https://prove2.me/theorems/260ca649-940d-5118-b3f9-54561663ef29

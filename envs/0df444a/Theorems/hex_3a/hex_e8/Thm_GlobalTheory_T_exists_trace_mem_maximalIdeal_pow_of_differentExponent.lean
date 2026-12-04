@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e8.Thm_GlobalTheory_T_exists_trace_mem_maximalIdeal_pow_of_differentExponent
 -- name    : GlobalTheory.T.exists_trace_mem_maximalIdeal_pow_of_differentExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:36.126538+00:00
 -- url     : https://prove2.me/theorems/3ae8eba2-cff0-5428-9943-fc2fbd885ea4

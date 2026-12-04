@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c6.Thm_GlobalTheory_LamT_LocClause_secBC_one_of_frMap
 -- name    : GlobalTheory.LamT.LocClause.secBC_one_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:20.717493+00:00
 -- url     : https://prove2.me/theorems/f6c6c553-d3ed-5288-8b8f-58640fa98ace

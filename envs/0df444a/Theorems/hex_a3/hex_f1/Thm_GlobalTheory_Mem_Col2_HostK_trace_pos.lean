@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f1.Thm_GlobalTheory_Mem_Col2_HostK_trace_pos
 -- name    : GlobalTheory.Mem.Col2.HostK.trace_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:04.407505+00:00
 -- url     : https://prove2.me/theorems/a3f159d2-fde2-50d2-8bf2-d09686cb86d3

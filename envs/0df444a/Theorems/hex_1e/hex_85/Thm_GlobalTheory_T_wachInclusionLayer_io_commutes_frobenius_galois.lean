@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_85.Thm_GlobalTheory_T_wachInclusionLayer_io_commutes_frobenius_galois
 -- name    : GlobalTheory.T.wachInclusionLayer_io_commutes_frobenius_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:30.798026+00:00
 -- url     : https://prove2.me/theorems/1e85d222-3433-58a1-af3d-8f9db9572448

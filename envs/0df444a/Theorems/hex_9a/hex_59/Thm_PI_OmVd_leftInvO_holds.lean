@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_PI_OmVd_leftInvO_holds
 -- name    : PI.OmVd.leftInvO_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:18:26.318523+00:00
 -- url     : https://prove2.me/theorems/9a597f90-6dd4-5966-8aaa-c67fc7a50432

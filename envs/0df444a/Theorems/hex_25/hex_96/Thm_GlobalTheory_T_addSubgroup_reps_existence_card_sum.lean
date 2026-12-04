@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_96.Thm_GlobalTheory_T_addSubgroup_reps_existence_card_sum
 -- name    : GlobalTheory.T.addSubgroup_reps_existence_card_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:22:59.556256+00:00
 -- url     : https://prove2.me/theorems/25965b08-7a5a-5fc6-9330-a5e80a8ffd35

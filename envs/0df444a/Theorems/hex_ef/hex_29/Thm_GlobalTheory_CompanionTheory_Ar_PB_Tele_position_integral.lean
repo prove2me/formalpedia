@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_PB_Tele_position_integral
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.Tele.position_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:37:51.349492+00:00
 -- url     : https://prove2.me/theorems/ef29fbe8-1e68-54b8-b818-8823bde14cf8

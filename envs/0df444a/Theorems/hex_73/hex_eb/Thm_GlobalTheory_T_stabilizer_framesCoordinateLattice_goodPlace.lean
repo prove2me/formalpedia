@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_eb.Thm_GlobalTheory_T_stabilizer_framesCoordinateLattice_goodPlace
 -- name    : GlobalTheory.T.stabilizer_framesCoordinateLattice_goodPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:47:22.588928+00:00
 -- url     : https://prove2.me/theorems/73ebb8d0-70ef-4b17-bcbf-a9805e07dc7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d6.Thm_GlobalTheory_LowerBoundCompare_genNorm_rescale
 -- name    : GlobalTheory.LowerBoundCompare.genNorm_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:20.510621+00:00
 -- url     : https://prove2.me/theorems/61d6a6dd-6020-5d0e-8087-ee6b7ed2b23d

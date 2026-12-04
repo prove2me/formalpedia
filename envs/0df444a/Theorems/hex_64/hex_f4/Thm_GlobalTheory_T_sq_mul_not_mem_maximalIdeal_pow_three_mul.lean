@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f4.Thm_GlobalTheory_T_sq_mul_not_mem_maximalIdeal_pow_three_mul
 -- name    : GlobalTheory.T.sq_mul_not_mem_maximalIdeal_pow_three_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:36.830574+00:00
 -- url     : https://prove2.me/theorems/64f48381-0594-5af0-8926-2e7a486e5057

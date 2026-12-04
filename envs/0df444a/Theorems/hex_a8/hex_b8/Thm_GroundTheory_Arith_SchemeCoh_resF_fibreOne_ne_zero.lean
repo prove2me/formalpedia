@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b8.Thm_GroundTheory_Arith_SchemeCoh_resF_fibreOne_ne_zero
 -- name    : GroundTheory.Arith.SchemeCoh.resF_fibreOne_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:22.154023+00:00
 -- url     : https://prove2.me/theorems/a8b84652-b335-59f3-86de-7e921f719198

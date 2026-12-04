@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a7.Thm_GlobalTheory_PMon_FrameChange_act_tz
 -- name    : GlobalTheory.PMon.FrameChange.act_tz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:30.979482+00:00
 -- url     : https://prove2.me/theorems/55a7cf45-d359-54ed-be3b-6fa62911dbc3

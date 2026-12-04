@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_59.Thm_GlobalTheory_PrimCentIdem_main
 -- name    : GlobalTheory.PrimCentIdem.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:55.847808+00:00
 -- url     : https://prove2.me/theorems/50595351-08d1-5d56-b9df-299188518db3

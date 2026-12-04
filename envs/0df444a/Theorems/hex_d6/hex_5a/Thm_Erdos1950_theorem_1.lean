@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:35:05.350156+00:00
 -- url     : https://prove2.me/theorems/d65a6487-554b-5642-966c-6bba2afeeb5d
 -- title:
---   Erdős: $f(n) > c\log\log n$ infinitely often
+--   Erdős: f(n) > c log log n infinitely often
 -- statement:
 --   Let $f(n)$ be the number of pairs $(k,p)$ with $k\ge0$, $p$ prime and $2^k+p=n$. Then
 --

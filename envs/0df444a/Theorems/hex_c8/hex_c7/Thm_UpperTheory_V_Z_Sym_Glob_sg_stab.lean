@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_UpperTheory_V_Z_Sym_Glob_sg_stab
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:04.446103+00:00
 -- url     : https://prove2.me/theorems/c8c7840a-9dfb-54f0-ad14-fdf79591645e

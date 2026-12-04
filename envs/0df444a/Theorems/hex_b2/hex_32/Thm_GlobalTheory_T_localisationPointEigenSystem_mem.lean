@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_32.Thm_GlobalTheory_T_localisationPointEigenSystem_mem
 -- name    : GlobalTheory.T.localisationPointEigenSystem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:45.214083+00:00
 -- url     : https://prove2.me/theorems/b23253bd-eb60-5863-b43f-b6939703f026

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_db.Thm_PositivityTheory_RL_Up_rhoS_apply
 -- name    : PositivityTheory.RL.Up.rhoS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:34.237156+00:00
 -- url     : https://prove2.me/theorems/9fdbb3b8-d88e-57d5-b15c-7c2b214a3a1e

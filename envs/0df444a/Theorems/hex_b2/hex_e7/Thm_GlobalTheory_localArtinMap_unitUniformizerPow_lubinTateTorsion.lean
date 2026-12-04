@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e7.Thm_GlobalTheory_localArtinMap_unitUniformizerPow_lubinTateTorsion
 -- name    : GlobalTheory.localArtinMap_unitUniformizerPow_lubinTateTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:08:42.710391+00:00
 -- url     : https://prove2.me/theorems/b2e784c5-ad55-597c-81b4-5934516dca03

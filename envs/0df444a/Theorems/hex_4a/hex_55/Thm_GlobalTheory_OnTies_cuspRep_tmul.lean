@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_GlobalTheory_OnTies_cuspRep_tmul
 -- name    : GlobalTheory.OnTies.cuspRep_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:28.961486+00:00
 -- url     : https://prove2.me/theorems/4a555539-0a65-5d02-a71d-3dc5f581ee81

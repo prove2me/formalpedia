@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_be.Thm_GlobalTheory_Mem_Col2_DiaRep_eq_of_free
 -- name    : GlobalTheory.Mem.Col2.DiaRep.eq_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:25.198538+00:00
 -- url     : https://prove2.me/theorems/4ebe6013-0337-5c3c-b9aa-7ad377ff2292

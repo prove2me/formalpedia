@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_GlobalTheory_Mem_SJ_Place_exists_tw_extend
 -- name    : GlobalTheory.Mem.SJ.Place.exists_tw_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:18:52.422483+00:00
 -- url     : https://prove2.me/theorems/1b366fee-9ba0-56ff-b38f-a3ad7592613f

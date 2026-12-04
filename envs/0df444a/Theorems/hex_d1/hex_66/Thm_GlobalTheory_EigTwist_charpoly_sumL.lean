@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_66.Thm_GlobalTheory_EigTwist_charpoly_sumL
 -- name    : GlobalTheory.EigTwist.charpoly_sumL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:37.47863+00:00
 -- url     : https://prove2.me/theorems/d166a87c-2591-5e43-a675-32918c775070

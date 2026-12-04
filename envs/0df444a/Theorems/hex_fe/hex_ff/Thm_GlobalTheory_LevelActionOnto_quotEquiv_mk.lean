@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ff.Thm_GlobalTheory_LevelActionOnto_quotEquiv_mk
 -- name    : GlobalTheory.LevelActionOnto.quotEquiv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:25:09.951948+00:00
 -- url     : https://prove2.me/theorems/feff2e59-86c9-515f-bcef-a4eaf48f9d3c

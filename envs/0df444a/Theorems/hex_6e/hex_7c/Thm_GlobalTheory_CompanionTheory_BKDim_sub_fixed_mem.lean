@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7c.Thm_GlobalTheory_CompanionTheory_BKDim_sub_fixed_mem
 -- name    : GlobalTheory.CompanionTheory.BKDim.sub_fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:55:33.824035+00:00
 -- url     : https://prove2.me/theorems/6e7cd347-486a-5c1d-bd1c-a88d2091a6b0

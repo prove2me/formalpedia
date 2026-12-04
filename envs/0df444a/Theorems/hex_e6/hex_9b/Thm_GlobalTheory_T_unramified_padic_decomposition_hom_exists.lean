@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9b.Thm_GlobalTheory_T_unramified_padic_decomposition_hom_exists
 -- name    : GlobalTheory.T.unramified_padic_decomposition_hom_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:38.579582+00:00
 -- url     : https://prove2.me/theorems/e69b8b57-5a64-574c-a1ab-76a24781cd9d

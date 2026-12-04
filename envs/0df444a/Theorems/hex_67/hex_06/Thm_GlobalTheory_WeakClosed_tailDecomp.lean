@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_06.Thm_GlobalTheory_WeakClosed_tailDecomp
 -- name    : GlobalTheory.WeakClosed.tailDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:14.328552+00:00
 -- url     : https://prove2.me/theorems/67069c27-43cc-534b-9690-8710d18cac0b

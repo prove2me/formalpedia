@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_58.Thm_GlobalTheory_AboveL_restrictScalars_mem_Dec
 -- name    : GlobalTheory.AboveL.restrictScalars_mem_Dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:42.371703+00:00
 -- url     : https://prove2.me/theorems/7358fb94-aa44-53f5-8dcd-1b8708163ca1

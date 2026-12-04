@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_51.Thm_GlobalTheory_LowerBoundCompare_DensityWith_mono
 -- name    : GlobalTheory.LowerBoundCompare.DensityWith.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:46:59.19451+00:00
 -- url     : https://prove2.me/theorems/8a512d93-b17f-5431-9e93-2754faecb5cc

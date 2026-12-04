@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9b.Thm_GlobalTheory_MonoJet_lamC_sum
 -- name    : GlobalTheory.MonoJet.lamC_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:45.027155+00:00
 -- url     : https://prove2.me/theorems/599bb905-e9a7-5cda-9cb4-45111c41be7a

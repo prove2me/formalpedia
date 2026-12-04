@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a0.Thm_GlobalTheory_SmVec_GelfScalar_gelfH_scalar
 -- name    : GlobalTheory.SmVec.GelfScalar.gelfH_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:37:07.268488+00:00
 -- url     : https://prove2.me/theorems/86a0b30a-8520-51dd-a9b5-dcf45001d3fa

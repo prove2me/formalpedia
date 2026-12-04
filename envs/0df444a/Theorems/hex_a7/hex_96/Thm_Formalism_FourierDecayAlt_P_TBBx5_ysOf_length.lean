@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_96.Thm_Formalism_FourierDecayAlt_P_TBBx5_ysOf_length
 -- name    : Formalism.FourierDecayAlt.P.TBBx5.ysOf_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:55.010607+00:00
 -- url     : https://prove2.me/theorems/a79656cc-b8b3-54d0-ab04-25b655be7bdf

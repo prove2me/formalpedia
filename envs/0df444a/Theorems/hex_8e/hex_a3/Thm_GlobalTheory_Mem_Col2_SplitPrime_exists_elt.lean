@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a3.Thm_GlobalTheory_Mem_Col2_SplitPrime_exists_elt
 -- name    : GlobalTheory.Mem.Col2.SplitPrime.exists_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:18.563703+00:00
 -- url     : https://prove2.me/theorems/8ea3ce70-fe7d-5278-b4ac-348f80084925

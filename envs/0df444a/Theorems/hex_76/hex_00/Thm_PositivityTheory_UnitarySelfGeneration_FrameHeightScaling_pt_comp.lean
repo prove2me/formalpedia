@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_00.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_pt_comp
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.pt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:14.901908+00:00
 -- url     : https://prove2.me/theorems/7600b502-776c-5be3-9d54-fdebbcb5a8fa

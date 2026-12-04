@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_65.Thm_GlobalTheory_LocOver_UnipOnto_eich_isom
 -- name    : GlobalTheory.LocOver.UnipOnto.eich_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:40.541419+00:00
 -- url     : https://prove2.me/theorems/3e659362-5c04-5a6a-8c06-fdcb5c03012e

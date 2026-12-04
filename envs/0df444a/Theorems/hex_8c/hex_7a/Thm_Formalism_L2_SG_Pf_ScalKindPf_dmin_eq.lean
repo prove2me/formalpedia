@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7a.Thm_Formalism_L2_SG_Pf_ScalKindPf_dmin_eq
 -- name    : Formalism.L2.SG.Pf.ScalKindPf.dmin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:03.23713+00:00
 -- url     : https://prove2.me/theorems/8c7ae9ba-6547-5a8c-a800-dac212ec31cf

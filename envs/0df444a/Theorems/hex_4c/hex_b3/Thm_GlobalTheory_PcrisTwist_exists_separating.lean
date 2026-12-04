@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b3.Thm_GlobalTheory_PcrisTwist_exists_separating
 -- name    : GlobalTheory.PcrisTwist.exists_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:47.435487+00:00
 -- url     : https://prove2.me/theorems/4cb34413-96ff-5923-9337-70792e5414f5

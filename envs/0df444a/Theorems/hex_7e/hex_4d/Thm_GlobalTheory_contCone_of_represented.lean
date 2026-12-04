@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4d.Thm_GlobalTheory_contCone_of_represented
 -- name    : GlobalTheory.contCone_of_represented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:18.905721+00:00
 -- url     : https://prove2.me/theorems/7e4d169c-9e4f-50d2-8385-febae0366321

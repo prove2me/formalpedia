@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_10.Thm_Formalism_L2_Ker_KS_det_norm_nonsplit
 -- name    : Formalism.L2.Ker.KS.det_norm_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:18:14.146159+00:00
 -- url     : https://prove2.me/theorems/4610f34e-900d-577c-8fed-f2c4f5e3ae06

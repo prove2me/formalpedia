@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_GlobalTheory_OneMapRef_Lift_exists_div
 -- name    : GlobalTheory.OneMapRef.Lift.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:06.259716+00:00
 -- url     : https://prove2.me/theorems/c5c6fc9c-01f7-5a3b-8b0e-21589bd189c1

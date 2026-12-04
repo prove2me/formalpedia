@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_MuTameQS_val_eq_one_iff
 -- name    : GlobalTheory.MuTameQS.val_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:56.688637+00:00
 -- url     : https://prove2.me/theorems/bcba8909-bcd5-5a7c-a6d6-0983ace0e791

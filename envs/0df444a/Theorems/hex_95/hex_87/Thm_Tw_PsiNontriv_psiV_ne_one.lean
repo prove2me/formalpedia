@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_87.Thm_Tw_PsiNontriv_psiV_ne_one
 -- name    : Tw.PsiNontriv.psiV_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:49.693982+00:00
 -- url     : https://prove2.me/theorems/958737eb-2b38-5bcd-9556-d1187291a405

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_24.Thm_GlobalTheory_PMon_Gauss_isGauss_unique
 -- name    : GlobalTheory.PMon.Gauss.isGauss_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:28.786806+00:00
 -- url     : https://prove2.me/theorems/2524f7ee-9305-5178-b6be-63c141869a40

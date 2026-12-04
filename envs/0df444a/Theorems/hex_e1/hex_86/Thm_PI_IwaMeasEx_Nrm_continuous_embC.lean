@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_86.Thm_PI_IwaMeasEx_Nrm_continuous_embC
 -- name    : PI.IwaMeasEx.Nrm.continuous_embC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:58:54.796165+00:00
 -- url     : https://prove2.me/theorems/e1868c09-511e-589b-8501-efac0e7689e4

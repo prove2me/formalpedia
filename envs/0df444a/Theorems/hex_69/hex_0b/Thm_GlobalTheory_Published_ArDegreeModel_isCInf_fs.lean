@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0b.Thm_GlobalTheory_Published_ArDegreeModel_isCInf_fs
 -- name    : GlobalTheory.Published.ArDegreeModel.isCInf_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:48.628476+00:00
 -- url     : https://prove2.me/theorems/690be9d8-8f24-5279-90f7-23fba087d340

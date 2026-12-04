@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2a.Thm_GlobalTheory_teichmuller_distinguished_normal_form_step
 -- name    : GlobalTheory.teichmuller_distinguished_normal_form_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:28.715585+00:00
 -- url     : https://prove2.me/theorems/f92ab39f-bb37-5031-ab6d-6a2a671b8c15

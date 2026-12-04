@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_87.Thm_GlobalTheory_Mem_Col2_GStep_lsh_eq_map
 -- name    : GlobalTheory.Mem.Col2.GStep.lsh_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:47.205776+00:00
 -- url     : https://prove2.me/theorems/8487202b-8b1f-528b-a452-3aeabbf1451c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_71.Thm_GlobalTheory_NormalFamily_apply_eq_zero_of_pow
 -- name    : GlobalTheory.NormalFamily.apply_eq_zero_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:40:28.772037+00:00
 -- url     : https://prove2.me/theorems/f9718895-aa5b-5416-a7d9-51f02eea4a91

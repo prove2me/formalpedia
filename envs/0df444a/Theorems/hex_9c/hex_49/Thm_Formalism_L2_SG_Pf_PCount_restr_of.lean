@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_49.Thm_Formalism_L2_SG_Pf_PCount_restr_of
 -- name    : Formalism.L2.SG.Pf.PCount.restr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:12.02722+00:00
 -- url     : https://prove2.me/theorems/9c493a60-bfe4-5abf-901b-c774eb44cdb2

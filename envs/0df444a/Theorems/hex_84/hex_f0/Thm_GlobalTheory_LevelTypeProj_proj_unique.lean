@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f0.Thm_GlobalTheory_LevelTypeProj_proj_unique
 -- name    : GlobalTheory.LevelTypeProj.proj_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:09.150655+00:00
 -- url     : https://prove2.me/theorems/84f067c5-3c4a-5e61-981a-155062f02d5e

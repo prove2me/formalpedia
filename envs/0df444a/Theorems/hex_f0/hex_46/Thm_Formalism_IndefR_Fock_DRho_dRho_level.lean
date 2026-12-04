@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_46.Thm_Formalism_IndefR_Fock_DRho_dRho_level
 -- name    : Formalism.IndefR.Fock.DRho.dRho_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:07:58.788209+00:00
 -- url     : https://prove2.me/theorems/f046eaaa-c879-5241-a5db-67b6e0cf3590

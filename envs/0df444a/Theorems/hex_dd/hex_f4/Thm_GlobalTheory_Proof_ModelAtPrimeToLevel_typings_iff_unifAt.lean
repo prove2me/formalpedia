@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f4.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_typings_iff_unifAt
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.typings_iff_unifAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:15.783881+00:00
 -- url     : https://prove2.me/theorems/ddf4f035-8b0d-56a1-b870-7497def5f940

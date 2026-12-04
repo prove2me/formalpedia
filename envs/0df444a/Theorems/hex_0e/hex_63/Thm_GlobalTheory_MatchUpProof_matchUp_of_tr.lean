@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_63.Thm_GlobalTheory_MatchUpProof_matchUp_of_tr
 -- name    : GlobalTheory.MatchUpProof.matchUp_of_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:30.592196+00:00
 -- url     : https://prove2.me/theorems/0e63ed98-788e-5c56-9e34-231edd3cf943

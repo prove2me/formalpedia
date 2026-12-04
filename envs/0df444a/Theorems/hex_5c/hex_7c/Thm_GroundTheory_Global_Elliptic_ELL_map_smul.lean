@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7c.Thm_GroundTheory_Global_Elliptic_ELL_map_smul
 -- name    : GroundTheory.Global.Elliptic.ELL.map_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:43:29.308622+00:00
 -- url     : https://prove2.me/theorems/5c7c385e-d65e-551a-912d-73e61b2c6ffe

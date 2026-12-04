@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1a.Thm_GroundTheory_ProfCoh_isZero_groupCohomology_one_ideleClassRep
 -- name    : GroundTheory.ProfCoh.isZero_groupCohomology_one_ideleClassRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:31.753894+00:00
 -- url     : https://prove2.me/theorems/811afc87-b2cb-54a0-86c4-fb04d559c495

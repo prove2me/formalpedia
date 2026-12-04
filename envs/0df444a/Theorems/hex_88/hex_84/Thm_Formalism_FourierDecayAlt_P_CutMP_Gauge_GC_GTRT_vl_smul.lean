@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_84.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_GTRT_vl_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.GTRT.vl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:45:50.953176+00:00
 -- url     : https://prove2.me/theorems/88840dd7-f847-55ad-ba9f-6b0b7b95f256

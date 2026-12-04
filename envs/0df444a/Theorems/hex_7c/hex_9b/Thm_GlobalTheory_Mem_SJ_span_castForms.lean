@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9b.Thm_GlobalTheory_Mem_SJ_span_castForms
 -- name    : GlobalTheory.Mem.SJ.span_castForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:33.032316+00:00
 -- url     : https://prove2.me/theorems/7c9bed75-63c9-599b-9ec3-549755a5a5b1

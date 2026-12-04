@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4f.Thm_GlobalTheory_OpenPr_continuous_embX
 -- name    : GlobalTheory.OpenPr.continuous_embX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:53.540639+00:00
 -- url     : https://prove2.me/theorems/824fb11f-d58d-57dd-b088-b9284db2525f

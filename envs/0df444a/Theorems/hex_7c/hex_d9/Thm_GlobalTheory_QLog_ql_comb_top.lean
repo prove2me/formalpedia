@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d9.Thm_GlobalTheory_QLog_ql_comb_top
 -- name    : GlobalTheory.QLog.ql_comb_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:59.428126+00:00
 -- url     : https://prove2.me/theorems/7cd982ab-b0b7-53a4-8a91-5440c58c35bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_GlobalTheory_LeviCut_RankOnePf_rankOne_X_Y_pow
 -- name    : GlobalTheory.LeviCut.RankOnePf.rankOne_X_Y_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:12.737878+00:00
 -- url     : https://prove2.me/theorems/cb662f4d-ecfb-5253-aad2-6aebc05cd561

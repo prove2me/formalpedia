@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_61.Thm_GlobalTheory_T_zlLattice_of_coefficientLattice
 -- name    : GlobalTheory.T.zlLattice_of_coefficientLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:34.000592+00:00
 -- url     : https://prove2.me/theorems/1861f7c1-df27-5e93-8202-1ac2c17dd95d

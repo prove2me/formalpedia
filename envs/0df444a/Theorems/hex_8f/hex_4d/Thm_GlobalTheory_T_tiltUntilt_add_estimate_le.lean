@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4d.Thm_GlobalTheory_T_tiltUntilt_add_estimate_le
 -- name    : GlobalTheory.T.tiltUntilt_add_estimate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:15:01.097985+00:00
 -- url     : https://prove2.me/theorems/8f4d6c13-2ffd-51c1-aa90-edb075854cd1

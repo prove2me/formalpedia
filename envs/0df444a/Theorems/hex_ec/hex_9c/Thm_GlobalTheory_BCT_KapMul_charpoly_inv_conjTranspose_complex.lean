@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_GlobalTheory_BCT_KapMul_charpoly_inv_conjTranspose_complex
 -- name    : GlobalTheory.BCT.KapMul.charpoly_inv_conjTranspose_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:36.077852+00:00
 -- url     : https://prove2.me/theorems/ec9cef2c-b878-5dcd-944c-3c8db1e77085

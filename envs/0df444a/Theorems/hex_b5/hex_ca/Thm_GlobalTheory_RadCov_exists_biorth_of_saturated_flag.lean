@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_GlobalTheory_RadCov_exists_biorth_of_saturated_flag
 -- name    : GlobalTheory.RadCov.exists_biorth_of_saturated_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:59.259007+00:00
 -- url     : https://prove2.me/theorems/b5cab2b7-a7b5-5a0e-91a1-ff679b288507

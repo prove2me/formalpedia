@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_RationalValuesObj_place_unique
 -- name    : GlobalTheory.RationalValuesObj.place_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:00.515275+00:00
 -- url     : https://prove2.me/theorems/38167f10-8ee8-5266-949b-d90e24cb9446

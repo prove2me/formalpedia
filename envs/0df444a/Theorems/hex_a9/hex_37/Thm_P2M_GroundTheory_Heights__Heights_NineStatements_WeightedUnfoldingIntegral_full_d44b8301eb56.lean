@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_37.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_WeightedUnfoldingIntegral_full_d44b8301eb56
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_WeightedUnfoldingIntegral_full_d44b8301eb56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:26.437758+00:00
 -- url     : https://prove2.me/theorems/a93714c1-e16f-5830-a08b-21d96abe30a9

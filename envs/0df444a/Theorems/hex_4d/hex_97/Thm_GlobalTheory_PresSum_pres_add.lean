@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_97.Thm_GlobalTheory_PresSum_pres_add
 -- name    : GlobalTheory.PresSum.pres_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:07.33602+00:00
 -- url     : https://prove2.me/theorems/4d97a6f4-391c-5e87-8d96-d7e830d96aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c7.Thm_GlobalTheory_RegAlgPurityModel_isCohomological_char
 -- name    : GlobalTheory.RegAlgPurityModel.isCohomological_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:25:31.019098+00:00
 -- url     : https://prove2.me/theorems/4bc7827f-ad0a-55b3-8965-aea3507408a7

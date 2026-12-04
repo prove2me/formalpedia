@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d3.Thm_GlobalTheory_Mem_GsdIso_exists_isom_vec
 -- name    : GlobalTheory.Mem.GsdIso.exists_isom_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:49.474759+00:00
 -- url     : https://prove2.me/theorems/93d3e1b4-2b07-5c83-8faf-7221e41ca325

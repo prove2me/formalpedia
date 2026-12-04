@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fd.Thm_GlobalTheory_PsCo_PcEF_VandermondeCompactNoncompactSplit_swap_eq
 -- name    : GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.swap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:53.131429+00:00
 -- url     : https://prove2.me/theorems/b1fdaf1e-a065-57f9-b36f-aebba36f5058

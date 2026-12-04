@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a7.Thm_GlobalTheory_HolDict_BaseFrame_nNeg_eq
 -- name    : GlobalTheory.HolDict.BaseFrame.nNeg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:27.876004+00:00
 -- url     : https://prove2.me/theorems/9ca77536-0bf6-5913-92bc-00a03975ad23

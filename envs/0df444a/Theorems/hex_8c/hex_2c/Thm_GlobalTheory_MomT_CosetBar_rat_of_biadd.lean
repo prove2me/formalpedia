@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GlobalTheory_MomT_CosetBar_rat_of_biadd
 -- name    : GlobalTheory.MomT.CosetBar.rat_of_biadd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:21.215001+00:00
 -- url     : https://prove2.me/theorems/8c2cea1f-9fbb-5681-974d-c79fdb51c7a7

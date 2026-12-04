@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6c.Thm_GlobalTheory_AdIsom_Unglue_isLattice_capX_and_exists_glue
 -- name    : GlobalTheory.AdIsom.Unglue.isLattice_capX_and_exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:57:22.88156+00:00
 -- url     : https://prove2.me/theorems/f76cacc2-0f0f-57b3-96f0-63b9c6c93324

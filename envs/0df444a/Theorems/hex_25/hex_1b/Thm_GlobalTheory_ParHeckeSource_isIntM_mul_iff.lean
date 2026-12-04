@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1b.Thm_GlobalTheory_ParHeckeSource_isIntM_mul_iff
 -- name    : GlobalTheory.ParHeckeSource.isIntM_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:57.673199+00:00
 -- url     : https://prove2.me/theorems/251ba672-e8d5-5878-84c2-10b9a8bf4f54

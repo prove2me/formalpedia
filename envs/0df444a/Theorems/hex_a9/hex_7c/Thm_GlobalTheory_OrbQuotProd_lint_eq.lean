@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7c.Thm_GlobalTheory_OrbQuotProd_lint_eq
 -- name    : GlobalTheory.OrbQuotProd.lint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:54.637758+00:00
 -- url     : https://prove2.me/theorems/a97c190b-0039-5502-94ec-fed2368233cb

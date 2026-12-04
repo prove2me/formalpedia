@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fc.Thm_GlobalTheory_RatIsomPoint_psi_eq
 -- name    : GlobalTheory.RatIsomPoint.psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:05:16.002131+00:00
 -- url     : https://prove2.me/theorems/00fc0ff5-1bc8-5f2b-a881-09199733487c

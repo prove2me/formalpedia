@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_70.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_par_of
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.par_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:55:49.534427+00:00
 -- url     : https://prove2.me/theorems/49700e8e-9e76-5e56-a1fe-c16b1e9e39b2

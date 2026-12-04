@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_65.Thm_GlobalTheory_RowEvalHHNorm_phi_smul
 -- name    : GlobalTheory.RowEvalHHNorm.phi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:31.79397+00:00
 -- url     : https://prove2.me/theorems/6265f8ed-56f1-5357-ba9c-3848bfbaee60

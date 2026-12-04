@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ca.Thm_GlobalTheory_UnrChar_unrDec
 -- name    : GlobalTheory.UnrChar.unrDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:58.435135+00:00
 -- url     : https://prove2.me/theorems/7cca5fbe-f6b8-5b04-b68b-6c378b7c1284

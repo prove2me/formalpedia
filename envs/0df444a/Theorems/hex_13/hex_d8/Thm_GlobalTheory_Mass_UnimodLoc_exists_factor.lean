@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d8.Thm_GlobalTheory_Mass_UnimodLoc_exists_factor
 -- name    : GlobalTheory.Mass.UnimodLoc.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:50.783018+00:00
 -- url     : https://prove2.me/theorems/13d86bcf-5edf-5b9e-9163-69277e58a730

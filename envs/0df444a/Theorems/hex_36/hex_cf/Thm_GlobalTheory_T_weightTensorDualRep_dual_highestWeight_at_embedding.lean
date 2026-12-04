@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cf.Thm_GlobalTheory_T_weightTensorDualRep_dual_highestWeight_at_embedding
 -- name    : GlobalTheory.T.weightTensorDualRep_dual_highestWeight_at_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:30.958651+00:00
 -- url     : https://prove2.me/theorems/36cf32fb-afa3-5020-ad32-8e3555e0537d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_40.Thm_GlobalTheory_MirrorToda_pbOp_line
 -- name    : GlobalTheory.MirrorToda.pbOp_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:35.602885+00:00
 -- url     : https://prove2.me/theorems/4a40457d-bae8-57ea-9e0b-f67086caef81

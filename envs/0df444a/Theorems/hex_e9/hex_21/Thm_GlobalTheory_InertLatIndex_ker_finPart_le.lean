@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_21.Thm_GlobalTheory_InertLatIndex_ker_finPart_le
 -- name    : GlobalTheory.InertLatIndex.ker_finPart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:37.24352+00:00
 -- url     : https://prove2.me/theorems/e9211656-4b3a-5151-a777-9927666c20da

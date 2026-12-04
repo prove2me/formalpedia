@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_81.Thm_GlobalTheory_LevelRigid_isoInv_isGen
 -- name    : GlobalTheory.LevelRigid.isoInv_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:26.964671+00:00
 -- url     : https://prove2.me/theorems/1b81c40b-d313-5ef7-ba8b-b9c18328a2fc

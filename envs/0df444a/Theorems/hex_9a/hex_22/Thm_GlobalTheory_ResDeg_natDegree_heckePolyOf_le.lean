@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_GlobalTheory_ResDeg_natDegree_heckePolyOf_le
 -- name    : GlobalTheory.ResDeg.natDegree_heckePolyOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:26.321984+00:00
 -- url     : https://prove2.me/theorems/9a223eb7-a137-568b-adeb-aa6e0a7fc25c

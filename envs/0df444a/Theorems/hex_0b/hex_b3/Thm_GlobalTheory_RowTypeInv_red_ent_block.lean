@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b3.Thm_GlobalTheory_RowTypeInv_red_ent_block
 -- name    : GlobalTheory.RowTypeInv.red_ent_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:46.465495+00:00
 -- url     : https://prove2.me/theorems/0bb3a58b-47f8-564b-8a76-c40e1be6edf7

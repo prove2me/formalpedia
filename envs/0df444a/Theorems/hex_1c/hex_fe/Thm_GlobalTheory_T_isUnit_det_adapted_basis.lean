@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fe.Thm_GlobalTheory_T_isUnit_det_adapted_basis
 -- name    : GlobalTheory.T.isUnit_det_adapted_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:20:43.698057+00:00
 -- url     : https://prove2.me/theorems/1cfe2ff9-ce75-50d9-bca5-0ac65a9b13ed

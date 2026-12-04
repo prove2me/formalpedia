@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ae.Thm_GlobalTheory_T_exists_productData_copies_trivialisation_valuation
 -- name    : GlobalTheory.T.exists_productData_copies_trivialisation_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:11:24.877391+00:00
 -- url     : https://prove2.me/theorems/9aaeee33-2426-58a7-8dd4-81b7f9d075cc

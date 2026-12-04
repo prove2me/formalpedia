@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_82.Thm_GlobalTheory_T_adelicUnitary_every_point_has_cusp_scale
 -- name    : GlobalTheory.T.adelicUnitary_every_point_has_cusp_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:11.424634+00:00
 -- url     : https://prove2.me/theorems/d58215d1-71dc-5dd2-a9c0-037d2683ffbe

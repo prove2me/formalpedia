@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_86.Thm_GlobalTheory_coeff_at2_x1_x2_eq_zero_of_third_ne_zero
 -- name    : GlobalTheory.coeff_at2_x1_x2_eq_zero_of_third_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:33.359395+00:00
 -- url     : https://prove2.me/theorems/a4860480-6f9f-5c79-b3b7-c372b695986a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a1.Thm_GlobalTheory_Principalise_Model_blowup_bot
 -- name    : GlobalTheory.Principalise.Model.blowup_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:39.079482+00:00
 -- url     : https://prove2.me/theorems/c7a15d4e-e685-5b7a-9036-4b785777f9db

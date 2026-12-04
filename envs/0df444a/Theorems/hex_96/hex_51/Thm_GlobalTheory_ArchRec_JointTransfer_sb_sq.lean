@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_51.Thm_GlobalTheory_ArchRec_JointTransfer_sb_sq
 -- name    : GlobalTheory.ArchRec.JointTransfer.sb_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:37.984601+00:00
 -- url     : https://prove2.me/theorems/96519739-189d-5126-a732-7b4294efbd3e

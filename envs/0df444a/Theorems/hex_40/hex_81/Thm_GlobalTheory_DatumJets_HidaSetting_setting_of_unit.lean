@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_GlobalTheory_DatumJets_HidaSetting_setting_of_unit
 -- name    : GlobalTheory.DatumJets.HidaSetting.setting_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:54.804494+00:00
 -- url     : https://prove2.me/theorems/40813ee3-e474-512f-b0fa-5474a7771b75

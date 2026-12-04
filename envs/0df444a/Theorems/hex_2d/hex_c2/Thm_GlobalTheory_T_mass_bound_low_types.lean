@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c2.Thm_GlobalTheory_T_mass_bound_low_types
 -- name    : GlobalTheory.T.mass_bound_low_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:56.382147+00:00
 -- url     : https://prove2.me/theorems/2dc2ccf5-b4ae-5b9a-a915-f71e1c30cb62

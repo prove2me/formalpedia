@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a6.Thm_UpperTheory_Gal_W2_markDiag_of
 -- name    : UpperTheory.Gal.W2.markDiag_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:24.196109+00:00
 -- url     : https://prove2.me/theorems/6ca66a57-59b2-564c-9521-c6cd796d67a9

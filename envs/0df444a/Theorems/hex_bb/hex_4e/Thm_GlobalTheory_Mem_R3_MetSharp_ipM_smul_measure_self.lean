@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4e.Thm_GlobalTheory_Mem_R3_MetSharp_ipM_smul_measure_self
 -- name    : GlobalTheory.Mem.R3.MetSharp.ipM_smul_measure_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:58.107232+00:00
 -- url     : https://prove2.me/theorems/bb4e4066-f21c-5133-8030-b2cfd73918a9

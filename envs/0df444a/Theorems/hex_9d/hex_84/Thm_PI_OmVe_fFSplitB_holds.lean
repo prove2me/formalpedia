@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_84.Thm_PI_OmVe_fFSplitB_holds
 -- name    : PI.OmVe.fFSplitB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:49:21.179208+00:00
 -- url     : https://prove2.me/theorems/9d84d2b3-16b6-5f33-a5f1-97ec23a2a9fd

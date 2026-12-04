@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2f.Thm_GlobalTheory_LandherrSignature_congr_of_hasSignature
 -- name    : GlobalTheory.LandherrSignature.congr_of_hasSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:24:32.909831+00:00
 -- url     : https://prove2.me/theorems/d22f1c6d-586f-5919-9f71-00e2decae910

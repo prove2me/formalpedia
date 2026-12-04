@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f6.Thm_GlobalTheory_LogGrowth_levi_add_const
 -- name    : GlobalTheory.LogGrowth.levi_add_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:31.684549+00:00
 -- url     : https://prove2.me/theorems/6ff659ca-f9b3-5be0-99aa-23befcf732d7

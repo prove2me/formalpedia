@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ce.Thm_GlobalTheory_PsCo_PcEF_rangeFD_closed
 -- name    : GlobalTheory.PsCo.PcEF.rangeFD_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:48:44.047306+00:00
 -- url     : https://prove2.me/theorems/8ace389a-b3d2-5d89-a1be-4010b89bf155

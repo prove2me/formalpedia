@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_95.Thm_GlobalTheory_T_frameFree_finiteOrder_rule_const_periodSpace
 -- name    : GlobalTheory.T.frameFree_finiteOrder_rule_const_periodSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:24.60363+00:00
 -- url     : https://prove2.me/theorems/c49555e3-871d-5904-b5e8-f0d572d00967

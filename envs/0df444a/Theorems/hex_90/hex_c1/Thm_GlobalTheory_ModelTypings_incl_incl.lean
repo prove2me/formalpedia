@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c1.Thm_GlobalTheory_ModelTypings_incl_incl
 -- name    : GlobalTheory.ModelTypings.incl_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:01.947485+00:00
 -- url     : https://prove2.me/theorems/90c11221-00d6-5049-b0c7-0952b29fae95

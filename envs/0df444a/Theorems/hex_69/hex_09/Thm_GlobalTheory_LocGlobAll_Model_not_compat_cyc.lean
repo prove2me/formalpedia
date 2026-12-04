@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_09.Thm_GlobalTheory_LocGlobAll_Model_not_compat_cyc
 -- name    : GlobalTheory.LocGlobAll.Model.not_compat_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:56.047764+00:00
 -- url     : https://prove2.me/theorems/6909609a-c00c-510f-ac9d-59bfda983c24

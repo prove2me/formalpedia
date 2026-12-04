@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_26.Thm_Gp91_GlobalTheory_exists_coef_family
 -- name    : Gp91.GlobalTheory.exists_coef_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:12.219166+00:00
 -- url     : https://prove2.me/theorems/8e2633d9-d694-567b-a8e4-a2bc192b7bce

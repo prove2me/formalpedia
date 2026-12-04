@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_23.Thm_GlobalTheory_Conormal_prod_hom_ext
 -- name    : GlobalTheory.Conormal.prod_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:29:37.995416+00:00
 -- url     : https://prove2.me/theorems/4523c939-2c38-556f-9195-4ef64542ecb5

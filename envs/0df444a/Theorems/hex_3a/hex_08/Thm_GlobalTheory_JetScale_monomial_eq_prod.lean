@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_08.Thm_GlobalTheory_JetScale_monomial_eq_prod
 -- name    : GlobalTheory.JetScale.monomial_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:46.484512+00:00
 -- url     : https://prove2.me/theorems/3a088fbc-7ac4-5963-818b-e30906b1c356

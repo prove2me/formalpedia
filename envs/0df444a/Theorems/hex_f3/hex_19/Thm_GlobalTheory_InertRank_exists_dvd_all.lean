@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_19.Thm_GlobalTheory_InertRank_exists_dvd_all
 -- name    : GlobalTheory.InertRank.exists_dvd_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:26.642171+00:00
 -- url     : https://prove2.me/theorems/f319d483-34c4-554d-b93e-af590c7e2bb1

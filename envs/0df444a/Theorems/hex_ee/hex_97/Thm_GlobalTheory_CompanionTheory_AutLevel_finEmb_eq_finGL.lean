@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_97.Thm_GlobalTheory_CompanionTheory_AutLevel_finEmb_eq_finGL
 -- name    : GlobalTheory.CompanionTheory.AutLevel.finEmb_eq_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:48.075007+00:00
 -- url     : https://prove2.me/theorems/ee97fe42-ede9-5b72-b3d5-88adb83ed5c1

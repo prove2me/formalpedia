@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_15.Thm_GlobalTheory_T_squareZeroLifting_of_noetherian_case
 -- name    : GlobalTheory.T.squareZeroLifting_of_noetherian_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:43:51.559544+00:00
 -- url     : https://prove2.me/theorems/17159437-9376-5ec4-94c5-575dbb4ed6c1

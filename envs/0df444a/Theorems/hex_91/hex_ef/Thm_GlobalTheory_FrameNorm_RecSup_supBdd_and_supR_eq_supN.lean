@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ef.Thm_GlobalTheory_FrameNorm_RecSup_supBdd_and_supR_eq_supN
 -- name    : GlobalTheory.FrameNorm.RecSup.supBdd_and_supR_eq_supN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:06:08.676756+00:00
 -- url     : https://prove2.me/theorems/91ef1995-c080-5e5d-b19f-94e0e95e3d7b

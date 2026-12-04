@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b4.Thm_GlobalTheory_Hk3_IntWitt_residue_eq_zero_iff_dvdPow
 -- name    : GlobalTheory.Hk3.IntWitt.residue_eq_zero_iff_dvdPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:28.9354+00:00
 -- url     : https://prove2.me/theorems/00b49e92-4688-588f-bc46-ca91328b3986

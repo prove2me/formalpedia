@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4d.Thm_PriceIgnorance_Pairwise_fact_2_4
 -- name    : PriceIgnorance.Pairwise.fact_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:13:33.398976+00:00
 -- url     : https://prove2.me/theorems/3d4d0c0f-51d2-461e-a165-015a0333cbcf

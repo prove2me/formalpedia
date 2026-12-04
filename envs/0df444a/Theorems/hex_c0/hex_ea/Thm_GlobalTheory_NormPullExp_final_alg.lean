@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ea.Thm_GlobalTheory_NormPullExp_final_alg
 -- name    : GlobalTheory.NormPullExp.final_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:23.873606+00:00
 -- url     : https://prove2.me/theorems/c0eafe88-b83b-5548-9cca-f61231620d7d

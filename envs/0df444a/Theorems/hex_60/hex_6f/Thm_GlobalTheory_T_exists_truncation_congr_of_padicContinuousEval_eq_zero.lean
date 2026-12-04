@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6f.Thm_GlobalTheory_T_exists_truncation_congr_of_padicContinuousEval_eq_zero
 -- name    : GlobalTheory.T.exists_truncation_congr_of_padicContinuousEval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:48.174232+00:00
 -- url     : https://prove2.me/theorems/606fd2c9-a870-5fe9-87ed-9b48d978f655

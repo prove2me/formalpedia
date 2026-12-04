@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1d.Thm_GlobalTheory_CompanionTheory_Hodge_DimShift_exists_h0_iso
 -- name    : GlobalTheory.CompanionTheory.Hodge.DimShift.exists_h0_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:59:50.588868+00:00
 -- url     : https://prove2.me/theorems/671ddd35-b30f-51c7-b897-9a28ed05e7a9

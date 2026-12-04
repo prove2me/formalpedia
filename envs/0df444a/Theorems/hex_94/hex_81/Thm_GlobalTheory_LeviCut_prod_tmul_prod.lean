@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_81.Thm_GlobalTheory_LeviCut_prod_tmul_prod
 -- name    : GlobalTheory.LeviCut.prod_tmul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:52.461167+00:00
 -- url     : https://prove2.me/theorems/9481e52e-efac-5d38-9fbd-056d4a913962

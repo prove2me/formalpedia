@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cf.Thm_GlobalTheory_PMon_Twist_potentiallySemistable_of_lubinTateTwist
 -- name    : GlobalTheory.PMon.Twist.potentiallySemistable_of_lubinTateTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:37.449069+00:00
 -- url     : https://prove2.me/theorems/eacf5e45-2308-5d91-abf5-e0e6707862d3

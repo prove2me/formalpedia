@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3c.Thm_GlobalTheory_Mem_ReadEx_map_wildAt
 -- name    : GlobalTheory.Mem.ReadEx.map_wildAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:22.434134+00:00
 -- url     : https://prove2.me/theorems/813c9bb4-f4bb-5278-8ac4-18951bcfe6aa

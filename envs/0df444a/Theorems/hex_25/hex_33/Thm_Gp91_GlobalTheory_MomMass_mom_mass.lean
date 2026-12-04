@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_Gp91_GlobalTheory_MomMass_mom_mass
 -- name    : Gp91.GlobalTheory.MomMass.mom_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:25.707487+00:00
 -- url     : https://prove2.me/theorems/25330979-18ba-5e03-b987-19b71559c5e3

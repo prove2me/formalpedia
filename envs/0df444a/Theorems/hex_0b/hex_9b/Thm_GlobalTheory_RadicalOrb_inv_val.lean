@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9b.Thm_GlobalTheory_RadicalOrb_inv_val
 -- name    : GlobalTheory.RadicalOrb.inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:16.381974+00:00
 -- url     : https://prove2.me/theorems/0b9bf41c-9291-5847-9266-7570342ec703

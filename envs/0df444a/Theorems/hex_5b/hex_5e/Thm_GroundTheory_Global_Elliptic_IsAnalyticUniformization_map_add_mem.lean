@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5e.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_map_add_mem
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.map_add_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:16.553481+00:00
 -- url     : https://prove2.me/theorems/5b5ef114-96c3-5bd1-9f88-34f18b81a489

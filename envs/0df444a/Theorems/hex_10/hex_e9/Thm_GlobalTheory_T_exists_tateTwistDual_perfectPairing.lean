@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e9.Thm_GlobalTheory_T_exists_tateTwistDual_perfectPairing
 -- name    : GlobalTheory.T.exists_tateTwistDual_perfectPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:22.834024+00:00
 -- url     : https://prove2.me/theorems/10e945ec-f583-5167-8853-2192a33cdef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fe.Thm_GlobalTheory_PullGerm_sval_of_generic
 -- name    : GlobalTheory.PullGerm.sval_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:10.883509+00:00
 -- url     : https://prove2.me/theorems/e0fe7a2d-94b7-592d-87bd-f34128fc9919

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_84.Thm_P2M_GroundTheory_Heights__Theta_WmSysEquiv_glChar_transvection_c33155d0d2b1
 -- name    : P2M_GroundTheory_Heights__Theta_WmSysEquiv_glChar_transvection_c33155d0d2b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:43.997406+00:00
 -- url     : https://prove2.me/theorems/d5845585-e061-5b93-817e-a6938c880ac7

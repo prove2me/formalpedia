@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_GlobalTheory_FunObj_funPos_act
 -- name    : GlobalTheory.FunObj.funPos_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:09.400845+00:00
 -- url     : https://prove2.me/theorems/630c20f4-d444-5eaf-acb6-b91cc460a15f

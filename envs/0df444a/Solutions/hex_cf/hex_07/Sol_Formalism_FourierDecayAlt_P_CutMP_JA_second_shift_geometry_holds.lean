@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.JA.second_shift_geometry_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T13:33:56.444139+00:00
+-- url     : https://prove2.me/submissions/57f673db-0c9f-4271-80c3-9fbef23f554a
+
+import Definitions.hex_f1.hex_62.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SmoothHermitianRankTwo
+import Definitions.hex_91.hex_d5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GeometryEquivarianceFirstVector
+import Definitions.hex_7a.hex_40.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GeometryEquivarianceEmbedding
+import Definitions.hex_52.hex_55.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeomAtGq
+import Definitions.hex_9a.hex_d0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_EmbeddingMulVecFactorization
+import Definitions.hex_82.hex_a7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeomUBL
+import Definitions.hex_bd.hex_c9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeomAssemble
+import Definitions.hex_eb.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJASSnGeom
+import Theorems.hex_3f.hex_97.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_assembly_holds
+import Theorems.hex_e0.hex_85.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_at_level_function
+import Theorems.hex_fc.hex_5f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_boundedness_at_zero
+import Theorems.hex_21.hex_cf.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_equivariance_embedding
+import Theorems.hex_e7.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_equivariance_first_vector
+import Theorems.hex_ab.hex_a5.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_smoothness_holds
+import Theorems.hex_cb.hex_39.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_unipotent_bound_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA
+namespace Formalism.FourierDecayAlt.P.CutMP.JA
+theorem _root_.solution : SSn.SSnGeom :=
+  SSn.Geom.geometry_assembly_holds SSn.Geom.geometry_smoothness_holds SSn.Geom.geometry_equivariance_first_vector SSn.Geom.geometry_equivariance_embedding
+    SSn.Geom.geometry_at_level_function SSn.Geom.geometry_boundedness_at_zero SSn.Geom.geometry_unipotent_bound_holds
+end Formalism.FourierDecayAlt.P.CutMP.JA

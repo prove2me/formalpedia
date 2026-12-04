@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4a.Thm_GlobalTheory_CompanionTheory_Ar_SatModel_exists_flagged_model
 -- name    : GlobalTheory.CompanionTheory.Ar.SatModel.exists_flagged_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:32:03.420172+00:00
 -- url     : https://prove2.me/theorems/444a97f6-908a-5cb4-bcec-580442dfd38e

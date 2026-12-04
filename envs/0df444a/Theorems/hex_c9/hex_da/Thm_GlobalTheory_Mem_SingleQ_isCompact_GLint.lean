@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_da.Thm_GlobalTheory_Mem_SingleQ_isCompact_GLint
 -- name    : GlobalTheory.Mem.SingleQ.isCompact_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:46.000486+00:00
 -- url     : https://prove2.me/theorems/c9da1a82-71f6-5547-81fd-46176dbaf7d3

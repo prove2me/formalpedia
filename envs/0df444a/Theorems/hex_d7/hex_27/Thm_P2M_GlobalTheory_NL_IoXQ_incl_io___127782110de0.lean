@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_P2M_GlobalTheory_NL_IoXQ_incl_io___127782110de0
 -- name    : P2M_GlobalTheory_NL_IoXQ_incl_io___127782110de0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:13.96146+00:00
 -- url     : https://prove2.me/theorems/d7270a8a-08cd-5d4e-9f76-0b65cbcfe2d0

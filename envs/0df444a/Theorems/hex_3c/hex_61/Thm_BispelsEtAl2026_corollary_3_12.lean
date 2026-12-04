@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:40:07.348068+00:00
 -- url     : https://prove2.me/theorems/3c61a1c7-3548-502e-a940-8b3936239ae5
 -- title:
---   Infinitely many $b$-repunit Sierpiński numbers
+--   Infinitely many b-repunit Sierpiński numbers
 -- statement:
 --   Let $b>2$ with $b \bmod 641\in\{1,147,265,378\}$ and $b\not\equiv1\pmod5$. Then infinitely many $b$-repunits $1_b^{(t)}=(b^t-1)/(b-1)$ are Sierpiński numbers.
 --

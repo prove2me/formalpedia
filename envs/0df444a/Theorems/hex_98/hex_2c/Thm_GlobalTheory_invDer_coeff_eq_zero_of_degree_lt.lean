@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2c.Thm_GlobalTheory_invDer_coeff_eq_zero_of_degree_lt
 -- name    : GlobalTheory.invDer_coeff_eq_zero_of_degree_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:12:29.17491+00:00
 -- url     : https://prove2.me/theorems/982ce48c-78ef-526e-82d3-13f652f1c13d

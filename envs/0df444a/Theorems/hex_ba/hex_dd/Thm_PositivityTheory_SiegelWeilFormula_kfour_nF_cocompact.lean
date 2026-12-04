@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dd.Thm_PositivityTheory_SiegelWeilFormula_kfour_nF_cocompact
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.nF_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:34.970748+00:00
 -- url     : https://prove2.me/theorems/badd8c7d-d1c8-5b30-8c4b-750a7ef2b9de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b2.Thm_GlobalTheory_T_torsion_sections_exhaust_geometric_fibres
 -- name    : GlobalTheory.T.torsion_sections_exhaust_geometric_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:26.070895+00:00
 -- url     : https://prove2.me/theorems/aeb2989d-b37e-5314-b260-1a05ab791434

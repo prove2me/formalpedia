@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ba.Thm_GlobalTheory_OmegaTwistLaw_lowZero_iff
 -- name    : GlobalTheory.OmegaTwistLaw.lowZero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:31.304678+00:00
 -- url     : https://prove2.me/theorems/11badf1e-905e-522d-bd29-b782ae8cb18d

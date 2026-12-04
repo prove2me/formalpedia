@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2d.Thm_GroundTheory_ProfCoh_trivSequence_shortExact
 -- name    : GroundTheory.ProfCoh.trivSequence_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:23.524409+00:00
 -- url     : https://prove2.me/theorems/492da4a2-ca91-5ddc-9a56-059098935daa

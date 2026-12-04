@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_db.Thm_GlobalTheory_Mem_Col2_TC_GLev0_T_notMem
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.T_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:52:54.465284+00:00
 -- url     : https://prove2.me/theorems/14db5933-ce1f-5c7b-8b7d-fca696076fab

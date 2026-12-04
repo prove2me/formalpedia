@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_88.Thm_GlobalTheory_MtIn_isAlgWeight_of_equiv
 -- name    : GlobalTheory.MtIn.isAlgWeight_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:56.683403+00:00
 -- url     : https://prove2.me/theorems/55881049-87cb-51f8-8410-b7b49093904d

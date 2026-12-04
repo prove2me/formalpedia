@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_Formalism_L2_PairingIndexBounds_Eq_J_second_constant_of_triangles_data
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.second_constant_of_triangles_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:31:53.669155+00:00
 -- url     : https://prove2.me/theorems/384c77bb-808f-56ab-96fe-bd23d611a217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ab.Thm_GlobalTheory_PendOf_Model_labDepth_of_tie
 -- name    : GlobalTheory.PendOf.Model.labDepth_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:11:53.416229+00:00
 -- url     : https://prove2.me/theorems/42abd88b-06ff-5655-a51f-674cbfad8cb6

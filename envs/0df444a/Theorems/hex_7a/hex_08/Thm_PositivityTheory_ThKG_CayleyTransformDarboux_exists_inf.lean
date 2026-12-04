@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_exists_inf
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.exists_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:08.237819+00:00
 -- url     : https://prove2.me/theorems/7a088f52-1d9f-5758-b303-6e5f4a2ec48d

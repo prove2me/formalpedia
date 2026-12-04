@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_Formalism_IndefR_Fock_DRho_symplOH_real_fin
 -- name    : Formalism.IndefR.Fock.DRho.symplOH_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:15:44.233016+00:00
 -- url     : https://prove2.me/theorems/ef22d200-0013-5114-b519-2445b907ac8f

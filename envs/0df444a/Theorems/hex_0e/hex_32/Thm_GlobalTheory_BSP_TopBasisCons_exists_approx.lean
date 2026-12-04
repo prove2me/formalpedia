@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_32.Thm_GlobalTheory_BSP_TopBasisCons_exists_approx
 -- name    : GlobalTheory.BSP.TopBasisCons.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:40.773606+00:00
 -- url     : https://prove2.me/theorems/0e32c8e1-e7e3-5813-b88f-a878325194ed

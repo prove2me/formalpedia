@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_22.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_projected_block_lower_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.projected_block_lower_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:59.498596+00:00
 -- url     : https://prove2.me/theorems/5d22aa2d-6c71-506f-ac74-221b4f43a09e

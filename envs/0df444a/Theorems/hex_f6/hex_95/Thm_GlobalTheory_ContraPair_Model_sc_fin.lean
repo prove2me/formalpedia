@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_95.Thm_GlobalTheory_ContraPair_Model_sc_fin
 -- name    : GlobalTheory.ContraPair.Model.sc_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:45:17.68368+00:00
 -- url     : https://prove2.me/theorems/f695b790-b1fa-5983-94eb-39b1b48bbc37

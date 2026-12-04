@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4a.Thm_GlobalTheory_QhtUnip_crd_unip_eq_heis
 -- name    : GlobalTheory.QhtUnip.crd_unip_eq_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:36.853659+00:00
 -- url     : https://prove2.me/theorems/c54acff1-651b-5cf9-8952-e386e4ca71c4

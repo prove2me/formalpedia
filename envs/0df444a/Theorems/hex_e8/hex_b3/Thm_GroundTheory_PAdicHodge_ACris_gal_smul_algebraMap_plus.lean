@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b3.Thm_GroundTheory_PAdicHodge_ACris_gal_smul_algebraMap_plus
 -- name    : GroundTheory.PAdicHodge.ACris.gal_smul_algebraMap_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:43:44.790958+00:00
 -- url     : https://prove2.me/theorems/e8b3e9df-2ec2-543a-94fc-196cbc047aa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_49.Thm_GlobalTheory_Mem_Col2_TypeLev_lastDiag_commute
 -- name    : GlobalTheory.Mem.Col2.TypeLev.lastDiag_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:53.63667+00:00
 -- url     : https://prove2.me/theorems/7c4933de-f727-5304-a09a-16d5f58a28c6

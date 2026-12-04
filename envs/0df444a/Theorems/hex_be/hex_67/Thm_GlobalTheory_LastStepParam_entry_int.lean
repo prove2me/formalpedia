@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_67.Thm_GlobalTheory_LastStepParam_entry_int
 -- name    : GlobalTheory.LastStepParam.entry_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:54.506191+00:00
 -- url     : https://prove2.me/theorems/be6779a1-a6fd-5c0a-874c-1bd99fb90dd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_28.Thm_GlobalTheory_T_adelic_character_orthogonal_is_rational
 -- name    : GlobalTheory.T.adelic_character_orthogonal_is_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:14:12.341738+00:00
 -- url     : https://prove2.me/theorems/8f28f562-b0de-508b-82e9-20c95e5d1e30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_65.Thm_GlobalTheory_LowRow_ParWidth_mem_holPar_kapW
 -- name    : GlobalTheory.LowRow.ParWidth.mem_holPar_kapW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:23.237792+00:00
 -- url     : https://prove2.me/theorems/c8657965-b6fc-50fa-a32c-6a0479cdb705

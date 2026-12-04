@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_35.Thm_Formalism_L2_KerInert_ISd_im_rat
 -- name    : Formalism.L2.KerInert.ISd.im_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:29.698633+00:00
 -- url     : https://prove2.me/theorems/82353d24-1c1e-5f57-8e52-de786d5da145

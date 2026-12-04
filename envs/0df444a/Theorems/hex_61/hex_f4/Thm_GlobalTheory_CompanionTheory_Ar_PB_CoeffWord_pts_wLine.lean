@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_PB_CoeffWord_pts_wLine
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.CoeffWord.pts_wLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:05.767479+00:00
 -- url     : https://prove2.me/theorems/61f4c379-064a-5fb3-a764-c5e1f1eb9f32

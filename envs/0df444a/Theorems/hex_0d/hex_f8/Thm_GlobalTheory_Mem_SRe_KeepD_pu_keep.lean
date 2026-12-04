@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f8.Thm_GlobalTheory_Mem_SRe_KeepD_pu_keep
 -- name    : GlobalTheory.Mem.SRe.KeepD.pu_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:17.854604+00:00
 -- url     : https://prove2.me/theorems/0df8cbc8-1e52-5b0c-90ea-8c0e56fede3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_32.Thm_GlobalTheory_Decompl_fixSub_nearPi_complete
 -- name    : GlobalTheory.Decompl.fixSub_nearPi_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:38:10.166171+00:00
 -- url     : https://prove2.me/theorems/6e32059a-69e8-54e3-87c6-6ac7c0731276

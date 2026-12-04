@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4f.Thm_GlobalTheory_CompanionTheory_Relay_exists_formal_germ_open_affine
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_formal_germ_open_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:07.280603+00:00
 -- url     : https://prove2.me/theorems/ab4f66f2-dd35-5c97-8e0f-cbf26d3b85e6

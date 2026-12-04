@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b5.Thm_Formalism_L2_PairingIndexBounds_Eq_J_first_constant_of_gauss_sum
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.first_constant_of_gauss_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:26:19.979606+00:00
 -- url     : https://prove2.me/theorems/19b53258-f4b9-5cfe-9c01-c989cff8290c

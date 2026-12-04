@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3e.Thm_GlobalTheory_CovDom_norm_cjR
 -- name    : GlobalTheory.CovDom.norm_cjR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:27:36.229808+00:00
 -- url     : https://prove2.me/theorems/e43e2743-b03c-5a2e-9768-4077cd60aa13

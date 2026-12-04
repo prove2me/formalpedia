@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:13:43.181061+00:00
 -- url     : https://prove2.me/theorems/897b5807-6a73-557f-829c-9320326c399c
 -- title:
---   Schinzel's criterion relating $2^n+k$ and $k\cdot 2^n+1$
+--   Schinzel's criterion relating 2^n + k and k·2^n + 1
 -- statement:
 --   Let $k \ge 1$ be a natural number and let $P$ be an odd natural number. Suppose that for every integer $n\ge1$ the number $2^n+k$ has a prime divisor $q$ with $q \mid P$. Then for every integer $n \ge 1$ there is a prime $q$ with
 --   $$q \mid P \qquad\text{and}\qquad q \mid k\cdot 2^n+1.$$

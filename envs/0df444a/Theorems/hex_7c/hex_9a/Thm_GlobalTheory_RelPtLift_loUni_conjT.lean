@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9a.Thm_GlobalTheory_RelPtLift_loUni_conjT
 -- name    : GlobalTheory.RelPtLift.loUni_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:14.935481+00:00
 -- url     : https://prove2.me/theorems/7c9a5677-d5c3-5a0b-8cff-69447d38195f

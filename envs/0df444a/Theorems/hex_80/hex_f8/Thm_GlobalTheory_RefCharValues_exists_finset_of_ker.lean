@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f8.Thm_GlobalTheory_RefCharValues_exists_finset_of_ker
 -- name    : GlobalTheory.RefCharValues.exists_finset_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:04.51498+00:00
 -- url     : https://prove2.me/theorems/80f833ba-f55e-5102-b572-b00fa363f321

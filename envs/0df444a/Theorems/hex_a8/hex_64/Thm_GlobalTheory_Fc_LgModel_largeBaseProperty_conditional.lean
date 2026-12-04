@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_64.Thm_GlobalTheory_Fc_LgModel_largeBaseProperty_conditional
 -- name    : GlobalTheory.Fc.LgModel.largeBaseProperty_conditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:11:17.216428+00:00
 -- url     : https://prove2.me/theorems/a8643e49-fff3-5583-8c85-c5d420b26c54

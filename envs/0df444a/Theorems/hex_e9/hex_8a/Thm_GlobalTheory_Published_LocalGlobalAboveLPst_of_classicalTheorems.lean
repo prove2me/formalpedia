@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8a.Thm_GlobalTheory_Published_LocalGlobalAboveLPst_of_classicalTheorems
 -- name    : GlobalTheory.Published.LocalGlobalAboveLPst.of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:23:18.330985+00:00
 -- url     : https://prove2.me/theorems/e98a2f55-eb41-5707-ae30-01b42e06770b

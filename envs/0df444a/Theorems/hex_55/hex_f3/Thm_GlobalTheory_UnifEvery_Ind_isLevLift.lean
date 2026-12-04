@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f3.Thm_GlobalTheory_UnifEvery_Ind_isLevLift
 -- name    : GlobalTheory.UnifEvery.Ind.isLevLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:18.246721+00:00
 -- url     : https://prove2.me/theorems/55f31583-2363-5a03-8a11-51d2bcc17095

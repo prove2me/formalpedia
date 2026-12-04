@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_35.Thm_GlobalTheory_Theta0MeanProof_theta0Mean
 -- name    : GlobalTheory.Theta0MeanProof.theta0Mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:09:00.405354+00:00
 -- url     : https://prove2.me/theorems/9c358a36-2a64-5176-a4cf-1cc0a3ec853c

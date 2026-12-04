@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_70.Thm_GlobalTheory_ResEtaFOfPow_sq_mem_normGrp
 -- name    : GlobalTheory.ResEtaFOfPow.sq_mem_normGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:34:02.990159+00:00
 -- url     : https://prove2.me/theorems/2970def4-7b57-58ed-8779-dd5904f285fb

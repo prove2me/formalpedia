@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_35.Thm_GroundTheory_ProfCoh_cohomologyMap_res_f_injective_zero
 -- name    : GroundTheory.ProfCoh.cohomologyMap_res_f_injective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:14.766629+00:00
 -- url     : https://prove2.me/theorems/a43542db-010c-56ef-972f-6a418a641594

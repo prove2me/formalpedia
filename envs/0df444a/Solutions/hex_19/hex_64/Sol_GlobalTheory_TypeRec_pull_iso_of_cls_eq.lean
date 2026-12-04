@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.TypeRec.pull_iso_of_cls_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T12:10:24.82276+00:00
+-- url     : https://prove2.me/submissions/9d08a687-caab-4f58-b2f4-9415cbbe8591
+
+import Mathlib
+import Definitions.hex_73.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsComp
+import Definitions.hex_f2.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSupportOfIsSubquotientProdIrr
+import Definitions.hex_87.hex_b5.Def_Formalism_LocalToGlobal_NormalizedHeckeFactors_TypesDefs
+import Definitions.hex_24.hex_89.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsSplitPlace
+import Definitions.hex_c3.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsClassMapCorrespondence
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.NT NumberField IsDedekindDomain Polynomial GlobalTheory.TypeRec GlobalTheory.GLq GlobalTheory.GLp GlobalTheory.SerSys
+attribute [local instance] GlobalTheory.TypeRec.factG
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory GlobalTheory.TypeRec
+namespace GlobalTheory.TypeRec
+theorem _root_.solution {D : D7} (I : Ident D) (k : Fin 2) (v : D.nd.PlG k) {n : ℕ}
+    (σ τ : GlobalTheory.SmGL.IrrRep (GL (Fin n) ((D.naut.plGw k v).adicCompletion D.host.E)))
+    (h : GlobalTheory.LocLanglands.cls σ = GlobalTheory.LocLanglands.cls τ) : Nonempty (pull I k v σ ≅ pull I k v τ) := by
+  have h1 : σ.cl = τ.cl := by
+    have := (Sigma.mk.inj_iff.1 h).2
+    exact eq_of_heq this
+  obtain ⟨φ⟩ := GlobalTheory.SmGL.IrrRep.cl_eq_iff.1 h1
+  exact ⟨Rep.mkIso (Representation.Equiv.mk φ.toLinearEquiv fun g =>
+    φ.toIntertwiningMap.isIntertwining' (Matrix.GeneralLinearGroup.map (I.i k v).toRingHom g))⟩
+end GlobalTheory.TypeRec

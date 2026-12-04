@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b5.Thm_GroundTheory_ProfCoh_nsmul_dualRep_eq_zero_of_nsmul
 -- name    : GroundTheory.ProfCoh.nsmul_dualRep_eq_zero_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:44.97358+00:00
 -- url     : https://prove2.me/theorems/b0b5f619-7ec0-5944-b5ad-c705e51a6a28

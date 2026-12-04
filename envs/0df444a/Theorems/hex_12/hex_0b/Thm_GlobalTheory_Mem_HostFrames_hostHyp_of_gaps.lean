@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_GlobalTheory_Mem_HostFrames_hostHyp_of_gaps
 -- name    : GlobalTheory.Mem.HostFrames.hostHyp_of_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:24.948539+00:00
 -- url     : https://prove2.me/theorems/120bd513-fdc8-54e5-959d-9d33c63a43d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fe.Thm_GlobalTheory_TiltInvariants_mem_of_mem_Ks
 -- name    : GlobalTheory.TiltInvariants.mem_of_mem_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:54.707666+00:00
 -- url     : https://prove2.me/theorems/58fecae1-8657-5b3a-b804-eb81d85e3c6d

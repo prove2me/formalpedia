@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d8.Thm_CompanionTheory_ThKEst_Sieg_realAd_inf
 -- name    : CompanionTheory.ThKEst.Sieg.realAd_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:00.046145+00:00
 -- url     : https://prove2.me/theorems/71d8caa4-4883-5e66-84f2-07a11246b083

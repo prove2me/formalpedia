@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d0.Thm_GlobalTheory_Mem_Col2_levQ_grp_idx
 -- name    : GlobalTheory.Mem.Col2.levQ_grp_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:47.855562+00:00
 -- url     : https://prove2.me/theorems/e8d025f1-3dad-57bc-a602-5dd6c89e47aa

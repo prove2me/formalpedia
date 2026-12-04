@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b3.Thm_GlobalTheory_RootUnip_hA_kMat
 -- name    : GlobalTheory.RootUnip.hA_kMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:14:46.045419+00:00
 -- url     : https://prove2.me/theorems/4eb3e81b-45ec-5567-bf0d-c1fd75bf7b97

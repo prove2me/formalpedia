@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_87.Thm_UpperTheory_exists_normV_eq_prime_pow_le_finrank
 -- name    : UpperTheory.exists_normV_eq_prime_pow_le_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:42.755524+00:00
 -- url     : https://prove2.me/theorems/e38785f1-3d90-5bda-ba61-17dd9906eccb

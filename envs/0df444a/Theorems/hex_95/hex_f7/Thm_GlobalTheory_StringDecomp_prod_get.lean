@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f7.Thm_GlobalTheory_StringDecomp_prod_get
 -- name    : GlobalTheory.StringDecomp.prod_get
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:09.111579+00:00
 -- url     : https://prove2.me/theorems/95f71b9d-088c-53f1-8466-0d7650e0cbd6

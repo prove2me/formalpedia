@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fc.Thm_GlobalTheory_T_isSmoothAutomorphicFunction_star
 -- name    : GlobalTheory.T.isSmoothAutomorphicFunction_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:17:48.22568+00:00
 -- url     : https://prove2.me/theorems/82fcd785-b287-5f96-8cb9-7864f87ebc0e

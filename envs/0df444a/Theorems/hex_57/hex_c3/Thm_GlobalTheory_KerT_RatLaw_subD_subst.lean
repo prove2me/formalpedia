@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c3.Thm_GlobalTheory_KerT_RatLaw_subD_subst
 -- name    : GlobalTheory.KerT.RatLaw.subD_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:48.879144+00:00
 -- url     : https://prove2.me/theorems/57c388c7-6455-5935-b166-102a3dcc1b8f

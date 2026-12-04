@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a0.Thm_GroundTheory_ProfCoh_tensorLiftOfAlgHom_algebraMap
 -- name    : GroundTheory.ProfCoh.tensorLiftOfAlgHom_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:12.737998+00:00
 -- url     : https://prove2.me/theorems/c7a084af-cd8e-5c6d-a792-2f3825e7b171

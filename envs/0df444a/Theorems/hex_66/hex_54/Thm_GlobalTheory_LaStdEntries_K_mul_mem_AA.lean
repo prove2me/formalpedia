@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_54.Thm_GlobalTheory_LaStdEntries_K_mul_mem_AA
 -- name    : GlobalTheory.LaStdEntries.K_mul_mem_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:15.019483+00:00
 -- url     : https://prove2.me/theorems/66545cfa-c862-5a5c-9a61-f281ea7eac7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_48.Thm_GlobalTheory_Member_dict_eq_of_mark
 -- name    : GlobalTheory.Member.dict_eq_of_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:40:09.291572+00:00
 -- url     : https://prove2.me/theorems/ee48b452-5423-52c4-9483-a8b3019bb561

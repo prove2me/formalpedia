@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_aa.Thm_GlobalTheory_RowFix_exists_fixed_rowRep
 -- name    : GlobalTheory.RowFix.exists_fixed_rowRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:03.715758+00:00
 -- url     : https://prove2.me/theorems/2faa509c-36e4-5f5b-b851-e7d91e68fbb3

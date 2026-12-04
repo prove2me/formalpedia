@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_94.Thm_GlobalTheory_QLogPeriod_theta_eval_char
 -- name    : GlobalTheory.QLogPeriod.theta_eval_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:35.256464+00:00
 -- url     : https://prove2.me/theorems/b8944ee4-a1b3-5b67-913c-cf71b904b5ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_57.Thm_GlobalTheory_ArchNorm_norm_meanInf_posLog_le
 -- name    : GlobalTheory.ArchNorm.norm_meanInf_posLog_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:21:34.222939+00:00
 -- url     : https://prove2.me/theorems/25577d16-32f4-5135-a77a-f8cc5b3f944b

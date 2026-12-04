@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_68.Thm_P2M_GlobalTheory_ProdReorder_commutes_multiProd__89d592f79c2a
 -- name    : P2M_GlobalTheory_ProdReorder_commutes_multiProd__89d592f79c2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:20.635063+00:00
 -- url     : https://prove2.me/theorems/9768b308-9ef5-50be-94ca-42d308db6f20

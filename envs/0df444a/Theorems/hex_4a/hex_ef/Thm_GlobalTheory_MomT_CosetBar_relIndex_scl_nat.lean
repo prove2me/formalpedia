@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ef.Thm_GlobalTheory_MomT_CosetBar_relIndex_scl_nat
 -- name    : GlobalTheory.MomT.CosetBar.relIndex_scl_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:43.182671+00:00
 -- url     : https://prove2.me/theorems/4aef822f-c051-5111-b2a7-47056660e5bb

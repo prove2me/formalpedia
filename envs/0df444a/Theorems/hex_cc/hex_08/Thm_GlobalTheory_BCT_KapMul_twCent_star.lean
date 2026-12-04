@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_08.Thm_GlobalTheory_BCT_KapMul_twCent_star
 -- name    : GlobalTheory.BCT.KapMul.twCent_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:21:55.298371+00:00
 -- url     : https://prove2.me/theorems/cc08df46-4396-5586-9aa5-7b6d5aaf5db3

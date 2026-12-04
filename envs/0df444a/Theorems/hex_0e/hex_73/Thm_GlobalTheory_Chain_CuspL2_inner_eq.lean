@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_73.Thm_GlobalTheory_Chain_CuspL2_inner_eq
 -- name    : GlobalTheory.Chain.CuspL2.inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:28.03278+00:00
 -- url     : https://prove2.me/theorems/0e7335fb-e04c-5603-b91a-e3db16e62487

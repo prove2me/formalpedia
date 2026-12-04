@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4f.Thm_GroundTheory_Arith_SchemeCoh_supportedIn_fibreQuot_closedFibre
 -- name    : GroundTheory.Arith.SchemeCoh.supportedIn_fibreQuot_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:44:37.706714+00:00
 -- url     : https://prove2.me/theorems/7f4fc817-b4cb-5337-ae9d-1993a443559b

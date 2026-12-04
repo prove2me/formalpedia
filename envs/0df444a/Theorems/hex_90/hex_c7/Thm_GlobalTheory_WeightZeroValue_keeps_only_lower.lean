@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c7.Thm_GlobalTheory_WeightZeroValue_keeps_only_lower
 -- name    : GlobalTheory.WeightZeroValue.keeps_only_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:09.527033+00:00
 -- url     : https://prove2.me/theorems/90c71142-9af2-5491-8cd4-ad9ded35d7de

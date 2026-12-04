@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_17.Thm_GlobalTheory_PullGraph_ext_symm
 -- name    : GlobalTheory.PullGraph.ext_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:23.860809+00:00
 -- url     : https://prove2.me/theorems/5717ab14-66ee-59b6-a99f-2c50d7462a21

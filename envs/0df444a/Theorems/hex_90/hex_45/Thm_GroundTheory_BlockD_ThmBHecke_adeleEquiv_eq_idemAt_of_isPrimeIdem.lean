@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_45.Thm_GroundTheory_BlockD_ThmBHecke_adeleEquiv_eq_idemAt_of_isPrimeIdem
 -- name    : GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:55:25.427598+00:00
 -- url     : https://prove2.me/theorems/904552fa-133f-5fd4-8762-270f21df64ed

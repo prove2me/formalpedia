@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_14.Thm_GlobalTheory_T_exists_tilt_automorphism_transport
 -- name    : GlobalTheory.T.exists_tilt_automorphism_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:45.70468+00:00
 -- url     : https://prove2.me/theorems/52144a01-8be5-56c5-a2c9-19ca9d69169b

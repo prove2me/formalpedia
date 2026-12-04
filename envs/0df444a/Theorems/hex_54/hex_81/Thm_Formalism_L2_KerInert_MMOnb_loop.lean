@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_81.Thm_Formalism_L2_KerInert_MMOnb_loop
 -- name    : Formalism.L2.KerInert.MMOnb.loop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:51.746879+00:00
 -- url     : https://prove2.me/theorems/548187e9-1440-50c0-a4cf-9a8d240fd82e

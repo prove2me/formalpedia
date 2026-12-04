@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_af.Thm_GlobalTheory_LieSlopeProof_sum_range_cast_id
 -- name    : GlobalTheory.LieSlopeProof.sum_range_cast_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:22.855575+00:00
 -- url     : https://prove2.me/theorems/97af6da5-40bc-50af-b1c8-227a2b76fa56

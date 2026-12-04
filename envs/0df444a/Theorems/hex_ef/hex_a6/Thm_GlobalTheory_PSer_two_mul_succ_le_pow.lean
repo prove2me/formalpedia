@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a6.Thm_GlobalTheory_PSer_two_mul_succ_le_pow
 -- name    : GlobalTheory.PSer.two_mul_succ_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:07.93522+00:00
 -- url     : https://prove2.me/theorems/efa6cab7-c190-56c8-a0c4-9cc3d7792d69

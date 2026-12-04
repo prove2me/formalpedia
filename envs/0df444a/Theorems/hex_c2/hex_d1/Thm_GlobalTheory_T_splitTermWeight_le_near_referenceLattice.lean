@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d1.Thm_GlobalTheory_T_splitTermWeight_le_near_referenceLattice
 -- name    : GlobalTheory.T.splitTermWeight_le_near_referenceLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:50:14.343352+00:00
 -- url     : https://prove2.me/theorems/c2d1bf49-1846-51dd-846e-80654e568f5e

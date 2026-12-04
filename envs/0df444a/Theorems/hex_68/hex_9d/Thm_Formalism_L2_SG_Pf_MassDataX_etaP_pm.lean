@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9d.Thm_Formalism_L2_SG_Pf_MassDataX_etaP_pm
 -- name    : Formalism.L2.SG.Pf.MassDataX.etaP_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:00.292116+00:00
 -- url     : https://prove2.me/theorems/689d7ae5-f371-5d82-9bcb-687327be0622

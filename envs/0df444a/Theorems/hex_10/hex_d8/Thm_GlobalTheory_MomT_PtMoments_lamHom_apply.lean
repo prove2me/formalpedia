@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d8.Thm_GlobalTheory_MomT_PtMoments_lamHom_apply
 -- name    : GlobalTheory.MomT.PtMoments.lamHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:38.663793+00:00
 -- url     : https://prove2.me/theorems/10d8faab-1d4c-5690-a0f5-725dced9f5fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7d.Thm_GlobalTheory_LevelEquivCompare_ties_iff
 -- name    : GlobalTheory.LevelEquivCompare.ties_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:40.322632+00:00
 -- url     : https://prove2.me/theorems/a17dcfb3-797d-538e-b905-efb76302b51c

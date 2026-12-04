@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_37.Thm_GlobalTheory_T_exists_graded_form_on_affine_chart
 -- name    : GlobalTheory.T.exists_graded_form_on_affine_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:50:50.748305+00:00
 -- url     : https://prove2.me/theorems/c637352b-3d34-51c8-919c-adab169c7928

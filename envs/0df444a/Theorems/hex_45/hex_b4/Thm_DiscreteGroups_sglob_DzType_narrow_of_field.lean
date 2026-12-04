@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b4.Thm_DiscreteGroups_sglob_DzType_narrow_of_field
 -- name    : DiscreteGroups.sglob.DzType.narrow_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:44:20.73848+00:00
 -- url     : https://prove2.me/theorems/45b41a9f-5e29-55a9-aa10-5412cec88198

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d5.Thm_GlobalTheory_Published_TemperedComplex_isIndModel_self
 -- name    : GlobalTheory.Published.TemperedComplex.isIndModel_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:46.18755+00:00
 -- url     : https://prove2.me/theorems/9bd59895-fa3a-5181-84dd-2dc7ead960b3

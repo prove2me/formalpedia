@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_15.Thm_GlobalTheory_T_card_mul_le_jumpSum_of_mem_upperRamification_not_mem
 -- name    : GlobalTheory.T.card_mul_le_jumpSum_of_mem_upperRamification_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:02.242928+00:00
 -- url     : https://prove2.me/theorems/40151424-f7cf-5321-8287-8f27deded289

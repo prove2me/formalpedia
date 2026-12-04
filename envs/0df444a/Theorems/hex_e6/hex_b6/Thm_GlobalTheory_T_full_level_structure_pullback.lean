@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b6.Thm_GlobalTheory_T_full_level_structure_pullback
 -- name    : GlobalTheory.T.full_level_structure_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:32.836943+00:00
 -- url     : https://prove2.me/theorems/e6b62404-9e0b-516d-b965-314d8ed730a5

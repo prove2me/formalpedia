@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_55.Thm_GlobalTheory_T_exists_matrix_order_action_on_power
 -- name    : GlobalTheory.T.exists_matrix_order_action_on_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:12.342484+00:00
 -- url     : https://prove2.me/theorems/945567f5-03ed-5d5b-8096-7abc8281db4a

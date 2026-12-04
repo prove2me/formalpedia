@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fc.Thm_GlobalTheory_RowPartner_z_mem_orth
 -- name    : GlobalTheory.RowPartner.z_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:17.804663+00:00
 -- url     : https://prove2.me/theorems/e4fc56a5-5779-58fc-8be1-17e2ef7e4c2f

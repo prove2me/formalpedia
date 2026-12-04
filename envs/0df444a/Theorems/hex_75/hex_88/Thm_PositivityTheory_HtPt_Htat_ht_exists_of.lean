@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_88.Thm_PositivityTheory_HtPt_Htat_ht_exists_of
 -- name    : PositivityTheory.HtPt.Htat.ht_exists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:25:40.35947+00:00
 -- url     : https://prove2.me/theorems/75887bcd-3e92-5231-9ade-a8baad5550e3

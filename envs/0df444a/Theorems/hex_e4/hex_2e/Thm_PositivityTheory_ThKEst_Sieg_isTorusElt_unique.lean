@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2e.Thm_PositivityTheory_ThKEst_Sieg_isTorusElt_unique
 -- name    : PositivityTheory.ThKEst.Sieg.isTorusElt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:15.085912+00:00
 -- url     : https://prove2.me/theorems/e42e9cd1-1f52-548d-a683-40bb4a418219

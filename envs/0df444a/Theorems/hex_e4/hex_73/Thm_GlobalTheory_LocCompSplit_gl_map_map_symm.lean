@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_73.Thm_GlobalTheory_LocCompSplit_gl_map_map_symm
 -- name    : GlobalTheory.LocCompSplit.gl_map_map_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:51:06.41996+00:00
 -- url     : https://prove2.me/theorems/e4738ea1-d6dc-527c-bab8-04fbc462de56

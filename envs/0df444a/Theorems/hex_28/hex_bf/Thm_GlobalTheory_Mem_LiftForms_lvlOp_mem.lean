@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bf.Thm_GlobalTheory_Mem_LiftForms_lvlOp_mem
 -- name    : GlobalTheory.Mem.LiftForms.lvlOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:12.972691+00:00
 -- url     : https://prove2.me/theorems/28bfc36f-477d-516c-b9c4-ed0b2f02092a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8c.Thm_Tw_VacIndic_eventually_psiLoc_eq_one
 -- name    : Tw.VacIndic.eventually_psiLoc_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:45.873482+00:00
 -- url     : https://prove2.me/theorems/0c8c1550-2747-5f13-952b-fb2a4179135c

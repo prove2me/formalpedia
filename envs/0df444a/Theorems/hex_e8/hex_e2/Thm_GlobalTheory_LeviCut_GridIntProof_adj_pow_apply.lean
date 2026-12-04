@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e2.Thm_GlobalTheory_LeviCut_GridIntProof_adj_pow_apply
 -- name    : GlobalTheory.LeviCut.GridIntProof.adj_pow_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:09.261001+00:00
 -- url     : https://prove2.me/theorems/e8e29e5c-5255-5797-8c37-2425f9386076

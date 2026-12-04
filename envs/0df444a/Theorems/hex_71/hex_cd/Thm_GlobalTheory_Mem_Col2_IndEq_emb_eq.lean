@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cd.Thm_GlobalTheory_Mem_Col2_IndEq_emb_eq
 -- name    : GlobalTheory.Mem.Col2.IndEq.emb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:28.428817+00:00
 -- url     : https://prove2.me/theorems/71cd76b3-49bf-54ba-899a-9658d7257911

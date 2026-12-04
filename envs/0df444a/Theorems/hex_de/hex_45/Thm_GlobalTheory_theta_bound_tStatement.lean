@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_45.Thm_GlobalTheory_theta_bound_tStatement
 -- name    : GlobalTheory.theta_bound_tStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:11:43.709153+00:00
 -- url     : https://prove2.me/theorems/de45c08b-ee1a-5f51-ae89-0c24813a36e0

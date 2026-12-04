@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_46.Thm_GlobalTheory_LvT_Built_ValLat_exists_map
 -- name    : GlobalTheory.LvT.Built.ValLat.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:06.723499+00:00
 -- url     : https://prove2.me/theorems/63465977-c7c1-5d09-81c5-71a24a3e2b13

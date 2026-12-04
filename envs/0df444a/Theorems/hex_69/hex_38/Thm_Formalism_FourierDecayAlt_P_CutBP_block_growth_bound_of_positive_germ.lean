@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_38.Thm_Formalism_FourierDecayAlt_P_CutBP_block_growth_bound_of_positive_germ
 -- name    : Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_positive_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:24.958544+00:00
 -- url     : https://prove2.me/theorems/693849b3-77c0-5a6e-81c7-1e65431bcbd0

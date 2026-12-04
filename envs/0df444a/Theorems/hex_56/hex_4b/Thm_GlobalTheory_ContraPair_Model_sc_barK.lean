@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4b.Thm_GlobalTheory_ContraPair_Model_sc_barK
 -- name    : GlobalTheory.ContraPair.Model.sc_barK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:47.377394+00:00
 -- url     : https://prove2.me/theorems/564b3468-ae12-52fb-a94e-658479be8820

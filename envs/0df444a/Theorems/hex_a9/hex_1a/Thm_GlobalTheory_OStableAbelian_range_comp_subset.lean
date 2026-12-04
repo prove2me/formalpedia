@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1a.Thm_GlobalTheory_OStableAbelian_range_comp_subset
 -- name    : GlobalTheory.OStableAbelian.range_comp_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:32.856569+00:00
 -- url     : https://prove2.me/theorems/a91a4160-e9ca-5817-8d6a-388257d9a3fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_Formalism_FourierDecayAlt_P5_HerD_hermitian_all_of_transport
 -- name    : Formalism.FourierDecayAlt.P5.HerD.hermitian_all_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:05:26.951478+00:00
 -- url     : https://prove2.me/theorems/5f6920f4-6385-552c-bdd6-22db16f57c74

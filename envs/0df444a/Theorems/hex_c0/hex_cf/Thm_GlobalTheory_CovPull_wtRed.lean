@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cf.Thm_GlobalTheory_CovPull_wtRed
 -- name    : GlobalTheory.CovPull.wtRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:39.036642+00:00
 -- url     : https://prove2.me/theorems/c0cfc48d-b03d-5ee7-87ec-cec91c5911bc

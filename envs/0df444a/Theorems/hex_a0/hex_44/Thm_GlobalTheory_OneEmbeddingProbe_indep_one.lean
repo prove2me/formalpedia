@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_44.Thm_GlobalTheory_OneEmbeddingProbe_indep_one
 -- name    : GlobalTheory.OneEmbeddingProbe.indep_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:17.290741+00:00
 -- url     : https://prove2.me/theorems/a0446f21-f295-5c99-95fe-013cee4517b3

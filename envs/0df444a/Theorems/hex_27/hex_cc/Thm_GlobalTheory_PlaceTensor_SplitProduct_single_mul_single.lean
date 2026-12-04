@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cc.Thm_GlobalTheory_PlaceTensor_SplitProduct_single_mul_single
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.single_mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:05.464478+00:00
 -- url     : https://prove2.me/theorems/27ccb9f3-9527-50d2-ac11-ff1cf11e7294

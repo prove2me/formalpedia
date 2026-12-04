@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e7.Thm_GlobalTheory_PushCob_contract_equivariant
 -- name    : GlobalTheory.PushCob.contract_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:58.195493+00:00
 -- url     : https://prove2.me/theorems/cbe788ed-fd9e-5b01-bb78-1c79f3508958

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d8.Thm_GlobalTheory_Models_FamTest_fullObj_of_obj
 -- name    : GlobalTheory.Models.FamTest.fullObj_of_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:48.430764+00:00
 -- url     : https://prove2.me/theorems/a6d8f4f7-c662-591e-b747-dc57bca0948b

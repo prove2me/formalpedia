@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ab.Thm_PositivityTheory_ThKEst_W_off_mul
 -- name    : PositivityTheory.ThKEst.W.off_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:27.831761+00:00
 -- url     : https://prove2.me/theorems/ebabcf78-0e92-57b2-9478-f646f1a4a475

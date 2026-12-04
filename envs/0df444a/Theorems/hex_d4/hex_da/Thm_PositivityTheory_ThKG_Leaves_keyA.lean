@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_da.Thm_PositivityTheory_ThKG_Leaves_keyA
 -- name    : PositivityTheory.ThKG.Leaves.keyA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:29:27.968857+00:00
 -- url     : https://prove2.me/theorems/d4da7e05-78b1-50da-9aac-f481273f1cce

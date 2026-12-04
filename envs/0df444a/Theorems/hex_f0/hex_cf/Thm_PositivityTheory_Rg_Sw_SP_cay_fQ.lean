@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cf.Thm_PositivityTheory_Rg_Sw_SP_cay_fQ
 -- name    : PositivityTheory.Rg.Sw.SP.cay_fQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:50:50.037192+00:00
 -- url     : https://prove2.me/theorems/f0cf1f3e-89be-467c-b949-aa603346a76d

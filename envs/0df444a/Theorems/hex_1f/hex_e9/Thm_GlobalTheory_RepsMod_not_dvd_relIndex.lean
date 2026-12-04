@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e9.Thm_GlobalTheory_RepsMod_not_dvd_relIndex
 -- name    : GlobalTheory.RepsMod.not_dvd_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:39.384019+00:00
 -- url     : https://prove2.me/theorems/1fe93664-2014-5251-a0aa-1ad90fb7c123

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_06.Thm_GlobalTheory_ReadingNorm_integral_star_mul
 -- name    : GlobalTheory.ReadingNorm.integral_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:34:20.749974+00:00
 -- url     : https://prove2.me/theorems/0b0670f1-4609-55ae-b915-625330c9d40b

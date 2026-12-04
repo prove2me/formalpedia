@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_03.Thm_UpperTheory_GalS_sqf_sum
 -- name    : UpperTheory.GalS.sqf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:51.254733+00:00
 -- url     : https://prove2.me/theorems/8e035cd7-ae4b-5f66-974d-3a68a2105580

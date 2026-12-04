@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ee.Thm_GlobalTheory_T_smooth_vector_word_action_continuous
 -- name    : GlobalTheory.T.smooth_vector_word_action_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:37:39.170645+00:00
 -- url     : https://prove2.me/theorems/1ceecac9-11fd-55fa-8934-6273873a07a6

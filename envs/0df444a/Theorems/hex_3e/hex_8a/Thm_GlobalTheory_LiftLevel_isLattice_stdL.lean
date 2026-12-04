@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_GlobalTheory_LiftLevel_isLattice_stdL
 -- name    : GlobalTheory.LiftLevel.isLattice_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:13.606086+00:00
 -- url     : https://prove2.me/theorems/3e8a1b74-8337-51df-bd79-17ce1241e87b

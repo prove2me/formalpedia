@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1f.Thm_GlobalTheory_KerT_UK_f_sum
 -- name    : GlobalTheory.KerT.UK.f_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:36.86928+00:00
 -- url     : https://prove2.me/theorems/2c1f4bdb-4e23-5b1d-a3b5-1228e5d65136

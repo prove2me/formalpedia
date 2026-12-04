@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8e.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_pow_eq_one_of_roots
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.pow_eq_one_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:09.196907+00:00
 -- url     : https://prove2.me/theorems/908e1c85-0c07-5cbc-8295-ed331297c2d6

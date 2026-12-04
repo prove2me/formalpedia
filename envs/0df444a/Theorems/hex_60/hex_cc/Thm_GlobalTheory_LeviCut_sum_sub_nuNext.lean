@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cc.Thm_GlobalTheory_LeviCut_sum_sub_nuNext
 -- name    : GlobalTheory.LeviCut.sum_sub_nuNext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:04.312489+00:00
 -- url     : https://prove2.me/theorems/60cc2e18-62de-5f43-889c-69bbc255ff2f

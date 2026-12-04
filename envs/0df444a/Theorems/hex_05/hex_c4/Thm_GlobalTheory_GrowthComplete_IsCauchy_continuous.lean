@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c4.Thm_GlobalTheory_GrowthComplete_IsCauchy_continuous
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:12.69631+00:00
 -- url     : https://prove2.me/theorems/05c4fecd-e183-5c39-bd83-e065bd804886

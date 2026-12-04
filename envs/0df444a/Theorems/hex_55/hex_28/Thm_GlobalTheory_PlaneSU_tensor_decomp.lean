@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_28.Thm_GlobalTheory_PlaneSU_tensor_decomp
 -- name    : GlobalTheory.PlaneSU.tensor_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:30.875621+00:00
 -- url     : https://prove2.me/theorems/5528943e-9a2c-5907-97e0-49a9952fd862

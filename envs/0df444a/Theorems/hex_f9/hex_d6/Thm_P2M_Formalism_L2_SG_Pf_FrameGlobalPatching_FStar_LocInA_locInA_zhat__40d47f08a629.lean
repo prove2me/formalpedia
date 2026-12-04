@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d6.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LocInA_locInA_zhat__40d47f08a629
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LocInA_locInA_zhat__40d47f08a629
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:30.214647+00:00
 -- url     : https://prove2.me/theorems/f9d6b8cb-04c4-5aec-a1ef-a0190eef4eec

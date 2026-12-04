@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e6.Thm_GlobalTheory_Mem_LiftTheta_goodForm_apply
 -- name    : GlobalTheory.Mem.LiftTheta.goodForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:49.707521+00:00
 -- url     : https://prove2.me/theorems/8ce6240d-c642-5cef-956a-4cf07917012d

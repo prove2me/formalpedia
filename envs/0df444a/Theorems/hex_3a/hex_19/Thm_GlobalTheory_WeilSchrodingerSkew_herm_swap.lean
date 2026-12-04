@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_3a.hex_19.Thm_GlobalTheory_WeilSchrodingerSkew_herm_swap
+-- name    : GlobalTheory.WeilSchrodingerSkew.herm_swap
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T11:54:54.15536+00:00
+-- url     : https://prove2.me/theorems/3a19e0b8-f090-59dc-8185-9ba175c720ce
+-- title:
+--   Weil Schrodinger Skew: herm swap
+-- statement:
+--   The Weil Schrodinger Skew construction uses the herm swap property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SkewHermitianNegTraceZeroInvHermitianUnimodular.lean#L78-L83
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SkewHermitianNegTraceZeroInvHermitianUnimodular.lean#L78-L83
+
+import Mathlib
+import Definitions.hex_f2.hex_41.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramHspOf
+import Definitions.hex_83.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianSelfDualLatticeSpaceFormHermitianNondeg
+import Definitions.hex_3b.hex_95.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ModelLatA
+import Definitions.hex_1d.hex_ca.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FactPrincipalDatum
+import Definitions.hex_27.hex_04.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumLemmas
+import Definitions.hex_d6.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewHermitianNegTraceZeroInvHermitianUnimodular
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta
+open IsDedekindDomain NumberField
+open scoped TensorProduct GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels Matrix
+open GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels (Base Spc Model Chr incM)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+noncomputable section
+open GlobalTheory GlobalTheory.WeilSchrodingerSkew
+open ReciprocityTheory.ChartRestriction.G.PullbackSections.PfModelLatA
+variable (D : D7) {k : ℕ}
+
+theorem GlobalTheory.WeilSchrodingerSkew.herm_swap (G : Matrix (Fin k) (Fin k) D.host.E) (hG : ∀ i j, star (G i j) = G j i) (x y : Fin k → D.host.E) :
+    ReciprocityTheory.ChartRestriction.G.FD.herm G y x = star (ReciprocityTheory.ChartRestriction.G.FD.herm G x y) := by sorry

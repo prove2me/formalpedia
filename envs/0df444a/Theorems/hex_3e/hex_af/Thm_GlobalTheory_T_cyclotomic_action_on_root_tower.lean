@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_af.Thm_GlobalTheory_T_cyclotomic_action_on_root_tower
 -- name    : GlobalTheory.T.cyclotomic_action_on_root_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:44.857397+00:00
 -- url     : https://prove2.me/theorems/3eafcaa8-8814-5703-9ae0-bdfc80ffdf2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1a.Thm_GlobalTheory_PowBalanceProbe_hom_and_adjoint
 -- name    : GlobalTheory.PowBalanceProbe.hom_and_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:25.235478+00:00
 -- url     : https://prove2.me/theorems/411a9908-16b2-5552-8c88-be84200c3e30

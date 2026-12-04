@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_50.Thm_GlobalTheory_JetBlock_rename_hw
 -- name    : GlobalTheory.JetBlock.rename_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:39.538335+00:00
 -- url     : https://prove2.me/theorems/d050941a-f66a-5193-88e2-97a6c26d0eeb

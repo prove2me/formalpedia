@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bf.Thm_GlobalTheory_T_ramified_coefficient_chains_of_hypotheses
 -- name    : GlobalTheory.T.ramified_coefficient_chains_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T14:50:26.368165+00:00
 -- url     : https://prove2.me/theorems/50bf2b3e-0d66-5ce9-9a95-cd9a1cb2b147

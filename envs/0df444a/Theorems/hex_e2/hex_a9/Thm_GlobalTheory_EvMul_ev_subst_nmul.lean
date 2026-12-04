@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a9.Thm_GlobalTheory_EvMul_ev_subst_nmul
 -- name    : GlobalTheory.EvMul.ev_subst_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:35:00.531293+00:00
 -- url     : https://prove2.me/theorems/e2a99185-0f93-5f24-b60d-90fc5ad99618

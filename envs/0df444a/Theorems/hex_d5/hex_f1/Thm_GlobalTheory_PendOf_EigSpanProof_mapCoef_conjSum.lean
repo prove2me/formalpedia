@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f1.Thm_GlobalTheory_PendOf_EigSpanProof_mapCoef_conjSum
 -- name    : GlobalTheory.PendOf.EigSpanProof.mapCoef_conjSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:42.902395+00:00
 -- url     : https://prove2.me/theorems/d5f1c2ff-09a5-5bda-9c57-47cf4f109c51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_01.Thm_Formalism_IndefR_Eqv_dH_comp_bound
 -- name    : Formalism.IndefR.Eqv.dH_comp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:30:19.091885+00:00
 -- url     : https://prove2.me/theorems/e8019e05-20e0-5118-9194-e82b29a17f48

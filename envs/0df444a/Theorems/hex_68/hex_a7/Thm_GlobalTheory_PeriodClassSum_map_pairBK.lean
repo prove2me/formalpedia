@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a7.Thm_GlobalTheory_PeriodClassSum_map_pairBK
 -- name    : GlobalTheory.PeriodClassSum.map_pairBK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:12.044947+00:00
 -- url     : https://prove2.me/theorems/68a7b346-fa33-5a5e-b379-26744ab042e9

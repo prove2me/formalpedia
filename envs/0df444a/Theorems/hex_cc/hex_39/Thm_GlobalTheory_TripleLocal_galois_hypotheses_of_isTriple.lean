@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_39.Thm_GlobalTheory_TripleLocal_galois_hypotheses_of_isTriple
 -- name    : GlobalTheory.TripleLocal.galois_hypotheses_of_isTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:25:25.975813+00:00
 -- url     : https://prove2.me/theorems/cc391bb3-7b8a-51e2-8b3a-2a57a74b42a5

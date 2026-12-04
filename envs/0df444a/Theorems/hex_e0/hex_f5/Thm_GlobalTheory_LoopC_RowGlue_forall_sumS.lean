@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_LoopC_RowGlue_forall_sumS
 -- name    : GlobalTheory.LoopC.RowGlue.forall_sumS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:30.983769+00:00
 -- url     : https://prove2.me/theorems/e0f550bb-45ee-557b-8fae-5cbcbd55deb2

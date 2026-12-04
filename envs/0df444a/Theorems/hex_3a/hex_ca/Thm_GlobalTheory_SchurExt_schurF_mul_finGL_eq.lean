@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ca.Thm_GlobalTheory_SchurExt_schurF_mul_finGL_eq
 -- name    : GlobalTheory.SchurExt.schurF_mul_finGL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:31:50.831502+00:00
 -- url     : https://prove2.me/theorems/3acaf7ec-7ee5-5216-ae8e-9840fe4d17e2

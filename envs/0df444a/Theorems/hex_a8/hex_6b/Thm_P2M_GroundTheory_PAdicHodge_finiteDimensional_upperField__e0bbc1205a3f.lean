@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6b.Thm_P2M_GroundTheory_PAdicHodge_finiteDimensional_upperField__e0bbc1205a3f
 -- name    : P2M_GroundTheory_PAdicHodge_finiteDimensional_upperField__e0bbc1205a3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:02.636618+00:00
 -- url     : https://prove2.me/theorems/a86b9b80-ca8c-5ce0-89e3-e4d6916d97c9

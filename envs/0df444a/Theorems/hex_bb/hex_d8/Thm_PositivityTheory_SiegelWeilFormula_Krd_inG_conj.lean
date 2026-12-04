@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d8.Thm_PositivityTheory_SiegelWeilFormula_Krd_inG_conj
 -- name    : PositivityTheory.SiegelWeilFormula.Krd.inG_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:33.921193+00:00
 -- url     : https://prove2.me/theorems/bbd86274-2b73-5118-8627-41cc5ee14e84

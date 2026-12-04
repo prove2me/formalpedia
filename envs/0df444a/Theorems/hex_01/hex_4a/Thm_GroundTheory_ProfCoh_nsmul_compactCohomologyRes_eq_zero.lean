@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4a.Thm_GroundTheory_ProfCoh_nsmul_compactCohomologyRes_eq_zero
 -- name    : GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:09:24.316681+00:00
 -- url     : https://prove2.me/theorems/014ac713-a77f-5f2c-b78e-385ec3b67e6a

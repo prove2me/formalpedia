@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4f.Thm_GlobalTheory_Mem_GoodLatFree_int_span
 -- name    : GlobalTheory.Mem.GoodLatFree.int_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:48.309264+00:00
 -- url     : https://prove2.me/theorems/704fd1a0-2590-5c75-9f15-8ce54059576b

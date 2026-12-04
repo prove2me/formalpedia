@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_37.Thm_GlobalTheory_GalTw_isThClsD_galRul
 -- name    : GlobalTheory.GalTw.isThClsD_galRul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:10:28.368922+00:00
 -- url     : https://prove2.me/theorems/5537b9a0-4fcc-5fd6-8050-2d33f821bb19

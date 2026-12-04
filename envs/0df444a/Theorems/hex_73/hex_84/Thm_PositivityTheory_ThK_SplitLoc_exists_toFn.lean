@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_84.Thm_PositivityTheory_ThK_SplitLoc_exists_toFn
 -- name    : PositivityTheory.ThK.SplitLoc.exists_toFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:17:17.867493+00:00
 -- url     : https://prove2.me/theorems/7384712d-0c30-5b1d-8bc9-46606e20c668

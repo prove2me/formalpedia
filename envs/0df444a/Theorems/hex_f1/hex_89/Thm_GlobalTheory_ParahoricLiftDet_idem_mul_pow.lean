@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_89.Thm_GlobalTheory_ParahoricLiftDet_idem_mul_pow
 -- name    : GlobalTheory.ParahoricLiftDet.idem_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:55.887799+00:00
 -- url     : https://prove2.me/theorems/f189061b-9766-563a-9667-df99665b8142

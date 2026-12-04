@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_92.Thm_GroundTheory_ProfCoh_twistResMap_mem_shaSubmodule_iff
 -- name    : GroundTheory.ProfCoh.twistResMap_mem_shaSubmodule_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:44.269603+00:00
 -- url     : https://prove2.me/theorems/9c92a1ac-9f1e-5278-9605-9a4c56035ae5

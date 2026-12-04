@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ed.Thm_GlobalTheory_Mem_LatGood_gram_map
 -- name    : GlobalTheory.Mem.LatGood.gram_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:46.593489+00:00
 -- url     : https://prove2.me/theorems/68ed98f7-fa17-5254-98ea-4aa4534bb703

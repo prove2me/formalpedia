@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f9.Thm_GlobalTheory_iSupIndep_eigAt_of_any_family
 -- name    : GlobalTheory.iSupIndep_eigAt_of_any_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:05.146415+00:00
 -- url     : https://prove2.me/theorems/8ff91bd1-e84f-5fd4-bbed-22b7b1cc906b

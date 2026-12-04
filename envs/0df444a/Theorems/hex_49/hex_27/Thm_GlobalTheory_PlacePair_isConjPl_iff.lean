@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_27.Thm_GlobalTheory_PlacePair_isConjPl_iff
 -- name    : GlobalTheory.PlacePair.isConjPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:44.85367+00:00
 -- url     : https://prove2.me/theorems/4927dbbd-9c54-5f16-aab7-b806a99bd0c4

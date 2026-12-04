@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1b.Thm_GlobalTheory_MemLoc_PhiXiUnit_cancel_mu
 -- name    : GlobalTheory.MemLoc.PhiXiUnit.cancel_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:08.176935+00:00
 -- url     : https://prove2.me/theorems/311b766c-34d5-5bf9-bf96-d9747a43f72a

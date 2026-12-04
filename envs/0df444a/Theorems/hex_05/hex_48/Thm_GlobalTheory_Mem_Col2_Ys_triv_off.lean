@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_48.Thm_GlobalTheory_Mem_Col2_Ys_triv_off
 -- name    : GlobalTheory.Mem.Col2.Ys.triv_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:19.72348+00:00
 -- url     : https://prove2.me/theorems/054818a1-8253-532c-bc5a-4d5b702d2e5f

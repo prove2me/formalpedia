@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_63.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB_div_prod
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.div_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:25:21.832403+00:00
 -- url     : https://prove2.me/theorems/2263d7d2-b886-5ada-8bce-7087091b2a84

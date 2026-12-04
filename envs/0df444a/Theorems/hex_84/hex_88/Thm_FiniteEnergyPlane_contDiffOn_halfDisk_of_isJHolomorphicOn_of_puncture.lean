@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_FiniteEnergyPlane_contDiffOn_halfDisk_of_isJHolomorphicOn_of_puncture
 -- name    : FiniteEnergyPlane.contDiffOn_halfDisk_of_isJHolomorphicOn_of_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T00:38:51.590232+00:00
 -- url     : https://prove2.me/theorems/84887dad-9a59-55e4-9193-50db3d82a229

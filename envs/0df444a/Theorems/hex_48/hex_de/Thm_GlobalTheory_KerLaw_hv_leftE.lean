@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_de.Thm_GlobalTheory_KerLaw_hv_leftE
 -- name    : GlobalTheory.KerLaw.hv_leftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:21:29.147595+00:00
 -- url     : https://prove2.me/theorems/48defa30-f7f3-5e3b-acc9-ee79578fb3ca

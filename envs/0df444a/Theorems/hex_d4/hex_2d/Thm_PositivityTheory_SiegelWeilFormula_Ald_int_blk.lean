@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2d.Thm_PositivityTheory_SiegelWeilFormula_Ald_int_blk
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.int_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:20:20.81236+00:00
 -- url     : https://prove2.me/theorems/d42d33a5-1856-50be-8bfa-03a67bca70b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e1.Thm_GlobalTheory_Poinc_Tors_LiesOverExt_sumF_algebraMap
 -- name    : GlobalTheory.Poinc.Tors.LiesOverExt.sumF_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:34.635481+00:00
 -- url     : https://prove2.me/theorems/68e10f7a-dd9a-53a7-9afe-41aed8c2e24f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_54.Thm_GlobalTheory_LevelHecke_act_pairOf_value
 -- name    : GlobalTheory.LevelHecke.act_pairOf_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:17.66871+00:00
 -- url     : https://prove2.me/theorems/9054a201-95ee-5e57-8ae6-8b0bc841f244

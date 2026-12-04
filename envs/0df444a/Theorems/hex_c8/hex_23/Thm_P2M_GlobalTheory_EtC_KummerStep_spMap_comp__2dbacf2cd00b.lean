@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_23.Thm_P2M_GlobalTheory_EtC_KummerStep_spMap_comp__2dbacf2cd00b
 -- name    : P2M_GlobalTheory_EtC_KummerStep_spMap_comp__2dbacf2cd00b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:56.958577+00:00
 -- url     : https://prove2.me/theorems/c8237aaf-b02b-5972-9e17-9249d0abe8d7

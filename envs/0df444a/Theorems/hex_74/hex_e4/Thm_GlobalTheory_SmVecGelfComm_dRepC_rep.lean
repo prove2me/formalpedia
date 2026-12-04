@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e4.Thm_GlobalTheory_SmVecGelfComm_dRepC_rep
 -- name    : GlobalTheory.SmVecGelfComm.dRepC_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:20:04.977586+00:00
 -- url     : https://prove2.me/theorems/74e43ef3-770e-5940-ae58-2d99152fdad2

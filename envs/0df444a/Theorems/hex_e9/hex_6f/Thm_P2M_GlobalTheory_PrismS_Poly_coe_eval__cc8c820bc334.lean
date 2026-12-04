@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6f.Thm_P2M_GlobalTheory_PrismS_Poly_coe_eval__cc8c820bc334
 -- name    : P2M_GlobalTheory_PrismS_Poly_coe_eval__cc8c820bc334
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:20.013723+00:00
 -- url     : https://prove2.me/theorems/e96fb621-b4f7-5f9c-b036-12d07055c892

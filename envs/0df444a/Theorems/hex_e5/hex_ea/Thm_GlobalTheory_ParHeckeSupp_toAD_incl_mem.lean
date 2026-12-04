@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ea.Thm_GlobalTheory_ParHeckeSupp_toAD_incl_mem
 -- name    : GlobalTheory.ParHeckeSupp.toAD_incl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:44.325217+00:00
 -- url     : https://prove2.me/theorems/e5eaeca6-7418-51c4-a716-2e672ca41eb9

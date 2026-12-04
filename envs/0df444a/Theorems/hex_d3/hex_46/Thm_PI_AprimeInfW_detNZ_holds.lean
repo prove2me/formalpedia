@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_PI_AprimeInfW_detNZ_holds
 -- name    : PI.AprimeInfW.detNZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:24:25.616668+00:00
 -- url     : https://prove2.me/theorems/d346cbf6-6436-533b-be2a-5ce0fbc1b7f1

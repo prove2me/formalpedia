@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_dd.Thm_GlobalTheory_RowPartner_z_not_mem_X
 -- name    : GlobalTheory.RowPartner.z_not_mem_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:08.975814+00:00
 -- url     : https://prove2.me/theorems/d8dddeea-e239-5982-91c3-72d8ed8598e7

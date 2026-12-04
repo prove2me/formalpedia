@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_75.Thm_GlobalTheory_T_natural_degree_zero_homology_iso
 -- name    : GlobalTheory.T.natural_degree_zero_homology_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:00.912139+00:00
 -- url     : https://prove2.me/theorems/7e75ce6a-95ff-5897-971c-565d20e31f3b

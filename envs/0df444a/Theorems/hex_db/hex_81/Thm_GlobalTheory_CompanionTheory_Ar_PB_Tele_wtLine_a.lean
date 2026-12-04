@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_PB_Tele_wtLine_a
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.Tele.wtLine_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:00.605263+00:00
 -- url     : https://prove2.me/theorems/db81bb3f-b950-5837-a9af-cb415fc289a7

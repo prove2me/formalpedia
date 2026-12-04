@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_23.Thm_PI_VolStabSW_Assembly_nuInv_holds
 -- name    : PI.VolStabSW.Assembly.nuInv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:39:34.0421+00:00
 -- url     : https://prove2.me/theorems/82235db7-857f-4564-bb24-3545e0253610

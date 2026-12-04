@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5f.Thm_GroundTheory_ProfCoh_levelTransition_comp_finiteComponent
 -- name    : GroundTheory.ProfCoh.levelTransition_comp_finiteComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:39.135683+00:00
 -- url     : https://prove2.me/theorems/7f5f0052-7cb0-5cc4-8900-79bf26e8856c

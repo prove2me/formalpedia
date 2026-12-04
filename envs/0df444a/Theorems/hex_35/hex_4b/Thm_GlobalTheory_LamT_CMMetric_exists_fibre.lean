@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4b.Thm_GlobalTheory_LamT_CMMetric_exists_fibre
 -- name    : GlobalTheory.LamT.CMMetric.exists_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:33.150653+00:00
 -- url     : https://prove2.me/theorems/354bd424-e856-58a3-92ba-7e38e5164960

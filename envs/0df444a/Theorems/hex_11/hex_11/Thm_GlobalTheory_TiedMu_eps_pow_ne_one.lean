@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_11.Thm_GlobalTheory_TiedMu_eps_pow_ne_one
 -- name    : GlobalTheory.TiedMu.eps_pow_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:02.722379+00:00
 -- url     : https://prove2.me/theorems/11115adf-e214-5b4e-8dba-52ad29fbd270

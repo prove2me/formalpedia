@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7f.Thm_P2M_GlobalTheory_CompanionTheory_Ar_ProjModel_eval_Hom_surjective_27edeb98f0da
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_ProjModel_eval_Hom_surjective_27edeb98f0da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:12.804864+00:00
 -- url     : https://prove2.me/theorems/9a7f94cd-8c1f-56be-bd7c-34ab6217355b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d6.Thm_GlobalTheory_T_isCuspForm_of_integral_over_dominantWeight
 -- name    : GlobalTheory.T.isCuspForm_of_integral_over_dominantWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:22:50.961237+00:00
 -- url     : https://prove2.me/theorems/41d6bb2d-516a-57fc-b911-44e5c6bf5839

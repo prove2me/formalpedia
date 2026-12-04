@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ae.Thm_GlobalTheory_OnePlaceFock_Jm_eq_sgn
 -- name    : GlobalTheory.OnePlaceFock.Jm_eq_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:02.584622+00:00
 -- url     : https://prove2.me/theorems/e2aed20a-cc69-5295-96b5-2cf589a9298a

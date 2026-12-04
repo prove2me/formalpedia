@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c1.Thm_GlobalTheory_NL_CompD_filAt_iff
 -- name    : GlobalTheory.NL.CompD.filAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:34.673658+00:00
 -- url     : https://prove2.me/theorems/92c16dc0-1c9b-5a9c-afc1-e955dd6a8096

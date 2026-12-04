@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0e.Thm_GlobalTheory_Per_PerMat_exists_invertible_invariant
 -- name    : GlobalTheory.Per.PerMat.exists_invertible_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:59.966368+00:00
 -- url     : https://prove2.me/theorems/200e1f4d-96e9-54b1-85a6-feafda2057ee

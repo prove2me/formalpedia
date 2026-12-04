@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_38.Thm_GlobalTheory_Reg_GenericFlagInj_genSp_eq
 -- name    : GlobalTheory.Reg.GenericFlagInj.genSp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:06:50.519152+00:00
 -- url     : https://prove2.me/theorems/8e3846c8-a5cb-5305-bc92-1ecdbfcdc73b

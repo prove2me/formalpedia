@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_39.Thm_GlobalTheory_T_cuspFormsAgreement_contains_formIndependentFields
 -- name    : GlobalTheory.T.cuspFormsAgreement_contains_formIndependentFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:04:38.182618+00:00
 -- url     : https://prove2.me/theorems/5f39dc38-1a7a-579f-b5c6-877c12748cf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5d.Thm_Formalism_L2_KerInert_MMOnb_qMat_row
 -- name    : Formalism.L2.KerInert.MMOnb.qMat_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:24:11.32438+00:00
 -- url     : https://prove2.me/theorems/aa5da0fd-42ce-5876-9238-08d20051dfa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6a.Thm_GlobalTheory_AbelianPeriodDatum_main
 -- name    : GlobalTheory.AbelianPeriodDatum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:55:42.658298+00:00
 -- url     : https://prove2.me/theorems/696a1650-c8d5-5edc-a64b-5feb2cad8ba4

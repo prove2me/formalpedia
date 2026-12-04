@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for PositivityTheory.KB.sLoc_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T12:50:28.557482+00:00
+-- url     : https://prove2.me/submissions/4b608f8f-9899-4598-8511-702eae26bcda
+
+import Definitions.hex_5e.hex_28.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_MargInt
+import Definitions.hex_98.hex_f5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_SimpBd
+import Definitions.hex_78.hex_ae.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_Unfold
+import Definitions.hex_1e.hex_88.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_DiscrHolds
+import Definitions.hex_eb.hex_cc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_Overlap
+import Definitions.hex_a4.hex_8c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_Assemble
+import Definitions.hex_05.hex_d2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_CompactLocalSets_SLocOf
+import Theorems.hex_2b.hex_45.Thm_PositivityTheory_KB_LocalOverlapAverage_avgS_of
+import Theorems.hex_5f.hex_b7.Thm_PositivityTheory_KB_LocalOverlapAverage_discr_holds
+import Theorems.hex_2f.hex_ef.Thm_PositivityTheory_KB_LocalOverlapAverage_overlapG_holds
+import Theorems.hex_05.hex_9a.Thm_PositivityTheory_KB_LocalOverlapAverage_sLoc_of_parts
+import Theorems.hex_7e.hex_43.Thm_PositivityTheory_KB_LocalOverlapAverage_simpBd_holds
+import Theorems.hex_f5.hex_33.Thm_PositivityTheory_KB_LocalOverlapAverage_unfold_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.KB
+namespace PositivityTheory.KB
+theorem _root_.solution (hEv : SEv) : SLoc :=
+  LocalOverlapAverage.sLoc_of_parts (LocalOverlapAverage.avgS_of hEv) LocalOverlapAverage.simpBd_holds LocalOverlapAverage.unfold_holds
+    LocalOverlapAverage.discr_holds LocalOverlapAverage.overlapG_holds
+end PositivityTheory.KB

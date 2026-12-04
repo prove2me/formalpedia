@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a1.Thm_GlobalTheory_Mem_RowSides_csum_eq_dot
 -- name    : GlobalTheory.Mem.RowSides.csum_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:09.917625+00:00
 -- url     : https://prove2.me/theorems/4ba1a5a6-0b72-5fa9-a9cb-83c53a7be1e3

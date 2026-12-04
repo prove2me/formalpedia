@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ab.Thm_GlobalTheory_T_unramified_over_finExt_of_finite_inertia_image
 -- name    : GlobalTheory.T.unramified_over_finExt_of_finite_inertia_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:25.060479+00:00
 -- url     : https://prove2.me/theorems/55ab0a57-613f-553e-a179-1ecc2886d36e

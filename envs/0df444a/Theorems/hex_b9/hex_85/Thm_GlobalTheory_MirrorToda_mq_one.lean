@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_85.Thm_GlobalTheory_MirrorToda_mq_one
 -- name    : GlobalTheory.MirrorToda.mq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:13.576437+00:00
 -- url     : https://prove2.me/theorems/b985e23b-7b2a-5dbf-9652-71fcce1246b8

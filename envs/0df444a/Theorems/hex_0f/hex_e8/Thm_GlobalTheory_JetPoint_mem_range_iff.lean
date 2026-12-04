@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e8.Thm_GlobalTheory_JetPoint_mem_range_iff
 -- name    : GlobalTheory.JetPoint.mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:59.005608+00:00
 -- url     : https://prove2.me/theorems/0fe8b23c-49e0-5e95-9177-16aa3ab869ab

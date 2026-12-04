@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0a.Thm_GlobalTheory_RowTest_Choice_FieldOK_fieldCond
 -- name    : GlobalTheory.RowTest.Choice.FieldOK.fieldCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:36:45.97187+00:00
 -- url     : https://prove2.me/theorems/f80aa2bc-5bca-5750-ad85-e89448f5d8b9

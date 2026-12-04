@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_87.Thm_GroundTheory_Global_DirichletHecke_coe_idealCharacter_primeIdealUnit
 -- name    : GroundTheory.Global.DirichletHecke.coe_idealCharacter_primeIdealUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:09.426482+00:00
 -- url     : https://prove2.me/theorems/fc87d6fc-2ea6-51d9-afd0-dce33145b528

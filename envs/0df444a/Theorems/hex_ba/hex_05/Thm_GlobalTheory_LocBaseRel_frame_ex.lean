@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_05.Thm_GlobalTheory_LocBaseRel_frame_ex
 -- name    : GlobalTheory.LocBaseRel.frame_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:54.299199+00:00
 -- url     : https://prove2.me/theorems/ba057296-8311-5350-ae4a-a15c6404b129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7c.Thm_GlobalTheory_PiTensorCommute_dualDistrib_map
 -- name    : GlobalTheory.PiTensorCommute.dualDistrib_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:23.979034+00:00
 -- url     : https://prove2.me/theorems/457c3136-f9cd-5cd9-af2f-b9fe376d3687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_79.Thm_GlobalTheory_Published_CycleHeights_isSelfInter_pull_of_isIso_restrict
 -- name    : GlobalTheory.Published.CycleHeights.isSelfInter_pull_of_isIso_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:01.21022+00:00
 -- url     : https://prove2.me/theorems/9179badf-765e-5456-a6b8-7cbda7f635e5

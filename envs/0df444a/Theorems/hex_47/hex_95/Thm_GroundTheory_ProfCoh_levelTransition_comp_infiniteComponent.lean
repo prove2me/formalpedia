@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_95.Thm_GroundTheory_ProfCoh_levelTransition_comp_infiniteComponent
 -- name    : GroundTheory.ProfCoh.levelTransition_comp_infiniteComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:45.760172+00:00
 -- url     : https://prove2.me/theorems/4795d4f5-0f54-56ba-a8d8-ac2c8f5fa5c5

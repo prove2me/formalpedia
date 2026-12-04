@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_GlobalTheory_LvT_WtSign_sExp_nonneg
 -- name    : GlobalTheory.LvT.WtSign.sExp_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:55.547244+00:00
 -- url     : https://prove2.me/theorems/437e6261-5eb1-5397-8296-37cca026a96e

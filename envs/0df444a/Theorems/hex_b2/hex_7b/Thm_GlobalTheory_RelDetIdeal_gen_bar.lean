@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7b.Thm_GlobalTheory_RelDetIdeal_gen_bar
 -- name    : GlobalTheory.RelDetIdeal.gen_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:38.219493+00:00
 -- url     : https://prove2.me/theorems/b27b0637-8634-5450-a28a-fd3f9a4bb730

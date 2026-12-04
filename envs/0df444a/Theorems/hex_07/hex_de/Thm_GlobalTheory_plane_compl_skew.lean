@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_de.Thm_GlobalTheory_plane_compl_skew
 -- name    : GlobalTheory.plane_compl_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:11.468269+00:00
 -- url     : https://prove2.me/theorems/07de40d8-2969-59d2-8c11-ea4897c98734

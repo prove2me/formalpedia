@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f9.Thm_TemporalVoter_theorem_1_3_claim
 -- name    : TemporalVoter.theorem_1_3_claim
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:14:15.043189+00:00
 -- url     : https://prove2.me/theorems/e2f96b29-089a-4066-9b6e-a03feb693d6c

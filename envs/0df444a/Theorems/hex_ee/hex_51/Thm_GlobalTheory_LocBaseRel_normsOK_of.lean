@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_51.Thm_GlobalTheory_LocBaseRel_normsOK_of
 -- name    : GlobalTheory.LocBaseRel.normsOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:19.535197+00:00
 -- url     : https://prove2.me/theorems/ee51fef7-9caa-50cd-984f-d74fe1f68243

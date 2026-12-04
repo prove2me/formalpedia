@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ratR_of_resK
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ratR_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:14.828953+00:00
 -- url     : https://prove2.me/theorems/7006dca3-7bd0-5612-813f-306e15181ac3

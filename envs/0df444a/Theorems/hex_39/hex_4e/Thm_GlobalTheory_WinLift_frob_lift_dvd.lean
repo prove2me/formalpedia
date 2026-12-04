@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4e.Thm_GlobalTheory_WinLift_frob_lift_dvd
 -- name    : GlobalTheory.WinLift.frob_lift_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:38.739142+00:00
 -- url     : https://prove2.me/theorems/394e547f-410b-5357-8562-de8000e3dffd

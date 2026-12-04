@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5e.Thm_UpperTheory_TP_RP_linDer_pow_X
 -- name    : UpperTheory.TP.RP.linDer_pow_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:14.532722+00:00
 -- url     : https://prove2.me/theorems/935e76c3-c761-57fa-8986-51cf90b2f883

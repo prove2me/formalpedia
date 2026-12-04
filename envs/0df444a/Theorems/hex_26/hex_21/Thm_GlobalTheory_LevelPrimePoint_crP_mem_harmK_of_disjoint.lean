@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_21.Thm_GlobalTheory_LevelPrimePoint_crP_mem_harmK_of_disjoint
 -- name    : GlobalTheory.LevelPrimePoint.crP_mem_harmK_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:35.099492+00:00
 -- url     : https://prove2.me/theorems/262175e3-870f-503c-9f3a-495ec66a7add

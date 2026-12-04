@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_39.Thm_GroundTheory_ProfCoh_cohomologyMap_resTensorFormMor_coord_twistResMap
 -- name    : GroundTheory.ProfCoh.cohomologyMap_resTensorFormMor_coord_twistResMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:15.999482+00:00
 -- url     : https://prove2.me/theorems/35390d1f-fb53-5442-9e44-d5853131d4c5

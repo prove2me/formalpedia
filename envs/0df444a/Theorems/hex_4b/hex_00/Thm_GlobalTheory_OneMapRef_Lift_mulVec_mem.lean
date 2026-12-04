@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_00.Thm_GlobalTheory_OneMapRef_Lift_mulVec_mem
 -- name    : GlobalTheory.OneMapRef.Lift.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:29.532982+00:00
 -- url     : https://prove2.me/theorems/4b005fad-edb3-5683-8ec7-c286bab182e1

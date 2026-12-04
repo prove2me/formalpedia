@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_34.Thm_GlobalTheory_QhtUnip_exists_rat_sub_mem_bdd
 -- name    : GlobalTheory.QhtUnip.exists_rat_sub_mem_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:47.074918+00:00
 -- url     : https://prove2.me/theorems/8e348ca0-3b27-5432-b4d1-88c8171442cd

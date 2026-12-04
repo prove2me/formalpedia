@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9e.Thm_GlobalTheory_ParHeckeTransfer_mtor_neg
 -- name    : GlobalTheory.ParHeckeTransfer.mtor_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:41.006474+00:00
 -- url     : https://prove2.me/theorems/2e9e254c-dac0-5a38-90f8-fe9d498965d9

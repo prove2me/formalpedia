@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_38.Thm_GlobalTheory_Mem_Col2_Princ_top_ok
 -- name    : GlobalTheory.Mem.Col2.Princ.top_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:36.084769+00:00
 -- url     : https://prove2.me/theorems/92384f65-b829-55c0-a545-7e723eab2265

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1f.Thm_GlobalTheory_LowTypeRestriction_resInj_of_determined
 -- name    : GlobalTheory.LowTypeRestriction.resInj_of_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:37.194783+00:00
 -- url     : https://prove2.me/theorems/2b1f51e0-6415-5061-b596-c79cd37b1048

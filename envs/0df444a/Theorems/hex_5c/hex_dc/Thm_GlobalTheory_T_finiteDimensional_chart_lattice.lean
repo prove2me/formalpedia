@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_dc.Thm_GlobalTheory_T_finiteDimensional_chart_lattice
 -- name    : GlobalTheory.T.finiteDimensional_chart_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:25:46.301265+00:00
 -- url     : https://prove2.me/theorems/5cdc51e4-c829-4b48-9b2a-672737abe116

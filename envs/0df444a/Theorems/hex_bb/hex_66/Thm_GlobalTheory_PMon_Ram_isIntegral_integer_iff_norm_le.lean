@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_GlobalTheory_PMon_Ram_isIntegral_integer_iff_norm_le
 -- name    : GlobalTheory.PMon.Ram.isIntegral_integer_iff_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:33.783036+00:00
 -- url     : https://prove2.me/theorems/bb667d80-f8a0-5137-8f19-6de75c85ee22

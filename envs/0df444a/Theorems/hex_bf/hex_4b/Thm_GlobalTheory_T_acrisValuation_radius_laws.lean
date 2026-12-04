@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4b.Thm_GlobalTheory_T_acrisValuation_radius_laws
 -- name    : GlobalTheory.T.acrisValuation_radius_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:01:39.774733+00:00
 -- url     : https://prove2.me/theorems/bf4ba6a9-8307-540f-add4-f2a62679d58b

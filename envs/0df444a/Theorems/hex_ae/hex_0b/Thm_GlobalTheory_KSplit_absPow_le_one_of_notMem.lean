@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0b.Thm_GlobalTheory_KSplit_absPow_le_one_of_notMem
 -- name    : GlobalTheory.KSplit.absPow_le_one_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:53.339573+00:00
 -- url     : https://prove2.me/theorems/ae0b40de-6985-5462-99bb-158b3761afde

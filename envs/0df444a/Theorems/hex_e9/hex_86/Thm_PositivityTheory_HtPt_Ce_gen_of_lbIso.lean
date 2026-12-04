@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_86.Thm_PositivityTheory_HtPt_Ce_gen_of_lbIso
 -- name    : PositivityTheory.HtPt.Ce.gen_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:49:17.0942+00:00
 -- url     : https://prove2.me/theorems/e9864feb-00ef-5034-ac96-390ca60bd240

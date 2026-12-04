@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a0.Thm_GlobalTheory_NL_SatPhiSpan_isUnit_Q
 -- name    : GlobalTheory.NL.SatPhiSpan.isUnit_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:06.361342+00:00
 -- url     : https://prove2.me/theorems/57a04923-355d-56c1-881a-4f37018912ce

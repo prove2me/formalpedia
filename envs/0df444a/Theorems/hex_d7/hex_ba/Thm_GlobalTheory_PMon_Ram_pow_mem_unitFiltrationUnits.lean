@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ba.Thm_GlobalTheory_PMon_Ram_pow_mem_unitFiltrationUnits
 -- name    : GlobalTheory.PMon.Ram.pow_mem_unitFiltrationUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:28.453485+00:00
 -- url     : https://prove2.me/theorems/d7ba1d1e-fea2-54d6-b2be-b6ce374e7342

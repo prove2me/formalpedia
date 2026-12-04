@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_24.Thm_UpperTheory_V_InvT_det_invT
 -- name    : UpperTheory.V.InvT.det_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:51:58.371478+00:00
 -- url     : https://prove2.me/theorems/e624b952-fec9-5098-be38-035db9687716

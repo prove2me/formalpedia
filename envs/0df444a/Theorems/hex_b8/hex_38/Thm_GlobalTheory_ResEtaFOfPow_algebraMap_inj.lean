@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_38.Thm_GlobalTheory_ResEtaFOfPow_algebraMap_inj
 -- name    : GlobalTheory.ResEtaFOfPow.algebraMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:39.510942+00:00
 -- url     : https://prove2.me/theorems/b838de3e-5c5d-537d-a617-2d6e01e609e6

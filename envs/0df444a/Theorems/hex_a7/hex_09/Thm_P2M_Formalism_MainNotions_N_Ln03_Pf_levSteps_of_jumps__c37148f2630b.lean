@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_09.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_levSteps_of_jumps__c37148f2630b
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_levSteps_of_jumps__c37148f2630b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:15.720269+00:00
 -- url     : https://prove2.me/theorems/a7092c48-77ed-5930-8e2f-7a3efd1e4bce

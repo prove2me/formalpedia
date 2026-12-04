@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_TwTrLevel_levOp_apply
 -- name    : GlobalTheory.TwTrLevel.levOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:24.266638+00:00
 -- url     : https://prove2.me/theorems/fc3d06a5-e0cd-5c36-9d78-286484467471

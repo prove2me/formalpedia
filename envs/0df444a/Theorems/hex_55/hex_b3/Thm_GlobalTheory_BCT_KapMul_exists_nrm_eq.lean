@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b3.Thm_GlobalTheory_BCT_KapMul_exists_nrm_eq
 -- name    : GlobalTheory.BCT.KapMul.exists_nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:55.643068+00:00
 -- url     : https://prove2.me/theorems/55b3a4c6-d1a5-5203-9db1-81fecd943613

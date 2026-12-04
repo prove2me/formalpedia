@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fe.Thm_GlobalTheory_Mem_R3_zeroLam_pos
 -- name    : GlobalTheory.Mem.R3.zeroLam_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:03.566322+00:00
 -- url     : https://prove2.me/theorems/68fe2c70-11f6-5073-a7c5-ed387f2d65f7

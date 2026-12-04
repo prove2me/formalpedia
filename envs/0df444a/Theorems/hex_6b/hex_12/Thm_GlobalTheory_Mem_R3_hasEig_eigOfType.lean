@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_12.Thm_GlobalTheory_Mem_R3_hasEig_eigOfType
 -- name    : GlobalTheory.Mem.R3.hasEig_eigOfType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:35.17816+00:00
 -- url     : https://prove2.me/theorems/6b12ee8b-0102-516b-a32f-70c086f1927a

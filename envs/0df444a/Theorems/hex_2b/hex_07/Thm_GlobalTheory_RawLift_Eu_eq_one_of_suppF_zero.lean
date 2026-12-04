@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_07.Thm_GlobalTheory_RawLift_Eu_eq_one_of_suppF_zero
 -- name    : GlobalTheory.RawLift.Eu.eq_one_of_suppF_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:42.484477+00:00
 -- url     : https://prove2.me/theorems/2b071a2f-248d-5d64-9a70-a564602872bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_PositionRel_filt_KC
 -- name    : GlobalTheory.PositionRel.filt_KC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:55.20528+00:00
 -- url     : https://prove2.me/theorems/df27c3b6-0194-5116-a4e3-54fcb75aa81b

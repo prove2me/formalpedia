@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_GlobalTheory_MajCols_quad_change
 -- name    : GlobalTheory.MajCols.quad_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:26.703572+00:00
 -- url     : https://prove2.me/theorems/28c2c438-723e-5a36-84c4-a039a6345162

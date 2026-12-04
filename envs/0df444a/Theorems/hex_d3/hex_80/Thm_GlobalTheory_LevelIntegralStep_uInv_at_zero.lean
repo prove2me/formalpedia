@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_80.Thm_GlobalTheory_LevelIntegralStep_uInv_at_zero
 -- name    : GlobalTheory.LevelIntegralStep.uInv_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:59:55.200882+00:00
 -- url     : https://prove2.me/theorems/d3809a31-8dad-5b6b-9651-5f70e3dabb6d

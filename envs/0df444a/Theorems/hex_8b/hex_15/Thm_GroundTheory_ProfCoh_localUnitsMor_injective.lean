@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_15.Thm_GroundTheory_ProfCoh_localUnitsMor_injective
 -- name    : GroundTheory.ProfCoh.localUnitsMor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:16.772577+00:00
 -- url     : https://prove2.me/theorems/8b157d91-3b13-5f01-a09b-12acf7deb11a

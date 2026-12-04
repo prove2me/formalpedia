@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_GlobalTheory_Formalism_L2_Col_QDat_OverOnePrime_conj_notMem
 -- name    : GlobalTheory.Formalism.L2.Col.QDat.OverOnePrime.conj_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:30.063399+00:00
 -- url     : https://prove2.me/theorems/5b01d844-d479-5461-ad42-7600f669cdf3

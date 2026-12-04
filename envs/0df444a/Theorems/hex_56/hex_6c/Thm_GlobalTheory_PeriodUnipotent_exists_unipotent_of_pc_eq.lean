@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6c.Thm_GlobalTheory_PeriodUnipotent_exists_unipotent_of_pc_eq
 -- name    : GlobalTheory.PeriodUnipotent.exists_unipotent_of_pc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:35.361472+00:00
 -- url     : https://prove2.me/theorems/566cbeb7-e4c2-5276-85f2-865b96b54a6d

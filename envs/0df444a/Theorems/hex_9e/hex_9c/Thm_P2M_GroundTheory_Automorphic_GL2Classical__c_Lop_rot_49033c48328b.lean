@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9c.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_Lop_rot_49033c48328b
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_Lop_rot_49033c48328b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:15.759935+00:00
 -- url     : https://prove2.me/theorems/9e9cdaf4-c8f0-5799-aa57-6f45e3162d08

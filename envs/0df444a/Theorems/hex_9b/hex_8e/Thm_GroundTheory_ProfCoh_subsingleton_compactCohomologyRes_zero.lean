@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8e.Thm_GroundTheory_ProfCoh_subsingleton_compactCohomologyRes_zero
 -- name    : GroundTheory.ProfCoh.subsingleton_compactCohomologyRes_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:22.805989+00:00
 -- url     : https://prove2.me/theorems/9b8e9c96-0aac-57a2-87e9-bede4b5616ea

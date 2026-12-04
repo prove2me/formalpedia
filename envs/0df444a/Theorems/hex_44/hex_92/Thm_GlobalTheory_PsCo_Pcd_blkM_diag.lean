@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_PsCo_Pcd_blkM_diag
 -- name    : GlobalTheory.PsCo.Pcd.blkM_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:55.513405+00:00
 -- url     : https://prove2.me/theorems/449265d0-46bc-56d6-b3c8-0fdd4a7045a8

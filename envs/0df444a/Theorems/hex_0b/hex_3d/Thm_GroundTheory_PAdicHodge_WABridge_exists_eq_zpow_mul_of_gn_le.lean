@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3d.Thm_GroundTheory_PAdicHodge_WABridge_exists_eq_zpow_mul_of_gn_le
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_eq_zpow_mul_of_gn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:25:07.949569+00:00
 -- url     : https://prove2.me/theorems/0b3dd4fe-b0ed-5e0e-b61e-37723c4039e8

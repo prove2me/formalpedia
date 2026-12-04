@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c7.Thm_GlobalTheory_T_exists_pDivGroupChart_level_one_nilpotent_mod_p
 -- name    : GlobalTheory.T.exists_pDivGroupChart_level_one_nilpotent_mod_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:18.328625+00:00
 -- url     : https://prove2.me/theorems/63c7fc8e-b696-53e4-8796-9cd456ece9a2

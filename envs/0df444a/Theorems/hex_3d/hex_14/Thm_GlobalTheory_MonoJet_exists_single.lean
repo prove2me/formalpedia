@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_14.Thm_GlobalTheory_MonoJet_exists_single
 -- name    : GlobalTheory.MonoJet.exists_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:00.382986+00:00
 -- url     : https://prove2.me/theorems/3d146802-0ab8-5696-bcd7-54c21e2ebe28

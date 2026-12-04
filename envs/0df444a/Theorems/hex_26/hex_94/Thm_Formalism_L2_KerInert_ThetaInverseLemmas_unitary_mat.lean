@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_94.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_unitary_mat
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.unitary_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:28.84418+00:00
 -- url     : https://prove2.me/theorems/2694929f-45fa-5f8b-aab2-c55e28d6da39

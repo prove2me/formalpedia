@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bc.Thm_GlobalTheory_Decompl_mem_pow_pi_of_nearPi
 -- name    : GlobalTheory.Decompl.mem_pow_pi_of_nearPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:50.894992+00:00
 -- url     : https://prove2.me/theorems/bdbc7da9-bc24-55f0-bcf9-627421e47354

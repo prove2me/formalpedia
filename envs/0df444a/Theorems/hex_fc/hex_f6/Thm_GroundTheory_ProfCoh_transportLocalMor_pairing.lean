@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f6.Thm_GroundTheory_ProfCoh_transportLocalMor_pairing
 -- name    : GroundTheory.ProfCoh.transportLocalMor_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:33.317688+00:00
 -- url     : https://prove2.me/theorems/fcf6e020-e312-5510-816a-9641748f144b

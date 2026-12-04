@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_67.Thm_GlobalTheory_RatGen_preconnected_infAdele
 -- name    : GlobalTheory.RatGen.preconnected_infAdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:43.131813+00:00
 -- url     : https://prove2.me/theorems/ed67baff-dc6a-50e7-ab56-0574b0b670e1

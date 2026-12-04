@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_07.Thm_Formalism_IndefR_Fock_Der_pderiv_CX_mul
 -- name    : Formalism.IndefR.Fock.Der.pderiv_CX_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:25:02.321007+00:00
 -- url     : https://prove2.me/theorems/4e0758ae-7983-5278-b074-3e9e51bdc871

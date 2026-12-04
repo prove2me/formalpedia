@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_46.Thm_GlobalTheory_InnerSteps_omegaG_ne_zero
 -- name    : GlobalTheory.InnerSteps.omegaG_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:57.971414+00:00
 -- url     : https://prove2.me/theorems/8546f600-817f-57a3-b568-7dc1e7b46826

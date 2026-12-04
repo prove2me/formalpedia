@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_11.Thm_P2M_GroundTheory_Heights__Heights_Inter_Closed_IndefiniteRowSideFullHecke_ZIntPoint_a23d1d6eaa2f
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Closed_IndefiniteRowSideFullHecke_ZIntPoint_a23d1d6eaa2f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:29.78339+00:00
 -- url     : https://prove2.me/theorems/4a111bac-65a2-5eec-a29d-84d736e99749

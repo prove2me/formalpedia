@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e3.Thm_GlobalTheory_QhtUnip_HeightBound_opNorm_le_of_entries
 -- name    : GlobalTheory.QhtUnip.HeightBound.opNorm_le_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:10.101479+00:00
 -- url     : https://prove2.me/theorems/d6e3691f-7bc4-5b4f-a2c4-c8f10f82f142

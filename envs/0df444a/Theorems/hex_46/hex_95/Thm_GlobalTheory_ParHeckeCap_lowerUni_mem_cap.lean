@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_95.Thm_GlobalTheory_ParHeckeCap_lowerUni_mem_cap
 -- name    : GlobalTheory.ParHeckeCap.lowerUni_mem_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:05.055487+00:00
 -- url     : https://prove2.me/theorems/4695830b-f45b-57bd-b191-133ac8bdc089

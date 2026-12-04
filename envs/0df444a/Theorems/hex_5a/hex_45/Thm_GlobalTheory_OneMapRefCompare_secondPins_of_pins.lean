@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_GlobalTheory_OneMapRefCompare_secondPins_of_pins
 -- name    : GlobalTheory.OneMapRefCompare.secondPins_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:39.148838+00:00
 -- url     : https://prove2.me/theorems/5a459a64-bccd-5ce1-a084-52a909129f2c

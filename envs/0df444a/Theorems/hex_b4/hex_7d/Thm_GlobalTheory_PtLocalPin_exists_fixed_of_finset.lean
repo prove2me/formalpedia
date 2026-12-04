@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7d.Thm_GlobalTheory_PtLocalPin_exists_fixed_of_finset
 -- name    : GlobalTheory.PtLocalPin.exists_fixed_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:24.359583+00:00
 -- url     : https://prove2.me/theorems/b47d6b6a-2014-5665-b0da-e7d64984b098

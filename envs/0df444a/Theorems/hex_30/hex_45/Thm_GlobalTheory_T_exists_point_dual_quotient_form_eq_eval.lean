@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_45.Thm_GlobalTheory_T_exists_point_dual_quotient_form_eq_eval
 -- name    : GlobalTheory.T.exists_point_dual_quotient_form_eq_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:40:55.179981+00:00
 -- url     : https://prove2.me/theorems/3045a96d-93d2-5faa-a73b-2706b319bb83

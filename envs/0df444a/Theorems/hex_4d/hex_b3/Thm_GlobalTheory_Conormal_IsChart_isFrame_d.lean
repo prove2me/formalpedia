@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b3.Thm_GlobalTheory_Conormal_IsChart_isFrame_d
 -- name    : GlobalTheory.Conormal.IsChart.isFrame_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:11.800722+00:00
 -- url     : https://prove2.me/theorems/4db39130-94fc-5844-b0f1-6752b97d6443

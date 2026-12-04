@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fb.Thm_GlobalTheory_ArchRec_FockCoef_phi_zero
 -- name    : GlobalTheory.ArchRec.FockCoef.phi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:21.630215+00:00
 -- url     : https://prove2.me/theorems/4ffb6d62-1531-5c72-8976-07cae3db7cba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_GlobalTheory_T_fockToSchwartz_intertwines_metaplecticQuadratic
 -- name    : GlobalTheory.T.fockToSchwartz_intertwines_metaplecticQuadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:31.961725+00:00
 -- url     : https://prove2.me/theorems/3f77662c-c68c-5c8c-ade4-37563c88df9c

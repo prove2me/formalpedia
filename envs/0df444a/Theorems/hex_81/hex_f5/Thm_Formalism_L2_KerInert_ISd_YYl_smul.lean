@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f5.Thm_Formalism_L2_KerInert_ISd_YYl_smul
 -- name    : Formalism.L2.KerInert.ISd.YYl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:31.18649+00:00
 -- url     : https://prove2.me/theorems/81f5b3c3-966e-519a-8aaf-64b2f678c322

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_24.Thm_GlobalTheory_UnramIdem_prod_dvd
 -- name    : GlobalTheory.UnramIdem.prod_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:24.037355+00:00
 -- url     : https://prove2.me/theorems/43241b05-e54f-543c-908b-87501aebb840

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7e.Thm_GlobalTheory_cellU_rankOne_shape
 -- name    : GlobalTheory.cellU_rankOne_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:52:43.658172+00:00
 -- url     : https://prove2.me/theorems/777e00ca-8e43-53cb-a921-2f7569dbe790

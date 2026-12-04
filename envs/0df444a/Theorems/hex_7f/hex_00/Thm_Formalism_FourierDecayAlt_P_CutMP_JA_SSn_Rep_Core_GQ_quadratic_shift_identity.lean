@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_quadratic_shift_identity
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.quadratic_shift_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:31.868812+00:00
 -- url     : https://prove2.me/theorems/7f002ce1-faa4-503f-9808-571840609673

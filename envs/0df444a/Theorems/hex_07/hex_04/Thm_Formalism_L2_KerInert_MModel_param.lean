@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_04.Thm_Formalism_L2_KerInert_MModel_param
 -- name    : Formalism.L2.KerInert.MModel.param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:29:38.775583+00:00
 -- url     : https://prove2.me/theorems/070472d5-de27-5bf6-b2cb-5271aea49152

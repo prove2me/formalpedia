@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_GlobalTheory_PlaceComponent_gAt_laws
 -- name    : GlobalTheory.PlaceComponent.gAt_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:38:20.520286+00:00
 -- url     : https://prove2.me/theorems/bb064dc2-f7dc-5844-a0dd-2a2779419f6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_15.Thm_UnifiedFBSDE_Rational_necessity_i_alpha_pos
 -- name    : UnifiedFBSDE.Rational.necessity_i_alpha_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:14:27.882826+00:00
 -- url     : https://prove2.me/theorems/00159d56-f67a-4ecb-a19b-37c1a3a3672a

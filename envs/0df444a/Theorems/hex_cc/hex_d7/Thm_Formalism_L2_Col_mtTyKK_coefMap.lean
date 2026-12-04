@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d7.Thm_Formalism_L2_Col_mtTyKK_coefMap
 -- name    : Formalism.L2.Col.mtTyKK_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:21.513481+00:00
 -- url     : https://prove2.me/theorems/ccd72067-89ed-586f-8c07-5fad9fca6fec

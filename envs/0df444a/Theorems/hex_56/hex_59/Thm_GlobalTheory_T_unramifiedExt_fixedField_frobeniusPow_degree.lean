@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_59.Thm_GlobalTheory_T_unramifiedExt_fixedField_frobeniusPow_degree
 -- name    : GlobalTheory.T.unramifiedExt_fixedField_frobeniusPow_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:40.09738+00:00
 -- url     : https://prove2.me/theorems/56598fef-9f28-554d-aa0c-f30697c0edc4

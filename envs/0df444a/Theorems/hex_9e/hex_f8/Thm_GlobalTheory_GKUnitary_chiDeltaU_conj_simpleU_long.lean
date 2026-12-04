@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f8.Thm_GlobalTheory_GKUnitary_chiDeltaU_conj_simpleU_long
 -- name    : GlobalTheory.GKUnitary.chiDeltaU_conj_simpleU_long
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:50.68674+00:00
 -- url     : https://prove2.me/theorems/9ef831b1-4d01-5d36-a469-663c573d361b

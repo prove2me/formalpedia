@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d8.Thm_GlobalTheory_WachTensor_tensorFor
 -- name    : GlobalTheory.WachTensor.tensorFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:25.094238+00:00
 -- url     : https://prove2.me/theorems/88d83b22-b0dd-51ab-a36a-69e8c1144af8

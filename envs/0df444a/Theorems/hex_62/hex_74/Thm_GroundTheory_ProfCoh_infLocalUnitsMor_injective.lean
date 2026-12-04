@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_74.Thm_GroundTheory_ProfCoh_infLocalUnitsMor_injective
 -- name    : GroundTheory.ProfCoh.infLocalUnitsMor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:58.677871+00:00
 -- url     : https://prove2.me/theorems/62746f57-01f8-5ead-804d-ba5cad32a367

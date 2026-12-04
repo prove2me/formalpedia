@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_de.Thm_GlobalTheory_teichmuller_pow_not_mem_span
 -- name    : GlobalTheory.teichmuller_pow_not_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:50.47083+00:00
 -- url     : https://prove2.me/theorems/a8dea7a0-20fc-536a-bc7a-41d5fd7e3a9d

@@ -66932,8 +66932,8 @@
 {"parent": "Formalism.FourierDecayAlt.Final.qx_detGeneric", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.qx_detGeneric", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3058", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SymBridge.ComplRes.rep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ResiduesOfCompletionAtPrimeWithUniformizer", "via": ["statement"]}
-{"parent": "GlobalTheory.SymBridge.ComplRes.rep", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PhiTopAgree", "via": ["statement"]}
+{"parent": "GlobalTheory.SymBridge.ComplRes.rep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ResiduesOfCompletionAtPrimeWithUniformizer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SymBridge.ComplRes.rep", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PhiTopAgree", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3665", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.vABm_germ", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCrdGerm", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.TVCrdGerm.vABm_germ", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCut", "via": ["solution", "statement"]}
@@ -67058,8 +67058,8 @@
 {"parent": "GroundTheory.ProfCoh.OrderTwo.inv_eq_self", "child": "GroundTheory_ProfiniteCohomology_CyclicCupBrauer", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.OrderTwo.inv_eq_self", "child": "GroundTheory_ProfiniteCohomology_RealPlaces_OrderTwo", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.OrderTwo.inv_eq_self", "child": "GroundTheory_ProfiniteCohomology_CupProducts_Cocycles", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MulVarSpan.mulX_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap", "via": ["statement"]}
-{"parent": "GlobalTheory.MulVarSpan.mulX_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockVariableMultiplicationMemSpanHeisenbergOpera", "via": ["statement"]}
+{"parent": "GlobalTheory.MulVarSpan.mulX_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MulVarSpan.mulX_mem_span", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockVariableMultiplicationMemSpanHeisenbergOpera", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Links.RealDat.subspaces_of_scalar_update", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksExist", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Links.RealDat.subspaces_of_scalar_update", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Links.RealDat.subspaces_of_scalar_update", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas", "via": ["solution", "statement"]}
@@ -70162,10 +70162,10 @@
 {"parent": "GlobalTheory.MuOffMove.level_notMem_rowSG", "child": "Formalism_LocalToGlobal_KernelLattices_ThDistC", "via": ["statement"]}
 {"parent": "GlobalTheory.MuOffMove.level_notMem_rowSG", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_OrdDetConjFinite", "via": ["statement"]}
 {"parent": "GlobalTheory.MuOffMove.level_notMem_rowSG", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_IndexExponentDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_GL2_GJStandardLDual", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_GL2_GJStandardLUnramified", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_SmoothRepContragredient", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_WhittakerCriterion", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_GL2_GJStandardLDual", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_GL2_GJStandardLUnramified", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_SmoothRepContragredient", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable__ce3fad1ac3a8", "child": "GroundTheory_AutomorphicForms_WhittakerCriterion", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_zero_of_bot", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_BranchScale", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_zero_of_bot", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_zero_of_bot", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_StdDual", "via": ["solution", "statement"]}
@@ -72463,10 +72463,10 @@
 {"parent": "P2M_GlobalTheory_HodgeCoh_hodgePull_hodgeTrace___ed5be90e534f", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_OmegaPullOmegaTraceOfSecTraceOne", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_HodgeCoh_hodgePull_hodgeTrace___ed5be90e534f", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FormResFormPullFormPull", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_HodgeCoh_hodgePull_hodgeTrace___ed5be90e534f", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HodgePullHodgePull", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PrimitiveCentralIdempotentEqSimpleRepIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SimpleRepCentralIdempotentIsCentralIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CoeffRingsHaveRootsOfUnity", "via": ["statement"]}
-{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CentralIdempotentsSimpleFDRepFiniteFinsumEqOne", "via": ["statement"]}
+{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PrimitiveCentralIdempotentEqSimpleRepIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SimpleRepCentralIdempotentIsCentralIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CoeffRingsHaveRootsOfUnity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PrimCentIdem.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CentralIdempotentsSimpleFDRepFiniteFinsumEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrimCentIdem.main", "child": "GlobalTheory.UnimodularLatticeLemma.main", "via": ["statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.elementary_product_integral", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_PBwLcInt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.elementary_product_integral", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_LinearIndependentProdRenameOfCard", "via": ["solution", "statement"]}
@@ -74957,11 +74957,11 @@
 {"parent": "Formalism.L2.SG.RealObj.InfCut.ProductExactness.jU_range", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_JUMeasurableEmbedding", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.RealObj.InfCut.ProductExactness.jU_range", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ScalarFrameWZeroExists", "via": ["solution", "statement"]}
 {"parent": "QubitTracking.anchor_direct_product", "child": "QubitTracking_MSAdv", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqMovedExample", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_FourLeOfFive", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_Bridge", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_InterlacingGrids_ProgYInjective", "via": ["statement"]}
+{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_NqMovedExample", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_FourLeOfFive", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_Bridge", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.WaveGrid.grids_text", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_InterlacingGrids_ProgYInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharVal.val_vp_unit", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_RingHomEqOfComapEqUnramifiedDegreeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharVal.val_vp_unit", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsSupportedIdele", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharVal.val_vp_unit", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsPowPrincipal", "via": ["solution", "statement"]}
@@ -75024,198 +75024,198 @@
 {"parent": "Formalism.L2.Col.formGSD_stab_dvd_autU", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.formGSD_stab_dvd_autU", "child": "Formalism_LocalToGlobal_Columns_CmUnramifiedOfFieldConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.formGSD_stab_dvd_autU", "child": "Formalism_LocalToGlobal_Columns_InputsLemmas", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ArithSystem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRelAlgClosureFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_AevalNeZeroOfNotMem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeOfHeightMapEqZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankAdjoinFrac", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagPivotIdentity", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZIntAdd", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreLocal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PIntClosureLocFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRFormula", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIExists", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagFormDiv", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreIsolFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisMore", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOrd", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRelBaseChange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCoordRatioDeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCoordFibreDeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWellDefined", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMinorsTrdeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_DeEqZeroOfSemiPosOff", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBaseRatioBasis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartRankAdjoin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDeSlotAdd", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsSide", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTail", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PfAtZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFVert", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAbsIntegrable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LogCardLocIdealUnitMul", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_POrbitCompNonvanish", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSymmRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ProjContract", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagPullI", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAddFirst", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleMultiHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PYYRatioBasis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsNormalise", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFnDegAdjoin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHorizontalImageZ", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsSheetPullW", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOrdOne", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsIsSheetFinZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ProofOfNoethPow", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZeroSetNull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingPow", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PtsIntegralLogNormRat", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FunFieldLeLocRing", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWWArithVar", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHorizontalImageZIff", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotLtLtOfMemMinimalPrimes", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_UnitChartOperator", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ChartCongr", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagRatioBasis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LiftZComponent", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PAPrime", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocLength", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChoice", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterHironaka", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_AevalMemAdjoin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWWRatioBasis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisFurther", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ContractMixed", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDegrees", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAbsMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSwapCycles", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ArIntMul", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsMonoSemiPos", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinEmbed", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartFormsRational", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingFrac", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisRest", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingInj", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisLast", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFHoriz", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTerAlt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBaseChange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagRelevant", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogRenameCoordPow", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFinrankAdjoinRange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFSecRed", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffUnit", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisAlt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PHorizNotMem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PAdjoinIndepRelfinrank", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PResExists", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleArith", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogOfPullWeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_DetRestrictScalarsEqZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingDimOne", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiProjPrimeImageZ", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PTrdegAdjoinFrac", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffMinor", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreDivSupp", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTer", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBlockRatioAlg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_GeoNum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PMobiusAlgIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartScalingIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotIsUnitOfNumMem", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMultiHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZIntPoint", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffFrame", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagArith", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisExtra", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_BaseChange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocChartRatio", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsFurther", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreOverFinite", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRank", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_CardLeRingKrullDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRankFrac", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PConsequences", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBridge", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_OrderOfIntegral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_Multilin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_KerIsMultiHomogIdeal", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocLengthSum", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PCentreOverW", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_Contract", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_ArithVarZero_66a52303a152", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisSide", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRSlotAdd", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartDualRational", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIMultilin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSheetHessPSD", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_TableDegreeThreeBase", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_QuotientMapImageZInjective", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDeLeSemiPos", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogProdInt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LogNormDivSameOrbit", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartDetRatio", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisTail", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsMore", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinearQuotient", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PValCentreZ", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IntCastMemRegMaxAt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRankAdjoin", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PEvalKerKrullDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocIntegral", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_WeightedHomogeneous_PIntDomainDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsRegLimit", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotMemOfNonZeroDivisor", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ArithVarZero", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PGenFibreChartDeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBis", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingIntClosure", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PullWMemFibre", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagForms", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PTorusInvLevi", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRatioAlgDep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ContractMixedField", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingChartLoc", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagPull", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBCMult", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsRest", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFStep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NormSegreSameOrbit", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ArithSystem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRelAlgClosureFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_AevalNeZeroOfNotMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeOfHeightMapEqZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankAdjoinFrac", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagPivotIdentity", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZIntAdd", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PIntClosureLocFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRFormula", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIExists", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagFormDiv", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreIsolFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisMore", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOrd", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRankFracDegree", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRelBaseChange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCoordRatioDeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCoordFibreDeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWellDefined", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMinorsTrdeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_DeEqZeroOfSemiPosOff", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBaseRatioBasis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartRankAdjoin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDeSlotAdd", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsSide", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTail", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PfAtZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagFibre", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFVert", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAbsIntegrable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LogCardLocIdealUnitMul", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_POrbitCompNonvanish", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSymmRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ProjContract", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagPullI", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAddFirst", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleMultiHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PYYRatioBasis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsNormalise", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFnDegAdjoin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHorizontalImageZ", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsSheetPullW", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOrdOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ExistsIsSheetFinZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ProofOfNoethPow", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZeroSetNull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingPow", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PtsIntegralLogNormRat", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FunFieldLeLocRing", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWWArithVar", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHorizontalImageZIff", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotLtLtOfMemMinimalPrimes", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_UnitChartOperator", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ChartCongr", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagRatioBasis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LiftZComponent", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PAPrime", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocLength", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChoice", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterHironaka", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_AevalMemAdjoin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PWWRatioBasis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisFurther", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ContractMixed", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDegrees", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsAbsMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSwapCycles", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ArIntMul", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsMonoSemiPos", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinEmbed", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartFormsRational", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingFrac", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisRest", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingInj", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisLast", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFHoriz", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTerAlt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBaseChange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagRelevant", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogRenameCoordPow", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFinrankAdjoinRange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFSecRed", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffUnit", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisAlt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PHorizNotMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PAdjoinIndepRelfinrank", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PResExists", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleArith", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogOfPullWeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_DetRestrictScalarsEqZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingDimOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiProjPrimeImageZ", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PTrdegAdjoinFrac", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffMinor", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreDivSupp", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsTer", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBlockRatioAlg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_GeoNum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PMobiusAlgIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartScalingIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotIsUnitOfNumMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMultiHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PZIntPoint", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagOffFrame", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagArith", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisExtra", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_BaseChange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocChartRatio", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsFurther", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreOverFinite", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRank", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_CardLeRingKrullDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRankFrac", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PConsequences", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBridge", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_OrderOfIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleFibre", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_Multilin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_KerIsMultiHomogIdeal", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocLengthSum", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PCentreOverW", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_Contract", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_ArithVarZero_66a52303a152", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisSide", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRSlotAdd", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartDualRational", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIMultilin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSheetHessPSD", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_TableDegreeThreeBase", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ChangeOfModel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_QuotientMapImageZInjective", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDeLeSemiPos", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreBij", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LeviOfRealSmulRight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogProdInt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_LogNormDivSameOrbit", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PChartDetRatio", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisTail", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsMore", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLinearQuotient", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PValCentreZ", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IntCastMemRegMaxAt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocRankAdjoin", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PEvalKerKrullDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PSemilocIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_WeightedHomogeneous_PIntDomainDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPtsRegLimit", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotMemOfNonZeroDivisor", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ArithVarZero", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PGenFibreChartDeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBis", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingIntClosure", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PullWMemFibre", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagForms", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PTorusInvLevi", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRatioAlgDep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ContractMixedField", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PLocRingChartLoc", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagPull", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PBCMult", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsRest", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFStep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NormSegreSameOrbit", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "P2M_GroundTheory_Heights__Heights_Vertical_ChowFormSectionVertical_of_remaining_5e03cb94765d", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIUnique", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreProduct", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisTer", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ImageArithClosed", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreMult", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsAlt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PrimePairSetFirst", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFCoord", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleDim", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagPivotAlgIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagDiv", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHomogeneousOfIsMultiHomogOne", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmISymm", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_OfGenDeg", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FourierIntegralBound", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFibreMultiHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMinorsBaseChange", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotIsHorizontalOfDimOne", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagConeTrdeg", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmIUnique", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFibreProduct", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsBisTer", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ImageArithClosed", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PPFFibreMult", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PrimePairSetFirst", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFCoord", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_Assembly", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PProjBundleDim", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagPivotAlgIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagDiv", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsHomogeneousOfIsMultiHomogOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PThmISymm", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_OfGenDeg", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_FourierIntegralBound", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PFibreMultiHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagMinorsBaseChange", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_NotIsHorizontalOfDimOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PFlagConeTrdeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Cpt.vol_ne", "child": "Development_WeilBound_ThetaLifts_CartanFactorisation_CartanConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Cpt.vol_ne", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_FdEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Cpt.vol_ne", "child": "Development_WeilBound_ThetaLifts_FrameEstimates_SquareIntegrableWeilRange", "via": ["solution", "statement"]}
@@ -77309,11 +77309,11 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_AbelianFamilyHodgeLattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsEigAtIffOfIsDerivAt0", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCrdAlg", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDACapTodaVCut", "via": ["statement"]}
 {"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryDoubledBlockDiagOneStatement", "via": ["solution", "statement"]}
-{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
-{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
+{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
+{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "Development_WeilBound_ThetaLifts_LeviDeterminants_CharacterAdmissibility_BoxCancel", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "Development_WeilBound_ThetaLifts_LeviDeterminants_CharacterAdmissibility_DetConjMulVec", "via": ["solution", "statement"]}
-{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["statement"]}
+{"parent": "P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_BoxRosati", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_BoxRosati", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_BoxRosati", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_RosatiAdjPow", "via": ["statement"]}
@@ -79227,9 +79227,9 @@
 {"parent": "P2M_Formalism_L2_SG_Pf_ChiNHomPf_e_step__a5dd9c6d13c1", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NilradicalLatticeZMemSpan", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_SG_Pf_ChiNHomPf_e_step__a5dd9c6d13c1", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ChiNHomPf", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_SG_Pf_ChiNHomPf_e_step__a5dd9c6d13c1", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NormLinks", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Formalism_LocalToGlobal_Columns_PolyFnLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PredMemGamRanks", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExtUHInjective", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Formalism_LocalToGlobal_Columns_PolyFnLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PredMemGamRanks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.tdatY_tied", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExtUHInjective", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_pos_full", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_BranchScale", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_pos_full", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.lowerTieAt_pos_full", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_StdDual", "via": ["solution", "statement"]}
@@ -79252,15 +79252,15 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.G0.card_eq", "child": "Formalism.L2.Th1.F.EvenThetaIsogeny.card_eq", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SobolevEmbeddingDiscreteSeriesHilbertSchmidtStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SobolevEmbeddingDiscreteSeriesHilbertSchmidt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SobolevEmbeddingDiscreteSeriesHilbertSchmidtStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormDwLeSobNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IoEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DataNLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_CrystallineSubrepresentation", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EqTopOfSpanImage", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_WachLettersFree", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsBasisDD", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_UnitDualParts", "via": ["statement"]}
-{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_GammaStableInverse", "via": ["statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IoEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DataNLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_CrystallineSubrepresentation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EqTopOfSpanImage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_WachLettersFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsBasisDD", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_UnitDualParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WachTensor.exists_extend", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_GammaStableInverse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StepLaw.UnrOff.mul", "child": "Formalism.IndefR.FWT.IsModelBaseFrameFamily.mul", "via": ["statement"]}
 {"parent": "GlobalTheory.StepLaw.UnrOff.mul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnrOffOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StepLaw.UnrOff.mul", "child": "Formalism.L2.Host.HChar.TrivOn.mul", "via": ["statement"]}
@@ -82383,11 +82383,11 @@
 {"parent": "Formalism.L2.SG.Pf.BBTie.localization_le_of_le_localization", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_SiegelMassRatios_GramJoint", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.BBTie.localization_le_of_le_localization", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_EFSymmCont", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.BBTie.localization_le_of_le_localization", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsMulCommutativeCentRealUJ", "via": ["statement"]}
-{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjTransposeSignFormDiagEqSignedSumCol", "via": ["statement"]}
-{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_KoszulLowersPower", "via": ["statement"]}
-{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Formalism_RealPlaceAnalysis_SmoothOnGVIff", "via": ["statement"]}
-{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape", "via": ["statement"]}
+{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsMulCommutativeCentRealUJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjTransposeSignFormDiagEqSignedSumCol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_KoszulLowersPower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Formalism_RealPlaceAnalysis_SmoothOnGVIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousPhiPrV", "child": "Formalism_LocalToGlobal_Columns_RecLevelTop", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousPhiPrV", "child": "Formalism_LocalToGlobal_HermitianForms_DefsGH", "via": ["statement"]}
 {"parent": "GlobalTheory.SplitDetChar.char_norm", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
@@ -85365,13 +85365,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPointsOpenIntegralCover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPointsOpenIntegralCover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPointsOpenIntegralCover", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FibresSplitOfOpenImmersionCoverStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralMulRightOfCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsAuxiliaryPlaceNotMemFinset", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IntegralConjInnerMulInnerOfIsEmptyEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.FrobeniusOrbits.Final.real", "via": ["statement"]}
-{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIdempotentElemCharIdem", "via": ["statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralMulRightOfCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsAuxiliaryPlaceNotMemFinset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IntegralConjInnerMulInnerOfIsEmptyEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Formalism.FrobeniusOrbits.Final.real", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Orb.typeIdem_mul_real", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIdempotentElemCharIdem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnipB.intDiv_pow", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_UnipReal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnipB.intDiv_pow", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_UnipRat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KTrivLocal.kTriv_of_closed_fibre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsAffineOfQuasiAffine", "via": ["solution", "statement"]}
@@ -86753,26 +86753,26 @@
 {"parent": "GlobalTheory.CharVal.under_conjP", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_CharacterValueAtT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "GlobalTheory.BoxExpansion.main", "via": ["statement"]}
 {"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "GlobalTheory.ClosedFibreTerm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigIsoCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorsionPointQkStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigIsoCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorsionPointQkStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_EqOfIsPullF", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ThickenedPointToTorusExtensionGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsMonHomOfMul", "via": ["statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_EqOfIsPullF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ThickenedPointToTorusExtensionGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsMonHomOfMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "GlobalTheory.ThickDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkUOfIntegralTorsionPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBCorr", "via": ["statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkUOfIntegralTorsionPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBCorr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "GlobalTheory.ExtDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifPowOf3", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkDescendsAlongBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifPowOf3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_QkToAkDescendsAlongBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteTorsionExt.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitHecke.intM_tr", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSplitSupportedUnitaryComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitHecke.intM_tr", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CardKerSubspacesAndHeckePolyOfConvolutionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitHecke.intM_tr", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm", "via": ["solution", "statement"]}
@@ -89267,9 +89267,9 @@
 {"parent": "GlobalTheory.LevelRows3.eel_eq_typeSp3", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
 {"parent": "GlobalTheory.LevelRows3.eel_eq_typeSp3", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelRowsEqTypeVectorsOfLevel", "via": ["statement"]}
 {"parent": "GlobalTheory.LevelRows3.eel_eq_typeSp3", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLowLat", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualSkewHermitianLatticeSplitsHyperbolicPlan", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLowLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaneSkewSplit.form_skew", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfDualSkewHermitianLatticeSplitsHyperbolicPlan", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenbasisBaseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VecMulMapEqZero", "via": ["statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Xf.XiMoveP.tKc_apply", "child": "Formalism_LocalToGlobal_PairingIndexBounds_LatticeNormPowers_CloseUnitNorms_XiMove", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Xf.XiMoveP.tKc_apply", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
@@ -90240,9 +90240,9 @@
 {"parent": "GlobalTheory.QLog.Window.map_formalGroupLawCoboundaryOne_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantCoeffFrob", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QLog.Window.map_formalGroupLawCoboundaryOne_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QLog.Window.map_formalGroupLawCoboundaryOne_eq", "child": "GlobalTheory.IsBicharacter.map", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningSectionHomogeneousForm", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VanIdealHomog", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "GlobalTheory.ProjSpace.isAffineOpen_chart", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningSectionHomogeneousForm", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VanIdealHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6", "child": "GlobalTheory.ProjSpace.isAffineOpen_chart", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalEmbedding_of_remaining_2f74216f3498", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ArithSystem", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalEmbedding_of_remaining_2f74216f3498", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PRelAlgClosureFinite", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_VerticalEmbedding_of_remaining_2f74216f3498", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_AevalNeZeroOfNotMem", "via": ["statement"]}
@@ -93241,13 +93241,13 @@
 {"parent": "Formalism.IndefR.CxPass.BlockMetrics.majAt_scaleFrame", "child": "Formalism_BranchSandwichDivisors_StatementL", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.CxPass.BlockMetrics.majAt_scaleFrame", "child": "Formalism_LocalToGlobal_Divisibility_ProjLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.CxPass.BlockMetrics.majAt_scaleFrame", "child": "Formalism_LocalToGlobal_IndefiniteReal_CxPassSk", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PerCEmb", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism_LocalToGlobal_IndefiniteReal_ThPinsR", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.L2.Host.Frame.conj", "via": ["statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.L2.DIV.IsAbsIrrChar.conj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PerCEmb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism_LocalToGlobal_IndefiniteReal_ThPinsR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralMulConjSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilInner.om_inner", "child": "Formalism.L2.Host.Frame.conj", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.evY_mixed", "child": "Formalism_LocalToGlobal_GroupLattices_LevelGatherings_ComplSmulMapE", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.evY_mixed", "child": "Formalism_LocalToGlobal_Divisibility_DivisibilityProofs_TuplesP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.evY_mixed", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
@@ -94505,8 +94505,8 @@
 {"parent": "GlobalTheory.Mem.ReadTwist.finAf_mem_intU_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistPowUnitsOfUnderEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.ReadTwist.finAf_mem_intU_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinAfMemIntUIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.ReadTwist.finAf_mem_intU_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleCharacterTrivialOnLocalUnits", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.N.K.QS.qsAll", "child": "Formalism_AdmissibleDesigns_InertiaActsTrivially", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.K.QS.qsAll", "child": "Formalism_AdmissibleDesigns_CharacterTrivialWhereLattice", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.K.QS.qsAll", "child": "Formalism_AdmissibleDesigns_InertiaActsTrivially", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.K.QS.qsAll", "child": "Formalism_AdmissibleDesigns_CharacterTrivialWhereLattice", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k2772", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnitaryGroupNewtonLiftStep", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_MulSelfEqOneIffOfLinearOrderedCommGroupWithZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnitaryGroupNewtonLiftStep", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_EqZeroOfForallDvdPow", "via": ["statement"]}
@@ -94764,11 +94764,11 @@
 {"parent": "Formalism.L2.SG.Pf.Slab.isSFund_fundOf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_ComplexDoubleCoset", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.eq_of_pullW_eq", "child": "Formalism_LocalToGlobal_Columns_AtTLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.eq_of_pullW_eq", "child": "Formalism_LocalToGlobal_Columns_AtTOwedS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinCongMemLevEnv", "via": ["statement"]}
-{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}
-{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MulVecMemHatSwap", "via": ["statement"]}
+{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinCongMemLevEnv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HLatMove.hLat_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MulVecMemHatSwap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.division_height_bound_columns", "child": "Formalism_LocalToGlobal_Divisibility_DivisionHeightBoundColumns", "via": ["statement"]}
 {"parent": "Formalism.L2.DIV.division_height_bound_columns", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["statement"]}
 {"parent": "Formalism.L2.DIV.division_height_bound_columns", "child": "Formalism_LocalToGlobal_Columns_RowFormsRat", "via": ["statement"]}
@@ -95170,9 +95170,9 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_inUJ_mul_331465ab14e9", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsSmoothVec", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_inUJ_mul_331465ab14e9", "child": "GlobalTheory.KTypeExists.inUJ_mul", "via": ["statement"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_inUJ_mul_331465ab14e9", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_PolyGrowthOfIsometricOnK", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincareDuality_Devissage", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_IsDiscreteRepResHomCoindRes", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincareDuality_Devissage", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_Natural", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.nsmul_compactCohomologyRes_eq_zero", "child": "GroundTheory_ProfiniteCohomology_PoincarePairs_IsDiscreteRepResHomCoindRes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistPlaces.mem_QE_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SubOneMemMapOfEq", "via": ["statement"]}
 {"parent": "GlobalTheory.TwistPlaces.mem_QE_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteAdeleBaseChangeEquiv", "via": ["statement"]}
 {"parent": "GlobalTheory.TwistPlaces.mem_QE_iff", "child": "Formalism_LocalToGlobal_Columns_RowForms", "via": ["statement"]}
@@ -96603,13 +96603,13 @@
 {"parent": "Formalism.L2.DIV.colFace_fact", "child": "Formalism_LocalToGlobal_Divisibility_LiftLatLemmas", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2344", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PosCoreQ", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SliceCompactSupportCoefficient", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IsLawOfOfMatch", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_StarRingExtOfStar", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_UniversalJetsReindexFin", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_UniversalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalGroupLawChartFiniteHeightSpecialFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_FiniteHeightFormalGroupUniformisedModel", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IsLawOfOfMatch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_StarRingExtOfStar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_UniversalJetsReindexFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_UniversalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalGroupLawChartFiniteHeightSpecialFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_FiniteHeightFormalGroupUniformisedModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceFinHt.finHt_of_good", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k4128", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3913", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.B.P.thick_onto", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_IsCompl", "via": ["solution", "statement"]}
@@ -98081,11 +98081,11 @@
 {"parent": "GlobalTheory.ParHecke.CosetSubL.int_of_KO", "child": "Formalism_LocalToGlobal_Columns_HeckeSp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ParHecke.CosetSubL.int_of_KO", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SumIntegralIndicatorCosetsSubspacesContaining", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ParHecke.CosetSubL.int_of_KO", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCoType", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_AmpTrans", "via": ["statement"]}
-{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_AmpBig", "via": ["statement"]}
-{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_TraceIntegralEstimates_AmpCell", "via": ["statement"]}
-{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_AmpOrbClosed", "via": ["statement"]}
-{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_TraceIntegralEstimates_AmpFinal", "via": ["statement"]}
+{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_AmpTrans", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_AmpBig", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_TraceIntegralEstimates_AmpCell", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_AmpOrbClosed", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.S.Pv.AmpFinal.ampOrbU_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_TraceIntegralEstimates_AmpFinal", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.CxPass.In3.eMat_eq", "child": "Formalism_LocalToGlobal_IndefiniteReal_CutPassage3SOfSteps", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.CxPass.In3.eMat_eq", "child": "Formalism_LocalToGlobal_IndefiniteReal_InBlock", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.CxPass.In3.eMat_eq", "child": "Formalism.IndefR.CxPass.In.eMat_eq", "via": ["statement"]}
@@ -99171,18 +99171,18 @@
 {"parent": "GlobalTheory.Proof.lattice_normal_form_coordinates.isLattice_map", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnipotentCharacterArgumentMulStabilizer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Proof.lattice_normal_form_coordinates.isLattice_map", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Proof.lattice_normal_form_coordinates.isLattice_map", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NormalFormAtPrime", "via": ["solution", "statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveEndoAll", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FormalExponentialAgree", "via": ["statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveEndoAll", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_FormalExponentialAgree", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "P2M_Formalism_InvariantFactorPaths_G7_LogarithmEquivalence_integral_subst__564f1f6f92b9", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_ThetaLogCoordinates_UniformThetaSubstitution_FinalS", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_FormalGroupLawFirstHalfHolds", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_StatementModel", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_GenusOneModelExistsLattice", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_FlowTwoTorsionWp", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_Points", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FormalGroupCommon_ExpLog", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GenusOneWittExistsOf", "via": ["statement"]}
-{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_AdditionIdentityOfSigmaFormulaUnit", "via": ["statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_ThetaLogCoordinates_UniformThetaSubstitution_FinalS", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_FormalGroupLawFirstHalfHolds", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_StatementModel", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_GenusOneModelExistsLattice", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_FlowTwoTorsionWp", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_Points", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FormalGroupCommon_ExpLog", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GenusOneWittExistsOf", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_L2_KerInert_ModelP_integral_subst__a12b53210637", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_AdditionIdentityOfSigmaFormulaUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralCombination.exists_integral_comb", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralCombination.exists_integral_comb", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsDivOfExpandsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralCombination.exists_integral_comb", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["solution", "statement"]}
@@ -99707,12 +99707,12 @@
 {"parent": "GlobalTheory.Diag.PG.Wit.twoPow_mul_twoPow", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_RankRecordRowDimensionZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Diag.PG.Wit.twoPow_mul_twoPow", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_SmallHostRootDiscriminantLe", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k3562", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendAndMean", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeightedNormSquareRows", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankEqTwoMul", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendAndMean", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeightedNormSquareRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankEqTwoMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceWeights.exists_weights", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.compInf_sgI_self", "child": "Development_WeilBound_ThetaLifts_TowerModels_LeviAlg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.compInf_sgI_self", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_PlaneRemovalConfiguration", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKG.Tow.Levi.compInf_sgI_self", "child": "Development_WeilBound_ThetaLifts_TowerModels_LeviAd", "via": ["solution", "statement"]}

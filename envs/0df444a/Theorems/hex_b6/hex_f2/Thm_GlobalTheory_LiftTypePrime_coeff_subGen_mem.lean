@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f2.Thm_GlobalTheory_LiftTypePrime_coeff_subGen_mem
 -- name    : GlobalTheory.LiftTypePrime.coeff_subGen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:27.202636+00:00
 -- url     : https://prove2.me/theorems/b6f26be6-b6a2-5c9a-97cc-93a645d6fb82

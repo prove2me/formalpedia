@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_56.Thm_PositivityTheory_Lord_dedekindZeta_eq_exp
 -- name    : PositivityTheory.Lord.dedekindZeta_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:40.033482+00:00
 -- url     : https://prove2.me/theorems/4a567fb7-1a97-5698-b9bb-5a0b7b40b286

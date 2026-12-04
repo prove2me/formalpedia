@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_87.Thm_GlobalTheory_KerT_Bar_rho_inv_apply
 -- name    : GlobalTheory.KerT.Bar.rho_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:16.85447+00:00
 -- url     : https://prove2.me/theorems/02870958-bbc2-5444-a391-d12866603e10

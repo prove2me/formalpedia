@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_GlobalTheory_PMon_DRvec_ratCocycle_trivial
 -- name    : GlobalTheory.PMon.DRvec.ratCocycle_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:54.995476+00:00
 -- url     : https://prove2.me/theorems/b6dbf794-cc57-59a7-b906-544d26c37a61

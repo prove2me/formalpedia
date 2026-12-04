@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5b.Thm_GlobalTheory_LevelUnif_le_exp_sub_one
 -- name    : GlobalTheory.LevelUnif.le_exp_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:54.556176+00:00
 -- url     : https://prove2.me/theorems/8d5b4d70-6b05-53ff-9b62-99dbf4b1db12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f0.Thm_PositivityTheory_RSHS_LocalComponentTwist_tensorForms_le_iSup
 -- name    : PositivityTheory.RSHS.LocalComponentTwist.tensorForms_le_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:20.624683+00:00
 -- url     : https://prove2.me/theorems/b5f04f3b-e1c5-587d-bc49-12651f701c84

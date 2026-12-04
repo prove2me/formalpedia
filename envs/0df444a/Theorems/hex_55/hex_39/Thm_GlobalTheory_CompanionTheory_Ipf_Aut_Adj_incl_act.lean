@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_39.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_incl_act
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.incl_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:31.963314+00:00
 -- url     : https://prove2.me/theorems/55392064-806d-5998-9b73-912e20ea0d11

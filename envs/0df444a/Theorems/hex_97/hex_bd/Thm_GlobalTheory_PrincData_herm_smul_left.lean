@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bd.Thm_GlobalTheory_PrincData_herm_smul_left
 -- name    : GlobalTheory.PrincData.herm_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:19.668935+00:00
 -- url     : https://prove2.me/theorems/97bdd498-3291-5da5-b4d8-5838fb68cd74

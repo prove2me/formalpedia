@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3c.Thm_GlobalTheory_boxRosati
 -- name    : GlobalTheory.boxRosati
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:15.881363+00:00
 -- url     : https://prove2.me/theorems/a93c2bff-04bd-51a1-a507-a8339f8115cd

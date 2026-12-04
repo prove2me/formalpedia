@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_10.Thm_GlobalTheory_UnrChar_exists_powOn
 -- name    : GlobalTheory.UnrChar.exists_powOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:59.845508+00:00
 -- url     : https://prove2.me/theorems/85101199-7d55-5188-9cc4-1141a63b7380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cd.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_GaussEsym_esymm_map_mul
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.GaussEsym.esymm_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:08:52.150083+00:00
 -- url     : https://prove2.me/theorems/50cd3db8-ec9f-57d1-a474-0f4d9f0f4b01

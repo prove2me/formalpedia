@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.PlaceRed.mem_max_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T10:29:20.409718+00:00
+-- url     : https://prove2.me/submissions/0ba46663-b60f-476e-b2ce-cbd7c95e576a
+
+import Mathlib
+import Definitions.hex_0a.hex_fb.Def_ReciprocityTheory_Automorphisms_PlaceA
+import Definitions.hex_a2.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq
+import Definitions.hex_ae.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv
+import Definitions.hex_7a.hex_36.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DegreeOnePrimeReductionSplitPlaceDictionary
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix GlobalTheory.IndefiniteRowSideFullHecke.RestrictedTensorSplitting GlobalTheory.PlaceTensor
+open scoped TensorProduct ComplexOrder
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+noncomputable section
+open GlobalTheory GlobalTheory.PlaceRed
+variable {F : Type} [Field F] [NumberField F] {v : HeightOneSpectrum (𝓞 F)}
+namespace GlobalTheory.PlaceRed
+theorem _root_.solution (a : v.adicCompletionIntegers F) :
+    IsLocalRing.residue (v.adicCompletionIntegers F) a = 0 ↔ Valued.v (a : v.adicCompletion F) < 1 := by
+  rw [IsLocalRing.residue_eq_zero_iff]
+  exact Valuation.mem_maximalIdeal_iff (v := (Valued.v : Valuation (v.adicCompletion F) _))
+end GlobalTheory.PlaceRed

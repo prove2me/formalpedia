@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0d.Thm_GlobalTheory_Mem_Col2_IndEq_toMatrix_unitary
 -- name    : GlobalTheory.Mem.Col2.IndEq.toMatrix_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:06.198577+00:00
 -- url     : https://prove2.me/theorems/ac0d70a2-0505-5df5-a71c-8dab6ce54ec4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0c.Thm_GlobalTheory_DRMat_invariant_coord_bounds
 -- name    : GlobalTheory.DRMat.invariant_coord_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:11.93678+00:00
 -- url     : https://prove2.me/theorems/6d0c88a7-0d18-5835-abd6-7fbed6046385

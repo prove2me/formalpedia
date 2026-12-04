@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d2.Thm_GlobalTheory_T_heckeCharRestrictMaxReal_val_eq_prod_above
 -- name    : GlobalTheory.T.heckeCharRestrictMaxReal_val_eq_prod_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:49:18.156585+00:00
 -- url     : https://prove2.me/theorems/3bd23ee1-5cbf-57df-b0ad-b3f4cf15d396

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9d.Thm_GlobalTheory_IoInj_idem_ne_zero
 -- name    : GlobalTheory.IoInj.idem_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:06.574903+00:00
 -- url     : https://prove2.me/theorems/629dbe62-b616-5b76-8b7e-7cf49d18585d

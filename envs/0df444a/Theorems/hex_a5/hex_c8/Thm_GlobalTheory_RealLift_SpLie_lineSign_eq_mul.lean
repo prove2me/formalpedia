@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c8.Thm_GlobalTheory_RealLift_SpLie_lineSign_eq_mul
 -- name    : GlobalTheory.RealLift.SpLie.lineSign_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:02.233215+00:00
 -- url     : https://prove2.me/theorems/a5c830fd-9886-5043-a3a4-286c422c2ac3

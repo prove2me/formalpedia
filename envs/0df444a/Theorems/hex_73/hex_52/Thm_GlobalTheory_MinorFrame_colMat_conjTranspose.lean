@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_52.Thm_GlobalTheory_MinorFrame_colMat_conjTranspose
 -- name    : GlobalTheory.MinorFrame.colMat_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:16.66325+00:00
 -- url     : https://prove2.me/theorems/735258d3-896b-50a1-9ab0-8a0ac25ac684

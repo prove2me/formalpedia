@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_47.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_ideleClassNorm_eq_map
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_ideleClassNorm_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:22:34.799626+00:00
 -- url     : https://prove2.me/theorems/96479f28-ebfc-54b3-8d8f-1ec1530c5531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_GlobalTheory_Mem_HD_RamBoth_aboveF_eq_pair
 -- name    : GlobalTheory.Mem.HD.RamBoth.aboveF_eq_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:29.710487+00:00
 -- url     : https://prove2.me/theorems/e347d25b-a30e-5ebe-ac23-6a9c397fedf5

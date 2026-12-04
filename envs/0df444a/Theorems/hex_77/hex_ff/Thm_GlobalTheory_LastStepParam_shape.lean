@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ff.Thm_GlobalTheory_LastStepParam_shape
 -- name    : GlobalTheory.LastStepParam.shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:52.242367+00:00
 -- url     : https://prove2.me/theorems/77ff6c48-a94a-5ef8-8600-7860cd186574

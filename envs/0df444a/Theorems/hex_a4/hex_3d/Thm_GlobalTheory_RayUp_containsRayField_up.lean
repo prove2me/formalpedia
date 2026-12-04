@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3d.Thm_GlobalTheory_RayUp_containsRayField_up
 -- name    : GlobalTheory.RayUp.containsRayField_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:54.789793+00:00
 -- url     : https://prove2.me/theorems/a43dec9a-07af-57e3-959f-03d7cb6607f8

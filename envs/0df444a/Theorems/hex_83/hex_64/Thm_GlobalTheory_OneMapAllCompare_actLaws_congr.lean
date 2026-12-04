@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_64.Thm_GlobalTheory_OneMapAllCompare_actLaws_congr
 -- name    : GlobalTheory.OneMapAllCompare.actLaws_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:45:45.396482+00:00
 -- url     : https://prove2.me/theorems/8364844a-619d-5c0e-adfa-4459aef63c92

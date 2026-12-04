@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ed.Thm_GlobalTheory_PolyRoot_key_exp
 -- name    : GlobalTheory.PolyRoot.key_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:30.34765+00:00
 -- url     : https://prove2.me/theorems/38ed5051-d336-51a5-aa98-ea228167f7da

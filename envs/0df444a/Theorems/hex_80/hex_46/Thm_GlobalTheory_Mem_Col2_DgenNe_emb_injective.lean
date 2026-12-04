@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_46.Thm_GlobalTheory_Mem_Col2_DgenNe_emb_injective
 -- name    : GlobalTheory.Mem.Col2.DgenNe.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:18.23952+00:00
 -- url     : https://prove2.me/theorems/8046be41-4e50-5372-b4b3-a172544f9048

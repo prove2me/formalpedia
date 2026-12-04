@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e9.Thm_GroundTheory_ProfCoh_exists_coindInvQuotToInvariants_eq
 -- name    : GroundTheory.ProfCoh.exists_coindInvQuotToInvariants_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:47:40.932098+00:00
 -- url     : https://prove2.me/theorems/9fe92c02-cb07-51f6-9ff9-2015b8e71f24

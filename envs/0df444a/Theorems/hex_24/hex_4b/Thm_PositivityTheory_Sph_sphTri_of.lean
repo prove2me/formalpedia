@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4b.Thm_PositivityTheory_Sph_sphTri_of
 -- name    : PositivityTheory.Sph.sphTri_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:15.249496+00:00
 -- url     : https://prove2.me/theorems/244b17e6-a2ba-541d-98af-fe80e94e0ddc

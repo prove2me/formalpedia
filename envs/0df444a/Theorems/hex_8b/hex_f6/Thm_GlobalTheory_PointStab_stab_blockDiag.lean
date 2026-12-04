@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f6.Thm_GlobalTheory_PointStab_stab_blockDiag
 -- name    : GlobalTheory.PointStab.stab_blockDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:11.664483+00:00
 -- url     : https://prove2.me/theorems/8bf65be4-fe71-5a66-8509-5c4b957cac82

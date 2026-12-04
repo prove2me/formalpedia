@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e1.Thm_Formalism_L2_KerInert_FrLocB_hK_smul_right
 -- name    : Formalism.L2.KerInert.FrLocB.hK_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:58.492824+00:00
 -- url     : https://prove2.me/theorems/cfe14ed6-3ae3-5aa9-8c24-2f4eca32ec14

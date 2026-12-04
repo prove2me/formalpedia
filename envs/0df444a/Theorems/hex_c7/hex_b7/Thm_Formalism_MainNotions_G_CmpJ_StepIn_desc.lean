@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b7.Thm_Formalism_MainNotions_G_CmpJ_StepIn_desc
 -- name    : Formalism.MainNotions.G.CmpJ.StepIn.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:27:30.103408+00:00
 -- url     : https://prove2.me/theorems/c7b7b052-25db-5222-9606-e6780aa4afd2

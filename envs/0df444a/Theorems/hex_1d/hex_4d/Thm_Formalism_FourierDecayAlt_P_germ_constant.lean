@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4d.Thm_Formalism_FourierDecayAlt_P_germ_constant
 -- name    : Formalism.FourierDecayAlt.P.germ_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:14:35.562032+00:00
 -- url     : https://prove2.me/theorems/1d4dd388-d733-5013-b77c-348da5160a31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_21.Thm_GlobalTheory_exists_mulEquiv_points_of_isPowGrp
 -- name    : GlobalTheory.exists_mulEquiv_points_of_isPowGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:48.194289+00:00
 -- url     : https://prove2.me/theorems/c521fcb3-5d97-596c-b96d-fac501f999aa

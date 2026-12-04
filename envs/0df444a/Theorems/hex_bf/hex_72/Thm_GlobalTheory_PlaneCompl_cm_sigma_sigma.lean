@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_72.Thm_GlobalTheory_PlaneCompl_cm_sigma_sigma
 -- name    : GlobalTheory.PlaneCompl.cm_sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:28.556532+00:00
 -- url     : https://prove2.me/theorems/bf72472e-1b9c-5a16-b512-e41fd79fa876

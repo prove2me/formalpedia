@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3d.Thm_GlobalTheory_LiftDat_frMapAdj_partAt_actO_finW
 -- name    : GlobalTheory.LiftDat.frMapAdj_partAt_actO_finW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:07.833833+00:00
 -- url     : https://prove2.me/theorems/c63d520d-fd15-57bd-bbf8-98292e814611

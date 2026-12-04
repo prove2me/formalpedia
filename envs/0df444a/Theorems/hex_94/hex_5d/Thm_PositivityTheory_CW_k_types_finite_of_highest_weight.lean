@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_PositivityTheory_CW_k_types_finite_of_highest_weight
 -- name    : PositivityTheory.CW.k_types_finite_of_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:12:23.103859+00:00
 -- url     : https://prove2.me/theorems/945dca22-f3ea-5764-b52b-ca66c856b22f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_82.Thm_GlobalTheory_PMon_ResR_iota_q_eq
 -- name    : GlobalTheory.PMon.ResR.iota_q_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:16.509705+00:00
 -- url     : https://prove2.me/theorems/ed8294ec-a20a-56c4-97e9-790e603f7ee0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c5.Thm_GlobalTheory_TrivDescentCompare_biTriv_of_cubTriv
 -- name    : GlobalTheory.TrivDescentCompare.biTriv_of_cubTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:47.503101+00:00
 -- url     : https://prove2.me/theorems/d0c508d0-b827-5148-9a9a-6d1bf9731509

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_23.Thm_GlobalTheory_RootOfUnityFn_exists_character
 -- name    : GlobalTheory.RootOfUnityFn.exists_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:20.559622+00:00
 -- url     : https://prove2.me/theorems/c5230dc5-9aaf-5ec3-915f-db144be9aad5

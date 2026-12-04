@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1a.Thm_GlobalTheory_MuLift_cA_cA
 -- name    : GlobalTheory.MuLift.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:11.553956+00:00
 -- url     : https://prove2.me/theorems/fa1a8266-23be-5a67-ae2a-4087a8cbbc02

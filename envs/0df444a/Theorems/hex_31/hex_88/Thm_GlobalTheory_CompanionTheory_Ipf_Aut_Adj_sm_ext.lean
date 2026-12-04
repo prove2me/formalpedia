@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_88.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_sm_ext
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.sm_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:13.71383+00:00
 -- url     : https://prove2.me/theorems/3188ce1d-f28d-5d43-821a-3d41dfa54746

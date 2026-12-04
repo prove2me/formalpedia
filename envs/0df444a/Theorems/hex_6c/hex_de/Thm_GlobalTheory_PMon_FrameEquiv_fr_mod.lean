@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_de.Thm_GlobalTheory_PMon_FrameEquiv_fr_mod
 -- name    : GlobalTheory.PMon.FrameEquiv.fr_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:43.508942+00:00
 -- url     : https://prove2.me/theorems/6cde88c7-e90c-5a64-85aa-1e3fa791a70f

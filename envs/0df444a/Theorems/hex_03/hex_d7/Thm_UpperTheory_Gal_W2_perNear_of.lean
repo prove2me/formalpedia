@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_UpperTheory_Gal_W2_perNear_of
 -- name    : UpperTheory.Gal.W2.perNear_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:20.27933+00:00
 -- url     : https://prove2.me/theorems/03d7998f-0880-593f-b682-8d540214b6ca

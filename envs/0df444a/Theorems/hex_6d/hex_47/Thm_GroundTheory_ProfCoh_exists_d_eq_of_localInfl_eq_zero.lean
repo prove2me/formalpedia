@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_47.Thm_GroundTheory_ProfCoh_exists_d_eq_of_localInfl_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_d_eq_of_localInfl_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:13.059588+00:00
 -- url     : https://prove2.me/theorems/6d47a67b-8274-5140-a793-7c15432b70c2

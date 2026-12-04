@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2d.Thm_GlobalTheory_Mem_Col2_TypeLev_locL_eq
 -- name    : GlobalTheory.Mem.Col2.TypeLev.locL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:01.49632+00:00
 -- url     : https://prove2.me/theorems/ec2d7836-5881-596a-a9c3-62f6e2d0397b

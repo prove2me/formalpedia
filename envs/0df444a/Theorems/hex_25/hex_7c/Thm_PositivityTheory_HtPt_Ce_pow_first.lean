@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7c.Thm_PositivityTheory_HtPt_Ce_pow_first
 -- name    : PositivityTheory.HtPt.Ce.pow_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:44.977801+00:00
 -- url     : https://prove2.me/theorems/257c59e6-b4ee-5adb-b61a-20cddf84cd8c

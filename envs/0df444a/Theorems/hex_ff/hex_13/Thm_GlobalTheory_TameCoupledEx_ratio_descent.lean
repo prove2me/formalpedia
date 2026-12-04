@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_13.Thm_GlobalTheory_TameCoupledEx_ratio_descent
 -- name    : GlobalTheory.TameCoupledEx.ratio_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:41:55.321277+00:00
 -- url     : https://prove2.me/theorems/ff13fde5-9c55-53ff-9bfb-1d6fcdb25b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_dc.Thm_GlobalTheory_ArtinSchreierTilt_mem_span_pow_OC
 -- name    : GlobalTheory.ArtinSchreierTilt.mem_span_pow_OC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:28.085323+00:00
 -- url     : https://prove2.me/theorems/3cdc96cf-6ea4-5323-9ce4-c84a969eb51c

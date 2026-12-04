@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_50.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_exists_exponent
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.exists_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:09.190624+00:00
 -- url     : https://prove2.me/theorems/5e5019b8-85c5-5542-81ac-381dd56ab092

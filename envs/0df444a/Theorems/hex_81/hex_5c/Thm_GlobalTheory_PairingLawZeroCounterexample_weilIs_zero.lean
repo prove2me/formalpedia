@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5c.Thm_GlobalTheory_PairingLawZeroCounterexample_weilIs_zero
 -- name    : GlobalTheory.PairingLawZeroCounterexample.weilIs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:01.830532+00:00
 -- url     : https://prove2.me/theorems/815cb236-a058-59c6-bb0f-34e4564728ef

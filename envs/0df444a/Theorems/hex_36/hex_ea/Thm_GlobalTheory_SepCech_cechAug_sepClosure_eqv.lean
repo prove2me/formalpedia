@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ea.Thm_GlobalTheory_SepCech_cechAug_sepClosure_eqv
 -- name    : GlobalTheory.SepCech.cechAug_sepClosure_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:40.08362+00:00
 -- url     : https://prove2.me/theorems/36ea64a8-f986-5309-b77b-e2a9449b7891

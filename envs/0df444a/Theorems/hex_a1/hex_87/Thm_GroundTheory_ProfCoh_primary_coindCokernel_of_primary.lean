@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GroundTheory_ProfCoh_primary_coindCokernel_of_primary
 -- name    : GroundTheory.ProfCoh.primary_coindCokernel_of_primary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:18.286625+00:00
 -- url     : https://prove2.me/theorems/a18752ab-5424-59c9-bbd6-ef972dd1e421

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_36.Thm_GlobalTheory_KFixIrr_LowStable_deg_pderiv_X
 -- name    : GlobalTheory.KFixIrr.LowStable.deg_pderiv_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:13.050004+00:00
 -- url     : https://prove2.me/theorems/8b361cf9-fa2b-548f-b7d7-e512f48d67cb

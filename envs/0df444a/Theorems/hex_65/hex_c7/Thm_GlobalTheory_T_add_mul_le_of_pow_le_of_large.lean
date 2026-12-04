@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c7.Thm_GlobalTheory_T_add_mul_le_of_pow_le_of_large
 -- name    : GlobalTheory.T.add_mul_le_of_pow_le_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:27.35737+00:00
 -- url     : https://prove2.me/theorems/65c71bf7-6997-5405-bde1-d43482c67377

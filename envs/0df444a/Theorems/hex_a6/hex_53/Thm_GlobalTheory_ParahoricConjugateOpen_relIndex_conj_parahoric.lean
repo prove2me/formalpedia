@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_53.Thm_GlobalTheory_ParahoricConjugateOpen_relIndex_conj_parahoric
 -- name    : GlobalTheory.ParahoricConjugateOpen.relIndex_conj_parahoric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:32:11.838124+00:00
 -- url     : https://prove2.me/theorems/a653f34e-3bf0-5687-8929-df97b8b515df

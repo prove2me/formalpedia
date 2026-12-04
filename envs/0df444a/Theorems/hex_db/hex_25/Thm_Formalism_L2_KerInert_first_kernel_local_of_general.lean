@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_25.Thm_Formalism_L2_KerInert_first_kernel_local_of_general
 -- name    : Formalism.L2.KerInert.first_kernel_local_of_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:17:33.505416+00:00
 -- url     : https://prove2.me/theorems/db2516ea-9bc4-5051-9924-c5032b9f35a0

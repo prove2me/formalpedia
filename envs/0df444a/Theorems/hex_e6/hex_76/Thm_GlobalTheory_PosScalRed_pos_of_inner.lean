@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_76.Thm_GlobalTheory_PosScalRed_pos_of_inner
 -- name    : GlobalTheory.PosScalRed.pos_of_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:55.589798+00:00
 -- url     : https://prove2.me/theorems/e676ce7f-9db1-5995-9906-fa1bc032e842

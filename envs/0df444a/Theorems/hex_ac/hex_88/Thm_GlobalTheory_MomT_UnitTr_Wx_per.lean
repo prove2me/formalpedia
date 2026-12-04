@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_GlobalTheory_MomT_UnitTr_Wx_per
 -- name    : GlobalTheory.MomT.UnitTr.Wx_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:41.670925+00:00
 -- url     : https://prove2.me/theorems/ac8834fb-482d-5593-aad1-cf719aac9ebf

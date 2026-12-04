@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_89.Thm_GlobalTheory_LiveDescent_l_mem_maximalIdeal
 -- name    : GlobalTheory.LiveDescent.l_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:52.204529+00:00
 -- url     : https://prove2.me/theorems/848939bb-6881-5ddc-aab7-b0e6c1c40dc2

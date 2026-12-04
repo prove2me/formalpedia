@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c0.Thm_GlobalTheory_ResLoc_exists_thetaT_ne
 -- name    : GlobalTheory.ResLoc.exists_thetaT_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:07.961057+00:00
 -- url     : https://prove2.me/theorems/5bc0fb86-0e67-5e36-b268-d801aac11a24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_22.Thm_Formalism_FourierDecayAlt_P_GermRateSplit_top_core
 -- name    : Formalism.FourierDecayAlt.P.GermRateSplit.top_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:11:39.958493+00:00
 -- url     : https://prove2.me/theorems/9c22c6bd-afd8-5ac1-928f-e0a5c0238e46

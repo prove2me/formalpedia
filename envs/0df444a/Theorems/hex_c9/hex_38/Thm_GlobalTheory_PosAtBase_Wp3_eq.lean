@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_38.Thm_GlobalTheory_PosAtBase_Wp3_eq
 -- name    : GlobalTheory.PosAtBase.Wp3_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:01.280249+00:00
 -- url     : https://prove2.me/theorems/c9380520-4002-5c7a-bace-16b3f41019e2

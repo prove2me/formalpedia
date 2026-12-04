@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_GlobalTheory_Unfold_KeyIff_key_eq_iff
 -- name    : GlobalTheory.Unfold.KeyIff.key_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:51:17.174785+00:00
 -- url     : https://prove2.me/theorems/cdb11166-3fc0-5c88-a946-359a326f2352

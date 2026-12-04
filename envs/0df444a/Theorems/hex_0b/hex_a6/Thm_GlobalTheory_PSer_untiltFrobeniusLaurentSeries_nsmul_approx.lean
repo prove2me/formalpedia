@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a6.Thm_GlobalTheory_PSer_untiltFrobeniusLaurentSeries_nsmul_approx
 -- name    : GlobalTheory.PSer.untiltFrobeniusLaurentSeries_nsmul_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:04.585497+00:00
 -- url     : https://prove2.me/theorems/0ba6dcea-ea0d-54a9-a4f3-0a4f86f28a7e

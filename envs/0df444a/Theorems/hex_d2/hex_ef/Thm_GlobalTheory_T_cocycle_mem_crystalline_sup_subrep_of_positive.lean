@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_GlobalTheory_T_cocycle_mem_crystalline_sup_subrep_of_positive
 -- name    : GlobalTheory.T.cocycle_mem_crystalline_sup_subrep_of_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:08:01.203891+00:00
 -- url     : https://prove2.me/theorems/d2ef9426-ea73-5538-b834-8d17502cb399

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ae.Thm_GlobalTheory_T_exists_teichmuller_lower_gaussNorm_of_locally_monomial
 -- name    : GlobalTheory.T.exists_teichmuller_lower_gaussNorm_of_locally_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:30.391238+00:00
 -- url     : https://prove2.me/theorems/b7ae283e-20f0-50e4-9a29-464fdb136d47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_10.Thm_GlobalTheory_JSW_sum_lieCoord
 -- name    : GlobalTheory.JSW.sum_lieCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:31.62321+00:00
 -- url     : https://prove2.me/theorems/bf10723d-7358-546c-b86e-5a8595f99870

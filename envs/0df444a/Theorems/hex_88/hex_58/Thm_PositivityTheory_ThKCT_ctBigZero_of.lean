@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_58.Thm_PositivityTheory_ThKCT_ctBigZero_of
 -- name    : PositivityTheory.ThKCT.ctBigZero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:37:44.543678+00:00
 -- url     : https://prove2.me/theorems/8858c6b4-f843-52fe-8de2-ab5a4007d3c4

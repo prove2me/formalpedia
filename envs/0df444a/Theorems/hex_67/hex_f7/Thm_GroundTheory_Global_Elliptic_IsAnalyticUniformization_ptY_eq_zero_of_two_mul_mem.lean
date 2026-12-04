@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f7.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_ptY_eq_zero_of_two_mul_mem
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.ptY_eq_zero_of_two_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:36.055297+00:00
 -- url     : https://prove2.me/theorems/67f75bfc-b9bb-521b-9b67-0b75cbaf2250

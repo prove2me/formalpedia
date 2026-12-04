@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c6.Thm_GlobalTheory_CompanionTheory_CMMirror_transpose_mem_unitary
 -- name    : GlobalTheory.CompanionTheory.CMMirror.transpose_mem_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:48.664477+00:00
 -- url     : https://prove2.me/theorems/d4c69445-df0e-5537-9c94-1c9528cf7692

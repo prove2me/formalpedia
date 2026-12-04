@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_45.Thm_GlobalTheory_T_discreteSeries_testData_large_gaps_integrable
 -- name    : GlobalTheory.T.discreteSeries_testData_large_gaps_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:00.000802+00:00
 -- url     : https://prove2.me/theorems/7a45805a-a9b0-59fc-ae5e-4566fdb248b8

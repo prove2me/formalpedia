@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a1.Thm_Gp91_GlobalTheory_T_bessel_orbital_integral_integrable_and_eq_smul
 -- name    : Gp91.GlobalTheory.T.bessel_orbital_integral_integrable_and_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:23:00.74558+00:00
 -- url     : https://prove2.me/theorems/6ca1b92a-78e7-5c54-ac9d-6efabfdef083

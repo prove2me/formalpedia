@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_63.Thm_GlobalTheory_QuotientMax_rate_pos
 -- name    : GlobalTheory.QuotientMax.rate_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:46.205482+00:00
 -- url     : https://prove2.me/theorems/b863c063-3fe8-588c-a802-3f461e0adcdd

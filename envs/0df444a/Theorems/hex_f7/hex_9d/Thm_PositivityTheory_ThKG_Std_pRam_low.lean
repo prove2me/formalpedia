@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9d.Thm_PositivityTheory_ThKG_Std_pRam_low
 -- name    : PositivityTheory.ThKG.Std.pRam_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:26.428072+00:00
 -- url     : https://prove2.me/theorems/f79d8ea8-5a06-53b8-9976-109c16c296f0

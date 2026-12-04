@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_67.Thm_GlobalTheory_LatticeLocal_idem_inr_mul
 -- name    : GlobalTheory.LatticeLocal.idem_inr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:13.865887+00:00
 -- url     : https://prove2.me/theorems/0f673f06-94c7-5a52-925e-623d6430a3b2

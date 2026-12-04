@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_75.Thm_GlobalTheory_PeakWeight_margin_num
 -- name    : GlobalTheory.PeakWeight.margin_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:16.454252+00:00
 -- url     : https://prove2.me/theorems/16750930-abd9-59e3-acc2-a975d0bde1df

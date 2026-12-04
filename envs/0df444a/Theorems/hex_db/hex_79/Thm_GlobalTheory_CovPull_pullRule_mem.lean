@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_79.Thm_GlobalTheory_CovPull_pullRule_mem
 -- name    : GlobalTheory.CovPull.pullRule_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:41.656495+00:00
 -- url     : https://prove2.me/theorems/db79a093-9641-5545-8258-81a48b42a078

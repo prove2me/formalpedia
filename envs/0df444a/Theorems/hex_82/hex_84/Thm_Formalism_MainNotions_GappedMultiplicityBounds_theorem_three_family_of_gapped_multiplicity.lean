@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_84.Thm_Formalism_MainNotions_GappedMultiplicityBounds_theorem_three_family_of_gapped_multiplicity
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.theorem_three_family_of_gapped_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:44:09.572379+00:00
 -- url     : https://prove2.me/theorems/8284a1a0-365a-5eae-94e5-ccfddebc111e

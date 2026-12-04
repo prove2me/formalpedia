@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_64.Thm_GroundTheory_Global_IdeleClassLimit_apply_algebraMap_fixedSubfield
 -- name    : GroundTheory.Global.IdeleClassLimit.apply_algebraMap_fixedSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:54.638114+00:00
 -- url     : https://prove2.me/theorems/2564d9bf-37ec-540e-8e7d-369955501b46

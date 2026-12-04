@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c7.Thm_GroundTheory_ProfCoh_exists_mul_pow_le_one
 -- name    : GroundTheory.ProfCoh.exists_mul_pow_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:11.054546+00:00
 -- url     : https://prove2.me/theorems/a4c748ac-931f-566c-9fb5-5ef3c688c672

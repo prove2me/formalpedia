@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_30.Thm_GlobalTheory_Discrepancy_not_kltAt_of_one_le
 -- name    : GlobalTheory.Discrepancy.not_kltAt_of_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:22:06.780575+00:00
 -- url     : https://prove2.me/theorems/3c30be7a-d5d0-5ac1-90e2-6913d5bd1e3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c5.Thm_GlobalTheory_OneFunctional_oneLine
 -- name    : GlobalTheory.OneFunctional.oneLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:16.08059+00:00
 -- url     : https://prove2.me/theorems/3ac58cfa-e498-5fc9-9808-b77b7d845c8e

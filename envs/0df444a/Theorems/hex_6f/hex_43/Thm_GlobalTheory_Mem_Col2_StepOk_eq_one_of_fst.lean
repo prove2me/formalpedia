@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_43.Thm_GlobalTheory_Mem_Col2_StepOk_eq_one_of_fst
 -- name    : GlobalTheory.Mem.Col2.StepOk.eq_one_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:08.706483+00:00
 -- url     : https://prove2.me/theorems/6f43f57a-dbaa-5529-add7-b29468444b9e

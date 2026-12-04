@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_08.Thm_GlobalTheory_MomT_IdxBound_mem_of_locP
 -- name    : GlobalTheory.MomT.IdxBound.mem_of_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:18.221478+00:00
 -- url     : https://prove2.me/theorems/fb08ab9b-c5d3-5ee1-9389-8b05f4f9a142

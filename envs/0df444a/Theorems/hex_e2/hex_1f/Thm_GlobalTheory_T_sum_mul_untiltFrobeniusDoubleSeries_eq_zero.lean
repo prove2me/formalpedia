@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1f.Thm_GlobalTheory_T_sum_mul_untiltFrobeniusDoubleSeries_eq_zero
 -- name    : GlobalTheory.T.sum_mul_untiltFrobeniusDoubleSeries_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:10.020436+00:00
 -- url     : https://prove2.me/theorems/e21f12ab-98db-57fa-b587-cc03a9d6d8e9

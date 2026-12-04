@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7b.Thm_GlobalTheory_KerWt_prod_castLE
 -- name    : GlobalTheory.KerWt.prod_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:20:59.885485+00:00
 -- url     : https://prove2.me/theorems/547b3283-984e-535b-94af-7a8f3de2e674

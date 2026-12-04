@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_77.Thm_GlobalTheory_Proof_RealFockActionTwistedOperators_thetaKO_mul_right
 -- name    : GlobalTheory.Proof.RealFockActionTwistedOperators.thetaKO_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:17.65157+00:00
 -- url     : https://prove2.me/theorems/7e7785ed-9e11-5116-a50c-53bb2425c25e

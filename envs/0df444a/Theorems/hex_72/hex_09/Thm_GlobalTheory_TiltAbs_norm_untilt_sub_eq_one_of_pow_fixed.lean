@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_09.Thm_GlobalTheory_TiltAbs_norm_untilt_sub_eq_one_of_pow_fixed
 -- name    : GlobalTheory.TiltAbs.norm_untilt_sub_eq_one_of_pow_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:20.562825+00:00
 -- url     : https://prove2.me/theorems/72094cd5-9fe5-5b76-967a-99ac4ef611cd

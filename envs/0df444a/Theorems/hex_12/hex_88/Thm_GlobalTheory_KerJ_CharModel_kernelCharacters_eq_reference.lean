@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_88.Thm_GlobalTheory_KerJ_CharModel_kernelCharacters_eq_reference
 -- name    : GlobalTheory.KerJ.CharModel.kernelCharacters_eq_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:00.591534+00:00
 -- url     : https://prove2.me/theorems/1288a37f-39b4-5a60-99f3-def5710fe581

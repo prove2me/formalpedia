@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_71.Thm_GlobalTheory_PsCo_PcEF_fockCoordinates_span_finiteDimensional
 -- name    : GlobalTheory.PsCo.PcEF.fockCoordinates_span_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:10.350647+00:00
 -- url     : https://prove2.me/theorems/6871b5e2-f60a-541a-9274-ad52b552907f

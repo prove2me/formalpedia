@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c8.Thm_GlobalTheory_T_teichmullerEpsilonRoot_pow_sub_zeta_exp_mem_filtration
 -- name    : GlobalTheory.T.teichmullerEpsilonRoot_pow_sub_zeta_exp_mem_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:37.320157+00:00
 -- url     : https://prove2.me/theorems/5fc8d61b-fe1c-5a02-bdf5-fb51960e37e7

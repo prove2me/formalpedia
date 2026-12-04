@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_da.Thm_GlobalTheory_CompanionTheory_CuspTwist_chiDet_absC_cpt
 -- name    : GlobalTheory.CompanionTheory.CuspTwist.chiDet_absC_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:36.113485+00:00
 -- url     : https://prove2.me/theorems/e5da0ae4-a803-5071-9c72-1fbfa6db130e

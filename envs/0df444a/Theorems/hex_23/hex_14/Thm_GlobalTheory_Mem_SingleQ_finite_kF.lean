@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_14.Thm_GlobalTheory_Mem_SingleQ_finite_kF
 -- name    : GlobalTheory.Mem.SingleQ.finite_kF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:28:31.580187+00:00
 -- url     : https://prove2.me/theorems/231422f8-7715-54b4-bf07-9a80bbc96058

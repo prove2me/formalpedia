@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bf.Thm_GlobalTheory_CompanionTheory_SpinPRV_assemble
 -- name    : GlobalTheory.CompanionTheory.SpinPRV.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:34:06.365967+00:00
 -- url     : https://prove2.me/theorems/fcbf3d6b-6e8e-5ac5-9935-8c9db00069fd

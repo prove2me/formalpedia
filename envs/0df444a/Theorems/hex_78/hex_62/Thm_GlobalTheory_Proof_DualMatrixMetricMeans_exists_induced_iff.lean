@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_62.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_exists_induced_iff
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.exists_induced_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:05.947304+00:00
 -- url     : https://prove2.me/theorems/7862294c-a7ca-571f-9198-880be5e3bb20

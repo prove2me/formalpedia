@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_GroundTheory_GroupCoh_tateIsoH_eqToHom_apply
 -- name    : GroundTheory.GroupCoh.tateIsoH_eqToHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:19.166918+00:00
 -- url     : https://prove2.me/theorems/77cd6840-741f-5815-8a66-369ad6d39b83

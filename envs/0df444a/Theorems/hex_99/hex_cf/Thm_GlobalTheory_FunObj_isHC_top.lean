@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cf.Thm_GlobalTheory_FunObj_isHC_top
 -- name    : GlobalTheory.FunObj.isHC_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:03:37.289675+00:00
 -- url     : https://prove2.me/theorems/99cf1c1a-5ed3-598c-8a64-932517f7cf3c

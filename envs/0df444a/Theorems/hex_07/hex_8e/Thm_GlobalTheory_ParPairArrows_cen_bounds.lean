@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GlobalTheory_ParPairArrows_cen_bounds
 -- name    : GlobalTheory.ParPairArrows.cen_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:18:25.083033+00:00
 -- url     : https://prove2.me/theorems/078ef38e-798c-53c4-8e97-556d538145db

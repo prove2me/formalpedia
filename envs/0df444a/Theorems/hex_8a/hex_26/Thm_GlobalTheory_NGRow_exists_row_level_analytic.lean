@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_26.Thm_GlobalTheory_NGRow_exists_row_level_analytic
 -- name    : GlobalTheory.NGRow.exists_row_level_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:16.022285+00:00
 -- url     : https://prove2.me/theorems/8a26be11-2280-5e41-b684-e94d6030cce1

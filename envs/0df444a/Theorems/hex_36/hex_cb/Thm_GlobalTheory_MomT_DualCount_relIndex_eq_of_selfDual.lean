@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cb.Thm_GlobalTheory_MomT_DualCount_relIndex_eq_of_selfDual
 -- name    : GlobalTheory.MomT.DualCount.relIndex_eq_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:43.354595+00:00
 -- url     : https://prove2.me/theorems/36cb9bca-2cd4-5095-84c6-ebb0e2c51cf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cb.Thm_GlobalTheory_Mem_Th_RealisesE_tieBm
 -- name    : GlobalTheory.Mem.Th.RealisesE.tieBm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:02.786796+00:00
 -- url     : https://prove2.me/theorems/d5cb1ea9-11c4-5c61-b488-1de12abe1baf

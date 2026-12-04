@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_OneMapAllCompare_rowR_iff
 -- name    : GlobalTheory.OneMapAllCompare.rowR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:23:30.051052+00:00
 -- url     : https://prove2.me/theorems/37d7133a-80d1-599a-8cd5-a34e7f2352c0

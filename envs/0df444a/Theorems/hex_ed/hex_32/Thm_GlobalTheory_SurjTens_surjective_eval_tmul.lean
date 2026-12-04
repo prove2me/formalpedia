@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_32.Thm_GlobalTheory_SurjTens_surjective_eval_tmul
 -- name    : GlobalTheory.SurjTens.surjective_eval_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:24.58585+00:00
 -- url     : https://prove2.me/theorems/ed32bc76-91dc-580a-974a-2271c5d83c24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f0.Thm_GlobalTheory_SmallSecond_ToO_coeff_frob_smul
 -- name    : GlobalTheory.SmallSecond.ToO.coeff_frob_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:32.196585+00:00
 -- url     : https://prove2.me/theorems/48f0e1ed-d6c4-56ec-82dc-cd25bf3e6940

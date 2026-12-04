@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c6.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_sumPl_single
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.sumPl_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:13.22115+00:00
 -- url     : https://prove2.me/theorems/a6c6e8ff-a653-5355-837d-7c58b1302123

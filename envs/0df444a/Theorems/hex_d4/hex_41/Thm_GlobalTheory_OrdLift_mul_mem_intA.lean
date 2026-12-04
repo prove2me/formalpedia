@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_41.Thm_GlobalTheory_OrdLift_mul_mem_intA
 -- name    : GlobalTheory.OrdLift.mul_mem_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:14.218192+00:00
 -- url     : https://prove2.me/theorems/d4410ae8-585d-57d7-829e-68ac48526aeb

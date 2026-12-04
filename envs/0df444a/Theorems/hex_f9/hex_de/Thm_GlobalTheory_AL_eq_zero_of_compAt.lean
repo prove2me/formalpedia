@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_de.Thm_GlobalTheory_AL_eq_zero_of_compAt
 -- name    : GlobalTheory.AL_eq_zero_of_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:22:16.652644+00:00
 -- url     : https://prove2.me/theorems/f9de2876-6a1f-5ea0-a1b3-4717d8e179e3

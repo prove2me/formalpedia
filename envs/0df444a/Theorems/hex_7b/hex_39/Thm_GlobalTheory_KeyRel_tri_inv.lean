@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_39.Thm_GlobalTheory_KeyRel_tri_inv
 -- name    : GlobalTheory.KeyRel.tri_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:22.469615+00:00
 -- url     : https://prove2.me/theorems/7b397ca9-5abd-5f76-b0f3-ac270559e5ac

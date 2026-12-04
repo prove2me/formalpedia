@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1d.Thm_GlobalTheory_T_vanishes_on_etale_neighbourhood
 -- name    : GlobalTheory.T.vanishes_on_etale_neighbourhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:18.652741+00:00
 -- url     : https://prove2.me/theorems/5d1d6be0-2160-51b9-b82c-610f223f8ff4

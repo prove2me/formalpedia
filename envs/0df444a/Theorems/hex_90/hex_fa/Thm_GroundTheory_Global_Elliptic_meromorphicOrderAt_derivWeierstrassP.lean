@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fa.Thm_GroundTheory_Global_Elliptic_meromorphicOrderAt_derivWeierstrassP
 -- name    : GroundTheory.Global.Elliptic.meromorphicOrderAt_derivWeierstrassP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:17.855714+00:00
 -- url     : https://prove2.me/theorems/90facf83-8426-5b13-8a7e-a452cb082f68

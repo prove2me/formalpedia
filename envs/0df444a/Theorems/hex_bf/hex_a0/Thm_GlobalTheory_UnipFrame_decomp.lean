@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a0.Thm_GlobalTheory_UnipFrame_decomp
 -- name    : GlobalTheory.UnipFrame.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:43.982042+00:00
 -- url     : https://prove2.me/theorems/bfa0e7df-ab39-5847-b24c-53134e14a0be

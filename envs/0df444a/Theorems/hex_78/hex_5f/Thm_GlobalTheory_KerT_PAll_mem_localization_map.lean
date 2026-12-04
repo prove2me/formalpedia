@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5f.Thm_GlobalTheory_KerT_PAll_mem_localization_map
 -- name    : GlobalTheory.KerT.PAll.mem_localization_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:05.365775+00:00
 -- url     : https://prove2.me/theorems/785fa06a-5bf0-5e73-a441-653e27f95a72

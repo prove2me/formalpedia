@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_df.Thm_GlobalTheory_JetAlg_aeval_mem
 -- name    : GlobalTheory.JetAlg.aeval_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:42.753149+00:00
 -- url     : https://prove2.me/theorems/64df0554-565e-5df4-8ef1-61845af3934c

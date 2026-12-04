@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_71.Thm_P2M_GlobalTheory_LevelProduct___mix_pos_6b393b898acd
 -- name    : P2M_GlobalTheory_LevelProduct___mix_pos_6b393b898acd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:23.798386+00:00
 -- url     : https://prove2.me/theorems/48716bbe-a774-5de6-813c-60a8b0e656ec

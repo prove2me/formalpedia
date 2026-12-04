@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9f.Thm_ChachaPolyBoringssl_publicOkAll_ERR_get_error_clear_error_initOk
 -- name    : ChachaPolyBoringssl.publicOkAll_ERR_get_error_clear_error_initOk
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T02:30:34.574084+00:00
 -- url     : https://prove2.me/theorems/fa9f7d6f-20ef-515d-a63e-227e34bb50b5

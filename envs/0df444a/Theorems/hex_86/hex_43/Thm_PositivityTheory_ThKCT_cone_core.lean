@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_43.Thm_PositivityTheory_ThKCT_cone_core
 -- name    : PositivityTheory.ThKCT.cone_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:16:44.480013+00:00
 -- url     : https://prove2.me/theorems/8643eabe-a013-5c75-a211-5730a3bc4e8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_48.Thm_GlobalTheory_SepReal_FormalDegreeRatio_degRatio_holds
 -- name    : GlobalTheory.SepReal.FormalDegreeRatio.degRatio_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:13:15.803914+00:00
 -- url     : https://prove2.me/theorems/9c4870ff-2183-5368-a45d-aa738a26186e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2c.Thm_GlobalTheory_PositiveMeans_inv_le
 -- name    : GlobalTheory.PositiveMeans.inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:22.32592+00:00
 -- url     : https://prove2.me/theorems/ea2cb67c-03ff-5af6-9d93-dc457e9dbc0a

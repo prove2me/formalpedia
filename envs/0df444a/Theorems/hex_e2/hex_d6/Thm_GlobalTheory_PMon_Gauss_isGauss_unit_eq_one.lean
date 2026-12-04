@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d6.Thm_GlobalTheory_PMon_Gauss_isGauss_unit_eq_one
 -- name    : GlobalTheory.PMon.Gauss.isGauss_unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:22:23.935971+00:00
 -- url     : https://prove2.me/theorems/e2d6b5bc-876f-4037-a2cc-d944e1122b19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_DC_inverse_boost_first_orthogonal
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.DC.inverse_boost_first_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:09.674983+00:00
 -- url     : https://prove2.me/theorems/5be7b32f-a66a-5914-b207-cd43b6e1085f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_13.Thm_GlobalTheory_RealGeo_FrameModels_card_signs
 -- name    : GlobalTheory.RealGeo.FrameModels.card_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:31.037856+00:00
 -- url     : https://prove2.me/theorems/ca135093-b098-56bc-b29c-d0f839f974b0

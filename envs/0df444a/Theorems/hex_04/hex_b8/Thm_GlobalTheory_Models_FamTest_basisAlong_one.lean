@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b8.Thm_GlobalTheory_Models_FamTest_basisAlong_one
 -- name    : GlobalTheory.Models.FamTest.basisAlong_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:16:47.025001+00:00
 -- url     : https://prove2.me/theorems/04b89897-4376-56b9-bb50-f43b80087109

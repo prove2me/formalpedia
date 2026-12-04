@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_36.Thm_GlobalTheory_BesselMapOne_mem_UH_one
 -- name    : GlobalTheory.BesselMapOne.mem_UH_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:05.809731+00:00
 -- url     : https://prove2.me/theorems/2136fd41-598a-5c56-877b-2e79ae5293eb

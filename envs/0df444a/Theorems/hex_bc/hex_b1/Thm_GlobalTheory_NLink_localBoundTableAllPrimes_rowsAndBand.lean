@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b1.Thm_GlobalTheory_NLink_localBoundTableAllPrimes_rowsAndBand
 -- name    : GlobalTheory.NLink.localBoundTableAllPrimes_rowsAndBand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:29.239537+00:00
 -- url     : https://prove2.me/theorems/bcb10026-6a78-5ef1-b359-879185d8b9c4

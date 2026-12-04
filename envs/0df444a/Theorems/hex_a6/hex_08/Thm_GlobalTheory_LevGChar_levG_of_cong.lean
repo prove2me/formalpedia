@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_GlobalTheory_LevGChar_levG_of_cong
 -- name    : GlobalTheory.LevGChar.levG_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:20.049392+00:00
 -- url     : https://prove2.me/theorems/a608d529-dee9-5cac-8d82-67a7d54cd29e

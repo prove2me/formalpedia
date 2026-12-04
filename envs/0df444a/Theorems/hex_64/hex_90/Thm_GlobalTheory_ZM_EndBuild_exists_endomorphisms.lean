@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_90.Thm_GlobalTheory_ZM_EndBuild_exists_endomorphisms
 -- name    : GlobalTheory.ZM.EndBuild.exists_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:33.516143+00:00
 -- url     : https://prove2.me/theorems/6490862f-f653-5c32-8f5d-40addcfa0e47

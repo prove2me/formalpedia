@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_41.Thm_GlobalTheory_PlaceTensor_SplitProduct_split_attach
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.split_attach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:01.040478+00:00
 -- url     : https://prove2.me/theorems/0241f946-3a00-5a55-9ee2-d0a39600337d

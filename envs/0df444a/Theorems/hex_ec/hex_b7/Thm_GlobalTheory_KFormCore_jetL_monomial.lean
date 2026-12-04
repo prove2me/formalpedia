@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b7.Thm_GlobalTheory_KFormCore_jetL_monomial
 -- name    : GlobalTheory.KFormCore.jetL_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:02.853482+00:00
 -- url     : https://prove2.me/theorems/ecb79faa-ad26-5be4-8371-8fadac4e19ed

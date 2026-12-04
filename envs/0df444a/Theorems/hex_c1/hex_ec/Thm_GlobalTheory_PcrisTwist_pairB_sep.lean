@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ec.Thm_GlobalTheory_PcrisTwist_pairB_sep
 -- name    : GlobalTheory.PcrisTwist.pairB_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:38.857296+00:00
 -- url     : https://prove2.me/theorems/c1ecd04d-798c-5aea-8aff-a9a9cb4833c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0e.Thm_GlobalTheory_PsCo_PcEF_polyOnK_sum
 -- name    : GlobalTheory.PsCo.PcEF.polyOnK_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:25.039463+00:00
 -- url     : https://prove2.me/theorems/7f0ee98b-c2e2-527c-9bad-4ecbace1112a

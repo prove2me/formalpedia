@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6d.Thm_GlobalTheory_PerRed_vAdd_nat
 -- name    : GlobalTheory.PerRed.vAdd_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:08.691611+00:00
 -- url     : https://prove2.me/theorems/5c6d254c-55f7-5b16-b3c1-8c88a2321a32

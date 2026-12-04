@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_62.Thm_GlobalTheory_Mem_HostFrames_UnitFrame_signFrame
 -- name    : GlobalTheory.Mem.HostFrames.UnitFrame.signFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:52.242603+00:00
 -- url     : https://prove2.me/theorems/036261d9-5c72-5d7b-b527-117b77d38f9c

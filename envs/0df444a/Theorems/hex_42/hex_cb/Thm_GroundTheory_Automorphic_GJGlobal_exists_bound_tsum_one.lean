@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cb.Thm_GroundTheory_Automorphic_GJGlobal_exists_bound_tsum_one
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_bound_tsum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:19:28.533223+00:00
 -- url     : https://prove2.me/theorems/42cbc8a6-54d2-53fd-aad7-867bab67963b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f9.Thm_GlobalTheory_map_mem_eigAt_of_semilinear
 -- name    : GlobalTheory.map_mem_eigAt_of_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:28.004596+00:00
 -- url     : https://prove2.me/theorems/eff9d0a5-c65e-5748-ad99-38597115a9e1

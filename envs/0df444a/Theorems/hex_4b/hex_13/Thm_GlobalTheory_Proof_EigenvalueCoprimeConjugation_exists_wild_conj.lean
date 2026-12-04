@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_13.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_exists_wild_conj
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.exists_wild_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:48.427482+00:00
 -- url     : https://prove2.me/theorems/4b134fc2-9a3a-539a-8dae-f7112ee5d366

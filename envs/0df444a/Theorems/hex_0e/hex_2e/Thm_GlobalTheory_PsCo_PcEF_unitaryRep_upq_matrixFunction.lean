@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2e.Thm_GlobalTheory_PsCo_PcEF_unitaryRep_upq_matrixFunction
 -- name    : GlobalTheory.PsCo.PcEF.unitaryRep_upq_matrixFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:03.004569+00:00
 -- url     : https://prove2.me/theorems/0e2e7736-d491-5cf1-87c6-110212a1270f

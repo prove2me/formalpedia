@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_00.Thm_Formalism_L2_KerInert_MMOnb_qMat_col
 -- name    : Formalism.L2.KerInert.MMOnb.qMat_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:55.874579+00:00
 -- url     : https://prove2.me/theorems/750038f9-261f-501f-97df-6dfcba1c84be

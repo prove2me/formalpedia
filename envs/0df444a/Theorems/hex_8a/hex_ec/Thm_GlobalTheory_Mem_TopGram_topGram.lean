@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ec.Thm_GlobalTheory_Mem_TopGram_topGram
 -- name    : GlobalTheory.Mem.TopGram.topGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:17.090247+00:00
 -- url     : https://prove2.me/theorems/8aec9ea6-28fd-5735-a25d-b2e8093feb54

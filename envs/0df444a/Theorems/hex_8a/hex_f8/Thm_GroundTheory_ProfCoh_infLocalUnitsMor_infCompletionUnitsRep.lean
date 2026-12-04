@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f8.Thm_GroundTheory_ProfCoh_infLocalUnitsMor_infCompletionUnitsRep
 -- name    : GroundTheory.ProfCoh.infLocalUnitsMor_infCompletionUnitsRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:09.651151+00:00
 -- url     : https://prove2.me/theorems/8af89972-b016-5b6b-b5f7-47352ba04ffe

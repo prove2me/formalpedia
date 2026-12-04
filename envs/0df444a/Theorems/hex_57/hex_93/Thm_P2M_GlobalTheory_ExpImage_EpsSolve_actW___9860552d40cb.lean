@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_93.Thm_P2M_GlobalTheory_ExpImage_EpsSolve_actW___9860552d40cb
 -- name    : P2M_GlobalTheory_ExpImage_EpsSolve_actW___9860552d40cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:53.875632+00:00
 -- url     : https://prove2.me/theorems/57933e6c-25de-5736-b4c5-34b89dc38827

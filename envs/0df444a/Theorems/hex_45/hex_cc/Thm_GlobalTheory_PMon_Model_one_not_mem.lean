@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cc.Thm_GlobalTheory_PMon_Model_one_not_mem
 -- name    : GlobalTheory.PMon.Model.one_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:38.436951+00:00
 -- url     : https://prove2.me/theorems/45cc26c8-c298-5d28-b1c4-fbd0f86dfd4f

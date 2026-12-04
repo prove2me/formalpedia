@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2a.Thm_GlobalTheory_MomT_Heis_jetC_sum
 -- name    : GlobalTheory.MomT.Heis.jetC_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:53.349205+00:00
 -- url     : https://prove2.me/theorems/d42af466-67b3-5074-93d0-a86649ae2a4d

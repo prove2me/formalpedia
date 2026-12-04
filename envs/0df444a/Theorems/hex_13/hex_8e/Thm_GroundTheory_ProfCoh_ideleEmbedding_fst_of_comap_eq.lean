@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8e.Thm_GroundTheory_ProfCoh_ideleEmbedding_fst_of_comap_eq
 -- name    : GroundTheory.ProfCoh.ideleEmbedding_fst_of_comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:31.836014+00:00
 -- url     : https://prove2.me/theorems/138e93f1-1bfb-5079-92bb-306be9d068a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7e.Thm_GlobalTheory_T_exists_idempotent_nilpotent_complement_of_perfect
 -- name    : GlobalTheory.T.exists_idempotent_nilpotent_complement_of_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:38:49.968121+00:00
 -- url     : https://prove2.me/theorems/d27eed21-d121-55b7-9f19-0e03337c5141

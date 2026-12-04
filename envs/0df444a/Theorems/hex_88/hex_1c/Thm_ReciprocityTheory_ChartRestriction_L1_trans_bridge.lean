@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1c.Thm_ReciprocityTheory_ChartRestriction_L1_trans_bridge
 -- name    : ReciprocityTheory.ChartRestriction.L1.trans_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:09:50.536065+00:00
 -- url     : https://prove2.me/theorems/881ceba5-8270-5738-83e1-2ebd629fd355

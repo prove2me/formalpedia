@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_bb.Thm_GlobalTheory_NormUnitInert_conj_sigmaOf
 -- name    : GlobalTheory.NormUnitInert.conj_sigmaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:21:10.707615+00:00
 -- url     : https://prove2.me/theorems/4abb09f2-91d7-569d-9d5e-12f38458c12e

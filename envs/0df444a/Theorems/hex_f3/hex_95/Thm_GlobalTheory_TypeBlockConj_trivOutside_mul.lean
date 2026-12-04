@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_95.Thm_GlobalTheory_TypeBlockConj_trivOutside_mul
 -- name    : GlobalTheory.TypeBlockConj.trivOutside_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:25:16.828559+00:00
 -- url     : https://prove2.me/theorems/f395973a-6b23-5641-a038-ac6c748829d6

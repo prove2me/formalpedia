@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f7.Thm_GlobalTheory_TorusRightScalar_sum_neg_indic
 -- name    : GlobalTheory.TorusRightScalar.sum_neg_indic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:54.836484+00:00
 -- url     : https://prove2.me/theorems/94f73009-0c69-5f56-94b4-5912c54b6b53

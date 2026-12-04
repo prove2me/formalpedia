@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_06.Thm_GlobalTheory_LieFaithful_exists_germHom
 -- name    : GlobalTheory.LieFaithful.exists_germHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:52.257991+00:00
 -- url     : https://prove2.me/theorems/6506d4bc-b255-5704-a002-67baf2623d0b

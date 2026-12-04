@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a4.Thm_GlobalTheory_redM_adj_congr
 -- name    : GlobalTheory.redM_adj_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:39:21.060157+00:00
 -- url     : https://prove2.me/theorems/70a45307-0579-59a0-8db4-9787a7354f4b

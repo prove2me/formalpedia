@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3a.Thm_GlobalTheory_RowClassSum_conj_mem_flag1L
 -- name    : GlobalTheory.RowClassSum.conj_mem_flag1L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:40.625885+00:00
 -- url     : https://prove2.me/theorems/c73a1ed5-fd9f-5a67-845f-ff11d0f95bdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d5.Thm_PositivityTheory_ThKF_Unit_decomp
 -- name    : PositivityTheory.ThKF.Unit.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:28:51.045596+00:00
 -- url     : https://prove2.me/theorems/b8d50f79-f6fd-5a81-aef3-661bb928f7a9

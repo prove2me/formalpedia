@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_53.Thm_GlobalTheory_T_exists_int_sub_mul_eq_int_mul_of_homogeneous
 -- name    : GlobalTheory.T.exists_int_sub_mul_eq_int_mul_of_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:31:33.177482+00:00
 -- url     : https://prove2.me/theorems/8353c41d-b146-547d-8c8f-1ef246002d63

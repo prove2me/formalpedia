@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0f.Thm_GlobalTheory_CompanionTheory_ContUniv_continuous_algebra_universal_existsUnique
 -- name    : GlobalTheory.CompanionTheory.ContUniv.continuous_algebra_universal_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:30.444758+00:00
 -- url     : https://prove2.me/theorems/f30f3e39-9785-578e-93f1-550ddf31f73e

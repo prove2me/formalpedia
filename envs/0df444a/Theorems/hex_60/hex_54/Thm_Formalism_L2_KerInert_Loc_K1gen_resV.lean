@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_54.Thm_Formalism_L2_KerInert_Loc_K1gen_resV
 -- name    : Formalism.L2.KerInert.Loc.K1gen_resV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:11:22.502722+00:00
 -- url     : https://prove2.me/theorems/6054d575-f3f0-551a-8d53-95a848b3a6fc

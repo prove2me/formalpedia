@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_89.Thm_GlobalTheory_ChernMA_chernInt_eq_mInt
 -- name    : GlobalTheory.ChernMA.chernInt_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:51:13.891471+00:00
 -- url     : https://prove2.me/theorems/ee89cc7f-0412-55c8-bb46-1d7b74e35c52

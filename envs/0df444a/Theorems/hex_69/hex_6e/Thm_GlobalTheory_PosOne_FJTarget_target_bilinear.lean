@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6e.Thm_GlobalTheory_PosOne_FJTarget_target_bilinear
 -- name    : GlobalTheory.PosOne.FJTarget.target_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T22:48:09.398239+00:00
 -- url     : https://prove2.me/theorems/696e6304-b6d5-4de3-82dc-108b914ebb45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9a.Thm_GlobalTheory_PMon_Model_act_tz
 -- name    : GlobalTheory.PMon.Model.act_tz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:28:25.102784+00:00
 -- url     : https://prove2.me/theorems/029aa263-6506-5f20-8328-248f24bedfce

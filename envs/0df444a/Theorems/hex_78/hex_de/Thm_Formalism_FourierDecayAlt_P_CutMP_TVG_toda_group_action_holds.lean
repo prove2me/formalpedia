@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_de.Thm_Formalism_FourierDecayAlt_P_CutMP_TVG_toda_group_action_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVG.toda_group_action_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:45:58.439377+00:00
 -- url     : https://prove2.me/theorems/78de9cb6-330f-591d-8ddd-0c47543badff

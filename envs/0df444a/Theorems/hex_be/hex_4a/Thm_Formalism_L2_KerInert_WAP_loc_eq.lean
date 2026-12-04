@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4a.Thm_Formalism_L2_KerInert_WAP_loc_eq
 -- name    : Formalism.L2.KerInert.WAP.loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:23.653757+00:00
 -- url     : https://prove2.me/theorems/be4a8ba7-0509-5b45-8df4-c3560a5b10f1

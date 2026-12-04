@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_49.Thm_GlobalTheory_Proof_dualLocalBases_eigenframe_at_ramifiedPrime_smul_vecF_mem_laF
 -- name    : GlobalTheory.Proof.dualLocalBases_eigenframe_at_ramifiedPrime.smul_vecF_mem_laF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:15.313485+00:00
 -- url     : https://prove2.me/theorems/3149f4a6-6c2a-526a-97b3-0dc0cd62a6d9

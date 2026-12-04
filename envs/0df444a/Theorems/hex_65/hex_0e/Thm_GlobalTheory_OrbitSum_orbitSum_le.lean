@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0e.Thm_GlobalTheory_OrbitSum_orbitSum_le
 -- name    : GlobalTheory.OrbitSum.orbitSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:19.312484+00:00
 -- url     : https://prove2.me/theorems/650e0bed-98a4-5257-92a1-251c23a0cd27

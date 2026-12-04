@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_41.Thm_GlobalTheory_T_isAcrisLogOneAdd_add_of_mul
 -- name    : GlobalTheory.T.isAcrisLogOneAdd_add_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:56:38.414339+00:00
 -- url     : https://prove2.me/theorems/81410fcd-9311-5471-9eff-4dd4c0a2d7a2

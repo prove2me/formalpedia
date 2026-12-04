@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4a.Thm_GlobalTheory_PlaceFinHt_finHt_of_good
 -- name    : GlobalTheory.PlaceFinHt.finHt_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:11.865605+00:00
 -- url     : https://prove2.me/theorems/514aab2e-11bf-5467-87ca-a5239acebbfb

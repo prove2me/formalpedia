@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_86.Thm_LogSupermodularBIS_Main_lemma_3_2
 -- name    : LogSupermodularBIS.Main.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:50.385891+00:00
 -- url     : https://prove2.me/theorems/5e86b230-1035-40f8-8e70-6269b862d620

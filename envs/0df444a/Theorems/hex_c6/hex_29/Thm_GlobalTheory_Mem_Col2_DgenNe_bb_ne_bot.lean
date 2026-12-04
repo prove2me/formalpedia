@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_29.Thm_GlobalTheory_Mem_Col2_DgenNe_bb_ne_bot
 -- name    : GlobalTheory.Mem.Col2.DgenNe.bb_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:59.320477+00:00
 -- url     : https://prove2.me/theorems/c629f2bc-39a9-5460-a9de-616a6a09987d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_67.Thm_GlobalTheory_LoopC_FrEx_exists_lift
 -- name    : GlobalTheory.LoopC.FrEx.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:05:53.024128+00:00
 -- url     : https://prove2.me/theorems/3e67a401-38e5-5785-ab75-76f3887e610d

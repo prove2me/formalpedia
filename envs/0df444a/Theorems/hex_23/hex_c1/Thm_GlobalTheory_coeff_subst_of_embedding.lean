@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c1.Thm_GlobalTheory_coeff_subst_of_embedding
 -- name    : GlobalTheory.coeff_subst_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:01.17906+00:00
 -- url     : https://prove2.me/theorems/23c18ee0-138a-5ad7-aa68-07fa759c68ef

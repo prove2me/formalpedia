@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_56.Thm_GlobalTheory_LiftHeisW_mul_apply_form
 -- name    : GlobalTheory.LiftHeisW.mul_apply_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:20.214052+00:00
 -- url     : https://prove2.me/theorems/6f568219-e139-5355-b9e8-e8d8de9684ba

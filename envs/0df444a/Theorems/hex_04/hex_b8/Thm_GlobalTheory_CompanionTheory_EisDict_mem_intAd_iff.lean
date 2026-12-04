@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b8.Thm_GlobalTheory_CompanionTheory_EisDict_mem_intAd_iff
 -- name    : GlobalTheory.CompanionTheory.EisDict.mem_intAd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:09.362611+00:00
 -- url     : https://prove2.me/theorems/04b8a188-e366-5790-ae07-c46ba6793463

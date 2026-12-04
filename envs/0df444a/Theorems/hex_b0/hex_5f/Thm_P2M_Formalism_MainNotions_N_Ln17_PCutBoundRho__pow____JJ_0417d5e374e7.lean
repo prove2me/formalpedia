@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5f.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho__pow____JJ_0417d5e374e7
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho__pow____JJ_0417d5e374e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:40.801895+00:00
 -- url     : https://prove2.me/theorems/b05fb4ee-34ce-5206-96ed-82f453097413

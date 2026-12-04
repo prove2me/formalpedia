@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2c.Thm_GlobalTheory_T_levi_action_preserves_support_degree
 -- name    : GlobalTheory.T.levi_action_preserves_support_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:30.583633+00:00
 -- url     : https://prove2.me/theorems/802c3192-808d-591d-9a1e-e9d946fbb6c0

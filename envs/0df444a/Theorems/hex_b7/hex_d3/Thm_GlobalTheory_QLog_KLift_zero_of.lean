@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_GlobalTheory_QLog_KLift_zero_of
 -- name    : GlobalTheory.QLog.KLift.zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:22.753837+00:00
 -- url     : https://prove2.me/theorems/b7d3936e-4fed-5604-9a1b-7c2cab8d01ff

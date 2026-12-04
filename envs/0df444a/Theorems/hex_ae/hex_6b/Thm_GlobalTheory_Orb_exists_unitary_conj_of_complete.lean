@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_GlobalTheory_Orb_exists_unitary_conj_of_complete
 -- name    : GlobalTheory.Orb.exists_unitary_conj_of_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:33.18525+00:00
 -- url     : https://prove2.me/theorems/ae6b7e77-1566-50e0-b976-1df2112a2620

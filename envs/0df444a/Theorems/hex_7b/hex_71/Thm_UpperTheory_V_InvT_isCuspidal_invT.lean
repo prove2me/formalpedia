@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_71.Thm_UpperTheory_V_InvT_isCuspidal_invT
 -- name    : UpperTheory.V.InvT.isCuspidal_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:08:44.835482+00:00
 -- url     : https://prove2.me/theorems/7b716d41-2c4f-5e5e-b311-d20ff7649d85

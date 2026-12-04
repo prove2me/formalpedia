@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b2.Thm_P2M_GlobalTheory_CompanionTheory_AdelicThetaSeries_ThcInt_integrableOn_char__4757613bff6b
 -- name    : P2M_GlobalTheory_CompanionTheory_AdelicThetaSeries_ThcInt_integrableOn_char__4757613bff6b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:37.173981+00:00
 -- url     : https://prove2.me/theorems/5cb2884d-b47a-534d-be15-94b51523b129

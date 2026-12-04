@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_aa.Thm_Formalism_IndefR_Fock_Der_fockDerO_of_steps
 -- name    : Formalism.IndefR.Fock.Der.fockDerO_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:44:14.107995+00:00
 -- url     : https://prove2.me/theorems/72aaf54d-248b-5c2a-84d4-573d3d88d084

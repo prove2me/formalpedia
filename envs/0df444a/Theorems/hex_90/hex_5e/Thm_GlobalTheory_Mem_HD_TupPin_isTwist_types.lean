@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5e.Thm_GlobalTheory_Mem_HD_TupPin_isTwist_types
 -- name    : GlobalTheory.Mem.HD.TupPin.isTwist_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:38.301475+00:00
 -- url     : https://prove2.me/theorems/905ec408-e283-5c13-b1ce-4d582f57aec5

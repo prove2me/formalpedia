@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_88.Thm_Formalism_L2_Pj_i2iAt_of
 -- name    : Formalism.L2.Pj.i2iAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:15:07.148061+00:00
 -- url     : https://prove2.me/theorems/f78890ca-e0af-5c20-a842-85194a8c7d13

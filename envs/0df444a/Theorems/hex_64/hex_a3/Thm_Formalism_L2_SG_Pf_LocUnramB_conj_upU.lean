@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a3.Thm_Formalism_L2_SG_Pf_LocUnramB_conj_upU
 -- name    : Formalism.L2.SG.Pf.LocUnramB.conj_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:17.187335+00:00
 -- url     : https://prove2.me/theorems/64a35d93-4853-5e17-99dc-73cb955b0a32

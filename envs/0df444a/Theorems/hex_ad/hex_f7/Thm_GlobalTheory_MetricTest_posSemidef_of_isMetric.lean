@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_GlobalTheory_MetricTest_posSemidef_of_isMetric
 -- name    : GlobalTheory.MetricTest.posSemidef_of_isMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:13.718655+00:00
 -- url     : https://prove2.me/theorems/adf7f708-ab46-5f5c-aaf1-43c8af8120e5

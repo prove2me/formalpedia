@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d7.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_extV_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.extV_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:25:41.745107+00:00
 -- url     : https://prove2.me/theorems/fad7afde-7fe7-56de-b214-f628f42b65f3

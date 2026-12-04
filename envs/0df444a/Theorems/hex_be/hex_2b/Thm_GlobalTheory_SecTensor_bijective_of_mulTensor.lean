@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2b.Thm_GlobalTheory_SecTensor_bijective_of_mulTensor
 -- name    : GlobalTheory.SecTensor.bijective_of_mulTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:20.835619+00:00
 -- url     : https://prove2.me/theorems/be2b0e88-4935-5274-8f80-ee69f7dee0bb

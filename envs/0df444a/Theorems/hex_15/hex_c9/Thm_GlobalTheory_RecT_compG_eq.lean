@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c9.Thm_GlobalTheory_RecT_compG_eq
 -- name    : GlobalTheory.RecT.compG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:15.002574+00:00
 -- url     : https://prove2.me/theorems/15c97ec0-8e94-5a38-919c-42098022a978

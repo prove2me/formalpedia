@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_GlobalTheory_LiftLevel_TrOff_mem_stdL_int
 -- name    : GlobalTheory.LiftLevel.TrOff.mem_stdL_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:31.584425+00:00
 -- url     : https://prove2.me/theorems/40b4fc79-b702-5fee-b3f4-7e50b73d2916

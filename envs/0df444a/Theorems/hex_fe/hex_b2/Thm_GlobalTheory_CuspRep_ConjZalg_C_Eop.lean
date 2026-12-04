@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b2.Thm_GlobalTheory_CuspRep_ConjZalg_C_Eop
 -- name    : GlobalTheory.CuspRep.ConjZalg.C_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:10.009029+00:00
 -- url     : https://prove2.me/theorems/feb2f1c9-276c-5e33-b02c-6489205da700

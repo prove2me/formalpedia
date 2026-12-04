@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_32.Thm_GlobalTheory_Mem_GrpCount_card_unipCol
 -- name    : GlobalTheory.Mem.GrpCount.card_unipCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:03.835103+00:00
 -- url     : https://prove2.me/theorems/1f323cc3-eaec-51a1-bad2-9c16dab64a8b

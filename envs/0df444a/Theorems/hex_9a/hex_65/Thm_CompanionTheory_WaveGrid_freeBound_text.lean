@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_65.Thm_CompanionTheory_WaveGrid_freeBound_text
 -- name    : CompanionTheory.WaveGrid.freeBound_text
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:02.609615+00:00
 -- url     : https://prove2.me/theorems/9a656cc2-7c5b-5ec0-bc5a-a59fa8422a43

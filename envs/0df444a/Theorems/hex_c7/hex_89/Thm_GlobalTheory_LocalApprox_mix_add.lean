@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_89.Thm_GlobalTheory_LocalApprox_mix_add
 -- name    : GlobalTheory.LocalApprox.mix_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:16.780765+00:00
 -- url     : https://prove2.me/theorems/c789499e-88b3-5d20-8534-f2a3a093b661

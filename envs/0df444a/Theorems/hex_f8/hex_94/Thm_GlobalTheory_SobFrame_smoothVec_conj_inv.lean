@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_94.Thm_GlobalTheory_SobFrame_smoothVec_conj_inv
 -- name    : GlobalTheory.SobFrame.smoothVec_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:34:14.12548+00:00
 -- url     : https://prove2.me/theorems/f89461f6-b6cc-50b5-90e1-8b25a73d959f

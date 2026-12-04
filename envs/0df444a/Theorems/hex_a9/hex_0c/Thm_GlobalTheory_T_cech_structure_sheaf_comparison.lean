@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0c.Thm_GlobalTheory_T_cech_structure_sheaf_comparison
 -- name    : GlobalTheory.T.cech_structure_sheaf_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:41.967488+00:00
 -- url     : https://prove2.me/theorems/a90c43a4-660b-5b02-822b-0b91fdb07b22

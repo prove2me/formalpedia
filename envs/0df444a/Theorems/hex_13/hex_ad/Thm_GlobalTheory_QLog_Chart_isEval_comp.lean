@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ad.Thm_GlobalTheory_QLog_Chart_isEval_comp
 -- name    : GlobalTheory.QLog.Chart.isEval_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:36.609673+00:00
 -- url     : https://prove2.me/theorems/13adaa11-7839-5ea1-ab59-34f1fbfcfab9

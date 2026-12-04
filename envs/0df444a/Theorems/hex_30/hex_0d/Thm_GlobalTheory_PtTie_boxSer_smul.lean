@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0d.Thm_GlobalTheory_PtTie_boxSer_smul
 -- name    : GlobalTheory.PtTie.boxSer_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:46.701971+00:00
 -- url     : https://prove2.me/theorems/300d6989-d4ed-570d-8e4a-a9945b4d9e68

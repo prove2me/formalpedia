@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a2.Thm_Formalism_FourierDecayAlt_P_FormNormSumIdentities_germConst
 -- name    : Formalism.FourierDecayAlt.P.FormNormSumIdentities.germConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:23:42.523419+00:00
 -- url     : https://prove2.me/theorems/30a240d3-1996-5f82-943a-fbc0636ce947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_96.Thm_GlobalTheory_LocLanglands_precedes_of_segDual_precedes
 -- name    : GlobalTheory.LocLanglands.precedes_of_segDual_precedes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:53.780623+00:00
 -- url     : https://prove2.me/theorems/3596cf33-3dde-5f50-b9c5-2d965a6f0188

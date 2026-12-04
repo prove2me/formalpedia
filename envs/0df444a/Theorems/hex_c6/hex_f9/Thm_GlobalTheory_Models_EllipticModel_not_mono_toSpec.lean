@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f9.Thm_GlobalTheory_Models_EllipticModel_not_mono_toSpec
 -- name    : GlobalTheory.Models.EllipticModel.not_mono_toSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:16:35.294496+00:00
 -- url     : https://prove2.me/theorems/c6f90573-8d8e-5810-8755-8e31ad32b23e

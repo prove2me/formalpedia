@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6d.Thm_GlobalTheory_Orb_hasOrbInt_tensor_of_hasOrbInt
 -- name    : GlobalTheory.Orb.hasOrbInt_tensor_of_hasOrbInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:13:18.202724+00:00
 -- url     : https://prove2.me/theorems/9c6d65f7-83f0-5b82-bace-5de601a96a01

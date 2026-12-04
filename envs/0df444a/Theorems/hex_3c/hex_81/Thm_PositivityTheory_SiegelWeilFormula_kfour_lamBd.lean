@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_81.Thm_PositivityTheory_SiegelWeilFormula_kfour_lamBd
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.lamBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:40.875047+00:00
 -- url     : https://prove2.me/theorems/3c819432-10fa-5fc4-b1f4-fe75066e5b27

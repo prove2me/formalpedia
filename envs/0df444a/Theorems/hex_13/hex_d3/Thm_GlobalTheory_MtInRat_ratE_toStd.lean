@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d3.Thm_GlobalTheory_MtInRat_ratE_toStd
 -- name    : GlobalTheory.MtInRat.ratE_toStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:13.716481+00:00
 -- url     : https://prove2.me/theorems/13d353fe-d1f3-5a17-bc57-7653e9ec3b94

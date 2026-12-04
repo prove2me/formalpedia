@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_85.Thm_GlobalTheory_PiCounts_a_anti
 -- name    : GlobalTheory.PiCounts.a_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:34:52.876945+00:00
 -- url     : https://prove2.me/theorems/fd859bc9-8cf8-5846-8232-1d5d6ab75330

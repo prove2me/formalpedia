@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_80.Thm_GlobalTheory_RowLaw_GaugeDeriv_group_point
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.group_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:21:21.948602+00:00
 -- url     : https://prove2.me/theorems/f1803e58-9d01-51ea-89a3-a7c557235a64

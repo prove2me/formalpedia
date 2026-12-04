@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_47.Thm_GlobalTheory_CompanionTheory_InertOpen_exists_openSubgroup_ine_art_units
 -- name    : GlobalTheory.CompanionTheory.InertOpen.exists_openSubgroup_ine_art_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:57:20.115495+00:00
 -- url     : https://prove2.me/theorems/5e475a04-7c9b-561e-a2d4-2edb1dde4e13

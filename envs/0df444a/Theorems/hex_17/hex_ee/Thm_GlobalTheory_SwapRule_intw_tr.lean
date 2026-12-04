@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ee.Thm_GlobalTheory_SwapRule_intw_tr
 -- name    : GlobalTheory.SwapRule.intw_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:42.681828+00:00
 -- url     : https://prove2.me/theorems/17ee1f0d-a5cc-5381-a592-180435e5e7b2

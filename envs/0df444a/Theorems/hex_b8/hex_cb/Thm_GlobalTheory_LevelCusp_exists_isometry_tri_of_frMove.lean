@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cb.Thm_GlobalTheory_LevelCusp_exists_isometry_tri_of_frMove
 -- name    : GlobalTheory.LevelCusp.exists_isometry_tri_of_frMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:48.753319+00:00
 -- url     : https://prove2.me/theorems/b8cb5ca6-d4d2-54fe-af54-39114044f70b

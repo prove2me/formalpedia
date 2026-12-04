@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_PositivityTheory_ThK_SplitLoc_ramMaps_of
 -- name    : PositivityTheory.ThK.SplitLoc.ramMaps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:09:49.202129+00:00
 -- url     : https://prove2.me/theorems/d9492239-c8d0-5246-884e-fbac27df9b4b

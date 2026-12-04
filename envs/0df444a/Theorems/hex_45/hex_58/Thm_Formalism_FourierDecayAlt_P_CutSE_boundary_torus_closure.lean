@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_58.Thm_Formalism_FourierDecayAlt_P_CutSE_boundary_torus_closure
 -- name    : Formalism.FourierDecayAlt.P.CutSE.boundary_torus_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:56:15.106197+00:00
 -- url     : https://prove2.me/theorems/4558b7dd-cd10-5b31-aefc-abe705f3cd51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_88.Thm_GlobalTheory_PMon_Gauss_lead_target
 -- name    : GlobalTheory.PMon.Gauss.lead_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:18:53.820219+00:00
 -- url     : https://prove2.me/theorems/9088f98e-d698-5bb8-83d4-b24f3d32d207

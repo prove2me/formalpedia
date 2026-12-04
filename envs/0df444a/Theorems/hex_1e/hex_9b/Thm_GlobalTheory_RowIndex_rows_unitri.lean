@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9b.Thm_GlobalTheory_RowIndex_rows_unitri
 -- name    : GlobalTheory.RowIndex.rows_unitri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:21.305729+00:00
 -- url     : https://prove2.me/theorems/1e9bb833-6d87-5bd2-96b7-3af530f062ae

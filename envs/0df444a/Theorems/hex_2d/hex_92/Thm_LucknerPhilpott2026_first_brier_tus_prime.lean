@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:04:03.007425+00:00
 -- url     : https://prove2.me/theorems/2d9277be-6a5f-5c1a-8e43-5485504faa3e
 -- title:
---   The prime $11A+B$ of Theorem 2
+--   The prime 11A + B of Theorem 2
 -- statement:
 --   Let $A$ and $B$ be the numbers of Theorem 2. The $140$-digit number $11A+B$ is prime, $[0,\infty)$-translated unit sensitive, and a Brier number.
 --

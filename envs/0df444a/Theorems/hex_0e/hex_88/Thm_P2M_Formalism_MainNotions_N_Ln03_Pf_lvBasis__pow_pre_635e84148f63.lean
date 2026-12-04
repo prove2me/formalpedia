@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_88.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_lvBasis__pow_pre_635e84148f63
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_lvBasis__pow_pre_635e84148f63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:04:33.916588+00:00
 -- url     : https://prove2.me/theorems/0e885a80-17f6-5049-9db4-976cac39f2d4

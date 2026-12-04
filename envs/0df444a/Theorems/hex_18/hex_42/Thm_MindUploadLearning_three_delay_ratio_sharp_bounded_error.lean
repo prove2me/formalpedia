@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_MindUploadLearning_three_delay_ratio_sharp_bounded_error
 -- name    : MindUploadLearning.three_delay_ratio_sharp_bounded_error
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T10:36:38.47989+00:00
 -- url     : https://prove2.me/theorems/1842c5ae-3868-55bf-b319-664d414e742d

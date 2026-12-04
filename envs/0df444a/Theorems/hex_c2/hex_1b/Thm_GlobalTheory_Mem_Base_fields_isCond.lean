@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1b.Thm_GlobalTheory_Mem_Base_fields_isCond
 -- name    : GlobalTheory.Mem.Base.fields_isCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:15.345379+00:00
 -- url     : https://prove2.me/theorems/c21bb92d-2dc0-5168-a8fd-563064fa02ac

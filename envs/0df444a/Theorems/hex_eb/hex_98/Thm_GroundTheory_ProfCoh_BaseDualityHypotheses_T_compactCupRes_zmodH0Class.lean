@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_98.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_T_compactCupRes_zmodH0Class
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.T_compactCupRes_zmodH0Class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:34.583979+00:00
 -- url     : https://prove2.me/theorems/eb98babb-1831-5927-a755-e477cdde83f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_GlobalTheory_JointHarm_DeltaEig_map_prod_pow
 -- name    : GlobalTheory.JointHarm.DeltaEig.map_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:47.545014+00:00
 -- url     : https://prove2.me/theorems/3273a84d-0277-5c79-96dc-7fbf49dc7834

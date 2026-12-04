@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c5.Thm_GlobalTheory_T_complexUniformisation_of_complexBaseChange
 -- name    : GlobalTheory.T.complexUniformisation_of_complexBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:37.858784+00:00
 -- url     : https://prove2.me/theorems/8ac59249-3569-5d46-bab5-57630fb079b9

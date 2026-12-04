@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ac.Thm_GlobalTheory_TypeSum_CoefLow_modRep_rt
 -- name    : GlobalTheory.TypeSum.CoefLow.modRep_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:12.765892+00:00
 -- url     : https://prove2.me/theorems/b2ac70ad-2485-5f20-8b21-f83fe49391d8

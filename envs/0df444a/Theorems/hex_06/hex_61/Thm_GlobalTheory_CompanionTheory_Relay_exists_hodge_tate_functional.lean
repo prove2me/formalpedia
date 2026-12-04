@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_61.Thm_GlobalTheory_CompanionTheory_Relay_exists_hodge_tate_functional
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_hodge_tate_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:08:09.444226+00:00
 -- url     : https://prove2.me/theorems/06614be8-a4f7-5051-9534-cd0f4da7392f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6d.Thm_GlobalTheory_PMon_Gauss_gC_zero_of_radius
 -- name    : GlobalTheory.PMon.Gauss.gC_zero_of_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:50:20.922745+00:00
 -- url     : https://prove2.me/theorems/036d3047-9e02-5bf7-a0de-02b1f5587b07

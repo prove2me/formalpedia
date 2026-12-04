@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_71.Thm_GlobalTheory_RowLev_sigR_sigR_af
 -- name    : GlobalTheory.RowLev.sigR_sigR_af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:50.974416+00:00
 -- url     : https://prove2.me/theorems/35714e27-d2c9-5a6e-884d-8e8860cb0d4d

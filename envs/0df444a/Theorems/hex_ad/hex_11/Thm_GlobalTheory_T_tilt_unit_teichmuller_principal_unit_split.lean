@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_11.Thm_GlobalTheory_T_tilt_unit_teichmuller_principal_unit_split
 -- name    : GlobalTheory.T.tilt_unit_teichmuller_principal_unit_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:04.009613+00:00
 -- url     : https://prove2.me/theorems/ad1129c2-0335-5aa5-bc57-49388c9f282d

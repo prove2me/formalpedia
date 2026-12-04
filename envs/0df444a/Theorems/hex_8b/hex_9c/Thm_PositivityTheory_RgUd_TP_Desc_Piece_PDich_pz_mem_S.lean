@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9c.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_pz_mem_S
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.pz_mem_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:33:36.122066+00:00
 -- url     : https://prove2.me/theorems/8b9c4a9f-c086-5aa9-bb36-4d21f2e994f9

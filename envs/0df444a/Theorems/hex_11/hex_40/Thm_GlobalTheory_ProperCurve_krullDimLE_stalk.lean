@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_40.Thm_GlobalTheory_ProperCurve_krullDimLE_stalk
 -- name    : GlobalTheory.ProperCurve.krullDimLE_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:42.21065+00:00
 -- url     : https://prove2.me/theorems/11404fe2-dbb3-5398-9456-181ab025c2df

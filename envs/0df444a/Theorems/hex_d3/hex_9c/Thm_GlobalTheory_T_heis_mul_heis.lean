@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9c.Thm_GlobalTheory_T_heis_mul_heis
 -- name    : GlobalTheory.T.heis_mul_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:30:45.39649+00:00
 -- url     : https://prove2.me/theorems/d39c1da8-4d82-5f37-980a-84f2344c06ec

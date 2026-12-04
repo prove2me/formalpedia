@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_df.Thm_ContinuousRectangleTilings_TwoAxisCondition_exists_positivePhysicalWindowOutlet_three
 -- name    : ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:19:18.804486+00:00
 -- url     : https://prove2.me/theorems/27dfb3a4-fc59-5bff-85b4-7c531e4be44b

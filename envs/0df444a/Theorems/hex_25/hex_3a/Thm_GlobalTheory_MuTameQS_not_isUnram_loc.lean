@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3a.Thm_GlobalTheory_MuTameQS_not_isUnram_loc
 -- name    : GlobalTheory.MuTameQS.not_isUnram_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:03:06.407498+00:00
 -- url     : https://prove2.me/theorems/253ad1d2-d2a1-5a8e-bb85-8323c108b794

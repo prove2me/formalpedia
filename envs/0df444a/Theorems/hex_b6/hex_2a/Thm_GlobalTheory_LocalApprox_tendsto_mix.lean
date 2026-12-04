@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2a.Thm_GlobalTheory_LocalApprox_tendsto_mix
 -- name    : GlobalTheory.LocalApprox.tendsto_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:42.638052+00:00
 -- url     : https://prove2.me/theorems/b62ab0a1-9d31-5b8d-b151-ed1c6c656191

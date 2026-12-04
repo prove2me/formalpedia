@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_71.Thm_GlobalTheory_NBand_logb_le_of_le_four_exp
 -- name    : GlobalTheory.NBand.logb_le_of_le_four_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:33.51062+00:00
 -- url     : https://prove2.me/theorems/3571052c-fb8e-58d1-9ca5-39529c805ea0

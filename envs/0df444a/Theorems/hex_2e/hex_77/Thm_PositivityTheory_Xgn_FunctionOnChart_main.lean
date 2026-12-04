@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_77.Thm_PositivityTheory_Xgn_FunctionOnChart_main
 -- name    : PositivityTheory.Xgn.FunctionOnChart.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:49:10.909776+00:00
 -- url     : https://prove2.me/theorems/2e774632-a43d-5fef-8c74-75721995339a

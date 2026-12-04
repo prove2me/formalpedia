@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_34.Thm_GlobalTheory_PsCo_PcEG_numShift_holds
 -- name    : GlobalTheory.PsCo.PcEG.numShift_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:12.705646+00:00
 -- url     : https://prove2.me/theorems/aa346b9f-1f36-5026-a5ff-c5372bf0e477

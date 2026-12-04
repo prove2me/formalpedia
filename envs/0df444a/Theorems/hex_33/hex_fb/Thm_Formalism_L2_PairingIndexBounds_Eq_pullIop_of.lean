@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fb.Thm_Formalism_L2_PairingIndexBounds_Eq_pullIop_of
 -- name    : Formalism.L2.PairingIndexBounds.Eq.pullIop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:25.094834+00:00
 -- url     : https://prove2.me/theorems/33fb560d-5007-56de-9fbf-73cee27f2b89

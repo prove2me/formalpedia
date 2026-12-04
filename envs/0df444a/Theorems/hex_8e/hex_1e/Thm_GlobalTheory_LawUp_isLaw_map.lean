@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_1e.Thm_GlobalTheory_LawUp_isLaw_map
 -- name    : GlobalTheory.LawUp.isLaw_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:15.030672+00:00
 -- url     : https://prove2.me/theorems/8e1edde9-9357-536a-a3d5-04b930455e99

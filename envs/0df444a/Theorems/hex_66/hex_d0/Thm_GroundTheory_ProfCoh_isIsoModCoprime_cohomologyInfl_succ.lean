@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d0.Thm_GroundTheory_ProfCoh_isIsoModCoprime_cohomologyInfl_succ
 -- name    : GroundTheory.ProfCoh.isIsoModCoprime_cohomologyInfl_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:20.24088+00:00
 -- url     : https://prove2.me/theorems/66d0b999-7080-5f4b-9265-a92eb85bf9e4

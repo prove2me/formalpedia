@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7d.Thm_GlobalTheory_KerWt_jetLin_scal
 -- name    : GlobalTheory.KerWt.jetLin_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:04.58949+00:00
 -- url     : https://prove2.me/theorems/717da460-afa2-51fb-a3dc-1643462dc294

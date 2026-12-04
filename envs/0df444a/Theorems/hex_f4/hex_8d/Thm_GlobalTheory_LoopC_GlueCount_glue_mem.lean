@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8d.Thm_GlobalTheory_LoopC_GlueCount_glue_mem
 -- name    : GlobalTheory.LoopC.GlueCount.glue_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:56.826485+00:00
 -- url     : https://prove2.me/theorems/f48d156a-2c05-55a8-9d4d-4d52d6c97d13

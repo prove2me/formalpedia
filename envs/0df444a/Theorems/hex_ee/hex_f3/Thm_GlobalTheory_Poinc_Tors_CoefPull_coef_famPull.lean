@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f3.Thm_GlobalTheory_Poinc_Tors_CoefPull_coef_famPull
 -- name    : GlobalTheory.Poinc.Tors.CoefPull.coef_famPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:30.417856+00:00
 -- url     : https://prove2.me/theorems/eef3b2ea-79a9-5297-b228-c42a4482b6fd

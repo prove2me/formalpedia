@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_GlobalTheory_MovedFrames_map_sum_frame
 -- name    : GlobalTheory.MovedFrames.map_sum_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:05.830789+00:00
 -- url     : https://prove2.me/theorems/4e868601-652d-5131-876a-40d018093b6d

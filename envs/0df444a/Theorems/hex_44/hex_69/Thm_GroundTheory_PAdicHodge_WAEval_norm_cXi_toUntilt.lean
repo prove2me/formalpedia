@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_69.Thm_GroundTheory_PAdicHodge_WAEval_norm_cXi_toUntilt
 -- name    : GroundTheory.PAdicHodge.WAEval.norm_cXi_toUntilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:08:56.692487+00:00
 -- url     : https://prove2.me/theorems/44692704-87e5-5a15-a60f-94d53270df9a

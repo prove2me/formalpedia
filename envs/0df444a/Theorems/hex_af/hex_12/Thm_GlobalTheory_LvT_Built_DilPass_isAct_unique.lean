@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_12.Thm_GlobalTheory_LvT_Built_DilPass_isAct_unique
 -- name    : GlobalTheory.LvT.Built.DilPass.isAct_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:42.376144+00:00
 -- url     : https://prove2.me/theorems/af12a60d-1b01-5505-b30e-6383581da257

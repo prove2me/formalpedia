@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dc.Thm_GlobalTheory_StandardGramVectors_hasSignature_stdGram
 -- name    : GlobalTheory.StandardGramVectors.hasSignature_stdGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:23:51.456557+00:00
 -- url     : https://prove2.me/theorems/79dcce46-960f-5a7a-b69c-46ed7acb4f01

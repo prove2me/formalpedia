@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_57.Thm_GlobalTheory_WachRankOne_rankOne_of_qFrame
 -- name    : GlobalTheory.WachRankOne.rankOne_of_qFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:43:50.698093+00:00
 -- url     : https://prove2.me/theorems/6c57a8bc-ceef-5866-b9f6-1f2916b265a6

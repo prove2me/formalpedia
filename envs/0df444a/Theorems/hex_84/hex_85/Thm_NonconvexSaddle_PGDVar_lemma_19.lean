@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_85.Thm_NonconvexSaddle_PGDVar_lemma_19
 -- name    : NonconvexSaddle.PGDVar.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:10:49.97398+00:00
 -- url     : https://prove2.me/theorems/84852c16-b58d-43fa-b4b3-ef74ea463064

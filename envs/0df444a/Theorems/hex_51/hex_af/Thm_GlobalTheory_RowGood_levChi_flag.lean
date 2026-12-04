@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_af.Thm_GlobalTheory_RowGood_levChi_flag
 -- name    : GlobalTheory.RowGood.levChi_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:30.971012+00:00
 -- url     : https://prove2.me/theorems/51afb973-2049-52ba-8c5d-5891a27a54d3

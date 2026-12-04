@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_11.Thm_GlobalTheory_KFixIrr_TensProj_exists_proj_of_graded
 -- name    : GlobalTheory.KFixIrr.TensProj.exists_proj_of_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:44.423813+00:00
 -- url     : https://prove2.me/theorems/0d117a41-8b53-58a3-ac42-20bed8967d9b

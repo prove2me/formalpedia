@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2c.Thm_GlobalTheory_T_pushforward_preserves_harmonic_polynomials_and_lattices
 -- name    : GlobalTheory.T.pushforward_preserves_harmonic_polynomials_and_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:37:59.708664+00:00
 -- url     : https://prove2.me/theorems/0d2cf825-339e-5b96-97a3-481d9d1ed1bd

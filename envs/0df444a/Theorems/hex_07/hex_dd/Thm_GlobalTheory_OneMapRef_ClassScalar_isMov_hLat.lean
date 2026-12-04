@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_dd.Thm_GlobalTheory_OneMapRef_ClassScalar_isMov_hLat
 -- name    : GlobalTheory.OneMapRef.ClassScalar.isMov_hLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:23:48.187483+00:00
 -- url     : https://prove2.me/theorems/07dd4f92-185f-59ab-a541-96a8457185f7

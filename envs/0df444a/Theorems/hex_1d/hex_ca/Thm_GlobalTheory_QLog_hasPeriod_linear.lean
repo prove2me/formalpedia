@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ca.Thm_GlobalTheory_QLog_hasPeriod_linear
 -- name    : GlobalTheory.QLog.hasPeriod_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:23.859486+00:00
 -- url     : https://prove2.me/theorems/1dca9e86-47fc-506a-b911-454ca1f80808

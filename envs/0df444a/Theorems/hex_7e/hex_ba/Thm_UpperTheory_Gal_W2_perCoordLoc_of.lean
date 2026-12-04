@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ba.Thm_UpperTheory_Gal_W2_perCoordLoc_of
 -- name    : UpperTheory.Gal.W2.perCoordLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:16.047482+00:00
 -- url     : https://prove2.me/theorems/7ebacf3a-e47c-5084-9497-dfe6301b0d3f

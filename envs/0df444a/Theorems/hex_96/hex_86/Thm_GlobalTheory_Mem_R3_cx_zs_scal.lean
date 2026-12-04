@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_86.Thm_GlobalTheory_Mem_R3_cx_zs_scal
 -- name    : GlobalTheory.Mem.R3.cx_zs_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:22.815262+00:00
 -- url     : https://prove2.me/theorems/9686e89c-d1f2-5c60-bb5f-7c05b6380134

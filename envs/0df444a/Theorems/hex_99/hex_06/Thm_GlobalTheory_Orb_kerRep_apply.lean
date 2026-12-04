@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_06.Thm_GlobalTheory_Orb_kerRep_apply
 -- name    : GlobalTheory.Orb.kerRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:24.39104+00:00
 -- url     : https://prove2.me/theorems/9906e769-95a3-5d9e-91ee-8469f5131b0a

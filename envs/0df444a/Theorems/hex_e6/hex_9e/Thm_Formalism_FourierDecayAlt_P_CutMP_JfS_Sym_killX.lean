@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9e.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_killX
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.killX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:55:46.680887+00:00
 -- url     : https://prove2.me/theorems/e69ee24b-bfeb-5b11-842b-ce3cecaab495

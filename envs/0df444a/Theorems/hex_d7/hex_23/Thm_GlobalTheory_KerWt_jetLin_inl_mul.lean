@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_23.Thm_GlobalTheory_KerWt_jetLin_inl_mul
 -- name    : GlobalTheory.KerWt.jetLin_inl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:08.62742+00:00
 -- url     : https://prove2.me/theorems/d723dc1f-5324-52e9-8011-634f2354dc8e

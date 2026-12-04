@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8e.Thm_GlobalTheory_latticeZl_of_latticeO
 -- name    : GlobalTheory.latticeZl_of_latticeO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:25.250122+00:00
 -- url     : https://prove2.me/theorems/a08ed2b8-c83c-5ee8-85f7-c69d686df888

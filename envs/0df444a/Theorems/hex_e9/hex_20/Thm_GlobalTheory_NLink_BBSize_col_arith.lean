@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_20.Thm_GlobalTheory_NLink_BBSize_col_arith
 -- name    : GlobalTheory.NLink.BBSize.col_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:19.683678+00:00
 -- url     : https://prove2.me/theorems/e920311a-d0f4-5e46-956c-90829d9adea4

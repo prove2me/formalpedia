@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_96.Thm_GlobalTheory_PsCo_Pc3_trace_conj_diag
 -- name    : GlobalTheory.PsCo.Pc3.trace_conj_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:10.568278+00:00
 -- url     : https://prove2.me/theorems/a796d270-d8a6-5854-8986-d0e05b683fd8

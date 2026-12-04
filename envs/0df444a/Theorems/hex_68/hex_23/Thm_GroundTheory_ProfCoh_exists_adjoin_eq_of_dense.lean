@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_23.Thm_GroundTheory_ProfCoh_exists_adjoin_eq_of_dense
 -- name    : GroundTheory.ProfCoh.exists_adjoin_eq_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:37.643767+00:00
 -- url     : https://prove2.me/theorems/682339d3-214a-5b1c-9c9a-3d433c98564e

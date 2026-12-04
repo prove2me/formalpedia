@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4d.Thm_P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_of_remaining_1469031b15f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:37:11.114078+00:00
 -- url     : https://prove2.me/theorems/104d3411-1fda-5de4-a47e-a1d53eb04e8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_25.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_not_equiv
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.not_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:27.200217+00:00
 -- url     : https://prove2.me/theorems/61256c8c-37fd-58ad-801f-f2f2f3b4a880

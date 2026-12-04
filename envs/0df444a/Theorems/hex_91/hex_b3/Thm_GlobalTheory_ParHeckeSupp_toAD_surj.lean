@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_GlobalTheory_ParHeckeSupp_toAD_surj
 -- name    : GlobalTheory.ParHeckeSupp.toAD_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:43.250353+00:00
 -- url     : https://prove2.me/theorems/91b3f806-79f2-5407-a9c0-8d9050a6434f

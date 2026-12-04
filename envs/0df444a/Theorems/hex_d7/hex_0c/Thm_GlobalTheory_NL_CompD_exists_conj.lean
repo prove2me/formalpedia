@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0c.Thm_GlobalTheory_NL_CompD_exists_conj
 -- name    : GlobalTheory.NL.CompD.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:36.005564+00:00
 -- url     : https://prove2.me/theorems/d70cd651-254b-5c1d-9f2c-8faf84e57841

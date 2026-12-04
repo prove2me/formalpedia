@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a0.Thm_GlobalTheory_SmVecModel_mem_sm_iff
 -- name    : GlobalTheory.SmVecModel.mem_sm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:33:18.938184+00:00
 -- url     : https://prove2.me/theorems/27a04f22-afc2-5f96-ada5-aab5e1352688

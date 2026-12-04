@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cf.Thm_GlobalTheory_AdjDatumNe_exists_half_frMapAdj
 -- name    : GlobalTheory.AdjDatumNe.exists_half_frMapAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:55:20.049609+00:00
 -- url     : https://prove2.me/theorems/6ecfa3ea-0813-5f55-a57b-7999be6b2277

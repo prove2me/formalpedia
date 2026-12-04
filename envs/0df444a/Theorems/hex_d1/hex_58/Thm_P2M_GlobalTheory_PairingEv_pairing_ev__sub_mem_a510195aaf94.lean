@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_58.Thm_P2M_GlobalTheory_PairingEv_pairing_ev__sub_mem_a510195aaf94
 -- name    : P2M_GlobalTheory_PairingEv_pairing_ev__sub_mem_a510195aaf94
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:51.414105+00:00
 -- url     : https://prove2.me/theorems/d15867c5-e173-5b33-a67f-26d1a29cc4d5

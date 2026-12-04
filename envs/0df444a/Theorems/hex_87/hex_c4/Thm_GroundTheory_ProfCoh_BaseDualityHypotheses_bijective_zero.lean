@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c4.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_bijective_zero
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.bijective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:11.700841+00:00
 -- url     : https://prove2.me/theorems/87c4e873-a1cb-5e79-a973-513e8e93c35a

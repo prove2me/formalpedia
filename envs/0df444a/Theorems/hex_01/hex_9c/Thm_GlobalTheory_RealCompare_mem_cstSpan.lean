@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9c.Thm_GlobalTheory_RealCompare_mem_cstSpan
 -- name    : GlobalTheory.RealCompare.mem_cstSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:16.961288+00:00
 -- url     : https://prove2.me/theorems/019c99af-abdf-58bc-9756-b5c8480df695

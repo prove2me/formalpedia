@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_GlobalTheory_PeriodClassSum_coordAt_indep
 -- name    : GlobalTheory.PeriodClassSum.coordAt_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:10.299511+00:00
 -- url     : https://prove2.me/theorems/79868573-e6ee-5d46-87f2-bdacbddab007

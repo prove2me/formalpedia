@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_95.Thm_GlobalTheory_QhtUnip_HeightBound_bddA_mono
 -- name    : GlobalTheory.QhtUnip.HeightBound.bddA_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:09.789508+00:00
 -- url     : https://prove2.me/theorems/bf95b98f-0aab-58d5-80f8-e8f51fcf5be0

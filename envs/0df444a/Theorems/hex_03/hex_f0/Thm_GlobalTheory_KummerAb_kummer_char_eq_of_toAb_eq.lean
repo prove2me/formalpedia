@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f0.Thm_GlobalTheory_KummerAb_kummer_char_eq_of_toAb_eq
 -- name    : GlobalTheory.KummerAb.kummer_char_eq_of_toAb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:53.852678+00:00
 -- url     : https://prove2.me/theorems/03f0e38b-bd1d-5b4d-8886-c7820a4501ea

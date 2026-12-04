@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_GlobalTheory_PullbackComparison_conjM_meas
 -- name    : GlobalTheory.PullbackComparison.conjM_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:29.314156+00:00
 -- url     : https://prove2.me/theorems/f2cf1484-0323-56ee-bdf8-5c3340b8b721

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_88.Thm_GlobalTheory_WachTensor_exists_basis_mul
 -- name    : GlobalTheory.WachTensor.exists_basis_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:18.288853+00:00
 -- url     : https://prove2.me/theorems/7c8853cf-3ec7-593f-8ee7-9952ddd096bb

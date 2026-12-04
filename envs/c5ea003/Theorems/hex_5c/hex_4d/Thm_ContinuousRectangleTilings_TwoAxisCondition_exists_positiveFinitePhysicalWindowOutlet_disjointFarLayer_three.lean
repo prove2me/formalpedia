@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4d.Thm_ContinuousRectangleTilings_TwoAxisCondition_exists_positiveFinitePhysicalWindowOutlet_disjointFarLayer_three
 -- name    : ContinuousRectangleTilings.TwoAxisCondition.exists_positiveFinitePhysicalWindowOutlet_disjointFarLayer_three
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:17:44.978488+00:00
 -- url     : https://prove2.me/theorems/5c4d06e9-0565-5d33-8b1b-a17da081e771

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_PartDims_liftsW
 -- name    : GlobalTheory.PartDims.liftsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:24.875698+00:00
 -- url     : https://prove2.me/theorems/98d8b55d-e376-57a1-af84-217e3cf0d81b

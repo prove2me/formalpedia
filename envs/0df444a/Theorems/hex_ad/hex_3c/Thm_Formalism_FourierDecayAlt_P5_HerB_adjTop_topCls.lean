@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_Formalism_FourierDecayAlt_P5_HerB_adjTop_topCls
 -- name    : Formalism.FourierDecayAlt.P5.HerB.adjTop_topCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:28:10.274744+00:00
 -- url     : https://prove2.me/theorems/ad3c325b-bbac-5315-8e96-2308723159a4

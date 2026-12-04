@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_20.Thm_GroundTheory_ProfCoh_isZero_cohomology_one_divFunRep_int
 -- name    : GroundTheory.ProfCoh.isZero_cohomology_one_divFunRep_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:05.771132+00:00
 -- url     : https://prove2.me/theorems/0720ddfa-f5a0-55ab-b86b-d220d5336fa8

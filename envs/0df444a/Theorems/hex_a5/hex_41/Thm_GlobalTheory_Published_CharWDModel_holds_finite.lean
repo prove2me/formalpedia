@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_41.Thm_GlobalTheory_Published_CharWDModel_holds_finite
 -- name    : GlobalTheory.Published.CharWDModel.holds_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:32.217489+00:00
 -- url     : https://prove2.me/theorems/a541fd2c-812f-5979-8044-48e1e4e79aef

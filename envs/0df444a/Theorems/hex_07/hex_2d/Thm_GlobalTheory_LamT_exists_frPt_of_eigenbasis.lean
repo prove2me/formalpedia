@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2d.Thm_GlobalTheory_LamT_exists_frPt_of_eigenbasis
 -- name    : GlobalTheory.LamT.exists_frPt_of_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.373298+00:00
 -- url     : https://prove2.me/theorems/072d0b90-ce02-5a9f-b1c9-fdcb700255f1

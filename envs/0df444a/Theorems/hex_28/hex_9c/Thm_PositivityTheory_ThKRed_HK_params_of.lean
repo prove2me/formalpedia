@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9c.Thm_PositivityTheory_ThKRed_HK_params_of
 -- name    : PositivityTheory.ThKRed.HK.params_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:44.31448+00:00
 -- url     : https://prove2.me/theorems/289c77ed-02f3-50cb-bee3-cf77c7e0e18f

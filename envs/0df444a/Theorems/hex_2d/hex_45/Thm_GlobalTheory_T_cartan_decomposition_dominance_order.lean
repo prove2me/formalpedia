@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_45.Thm_GlobalTheory_T_cartan_decomposition_dominance_order
 -- name    : GlobalTheory.T.cartan_decomposition_dominance_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:48:20.676749+00:00
 -- url     : https://prove2.me/theorems/2d45cb48-190f-59b8-8ec6-fba6f857b930

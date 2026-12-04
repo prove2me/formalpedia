@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ef.Thm_GlobalTheory_Reg_wtA_wsmul_eq
 -- name    : GlobalTheory.Reg.wtA_wsmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:52:49.771769+00:00
 -- url     : https://prove2.me/theorems/faef50a9-5ec1-5297-8a91-7a8dc680e001

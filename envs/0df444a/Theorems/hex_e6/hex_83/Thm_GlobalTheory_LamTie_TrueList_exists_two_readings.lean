@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_83.Thm_GlobalTheory_LamTie_TrueList_exists_two_readings
 -- name    : GlobalTheory.LamTie.TrueList.exists_two_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:24.486831+00:00
 -- url     : https://prove2.me/theorems/e6830d9f-42c4-56d2-b6da-31e3b1ea5492

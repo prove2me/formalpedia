@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_99.Thm_P2M_GlobalTheory_Cusp_WittIdx_mem_perp__2d566a509342
 -- name    : P2M_GlobalTheory_Cusp_WittIdx_mem_perp__2d566a509342
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:59.141915+00:00
 -- url     : https://prove2.me/theorems/e0996bfc-741c-5d18-8401-27bbc03dc455

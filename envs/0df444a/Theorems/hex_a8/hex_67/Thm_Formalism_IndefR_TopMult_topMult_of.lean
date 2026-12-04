@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_Formalism_IndefR_TopMult_topMult_of
 -- name    : Formalism.IndefR.TopMult.topMult_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:12.916649+00:00
 -- url     : https://prove2.me/theorems/a8676758-f823-5ffa-8a40-f3083ecaa6fa

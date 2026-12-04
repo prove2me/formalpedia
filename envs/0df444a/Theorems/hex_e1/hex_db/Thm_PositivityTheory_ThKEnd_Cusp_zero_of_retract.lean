@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_db.Thm_PositivityTheory_ThKEnd_Cusp_zero_of_retract
 -- name    : PositivityTheory.ThKEnd.Cusp.zero_of_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:25:37.163138+00:00
 -- url     : https://prove2.me/theorems/e1db6c0c-f1f1-5c18-bf75-89d250404d89

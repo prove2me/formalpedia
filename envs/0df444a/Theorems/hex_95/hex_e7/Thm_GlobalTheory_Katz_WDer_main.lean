@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e7.Thm_GlobalTheory_Katz_WDer_main
 -- name    : GlobalTheory.Katz.WDer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:07:39.468643+00:00
 -- url     : https://prove2.me/theorems/95e7339f-e9cc-5b59-8a69-08d99b65d271

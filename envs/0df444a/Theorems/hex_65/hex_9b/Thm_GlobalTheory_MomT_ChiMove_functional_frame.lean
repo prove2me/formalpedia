@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9b.Thm_GlobalTheory_MomT_ChiMove_functional_frame
 -- name    : GlobalTheory.MomT.ChiMove.functional_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:18.247752+00:00
 -- url     : https://prove2.me/theorems/659b2ba9-c3e9-518d-993f-418e93d0f89d

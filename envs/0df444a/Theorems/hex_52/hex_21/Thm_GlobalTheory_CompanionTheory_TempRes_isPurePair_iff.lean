@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_21.Thm_GlobalTheory_CompanionTheory_TempRes_isPurePair_iff
 -- name    : GlobalTheory.CompanionTheory.TempRes.isPurePair_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:38:36.286647+00:00
 -- url     : https://prove2.me/theorems/5221eb57-fbf8-5ede-8f5e-1f699cd64ed6

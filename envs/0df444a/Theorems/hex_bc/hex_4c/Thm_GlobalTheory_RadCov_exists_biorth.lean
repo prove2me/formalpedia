@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4c.Thm_GlobalTheory_RadCov_exists_biorth
 -- name    : GlobalTheory.RadCov.exists_biorth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:09.645483+00:00
 -- url     : https://prove2.me/theorems/bc4c70b4-bdbf-523a-86b0-f082e9463079

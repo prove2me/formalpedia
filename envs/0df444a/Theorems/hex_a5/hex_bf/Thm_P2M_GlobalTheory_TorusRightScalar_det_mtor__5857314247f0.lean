@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bf.Thm_P2M_GlobalTheory_TorusRightScalar_det_mtor__5857314247f0
 -- name    : P2M_GlobalTheory_TorusRightScalar_det_mtor__5857314247f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:32.09348+00:00
 -- url     : https://prove2.me/theorems/a5bfa166-f57e-5e85-be8b-e86f0b5edc81

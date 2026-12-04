@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bd.Thm_GlobalTheory_Mem_SRe_re_termIsId
 -- name    : GlobalTheory.Mem.SRe.re_termIsId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:06.414639+00:00
 -- url     : https://prove2.me/theorems/bcbd69b5-dd92-54c1-bbda-8f77a6980931

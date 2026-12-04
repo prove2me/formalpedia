@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a9.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmP_om_unique
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmP.om_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:10.166481+00:00
 -- url     : https://prove2.me/theorems/79a96403-20c4-5721-9c6a-879758455ab4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fa.Thm_GlobalTheory_LevelHecke_loc_sup_ker_smul
 -- name    : GlobalTheory.LevelHecke.loc_sup_ker_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:01.618935+00:00
 -- url     : https://prove2.me/theorems/b8fa6edb-7145-5395-a9c2-9e7a93f8ae4c

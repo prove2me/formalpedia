@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_98.Thm_PositivityTheory_Xgn_GermSystem_key
 -- name    : PositivityTheory.Xgn.GermSystem.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:18:16.411604+00:00
 -- url     : https://prove2.me/theorems/53988c8a-de01-521a-a37d-af6f098f1a3c

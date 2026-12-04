@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b8.Thm_GlobalTheory_MomT_FromComb_exists_image
 -- name    : GlobalTheory.MomT.FromComb.exists_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:32.521071+00:00
 -- url     : https://prove2.me/theorems/b0b8340b-14e4-5622-8118-7f4d57c4d962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_GlobalTheory_Mem_Col2_TC_GLev0_coset0
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.coset0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:14.199596+00:00
 -- url     : https://prove2.me/theorems/3cf12f7a-733a-5f1b-aafa-cc029143e2f4

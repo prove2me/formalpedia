@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d5.Thm_GlobalTheory_OneMapRef_Flip_exists_flip_model
 -- name    : GlobalTheory.OneMapRef.Flip.exists_flip_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:23:55.0489+00:00
 -- url     : https://prove2.me/theorems/a9d5f88e-8eca-570d-981f-633220eb326e

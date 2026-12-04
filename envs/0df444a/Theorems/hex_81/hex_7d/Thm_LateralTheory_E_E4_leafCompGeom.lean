@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7d.Thm_LateralTheory_E_E4_leafCompGeom
 -- name    : LateralTheory.E.E4.leafCompGeom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:57:03.528488+00:00
 -- url     : https://prove2.me/theorems/817dfb61-863c-5897-9044-376df107af2e

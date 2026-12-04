@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b1.Thm_GlobalTheory_T_hermitianData_with_term_single_orbit_primeTo
 -- name    : GlobalTheory.T.hermitianData_with_term_single_orbit_primeTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:37:29.279765+00:00
 -- url     : https://prove2.me/theorems/15b1c243-e133-5ce7-8170-1eefe23cecaa

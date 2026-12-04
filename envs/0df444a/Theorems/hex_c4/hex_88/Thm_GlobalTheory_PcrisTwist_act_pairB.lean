@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_88.Thm_GlobalTheory_PcrisTwist_act_pairB
 -- name    : GlobalTheory.PcrisTwist.act_pairB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:00.789717+00:00
 -- url     : https://prove2.me/theorems/c4888ef2-d449-5bb1-831f-5244a131f4bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3c.Thm_GlobalTheory_LevelRigid_over_ext_of_points
 -- name    : GlobalTheory.LevelRigid.over_ext_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:31.869977+00:00
 -- url     : https://prove2.me/theorems/e83c854b-5c4a-5ff9-9a30-fae832d008b7

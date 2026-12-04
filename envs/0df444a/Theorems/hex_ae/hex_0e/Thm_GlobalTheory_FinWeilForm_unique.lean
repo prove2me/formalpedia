@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0e.Thm_GlobalTheory_FinWeilForm_unique
 -- name    : GlobalTheory.FinWeilForm.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:29.737803+00:00
 -- url     : https://prove2.me/theorems/ae0e5b44-d9bf-5d04-b73d-08b50548e6d9

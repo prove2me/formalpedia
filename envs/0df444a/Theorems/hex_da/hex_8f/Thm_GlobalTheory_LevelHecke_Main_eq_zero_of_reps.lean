@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8f.Thm_GlobalTheory_LevelHecke_Main_eq_zero_of_reps
 -- name    : GlobalTheory.LevelHecke.Main.eq_zero_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:26.123762+00:00
 -- url     : https://prove2.me/theorems/da8f6e83-32ab-5db3-87d8-fc9d1875152e

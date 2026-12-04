@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a2.Thm_GlobalTheory_Mem_HD_RamBoth_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.Mem.HD.RamBoth.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:57.193382+00:00
 -- url     : https://prove2.me/theorems/33a2a922-53c7-5e12-95da-8d6dae849205

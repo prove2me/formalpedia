@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c5.Thm_GroundTheory_Automorphic_GL2Classical_negJop_Lop
 -- name    : GroundTheory.Automorphic.GL2Classical.negJop_Lop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:13:18.603532+00:00
 -- url     : https://prove2.me/theorems/20c58905-1527-5b91-bc49-23ce62ba78e8

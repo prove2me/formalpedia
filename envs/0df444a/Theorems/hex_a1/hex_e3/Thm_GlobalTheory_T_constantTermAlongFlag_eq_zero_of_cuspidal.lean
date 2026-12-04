@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e3.Thm_GlobalTheory_T_constantTermAlongFlag_eq_zero_of_cuspidal
 -- name    : GlobalTheory.T.constantTermAlongFlag_eq_zero_of_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:01.295561+00:00
 -- url     : https://prove2.me/theorems/a1e322ab-78cb-5090-9adb-267359901244

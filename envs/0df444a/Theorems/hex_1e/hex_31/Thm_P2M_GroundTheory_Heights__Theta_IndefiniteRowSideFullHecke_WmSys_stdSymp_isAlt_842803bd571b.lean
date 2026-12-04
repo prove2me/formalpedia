@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_stdSymp_isAlt_842803bd571b
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_stdSymp_isAlt_842803bd571b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:04.651044+00:00
 -- url     : https://prove2.me/theorems/1e31c97c-d4e2-5f5b-8a54-32d42c265138

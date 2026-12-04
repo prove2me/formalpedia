@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5b.Thm_GlobalTheory_Mem_BaseEx_emb_cm
 -- name    : GlobalTheory.Mem.BaseEx.emb_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:56:23.422129+00:00
 -- url     : https://prove2.me/theorems/8b5b1b88-b4c5-5b5f-beb3-372e8525cb21

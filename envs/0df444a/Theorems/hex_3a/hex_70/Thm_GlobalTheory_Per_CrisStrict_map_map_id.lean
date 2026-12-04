@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_70.Thm_GlobalTheory_Per_CrisStrict_map_map_id
 -- name    : GlobalTheory.Per.CrisStrict.map_map_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:27.029483+00:00
 -- url     : https://prove2.me/theorems/3a70d646-44f6-5ae2-820f-ddb65aa07e61

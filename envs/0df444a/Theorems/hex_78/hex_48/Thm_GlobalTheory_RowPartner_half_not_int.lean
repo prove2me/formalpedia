@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_48.Thm_GlobalTheory_RowPartner_half_not_int
 -- name    : GlobalTheory.RowPartner.half_not_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:17.478981+00:00
 -- url     : https://prove2.me/theorems/78483d11-ab90-556a-88d7-05b9bd67a8ce

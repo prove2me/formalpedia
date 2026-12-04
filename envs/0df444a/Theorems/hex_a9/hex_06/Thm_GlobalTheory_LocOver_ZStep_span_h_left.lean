@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_06.Thm_GlobalTheory_LocOver_ZStep_span_h_left
 -- name    : GlobalTheory.LocOver.ZStep.span_h_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:35.635579+00:00
 -- url     : https://prove2.me/theorems/a90641f1-f3cd-5817-aa08-7918fcfc6eb1

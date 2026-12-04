@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a9.Thm_GlobalTheory_ThetaJetMean_ptwise
 -- name    : GlobalTheory.ThetaJetMean.ptwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:58:09.154415+00:00
 -- url     : https://prove2.me/theorems/50a9d996-aff5-5869-b7f8-a3d9881d0409

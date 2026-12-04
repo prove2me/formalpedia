@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3c.Thm_GlobalTheory_RowVand_vand_inner_le
 -- name    : GlobalTheory.RowVand.vand_inner_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:21.765895+00:00
 -- url     : https://prove2.me/theorems/993c89d9-bc19-51f2-8763-c42b2e9df360

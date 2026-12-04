@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_86.Thm_Formalism_IndefR_Fock_IoExist_isInfEl_one
 -- name    : Formalism.IndefR.Fock.IoExist.isInfEl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:51.743969+00:00
 -- url     : https://prove2.me/theorems/9d86523c-2648-5cb1-8885-d76ed3f880f7

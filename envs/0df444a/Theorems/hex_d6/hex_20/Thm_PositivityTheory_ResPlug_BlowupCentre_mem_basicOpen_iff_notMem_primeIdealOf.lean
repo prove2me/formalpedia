@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_20.Thm_PositivityTheory_ResPlug_BlowupCentre_mem_basicOpen_iff_notMem_primeIdealOf
 -- name    : PositivityTheory.ResPlug.BlowupCentre.mem_basicOpen_iff_notMem_primeIdealOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:42.413483+00:00
 -- url     : https://prove2.me/theorems/d620528a-b13f-53e5-bd88-c220d15ded8d

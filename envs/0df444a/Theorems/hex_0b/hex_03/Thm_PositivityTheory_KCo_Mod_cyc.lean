@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_03.Thm_PositivityTheory_KCo_Mod_cyc
 -- name    : PositivityTheory.KCo.Mod.cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:45:45.149493+00:00
 -- url     : https://prove2.me/theorems/0b03caad-f0da-59aa-8939-e03d3ee4b726

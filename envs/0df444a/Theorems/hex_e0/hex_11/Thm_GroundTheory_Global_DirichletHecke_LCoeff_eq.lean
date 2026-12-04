@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_11.Thm_GroundTheory_Global_DirichletHecke_LCoeff_eq
 -- name    : GroundTheory.Global.DirichletHecke.LCoeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:28:06.012688+00:00
 -- url     : https://prove2.me/theorems/e01183b5-bd50-5b86-ae84-f5988f9616e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_56.Thm_GlobalTheory_LocOver_UnipLevi_pres_of_gen
 -- name    : GlobalTheory.LocOver.UnipLevi.pres_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:24.950652+00:00
 -- url     : https://prove2.me/theorems/5f56e2dc-eace-550b-a6b8-6b34c25d963d

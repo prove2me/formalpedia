@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_36.Thm_GlobalTheory_RecordWeightVec_wtOf_kapTop
 -- name    : GlobalTheory.RecordWeightVec.wtOf_kapTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:39.775143+00:00
 -- url     : https://prove2.me/theorems/db366e22-79f9-58bf-ad58-2e28daa2037f

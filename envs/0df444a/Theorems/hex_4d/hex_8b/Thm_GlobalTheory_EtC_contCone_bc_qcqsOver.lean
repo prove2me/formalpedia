@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8b.Thm_GlobalTheory_EtC_contCone_bc_qcqsOver
 -- name    : GlobalTheory.EtC.contCone_bc_qcqsOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:02.847833+00:00
 -- url     : https://prove2.me/theorems/4d8be10e-1f75-5320-b48c-622dd844de6c

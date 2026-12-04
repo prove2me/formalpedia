@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_64.Thm_GlobalTheory_T_psi_determinant_rank_property
 -- name    : GlobalTheory.T.psi_determinant_rank_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:48.011611+00:00
 -- url     : https://prove2.me/theorems/69647cab-d219-549a-a677-fcc933ae53c2

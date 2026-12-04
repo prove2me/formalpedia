@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_52.Thm_GlobalTheory_RowGood_good_idem_fix_conj
 -- name    : GlobalTheory.RowGood.good_idem_fix_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:30.849784+00:00
 -- url     : https://prove2.me/theorems/6c52115d-db0c-560d-a3d9-67ac6934976b

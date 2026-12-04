@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9b.Thm_GlobalTheory_T_hermitianFrameClass_terms_le_overlattice_masses
 -- name    : GlobalTheory.T.hermitianFrameClass_terms_le_overlattice_masses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:34:58.979939+00:00
 -- url     : https://prove2.me/theorems/b39be8f6-7f39-4851-ae95-bb8843739b9d

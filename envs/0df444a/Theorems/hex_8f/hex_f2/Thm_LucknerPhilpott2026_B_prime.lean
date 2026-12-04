@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:03:24.245275+00:00
 -- url     : https://prove2.me/theorems/8ff2a013-3c33-5043-a537-8904e9c703d2
 -- title:
---   The prime $B$ of Theorem 1 is $[0,\infty)$-translated unit sensitive
+--   The prime B of Theorem 1 is translated unit sensitive (shifts in [0, ∞))
 -- statement:
 --   The number $B=41459060189171787548442999328384678040412832671445258454633$ is prime, and it is $d$-translated unit sensitive for every $d\ge0$.
 --

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_72.Thm_GlobalTheory_T_exists_inversion_endomorphisms_thetaLevelFamily
 -- name    : GlobalTheory.T.exists_inversion_endomorphisms_thetaLevelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:32.825261+00:00
 -- url     : https://prove2.me/theorems/65726fb6-7a0e-5e88-b428-881f5ed8c421

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_93.Thm_GlobalTheory_LamF_LenOne_re_form_smul_le
 -- name    : GlobalTheory.LamF.LenOne.re_form_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:08.109639+00:00
 -- url     : https://prove2.me/theorems/a7939168-d9cc-5621-9c0a-4790c1b3f349

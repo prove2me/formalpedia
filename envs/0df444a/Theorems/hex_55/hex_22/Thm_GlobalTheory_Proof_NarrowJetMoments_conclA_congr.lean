@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_22.Thm_GlobalTheory_Proof_NarrowJetMoments_conclA_congr
 -- name    : GlobalTheory.Proof.NarrowJetMoments.conclA_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:25.492224+00:00
 -- url     : https://prove2.me/theorems/552287fc-a3b6-5bbf-8355-725ea8fdb853

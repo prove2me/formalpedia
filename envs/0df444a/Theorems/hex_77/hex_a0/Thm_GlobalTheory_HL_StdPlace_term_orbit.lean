@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a0.Thm_GlobalTheory_HL_StdPlace_term_orbit
 -- name    : GlobalTheory.HL.StdPlace.term_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:23:07.222311+00:00
 -- url     : https://prove2.me/theorems/77a04c7c-1db6-400d-9094-be6c3727ddb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_16.Thm_GlobalTheory_PlaneLeftInv_exists_leftInv_of_span
 -- name    : GlobalTheory.PlaneLeftInv.exists_leftInv_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:04.433595+00:00
 -- url     : https://prove2.me/theorems/3216921c-6f22-5281-b920-f5a99bd4d921

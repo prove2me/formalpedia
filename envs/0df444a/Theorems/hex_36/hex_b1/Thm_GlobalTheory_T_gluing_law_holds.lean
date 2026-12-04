@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b1.Thm_GlobalTheory_T_gluing_law_holds
 -- name    : GlobalTheory.T.gluing_law_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:59.023505+00:00
 -- url     : https://prove2.me/theorems/36b1a861-311d-544e-b9a4-4d184ff54a8c

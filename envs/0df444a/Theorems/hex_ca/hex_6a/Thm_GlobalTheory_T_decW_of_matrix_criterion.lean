@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6a.Thm_GlobalTheory_T_decW_of_matrix_criterion
 -- name    : GlobalTheory.T.decW_of_matrix_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:17.790922+00:00
 -- url     : https://prove2.me/theorems/ca6adad3-c2ac-5515-93fe-a2b187f25bd5

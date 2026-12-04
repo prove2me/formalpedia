@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6d.Thm_FiniteEnergyPlane_norm_fderiv_comp_of_differentiableAt
 -- name    : FiniteEnergyPlane.norm_fderiv_comp_of_differentiableAt
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T10:39:44.567877+00:00
 -- url     : https://prove2.me/theorems/a76da25c-ad39-570b-8799-d83e9472e1ab

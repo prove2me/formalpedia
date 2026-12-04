@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_GlobalTheory_MuLift_orth_mul
 -- name    : GlobalTheory.MuLift.orth_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:27.785521+00:00
 -- url     : https://prove2.me/theorems/337c8c80-812d-5e0e-a695-c62bb4a8016d

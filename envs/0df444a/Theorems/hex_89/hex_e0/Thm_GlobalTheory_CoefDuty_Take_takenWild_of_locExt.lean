@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e0.Thm_GlobalTheory_CoefDuty_Take_takenWild_of_locExt
 -- name    : GlobalTheory.CoefDuty.Take.takenWild_of_locExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:07:35.545627+00:00
 -- url     : https://prove2.me/theorems/89e0bab7-0163-5011-851b-e1ff824aeedd

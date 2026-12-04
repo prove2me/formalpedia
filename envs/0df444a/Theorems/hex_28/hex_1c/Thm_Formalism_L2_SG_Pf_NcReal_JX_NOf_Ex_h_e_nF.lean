@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1c.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Ex_h_e_nF
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Ex.h_e_nF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:51.74938+00:00
 -- url     : https://prove2.me/theorems/281cc941-6971-505a-b217-fdb2cca14e47

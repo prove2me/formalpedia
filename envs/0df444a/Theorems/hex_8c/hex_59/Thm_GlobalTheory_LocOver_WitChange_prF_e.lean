@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_LocOver_WitChange_prF_e
 -- name    : GlobalTheory.LocOver.WitChange.prF_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:15.500489+00:00
 -- url     : https://prove2.me/theorems/8c59ed0b-5d1f-5569-8e35-8cfe9f091163

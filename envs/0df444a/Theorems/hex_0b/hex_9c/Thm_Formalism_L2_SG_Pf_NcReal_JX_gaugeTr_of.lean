@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9c.Thm_Formalism_L2_SG_Pf_NcReal_JX_gaugeTr_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.gaugeTr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:38:45.81676+00:00
 -- url     : https://prove2.me/theorems/0b9cf390-39e7-5ceb-a40b-08e0412e9878

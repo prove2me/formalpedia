@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_GlobalTheory_T_exists_coefRingTaken_of_localisationCoefficientExtension
 -- name    : GlobalTheory.T.exists_coefRingTaken_of_localisationCoefficientExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:12:57.407943+00:00
 -- url     : https://prove2.me/theorems/ccd0ba27-7d2a-5813-a327-ce47e726cbc7

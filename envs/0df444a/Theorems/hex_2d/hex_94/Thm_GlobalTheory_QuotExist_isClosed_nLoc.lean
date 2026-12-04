@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_94.Thm_GlobalTheory_QuotExist_isClosed_nLoc
 -- name    : GlobalTheory.QuotExist.isClosed_nLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:09.1805+00:00
 -- url     : https://prove2.me/theorems/2d9411ab-8021-56b7-a4a8-2f0dfe8b4efa

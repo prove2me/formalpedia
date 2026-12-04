@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d3.Thm_GlobalTheory_PlaneCartan_swapI_mul
 -- name    : GlobalTheory.PlaneCartan.swapI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:36.3169+00:00
 -- url     : https://prove2.me/theorems/fbd3745a-e8ad-5692-bbb0-2a959b835482

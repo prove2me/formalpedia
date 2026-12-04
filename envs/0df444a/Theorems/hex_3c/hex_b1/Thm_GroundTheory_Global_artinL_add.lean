@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b1.Thm_GroundTheory_Global_artinL_add
 -- name    : GroundTheory.Global.artinL_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:45:36.282163+00:00
 -- url     : https://prove2.me/theorems/3cb1ec79-955b-556a-8f02-ae0283d4902a

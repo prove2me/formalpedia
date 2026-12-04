@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ef.Thm_GlobalTheory_LiftLevel_TrOff_rowTriv
 -- name    : GlobalTheory.LiftLevel.TrOff.rowTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:33.998371+00:00
 -- url     : https://prove2.me/theorems/04efb199-e557-5ba6-8d6e-4771d0b81bc3

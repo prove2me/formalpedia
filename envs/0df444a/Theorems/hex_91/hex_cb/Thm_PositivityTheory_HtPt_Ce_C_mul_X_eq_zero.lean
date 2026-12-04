@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cb.Thm_PositivityTheory_HtPt_Ce_C_mul_X_eq_zero
 -- name    : PositivityTheory.HtPt.Ce.C_mul_X_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:44:32.1632+00:00
 -- url     : https://prove2.me/theorems/91cbf959-dabe-596f-871a-6e7063b8a665

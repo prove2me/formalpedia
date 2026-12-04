@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_00.Thm_GlobalTheory_Mem_Col2_Princ_atIn_ok
 -- name    : GlobalTheory.Mem.Col2.Princ.atIn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:37:07.910721+00:00
 -- url     : https://prove2.me/theorems/05007d5e-5cbc-50d3-8e0e-fe0aea34f772

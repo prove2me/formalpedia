@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b8.Thm_GlobalTheory_finite_torsionCoords
 -- name    : GlobalTheory.finite_torsionCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:26.186332+00:00
 -- url     : https://prove2.me/theorems/fbb8333e-b5da-5b5d-ba4d-5bd98396d418

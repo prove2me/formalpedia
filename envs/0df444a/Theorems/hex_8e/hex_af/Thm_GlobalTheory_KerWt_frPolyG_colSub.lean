@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_GlobalTheory_KerWt_frPolyG_colSub
 -- name    : GlobalTheory.KerWt.frPolyG_colSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:40.842119+00:00
 -- url     : https://prove2.me/theorems/8eaf9949-b4f8-50a0-b626-5fe4230c5f59

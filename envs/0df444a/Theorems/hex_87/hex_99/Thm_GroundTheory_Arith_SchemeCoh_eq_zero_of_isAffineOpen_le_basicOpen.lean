@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_99.Thm_GroundTheory_Arith_SchemeCoh_eq_zero_of_isAffineOpen_le_basicOpen
 -- name    : GroundTheory.Arith.SchemeCoh.eq_zero_of_isAffineOpen_le_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:15.058847+00:00
 -- url     : https://prove2.me/theorems/8799de05-f411-5c16-ab5e-39faab4fda7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_76.Thm_GlobalTheory_LevelType_TypeVec_factor
 -- name    : GlobalTheory.LevelType.TypeVec.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:07.162485+00:00
 -- url     : https://prove2.me/theorems/2d76014b-387d-5bd6-a67c-807a871dc261

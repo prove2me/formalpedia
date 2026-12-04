@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ae.Thm_GlobalTheory_RankOneReduction_pull_span
 -- name    : GlobalTheory.RankOneReduction.pull_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:59:56.496988+00:00
 -- url     : https://prove2.me/theorems/4dae802e-8ac5-5f95-a846-b1513079a830

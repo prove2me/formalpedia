@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_49.Thm_GlobalTheory_MomT_FromComb_pairN_smul
 -- name    : GlobalTheory.MomT.FromComb.pairN_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:30.395234+00:00
 -- url     : https://prove2.me/theorems/1b496468-6e78-56e3-a9e5-dc2144b35643

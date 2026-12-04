@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b0.Thm_GroundTheory_PAdicHodge_WittTilt_exists_stable
 -- name    : GroundTheory.PAdicHodge.WittTilt.exists_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T08:01:20.917064+00:00
 -- url     : https://prove2.me/theorems/a6b0c261-d701-55d7-a89c-470d21c07f74

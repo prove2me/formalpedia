@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4f.Thm_Formalism_L2_SG_Pf_FCount_nuNotCls_of
 -- name    : Formalism.L2.SG.Pf.FCount.nuNotCls_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:59:21.007726+00:00
 -- url     : https://prove2.me/theorems/374fd402-5927-50c8-a0ee-906d3a7f9d9e

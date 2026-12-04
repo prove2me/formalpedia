@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bb.Thm_GlobalTheory_QLog_FrobQL_cob1_expand_frobenius_map
 -- name    : GlobalTheory.QLog.FrobQL.cob1_expand_frobenius_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:07.848955+00:00
 -- url     : https://prove2.me/theorems/a1bba1e6-467b-5f32-a308-b8f5a43795cb

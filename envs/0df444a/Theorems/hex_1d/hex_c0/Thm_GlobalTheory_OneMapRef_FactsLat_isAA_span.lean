@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c0.Thm_GlobalTheory_OneMapRef_FactsLat_isAA_span
 -- name    : GlobalTheory.OneMapRef.FactsLat.isAA_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:00.443666+00:00
 -- url     : https://prove2.me/theorems/1dc0a88a-2ce8-5c27-9067-453afff2c747

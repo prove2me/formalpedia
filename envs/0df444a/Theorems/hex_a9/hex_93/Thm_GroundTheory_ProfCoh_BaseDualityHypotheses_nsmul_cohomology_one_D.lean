@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_93.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_nsmul_cohomology_one_D
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.nsmul_cohomology_one_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:16.552595+00:00
 -- url     : https://prove2.me/theorems/a9933521-f7d1-5d87-9fd6-cce037cc6dcb

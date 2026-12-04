@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2b.Thm_GlobalTheory_Mem_SJ_exists_im_ne_zero_of_totallyComplex
 -- name    : GlobalTheory.Mem.SJ.exists_im_ne_zero_of_totallyComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:15.782485+00:00
 -- url     : https://prove2.me/theorems/022b9980-659c-5e2e-82f4-33fe496a1a98

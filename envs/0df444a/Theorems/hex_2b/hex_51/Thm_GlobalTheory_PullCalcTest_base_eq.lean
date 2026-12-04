@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_51.Thm_GlobalTheory_PullCalcTest_base_eq
 -- name    : GlobalTheory.PullCalcTest.base_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:48.183482+00:00
 -- url     : https://prove2.me/theorems/2b51246f-fc58-5326-a13b-807a8819af83

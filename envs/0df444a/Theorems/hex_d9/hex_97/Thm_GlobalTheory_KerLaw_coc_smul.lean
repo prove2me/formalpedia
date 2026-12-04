@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_97.Thm_GlobalTheory_KerLaw_coc_smul
 -- name    : GlobalTheory.KerLaw.coc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:21:16.741501+00:00
 -- url     : https://prove2.me/theorems/d997ee53-cd62-57c7-bd05-ddd7da76cb14

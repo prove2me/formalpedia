@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_62.Thm_GlobalTheory_JointHarm_MultiOp_commute_away
 -- name    : GlobalTheory.JointHarm.MultiOp.commute_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:38.627294+00:00
 -- url     : https://prove2.me/theorems/4e62f237-53b2-521e-9c62-146bd544ca17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9f.Thm_GlobalTheory_PsCo_Pcd_blkM_one
 -- name    : GlobalTheory.PsCo.Pcd.blkM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:58.196853+00:00
 -- url     : https://prove2.me/theorems/0c9f4e8e-1547-57a7-ac7f-988a59598dae

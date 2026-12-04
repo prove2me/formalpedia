@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8f.Thm_GlobalTheory_PlaneSU_exists_qm_eq_of_unitary
 -- name    : GlobalTheory.PlaneSU.exists_qm_eq_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:21.35264+00:00
 -- url     : https://prove2.me/theorems/e18f8b6d-da9d-562e-9334-d5351892ffd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ee.Thm_GlobalTheory_PlaneSkew_exists_re_pos_of_congr_diagonal
 -- name    : GlobalTheory.PlaneSkew.exists_re_pos_of_congr_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:30.149697+00:00
 -- url     : https://prove2.me/theorems/e0ee7d15-485b-54f7-8c97-8e82e16fa100

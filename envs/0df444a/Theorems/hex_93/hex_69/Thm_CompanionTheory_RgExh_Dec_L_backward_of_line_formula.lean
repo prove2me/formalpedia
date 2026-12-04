@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_69.Thm_CompanionTheory_RgExh_Dec_L_backward_of_line_formula
 -- name    : CompanionTheory.RgExh.Dec.L.backward_of_line_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:53:35.197624+00:00
 -- url     : https://prove2.me/theorems/9369671c-5029-5e1c-bf8e-cf91c0a4202b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_67.Thm_GroundTheory_ProfCoh_mackeyLocalHomotopy_hom_apply
 -- name    : GroundTheory.ProfCoh.mackeyLocalHomotopy_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:10.538046+00:00
 -- url     : https://prove2.me/theorems/af679d48-aa37-577f-9977-c78b82653c1d

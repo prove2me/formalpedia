@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_50.Thm_GlobalTheory_LiftHilbertModel_mult_mono
 -- name    : GlobalTheory.LiftHilbertModel.mult_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:14.64864+00:00
 -- url     : https://prove2.me/theorems/15505003-e013-5748-a83b-df6cce994a90

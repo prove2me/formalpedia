@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4f.Thm_GlobalTheory_LvT_Built_ValLat_mem_localization_one
 -- name    : GlobalTheory.LvT.Built.ValLat.mem_localization_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:24.648427+00:00
 -- url     : https://prove2.me/theorems/474f45da-2458-5737-bbd4-aad08b9ba034

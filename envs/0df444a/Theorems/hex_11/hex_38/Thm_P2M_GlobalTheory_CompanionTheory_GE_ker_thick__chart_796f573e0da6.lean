@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_ker_thick__chart_796f573e0da6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:21:03.3151+00:00
 -- url     : https://prove2.me/theorems/1138f377-d1ce-53ca-855f-435e207cdfda

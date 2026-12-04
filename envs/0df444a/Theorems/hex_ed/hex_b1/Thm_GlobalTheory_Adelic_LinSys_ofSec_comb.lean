@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b1.Thm_GlobalTheory_Adelic_LinSys_ofSec_comb
 -- name    : GlobalTheory.Adelic.LinSys.ofSec_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:03.825556+00:00
 -- url     : https://prove2.me/theorems/edb180de-a190-5795-93e1-c84fff7a4d4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e2.Thm_GlobalTheory_PsCo_PcEF_tracePairing_nonzero_intertwiner
 -- name    : GlobalTheory.PsCo.PcEF.tracePairing_nonzero_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:54.535477+00:00
 -- url     : https://prove2.me/theorems/b8e2ae39-2a25-54e3-bcdd-3415bedb077a

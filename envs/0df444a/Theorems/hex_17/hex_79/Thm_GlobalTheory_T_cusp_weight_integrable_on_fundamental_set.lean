@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_79.Thm_GlobalTheory_T_cusp_weight_integrable_on_fundamental_set
 -- name    : GlobalTheory.T.cusp_weight_integrable_on_fundamental_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:23.610768+00:00
 -- url     : https://prove2.me/theorems/1779642f-8bf4-5d3c-92bd-7c9919926127

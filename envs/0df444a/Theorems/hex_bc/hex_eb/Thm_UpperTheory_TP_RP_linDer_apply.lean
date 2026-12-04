@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_eb.Thm_UpperTheory_TP_RP_linDer_apply
 -- name    : UpperTheory.TP.RP.linDer_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:53:56.881471+00:00
 -- url     : https://prove2.me/theorems/bcebb6f2-0a57-51f8-8b4c-62e7eb3f4956

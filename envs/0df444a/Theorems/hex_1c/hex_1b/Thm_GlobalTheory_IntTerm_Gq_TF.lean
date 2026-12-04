@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1b.Thm_GlobalTheory_IntTerm_Gq_TF
 -- name    : GlobalTheory.IntTerm.Gq_TF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:05.371871+00:00
 -- url     : https://prove2.me/theorems/1c1b30f0-8974-53c0-97f4-f8aaeb584850

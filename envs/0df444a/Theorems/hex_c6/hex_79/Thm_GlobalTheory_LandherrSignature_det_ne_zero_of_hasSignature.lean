@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_79.Thm_GlobalTheory_LandherrSignature_det_ne_zero_of_hasSignature
 -- name    : GlobalTheory.LandherrSignature.det_ne_zero_of_hasSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:24:49.208882+00:00
 -- url     : https://prove2.me/theorems/c679bd06-fba2-5bba-b285-ca51c065788a

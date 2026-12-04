@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a2.Thm_GlobalTheory_ProjVar_Var_hasVal_germIncl
 -- name    : GlobalTheory.ProjVar.Var.hasVal_germIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:54:40.375389+00:00
 -- url     : https://prove2.me/theorems/0fa23ecd-6296-5dba-bf75-0fd2fa66e1cb

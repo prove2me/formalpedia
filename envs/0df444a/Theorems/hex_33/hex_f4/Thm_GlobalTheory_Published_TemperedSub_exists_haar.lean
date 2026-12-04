@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f4.Thm_GlobalTheory_Published_TemperedSub_exists_haar
 -- name    : GlobalTheory.Published.TemperedSub.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:39.882588+00:00
 -- url     : https://prove2.me/theorems/33f42ea4-d531-52d9-afba-d08d1251a6d5

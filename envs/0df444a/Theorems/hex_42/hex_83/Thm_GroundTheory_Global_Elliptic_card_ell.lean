@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_83.Thm_GroundTheory_Global_Elliptic_card_ell
 -- name    : GroundTheory.Global.Elliptic.card_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:21.364576+00:00
 -- url     : https://prove2.me/theorems/42836881-c641-5004-ac8a-4dc83e89f3d9

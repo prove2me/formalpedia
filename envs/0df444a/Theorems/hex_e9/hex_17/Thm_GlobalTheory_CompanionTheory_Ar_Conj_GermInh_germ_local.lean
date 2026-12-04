@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_Conj_GermInh_germ_local
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.GermInh.germ_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:33.290995+00:00
 -- url     : https://prove2.me/theorems/e91752dc-c59f-556d-89d1-ed349f966880

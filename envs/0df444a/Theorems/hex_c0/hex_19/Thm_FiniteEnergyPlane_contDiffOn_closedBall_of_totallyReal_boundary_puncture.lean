@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_FiniteEnergyPlane_contDiffOn_closedBall_of_totallyReal_boundary_puncture
 -- name    : FiniteEnergyPlane.contDiffOn_closedBall_of_totallyReal_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T13:30:37.394785+00:00
 -- url     : https://prove2.me/theorems/c019ba7a-b5c0-5e0d-8560-a96865f78bce

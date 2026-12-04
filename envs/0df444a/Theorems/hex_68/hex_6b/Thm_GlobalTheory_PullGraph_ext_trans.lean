@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6b.Thm_GlobalTheory_PullGraph_ext_trans
 -- name    : GlobalTheory.PullGraph.ext_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:33.43889+00:00
 -- url     : https://prove2.me/theorems/686b3742-b45a-5433-8cdb-2e0d6960b9c1

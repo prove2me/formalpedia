@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_P2M_PositivityTheory_HtPt_Ce_c__bc_71bad36e3c06
 -- name    : P2M_PositivityTheory_HtPt_Ce_c__bc_71bad36e3c06
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:44:10.509692+00:00
 -- url     : https://prove2.me/theorems/412622e7-8156-5567-af1b-75458f324d83

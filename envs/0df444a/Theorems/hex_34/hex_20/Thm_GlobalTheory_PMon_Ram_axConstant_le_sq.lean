@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_20.Thm_GlobalTheory_PMon_Ram_axConstant_le_sq
 -- name    : GlobalTheory.PMon.Ram.axConstant_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:46.673218+00:00
 -- url     : https://prove2.me/theorems/3420c7cc-fec4-596f-bdc1-6dba4b5be63b

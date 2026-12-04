@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e2.Thm_GlobalTheory_Principalise_Model_not_mem_support
 -- name    : GlobalTheory.Principalise.Model.not_mem_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:01:34.091712+00:00
 -- url     : https://prove2.me/theorems/58e26084-9d4f-5c6a-a291-97439b36f554

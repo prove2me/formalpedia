@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0d.Thm_GlobalTheory_BoxPowerProbe_val_tau_tate
 -- name    : GlobalTheory.BoxPowerProbe.val_tau_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:06.875682+00:00
 -- url     : https://prove2.me/theorems/7a0d6e9b-92c9-5a8a-b5d2-6406bdf91ea9

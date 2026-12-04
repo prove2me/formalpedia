@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ab.Thm_GlobalTheory_PMon_Gauss_teich_eq_of_phi_ratio
 -- name    : GlobalTheory.PMon.Gauss.teich_eq_of_phi_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:19.346537+00:00
 -- url     : https://prove2.me/theorems/b8abdb11-cf38-510c-9990-a593f327aac5

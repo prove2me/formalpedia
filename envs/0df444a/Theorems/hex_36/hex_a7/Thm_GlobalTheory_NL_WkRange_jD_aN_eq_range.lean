@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a7.Thm_GlobalTheory_NL_WkRange_jD_aN_eq_range
 -- name    : GlobalTheory.NL.WkRange.jD_aN_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:25.494882+00:00
 -- url     : https://prove2.me/theorems/36a7054f-6322-5369-ae35-2b340c8488cc

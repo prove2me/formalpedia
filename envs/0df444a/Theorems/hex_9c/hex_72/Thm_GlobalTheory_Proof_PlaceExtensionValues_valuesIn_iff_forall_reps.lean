@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_72.Thm_GlobalTheory_Proof_PlaceExtensionValues_valuesIn_iff_forall_reps
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.valuesIn_iff_forall_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:17.505561+00:00
 -- url     : https://prove2.me/theorems/9c727181-d730-50a3-8fa4-ef35963b1585

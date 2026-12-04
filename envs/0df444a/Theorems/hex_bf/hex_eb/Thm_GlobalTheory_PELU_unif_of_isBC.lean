@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_eb.Thm_GlobalTheory_PELU_unif_of_isBC
 -- name    : GlobalTheory.PELU.unif_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:14.807317+00:00
 -- url     : https://prove2.me/theorems/bfebc712-d3d1-5c58-8e84-b392a44c627f

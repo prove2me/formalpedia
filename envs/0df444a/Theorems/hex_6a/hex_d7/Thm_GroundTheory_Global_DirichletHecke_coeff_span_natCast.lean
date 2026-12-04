@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d7.Thm_GroundTheory_Global_DirichletHecke_coeff_span_natCast
 -- name    : GroundTheory.Global.DirichletHecke.coeff_span_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:28:16.73849+00:00
 -- url     : https://prove2.me/theorems/6ad71642-7aa5-5606-93a1-f7cb2386518c

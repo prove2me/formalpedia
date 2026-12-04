@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d2.Thm_GlobalTheory_Mem_Col2_JetEx_VacEqPf_vec_surj
 -- name    : GlobalTheory.Mem.Col2.JetEx.VacEqPf.vec_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:03.769497+00:00
 -- url     : https://prove2.me/theorems/a3d21414-fdb6-57fe-8c27-21eaa61f4312

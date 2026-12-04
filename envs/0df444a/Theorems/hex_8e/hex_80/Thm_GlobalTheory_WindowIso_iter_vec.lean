@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_WindowIso_iter_vec
 -- name    : GlobalTheory.WindowIso.iter_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:03.219153+00:00
 -- url     : https://prove2.me/theorems/8e806828-c2a1-5554-9701-6aa5fd87caa2

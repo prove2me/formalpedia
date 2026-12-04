@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ec.Thm_GlobalTheory_T_cochain_cohomology_nerve_homology_equiv
 -- name    : GlobalTheory.T.cochain_cohomology_nerve_homology_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:43.596542+00:00
 -- url     : https://prove2.me/theorems/cdec1d5d-08f0-5bc0-ab9e-0fa3df4ae419

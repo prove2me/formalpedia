@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9f.Thm_GlobalTheory_T_dvr_alpha_determinant_valuation
 -- name    : GlobalTheory.T.dvr_alpha_determinant_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:50:22.865182+00:00
 -- url     : https://prove2.me/theorems/bb9f04ab-d054-5cb5-9f64-568d375340e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_69.Thm_GlobalTheory_Mem_CoordForms_formsTie
 -- name    : GlobalTheory.Mem.CoordForms.formsTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:53.64131+00:00
 -- url     : https://prove2.me/theorems/3c69ace5-6529-5191-bc9e-770eb8ac02e4

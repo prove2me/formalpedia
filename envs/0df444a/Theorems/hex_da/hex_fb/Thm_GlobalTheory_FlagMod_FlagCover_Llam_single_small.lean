@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fb.Thm_GlobalTheory_FlagMod_FlagCover_Llam_single_small
 -- name    : GlobalTheory.FlagMod.FlagCover.Llam_single_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:52.802335+00:00
 -- url     : https://prove2.me/theorems/dafb9230-f6da-565a-a198-94c8d641d7ac

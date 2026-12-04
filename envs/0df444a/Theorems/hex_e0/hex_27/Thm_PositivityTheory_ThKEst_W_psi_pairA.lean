@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_27.Thm_PositivityTheory_ThKEst_W_psi_pairA
 -- name    : PositivityTheory.ThKEst.W.psi_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:17.068603+00:00
 -- url     : https://prove2.me/theorems/e0271d34-d9ef-5a5e-8f97-9a679f8191e3

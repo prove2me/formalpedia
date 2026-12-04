@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f2.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_physDet_diag
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.physDet_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:28.010091+00:00
 -- url     : https://prove2.me/theorems/13f27001-a752-51c2-91f8-ebf15da1cbb7

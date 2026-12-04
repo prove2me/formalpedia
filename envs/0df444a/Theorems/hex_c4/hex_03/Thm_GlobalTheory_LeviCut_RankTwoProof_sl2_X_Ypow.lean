@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_03.Thm_GlobalTheory_LeviCut_RankTwoProof_sl2_X_Ypow
 -- name    : GlobalTheory.LeviCut.RankTwoProof.sl2_X_Ypow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:35.13948+00:00
 -- url     : https://prove2.me/theorems/c4034b73-ca3f-52b9-b806-09824c5d5a7b

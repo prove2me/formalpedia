@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fa.Thm_P2M_GlobalTheory_WindowIso_____d3fd8f096863
 -- name    : P2M_GlobalTheory_WindowIso_____d3fd8f096863
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:29.133186+00:00
 -- url     : https://prove2.me/theorems/70fa40d5-9e86-54f0-a432-3543cdb62963

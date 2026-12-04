@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_94.Thm_GlobalTheory_Mass_CyclicGenus_conj_eq_map
 -- name    : GlobalTheory.Mass.CyclicGenus.conj_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:47.159691+00:00
 -- url     : https://prove2.me/theorems/bc9402e6-e018-5e50-8780-25db22ab26d8

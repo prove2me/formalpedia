@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_PB_ptsIntegral_logNormRat_eq_base
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.ptsIntegral_logNormRat_eq_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:08:52.132552+00:00
 -- url     : https://prove2.me/theorems/6a46611e-ff56-51ca-95f0-daac63f5391d

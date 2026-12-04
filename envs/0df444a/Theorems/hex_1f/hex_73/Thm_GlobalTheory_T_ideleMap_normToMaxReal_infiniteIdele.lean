@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_73.Thm_GlobalTheory_T_ideleMap_normToMaxReal_infiniteIdele
 -- name    : GlobalTheory.T.ideleMap_normToMaxReal_infiniteIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:09:47.322369+00:00
 -- url     : https://prove2.me/theorems/1f73f08d-bda1-55b6-9589-a55ece6d2104

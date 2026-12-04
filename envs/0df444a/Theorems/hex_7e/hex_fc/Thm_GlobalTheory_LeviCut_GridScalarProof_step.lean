@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fc.Thm_GlobalTheory_LeviCut_GridScalarProof_step
 -- name    : GlobalTheory.LeviCut.GridScalarProof.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:15.393753+00:00
 -- url     : https://prove2.me/theorems/7efcb282-ec50-514b-b580-7e8e67b511d8

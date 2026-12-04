@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_78.Thm_Formalism_L2_KerInert_ISd_rep_sum
 -- name    : Formalism.L2.KerInert.ISd.rep_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:13.86272+00:00
 -- url     : https://prove2.me/theorems/067848f2-c2f6-543b-a0d9-73309861c5dc

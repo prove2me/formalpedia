@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_40.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_eq_monomial_of_hasSupport_37606d2f2986
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_eq_monomial_of_hasSupport_37606d2f2986
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:09.240596+00:00
 -- url     : https://prove2.me/theorems/70401d2b-a7db-5be6-b16f-f8f7996260d4

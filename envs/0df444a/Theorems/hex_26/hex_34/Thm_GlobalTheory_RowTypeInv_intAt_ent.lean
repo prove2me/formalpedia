@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_34.Thm_GlobalTheory_RowTypeInv_intAt_ent
 -- name    : GlobalTheory.RowTypeInv.intAt_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:06.510445+00:00
 -- url     : https://prove2.me/theorems/2634b720-715a-5a03-997b-886474abc44f

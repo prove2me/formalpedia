@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bb.Thm_Formalism_L2_S_Pv_ConvG_double_integral_finite_diagonal
 -- name    : Formalism.L2.S.Pv.ConvG.double_integral_finite_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:28:29.431981+00:00
 -- url     : https://prove2.me/theorems/2bbb2804-b35e-5cd8-912f-74655511bf8c

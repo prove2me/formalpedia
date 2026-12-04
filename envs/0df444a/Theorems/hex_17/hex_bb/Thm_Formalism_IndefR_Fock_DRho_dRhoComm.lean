@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_Formalism_IndefR_Fock_DRho_dRhoComm
 -- name    : Formalism.IndefR.Fock.DRho.dRhoComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:05:59.264672+00:00
 -- url     : https://prove2.me/theorems/17bb2723-dc0b-554d-a16f-72a22796e164

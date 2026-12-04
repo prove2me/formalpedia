@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8c.Thm_GlobalTheory_RealLocOp_exists_ip
 -- name    : GlobalTheory.RealLocOp.exists_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:27.152508+00:00
 -- url     : https://prove2.me/theorems/768c00bf-2acb-5312-9a74-45a63710c36d

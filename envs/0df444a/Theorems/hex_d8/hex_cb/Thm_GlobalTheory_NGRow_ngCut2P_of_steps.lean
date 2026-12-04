@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cb.Thm_GlobalTheory_NGRow_ngCut2P_of_steps
 -- name    : GlobalTheory.NGRow.ngCut2P_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:50.696499+00:00
 -- url     : https://prove2.me/theorems/d8cb1a9d-4dcf-548a-b321-9a446bfa629e

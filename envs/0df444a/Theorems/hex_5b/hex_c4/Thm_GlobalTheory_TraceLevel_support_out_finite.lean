@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c4.Thm_GlobalTheory_TraceLevel_support_out_finite
 -- name    : GlobalTheory.TraceLevel.support_out_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:22.103751+00:00
 -- url     : https://prove2.me/theorems/5bc49148-d62d-5e9c-8168-1f72663bc432

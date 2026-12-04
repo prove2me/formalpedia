@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_dc.Thm_GlobalTheory_KerT_RatLaw_map_jetMap
 -- name    : GlobalTheory.KerT.RatLaw.map_jetMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:49.273156+00:00
 -- url     : https://prove2.me/theorems/a2dc6252-33f9-5781-92a6-c16484c454ee

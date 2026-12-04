@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutSH_sliceStepHer_of
 -- name    : Formalism.FourierDecayAlt.P.CutSH.sliceStepHer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:05.94407+00:00
 -- url     : https://prove2.me/theorems/71b86d58-2838-5b6f-a452-911d175f1bc2

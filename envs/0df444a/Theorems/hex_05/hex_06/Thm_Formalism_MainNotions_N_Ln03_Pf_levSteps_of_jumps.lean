@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_Formalism_MainNotions_N_Ln03_Pf_levSteps_of_jumps
 -- name    : Formalism.MainNotions.N.Ln03.Pf.levSteps_of_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:00:34.884694+00:00
 -- url     : https://prove2.me/theorems/050683bc-5e06-58f8-a55d-c3fdf86a3988

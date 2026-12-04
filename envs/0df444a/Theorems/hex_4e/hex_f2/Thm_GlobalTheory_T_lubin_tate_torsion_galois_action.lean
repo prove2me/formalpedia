@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f2.Thm_GlobalTheory_T_lubin_tate_torsion_galois_action
 -- name    : GlobalTheory.T.lubin_tate_torsion_galois_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T18:12:48.42378+00:00
 -- url     : https://prove2.me/theorems/4ef224e2-c51b-521b-a8a5-58257e74a49d

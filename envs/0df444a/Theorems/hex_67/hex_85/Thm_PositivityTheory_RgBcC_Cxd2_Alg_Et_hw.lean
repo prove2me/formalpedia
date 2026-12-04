@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_85.Thm_PositivityTheory_RgBcC_Cxd2_Alg_Et_hw
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.Et_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:07.504591+00:00
 -- url     : https://prove2.me/theorems/67855327-6470-5e9f-b975-61176c7b3885

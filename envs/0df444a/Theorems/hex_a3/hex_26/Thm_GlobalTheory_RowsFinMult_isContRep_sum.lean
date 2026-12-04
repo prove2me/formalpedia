@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_GlobalTheory_RowsFinMult_isContRep_sum
 -- name    : GlobalTheory.RowsFinMult.isContRep_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:01.940324+00:00
 -- url     : https://prove2.me/theorems/a326cba7-6744-5619-80d8-d45004065520

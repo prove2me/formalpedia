@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_15.Thm_GlobalTheory_WinLift_exists_unit_lift_mod_tau
 -- name    : GlobalTheory.WinLift.exists_unit_lift_mod_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:36.394586+00:00
 -- url     : https://prove2.me/theorems/481584c5-bb5f-5318-a804-4dd285ec8415

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ptsIntegrable_of_resK
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ptsIntegrable_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:47:38.812157+00:00
 -- url     : https://prove2.me/theorems/4c10a45a-7e7f-595b-8680-aea9dfbdb4f0

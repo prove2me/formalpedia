@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e7.Thm_GlobalTheory_PairingCompare_weilQkIs_iff_of_algebra
 -- name    : GlobalTheory.PairingCompare.weilQkIs_iff_of_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:25.248143+00:00
 -- url     : https://prove2.me/theorems/62e7524a-8db0-5315-ac5e-6c7c90bf79b3

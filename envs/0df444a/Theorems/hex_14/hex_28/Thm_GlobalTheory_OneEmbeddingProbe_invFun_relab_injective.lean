@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_28.Thm_GlobalTheory_OneEmbeddingProbe_invFun_relab_injective
 -- name    : GlobalTheory.OneEmbeddingProbe.invFun_relab_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:27.153482+00:00
 -- url     : https://prove2.me/theorems/1428c5d5-130c-546c-8432-b0a787a124f3

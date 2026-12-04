@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_73.Thm_UpperTheory_TP_RP_hasSum_exp_entry
 -- name    : UpperTheory.TP.RP.hasSum_exp_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:09.31206+00:00
 -- url     : https://prove2.me/theorems/15734e90-4366-585a-8c86-9758cfaeccb7

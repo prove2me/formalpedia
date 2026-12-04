@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c6.Thm_GlobalTheory_PdvKm_natW_succ
 -- name    : GlobalTheory.PdvKm.natW_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:10:27.513404+00:00
 -- url     : https://prove2.me/theorems/42c66ea9-9852-558a-99f7-939b4212c08a

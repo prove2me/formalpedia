@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f8.Thm_GlobalTheory_CompanionTheory_Ar_HT_TwDer_der_add_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.TwDer.der_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:17:42.340123+00:00
 -- url     : https://prove2.me/theorems/24f84782-a9b7-5fa1-a542-f01de6397bf7

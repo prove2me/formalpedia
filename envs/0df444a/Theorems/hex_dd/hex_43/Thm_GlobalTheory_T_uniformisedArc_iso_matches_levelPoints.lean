@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_43.Thm_GlobalTheory_T_uniformisedArc_iso_matches_levelPoints
 -- name    : GlobalTheory.T.uniformisedArc_iso_matches_levelPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:37.312595+00:00
 -- url     : https://prove2.me/theorems/dd4343cc-19bb-55f0-8931-8a632c67f7d1

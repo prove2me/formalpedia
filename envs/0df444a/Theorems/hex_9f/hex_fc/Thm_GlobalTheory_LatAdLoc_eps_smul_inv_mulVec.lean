@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fc.Thm_GlobalTheory_LatAdLoc_eps_smul_inv_mulVec
 -- name    : GlobalTheory.LatAdLoc.eps_smul_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:14.780689+00:00
 -- url     : https://prove2.me/theorems/9ffc491f-4185-5eab-afc3-3c5a3c877603

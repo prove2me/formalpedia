@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e2.Thm_GlobalTheory_KgFrame_sub_one_iff_entries
 -- name    : GlobalTheory.KgFrame.sub_one_iff_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:38:13.306633+00:00
 -- url     : https://prove2.me/theorems/54e21e5a-ff6d-5479-9fa3-a2bde76cee26

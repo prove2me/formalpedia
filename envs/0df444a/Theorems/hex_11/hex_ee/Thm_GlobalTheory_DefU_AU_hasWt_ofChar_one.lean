@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ee.Thm_GlobalTheory_DefU_AU_hasWt_ofChar_one
 -- name    : GlobalTheory.DefU.AU.hasWt_ofChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:26:54.035393+00:00
 -- url     : https://prove2.me/theorems/11ee1f3c-3aca-59fd-ab59-511d5f6c5e9a

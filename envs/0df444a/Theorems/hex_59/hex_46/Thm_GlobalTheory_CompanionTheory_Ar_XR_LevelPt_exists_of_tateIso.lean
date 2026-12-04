@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_XR_LevelPt_exists_of_tateIso
 -- name    : GlobalTheory.CompanionTheory.Ar.XR.LevelPt.exists_of_tateIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:55:03.904505+00:00
 -- url     : https://prove2.me/theorems/5946250b-7cfe-5e62-8e3d-db7295c65d58

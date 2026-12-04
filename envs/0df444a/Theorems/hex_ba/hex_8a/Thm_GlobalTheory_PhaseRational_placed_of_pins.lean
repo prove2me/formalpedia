@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8a.Thm_GlobalTheory_PhaseRational_placed_of_pins
 -- name    : GlobalTheory.PhaseRational.placed_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:42.272777+00:00
 -- url     : https://prove2.me/theorems/ba8a874c-fb33-54ed-b62a-8f9e25400991

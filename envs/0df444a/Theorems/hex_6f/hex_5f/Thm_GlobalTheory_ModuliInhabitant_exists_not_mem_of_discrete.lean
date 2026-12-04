@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5f.Thm_GlobalTheory_ModuliInhabitant_exists_not_mem_of_discrete
 -- name    : GlobalTheory.ModuliInhabitant.exists_not_mem_of_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:38.303479+00:00
 -- url     : https://prove2.me/theorems/6f5fcacc-a9af-52c6-abec-b73f6ac2c0a4

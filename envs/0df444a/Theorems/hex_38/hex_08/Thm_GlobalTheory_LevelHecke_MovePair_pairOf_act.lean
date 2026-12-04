@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_08.Thm_GlobalTheory_LevelHecke_MovePair_pairOf_act
 -- name    : GlobalTheory.LevelHecke.MovePair.pairOf_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:30.221745+00:00
 -- url     : https://prove2.me/theorems/3808527a-148b-596d-8b9d-e131cc161edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_51.Thm_GlobalTheory_RelDetIdeal_isSdLat_of
 -- name    : GlobalTheory.RelDetIdeal.isSdLat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:37.705617+00:00
 -- url     : https://prove2.me/theorems/78514ffc-c917-50fa-8e00-cea584bc3db5

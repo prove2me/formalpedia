@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_62.Thm_GlobalTheory_BKIntDescent_cobO_iff
 -- name    : GlobalTheory.BKIntDescent.cobO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:04:13.792482+00:00
 -- url     : https://prove2.me/theorems/4b62a717-a7be-5f4d-9449-bdef71e0885d

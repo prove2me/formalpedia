@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7d.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_not_eventually_ptX_eq_const
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.not_eventually_ptX_eq_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:20.99348+00:00
 -- url     : https://prove2.me/theorems/847d8e92-05b8-5711-b7f2-428c0df4704d

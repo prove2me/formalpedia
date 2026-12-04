@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_73.Thm_GlobalTheory_PartsCompare_mem_ok_iff
 -- name    : GlobalTheory.PartsCompare.mem_ok_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:42.019611+00:00
 -- url     : https://prove2.me/theorems/0a7373ae-e6f5-51f3-a179-038714b7c7b9

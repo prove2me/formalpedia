@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_91.Thm_GlobalTheory_QhtUnip_unit_crd
 -- name    : GlobalTheory.QhtUnip.unit_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:25.471236+00:00
 -- url     : https://prove2.me/theorems/ff919918-c985-591a-a4b8-c32a4f5f72c3

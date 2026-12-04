@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a1.Thm_GlobalTheory_ParHecke_genVal_map_mul
 -- name    : GlobalTheory.ParHecke.genVal_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:13.041983+00:00
 -- url     : https://prove2.me/theorems/4da1a367-638b-5902-ada6-c2aa48333370

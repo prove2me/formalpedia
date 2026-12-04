@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7a.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdPst_model_eq
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdPst_model_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:41:56.142046+00:00
 -- url     : https://prove2.me/theorems/f87af5d9-ba40-5c61-b361-c1fb64745b6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_64.Thm_Formalism_L2_KerInert_MMOnb_trace_K_mul
 -- name    : Formalism.L2.KerInert.MMOnb.trace_K_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:24.048509+00:00
 -- url     : https://prove2.me/theorems/e4647853-0f96-5cda-b923-7848508e7d2d

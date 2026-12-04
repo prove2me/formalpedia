@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_44.Thm_GlobalTheory_PsCo_PcEF_eq_discreteSeries_of_lowestKType_casimir
 -- name    : GlobalTheory.PsCo.PcEF.eq_discreteSeries_of_lowestKType_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:27.863903+00:00
 -- url     : https://prove2.me/theorems/de44c8c3-5b27-58ef-bc2e-9033cc7c3e71

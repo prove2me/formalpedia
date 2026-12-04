@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fd.Thm_GlobalTheory_Mem_Col2_DiaStab_lawDiaStable
 -- name    : GlobalTheory.Mem.Col2.DiaStab.lawDiaStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:03.845532+00:00
 -- url     : https://prove2.me/theorems/73fde48d-f84e-5642-bf92-f6908f3dd515

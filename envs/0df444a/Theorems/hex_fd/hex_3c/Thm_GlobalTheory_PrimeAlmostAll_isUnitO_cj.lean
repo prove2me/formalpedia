@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3c.Thm_GlobalTheory_PrimeAlmostAll_isUnitO_cj
 -- name    : GlobalTheory.PrimeAlmostAll.isUnitO_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:51.433617+00:00
 -- url     : https://prove2.me/theorems/fd3cad95-28b1-5632-a0c5-cc990d7276e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2c.Thm_GlobalTheory_Mem_Col2_LRank_natCard_quot
 -- name    : GlobalTheory.Mem.Col2.LRank.natCard_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:25.849725+00:00
 -- url     : https://prove2.me/theorems/6b2c6d75-e380-5bbf-b991-e968dfa43e2a

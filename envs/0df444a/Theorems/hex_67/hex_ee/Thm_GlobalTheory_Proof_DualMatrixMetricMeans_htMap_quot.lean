@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ee.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_htMap_quot
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.htMap_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:53.945485+00:00
 -- url     : https://prove2.me/theorems/67eee626-7ca4-553d-8626-58cf4faf6d0f

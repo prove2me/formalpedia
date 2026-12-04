@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_13.Thm_GlobalTheory_RealCompare_exists_heis
 -- name    : GlobalTheory.RealCompare.exists_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:30.606673+00:00
 -- url     : https://prove2.me/theorems/7413af47-00c9-5ced-bf2c-bfaee6fd2f48

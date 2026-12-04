@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ed.Thm_PositivityTheory_ThKEnd_Comp_core_pos
 -- name    : PositivityTheory.ThKEnd.Comp.core_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:22.183018+00:00
 -- url     : https://prove2.me/theorems/e3edfa0e-f4db-504b-b426-93fc171192dd

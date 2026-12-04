@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d1.Thm_GroundTheory_Automorphic_GJGlobal_continuous_tsum_GL
 -- name    : GroundTheory.Automorphic.GJGlobal.continuous_tsum_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:26:26.121886+00:00
 -- url     : https://prove2.me/theorems/42d1206f-d048-578a-9cd0-fdd5e5ed5058

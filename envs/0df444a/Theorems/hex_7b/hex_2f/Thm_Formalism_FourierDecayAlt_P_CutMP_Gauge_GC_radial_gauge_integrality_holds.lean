@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2f.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_radial_gauge_integrality_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.radial_gauge_integrality_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:26.124887+00:00
 -- url     : https://prove2.me/theorems/7b2fe67e-be46-5168-a2d7-a597fe3ce10d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_28.Thm_GlobalTheory_ChainTheta_latFin
 -- name    : GlobalTheory.ChainTheta.latFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:10:30.756719+00:00
 -- url     : https://prove2.me/theorems/0d28f9f5-ae2f-5b0a-a74f-fe8ed7c1740b

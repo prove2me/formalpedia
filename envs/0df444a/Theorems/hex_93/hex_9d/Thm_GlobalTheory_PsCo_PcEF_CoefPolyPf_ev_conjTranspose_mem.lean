@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9d.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_ev_conjTranspose_mem
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.ev_conjTranspose_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:31.987024+00:00
 -- url     : https://prove2.me/theorems/939dabce-b391-5e16-acf8-46563e10444a

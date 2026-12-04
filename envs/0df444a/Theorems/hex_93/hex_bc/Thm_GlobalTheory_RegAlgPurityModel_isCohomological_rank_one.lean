@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bc.Thm_GlobalTheory_RegAlgPurityModel_isCohomological_rank_one
 -- name    : GlobalTheory.RegAlgPurityModel.isCohomological_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:25:30.804823+00:00
 -- url     : https://prove2.me/theorems/93bca7be-c5d0-5589-b130-0cb9092d9bd2

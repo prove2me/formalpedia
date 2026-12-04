@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_28.Thm_GlobalTheory_CompanionTheory_CapelliTrace_sum_atEmb_one
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.sum_atEmb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:25.214651+00:00
 -- url     : https://prove2.me/theorems/d72803a8-f7b3-5238-8245-15e4d400b6c2

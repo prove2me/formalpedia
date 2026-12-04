@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0e.Thm_PositivityTheory_ThKCT_genBig_of
 -- name    : PositivityTheory.ThKCT.genBig_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:13.701886+00:00
 -- url     : https://prove2.me/theorems/ee0e6b4f-1cfe-5935-ab89-dd27fe5f22df

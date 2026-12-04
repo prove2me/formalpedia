@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_iterate_smooth_cce730fad532
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_iterate_smooth_cce730fad532
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:04:56.7668+00:00
 -- url     : https://prove2.me/theorems/56c4a8b4-db06-59e7-9b54-121e27d20be5

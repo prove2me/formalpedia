@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_25.Thm_GlobalTheory_MomT_phiT_add
 -- name    : GlobalTheory.MomT.phiT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:48.123489+00:00
 -- url     : https://prove2.me/theorems/e42567c7-e7a1-53e6-8b64-d87001d13e78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a6.Thm_GlobalTheory_PsCo_PcEF_BlockEvaluationOffDiagonal_star_entry
 -- name    : GlobalTheory.PsCo.PcEF.BlockEvaluationOffDiagonal.star_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:42.365997+00:00
 -- url     : https://prove2.me/theorems/68a64080-3272-519f-bdf2-14c7f3b3fef2

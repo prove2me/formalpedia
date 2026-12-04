@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_79.Thm_GlobalTheory_PowDegData_main
 -- name    : GlobalTheory.PowDegData.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:13.707231+00:00
 -- url     : https://prove2.me/theorems/517936eb-5e8b-58f7-a774-71bbc04b298b

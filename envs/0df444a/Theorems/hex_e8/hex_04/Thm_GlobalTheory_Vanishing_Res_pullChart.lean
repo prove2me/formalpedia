@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_Vanishing_Res_pullChart
 -- name    : GlobalTheory.Vanishing.Res_pullChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:29:09.452748+00:00
 -- url     : https://prove2.me/theorems/e8048905-7d64-50be-86b0-56a239b35d5e

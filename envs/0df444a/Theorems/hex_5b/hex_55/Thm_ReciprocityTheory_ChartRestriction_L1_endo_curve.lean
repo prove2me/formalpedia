@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_55.Thm_ReciprocityTheory_ChartRestriction_L1_endo_curve
 -- name    : ReciprocityTheory.ChartRestriction.L1.endo_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:09:15.222756+00:00
 -- url     : https://prove2.me/theorems/5b55268c-bc09-4967-a53e-7bef1a8a679b

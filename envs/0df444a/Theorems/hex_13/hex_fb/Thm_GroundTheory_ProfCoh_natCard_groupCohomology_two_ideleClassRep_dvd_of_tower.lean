@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fb.Thm_GroundTheory_ProfCoh_natCard_groupCohomology_two_ideleClassRep_dvd_of_tower
 -- name    : GroundTheory.ProfCoh.natCard_groupCohomology_two_ideleClassRep_dvd_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:03.559531+00:00
 -- url     : https://prove2.me/theorems/13fb51b6-8d3e-527a-9751-c4cccfbfe392

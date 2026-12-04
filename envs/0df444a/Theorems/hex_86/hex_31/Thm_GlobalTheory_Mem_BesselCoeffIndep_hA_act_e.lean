@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_31.Thm_GlobalTheory_Mem_BesselCoeffIndep_hA_act_e
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.hA_act_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:01.373491+00:00
 -- url     : https://prove2.me/theorems/8631858c-6949-5d38-b826-e077dafc2a3c

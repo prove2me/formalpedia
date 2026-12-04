@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b7.Thm_GlobalTheory_MoveTyped_isSubrep_bot
 -- name    : GlobalTheory.MoveTyped.isSubrep_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:05.584277+00:00
 -- url     : https://prove2.me/theorems/85b798f5-3e22-5801-aec8-a13a33228950

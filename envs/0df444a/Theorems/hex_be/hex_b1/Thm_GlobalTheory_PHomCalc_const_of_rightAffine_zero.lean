@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b1.Thm_GlobalTheory_PHomCalc_const_of_rightAffine_zero
 -- name    : GlobalTheory.PHomCalc.const_of_rightAffine_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:31.345583+00:00
 -- url     : https://prove2.me/theorems/beb10649-9b22-58b3-aa7b-ac795ca87e19

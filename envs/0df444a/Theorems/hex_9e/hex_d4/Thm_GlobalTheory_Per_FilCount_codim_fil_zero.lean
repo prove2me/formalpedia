@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d4.Thm_GlobalTheory_Per_FilCount_codim_fil_zero
 -- name    : GlobalTheory.Per.FilCount.codim_fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:37.062427+00:00
 -- url     : https://prove2.me/theorems/9ed43aa9-ade0-522e-b869-0fa296b7d0c1

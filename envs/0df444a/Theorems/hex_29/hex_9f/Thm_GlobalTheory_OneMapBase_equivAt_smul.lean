@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9f.Thm_GlobalTheory_OneMapBase_equivAt_smul
 -- name    : GlobalTheory.OneMapBase.equivAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:53.54758+00:00
 -- url     : https://prove2.me/theorems/299f6211-2609-5a28-92e0-e7d3a68b61c3

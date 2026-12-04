@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_10.Thm_GlobalTheory_T_unitaryWeylCellShell_isOpenCompactSubgroup
 -- name    : GlobalTheory.T.unitaryWeylCellShell_isOpenCompactSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:11.947671+00:00
 -- url     : https://prove2.me/theorems/0a102133-370b-5808-9dd0-19c913acefdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_42.Thm_GlobalTheory_T_etale_local_vanishing_cohomology
 -- name    : GlobalTheory.T.etale_local_vanishing_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:39.867787+00:00
 -- url     : https://prove2.me/theorems/fb429e6d-3d8e-5839-a7d1-fe2a11a53615

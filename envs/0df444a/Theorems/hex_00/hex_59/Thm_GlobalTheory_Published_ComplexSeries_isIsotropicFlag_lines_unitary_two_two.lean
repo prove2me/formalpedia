@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_59.Thm_GlobalTheory_Published_ComplexSeries_isIsotropicFlag_lines_unitary_two_two
 -- name    : GlobalTheory.Published.ComplexSeries.isIsotropicFlag_lines_unitary_two_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:28.988699+00:00
 -- url     : https://prove2.me/theorems/00596bdd-0ede-591d-9931-05dd7d75ae7b

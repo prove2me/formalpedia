@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_29.Thm_GlobalTheory_RowFrame_one_mem_ddS_zpow_neg
 -- name    : GlobalTheory.RowFrame.one_mem_ddS_zpow_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:47.892772+00:00
 -- url     : https://prove2.me/theorems/d329e5b1-da7b-5309-8ace-f140396a7824

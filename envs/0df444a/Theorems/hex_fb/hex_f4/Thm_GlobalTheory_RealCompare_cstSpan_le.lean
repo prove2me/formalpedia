@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f4.Thm_GlobalTheory_RealCompare_cstSpan_le
 -- name    : GlobalTheory.RealCompare.cstSpan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:34.905807+00:00
 -- url     : https://prove2.me/theorems/fbf46486-cd47-59d6-a61a-f66ad7ea073d

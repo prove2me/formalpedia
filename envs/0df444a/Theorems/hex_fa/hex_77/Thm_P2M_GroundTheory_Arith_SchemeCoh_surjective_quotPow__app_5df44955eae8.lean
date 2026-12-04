@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_77.Thm_P2M_GroundTheory_Arith_SchemeCoh_surjective_quotPow__app_5df44955eae8
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_surjective_quotPow__app_5df44955eae8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:40.584346+00:00
 -- url     : https://prove2.me/theorems/fa77a890-1c5b-5abb-aab0-17e52670ee64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5f.Thm_GlobalTheory_JointHarm_MultiOp_exists_multi
 -- name    : GlobalTheory.JointHarm.MultiOp.exists_multi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:46.576312+00:00
 -- url     : https://prove2.me/theorems/335fe8cd-8ded-5d28-9d2a-cfa775ab8fe3

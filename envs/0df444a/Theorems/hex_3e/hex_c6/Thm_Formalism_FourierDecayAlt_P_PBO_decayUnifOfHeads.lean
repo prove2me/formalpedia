@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c6.Thm_Formalism_FourierDecayAlt_P_PBO_decayUnifOfHeads
 -- name    : Formalism.FourierDecayAlt.P.PBO.decayUnifOfHeads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:36:51.374297+00:00
 -- url     : https://prove2.me/theorems/3ec695c2-b512-5ee4-a5b4-521c160b961e

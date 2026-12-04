@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_P2M_GlobalTheory_FunObj_Comparison__mk_eq_zero_iff_9001e20ae17a
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mk_eq_zero_iff_9001e20ae17a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:18.755681+00:00
 -- url     : https://prove2.me/theorems/c3da4e2b-db45-5f57-bcb9-7cc4e3586078

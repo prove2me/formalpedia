@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_be.Thm_GivenDegreeSeq_GraphLimit_slackE_min_initial_segment
 -- name    : GivenDegreeSeq.GraphLimit.slackE_min_initial_segment
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:20.057978+00:00
 -- url     : https://prove2.me/theorems/26bee92c-0bda-4271-bef4-6733d7afe0c0

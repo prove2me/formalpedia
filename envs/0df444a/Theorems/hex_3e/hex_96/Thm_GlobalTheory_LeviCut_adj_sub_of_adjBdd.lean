@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_96.Thm_GlobalTheory_LeviCut_adj_sub_of_adjBdd
 -- name    : GlobalTheory.LeviCut.adj_sub_of_adjBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:43.932599+00:00
 -- url     : https://prove2.me/theorems/3e96b674-134b-500d-94a4-eac3666a346a

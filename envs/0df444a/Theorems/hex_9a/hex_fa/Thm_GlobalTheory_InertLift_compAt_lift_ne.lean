@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_InertLift_compAt_lift_ne
 -- name    : GlobalTheory.InertLift.compAt_lift_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:19.470382+00:00
 -- url     : https://prove2.me/theorems/9afa7562-1a71-50c2-b369-869bd8369dbd

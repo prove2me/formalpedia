@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_34.Thm_GlobalTheory_LocOver_ZStep_spanO_le_X
 -- name    : GlobalTheory.LocOver.ZStep.spanO_le_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:30.229023+00:00
 -- url     : https://prove2.me/theorems/9734ee67-091c-5d61-abc0-15d6913938a2

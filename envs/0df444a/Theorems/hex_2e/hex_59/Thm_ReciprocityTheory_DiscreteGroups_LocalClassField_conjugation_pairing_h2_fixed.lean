@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_59.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_conjugation_pairing_h2_fixed
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.conjugation_pairing_h2_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:32:06.102703+00:00
 -- url     : https://prove2.me/theorems/2e590660-1694-5ebe-a405-48d0762d9a93

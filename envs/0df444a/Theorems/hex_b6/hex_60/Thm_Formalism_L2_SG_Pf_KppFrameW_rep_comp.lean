@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_60.Thm_Formalism_L2_SG_Pf_KppFrameW_rep_comp
 -- name    : Formalism.L2.SG.Pf.KppFrameW.rep_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:13:50.36739+00:00
 -- url     : https://prove2.me/theorems/b660ef86-cc57-5679-ac4b-ab5d46739646

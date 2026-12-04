@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3a.Thm_GlobalTheory_PhiTranslate_phiOf_eq
 -- name    : GlobalTheory.PhiTranslate.phiOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:03.314902+00:00
 -- url     : https://prove2.me/theorems/d73a23f2-7e17-5a02-9553-c02745a8dca5

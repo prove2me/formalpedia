@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_74.Thm_GroundTheory_ProfCoh_levelCochainsMap_comp_levelCochainsInfl
 -- name    : GroundTheory.ProfCoh.levelCochainsMap_comp_levelCochainsInfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:28.939202+00:00
 -- url     : https://prove2.me/theorems/f8749b2d-2d24-5e41-a2f1-afe48ab3e99c

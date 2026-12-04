@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5c.Thm_GlobalTheory_Mem_Col2_majAt_stdFrame_classSum
 -- name    : GlobalTheory.Mem.Col2.majAt_stdFrame_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:09.117492+00:00
 -- url     : https://prove2.me/theorems/255c791b-5018-538b-8a7b-39d2d5658cec

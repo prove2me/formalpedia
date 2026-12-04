@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_91.Thm_GlobalTheory_Mem_LatGood_hasRatBasis
 -- name    : GlobalTheory.Mem.LatGood.hasRatBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:34:24.323291+00:00
 -- url     : https://prove2.me/theorems/f8916c96-f38c-560e-b6fe-008ebed48301

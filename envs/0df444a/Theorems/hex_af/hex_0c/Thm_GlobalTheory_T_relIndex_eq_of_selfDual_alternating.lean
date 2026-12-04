@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0c.Thm_GlobalTheory_T_relIndex_eq_of_selfDual_alternating
 -- name    : GlobalTheory.T.relIndex_eq_of_selfDual_alternating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:47.018586+00:00
 -- url     : https://prove2.me/theorems/af0c8ea9-c437-5bec-9366-b7df8fa54a36

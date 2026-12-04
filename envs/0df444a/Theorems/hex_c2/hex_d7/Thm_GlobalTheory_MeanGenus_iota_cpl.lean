@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d7.Thm_GlobalTheory_MeanGenus_iota_cpl
 -- name    : GlobalTheory.MeanGenus.iota_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:23.808175+00:00
 -- url     : https://prove2.me/theorems/c2d70cfb-dc63-5a45-a9fb-3f3198c5f515

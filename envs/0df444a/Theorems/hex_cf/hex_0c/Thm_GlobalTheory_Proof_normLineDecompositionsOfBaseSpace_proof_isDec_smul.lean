@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_GlobalTheory_Proof_normLineDecompositionsOfBaseSpace_proof_isDec_smul
 -- name    : GlobalTheory.Proof.normLineDecompositionsOfBaseSpace_proof.isDec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:59.145491+00:00
 -- url     : https://prove2.me/theorems/cf0cbad9-2474-55eb-afaa-e03f0a173da0

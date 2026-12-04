@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_14.Thm_CertDRO_Conc_cost_bound
 -- name    : CertDRO.Conc.cost_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:20.98205+00:00
 -- url     : https://prove2.me/theorems/cf14f395-f2e5-4137-bfdd-080ca490ff3d

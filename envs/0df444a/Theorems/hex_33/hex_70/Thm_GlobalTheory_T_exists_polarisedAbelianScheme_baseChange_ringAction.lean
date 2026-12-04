@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_70.Thm_GlobalTheory_T_exists_polarisedAbelianScheme_baseChange_ringAction
 -- name    : GlobalTheory.T.exists_polarisedAbelianScheme_baseChange_ringAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:41.071485+00:00
 -- url     : https://prove2.me/theorems/3370c076-e751-5dad-b04f-56bc7fedeaa9

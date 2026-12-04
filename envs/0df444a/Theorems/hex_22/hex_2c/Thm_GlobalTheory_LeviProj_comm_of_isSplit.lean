@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2c.Thm_GlobalTheory_LeviProj_comm_of_isSplit
 -- name    : GlobalTheory.LeviProj.comm_of_isSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:40.546477+00:00
 -- url     : https://prove2.me/theorems/222c77d3-fca5-5f2a-908e-eea2760cc408

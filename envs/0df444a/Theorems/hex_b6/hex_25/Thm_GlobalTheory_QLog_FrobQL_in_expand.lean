@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_25.Thm_GlobalTheory_QLog_FrobQL_in_expand
 -- name    : GlobalTheory.QLog.FrobQL.in_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:22.059642+00:00
 -- url     : https://prove2.me/theorems/b62543d8-3148-5a90-b3f5-504ab89adfed

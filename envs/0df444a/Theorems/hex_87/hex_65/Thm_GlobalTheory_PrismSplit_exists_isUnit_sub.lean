@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_65.Thm_GlobalTheory_PrismSplit_exists_isUnit_sub
 -- name    : GlobalTheory.PrismSplit.exists_isUnit_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:01.678821+00:00
 -- url     : https://prove2.me/theorems/8765591c-8d03-5fb8-8d5a-27ae3eee9d6b

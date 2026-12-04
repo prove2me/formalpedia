@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c2.Thm_GlobalTheory_PMon_Inhab_fixed_frob
 -- name    : GlobalTheory.PMon.Inhab.fixed_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:39.503074+00:00
 -- url     : https://prove2.me/theorems/09c2acde-9920-512e-8493-0e0aecb3fa7b

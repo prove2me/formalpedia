@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_28.Thm_Formalism_FourierDecayAlt_P_PBL_block0
 -- name    : Formalism.FourierDecayAlt.P.PBL.block0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:31.674764+00:00
 -- url     : https://prove2.me/theorems/70282674-92b2-5c18-b441-e2973417ae76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_77.Thm_GlobalTheory_VacSign_finTens_algebraMap
 -- name    : GlobalTheory.VacSign.finTens_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:44.890836+00:00
 -- url     : https://prove2.me/theorems/3a77b17e-d9ce-5efa-80dd-9bd28887abb7

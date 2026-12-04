@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_38.Thm_Formalism_L2_KerInert_ModelP_endIntInertAll_of
 -- name    : Formalism.L2.KerInert.ModelP.endIntInertAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:17:03.588157+00:00
 -- url     : https://prove2.me/theorems/61382ed0-4479-5482-9f5d-3f10cfd3462d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1b.Thm_GlobalTheory_TruncKer_mul_mem_riemannRochSpace_add
 -- name    : GlobalTheory.TruncKer.mul_mem_riemannRochSpace_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:54.99862+00:00
 -- url     : https://prove2.me/theorems/831be045-a1b6-5ef5-8b3a-90e85f11dee7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_38.Thm_GlobalTheory_Proof_dualLocalBases_eigenframe_at_ramifiedPrime_tauEmb_eq_iota
 -- name    : GlobalTheory.Proof.dualLocalBases_eigenframe_at_ramifiedPrime.tauEmb_eq_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:33.885517+00:00
 -- url     : https://prove2.me/theorems/e83804ae-410a-568f-9ed5-eabcae06413c

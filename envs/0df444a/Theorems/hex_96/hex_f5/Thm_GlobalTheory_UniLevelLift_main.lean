@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f5.Thm_GlobalTheory_UniLevelLift_main
 -- name    : GlobalTheory.UniLevelLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:47.087594+00:00
 -- url     : https://prove2.me/theorems/96f50250-be83-5086-a07f-57d75a6b8bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8d.Thm_GlobalTheory_ParGroup_inW_mul_left
 -- name    : GlobalTheory.ParGroup.inW_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:15.681622+00:00
 -- url     : https://prove2.me/theorems/cf8d5682-40c3-5697-ba7a-2aa078a6fa66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_30.Thm_GlobalTheory_RigPullExp_cmp_whisker
 -- name    : GlobalTheory.RigPullExp.cmp_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:27.85058+00:00
 -- url     : https://prove2.me/theorems/b7303108-9b6e-5656-a7dc-a6016673031d

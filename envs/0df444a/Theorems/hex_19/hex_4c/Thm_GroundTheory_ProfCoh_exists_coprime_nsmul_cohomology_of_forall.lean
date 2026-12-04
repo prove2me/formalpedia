@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4c.Thm_GroundTheory_ProfCoh_exists_coprime_nsmul_cohomology_of_forall
 -- name    : GroundTheory.ProfCoh.exists_coprime_nsmul_cohomology_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:47:42.862484+00:00
 -- url     : https://prove2.me/theorems/194ce727-e6e6-5c65-9b1c-f4faba7e2230

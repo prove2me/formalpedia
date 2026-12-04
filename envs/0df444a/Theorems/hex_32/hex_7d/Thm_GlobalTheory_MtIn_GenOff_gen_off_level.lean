@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7d.Thm_GlobalTheory_MtIn_GenOff_gen_off_level
 -- name    : GlobalTheory.MtIn.GenOff.gen_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:21:23.927304+00:00
 -- url     : https://prove2.me/theorems/327ddb45-488f-5177-9e4b-9c4bf8141db2

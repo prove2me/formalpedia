@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_24.Thm_Formalism_L2_SG_Pf_NcReal_JX_jacLocX_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.jacLocX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:36:02.876482+00:00
 -- url     : https://prove2.me/theorems/2d247bbe-040b-545b-9409-d81303779935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_Formalism_L2_KerInert_FrLocB_lamC_phi
 -- name    : Formalism.L2.KerInert.FrLocB.lamC_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:05.653793+00:00
 -- url     : https://prove2.me/theorems/44efe0d8-d467-537b-80cf-de4773be3f06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f1.Thm_GlobalTheory_IrrSplitSub_cong_factor
 -- name    : GlobalTheory.IrrSplitSub.cong_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:18.959886+00:00
 -- url     : https://prove2.me/theorems/3ff19a6c-19f5-550b-93c6-56d3d62152a5

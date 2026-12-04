@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_71.Thm_GlobalTheory_BigOn_exists_isRec
 -- name    : GlobalTheory.BigOn.exists_isRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:05:11.241045+00:00
 -- url     : https://prove2.me/theorems/af716d60-62ee-5c80-9bed-e4371e46e38f

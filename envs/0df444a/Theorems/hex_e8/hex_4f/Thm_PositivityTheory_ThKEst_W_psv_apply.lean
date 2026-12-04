@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4f.Thm_PositivityTheory_ThKEst_W_psv_apply
 -- name    : PositivityTheory.ThKEst.W.psv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:36.090657+00:00
 -- url     : https://prove2.me/theorems/e84f0bb7-b406-59dc-b2e9-047cd10e261a

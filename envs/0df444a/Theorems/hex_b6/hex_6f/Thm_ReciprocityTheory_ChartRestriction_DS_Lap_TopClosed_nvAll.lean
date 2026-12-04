@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6f.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_TopClosed_nvAll
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.TopClosed.nvAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:52:10.127148+00:00
 -- url     : https://prove2.me/theorems/b66f214e-6942-5186-a51c-932b369b4ad5

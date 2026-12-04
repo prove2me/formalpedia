@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f8.Thm_GlobalTheory_T_residue_field_card_eq_norm
 -- name    : GlobalTheory.T.residue_field_card_eq_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:57.808097+00:00
 -- url     : https://prove2.me/theorems/19f89e0d-4027-5b03-8191-42fd18cc1a74

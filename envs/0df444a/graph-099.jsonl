@@ -26705,16 +26705,16 @@
 {"parent": "GlobalTheory.ProjFinite.exists_isPullback", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_SemistableFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjFinite.exists_isPullback", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RelAmpleOfFieldExtensionBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjFinite.exists_isPullback", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsRelAmpleOfIsProjBy", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_PullAlExtensionFieldOfFraction", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_GenCalc", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["statement"]}
-{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_SectionScalarValuation", "via": ["statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_PullAlExtensionFieldOfFraction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_GenCalc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullBaseChange.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_SectionScalarValuation", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1144", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntegralLatticeStructureUnique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadAlg", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IntegralLatticeStructureUnique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_IntAllProofFree", "via": ["statement"]}
@@ -29567,16 +29567,16 @@
 {"parent": "GlobalTheory.ZH.FibTorus.app_constFn", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_EqOfWeightEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.FibTorus.app_constFn", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.FibTorus.app_constFn", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPureWeightSectionNeZeroAtStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_PullAlLinearCombination", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["statement"]}
-{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_PullAlLinearCombination", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullComb.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0614", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodBalance.cst_eq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_OneLtAbsNormReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PeriodBalance.cst_eq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_BetaAtSymm", "via": ["solution", "statement"]}
@@ -30456,18 +30456,18 @@
 {"parent": "GlobalTheory.ZH.Shift.tr_tr", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TestQuadraticFormEqPsiValuationMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.Shift.tr_tr", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.Shift.tr_tr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_BOfNsmulLeft", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLelongPolyLimit", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HilbertSamuel_HilbertIncrement_closed_4d09085c2c1d", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PVarIntGraph", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVarIntGraphX", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbExactDivide_closed_52aa7c2563e1", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_linForm_single_50b347f8c25b", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_Swarm_HilbertPrime_closed_bbca0c879806", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_Swarm_RankOfSections_closed_b7c95f0388bb", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StVarIntGraphCompact", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_IntegralIndep_closed_849b9f91ade8", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLelongPolyLimit", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HilbertSamuel_HilbertIncrement_closed_4d09085c2c1d", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PVarIntGraph", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVarIntGraphX", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbExactDivide_closed_52aa7c2563e1", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_linForm_single_50b347f8c25b", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_Swarm_HilbertPrime_closed_bbca0c879806", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_Swarm_RankOfSections_closed_b7c95f0388bb", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StVarIntGraphCompact", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196", "child": "P2M_GroundTheory_Heights__Heights_IntegralIndep_closed_849b9f91ade8", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1984", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1929", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SelfUnif.expands_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["solution", "statement"]}

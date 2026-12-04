@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_74.Thm_GlobalTheory_T_finrank_killed_eq_of_equal_multiplicities
 -- name    : GlobalTheory.T.finrank_killed_eq_of_equal_multiplicities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:39:36.746906+00:00
 -- url     : https://prove2.me/theorems/96745a9f-ef60-5274-8bbf-3dd1358a9362

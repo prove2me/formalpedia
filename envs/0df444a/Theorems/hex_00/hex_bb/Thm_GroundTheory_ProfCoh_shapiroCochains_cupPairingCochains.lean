@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bb.Thm_GroundTheory_ProfCoh_shapiroCochains_cupPairingCochains
 -- name    : GroundTheory.ProfCoh.shapiroCochains_cupPairingCochains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:29.519485+00:00
 -- url     : https://prove2.me/theorems/00bb1abe-ba9f-5c6f-a043-7e7bd4d1dc4d

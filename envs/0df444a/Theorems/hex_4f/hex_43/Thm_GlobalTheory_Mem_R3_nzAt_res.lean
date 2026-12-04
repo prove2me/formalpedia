@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_43.Thm_GlobalTheory_Mem_R3_nzAt_res
 -- name    : GlobalTheory.Mem.R3.nzAt_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:18:26.198692+00:00
 -- url     : https://prove2.me/theorems/4f433b29-1fe3-58f0-88eb-54c28cbe9026

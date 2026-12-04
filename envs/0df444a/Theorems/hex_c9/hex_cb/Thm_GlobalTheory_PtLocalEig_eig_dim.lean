@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_GlobalTheory_PtLocalEig_eig_dim
 -- name    : GlobalTheory.PtLocalEig.eig_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:37:17.88095+00:00
 -- url     : https://prove2.me/theorems/c9cb1427-5ef8-5180-a7e2-69ad1e202e79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c6.Thm_PositivityTheory_HtPt_Ce_coeff_cocycle
 -- name    : PositivityTheory.HtPt.Ce.coeff_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:27.429589+00:00
 -- url     : https://prove2.me/theorems/c1c67bac-8bb3-51d4-bd74-08fcedcc3d08

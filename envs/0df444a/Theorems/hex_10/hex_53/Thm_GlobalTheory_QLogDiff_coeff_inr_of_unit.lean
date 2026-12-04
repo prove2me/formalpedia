@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_53.Thm_GlobalTheory_QLogDiff_coeff_inr_of_unit
 -- name    : GlobalTheory.QLogDiff.coeff_inr_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:10.170498+00:00
 -- url     : https://prove2.me/theorems/10535b07-6611-5bc2-8776-704650260a83

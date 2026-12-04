@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1f.Thm_Formalism_IndefR_Fock_IoExist_polySubst_diag_minorMinus
 -- name    : Formalism.IndefR.Fock.IoExist.polySubst_diag_minorMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:42.999147+00:00
 -- url     : https://prove2.me/theorems/aa1f12f2-7afe-5801-9307-9909aefce672

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_de.Thm_GlobalTheory_VacuumFockLaws_cplxO_uMap
 -- name    : GlobalTheory.VacuumFockLaws.cplxO_uMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:36.953772+00:00
 -- url     : https://prove2.me/theorems/70def5c4-d857-53e2-b3af-e5ae4d45daf7

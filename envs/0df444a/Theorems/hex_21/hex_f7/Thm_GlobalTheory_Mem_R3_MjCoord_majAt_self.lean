@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f7.Thm_GlobalTheory_Mem_R3_MjCoord_majAt_self
 -- name    : GlobalTheory.Mem.R3.MjCoord.majAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:14.731313+00:00
 -- url     : https://prove2.me/theorems/21f7f454-22d9-5dc6-a0b7-8ed635bdd8fc

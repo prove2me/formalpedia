@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d1.Thm_GlobalTheory_MomKapi_nsmul_relIdx_mem
 -- name    : GlobalTheory.MomKapi.nsmul_relIdx_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:28.713108+00:00
 -- url     : https://prove2.me/theorems/96d1c007-77e9-5dba-99b9-47a56234d942

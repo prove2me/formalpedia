@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b3.Thm_GlobalTheory_NuRegular_exists_back
 -- name    : GlobalTheory.NuRegular.exists_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:50.720277+00:00
 -- url     : https://prove2.me/theorems/b5b36394-c1e1-5737-9a7c-b744b1767e45

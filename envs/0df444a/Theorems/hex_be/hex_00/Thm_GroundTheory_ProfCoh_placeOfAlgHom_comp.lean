@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_00.Thm_GroundTheory_ProfCoh_placeOfAlgHom_comp
 -- name    : GroundTheory.ProfCoh.placeOfAlgHom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:08.347719+00:00
 -- url     : https://prove2.me/theorems/be0083d7-396f-5bca-a6ec-0dcd6fd1dce2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0e.Thm_UpperTheory_GalS_nc_sum
 -- name    : UpperTheory.GalS.nc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:32.398984+00:00
 -- url     : https://prove2.me/theorems/3b0e7f74-46c3-54dc-b71d-385931f66f76

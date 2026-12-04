@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ea.Thm_GlobalTheory_LogResCurv_mInt_lower_of_tail
 -- name    : GlobalTheory.LogResCurv.mInt_lower_of_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:51.67154+00:00
 -- url     : https://prove2.me/theorems/22ea11f2-2447-5351-b2ca-403ad21363db

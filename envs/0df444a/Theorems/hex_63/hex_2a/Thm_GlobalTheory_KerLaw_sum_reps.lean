@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2a.Thm_GlobalTheory_KerLaw_sum_reps
 -- name    : GlobalTheory.KerLaw.sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:39:31.899589+00:00
 -- url     : https://prove2.me/theorems/632a2e46-cecf-51a6-9eb6-56a09ca19364

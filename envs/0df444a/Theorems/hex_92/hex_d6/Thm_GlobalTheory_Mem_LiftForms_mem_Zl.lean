@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d6.Thm_GlobalTheory_Mem_LiftForms_mem_Zl
 -- name    : GlobalTheory.Mem.LiftForms.mem_Zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:51:07.953312+00:00
 -- url     : https://prove2.me/theorems/92d62ebb-2f2f-50cd-b8ba-1c83cb86c000

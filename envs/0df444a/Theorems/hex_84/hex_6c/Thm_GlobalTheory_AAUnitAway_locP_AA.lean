@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6c.Thm_GlobalTheory_AAUnitAway_locP_AA
 -- name    : GlobalTheory.AAUnitAway.locP_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:17:36.898888+00:00
 -- url     : https://prove2.me/theorems/846cdcb3-3d75-50c7-a369-18bf8ed37f82

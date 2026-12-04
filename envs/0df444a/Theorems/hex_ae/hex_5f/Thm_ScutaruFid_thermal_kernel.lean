@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5f.Thm_ScutaruFid_thermal_kernel
 -- name    : ScutaruFid.thermal_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:56:59.780599+00:00
 -- url     : https://prove2.me/theorems/ae5f2634-b4fb-49af-9e31-08ffa9f142b2

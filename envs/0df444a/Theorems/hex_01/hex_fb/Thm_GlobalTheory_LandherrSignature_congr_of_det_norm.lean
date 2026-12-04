@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fb.Thm_GlobalTheory_LandherrSignature_congr_of_det_norm
 -- name    : GlobalTheory.LandherrSignature.congr_of_det_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:24:20.292924+00:00
 -- url     : https://prove2.me/theorems/01fb1abe-9d97-5496-a4ac-9674c0d11a24

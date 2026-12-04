@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ae.Thm_Formalism_L2_PairingIndexBounds_PowerSeriesNecessity_adm_three_iff_representative
 -- name    : Formalism.L2.PairingIndexBounds.PowerSeriesNecessity.adm_three_iff_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:45:20.114068+00:00
 -- url     : https://prove2.me/theorems/f4ae8bfe-95a3-5c96-b27d-222f70478d55

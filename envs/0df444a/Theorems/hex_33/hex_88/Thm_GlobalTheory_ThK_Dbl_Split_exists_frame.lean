@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_88.Thm_GlobalTheory_ThK_Dbl_Split_exists_frame
 -- name    : GlobalTheory.ThK.Dbl.Split.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:55.7299+00:00
 -- url     : https://prove2.me/theorems/3388b9e9-f620-5303-8b59-025a02b6f6f1

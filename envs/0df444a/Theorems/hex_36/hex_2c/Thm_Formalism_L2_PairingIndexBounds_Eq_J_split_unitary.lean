@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2c.Thm_Formalism_L2_PairingIndexBounds_Eq_J_split_unitary
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.split_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:31:53.991258+00:00
 -- url     : https://prove2.me/theorems/362c5731-bbb5-5c2e-a08d-1b99009679ee

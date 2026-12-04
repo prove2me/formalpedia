@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_49.Thm_PositivityTheory_ThKCT_splitEx_of
 -- name    : PositivityTheory.ThKCT.splitEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:34:34.247879+00:00
 -- url     : https://prove2.me/theorems/1049ad07-2831-57d8-a9bc-56392da9812f

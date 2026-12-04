@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f2.Thm_GlobalTheory_LevRead_exists_open_ne_zero
 -- name    : GlobalTheory.LevRead.exists_open_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:15.68883+00:00
 -- url     : https://prove2.me/theorems/32f255cd-48a4-56b0-83e5-c136416643d0

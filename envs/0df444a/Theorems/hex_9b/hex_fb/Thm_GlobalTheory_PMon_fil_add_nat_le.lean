@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fb.Thm_GlobalTheory_PMon_fil_add_nat_le
 -- name    : GlobalTheory.PMon.fil_add_nat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:54.223003+00:00
 -- url     : https://prove2.me/theorems/9bfb3a09-651e-52fc-a884-2b472bf9e727

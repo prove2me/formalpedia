@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Fl_GInf_gram_family
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.GInf.gram_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:26.409587+00:00
 -- url     : https://prove2.me/theorems/c0cda4a2-e25d-5e34-8ae1-1f7ca6693bf0

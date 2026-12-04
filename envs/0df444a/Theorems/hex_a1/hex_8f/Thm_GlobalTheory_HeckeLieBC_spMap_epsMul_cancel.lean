@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8f.Thm_GlobalTheory_HeckeLieBC_spMap_epsMul_cancel
 -- name    : GlobalTheory.HeckeLieBC.spMap_epsMul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:12:33.830553+00:00
 -- url     : https://prove2.me/theorems/a18f26b7-e980-5531-a8f1-9a01674832d2

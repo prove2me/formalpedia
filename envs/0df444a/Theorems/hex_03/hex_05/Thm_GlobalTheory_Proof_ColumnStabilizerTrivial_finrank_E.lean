@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_05.Thm_GlobalTheory_Proof_ColumnStabilizerTrivial_finrank_E
 -- name    : GlobalTheory.Proof.ColumnStabilizerTrivial.finrank_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:56.09697+00:00
 -- url     : https://prove2.me/theorems/03052db0-56ad-5b3b-b229-ed59dff5d8bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_43.Thm_GlobalTheory_cechCube_nonzeroLocus_colimit
 -- name    : GlobalTheory.cechCube_nonzeroLocus_colimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:32.000322+00:00
 -- url     : https://prove2.me/theorems/e043da18-71c5-50d5-8c09-b07608315817

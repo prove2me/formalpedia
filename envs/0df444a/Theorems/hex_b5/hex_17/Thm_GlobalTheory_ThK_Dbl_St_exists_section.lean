@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_17.Thm_GlobalTheory_ThK_Dbl_St_exists_section
 -- name    : GlobalTheory.ThK.Dbl.St.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:58:06.667941+00:00
 -- url     : https://prove2.me/theorems/b517b215-0998-544c-9a41-355777651d36

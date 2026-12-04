@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_80.Thm_GlobalTheory_QuotGlue_exists_point_lift
 -- name    : GlobalTheory.QuotGlue.exists_point_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:38.618989+00:00
 -- url     : https://prove2.me/theorems/dd805b69-2ac8-5400-b3db-51eeeb64bf17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_03.Thm_GlobalTheory_QuotExist_isClosed_stSub
 -- name    : GlobalTheory.QuotExist.isClosed_stSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:12.143428+00:00
 -- url     : https://prove2.me/theorems/ac03f886-d80f-5ec4-8489-1d2dcf9ee55e

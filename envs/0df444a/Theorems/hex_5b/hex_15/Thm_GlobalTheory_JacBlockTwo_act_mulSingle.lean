@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_15.Thm_GlobalTheory_JacBlockTwo_act_mulSingle
 -- name    : GlobalTheory.JacBlockTwo.act_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:34.759602+00:00
 -- url     : https://prove2.me/theorems/5b15a718-17fe-5d44-a996-ad9b8d7c9d87

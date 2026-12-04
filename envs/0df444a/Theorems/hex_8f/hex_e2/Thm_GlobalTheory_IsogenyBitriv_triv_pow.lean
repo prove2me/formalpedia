@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e2.Thm_GlobalTheory_IsogenyBitriv_triv_pow
 -- name    : GlobalTheory.IsogenyBitriv.triv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:34.328116+00:00
 -- url     : https://prove2.me/theorems/8fe2093f-e87e-5fbd-b81e-e3f233749ea0

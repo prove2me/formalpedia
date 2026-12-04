@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3c.Thm_GlobalTheory_PairingLawZeroCounterexample_isElliptic_curve
 -- name    : GlobalTheory.PairingLawZeroCounterexample.isElliptic_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:19.963336+00:00
 -- url     : https://prove2.me/theorems/7c3cd073-a47e-5a76-9ee6-bfd86be3dcd0

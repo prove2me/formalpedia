@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_GlobalTheory_EvMul_ev_nmul
 -- name    : GlobalTheory.EvMul.ev_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:41:39.14762+00:00
 -- url     : https://prove2.me/theorems/7735a2c8-2179-54b1-9c20-b496034fe15c

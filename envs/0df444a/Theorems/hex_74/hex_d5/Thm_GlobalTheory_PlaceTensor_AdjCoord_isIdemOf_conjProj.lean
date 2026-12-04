@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d5.Thm_GlobalTheory_PlaceTensor_AdjCoord_isIdemOf_conjProj
 -- name    : GlobalTheory.PlaceTensor.AdjCoord.isIdemOf_conjProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:37.503943+00:00
 -- url     : https://prove2.me/theorems/74d56023-40f2-54ed-98d0-4e15402fe15b

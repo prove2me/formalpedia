@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e8.Thm_GlobalTheory_RowTest_isCosetDatum_ind
 -- name    : GlobalTheory.RowTest.isCosetDatum_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:36:47.794588+00:00
 -- url     : https://prove2.me/theorems/13e8dee0-4ebe-585f-ac52-df24605f9fdf

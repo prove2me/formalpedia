@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5a.Thm_GlobalTheory_T_exists_weak_topology_witt_tilt_tensor
 -- name    : GlobalTheory.T.exists_weak_topology_witt_tilt_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:32:37.882894+00:00
 -- url     : https://prove2.me/theorems/315a998e-c946-58bf-8d71-f18c866d8980

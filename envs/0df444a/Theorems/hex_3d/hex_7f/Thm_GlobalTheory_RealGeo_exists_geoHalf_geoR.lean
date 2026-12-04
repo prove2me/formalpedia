@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7f.Thm_GlobalTheory_RealGeo_exists_geoHalf_geoR
 -- name    : GlobalTheory.RealGeo.exists_geoHalf_geoR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:30.895484+00:00
 -- url     : https://prove2.me/theorems/3d7f0e67-373c-5398-821d-9a75c89726ec

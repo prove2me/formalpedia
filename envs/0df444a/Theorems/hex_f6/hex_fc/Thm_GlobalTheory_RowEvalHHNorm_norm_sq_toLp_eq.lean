@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fc.Thm_GlobalTheory_RowEvalHHNorm_norm_sq_toLp_eq
 -- name    : GlobalTheory.RowEvalHHNorm.norm_sq_toLp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:37.632102+00:00
 -- url     : https://prove2.me/theorems/f6fccdd3-22c2-5c9b-b3a3-5b6d423e9e12

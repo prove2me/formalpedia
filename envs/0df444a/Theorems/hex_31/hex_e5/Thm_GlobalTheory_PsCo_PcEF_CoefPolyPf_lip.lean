@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e5.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_lip
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.lip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:24.955484+00:00
 -- url     : https://prove2.me/theorems/31e5fbff-2220-5304-b64f-6438511a352f

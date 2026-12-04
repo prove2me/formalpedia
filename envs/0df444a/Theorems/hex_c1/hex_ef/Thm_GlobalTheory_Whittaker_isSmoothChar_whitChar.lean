@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ef.Thm_GlobalTheory_Whittaker_isSmoothChar_whitChar
 -- name    : GlobalTheory.Whittaker.isSmoothChar_whitChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:10.760327+00:00
 -- url     : https://prove2.me/theorems/c1ef491a-169a-5cea-96cf-e0105086a38f

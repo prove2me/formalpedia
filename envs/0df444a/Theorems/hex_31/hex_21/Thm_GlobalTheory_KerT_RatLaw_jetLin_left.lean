@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_21.Thm_GlobalTheory_KerT_RatLaw_jetLin_left
 -- name    : GlobalTheory.KerT.RatLaw.jetLin_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:10.356886+00:00
 -- url     : https://prove2.me/theorems/3121a8d4-86b4-5a05-8d98-492b7c0ec527

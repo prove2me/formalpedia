@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_38.Thm_GlobalTheory_Ker_AutRead_ip_smul_self
 -- name    : GlobalTheory.Ker.AutRead.ip_smul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:54.95902+00:00
 -- url     : https://prove2.me/theorems/15382c2e-fcf9-5bf5-9fdd-b2c48955d69f

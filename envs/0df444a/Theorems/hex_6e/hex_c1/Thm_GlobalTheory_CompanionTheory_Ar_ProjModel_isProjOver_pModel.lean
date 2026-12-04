@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c1.Thm_GlobalTheory_CompanionTheory_Ar_ProjModel_isProjOver_pModel
 -- name    : GlobalTheory.CompanionTheory.Ar.ProjModel.isProjOver_pModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:47:31.69548+00:00
 -- url     : https://prove2.me/theorems/6ec1e5d7-2f3c-5ac4-a38d-74e783dff1ac

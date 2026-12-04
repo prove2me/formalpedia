@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_57.Thm_GlobalTheory_OnCoord_adForm_eOp
 -- name    : GlobalTheory.OnCoord.adForm_eOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:16.134931+00:00
 -- url     : https://prove2.me/theorems/f4576b74-0d28-5dfd-88a4-7cca30ffb468

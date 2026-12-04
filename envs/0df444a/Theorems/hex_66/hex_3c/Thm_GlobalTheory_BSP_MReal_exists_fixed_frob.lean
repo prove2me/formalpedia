@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3c.Thm_GlobalTheory_BSP_MReal_exists_fixed_frob
 -- name    : GlobalTheory.BSP.MReal.exists_fixed_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:36.777264+00:00
 -- url     : https://prove2.me/theorems/663c23d8-e30e-5137-ac48-f724348ad8ee

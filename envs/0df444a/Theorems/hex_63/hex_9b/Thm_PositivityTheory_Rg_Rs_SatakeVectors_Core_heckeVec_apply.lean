@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9b.Thm_PositivityTheory_Rg_Rs_SatakeVectors_Core_heckeVec_apply
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.Core.heckeVec_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:14.039769+00:00
 -- url     : https://prove2.me/theorems/639b2c19-d6df-5116-bd11-48870f8299d2

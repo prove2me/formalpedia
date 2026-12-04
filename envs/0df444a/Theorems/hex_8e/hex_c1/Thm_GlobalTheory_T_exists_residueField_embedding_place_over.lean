@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c1.Thm_GlobalTheory_T_exists_residueField_embedding_place_over
 -- name    : GlobalTheory.T.exists_residueField_embedding_place_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:01.018018+00:00
 -- url     : https://prove2.me/theorems/8ec131af-ac2e-5766-b0ec-fd11344562be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b1.Thm_GlobalTheory_T_finrank_kernelIdeal_succ_le_mul_levels
 -- name    : GlobalTheory.T.finrank_kernelIdeal_succ_le_mul_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:46.700374+00:00
 -- url     : https://prove2.me/theorems/deb1057e-0e78-5a41-a551-619ad1883726

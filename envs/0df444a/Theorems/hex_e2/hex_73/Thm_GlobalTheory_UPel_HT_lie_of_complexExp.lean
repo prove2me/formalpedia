@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_73.Thm_GlobalTheory_UPel_HT_lie_of_complexExp
 -- name    : GlobalTheory.UPel.HT.lie_of_complexExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:58.649037+00:00
 -- url     : https://prove2.me/theorems/e27395b4-06fb-5f69-9744-ee57e4d3d386

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5b.Thm_GlobalTheory_ExpImage_EpsSolve_epsT_pow
 -- name    : GlobalTheory.ExpImage.EpsSolve.epsT_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:44:40.393998+00:00
 -- url     : https://prove2.me/theorems/f35bfee7-9288-5749-836a-6ee1317a423e

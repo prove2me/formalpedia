@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_33.Thm_GlobalTheory_Published_DepthZeroModel_rank_one
 -- name    : GlobalTheory.Published.DepthZeroModel.rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:27.464747+00:00
 -- url     : https://prove2.me/theorems/6a335fb5-5926-5d53-a5b3-99ce5d01eb8b

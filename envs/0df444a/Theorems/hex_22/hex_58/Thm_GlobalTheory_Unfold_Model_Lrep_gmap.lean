@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_58.Thm_GlobalTheory_Unfold_Model_Lrep_gmap
 -- name    : GlobalTheory.Unfold.Model.Lrep_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:35.205556+00:00
 -- url     : https://prove2.me/theorems/22585977-f7b0-5b86-9f0a-c5679e65b35e

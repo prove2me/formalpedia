@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6e.Thm_GlobalTheory_UnifEvery_nsmul_mem_idl
 -- name    : GlobalTheory.UnifEvery.nsmul_mem_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:56.326812+00:00
 -- url     : https://prove2.me/theorems/236ecff8-f181-588e-95d7-d007a596a0b9

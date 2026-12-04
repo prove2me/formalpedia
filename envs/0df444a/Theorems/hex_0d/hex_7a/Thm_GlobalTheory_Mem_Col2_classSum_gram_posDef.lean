@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_Mem_Col2_classSum_gram_posDef
 -- name    : GlobalTheory.Mem.Col2.classSum_gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:17.371076+00:00
 -- url     : https://prove2.me/theorems/0d7a3741-98ce-5a68-b139-6d99b51fceef

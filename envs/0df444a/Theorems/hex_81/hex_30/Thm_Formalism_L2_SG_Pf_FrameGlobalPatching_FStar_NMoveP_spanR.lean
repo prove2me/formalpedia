@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_30.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_NMoveP_spanR
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.NMoveP.spanR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:14.854083+00:00
 -- url     : https://prove2.me/theorems/8130a944-b159-5516-9e69-4774f690bd9d

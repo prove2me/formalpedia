@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ee.Thm_GlobalTheory_PdPlace_exists_place_over_prime
 -- name    : GlobalTheory.PdPlace.exists_place_over_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:14.789926+00:00
 -- url     : https://prove2.me/theorems/2beee67e-c2f5-5f9c-a872-ada4145d0c24

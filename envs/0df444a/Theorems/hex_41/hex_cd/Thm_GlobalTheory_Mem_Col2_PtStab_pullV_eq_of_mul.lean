@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cd.Thm_GlobalTheory_Mem_Col2_PtStab_pullV_eq_of_mul
 -- name    : GlobalTheory.Mem.Col2.PtStab.pullV_eq_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:20.406272+00:00
 -- url     : https://prove2.me/theorems/41cde476-6d1c-5432-9d0d-daf1739e2a9d

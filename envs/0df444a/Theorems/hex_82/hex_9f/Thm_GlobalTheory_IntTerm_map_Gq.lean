@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9f.Thm_GlobalTheory_IntTerm_map_Gq
 -- name    : GlobalTheory.IntTerm.map_Gq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:45.408308+00:00
 -- url     : https://prove2.me/theorems/829f05eb-097d-52c7-bd76-78b623abc750

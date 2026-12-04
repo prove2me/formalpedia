@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8e.Thm_GlobalTheory_Published_HeckeFEModel_isUnitary_inv
 -- name    : GlobalTheory.Published.HeckeFEModel.isUnitary_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:51.369261+00:00
 -- url     : https://prove2.me/theorems/c38e91db-39a4-503d-8ba2-64acb20efebc

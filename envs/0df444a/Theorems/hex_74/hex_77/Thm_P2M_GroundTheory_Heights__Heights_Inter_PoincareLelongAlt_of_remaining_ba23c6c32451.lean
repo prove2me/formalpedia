@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_77.Thm_P2M_GroundTheory_Heights__Heights_Inter_PoincareLelongAlt_of_remaining_ba23c6c32451
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PoincareLelongAlt_of_remaining_ba23c6c32451
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:36:20.651626+00:00
 -- url     : https://prove2.me/theorems/74771731-7259-5211-ade0-c94357975d64

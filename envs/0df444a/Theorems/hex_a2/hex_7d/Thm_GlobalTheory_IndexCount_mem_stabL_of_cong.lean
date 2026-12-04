@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7d.Thm_GlobalTheory_IndexCount_mem_stabL_of_cong
 -- name    : GlobalTheory.IndexCount.mem_stabL_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:55:02.398817+00:00
 -- url     : https://prove2.me/theorems/a27d367e-b6aa-5635-b2ea-7527cdaacd8c

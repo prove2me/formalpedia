@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d6.Thm_GlobalTheory_KerWt_colAddS_insert
 -- name    : GlobalTheory.KerWt.colAddS_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:37.694338+00:00
 -- url     : https://prove2.me/theorems/bcd6940b-1ef4-52cb-9014-306e41b898dc

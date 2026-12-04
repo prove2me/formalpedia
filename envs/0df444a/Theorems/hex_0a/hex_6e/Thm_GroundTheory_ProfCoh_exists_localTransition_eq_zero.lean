@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6e.Thm_GroundTheory_ProfCoh_exists_localTransition_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_localTransition_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:23.995686+00:00
 -- url     : https://prove2.me/theorems/0a6ee1e9-e287-5f0f-adda-7ed707a550d4

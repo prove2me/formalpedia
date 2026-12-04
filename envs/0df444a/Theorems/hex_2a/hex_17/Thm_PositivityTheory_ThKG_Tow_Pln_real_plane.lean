@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_17.Thm_PositivityTheory_ThKG_Tow_Pln_real_plane
 -- name    : PositivityTheory.ThKG.Tow.Pln.real_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:36.049508+00:00
 -- url     : https://prove2.me/theorems/2a1712f5-c4ae-5791-a5a5-c72b88efe84c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e2.Thm_GlobalTheory_LeviCut_resT_der_left_X
 -- name    : GlobalTheory.LeviCut.resT_der_left_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:45.29557+00:00
 -- url     : https://prove2.me/theorems/0ce2ca6d-54d0-526f-afff-1321de149b8f

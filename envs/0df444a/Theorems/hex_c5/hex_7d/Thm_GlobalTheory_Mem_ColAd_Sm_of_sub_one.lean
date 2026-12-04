@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7d.Thm_GlobalTheory_Mem_ColAd_Sm_of_sub_one
 -- name    : GlobalTheory.Mem.ColAd.Sm.of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:26.443576+00:00
 -- url     : https://prove2.me/theorems/c57dc856-303f-5e7a-8153-b5a14459ba0b

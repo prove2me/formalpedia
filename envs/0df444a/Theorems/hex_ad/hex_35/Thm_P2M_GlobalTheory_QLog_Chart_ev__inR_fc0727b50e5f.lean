@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_35.Thm_P2M_GlobalTheory_QLog_Chart_ev__inR_fc0727b50e5f
 -- name    : P2M_GlobalTheory_QLog_Chart_ev__inR_fc0727b50e5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:55.455895+00:00
 -- url     : https://prove2.me/theorems/ad35fb65-3e78-5528-b36d-ad84ce6dd692

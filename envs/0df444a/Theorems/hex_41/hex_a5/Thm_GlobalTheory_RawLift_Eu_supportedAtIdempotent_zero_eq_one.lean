@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a5.Thm_GlobalTheory_RawLift_Eu_supportedAtIdempotent_zero_eq_one
 -- name    : GlobalTheory.RawLift.Eu.supportedAtIdempotent_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:52.606604+00:00
 -- url     : https://prove2.me/theorems/41a58680-2dcd-5305-b288-4ad835512909

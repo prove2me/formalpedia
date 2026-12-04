@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ff.Thm_GlobalTheory_PeriodClassSum_pairBDualK
 -- name    : GlobalTheory.PeriodClassSum.pairBDualK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:10.608637+00:00
 -- url     : https://prove2.me/theorems/00ff4051-b201-5565-b52c-43e3991a0ad7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_76.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_polyTop_of
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.polyTop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:31:19.110082+00:00
 -- url     : https://prove2.me/theorems/5e765ddf-badf-5d16-9eda-3dbc7a5b12a1

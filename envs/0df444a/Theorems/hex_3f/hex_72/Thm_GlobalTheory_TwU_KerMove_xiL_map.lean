@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_72.Thm_GlobalTheory_TwU_KerMove_xiL_map
 -- name    : GlobalTheory.TwU.KerMove.xiL_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:04:26.380528+00:00
 -- url     : https://prove2.me/theorems/3f72418a-6d68-56e3-8049-acba0ac5716c

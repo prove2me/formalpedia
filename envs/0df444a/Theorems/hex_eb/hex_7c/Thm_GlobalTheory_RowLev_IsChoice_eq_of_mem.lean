@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7c.Thm_GlobalTheory_RowLev_IsChoice_eq_of_mem
 -- name    : GlobalTheory.RowLev.IsChoice.eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:40.819702+00:00
 -- url     : https://prove2.me/theorems/eb7c31af-7cac-50d1-91e7-5f99a06012b0

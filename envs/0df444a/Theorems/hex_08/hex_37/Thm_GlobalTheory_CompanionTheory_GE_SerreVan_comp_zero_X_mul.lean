@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_37.Thm_GlobalTheory_CompanionTheory_GE_SerreVan_comp_zero_X_mul
 -- name    : GlobalTheory.CompanionTheory.GE.SerreVan.comp_zero_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:11.38565+00:00
 -- url     : https://prove2.me/theorems/08373555-f6b5-5cd9-85e0-71409d41a5c7

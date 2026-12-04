@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1e.Thm_UpperTheory_TP_RP_der_sum_apply
 -- name    : UpperTheory.TP.RP.der_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:04:26.717682+00:00
 -- url     : https://prove2.me/theorems/bf1e4f0c-1e98-50fa-8f93-250f3ac5f5c7

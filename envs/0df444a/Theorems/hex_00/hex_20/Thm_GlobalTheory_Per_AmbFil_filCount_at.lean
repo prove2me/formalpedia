@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_20.Thm_GlobalTheory_Per_AmbFil_filCount_at
 -- name    : GlobalTheory.Per.AmbFil.filCount_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:35.477697+00:00
 -- url     : https://prove2.me/theorems/002047ec-1051-50a1-b010-cb1431c23a1f

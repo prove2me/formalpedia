@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ac.Thm_Formalism_L2_KerInert_ISd_homL_smul
 -- name    : Formalism.L2.KerInert.ISd.homL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:44.943692+00:00
 -- url     : https://prove2.me/theorems/c3ac9d78-a62c-553e-a016-d20eaf3f9709

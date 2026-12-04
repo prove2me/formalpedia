@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_GlobalTheory_RawLift_FamSum_trPair_eq_bop
 -- name    : GlobalTheory.RawLift.FamSum.trPair_eq_bop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:34.630167+00:00
 -- url     : https://prove2.me/theorems/92f6dd51-fb78-5fe4-b855-6df33e446eae

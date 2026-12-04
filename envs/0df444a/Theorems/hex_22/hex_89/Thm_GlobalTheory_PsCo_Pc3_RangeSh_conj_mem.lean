@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_89.Thm_GlobalTheory_PsCo_Pc3_RangeSh_conj_mem
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:26.789969+00:00
 -- url     : https://prove2.me/theorems/22893dbc-0171-5548-add6-7851a6064ce9

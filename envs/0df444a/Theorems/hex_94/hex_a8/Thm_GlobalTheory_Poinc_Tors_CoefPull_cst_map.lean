@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a8.Thm_GlobalTheory_Poinc_Tors_CoefPull_cst_map
 -- name    : GlobalTheory.Poinc.Tors.CoefPull.cst_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:39.069588+00:00
 -- url     : https://prove2.me/theorems/94a84e74-82ed-5c19-8d2b-99e35ca2b11e

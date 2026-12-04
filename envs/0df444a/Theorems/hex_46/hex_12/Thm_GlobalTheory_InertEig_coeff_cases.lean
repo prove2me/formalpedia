@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_GlobalTheory_InertEig_coeff_cases
 -- name    : GlobalTheory.InertEig.coeff_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:46.294578+00:00
 -- url     : https://prove2.me/theorems/4612d44f-a760-598a-a9a5-1b9ece1a8af0

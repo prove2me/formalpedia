@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d8.Thm_GlobalTheory_JacLineFiltration_comp_aeval
 -- name    : GlobalTheory.JacLineFiltration.comp_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:05.354962+00:00
 -- url     : https://prove2.me/theorems/15d8f493-b954-5743-a2b3-dcbf79eef69f

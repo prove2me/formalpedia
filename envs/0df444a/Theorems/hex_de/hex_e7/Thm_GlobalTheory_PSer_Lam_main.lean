@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e7.Thm_GlobalTheory_PSer_Lam_main
 -- name    : GlobalTheory.PSer.Lam_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:56.877871+00:00
 -- url     : https://prove2.me/theorems/dee7a30f-8da8-50ac-a3ce-5b1dc0dbed19

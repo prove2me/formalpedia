@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ed.Thm_GlobalTheory_PhiTie_exists_reduced_basis
 -- name    : GlobalTheory.PhiTie.exists_reduced_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:14.966651+00:00
 -- url     : https://prove2.me/theorems/9bed66b5-ddd9-5e73-a90b-4dbedb5ea3b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c6.Thm_GlobalTheory_NoFixOne_chain
 -- name    : GlobalTheory.NoFixOne.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:33.94383+00:00
 -- url     : https://prove2.me/theorems/56c64df6-dff9-5df7-89f0-be6b6c2d31d6

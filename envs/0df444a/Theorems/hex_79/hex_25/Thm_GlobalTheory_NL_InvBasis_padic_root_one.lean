@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_25.Thm_GlobalTheory_NL_InvBasis_padic_root_one
 -- name    : GlobalTheory.NL.InvBasis.padic_root_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:03.481576+00:00
 -- url     : https://prove2.me/theorems/7925f429-8d6d-5a1b-80de-1dea0b2d278e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7e.Thm_Formalism_L2_Col_DetChrL_frame_exists
 -- name    : Formalism.L2.Col.DetChrL.frame_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:15:16.940706+00:00
 -- url     : https://prove2.me/theorems/bf7e6c8f-2d33-5d9a-935d-92056164a00e

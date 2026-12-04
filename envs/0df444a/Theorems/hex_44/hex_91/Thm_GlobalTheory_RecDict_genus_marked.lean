@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_91.Thm_GlobalTheory_RecDict_genus_marked
 -- name    : GlobalTheory.RecDict.genus_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:23.353526+00:00
 -- url     : https://prove2.me/theorems/44910a40-3618-50b5-8b91-9a7755cd052a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c6.Thm_GlobalTheory_ZH_PreInh_exists_pre_ofAffine
 -- name    : GlobalTheory.ZH.PreInh.exists_pre_ofAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:40.08401+00:00
 -- url     : https://prove2.me/theorems/e0c61f94-ea3f-50cf-855a-24cc1a369981

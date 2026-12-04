@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3d.Thm_GlobalTheory_LatSplit_part_le_off
 -- name    : GlobalTheory.LatSplit.part_le_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:56.965477+00:00
 -- url     : https://prove2.me/theorems/793d8a21-cb99-5cdd-8f36-341a07ac4205

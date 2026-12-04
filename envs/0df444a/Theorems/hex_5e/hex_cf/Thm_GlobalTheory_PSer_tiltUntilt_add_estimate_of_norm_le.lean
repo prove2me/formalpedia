@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cf.Thm_GlobalTheory_PSer_tiltUntilt_add_estimate_of_norm_le
 -- name    : GlobalTheory.PSer.tiltUntilt_add_estimate_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:14.476588+00:00
 -- url     : https://prove2.me/theorems/5ecf1b72-fabf-5863-8abd-6e0cf9d564b6

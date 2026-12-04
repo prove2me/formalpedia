@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_23.Thm_GlobalTheory_KJInf_jetL_monomial_one
 -- name    : GlobalTheory.KJInf.jetL_monomial_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:30.55887+00:00
 -- url     : https://prove2.me/theorems/c623bf69-ec9e-5014-9608-aeabc8e36875

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_GlobalTheory_SmVecModel_prod_conj
 -- name    : GlobalTheory.SmVecModel.prod_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:33:48.985476+00:00
 -- url     : https://prove2.me/theorems/bca3b92f-1060-57a5-9ab5-882619993dc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_73.Thm_GlobalTheory_Mass_CyclicDisc_star_mem_range
 -- name    : GlobalTheory.Mass.CyclicDisc.star_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:41.206838+00:00
 -- url     : https://prove2.me/theorems/6f73fada-7437-5035-b656-c045094b4626

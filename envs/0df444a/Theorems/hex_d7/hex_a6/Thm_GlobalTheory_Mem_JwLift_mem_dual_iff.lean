@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a6.Thm_GlobalTheory_Mem_JwLift_mem_dual_iff
 -- name    : GlobalTheory.Mem.JwLift.mem_dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:49.801409+00:00
 -- url     : https://prove2.me/theorems/d7a6deee-c748-5e51-83fd-2663fc7f8a99

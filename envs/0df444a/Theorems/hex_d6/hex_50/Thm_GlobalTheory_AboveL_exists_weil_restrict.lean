@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_50.Thm_GlobalTheory_AboveL_exists_weil_restrict
 -- name    : GlobalTheory.AboveL.exists_weil_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:22:47.353783+00:00
 -- url     : https://prove2.me/theorems/d65033fc-f32f-5f74-b3e8-a53d828162a7

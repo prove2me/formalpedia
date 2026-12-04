@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_82.Thm_GlobalTheory_RepCompare_frameLaws
 -- name    : GlobalTheory.RepCompare.frameLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:08.502762+00:00
 -- url     : https://prove2.me/theorems/44824949-28dd-59d2-a7db-134f6b0fa354

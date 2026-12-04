@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bd.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB_nn_of
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.nn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:28:13.752133+00:00
 -- url     : https://prove2.me/theorems/e4bde6ec-5fac-5a0a-8bcc-43865ea01338

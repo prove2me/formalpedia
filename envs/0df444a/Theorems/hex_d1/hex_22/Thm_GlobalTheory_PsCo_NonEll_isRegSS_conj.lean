@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_22.Thm_GlobalTheory_PsCo_NonEll_isRegSS_conj
 -- name    : GlobalTheory.PsCo.NonEll.isRegSS_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:48.108643+00:00
 -- url     : https://prove2.me/theorems/d122129b-7212-51aa-8f13-fe8a876ec610

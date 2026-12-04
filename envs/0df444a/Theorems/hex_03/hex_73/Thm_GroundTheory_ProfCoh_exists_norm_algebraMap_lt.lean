@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_73.Thm_GroundTheory_ProfCoh_exists_norm_algebraMap_lt
 -- name    : GroundTheory.ProfCoh.exists_norm_algebraMap_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:16.40348+00:00
 -- url     : https://prove2.me/theorems/03735ed8-0eb5-550c-bb5d-1f3841b62f3d

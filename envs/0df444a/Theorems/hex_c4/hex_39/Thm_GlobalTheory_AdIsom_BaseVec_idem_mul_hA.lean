@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_GlobalTheory_AdIsom_BaseVec_idem_mul_hA
 -- name    : GlobalTheory.AdIsom.BaseVec.idem_mul_hA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:44.202488+00:00
 -- url     : https://prove2.me/theorems/c4397594-bcf4-5599-b948-75493aba6951

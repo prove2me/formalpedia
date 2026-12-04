@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7b.Thm_P2M_GlobalTheory_WachUse_HeightsProof_let__letE_952c22c295f8
 -- name    : P2M_GlobalTheory_WachUse_HeightsProof_let__letE_952c22c295f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:33.874703+00:00
 -- url     : https://prove2.me/theorems/497b8249-1208-5a32-a140-f8e1a41d8b0b

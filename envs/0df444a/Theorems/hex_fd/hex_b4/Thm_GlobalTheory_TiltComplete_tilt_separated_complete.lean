@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b4.Thm_GlobalTheory_TiltComplete_tilt_separated_complete
 -- name    : GlobalTheory.TiltComplete.tilt_separated_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:16.095683+00:00
 -- url     : https://prove2.me/theorems/fdb4f4a1-31ae-57a9-916f-03b5c3e0a4e3

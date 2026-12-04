@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2b.Thm_GlobalTheory_PSer_untilt_injective_zero_and_dvd_of_norm_sh_le
 -- name    : GlobalTheory.PSer.untilt_injective_zero_and_dvd_of_norm_sh_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:55.935645+00:00
 -- url     : https://prove2.me/theorems/322b714d-0f4e-5ff7-9445-9d13a3717368

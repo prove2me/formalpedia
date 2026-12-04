@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cc.Thm_GlobalTheory_ReadingNorm_prod_dimK
 -- name    : GlobalTheory.ReadingNorm.prod_dimK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:02.001608+00:00
 -- url     : https://prove2.me/theorems/95ccb0d1-a098-59ca-a698-866b6e5b18af

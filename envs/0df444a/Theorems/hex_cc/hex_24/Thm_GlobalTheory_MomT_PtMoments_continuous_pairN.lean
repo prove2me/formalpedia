@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_24.Thm_GlobalTheory_MomT_PtMoments_continuous_pairN
 -- name    : GlobalTheory.MomT.PtMoments.continuous_pairN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:52.768553+00:00
 -- url     : https://prove2.me/theorems/cc24be1c-bd19-5c85-9d90-55c5c6eabf47

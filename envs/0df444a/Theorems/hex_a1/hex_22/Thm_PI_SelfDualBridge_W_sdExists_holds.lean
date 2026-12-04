@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_22.Thm_PI_SelfDualBridge_W_sdExists_holds
 -- name    : PI.SelfDualBridge.W.sdExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:37:57.972472+00:00
 -- url     : https://prove2.me/theorems/a1222665-2f83-5952-a7a0-ef9e5e9581da

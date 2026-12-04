@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c8.Thm_GlobalTheory_LiftInt_adjugate_le_one
 -- name    : GlobalTheory.LiftInt.adjugate_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:38.335637+00:00
 -- url     : https://prove2.me/theorems/fac83342-80ad-5903-bf0c-1bd483093f7e

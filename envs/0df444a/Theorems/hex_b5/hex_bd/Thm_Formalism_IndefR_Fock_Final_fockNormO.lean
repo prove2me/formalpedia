@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_bd.Thm_Formalism_IndefR_Fock_Final_fockNormO
 -- name    : Formalism.IndefR.Fock.Final.fockNormO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:29:03.610196+00:00
 -- url     : https://prove2.me/theorems/b5bde462-90c5-5f80-9c02-951911aaf8ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_75.Thm_GlobalTheory_Mem_ColAd_near_one
 -- name    : GlobalTheory.Mem.ColAd.near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:50:22.59919+00:00
 -- url     : https://prove2.me/theorems/5475be26-fbb5-5ff0-ac40-17f4849aa36a

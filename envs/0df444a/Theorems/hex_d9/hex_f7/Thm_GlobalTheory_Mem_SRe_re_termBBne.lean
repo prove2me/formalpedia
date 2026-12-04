@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f7.Thm_GlobalTheory_Mem_SRe_re_termBBne
 -- name    : GlobalTheory.Mem.SRe.re_termBBne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:06.427491+00:00
 -- url     : https://prove2.me/theorems/d9f78b5d-a85e-53df-90aa-406127b49632

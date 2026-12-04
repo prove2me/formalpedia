@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b1.Thm_GlobalTheory_LvT_Built_ValLat_lamT_eq
 -- name    : GlobalTheory.LvT.Built.ValLat.lamT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:39.012563+00:00
 -- url     : https://prove2.me/theorems/8eb16fc5-954e-5749-be24-65f9363aebe7

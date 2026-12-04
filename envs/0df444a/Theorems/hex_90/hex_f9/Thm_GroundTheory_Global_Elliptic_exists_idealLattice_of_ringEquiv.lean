@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f9.Thm_GroundTheory_Global_Elliptic_exists_idealLattice_of_ringEquiv
 -- name    : GroundTheory.Global.Elliptic.exists_idealLattice_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:45.277903+00:00
 -- url     : https://prove2.me/theorems/90f927d6-9a6f-530d-8497-1a646474be12

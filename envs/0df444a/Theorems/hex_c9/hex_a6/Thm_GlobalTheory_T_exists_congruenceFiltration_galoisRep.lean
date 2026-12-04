@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a6.Thm_GlobalTheory_T_exists_congruenceFiltration_galoisRep
 -- name    : GlobalTheory.T.exists_congruenceFiltration_galoisRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:59.677193+00:00
 -- url     : https://prove2.me/theorems/c9a6ec15-9a1f-5ee4-82bd-08833526cabe

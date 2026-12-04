@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0b.Thm_GlobalTheory_Mem_Col2_PerLaw_pref_m
 -- name    : GlobalTheory.Mem.Col2.PerLaw.pref_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:04.589482+00:00
 -- url     : https://prove2.me/theorems/9c0b78fd-105c-5585-b91f-c4d9afcdecea

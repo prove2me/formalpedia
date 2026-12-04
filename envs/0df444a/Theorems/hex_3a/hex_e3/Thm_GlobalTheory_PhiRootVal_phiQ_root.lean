@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e3.Thm_GlobalTheory_PhiRootVal_phiQ_root
 -- name    : GlobalTheory.PhiRootVal.phiQ_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:03:51.954144+00:00
 -- url     : https://prove2.me/theorems/3ae3471e-67e0-5b7a-93c0-0ddf8fa33347

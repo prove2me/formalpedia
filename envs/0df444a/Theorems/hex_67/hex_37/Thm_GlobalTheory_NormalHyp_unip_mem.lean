@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_37.Thm_GlobalTheory_NormalHyp_unip_mem
 -- name    : GlobalTheory.NormalHyp.unip_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:39.6548+00:00
 -- url     : https://prove2.me/theorems/67374706-462d-57ad-ae09-5ca346b6eb3d

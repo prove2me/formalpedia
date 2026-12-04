@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d3.Thm_GlobalTheory_KeyRel_lrep_map
 -- name    : GlobalTheory.KeyRel.lrep_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:56.348487+00:00
 -- url     : https://prove2.me/theorems/d8d3c5dd-826c-57d7-b7c5-0da49befd745

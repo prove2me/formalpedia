@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0f.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdRep_iso_of_coord
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdRep_iso_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:09.894478+00:00
 -- url     : https://prove2.me/theorems/b00f9867-3df4-5c6a-8dbf-12bd14d18895

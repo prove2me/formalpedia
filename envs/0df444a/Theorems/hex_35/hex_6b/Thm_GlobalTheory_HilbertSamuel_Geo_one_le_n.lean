@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6b.Thm_GlobalTheory_HilbertSamuel_Geo_one_le_n
 -- name    : GlobalTheory.HilbertSamuel.Geo.one_le_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:18.724508+00:00
 -- url     : https://prove2.me/theorems/356b0f32-867b-5406-97f7-2eaa0901b45e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_be.Thm_GlobalTheory_WeylDimU_finrank_eq
 -- name    : GlobalTheory.WeylDimU.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:26:58.116133+00:00
 -- url     : https://prove2.me/theorems/a4be83a4-456c-50c4-89f4-da0cee17a3d2

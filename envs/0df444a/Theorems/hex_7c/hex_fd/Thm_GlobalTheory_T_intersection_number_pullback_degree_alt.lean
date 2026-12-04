@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fd.Thm_GlobalTheory_T_intersection_number_pullback_degree_alt
 -- name    : GlobalTheory.T.intersection_number_pullback_degree_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:21:19.908326+00:00
 -- url     : https://prove2.me/theorems/7cfd6770-c016-5cb9-a652-e7b15dd5be71

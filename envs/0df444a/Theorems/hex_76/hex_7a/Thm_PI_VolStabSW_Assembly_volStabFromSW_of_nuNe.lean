@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7a.Thm_PI_VolStabSW_Assembly_volStabFromSW_of_nuNe
 -- name    : PI.VolStabSW.Assembly.volStabFromSW_of_nuNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:38:38.195467+00:00
 -- url     : https://prove2.me/theorems/767aaa9b-3f13-40fd-9946-63ffcf40680c

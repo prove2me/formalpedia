@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_65.Thm_GlobalTheory_Mem_R3_drows_pos
 -- name    : GlobalTheory.Mem.R3.drows_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:22.77648+00:00
 -- url     : https://prove2.me/theorems/4d65b063-84a4-50b9-a622-1a4c1570a952

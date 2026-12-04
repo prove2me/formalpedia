@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_be.Thm_GlobalTheory_LocGlobAll_Model_compat_of
 -- name    : GlobalTheory.LocGlobAll.Model.compat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:35:28.073511+00:00
 -- url     : https://prove2.me/theorems/4ebead86-7f35-5d05-a786-687f2831d6b7

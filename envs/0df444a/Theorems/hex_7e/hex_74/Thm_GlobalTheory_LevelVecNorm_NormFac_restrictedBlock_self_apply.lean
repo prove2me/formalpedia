@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_74.Thm_GlobalTheory_LevelVecNorm_NormFac_restrictedBlock_self_apply
 -- name    : GlobalTheory.LevelVecNorm.NormFac.restrictedBlock_self_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:52.410599+00:00
 -- url     : https://prove2.me/theorems/7e7445bb-3de9-59d2-b528-bb93eacb5b78

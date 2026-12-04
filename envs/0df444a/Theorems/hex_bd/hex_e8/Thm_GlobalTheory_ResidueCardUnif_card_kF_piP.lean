@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e8.Thm_GlobalTheory_ResidueCardUnif_card_kF_piP
 -- name    : GlobalTheory.ResidueCardUnif.card_kF_piP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:15.370479+00:00
 -- url     : https://prove2.me/theorems/bde85fc1-5346-53fd-b829-ace7aff0b642

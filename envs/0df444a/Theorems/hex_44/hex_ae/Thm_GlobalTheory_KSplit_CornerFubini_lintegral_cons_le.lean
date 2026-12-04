@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ae.Thm_GlobalTheory_KSplit_CornerFubini_lintegral_cons_le
 -- name    : GlobalTheory.KSplit.CornerFubini.lintegral_cons_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:42.63551+00:00
 -- url     : https://prove2.me/theorems/44aea8d7-a8af-535e-9810-a22e79b14fc9

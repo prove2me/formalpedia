@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e6.Thm_GlobalTheory_RationalValuesObj_ext_unique
 -- name    : GlobalTheory.RationalValuesObj.ext_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:34.381336+00:00
 -- url     : https://prove2.me/theorems/2ae678e4-d07a-57bf-b903-8b10d334353e

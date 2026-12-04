@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bb.Thm_Formalism_FourierDecayAlt_P5_HerD_hermitian_level_zero_positive_rank
 -- name    : Formalism.FourierDecayAlt.P5.HerD.hermitian_level_zero_positive_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:05:31.273616+00:00
 -- url     : https://prove2.me/theorems/9dbb74c2-5e13-54ff-92fa-eb922afc25ce

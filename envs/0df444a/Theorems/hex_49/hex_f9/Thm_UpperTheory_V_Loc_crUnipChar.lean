@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f9.Thm_UpperTheory_V_Loc_crUnipChar
 -- name    : UpperTheory.V.Loc.crUnipChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:12.702853+00:00
 -- url     : https://prove2.me/theorems/49f9ad6f-6b08-5bdb-b692-ca67d858a651

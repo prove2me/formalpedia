@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cb.Thm_GlobalTheory_T_matrixHomRepresentationCocycle_rational_continuous
 -- name    : GlobalTheory.T.matrixHomRepresentationCocycle_rational_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:44.913427+00:00
 -- url     : https://prove2.me/theorems/accb7ed8-6593-53c0-a78a-03f6f98ffe91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e2.Thm_GlobalTheory_T_characters_detect_restrictNormal_inf_finiteLevel
 -- name    : GlobalTheory.T.characters_detect_restrictNormal_inf_finiteLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:22.832807+00:00
 -- url     : https://prove2.me/theorems/e0e2a6d2-0efd-5f66-9b9f-25a57efc3c3d

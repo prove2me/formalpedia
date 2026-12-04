@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_47.Thm_GlobalTheory_TripleLocal_potCrys_twistBy
 -- name    : GlobalTheory.TripleLocal.potCrys_twistBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:47.674483+00:00
 -- url     : https://prove2.me/theorems/ca474883-6e84-5768-99ea-a128649878c8

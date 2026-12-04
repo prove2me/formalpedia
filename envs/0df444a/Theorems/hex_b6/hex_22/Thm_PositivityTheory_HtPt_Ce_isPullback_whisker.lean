@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_22.Thm_PositivityTheory_HtPt_Ce_isPullback_whisker
 -- name    : PositivityTheory.HtPt.Ce.isPullback_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:10.412991+00:00
 -- url     : https://prove2.me/theorems/b622e60b-7ae1-5d18-a2e2-8ec061e7e57e

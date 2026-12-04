@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_06.Thm_PositivityTheory_HtPt_Famproj_bar_bar
 -- name    : PositivityTheory.HtPt.Famproj.bar_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:46.868027+00:00
 -- url     : https://prove2.me/theorems/4e065922-3084-5b01-82bd-c1561e511e15

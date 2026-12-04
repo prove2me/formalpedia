@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_70.Thm_GlobalTheory_Mem_SJ_seamEx_coords
 -- name    : GlobalTheory.Mem.SJ.seamEx_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:04.457918+00:00
 -- url     : https://prove2.me/theorems/cc702a63-7027-5d6d-bc4c-7e24d8b5b192

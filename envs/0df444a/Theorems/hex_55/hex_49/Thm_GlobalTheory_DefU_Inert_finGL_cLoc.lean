@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_49.Thm_GlobalTheory_DefU_Inert_finGL_cLoc
 -- name    : GlobalTheory.DefU.Inert.finGL_cLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:38:27.512002+00:00
 -- url     : https://prove2.me/theorems/55496adf-2985-56a1-9b9e-4e1d2c45fd54

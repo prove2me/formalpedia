@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_67.Thm_GlobalTheory_RowPartner_X_le_orth
 -- name    : GlobalTheory.RowPartner.X_le_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:26.978578+00:00
 -- url     : https://prove2.me/theorems/4d67458a-abed-5b96-9e13-b3865f725f58

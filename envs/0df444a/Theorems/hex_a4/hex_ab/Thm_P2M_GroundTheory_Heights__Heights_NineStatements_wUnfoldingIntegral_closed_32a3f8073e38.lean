@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_wUnfoldingIntegral_closed_32a3f8073e38
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_wUnfoldingIntegral_closed_32a3f8073e38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:12:53.160226+00:00
 -- url     : https://prove2.me/theorems/a4ab6b70-8e88-598e-972e-0c28131673a4

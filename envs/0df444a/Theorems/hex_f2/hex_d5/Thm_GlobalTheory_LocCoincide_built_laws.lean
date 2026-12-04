@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d5.Thm_GlobalTheory_LocCoincide_built_laws
 -- name    : GlobalTheory.LocCoincide.built_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:29.978883+00:00
 -- url     : https://prove2.me/theorems/f2d54752-4dd3-5c71-9f2c-968342bd481b

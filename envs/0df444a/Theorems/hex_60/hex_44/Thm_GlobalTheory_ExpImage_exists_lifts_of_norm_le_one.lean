@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_GlobalTheory_ExpImage_exists_lifts_of_norm_le_one
 -- name    : GlobalTheory.ExpImage.exists_lifts_of_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:06:59.430438+00:00
 -- url     : https://prove2.me/theorems/6044f9c5-f405-5b67-bbc5-437bb4795c35

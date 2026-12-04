@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_42.Thm_GlobalTheory_NearCount_sp_skew
 -- name    : GlobalTheory.NearCount.sp_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:56:31.986325+00:00
 -- url     : https://prove2.me/theorems/4742dd9d-27af-595f-b04f-d859d39d330e

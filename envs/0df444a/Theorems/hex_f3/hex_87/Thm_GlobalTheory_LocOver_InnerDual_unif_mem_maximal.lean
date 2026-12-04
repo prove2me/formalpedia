@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_87.Thm_GlobalTheory_LocOver_InnerDual_unif_mem_maximal
 -- name    : GlobalTheory.LocOver.InnerDual.unif_mem_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:53.45883+00:00
 -- url     : https://prove2.me/theorems/f3874e79-8696-5256-9f66-e7e7ff015d45

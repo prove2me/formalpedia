@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_1a.Thm_GlobalTheory_SymCocycleMV_not_dvd_choose_pow_mul_add
 -- name    : GlobalTheory.SymCocycleMV.not_dvd_choose_pow_mul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:05.689579+00:00
 -- url     : https://prove2.me/theorems/ce1a9b4a-1d70-5724-b761-438833b2f676

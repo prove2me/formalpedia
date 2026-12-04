@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_25.Thm_PositivityTheory_HtPt_Ce_coef_psJet
 -- name    : PositivityTheory.HtPt.Ce.coef_psJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:13.355949+00:00
 -- url     : https://prove2.me/theorems/69258e76-07eb-52d5-8d0a-fc4aa9fecc72

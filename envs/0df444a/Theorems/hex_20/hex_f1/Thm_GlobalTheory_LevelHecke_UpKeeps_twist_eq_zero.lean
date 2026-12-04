@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_GlobalTheory_LevelHecke_UpKeeps_twist_eq_zero
 -- name    : GlobalTheory.LevelHecke.UpKeeps.twist_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:32.231481+00:00
 -- url     : https://prove2.me/theorems/20f1f3a2-f4e1-57f6-89be-b6166f46df9d

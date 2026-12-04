@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d1.Thm_GlobalTheory_ResLoc_val_lt_one_of_mem
 -- name    : GlobalTheory.ResLoc.val_lt_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:01:33.196488+00:00
 -- url     : https://prove2.me/theorems/a1d1f892-334a-5d69-8829-05eb4975be0a

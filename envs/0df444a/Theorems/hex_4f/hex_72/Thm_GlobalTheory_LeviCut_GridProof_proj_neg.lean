@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_72.Thm_GlobalTheory_LeviCut_GridProof_proj_neg
 -- name    : GlobalTheory.LeviCut.GridProof.proj_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:09.357811+00:00
 -- url     : https://prove2.me/theorems/4f72b43f-911c-52da-a0c5-0743b39eca3b

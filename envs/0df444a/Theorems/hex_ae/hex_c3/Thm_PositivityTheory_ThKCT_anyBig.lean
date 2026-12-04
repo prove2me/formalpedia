@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c3.Thm_PositivityTheory_ThKCT_anyBig
 -- name    : PositivityTheory.ThKCT.anyBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:22:12.903529+00:00
 -- url     : https://prove2.me/theorems/aec3769c-3b59-5305-a415-6c802e4a839b

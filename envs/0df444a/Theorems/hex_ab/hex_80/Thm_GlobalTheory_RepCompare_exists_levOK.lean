@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_80.Thm_GlobalTheory_RepCompare_exists_levOK
 -- name    : GlobalTheory.RepCompare.exists_levOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:11.367988+00:00
 -- url     : https://prove2.me/theorems/ab80ab1d-ed9d-58ca-9e16-d9e16e6e8aa3

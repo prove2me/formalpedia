@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e4.Thm_GroundTheory_Global_Elliptic_existsUnique_normalized
 -- name    : GroundTheory.Global.Elliptic.existsUnique_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:58.461354+00:00
 -- url     : https://prove2.me/theorems/5ee443b6-31f2-5e19-9498-92d73cfdc30d

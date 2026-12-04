@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9f.Thm_Formalism_L2_SG_Pf_pcount_restr
 -- name    : Formalism.L2.SG.Pf.pcount_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:07.900567+00:00
 -- url     : https://prove2.me/theorems/ec9ffdd3-77a7-5200-9f3b-b22478a3c583

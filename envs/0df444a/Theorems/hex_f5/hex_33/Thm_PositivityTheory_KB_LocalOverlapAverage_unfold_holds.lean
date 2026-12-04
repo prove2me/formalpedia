@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_33.Thm_PositivityTheory_KB_LocalOverlapAverage_unfold_holds
 -- name    : PositivityTheory.KB.LocalOverlapAverage.unfold_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:20:29.028321+00:00
 -- url     : https://prove2.me/theorems/f5336352-c76c-4a63-b231-955d6553d8cb

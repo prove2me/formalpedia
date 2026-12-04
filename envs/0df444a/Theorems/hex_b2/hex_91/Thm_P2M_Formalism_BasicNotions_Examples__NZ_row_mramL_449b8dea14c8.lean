@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_91.Thm_P2M_Formalism_BasicNotions_Examples__NZ_row_mramL_449b8dea14c8
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_row_mramL_449b8dea14c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:46.190371+00:00
 -- url     : https://prove2.me/theorems/b29197c5-b6ef-5618-912d-6dbde407b136

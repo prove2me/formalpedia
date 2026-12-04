@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_89.Thm_GlobalTheory_NoBase_dom_nonempty
 -- name    : GlobalTheory.NoBase.dom_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:10.3546+00:00
 -- url     : https://prove2.me/theorems/b38994d0-deeb-51dc-aaad-415f13876b97

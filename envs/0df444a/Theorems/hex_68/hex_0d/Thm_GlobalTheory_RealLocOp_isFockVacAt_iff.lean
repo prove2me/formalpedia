@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0d.Thm_GlobalTheory_RealLocOp_isFockVacAt_iff
 -- name    : GlobalTheory.RealLocOp.isFockVacAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:00.610693+00:00
 -- url     : https://prove2.me/theorems/680d803f-f461-5106-9313-5218f448597a

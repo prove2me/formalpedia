@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e4.Thm_GlobalTheory_PSer_Laws_sh_laws
 -- name    : GlobalTheory.PSer.Laws.sh_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:45.147503+00:00
 -- url     : https://prove2.me/theorems/82e42d44-fac4-56d1-9fbd-073c534494d6

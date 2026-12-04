@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_03.Thm_GlobalTheory_WeakClosed_continuous_zl_smul
 -- name    : GlobalTheory.WeakClosed.continuous_zl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:13.294481+00:00
 -- url     : https://prove2.me/theorems/6d037a03-f0fb-578d-9ad3-cb9ebeb30b15

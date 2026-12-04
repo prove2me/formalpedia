@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_69.Thm_GlobalTheory_Proof_PlaceExtensionValues_isReps_update
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.isReps_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:40:25.547274+00:00
 -- url     : https://prove2.me/theorems/6f69fe50-a2ff-5f01-a176-787765c41b82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b7.Thm_GlobalTheory_Mem_Col2_Law_embF_mem
 -- name    : GlobalTheory.Mem.Col2.Law.embF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:24.408485+00:00
 -- url     : https://prove2.me/theorems/91b72a38-4897-5a5c-982a-291b238317d3

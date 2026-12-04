@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.KB.TwSMInt2.sMom_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T10:32:39.185779+00:00
+-- url     : https://prove2.me/submissions/32929cec-4f8b-4b88-bd0c-4e8e8a0f744c
+
+import Definitions.hex_c7.hex_86.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_MomentEntryBounds_SetLIntegralPreimageMulLeft
+import Definitions.hex_ea.hex_f5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_MomentEntryBounds_DiscreteSpecialLinearGroupRingOfIntegers
+import Definitions.hex_25.hex_9f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_MomentEntryBounds_UnitaryConeEstimates_PhMemUnitary
+import Definitions.hex_68.hex_e2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_IntegralMomentReduction_SIntB
+import Definitions.hex_0a.hex_03.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_IntegralMomentReduction_SRedOf
+import Definitions.hex_a5.hex_d2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_IntegralMomentReduction_PrimalY
+import Definitions.hex_42.hex_aa.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_IntegralMomentReduction_SMomOf
+import Theorems.hex_98.hex_16.Thm_PositivityTheory_KB_TwSMInt2_sHtB
+import Theorems.hex_0b.hex_e4.Thm_PositivityTheory_KB_TwSMInt2_sIntB
+import Theorems.hex_4a.hex_cd.Thm_PositivityTheory_KB_TwSMInt2_sRed_of
+import Theorems.hex_b3.hex_18.Thm_PositivityTheory_KB_discrete_specialLinearGroup_ringOfIntegers
+import Theorems.hex_5d.hex_72.Thm_PositivityTheory_KB_sMom_of_parts
+import Theorems.hex_9e.hex_2f.Thm_PositivityTheory_KB_sRedGL2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.KB PositivityTheory.KB.TwSMInt2
+namespace PositivityTheory.KB.TwSMInt2
+theorem _root_.solution (h : SHt) : SMom :=
+  sMom_of_parts discrete_specialLinearGroup_ringOfIntegers sHtB sIntB (sRed_of sRedGL2) h
+end PositivityTheory.KB.TwSMInt2

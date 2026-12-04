@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a1.Thm_GlobalTheory_RowLev_exists_coords_of_card
 -- name    : GlobalTheory.RowLev.exists_coords_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:05.462498+00:00
 -- url     : https://prove2.me/theorems/35a171e5-99d0-576e-a5ae-86e397f50970

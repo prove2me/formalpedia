@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_12.Thm_Formalism_MainNotions_N_Ln03_Pf_filt_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.filt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:07:06.78524+00:00
 -- url     : https://prove2.me/theorems/8c12fde7-692f-53f4-8cfc-604aee462959

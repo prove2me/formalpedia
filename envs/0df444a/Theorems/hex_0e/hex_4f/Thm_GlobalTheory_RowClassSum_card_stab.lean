@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4f.Thm_GlobalTheory_RowClassSum_card_stab
 -- name    : GlobalTheory.RowClassSum.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:42.419485+00:00
 -- url     : https://prove2.me/theorems/0e4f7b6a-ce2d-5e71-877f-8da8501821c5

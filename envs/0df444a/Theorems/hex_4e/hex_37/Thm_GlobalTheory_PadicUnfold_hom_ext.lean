@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_37.Thm_GlobalTheory_PadicUnfold_hom_ext
 -- name    : GlobalTheory.PadicUnfold.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:26.615509+00:00
 -- url     : https://prove2.me/theorems/4e375a5c-78e3-5701-84f9-a0479e29f782

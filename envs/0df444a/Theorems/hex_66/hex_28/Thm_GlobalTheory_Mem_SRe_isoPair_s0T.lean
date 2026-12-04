@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_28.Thm_GlobalTheory_Mem_SRe_isoPair_s0T
 -- name    : GlobalTheory.Mem.SRe.isoPair_s0T
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:35:22.245592+00:00
 -- url     : https://prove2.me/theorems/6628dd16-bd96-5996-87c1-745b3b388fc5

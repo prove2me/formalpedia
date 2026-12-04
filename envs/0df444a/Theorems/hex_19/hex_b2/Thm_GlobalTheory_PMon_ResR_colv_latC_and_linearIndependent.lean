@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b2.Thm_GlobalTheory_PMon_ResR_colv_latC_and_linearIndependent
 -- name    : GlobalTheory.PMon.ResR.colv_latC_and_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:18.860364+00:00
 -- url     : https://prove2.me/theorems/19b2de6f-3b9a-58f3-ae49-a3a340135cb8

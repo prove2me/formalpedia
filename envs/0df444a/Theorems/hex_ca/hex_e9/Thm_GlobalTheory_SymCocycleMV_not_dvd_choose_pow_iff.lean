@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e9.Thm_GlobalTheory_SymCocycleMV_not_dvd_choose_pow_iff
 -- name    : GlobalTheory.SymCocycleMV.not_dvd_choose_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:46.526302+00:00
 -- url     : https://prove2.me/theorems/cae9263c-078f-5389-803e-e9d014a4e0f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2c.Thm_GlobalTheory_QLog_Chart_isLie_zero_of_cob1_eq_zero
 -- name    : GlobalTheory.QLog.Chart.isLie_zero_of_cob1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:46.968484+00:00
 -- url     : https://prove2.me/theorems/602cb998-24b2-52f3-b972-6f0e54ba5028

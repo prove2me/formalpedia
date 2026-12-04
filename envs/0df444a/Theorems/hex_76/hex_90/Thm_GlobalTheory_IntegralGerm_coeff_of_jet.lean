@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_90.Thm_GlobalTheory_IntegralGerm_coeff_of_jet
 -- name    : GlobalTheory.IntegralGerm.coeff_of_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:26.845054+00:00
 -- url     : https://prove2.me/theorems/7690b72d-3a59-5112-af9a-18ea8fe52d47

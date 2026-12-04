@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_44.Thm_GlobalTheory_T_coeff_subst_mapToFractions_mem_submodule
 -- name    : GlobalTheory.T.coeff_subst_mapToFractions_mem_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:59.792388+00:00
 -- url     : https://prove2.me/theorems/4c4449b3-fbdb-5c7c-b678-07ee0b01f910

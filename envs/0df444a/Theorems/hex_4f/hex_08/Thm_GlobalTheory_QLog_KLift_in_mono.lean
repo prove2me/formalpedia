@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_08.Thm_GlobalTheory_QLog_KLift_in_mono
 -- name    : GlobalTheory.QLog.KLift.in_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:44.670956+00:00
 -- url     : https://prove2.me/theorems/4f08c971-ed65-56c1-b786-5c8b4a308862

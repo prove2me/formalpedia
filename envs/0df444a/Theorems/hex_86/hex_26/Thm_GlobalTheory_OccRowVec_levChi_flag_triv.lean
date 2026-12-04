@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_26.Thm_GlobalTheory_OccRowVec_levChi_flag_triv
 -- name    : GlobalTheory.OccRowVec.levChi_flag_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:13.485056+00:00
 -- url     : https://prove2.me/theorems/862611d3-b518-5910-8a10-e35c20b74343

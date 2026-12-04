@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a4.Thm_GlobalTheory_RegSW_Model_not_isAniso
 -- name    : GlobalTheory.RegSW.Model.not_isAniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:27.619903+00:00
 -- url     : https://prove2.me/theorems/eba4445e-f9d4-5760-b1b3-1fa868146310

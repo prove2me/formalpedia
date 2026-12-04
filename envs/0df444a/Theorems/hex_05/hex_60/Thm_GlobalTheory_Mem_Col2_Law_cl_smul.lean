@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_60.Thm_GlobalTheory_Mem_Col2_Law_cl_smul
 -- name    : GlobalTheory.Mem.Col2.Law.cl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:15.949628+00:00
 -- url     : https://prove2.me/theorems/0560e8b4-82c3-5201-bdd3-56264d91583c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_24.Thm_GlobalTheory_Mem_SRe_sum_smul_apply
 -- name    : GlobalTheory.Mem.SRe.sum_smul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:10.119725+00:00
 -- url     : https://prove2.me/theorems/4a24b3f5-d98e-5522-bf3d-c90b7b5e46ae

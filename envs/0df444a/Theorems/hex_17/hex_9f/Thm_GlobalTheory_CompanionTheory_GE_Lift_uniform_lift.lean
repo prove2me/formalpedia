@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9f.Thm_GlobalTheory_CompanionTheory_GE_Lift_uniform_lift
 -- name    : GlobalTheory.CompanionTheory.GE.Lift.uniform_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:59:31.433065+00:00
 -- url     : https://prove2.me/theorems/179f4e95-a12e-5d93-951a-cac792239d3c

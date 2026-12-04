@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6b.Thm_GlobalTheory_IotaLocA_graph_reps
 -- name    : GlobalTheory.IotaLocA.graph_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:37.462678+00:00
 -- url     : https://prove2.me/theorems/a06b9602-6f28-5c93-bae5-2ba313fc507f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9c.Thm_GlobalTheory_OneOrder_val_prod_eq_zero
 -- name    : GlobalTheory.OneOrder.val_prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:13.879768+00:00
 -- url     : https://prove2.me/theorems/6f9c9fdd-b9e0-5543-bab5-5cb90eb6d6a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f5.Thm_GlobalTheory_Mem_Col2_Splice_map_splice
 -- name    : GlobalTheory.Mem.Col2.Splice.map_splice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:10.511409+00:00
 -- url     : https://prove2.me/theorems/a2f56a60-8843-5770-869f-ee34c996c1f0

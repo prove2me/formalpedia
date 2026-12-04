@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_55.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_Inh_combHyps_inhabited
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.Inh.combHyps_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:49:26.048063+00:00
 -- url     : https://prove2.me/theorems/61558e9d-94aa-553d-bbbf-2f24373ec71e

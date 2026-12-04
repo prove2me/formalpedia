@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_63.Thm_DiscreteGroups_sglob_DzType_lPsi
 -- name    : DiscreteGroups.sglob.DzType.lPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:35:52.836543+00:00
 -- url     : https://prove2.me/theorems/1a632236-4a87-589e-86b3-df6c15f5fb17

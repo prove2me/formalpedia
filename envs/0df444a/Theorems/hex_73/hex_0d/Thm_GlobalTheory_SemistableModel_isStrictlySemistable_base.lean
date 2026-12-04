@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0d.Thm_GlobalTheory_SemistableModel_isStrictlySemistable_base
 -- name    : GlobalTheory.SemistableModel.isStrictlySemistable_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:13.427763+00:00
 -- url     : https://prove2.me/theorems/730da6a3-8e11-5c30-b0f3-264529d0a8d7

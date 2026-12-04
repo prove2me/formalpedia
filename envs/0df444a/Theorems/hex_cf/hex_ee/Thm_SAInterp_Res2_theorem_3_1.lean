@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ee.Thm_SAInterp_Res2_theorem_3_1
 -- name    : SAInterp.Res2.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:37:34.790042+00:00
 -- url     : https://prove2.me/theorems/cfeef590-fd0b-43d8-a75f-7631270717ba

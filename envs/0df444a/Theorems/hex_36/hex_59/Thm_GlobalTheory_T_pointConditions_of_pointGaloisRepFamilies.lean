@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_59.Thm_GlobalTheory_T_pointConditions_of_pointGaloisRepFamilies
 -- name    : GlobalTheory.T.pointConditions_of_pointGaloisRepFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:04.579432+00:00
 -- url     : https://prove2.me/theorems/36592015-fee4-5f87-92de-59cc359b389f

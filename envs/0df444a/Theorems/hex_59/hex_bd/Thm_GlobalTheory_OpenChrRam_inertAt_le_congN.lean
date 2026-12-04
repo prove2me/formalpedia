@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bd.Thm_GlobalTheory_OpenChrRam_inertAt_le_congN
 -- name    : GlobalTheory.OpenChrRam.inertAt_le_congN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:45:39.809484+00:00
 -- url     : https://prove2.me/theorems/59bde375-9492-553a-8a27-f9effe63aa7a

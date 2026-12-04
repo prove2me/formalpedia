@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_26.Thm_GlobalTheory_OneMapRef_Flip_EF_flip
 -- name    : GlobalTheory.OneMapRef.Flip.EF_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:47.693373+00:00
 -- url     : https://prove2.me/theorems/d426756a-a72d-564b-9d23-3e38d0718894

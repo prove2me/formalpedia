@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_61.Thm_GlobalTheory_TiltRootApprox_exists_root_approx
 -- name    : GlobalTheory.TiltRootApprox.exists_root_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:47.000489+00:00
 -- url     : https://prove2.me/theorems/dc6137ae-b333-5f06-9a4b-25ee63741804

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fd.Thm_GlobalTheory_Mem_SingleQ_isMaximal_span
 -- name    : GlobalTheory.Mem.SingleQ.isMaximal_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:38.945487+00:00
 -- url     : https://prove2.me/theorems/d2fd4f8f-8686-5e2a-a243-2581ab6fa409

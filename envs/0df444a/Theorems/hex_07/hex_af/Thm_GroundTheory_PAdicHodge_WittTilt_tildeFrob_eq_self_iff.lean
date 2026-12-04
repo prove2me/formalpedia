@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_af.Thm_GroundTheory_PAdicHodge_WittTilt_tildeFrob_eq_self_iff
 -- name    : GroundTheory.PAdicHodge.WittTilt.tildeFrob_eq_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:03:58.186067+00:00
 -- url     : https://prove2.me/theorems/07af7a98-e374-50de-90cf-8163a1de5341

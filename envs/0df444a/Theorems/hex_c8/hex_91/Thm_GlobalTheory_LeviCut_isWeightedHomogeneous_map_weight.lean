@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_91.Thm_GlobalTheory_LeviCut_isWeightedHomogeneous_map_weight
 -- name    : GlobalTheory.LeviCut.isWeightedHomogeneous_map_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:36:38.959548+00:00
 -- url     : https://prove2.me/theorems/c89120b7-373b-5081-9e87-d34108e6c4eb

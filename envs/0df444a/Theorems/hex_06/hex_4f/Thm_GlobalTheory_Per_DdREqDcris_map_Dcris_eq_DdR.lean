@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4f.Thm_GlobalTheory_Per_DdREqDcris_map_Dcris_eq_DdR
 -- name    : GlobalTheory.Per.DdREqDcris.map_Dcris_eq_DdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:43.189882+00:00
 -- url     : https://prove2.me/theorems/064fb4ec-7ca0-571d-b004-d3f1fd921dc6

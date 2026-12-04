@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_43.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_redQ_eq_one_iff
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.redQ_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:10:08.285085+00:00
 -- url     : https://prove2.me/theorems/524386fd-4a6c-5a3a-9e13-b020177e8ab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f7.Thm_GlobalTheory_PatResidue_pattern_to_places
 -- name    : GlobalTheory.PatResidue.pattern_to_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:03.616566+00:00
 -- url     : https://prove2.me/theorems/a6f77536-b1cc-5f0e-95a3-54f277fb3f02

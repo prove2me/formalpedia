@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_95.Thm_GlobalTheory_MomT_CosetSum_lamC_nat
 -- name    : GlobalTheory.MomT.CosetSum.lamC_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:17.462979+00:00
 -- url     : https://prove2.me/theorems/0495f8c6-7623-5311-8aa4-35e1709c4eb9

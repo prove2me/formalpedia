@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2a.Thm_Richstein2001_segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k4584
 -- name    : Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k4584
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-04T10:02:44.087909+00:00
 -- url     : https://prove2.me/theorems/c32a7fb0-2fc8-5ab9-a359-1498ee6a5aa9

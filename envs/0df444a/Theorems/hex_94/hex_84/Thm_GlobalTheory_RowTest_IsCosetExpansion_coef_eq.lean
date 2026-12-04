@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_84.Thm_GlobalTheory_RowTest_IsCosetExpansion_coef_eq
 -- name    : GlobalTheory.RowTest.IsCosetExpansion.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:37:15.076964+00:00
 -- url     : https://prove2.me/theorems/9484482d-1b07-508b-a9a4-8d5aa6189fce

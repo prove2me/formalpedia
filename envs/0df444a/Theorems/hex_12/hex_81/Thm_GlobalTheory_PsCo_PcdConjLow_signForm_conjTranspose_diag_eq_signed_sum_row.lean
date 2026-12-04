@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_81.Thm_GlobalTheory_PsCo_PcdConjLow_signForm_conjTranspose_diag_eq_signed_sum_row
 -- name    : GlobalTheory.PsCo.PcdConjLow.signForm_conjTranspose_diag_eq_signed_sum_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:03:01.793926+00:00
 -- url     : https://prove2.me/theorems/1281dea6-2fb7-51d7-9857-b812444ca1b1

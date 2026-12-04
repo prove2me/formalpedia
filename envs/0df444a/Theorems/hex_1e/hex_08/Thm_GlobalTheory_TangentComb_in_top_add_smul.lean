@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_1e.hex_08.Thm_GlobalTheory_TangentComb_in_top_add_smul
+-- name    : GlobalTheory.TangentComb.in_top_add_smul
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-04T11:40:42.137531+00:00
+-- url     : https://prove2.me/theorems/1e081a72-785b-5678-9ef6-198331244859
+-- title:
+--   Tangent Comb: in top add smul
+-- statement:
+--   The Tangent Comb construction uses the in top add smul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentVectorQuasiLogarithmOfCongruentCombinatio.lean#L13-L20
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TangentVectorQuasiLogarithmOfCongruentCombinatio.lean#L13-L20
+
+import Mathlib
+import Definitions.hex_ee.hex_c6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd
+import Definitions.hex_4d.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorsionFreePDThickeningFrameValuationIntegers
+import Definitions.hex_b8.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorsionFreePDThickeningFrameValuationIntegersStatement
+import Definitions.hex_11.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivGroupDualTangentOfQuasiLogarithmStatement
+import Definitions.hex_bf.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivGroupDualTangentLinearKillsIntegralStatement
+import Definitions.hex_c5.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentVectorQuasiLogarithmOfCongruentCombinatio
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPowerSeries GlobalTheory GlobalTheory.Katz GlobalTheory.QLog GlobalTheory.PDivGroup GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.EpsilonPairingZeta GlobalTheory.PDivLat
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.TangentComb
+
+theorem GlobalTheory.TangentComb.in_top_add_smul {O Q σ : Type} [CommRing O] [CommRing Q] [Algebra O Q]
+    {f g : MvPowerSeries σ Q} (hf : In (⊤ : Ideal O) f) (hg : In (⊤ : Ideal O) g) (a : O) :
+    In (⊤ : Ideal O) (f + algebraMap O Q a • g) := by sorry

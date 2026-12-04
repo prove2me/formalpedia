@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ae.Thm_GlobalTheory_SelmerLevel_sLen_level_free
 -- name    : GlobalTheory.SelmerLevel.sLen_level_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:19:11.041245+00:00
 -- url     : https://prove2.me/theorems/d7aea76b-efec-50d8-b049-c421f2c08b77

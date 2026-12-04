@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_PsCo_PcdConjLow_C3_col_rel
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.col_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:35.300106+00:00
 -- url     : https://prove2.me/theorems/0621454f-bbd2-5e31-ac7a-c931136a9549

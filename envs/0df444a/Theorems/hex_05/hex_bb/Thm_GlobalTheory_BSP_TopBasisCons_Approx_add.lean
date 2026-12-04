@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_bb.Thm_GlobalTheory_BSP_TopBasisCons_Approx_add
 -- name    : GlobalTheory.BSP.TopBasisCons.Approx.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:41.412066+00:00
 -- url     : https://prove2.me/theorems/05bb7862-2961-5fc8-8d07-8bfe817b6cd4

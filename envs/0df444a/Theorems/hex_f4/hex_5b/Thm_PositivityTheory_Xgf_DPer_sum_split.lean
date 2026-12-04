@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5b.Thm_PositivityTheory_Xgf_DPer_sum_split
 -- name    : PositivityTheory.Xgf.DPer.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:13.349153+00:00
 -- url     : https://prove2.me/theorems/f45b8480-81b5-546e-a49e-4fbfce320cf1

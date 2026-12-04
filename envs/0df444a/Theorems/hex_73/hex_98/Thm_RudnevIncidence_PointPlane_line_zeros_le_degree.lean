@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_98.Thm_RudnevIncidence_PointPlane_line_zeros_le_degree
 -- name    : RudnevIncidence.PointPlane.line_zeros_le_degree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:17:11.576612+00:00
 -- url     : https://prove2.me/theorems/73980e28-921f-4c79-a199-818c4a6dba8e

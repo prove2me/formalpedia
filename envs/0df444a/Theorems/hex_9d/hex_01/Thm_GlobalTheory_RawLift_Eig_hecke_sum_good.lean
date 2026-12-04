@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_01.Thm_GlobalTheory_RawLift_Eig_hecke_sum_good
 -- name    : GlobalTheory.RawLift.Eig.hecke_sum_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:51.511482+00:00
 -- url     : https://prove2.me/theorems/9d01a726-1e66-555b-987b-523dc14a904f

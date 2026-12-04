@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a4.Thm_GlobalTheory_CompanionTheory_GodementH_StdInt_absFin_inFrame_le_one
 -- name    : GlobalTheory.CompanionTheory.GodementH.StdInt.absFin_inFrame_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:00:20.046478+00:00
 -- url     : https://prove2.me/theorems/88a44bcf-a536-5929-a6eb-8da00eb31606

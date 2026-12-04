@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_01.Thm_GlobalTheory_T_untiltFrobeniusLaurentSeries_hasSum_bound_frobenius
 -- name    : GlobalTheory.T.untiltFrobeniusLaurentSeries_hasSum_bound_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:30:40.306185+00:00
 -- url     : https://prove2.me/theorems/f1018a87-57ee-5f92-a795-0ea7da581206

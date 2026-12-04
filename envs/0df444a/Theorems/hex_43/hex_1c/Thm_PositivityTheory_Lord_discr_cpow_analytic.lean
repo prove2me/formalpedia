@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1c.Thm_PositivityTheory_Lord_discr_cpow_analytic
 -- name    : PositivityTheory.Lord.discr_cpow_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:51.312979+00:00
 -- url     : https://prove2.me/theorems/431cf74b-214f-5f96-bca3-0359f6fd5f54

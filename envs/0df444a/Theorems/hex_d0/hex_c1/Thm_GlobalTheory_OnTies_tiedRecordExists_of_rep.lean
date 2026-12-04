@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c1.Thm_GlobalTheory_OnTies_tiedRecordExists_of_rep
 -- name    : GlobalTheory.OnTies.tiedRecordExists_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:53:47.721528+00:00
 -- url     : https://prove2.me/theorems/d0c14fe9-085b-5a2f-91ac-df214109eea6

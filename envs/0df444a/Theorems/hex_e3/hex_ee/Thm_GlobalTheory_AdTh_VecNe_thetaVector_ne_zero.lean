@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ee.Thm_GlobalTheory_AdTh_VecNe_thetaVector_ne_zero
 -- name    : GlobalTheory.AdTh.VecNe.thetaVector_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:21:18.347522+00:00
 -- url     : https://prove2.me/theorems/e3eeaafd-a5a0-5263-a874-2c6a9a92d9b7

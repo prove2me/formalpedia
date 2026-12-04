@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8d.Thm_Formalism_L2_KerInert_admissible_second_of_variant
 -- name    : Formalism.L2.KerInert.admissible_second_of_variant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:12:32.783512+00:00
 -- url     : https://prove2.me/theorems/a68de5b0-a0ba-5b35-8867-75588a2fb3c3

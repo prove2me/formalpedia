@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_bc.Thm_GlobalTheory_Mem_ReadEx_toIdl_finF_local
 -- name    : GlobalTheory.Mem.ReadEx.toIdl_finF_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:46.057521+00:00
 -- url     : https://prove2.me/theorems/2dbc3933-6a40-5130-90a0-7e0eb35be0c0

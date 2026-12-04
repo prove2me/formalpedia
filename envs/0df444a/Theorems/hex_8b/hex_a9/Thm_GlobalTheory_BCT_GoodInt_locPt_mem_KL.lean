@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a9.Thm_GlobalTheory_BCT_GoodInt_locPt_mem_KL
 -- name    : GlobalTheory.BCT.GoodInt.locPt_mem_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:19.392373+00:00
 -- url     : https://prove2.me/theorems/8ba9b41e-0750-53ef-aad2-23183b007614

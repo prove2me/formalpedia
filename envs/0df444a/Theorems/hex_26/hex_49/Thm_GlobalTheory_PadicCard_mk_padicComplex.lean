@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_GlobalTheory_PadicCard_mk_padicComplex
 -- name    : GlobalTheory.PadicCard.mk_padicComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:33.129737+00:00
 -- url     : https://prove2.me/theorems/264902e0-3f14-54c6-b356-60fdb98787cb

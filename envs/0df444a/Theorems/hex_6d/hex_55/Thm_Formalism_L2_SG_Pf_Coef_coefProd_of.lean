@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_55.Thm_Formalism_L2_SG_Pf_Coef_coefProd_of
 -- name    : Formalism.L2.SG.Pf.Coef.coefProd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:11.081417+00:00
 -- url     : https://prove2.me/theorems/6d55ea40-2197-5022-a1cc-f80aa370c941

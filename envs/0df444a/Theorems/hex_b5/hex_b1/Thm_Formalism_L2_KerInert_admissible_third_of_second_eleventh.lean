@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_Formalism_L2_KerInert_admissible_third_of_second_eleventh
 -- name    : Formalism.L2.KerInert.admissible_third_of_second_eleventh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:15:12.215006+00:00
 -- url     : https://prove2.me/theorems/b5b1acf8-b0f1-54ea-b720-bfc76b44ed49

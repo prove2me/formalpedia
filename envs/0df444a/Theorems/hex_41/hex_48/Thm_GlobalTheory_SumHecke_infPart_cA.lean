@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_48.Thm_GlobalTheory_SumHecke_infPart_cA
 -- name    : GlobalTheory.SumHecke.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:54.037898+00:00
 -- url     : https://prove2.me/theorems/41480ad6-74ea-568b-9a56-29dc2c08711f

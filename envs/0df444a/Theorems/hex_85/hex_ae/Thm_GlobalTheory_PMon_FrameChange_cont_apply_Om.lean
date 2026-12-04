@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ae.Thm_GlobalTheory_PMon_FrameChange_cont_apply_Om
 -- name    : GlobalTheory.PMon.FrameChange.cont_apply_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:12.276688+00:00
 -- url     : https://prove2.me/theorems/85aec2c0-324c-5064-8a41-5c93790707fd

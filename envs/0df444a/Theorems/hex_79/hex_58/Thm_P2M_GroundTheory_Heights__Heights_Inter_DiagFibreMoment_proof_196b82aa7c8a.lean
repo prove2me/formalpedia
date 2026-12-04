@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_58.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_proof_196b82aa7c8a
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_proof_196b82aa7c8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:47.737128+00:00
 -- url     : https://prove2.me/theorems/7958cb54-5e97-5062-9b54-549a6619e008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8f.Thm_GlobalTheory_IsotConjFix_select
 -- name    : GlobalTheory.IsotConjFix.select
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:17.781329+00:00
 -- url     : https://prove2.me/theorems/338f13b4-0dae-5f49-a279-4ab5894bcbc4

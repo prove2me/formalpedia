@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bc.Thm_GlobalTheory_RealLocOp_form_ne
 -- name    : GlobalTheory.RealLocOp.form_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:38.955029+00:00
 -- url     : https://prove2.me/theorems/61bcc788-eff4-509e-af19-b689520cc359

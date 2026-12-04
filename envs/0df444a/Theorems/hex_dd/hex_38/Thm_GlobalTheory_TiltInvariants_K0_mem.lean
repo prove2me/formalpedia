@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_38.Thm_GlobalTheory_TiltInvariants_K0_mem
 -- name    : GlobalTheory.TiltInvariants.K0_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:34.034477+00:00
 -- url     : https://prove2.me/theorems/dd3884b0-32ca-51d7-bf6c-0fae83e92c5b

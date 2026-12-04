@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_79.Thm_GlobalTheory_PMon_bdR_tied
 -- name    : GlobalTheory.PMon.bdR_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:37.802021+00:00
 -- url     : https://prove2.me/theorems/c779ee89-ca68-5210-ac7c-d2a64738e265

@@ -1394,7 +1394,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.nussbaum_szkola", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.one_shot_compression_sandwich", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.other_conditional_additivities", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.perspective_convexity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.perspective_convexity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.petz_down_duality", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.petz_joint_curvature", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.petz_order_parameter", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
@@ -1442,7 +1442,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.vonNeumann_duality", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P07.vonNeumann_structure", "child": "QAlgorithms_Papers_Independent_Intakenext100_P07", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.classicalGrid_gaussianTail", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.euclideanBall_volumeEstimate", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.euclideanBall_volumeEstimate", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.geometricOverlap_error", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.integerRescaling_lattice", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P08.integralAlternating_normalForm", "child": "QAlgorithms_Papers_Independent_Intakenext100_P08", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e9.Thm_GlobalTheory_RowsOrb_Uniq_gam_orth
 -- name    : GlobalTheory.RowsOrb.Uniq.gam_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:04.186941+00:00
 -- url     : https://prove2.me/theorems/45e96ca0-0fac-5f89-87ae-b13d68227c94

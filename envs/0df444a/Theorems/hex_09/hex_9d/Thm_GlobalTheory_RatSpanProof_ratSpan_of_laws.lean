@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9d.Thm_GlobalTheory_RatSpanProof_ratSpan_of_laws
 -- name    : GlobalTheory.RatSpanProof.ratSpan_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:05:14.480876+00:00
 -- url     : https://prove2.me/theorems/099de7c1-e6a3-58fd-9c43-a2e82d8f3c9a

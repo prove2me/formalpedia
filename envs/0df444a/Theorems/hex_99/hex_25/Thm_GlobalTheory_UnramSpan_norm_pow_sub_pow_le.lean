@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_25.Thm_GlobalTheory_UnramSpan_norm_pow_sub_pow_le
 -- name    : GlobalTheory.UnramSpan.norm_pow_sub_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:33.702692+00:00
 -- url     : https://prove2.me/theorems/992533e4-a92a-5246-8d6c-45b783e2e4bc

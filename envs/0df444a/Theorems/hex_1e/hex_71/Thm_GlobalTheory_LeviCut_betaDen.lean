@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_71.Thm_GlobalTheory_LeviCut_betaDen
 -- name    : GlobalTheory.LeviCut.betaDen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:16.255348+00:00
 -- url     : https://prove2.me/theorems/1e7196c8-4aea-5c89-bda9-9f5d861fc5e7

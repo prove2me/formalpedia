@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b2.Thm_PositivityTheory_SiegelWeilFormula_Afc_eps_eq
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:43.5895+00:00
 -- url     : https://prove2.me/theorems/73b288f4-f228-5432-8d21-8f6434fe2925

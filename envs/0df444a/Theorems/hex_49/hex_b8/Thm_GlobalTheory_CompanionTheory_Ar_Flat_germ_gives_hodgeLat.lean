@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_germ_gives_hodgeLat
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.germ_gives_hodgeLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:22:58.270136+00:00
 -- url     : https://prove2.me/theorems/49b8245b-4ac9-5e3f-9847-f6f8d4b51c22

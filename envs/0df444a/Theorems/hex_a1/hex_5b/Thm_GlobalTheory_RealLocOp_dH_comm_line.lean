@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5b.Thm_GlobalTheory_RealLocOp_dH_comm_line
 -- name    : GlobalTheory.RealLocOp.dH_comm_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:19.680395+00:00
 -- url     : https://prove2.me/theorems/a15b6692-bc28-539f-b723-7421a0cdc20e

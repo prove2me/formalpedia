@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_53.Thm_GlobalTheory_MomT_HalfIncl_expS_cases
 -- name    : GlobalTheory.MomT.HalfIncl.expS_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:23.220666+00:00
 -- url     : https://prove2.me/theorems/4e530757-0931-59d9-ad21-93ebc3e956fc

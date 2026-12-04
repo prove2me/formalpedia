@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6a.Thm_P2M_PositivityTheory_SiegelWeilFormula_Afc_map__mul__45120b7e2ed3
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Afc_map__mul__45120b7e2ed3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:28.952929+00:00
 -- url     : https://prove2.me/theorems/a46a8a95-9eb1-5c32-bfaf-1524e3cd4c72

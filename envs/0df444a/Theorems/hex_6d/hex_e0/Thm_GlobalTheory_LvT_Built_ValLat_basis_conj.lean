@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e0.Thm_GlobalTheory_LvT_Built_ValLat_basis_conj
 -- name    : GlobalTheory.LvT.Built.ValLat.basis_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:30.092086+00:00
 -- url     : https://prove2.me/theorems/6de093e4-8e99-5e49-be1c-ce4e49ff0231

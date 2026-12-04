@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7f.Thm_GlobalTheory_MirAvg_det_bc_ringEquiv
 -- name    : GlobalTheory.MirAvg.det_bc_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:42.081477+00:00
 -- url     : https://prove2.me/theorems/307ff826-e695-5ea2-979a-a146565c33ff

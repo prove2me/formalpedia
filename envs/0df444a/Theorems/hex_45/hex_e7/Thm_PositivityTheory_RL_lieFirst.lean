@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e7.Thm_PositivityTheory_RL_lieFirst
 -- name    : PositivityTheory.RL.lieFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:37:00.574877+00:00
 -- url     : https://prove2.me/theorems/45e7b3b4-9880-5b66-aa75-83a3594d558a

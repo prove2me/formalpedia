@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_19.Thm_GlobalTheory_CompanionTheory_Hodge_DimShift_homology_nonempty_iso
 -- name    : GlobalTheory.CompanionTheory.Hodge.DimShift.homology_nonempty_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:59:58.082565+00:00
 -- url     : https://prove2.me/theorems/16195a6b-841b-5dff-af0e-40d611227c8b

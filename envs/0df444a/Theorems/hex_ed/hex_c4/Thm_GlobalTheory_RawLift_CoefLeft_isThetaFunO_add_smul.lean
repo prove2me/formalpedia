@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c4.Thm_GlobalTheory_RawLift_CoefLeft_isThetaFunO_add_smul
 -- name    : GlobalTheory.RawLift.CoefLeft.isThetaFunO_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:06:21.122141+00:00
 -- url     : https://prove2.me/theorems/edc4cf5b-bc04-5a6c-9934-2a078fafadf8

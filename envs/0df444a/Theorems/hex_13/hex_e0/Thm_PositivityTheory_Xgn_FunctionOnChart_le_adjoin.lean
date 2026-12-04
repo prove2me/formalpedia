@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e0.Thm_PositivityTheory_Xgn_FunctionOnChart_le_adjoin
 -- name    : PositivityTheory.Xgn.FunctionOnChart.le_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:52.26048+00:00
 -- url     : https://prove2.me/theorems/13e0163d-3e79-5ca8-a526-7fea3ea34ed3

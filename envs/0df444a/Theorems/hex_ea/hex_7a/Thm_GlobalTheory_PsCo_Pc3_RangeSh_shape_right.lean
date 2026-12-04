@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_PsCo_Pc3_RangeSh_shape_right
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.shape_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:30.672947+00:00
 -- url     : https://prove2.me/theorems/ea7a42a5-be2b-5a16-a9fe-87c426ce5950

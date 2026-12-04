@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2e.Thm_GlobalTheory_RegSW_Model_sphericalSection_neg_rho
 -- name    : GlobalTheory.RegSW.Model.sphericalSection_neg_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:28.121484+00:00
 -- url     : https://prove2.me/theorems/682e996f-95df-51e9-ae5b-3450a2172f35

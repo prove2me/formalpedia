@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_76.Thm_PositivityTheory_HtPt_Famproj_genMap_fromSpecStalk
 -- name    : PositivityTheory.HtPt.Famproj.genMap_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:39.110697+00:00
 -- url     : https://prove2.me/theorems/b5764eb6-f4a3-56c3-8e91-e2f2e6803ca2

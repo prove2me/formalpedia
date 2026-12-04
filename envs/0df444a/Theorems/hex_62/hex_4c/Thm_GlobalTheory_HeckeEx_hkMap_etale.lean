@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4c.Thm_GlobalTheory_HeckeEx_hkMap_etale
 -- name    : GlobalTheory.HeckeEx.hkMap_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:16:12.738704+00:00
 -- url     : https://prove2.me/theorems/624c4076-4cb0-52e1-a308-2b79a7c0f54d

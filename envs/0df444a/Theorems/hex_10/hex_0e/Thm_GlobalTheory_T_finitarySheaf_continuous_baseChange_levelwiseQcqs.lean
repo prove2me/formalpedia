@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0e.Thm_GlobalTheory_T_finitarySheaf_continuous_baseChange_levelwiseQcqs
 -- name    : GlobalTheory.T.finitarySheaf_continuous_baseChange_levelwiseQcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:37.175072+00:00
 -- url     : https://prove2.me/theorems/100e6fd4-ed54-5475-98cd-7524b0ac52fd

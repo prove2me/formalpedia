@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a5.Thm_GlobalTheory_CompanionTheory_Ar_HTPullK_backward
 -- name    : GlobalTheory.CompanionTheory.Ar.HTPullK.backward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:08:45.192636+00:00
 -- url     : https://prove2.me/theorems/c5a584ca-a416-5cef-9eb0-655149a0865a

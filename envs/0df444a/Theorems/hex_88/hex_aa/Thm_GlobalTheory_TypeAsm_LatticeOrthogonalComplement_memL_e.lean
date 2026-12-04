@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_aa.Thm_GlobalTheory_TypeAsm_LatticeOrthogonalComplement_memL_e
 -- name    : GlobalTheory.TypeAsm.LatticeOrthogonalComplement.memL_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:13.938896+00:00
 -- url     : https://prove2.me/theorems/88aa7349-467f-547f-b332-3eaf2ec002e1

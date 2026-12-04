@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_09.Thm_P2M_GlobalTheory_FrobDescent_res__eq_one_c35fd9718fda
 -- name    : P2M_GlobalTheory_FrobDescent_res__eq_one_c35fd9718fda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:21.993708+00:00
 -- url     : https://prove2.me/theorems/1109e16f-1f07-52ef-b3bd-f7fb9097254b

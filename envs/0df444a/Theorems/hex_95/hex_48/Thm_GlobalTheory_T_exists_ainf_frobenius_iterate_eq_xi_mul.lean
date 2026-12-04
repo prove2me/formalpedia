@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_48.Thm_GlobalTheory_T_exists_ainf_frobenius_iterate_eq_xi_mul
 -- name    : GlobalTheory.T.exists_ainf_frobenius_iterate_eq_xi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:03.355035+00:00
 -- url     : https://prove2.me/theorems/954875da-aa49-5d3f-ba76-546938e6902e

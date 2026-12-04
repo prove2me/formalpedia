@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ad.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnitaryAtAllPlaces_pairAt_smul
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.UnitaryAtAllPlaces.pairAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:34.068102+00:00
 -- url     : https://prove2.me/theorems/0fad7923-63ec-50d9-909e-6fa3b879e2c0

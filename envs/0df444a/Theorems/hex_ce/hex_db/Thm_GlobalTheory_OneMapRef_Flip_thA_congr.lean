@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_db.Thm_GlobalTheory_OneMapRef_Flip_thA_congr
 -- name    : GlobalTheory.OneMapRef.Flip.thA_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:46.276485+00:00
 -- url     : https://prove2.me/theorems/cedb078a-40f2-59fa-a8e3-ed6b066049a6

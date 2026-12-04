@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.JA.jAdjTrQQ_of_leaves
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T12:41:58.403572+00:00
+-- url     : https://prove2.me/submissions/774c64ef-837d-4ca6-94d1-0cdc897dceb0
+
+import Definitions.hex_63.hex_d9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJA
+import Definitions.hex_59.hex_99.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDQQ
+import Definitions.hex_f8.hex_98.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDGaugeQQAsm
+import Definitions.hex_d9.hex_b8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatBdd
+import Definitions.hex_70.hex_5b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDJDJComm
+import Definitions.hex_5d.hex_aa.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDCCLower
+import Definitions.hex_3a.hex_6c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TransferSquareIntegrableHolds
+import Definitions.hex_cd.hex_07.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BoundedOperatorsSquareIntegrable
+import Definitions.hex_0b.hex_0b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAIsAdj
+import Definitions.hex_32.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPhi
+import Definitions.hex_a4.hex_eb.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABStar
+import Definitions.hex_d0.hex_8e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJABddOp
+import Definitions.hex_a0.hex_bf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAQQ
+import Theorems.hex_cb.hex_af.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_phi_operator_transfer_holds
+import Theorems.hex_41.hex_6a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_transfer_is_adjoint_holds
+import Theorems.hex_48.hex_e5.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_transfer_star_bound_holds
+import Theorems.hex_73.hex_7d.Thm_Formalism_FourierDecayAlt_P_CutMP_bounded_operators_square_integrable
+import Theorems.hex_63.hex_b1.Thm_Formalism_FourierDecayAlt_P_CutMP_class_lower_decay_holds
+import Theorems.hex_c2.hex_af.Thm_Formalism_FourierDecayAlt_P_CutMP_hat_bounded_decay_holds
+import Theorems.hex_ae.hex_60.Thm_Formalism_FourierDecayAlt_P_CutMP_transfer_commutation_holds
+import Theorems.hex_13.hex_d0.Thm_Formalism_FourierDecayAlt_P_CutMP_transfer_square_integrable_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.FourierDecayAlt
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.JA
+open NumberField Formalism.FourierDecayAlt.P.CutMP
+noncomputable section
+namespace Formalism.FourierDecayAlt.P.CutMP.JA
+theorem _root_.solution (hA : JAAssembleQQ) (h1 : JDHatOpQQ) (h7 : JABddOpQQ) (h11 : JAStarOp)
+    (h12 : JAGroupAdj) (h13 : JALocCC) (h14 : JAFFStable) : JAdjTrQQ :=
+  hA h1 hat_bounded_decay_holds transfer_commutation_holds class_lower_decay_holds transfer_square_integrable_holds bounded_operators_square_integrable h7 transfer_star_bound_holds transfer_is_adjoint_holds phi_operator_transfer_holds h11
+    h12 h13 h14
+end Formalism.FourierDecayAlt.P.CutMP.JA

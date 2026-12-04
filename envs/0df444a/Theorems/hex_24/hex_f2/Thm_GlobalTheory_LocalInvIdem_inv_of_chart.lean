@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f2.Thm_GlobalTheory_LocalInvIdem_inv_of_chart
 -- name    : GlobalTheory.LocalInvIdem.inv_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:21.469394+00:00
 -- url     : https://prove2.me/theorems/24f2afe0-6cd0-5647-b310-1bc17dad4409

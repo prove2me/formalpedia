@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f4.Thm_GlobalTheory_LogU_defect_mem
 -- name    : GlobalTheory.LogU.defect_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:47.671367+00:00
 -- url     : https://prove2.me/theorems/b6f4dd16-5975-5777-9c49-d2ea87c427ff

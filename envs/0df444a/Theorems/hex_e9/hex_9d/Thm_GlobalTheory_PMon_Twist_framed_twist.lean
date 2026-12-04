@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_GlobalTheory_PMon_Twist_framed_twist
 -- name    : GlobalTheory.PMon.Twist.framed_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:06.236634+00:00
 -- url     : https://prove2.me/theorems/e99d865a-35a7-5590-b92b-b746422a1d2d

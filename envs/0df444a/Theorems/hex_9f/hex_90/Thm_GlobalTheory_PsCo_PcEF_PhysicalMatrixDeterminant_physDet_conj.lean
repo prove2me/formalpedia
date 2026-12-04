@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_90.Thm_GlobalTheory_PsCo_PcEF_PhysicalMatrixDeterminant_physDet_conj
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalMatrixDeterminant.physDet_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:13.565661+00:00
 -- url     : https://prove2.me/theorems/9f9062b8-3b54-523d-9c24-db5f981ce92f

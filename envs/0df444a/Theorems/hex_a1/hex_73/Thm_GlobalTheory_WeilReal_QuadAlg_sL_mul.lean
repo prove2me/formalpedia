@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_73.Thm_GlobalTheory_WeilReal_QuadAlg_sL_mul
 -- name    : GlobalTheory.WeilReal.QuadAlg.sL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:38.8283+00:00
 -- url     : https://prove2.me/theorems/a1738a57-6df9-5765-a7bb-ac32b584f1e2

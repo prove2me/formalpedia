@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_GlobalTheory_T_tilt_separated_complete_epsilonRoot_sub_one
 -- name    : GlobalTheory.T.tilt_separated_complete_epsilonRoot_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:32.874219+00:00
 -- url     : https://prove2.me/theorems/e99410d7-514d-57b4-ad8f-d0b86b0dc10c

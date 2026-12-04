@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_da.Thm_GlobalTheory_UPel_HT_EtLev_exists_etLevScheme
 -- name    : GlobalTheory.UPel.HT.EtLev.exists_etLevScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:44:04.8355+00:00
 -- url     : https://prove2.me/theorems/09da0f3c-8ad4-5809-a347-6f05e019c127

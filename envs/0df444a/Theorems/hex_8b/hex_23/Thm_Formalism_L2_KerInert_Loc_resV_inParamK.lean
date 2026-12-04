@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_23.Thm_Formalism_L2_KerInert_Loc_resV_inParamK
 -- name    : Formalism.L2.KerInert.Loc.resV_inParamK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:47.45221+00:00
 -- url     : https://prove2.me/theorems/8b232009-a236-52fd-9cf5-8531adbc20e9

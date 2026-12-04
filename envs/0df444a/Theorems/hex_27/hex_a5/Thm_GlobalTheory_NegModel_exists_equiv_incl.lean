@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a5.Thm_GlobalTheory_NegModel_exists_equiv_incl
 -- name    : GlobalTheory.NegModel.exists_equiv_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:36.53648+00:00
 -- url     : https://prove2.me/theorems/27a5168b-5c60-5ca2-a356-9c95b6796656

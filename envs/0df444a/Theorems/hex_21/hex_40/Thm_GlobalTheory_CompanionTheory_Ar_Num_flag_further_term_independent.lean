@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_Num_flag_further_term_independent
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.flag_further_term_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:12:22.715627+00:00
 -- url     : https://prove2.me/theorems/2140270f-d258-5c26-ad3b-b18ac67a4fe1

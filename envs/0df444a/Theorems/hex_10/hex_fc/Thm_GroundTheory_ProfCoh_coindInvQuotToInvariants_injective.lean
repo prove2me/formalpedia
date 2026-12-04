@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fc.Thm_GroundTheory_ProfCoh_coindInvQuotToInvariants_injective
 -- name    : GroundTheory.ProfCoh.coindInvQuotToInvariants_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:20.40548+00:00
 -- url     : https://prove2.me/theorems/10fcefee-65c7-5ff8-a195-11fd0215175b

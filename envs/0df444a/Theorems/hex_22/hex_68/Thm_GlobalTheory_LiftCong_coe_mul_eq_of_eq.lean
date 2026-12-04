@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_68.Thm_GlobalTheory_LiftCong_coe_mul_eq_of_eq
 -- name    : GlobalTheory.LiftCong.coe_mul_eq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:30.265465+00:00
 -- url     : https://prove2.me/theorems/2268fe07-8e20-5da1-be7a-7b44c20568df

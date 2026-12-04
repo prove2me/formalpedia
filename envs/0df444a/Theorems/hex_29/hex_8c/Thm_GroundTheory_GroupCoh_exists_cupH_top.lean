@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8c.Thm_GroundTheory_GroupCoh_exists_cupH_top
 -- name    : GroundTheory.GroupCoh.exists_cupH_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:15.256131+00:00
 -- url     : https://prove2.me/theorems/298c444a-92bd-5e85-ab2b-af6fee9264ff

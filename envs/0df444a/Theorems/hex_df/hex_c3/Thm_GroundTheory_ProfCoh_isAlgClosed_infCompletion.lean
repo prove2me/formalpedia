@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c3.Thm_GroundTheory_ProfCoh_isAlgClosed_infCompletion
 -- name    : GroundTheory.ProfCoh.isAlgClosed_infCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:01.337281+00:00
 -- url     : https://prove2.me/theorems/dfc37e4f-a08a-519c-9481-5aa84b7ccb32

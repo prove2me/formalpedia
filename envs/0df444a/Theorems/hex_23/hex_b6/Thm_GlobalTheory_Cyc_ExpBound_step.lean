@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b6.Thm_GlobalTheory_Cyc_ExpBound_step
 -- name    : GlobalTheory.Cyc.ExpBound.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:17.66294+00:00
 -- url     : https://prove2.me/theorems/23b6194c-9cb8-5cd9-b379-e1cbc838470c

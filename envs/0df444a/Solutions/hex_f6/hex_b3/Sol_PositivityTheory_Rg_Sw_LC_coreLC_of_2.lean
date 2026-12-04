@@ -1,0 +1,40 @@
+-- Prove2me | solution 2 for PositivityTheory.Rg.Sw.LC.coreLC_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T12:53:56.214696+00:00
+-- url     : https://prove2.me/submissions/2123c40b-5f89-410a-beab-07d8c25087d6
+
+import Definitions.hex_6b.hex_db.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_KAlgOfAdjoinRestrict
+import Definitions.hex_d5.hex_7d.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SupPerp
+import Definitions.hex_04.hex_1b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_DiagApply
+import Definitions.hex_14.hex_52.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_PderivPowMonomial
+import Definitions.hex_d9.hex_fb.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_ProdMapPowSingle
+import Definitions.hex_ff.hex_d6.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_InvOp
+import Definitions.hex_b5.hex_12.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SecondOperatorMemSecondFamily
+import Definitions.hex_38.hex_84.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_CoeffSmulX
+import Definitions.hex_95.hex_8e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_BoxLeFirstFamily
+import Definitions.hex_18.hex_48.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_CoreTop
+import Theorems.hex_16.hex_4c.Thm_P2M_PositivityTheory_Rg_Sw_LC_Core_coreLC_of__479d7b69ca08
+import Theorems.hex_ee.hex_1f.Thm_PositivityTheory_Rg_Sw_LC_bicomm
+import Theorems.hex_c0.hex_63.Thm_PositivityTheory_Rg_Sw_LC_dens
+import Theorems.hex_53.hex_1b.Thm_PositivityTheory_Rg_Sw_LC_equivLift_of
+import Theorems.hex_bc.hex_11.Thm_PositivityTheory_Rg_Sw_LC_formFacts
+import Theorems.hex_be.hex_fe.Thm_PositivityTheory_Rg_Sw_LC_invOp
+import Theorems.hex_82.hex_ec.Thm_PositivityTheory_Rg_Sw_LC_repB
+import Theorems.hex_ae.hex_3a.Thm_PositivityTheory_Rg_Sw_LC_semiFam
+import Theorems.hex_31.hex_25.Thm_PositivityTheory_Rg_Sw_LC_symKComm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.LC
+namespace PositivityTheory.Rg.Sw.LC
+theorem _root_.solution (hF : PositivityTheory.Rg.Sw.FFT) : CoreLC :=
+  Core.coreLC_of' bicomm (equivLift_of hF semiFam dens symKComm invOp formFacts) repB formFacts
+end PositivityTheory.Rg.Sw.LC

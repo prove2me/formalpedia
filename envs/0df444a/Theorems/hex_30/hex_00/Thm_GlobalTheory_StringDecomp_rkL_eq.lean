@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_00.Thm_GlobalTheory_StringDecomp_rkL_eq
 -- name    : GlobalTheory.StringDecomp.rkL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:53.109071+00:00
 -- url     : https://prove2.me/theorems/3000f488-90a3-59c3-a8cb-76e8b3d5d5ef

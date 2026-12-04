@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fe.Thm_GlobalTheory_ArchRec_SideAt_phiFr_exp
 -- name    : GlobalTheory.ArchRec.SideAt.phiFr_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:20.981005+00:00
 -- url     : https://prove2.me/theorems/acfe2091-b9d0-5ea6-be57-2d61ebe59fd1

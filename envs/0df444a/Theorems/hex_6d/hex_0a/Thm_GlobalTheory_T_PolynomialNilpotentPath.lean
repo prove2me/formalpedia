@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0a.Thm_GlobalTheory_T_PolynomialNilpotentPath
 -- name    : GlobalTheory.T.PolynomialNilpotentPath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:03.196753+00:00
 -- url     : https://prove2.me/theorems/6d0a89e4-5836-53d8-9c70-491495d7f23f

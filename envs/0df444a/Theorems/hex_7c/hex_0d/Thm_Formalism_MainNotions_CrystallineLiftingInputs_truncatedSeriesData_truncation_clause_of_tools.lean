@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0d.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_truncation_clause_of_tools
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.truncation_clause_of_tools
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:12:39.761981+00:00
 -- url     : https://prove2.me/theorems/7c0de99a-b1d5-5e10-a274-e24c09be4f13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_26.Thm_GlobalTheory_LiftDatComb_cong_of_sub_mem
 -- name    : GlobalTheory.LiftDatComb.cong_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:42.740491+00:00
 -- url     : https://prove2.me/theorems/ed266ef9-4878-5b4f-9611-00cd20871d5e

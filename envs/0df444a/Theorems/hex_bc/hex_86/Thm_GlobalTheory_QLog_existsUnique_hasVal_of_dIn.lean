@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_86.Thm_GlobalTheory_QLog_existsUnique_hasVal_of_dIn
 -- name    : GlobalTheory.QLog.existsUnique_hasVal_of_dIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:17.630726+00:00
 -- url     : https://prove2.me/theorems/bc862a4f-9245-55c0-9f3a-b3893f90bd4c

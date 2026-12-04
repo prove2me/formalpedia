@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_OneMapRef_Frames_negM_herm
 -- name    : GlobalTheory.OneMapRef.Frames.negM_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:46.349565+00:00
 -- url     : https://prove2.me/theorems/ab8eef1d-84a1-5458-a84a-ef8aaf4d9e3e

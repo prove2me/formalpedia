@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_32.Thm_GlobalTheory_Mem_SJ_Pair_inner_tw_of_smul
 -- name    : GlobalTheory.Mem.SJ.Pair.inner_tw_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:58.270071+00:00
 -- url     : https://prove2.me/theorems/e2321a5d-21f3-52c7-8696-f63c46f590c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1a.Thm_GlobalTheory_PhiIndep_indep_along
 -- name    : GlobalTheory.PhiIndep.indep_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:35:36.279778+00:00
 -- url     : https://prove2.me/theorems/691a706d-5165-5641-a5d3-aee5a21c00d4

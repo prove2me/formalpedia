@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_50.Thm_Formalism_L2_KerInert_MMCoord_flat_eq
 -- name    : Formalism.L2.KerInert.MMCoord.flat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:05.133623+00:00
 -- url     : https://prove2.me/theorems/c1507730-bd62-5b69-a7d6-e032a6a18df2

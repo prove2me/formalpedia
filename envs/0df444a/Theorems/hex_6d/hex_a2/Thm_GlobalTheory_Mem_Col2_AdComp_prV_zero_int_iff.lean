@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a2.Thm_GlobalTheory_Mem_Col2_AdComp_prV_zero_int_iff
 -- name    : GlobalTheory.Mem.Col2.AdComp.prV_zero_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:54:56.036484+00:00
 -- url     : https://prove2.me/theorems/6da2fbcc-0dc8-5ef9-9f0e-c5472eec7a41

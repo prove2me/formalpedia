@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0f.Thm_GlobalTheory_Mem_LiftForms_jV_injective
 -- name    : GlobalTheory.Mem.LiftForms.jV_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:00.510917+00:00
 -- url     : https://prove2.me/theorems/8a0f75e7-1799-5509-b37e-739ce6dce858

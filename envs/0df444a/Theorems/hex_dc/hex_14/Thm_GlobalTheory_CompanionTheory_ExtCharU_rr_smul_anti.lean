@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_14.Thm_GlobalTheory_CompanionTheory_ExtCharU_rr_smul_anti
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.rr_smul_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:25.8274+00:00
 -- url     : https://prove2.me/theorems/dc14d230-f45c-563f-8c05-55ea580b6b6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_89.Thm_GlobalTheory_HCXi_XiE_le_one
 -- name    : GlobalTheory.HCXi.XiE_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T07:13:09.007928+00:00
 -- url     : https://prove2.me/theorems/7d891b18-37c3-4a9b-ad08-1daa4331a434

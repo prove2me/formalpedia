@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d3.Thm_GlobalTheory_LocHat_mem_hat_iff_of_supp
 -- name    : GlobalTheory.LocHat.mem_hat_iff_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:33.172548+00:00
 -- url     : https://prove2.me/theorems/3dd329ba-5797-5e77-9bab-5f9e39215961

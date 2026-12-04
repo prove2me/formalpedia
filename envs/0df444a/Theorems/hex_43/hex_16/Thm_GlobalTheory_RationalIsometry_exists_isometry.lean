@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_16.Thm_GlobalTheory_RationalIsometry_exists_isometry
 -- name    : GlobalTheory.RationalIsometry.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:25.157552+00:00
 -- url     : https://prove2.me/theorems/4316b36a-3a24-552a-86dd-4c9adcf55afb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2b.Thm_GlobalTheory_Formalism_L2_Col_QDat_overOnePrime_of_card_le_one
 -- name    : GlobalTheory.Formalism.L2.Col.QDat.overOnePrime_of_card_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:09.75708+00:00
 -- url     : https://prove2.me/theorems/e82b5a69-b153-5fb8-b382-9e98f23d6c65

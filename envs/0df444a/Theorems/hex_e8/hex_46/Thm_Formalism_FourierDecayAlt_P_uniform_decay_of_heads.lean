@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_46.Thm_Formalism_FourierDecayAlt_P_uniform_decay_of_heads
 -- name    : Formalism.FourierDecayAlt.P.uniform_decay_of_heads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:38.98375+00:00
 -- url     : https://prove2.me/theorems/e8464dd7-45ee-5674-9972-854c76dac4cf

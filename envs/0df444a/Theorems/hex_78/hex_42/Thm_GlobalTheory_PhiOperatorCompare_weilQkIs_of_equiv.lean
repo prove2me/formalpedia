@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_42.Thm_GlobalTheory_PhiOperatorCompare_weilQkIs_of_equiv
 -- name    : GlobalTheory.PhiOperatorCompare.weilQkIs_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:55.149481+00:00
 -- url     : https://prove2.me/theorems/78424db4-ac93-56fa-9b56-4cf514fa7912

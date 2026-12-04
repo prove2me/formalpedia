@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0d.Thm_GroundTheory_ProfCoh_CyclotomicLayer_zhatLayerField_le_zhatField
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.zhatLayerField_le_zhatField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:42.309371+00:00
 -- url     : https://prove2.me/theorems/720de663-2837-5ac6-874f-c7d906ddaf9f

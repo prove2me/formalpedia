@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9b.Thm_GroundTheory_ProfCoh_natCard_groupCohomology_two_ideleClassRep_dvd
 -- name    : GroundTheory.ProfCoh.natCard_groupCohomology_two_ideleClassRep_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:59.985693+00:00
 -- url     : https://prove2.me/theorems/c79bc11e-da79-5b20-8028-fd0e701dbaf2

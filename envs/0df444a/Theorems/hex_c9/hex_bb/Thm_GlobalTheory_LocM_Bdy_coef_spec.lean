@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bb.Thm_GlobalTheory_LocM_Bdy_coef_spec
 -- name    : GlobalTheory.LocM.Bdy.coef_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:59:57.28131+00:00
 -- url     : https://prove2.me/theorems/c9bb7b3e-ab34-533e-ac3a-2f1ff146aa3d

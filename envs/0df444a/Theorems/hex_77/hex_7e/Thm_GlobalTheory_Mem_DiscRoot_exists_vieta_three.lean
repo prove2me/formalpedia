@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7e.Thm_GlobalTheory_Mem_DiscRoot_exists_vieta_three
 -- name    : GlobalTheory.Mem.DiscRoot.exists_vieta_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:04.120048+00:00
 -- url     : https://prove2.me/theorems/777e1aa5-eb5c-5855-b2b5-d99e9b026e3e

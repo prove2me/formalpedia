@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ef.Thm_GlobalTheory_PerCoordU_perCoord_exists
 -- name    : GlobalTheory.PerCoordU.perCoord_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:30:52.223485+00:00
 -- url     : https://prove2.me/theorems/54ef2e0d-8747-53f6-95ee-9fd359da9cbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_68.Thm_GlobalTheory_Mem_Col2_basisCForm_apply
 -- name    : GlobalTheory.Mem.Col2.basisCForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:23.492495+00:00
 -- url     : https://prove2.me/theorems/8a68e7d0-0924-509f-91d5-6ae8bf43a3b5

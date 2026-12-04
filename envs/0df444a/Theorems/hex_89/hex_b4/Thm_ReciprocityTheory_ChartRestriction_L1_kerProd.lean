@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b4.Thm_ReciprocityTheory_ChartRestriction_L1_kerProd
 -- name    : ReciprocityTheory.ChartRestriction.L1.kerProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:05:54.792913+00:00
 -- url     : https://prove2.me/theorems/89b497b3-1b8a-5bb7-bbcb-92859685a1e9

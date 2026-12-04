@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1e.Thm_GlobalTheory_KFinLinkPort_lieIrr_of
 -- name    : GlobalTheory.KFinLinkPort.lieIrr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:51.311854+00:00
 -- url     : https://prove2.me/theorems/fe1ee934-3f14-50ff-ab1a-d059ec0b098f

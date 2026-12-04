@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4a.Thm_Formalism_L2_SG_Pf_ScalarFramePf_scal_dir
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.scal_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:12:25.029562+00:00
 -- url     : https://prove2.me/theorems/574a4f1a-28fb-5bab-8bbd-e5737d4dce8b

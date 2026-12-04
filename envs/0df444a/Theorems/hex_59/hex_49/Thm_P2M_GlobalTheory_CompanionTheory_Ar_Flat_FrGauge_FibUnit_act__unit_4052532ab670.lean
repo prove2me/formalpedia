@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_49.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__unit_4052532ab670
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__unit_4052532ab670
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:47:56.014109+00:00
 -- url     : https://prove2.me/theorems/59493ee8-6f42-52e7-bac9-723a275af582

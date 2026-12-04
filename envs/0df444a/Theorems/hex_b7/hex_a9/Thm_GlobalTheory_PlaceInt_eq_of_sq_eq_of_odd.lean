@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_GlobalTheory_PlaceInt_eq_of_sq_eq_of_odd
 -- name    : GlobalTheory.PlaceInt.eq_of_sq_eq_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:16.227082+00:00
 -- url     : https://prove2.me/theorems/b7a9e34c-f185-5a23-9a2c-0e41a0aed3bb

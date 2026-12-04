@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_98.Thm_GlobalTheory_MultDer_rderC_eq
 -- name    : GlobalTheory.MultDer.rderC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:39.626884+00:00
 -- url     : https://prove2.me/theorems/2698378a-747a-5379-87e3-a4c6e0a20e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a7.Thm_GlobalTheory_UnipFrame_yz
 -- name    : GlobalTheory.UnipFrame.yz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:28.844034+00:00
 -- url     : https://prove2.me/theorems/0aa790ce-c191-5300-85fb-94ea750e720c

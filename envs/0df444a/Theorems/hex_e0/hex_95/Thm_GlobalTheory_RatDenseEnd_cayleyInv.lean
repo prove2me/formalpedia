@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_95.Thm_GlobalTheory_RatDenseEnd_cayleyInv
 -- name    : GlobalTheory.RatDenseEnd.cayleyInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:02:34.740293+00:00
 -- url     : https://prove2.me/theorems/e095a815-6a7c-5624-adb1-f35a4fc6b51b

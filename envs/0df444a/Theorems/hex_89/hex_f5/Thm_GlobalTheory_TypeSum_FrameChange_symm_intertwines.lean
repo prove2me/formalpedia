@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f5.Thm_GlobalTheory_TypeSum_FrameChange_symm_intertwines
 -- name    : GlobalTheory.TypeSum.FrameChange.symm_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:36.174296+00:00
 -- url     : https://prove2.me/theorems/89f51644-7db0-5e76-8b38-c4a01b04a46c

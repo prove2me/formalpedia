@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2d.Thm_GlobalTheory_KerWt_sum_split
 -- name    : GlobalTheory.KerWt.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.437168+00:00
 -- url     : https://prove2.me/theorems/962da2dd-3355-5546-b57f-a17cae3dadd9

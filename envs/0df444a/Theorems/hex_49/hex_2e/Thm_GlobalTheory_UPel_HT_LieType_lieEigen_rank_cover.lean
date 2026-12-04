@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2e.Thm_GlobalTheory_UPel_HT_LieType_lieEigen_rank_cover
 -- name    : GlobalTheory.UPel.HT.LieType.lieEigen_rank_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:35.390922+00:00
 -- url     : https://prove2.me/theorems/492e4539-9df5-5e19-8e47-23ff3e11a3b8

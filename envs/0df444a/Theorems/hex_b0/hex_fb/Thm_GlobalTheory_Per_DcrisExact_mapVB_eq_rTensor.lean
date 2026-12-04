@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fb.Thm_GlobalTheory_Per_DcrisExact_mapVB_eq_rTensor
 -- name    : GlobalTheory.Per.DcrisExact.mapVB_eq_rTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:07.246563+00:00
 -- url     : https://prove2.me/theorems/b0fbc004-8512-52dc-8a7d-7f4923ec9e61

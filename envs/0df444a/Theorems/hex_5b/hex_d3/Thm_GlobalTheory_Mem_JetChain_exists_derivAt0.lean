@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d3.Thm_GlobalTheory_Mem_JetChain_exists_derivAt0
 -- name    : GlobalTheory.Mem.JetChain.exists_derivAt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:24.517646+00:00
 -- url     : https://prove2.me/theorems/5bd33fef-68ce-54da-b68c-6cffd2e60193

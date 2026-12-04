@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_GlobalTheory_OneMapRef_DictPt_exists_sub_eq
 -- name    : GlobalTheory.OneMapRef.DictPt.exists_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:22.55868+00:00
 -- url     : https://prove2.me/theorems/c34a6808-c73b-5d4b-a384-74a1642ee677

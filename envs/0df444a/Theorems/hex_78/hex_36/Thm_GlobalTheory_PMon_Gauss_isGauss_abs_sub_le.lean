@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_36.Thm_GlobalTheory_PMon_Gauss_isGauss_abs_sub_le
 -- name    : GlobalTheory.PMon.Gauss.isGauss_abs_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:08.761067+00:00
 -- url     : https://prove2.me/theorems/7836cf3a-8e51-509b-ae96-0f2a2c3447cb

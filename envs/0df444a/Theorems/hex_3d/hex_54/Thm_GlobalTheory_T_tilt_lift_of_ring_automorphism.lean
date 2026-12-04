@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_54.Thm_GlobalTheory_T_tilt_lift_of_ring_automorphism
 -- name    : GlobalTheory.T.tilt_lift_of_ring_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:30.787517+00:00
 -- url     : https://prove2.me/theorems/3d54d84c-4443-5e9a-8ca0-59a3e9b293a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bf.Thm_GlobalTheory_LFCompare_rhoVr_mem
 -- name    : GlobalTheory.LFCompare.rhoVr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:07.592339+00:00
 -- url     : https://prove2.me/theorems/debf6679-ed81-591f-b5fd-d47b36cc151c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_80.Thm_GroundTheory_ProfCoh_decompRestrict_localDecompHom
 -- name    : GroundTheory.ProfCoh.decompRestrict_localDecompHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:27.887812+00:00
 -- url     : https://prove2.me/theorems/688098d0-a5f9-542f-aeb1-19bee0b3f889

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f8.Thm_GlobalTheory_KapLevel_lat_eq
 -- name    : GlobalTheory.KapLevel.lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:26.81209+00:00
 -- url     : https://prove2.me/theorems/e3f8ffe1-0c37-52d6-8980-cd89c976aacf

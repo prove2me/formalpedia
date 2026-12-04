@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_80.Thm_GlobalTheory_LevelPrimePoint_nval_add_le
 -- name    : GlobalTheory.LevelPrimePoint.nval_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:33.501947+00:00
 -- url     : https://prove2.me/theorems/60800176-e923-5e64-b6c7-f7fa321f9ae5

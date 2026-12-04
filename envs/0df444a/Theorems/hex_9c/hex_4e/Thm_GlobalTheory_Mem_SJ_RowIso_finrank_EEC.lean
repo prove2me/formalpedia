@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4e.Thm_GlobalTheory_Mem_SJ_RowIso_finrank_EEC
 -- name    : GlobalTheory.Mem.SJ.RowIso.finrank_EEC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:41.112935+00:00
 -- url     : https://prove2.me/theorems/9c4e2e75-0315-52ff-865d-fba2341abffe

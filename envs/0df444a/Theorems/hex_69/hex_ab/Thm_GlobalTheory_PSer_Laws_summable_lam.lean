@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ab.Thm_GlobalTheory_PSer_Laws_summable_lam
 -- name    : GlobalTheory.PSer.Laws.summable_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:03.338892+00:00
 -- url     : https://prove2.me/theorems/69ab527e-1f21-5730-b3f8-b91b8abe07a0

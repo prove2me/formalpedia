@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_CompanionTheory_BKDim_bkADim_of_core
 -- name    : GlobalTheory.CompanionTheory.BKDim.bkADim_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:50:36.35927+00:00
 -- url     : https://prove2.me/theorems/07957154-6387-5cf5-8776-0875cb87f7ec

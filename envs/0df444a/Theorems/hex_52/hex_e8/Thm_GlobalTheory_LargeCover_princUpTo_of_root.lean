@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_GlobalTheory_LargeCover_princUpTo_of_root
 -- name    : GlobalTheory.LargeCover.princUpTo_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:23.825491+00:00
 -- url     : https://prove2.me/theorems/52e81cb2-92fb-5c43-b5c5-5a2f997efe12

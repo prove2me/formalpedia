@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6a.Thm_GlobalTheory_PMon_Ram_one_add_pow_sub_one_mem
 -- name    : GlobalTheory.PMon.Ram.one_add_pow_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:29.538653+00:00
 -- url     : https://prove2.me/theorems/1d6aa08d-e973-5533-9348-b4016ceb6f06

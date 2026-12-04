@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e7.Thm_Tw_RatDarboux_exists_darboux
 -- name    : Tw.RatDarboux.exists_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:35.032943+00:00
 -- url     : https://prove2.me/theorems/1be708f5-5451-56c4-9c9c-53e16232f6b6

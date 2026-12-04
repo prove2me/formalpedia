@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_cd.Thm_GlobalTheory_WinLift_sigma_tau
 -- name    : GlobalTheory.WinLift.sigma_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:50.366477+00:00
 -- url     : https://prove2.me/theorems/c6cd15be-c167-5115-9993-6c7ed1f79f5a

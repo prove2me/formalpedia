@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f5.Thm_PositivityTheory_ThKEst_W_isCompact_box
 -- name    : PositivityTheory.ThKEst.W.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:24.884836+00:00
 -- url     : https://prove2.me/theorems/63f5adda-7608-54ab-856b-0b281ebd3a63

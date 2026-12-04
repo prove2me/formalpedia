@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_bc.Thm_GlobalTheory_LamT_scal_one_mul_sec
 -- name    : GlobalTheory.LamT.scal_one_mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:38.720583+00:00
 -- url     : https://prove2.me/theorems/d0bcce41-4f1b-51ea-9147-33141c10a447

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7a.Thm_GlobalTheory_LevkLoc_smul_mem_ideal_smul
 -- name    : GlobalTheory.LevkLoc.smul_mem_ideal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:16.734593+00:00
 -- url     : https://prove2.me/theorems/0a7a8f38-d53d-5b31-a393-3ddf92e8ec01

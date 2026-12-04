@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_19.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_summable_line
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.summable_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:17:39.080887+00:00
 -- url     : https://prove2.me/theorems/d4198b25-ede9-57aa-923a-5d002547afc2

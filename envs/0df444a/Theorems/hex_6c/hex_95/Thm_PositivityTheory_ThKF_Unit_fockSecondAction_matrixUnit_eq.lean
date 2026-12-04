@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_95.Thm_PositivityTheory_ThKF_Unit_fockSecondAction_matrixUnit_eq
 -- name    : PositivityTheory.ThKF.Unit.fockSecondAction_matrixUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:29:42.015348+00:00
 -- url     : https://prove2.me/theorems/6c95cd24-d5ba-5e28-a06b-7e26e4a2e9bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1e.Thm_PositivityTheory_ThK_SplitLoc_shellSum_eq
 -- name    : PositivityTheory.ThK.SplitLoc.shellSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:11:09.565746+00:00
 -- url     : https://prove2.me/theorems/f81ec65b-448a-5b50-99b1-8bcf8ab950e5

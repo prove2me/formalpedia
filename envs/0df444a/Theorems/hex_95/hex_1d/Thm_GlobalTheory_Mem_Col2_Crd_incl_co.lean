@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1d.Thm_GlobalTheory_Mem_Col2_Crd_incl_co
 -- name    : GlobalTheory.Mem.Col2.Crd.incl_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:45.418482+00:00
 -- url     : https://prove2.me/theorems/951d3268-451d-56a7-93a5-7bfce907d9ec

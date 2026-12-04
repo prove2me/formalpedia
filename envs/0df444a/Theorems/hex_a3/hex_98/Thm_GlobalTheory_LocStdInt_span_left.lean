@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_98.Thm_GlobalTheory_LocStdInt_span_left
 -- name    : GlobalTheory.LocStdInt.span_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:45.892495+00:00
 -- url     : https://prove2.me/theorems/a3984126-23b5-5791-b6a1-bf0e03188fc1

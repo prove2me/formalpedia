@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_GlobalTheory_PsCo_PcEF_ev_conjPoly
 -- name    : GlobalTheory.PsCo.PcEF.ev_conjPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:44.646838+00:00
 -- url     : https://prove2.me/theorems/b9faa26f-1fdb-5c7c-aa7e-5da72ca97e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_24.Thm_GlobalTheory_PullComb_pull_smul
 -- name    : GlobalTheory.PullComb.pull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:06:39.432986+00:00
 -- url     : https://prove2.me/theorems/7224c24c-e03a-5ebc-a070-737a23835b3e

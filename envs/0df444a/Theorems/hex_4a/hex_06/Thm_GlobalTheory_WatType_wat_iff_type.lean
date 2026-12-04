@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_GlobalTheory_WatType_wat_iff_type
 -- name    : GlobalTheory.WatType.wat_iff_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:39:16.4334+00:00
 -- url     : https://prove2.me/theorems/4a06b18b-13d6-5b41-b8e6-80148430f1a2

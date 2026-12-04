@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2b.Thm_GlobalTheory_PdvKm_gdet_pow_dvd_bidet
 -- name    : GlobalTheory.PdvKm.gdet_pow_dvd_bidet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:30.219061+00:00
 -- url     : https://prove2.me/theorems/df2bcd06-a2d6-57c4-b4a4-b3749340bb9d

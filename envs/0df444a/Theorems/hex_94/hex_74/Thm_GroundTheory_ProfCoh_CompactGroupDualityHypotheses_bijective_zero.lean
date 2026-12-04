@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_74.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_bijective_zero
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.bijective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:20.560635+00:00
 -- url     : https://prove2.me/theorems/947485ab-2924-5fe9-ac39-7ffe94b91bae

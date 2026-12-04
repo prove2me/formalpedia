@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_92.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_polyGrowth_of_isometric_on_K_b5991d4f16f4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_PolyGrowth_polyGrowth_of_isometric_on_K_b5991d4f16f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:06:00.3822+00:00
 -- url     : https://prove2.me/theorems/a092e9bd-fe56-593f-9808-23790a9d6ab4

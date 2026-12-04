@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_49.Thm_GlobalTheory_OnCoord_chi_eq_one
 -- name    : GlobalTheory.OnCoord.chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:14.079531+00:00
 -- url     : https://prove2.me/theorems/07492d2e-07d7-5b4b-ad77-ea4d0caaa45f

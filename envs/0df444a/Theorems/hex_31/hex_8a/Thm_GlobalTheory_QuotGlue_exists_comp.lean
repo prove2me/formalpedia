@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_GlobalTheory_QuotGlue_exists_comp
 -- name    : GlobalTheory.QuotGlue.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:59.393547+00:00
 -- url     : https://prove2.me/theorems/318acaef-bc11-537d-b09f-05e05c2d6234

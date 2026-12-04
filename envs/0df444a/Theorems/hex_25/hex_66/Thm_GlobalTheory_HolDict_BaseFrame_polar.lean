@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_66.Thm_GlobalTheory_HolDict_BaseFrame_polar
 -- name    : GlobalTheory.HolDict.BaseFrame.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:56.841563+00:00
 -- url     : https://prove2.me/theorems/256611b6-36a6-578d-be82-310f93dc4613

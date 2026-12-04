@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_61.Thm_GlobalTheory_T_eigenlattice_local_containment_at_pairs
 -- name    : GlobalTheory.T.eigenlattice_local_containment_at_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:51:38.655473+00:00
 -- url     : https://prove2.me/theorems/ba612590-134f-572f-b233-d825ba0af89a

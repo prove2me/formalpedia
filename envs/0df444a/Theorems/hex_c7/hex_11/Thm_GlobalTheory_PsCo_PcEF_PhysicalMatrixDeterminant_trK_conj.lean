@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_11.Thm_GlobalTheory_PsCo_PcEF_PhysicalMatrixDeterminant_trK_conj
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalMatrixDeterminant.trK_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:30.655592+00:00
 -- url     : https://prove2.me/theorems/c711b73f-651e-553d-a8cb-3fcf2cd9d34a

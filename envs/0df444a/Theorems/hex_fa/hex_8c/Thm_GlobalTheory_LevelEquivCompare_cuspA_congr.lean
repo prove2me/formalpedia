@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8c.Thm_GlobalTheory_LevelEquivCompare_cuspA_congr
 -- name    : GlobalTheory.LevelEquivCompare.cuspA_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:39.831619+00:00
 -- url     : https://prove2.me/theorems/fa8c68b5-85e0-5913-b1a7-323c8cffd298

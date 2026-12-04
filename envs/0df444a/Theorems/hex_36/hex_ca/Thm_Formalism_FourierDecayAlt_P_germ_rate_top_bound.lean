@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ca.Thm_Formalism_FourierDecayAlt_P_germ_rate_top_bound
 -- name    : Formalism.FourierDecayAlt.P.germ_rate_top_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:48.5897+00:00
 -- url     : https://prove2.me/theorems/36ca905e-3acc-52f6-be9b-59fbd6a53ae1

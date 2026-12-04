@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_78.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_of_le_sup_zhatField
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_of_le_sup_zhatField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:23:13.19372+00:00
 -- url     : https://prove2.me/theorems/6a788ac2-5ee3-55b0-b5fc-a420af0bf6b5

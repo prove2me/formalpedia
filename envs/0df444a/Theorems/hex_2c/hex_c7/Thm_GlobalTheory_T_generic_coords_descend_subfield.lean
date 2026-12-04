@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c7.Thm_GlobalTheory_T_generic_coords_descend_subfield
 -- name    : GlobalTheory.T.generic_coords_descend_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:55:43.260743+00:00
 -- url     : https://prove2.me/theorems/2cc7167e-93c8-58ab-ac49-97bdafefdaa9

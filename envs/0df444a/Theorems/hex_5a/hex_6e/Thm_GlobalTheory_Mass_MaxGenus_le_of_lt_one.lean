@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6e.Thm_GlobalTheory_Mass_MaxGenus_le_of_lt_one
 -- name    : GlobalTheory.Mass.MaxGenus.le_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:41.534483+00:00
 -- url     : https://prove2.me/theorems/5a6ee360-0237-5905-863a-0a36df381890

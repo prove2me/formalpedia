@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7b.Thm_GlobalTheory_T_actVdR_mem_tensorDeRhamFiltration
 -- name    : GlobalTheory.T.actVdR_mem_tensorDeRhamFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:49.160207+00:00
 -- url     : https://prove2.me/theorems/e17b9239-a531-5086-81a0-dd9b5dc91be9

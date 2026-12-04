@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_38.Thm_GlobalTheory_IntegralTate_nonempty_tateIso_pull
 -- name    : GlobalTheory.IntegralTate.nonempty_tateIso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:26.025296+00:00
 -- url     : https://prove2.me/theorems/8138aec4-9335-5139-8051-b8dd85ac6f06

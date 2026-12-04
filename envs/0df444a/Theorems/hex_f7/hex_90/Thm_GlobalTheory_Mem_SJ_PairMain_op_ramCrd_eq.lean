@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_90.Thm_GlobalTheory_Mem_SJ_PairMain_op_ramCrd_eq
 -- name    : GlobalTheory.Mem.SJ.PairMain.op_ramCrd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:18:23.810093+00:00
 -- url     : https://prove2.me/theorems/f790611f-a8e2-59ac-963e-0cd9b70a746b

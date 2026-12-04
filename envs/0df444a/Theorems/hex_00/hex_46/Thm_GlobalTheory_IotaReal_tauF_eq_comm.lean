@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_46.Thm_GlobalTheory_IotaReal_tauF_eq_comm
 -- name    : GlobalTheory.IotaReal.tauF_eq_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:24.65649+00:00
 -- url     : https://prove2.me/theorems/0046d27d-2cc6-5fb3-ad2e-7e158b218157

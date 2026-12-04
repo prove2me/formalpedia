@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4e.Thm_GlobalTheory_CuspTwist_gen_one_pow_eq_det
 -- name    : GlobalTheory.CuspTwist.gen_one_pow_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:30.380337+00:00
 -- url     : https://prove2.me/theorems/c14e0169-4e7a-5090-902b-80656eb7d3a8

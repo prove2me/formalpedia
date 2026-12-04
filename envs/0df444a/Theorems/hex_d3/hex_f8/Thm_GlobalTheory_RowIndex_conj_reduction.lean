@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f8.Thm_GlobalTheory_RowIndex_conj_reduction
 -- name    : GlobalTheory.RowIndex.conj_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:32.045321+00:00
 -- url     : https://prove2.me/theorems/d3f8fad7-615f-564e-9bb1-bfb16f5dd873

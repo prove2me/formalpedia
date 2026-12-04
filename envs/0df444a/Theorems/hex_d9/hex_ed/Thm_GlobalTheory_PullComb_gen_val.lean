@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ed.Thm_GlobalTheory_PullComb_gen_val
 -- name    : GlobalTheory.PullComb.gen_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:43:46.471254+00:00
 -- url     : https://prove2.me/theorems/d9ed9d15-9fee-567d-83cc-68765d514e03

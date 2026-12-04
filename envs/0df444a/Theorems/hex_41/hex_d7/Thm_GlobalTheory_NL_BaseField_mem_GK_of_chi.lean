@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_GlobalTheory_NL_BaseField_mem_GK_of_chi
 -- name    : GlobalTheory.NL.BaseField.mem_GK_of_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:21.461966+00:00
 -- url     : https://prove2.me/theorems/41d75498-b689-5df4-be36-1d1372102eff

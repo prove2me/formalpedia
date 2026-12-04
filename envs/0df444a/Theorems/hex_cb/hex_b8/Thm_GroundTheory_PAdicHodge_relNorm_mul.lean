@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b8.Thm_GroundTheory_PAdicHodge_relNorm_mul
 -- name    : GroundTheory.PAdicHodge.relNorm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:09.118422+00:00
 -- url     : https://prove2.me/theorems/cbb8a944-14d3-57a6-bdec-4ecdbb4ef223

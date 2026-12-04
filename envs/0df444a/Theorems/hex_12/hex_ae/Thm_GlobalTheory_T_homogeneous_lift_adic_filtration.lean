@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ae.Thm_GlobalTheory_T_homogeneous_lift_adic_filtration
 -- name    : GlobalTheory.T.homogeneous_lift_adic_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:15.81333+00:00
 -- url     : https://prove2.me/theorems/12ae2067-ac18-5fc8-89fa-4021df457d77

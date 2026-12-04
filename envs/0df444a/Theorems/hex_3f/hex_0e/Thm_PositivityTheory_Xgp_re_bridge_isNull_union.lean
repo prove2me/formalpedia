@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0e.Thm_PositivityTheory_Xgp_re_bridge_isNull_union
 -- name    : PositivityTheory.Xgp.re_bridge.isNull_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:47.330286+00:00
 -- url     : https://prove2.me/theorems/3f0ea3eb-51ed-508e-83ca-313cc012c25a

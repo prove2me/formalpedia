@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_89.Thm_GlobalTheory_InertHomIdx_intMat_map_lmul_of_mem_range
 -- name    : GlobalTheory.InertHomIdx.intMat_map_lmul_of_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:27.729003+00:00
 -- url     : https://prove2.me/theorems/098928b4-45c7-5da5-afb2-acb974831bd5

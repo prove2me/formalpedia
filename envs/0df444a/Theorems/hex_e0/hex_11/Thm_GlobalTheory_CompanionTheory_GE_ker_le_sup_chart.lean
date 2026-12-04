@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_11.Thm_GlobalTheory_CompanionTheory_GE_ker_le_sup_chart
 -- name    : GlobalTheory.CompanionTheory.GE.ker_le_sup_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:00:24.760915+00:00
 -- url     : https://prove2.me/theorems/e011dbdf-33ef-5c31-a6cc-09a55db7487c

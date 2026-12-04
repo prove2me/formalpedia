@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_80.Thm_GlobalTheory_KerT_RatLaw_coe_rho
 -- name    : GlobalTheory.KerT.RatLaw.coe_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:01.092507+00:00
 -- url     : https://prove2.me/theorems/0780a52e-384f-541c-9551-4e2bc8a5c091

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2e.Thm_GroundTheory_ProfCoh_exists_eq_smul_of_smulSubrep
 -- name    : GroundTheory.ProfCoh.exists_eq_smul_of_smulSubrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:43.505713+00:00
 -- url     : https://prove2.me/theorems/db2e6b57-6a26-5019-afd4-c778db249344

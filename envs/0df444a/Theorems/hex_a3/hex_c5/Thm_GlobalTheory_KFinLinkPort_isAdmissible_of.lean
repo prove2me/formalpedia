@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c5.Thm_GlobalTheory_KFinLinkPort_isAdmissible_of
 -- name    : GlobalTheory.KFinLinkPort.isAdmissible_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:27.104783+00:00
 -- url     : https://prove2.me/theorems/a3c51036-bceb-52da-93e0-438a088b7e66

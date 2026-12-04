@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_dc.Thm_GlobalTheory_RawLift_FamSum_eq_of_rep
 -- name    : GlobalTheory.RawLift.FamSum.eq_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:25.865485+00:00
 -- url     : https://prove2.me/theorems/2cdc9e7e-d380-5a1f-be57-de0f5900950e

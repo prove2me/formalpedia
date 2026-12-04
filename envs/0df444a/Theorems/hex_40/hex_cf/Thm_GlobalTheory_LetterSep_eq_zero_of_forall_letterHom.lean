@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cf.Thm_GlobalTheory_LetterSep_eq_zero_of_forall_letterHom
 -- name    : GlobalTheory.LetterSep.eq_zero_of_forall_letterHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:33.903479+00:00
 -- url     : https://prove2.me/theorems/40cf588f-241e-5934-b89f-7ee0774f9cb1

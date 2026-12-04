@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_GlobalTheory_LevelActAnyField_transfer_gen
 -- name    : GlobalTheory.LevelActAnyField.transfer_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:01.482833+00:00
 -- url     : https://prove2.me/theorems/596ad5da-6658-5136-ad90-761ae81b04ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4d.Thm_PositivityTheory_SiegelWeilFormula_KLI_evX_injective
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.evX_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:40.478482+00:00
 -- url     : https://prove2.me/theorems/664d75c8-fe61-5d25-ba6c-a50eec247ed8

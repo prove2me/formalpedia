@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_63.Thm_GlobalTheory_Mem_PsiTie_symPos_eq_symm
 -- name    : GlobalTheory.Mem.PsiTie.symPos_eq_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:54.813311+00:00
 -- url     : https://prove2.me/theorems/22631803-61bb-5ae7-ad18-ad042b65fa72

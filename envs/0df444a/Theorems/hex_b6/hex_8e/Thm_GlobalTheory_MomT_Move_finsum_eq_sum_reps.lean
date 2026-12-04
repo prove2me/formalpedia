@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8e.Thm_GlobalTheory_MomT_Move_finsum_eq_sum_reps
 -- name    : GlobalTheory.MomT.Move.finsum_eq_sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:02.06359+00:00
 -- url     : https://prove2.me/theorems/b68eca24-5059-5a93-a156-8a8815cf223f

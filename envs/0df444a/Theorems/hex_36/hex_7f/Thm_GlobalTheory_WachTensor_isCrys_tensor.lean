@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7f.Thm_GlobalTheory_WachTensor_isCrys_tensor
 -- name    : GlobalTheory.WachTensor.isCrys_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:26.36863+00:00
 -- url     : https://prove2.me/theorems/367ffef7-6c2a-5306-bf1c-88928e4854ef

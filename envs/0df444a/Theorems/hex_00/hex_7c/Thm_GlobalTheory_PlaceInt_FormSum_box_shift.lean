@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7c.Thm_GlobalTheory_PlaceInt_FormSum_box_shift
 -- name    : GlobalTheory.PlaceInt.FormSum.box_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:33:19.702502+00:00
 -- url     : https://prove2.me/theorems/007c836f-2558-5290-a633-d62e34b30759

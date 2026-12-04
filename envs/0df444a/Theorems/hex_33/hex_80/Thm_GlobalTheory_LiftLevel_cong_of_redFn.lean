@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_80.Thm_GlobalTheory_LiftLevel_cong_of_redFn
 -- name    : GlobalTheory.LiftLevel.cong_of_redFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:31.416482+00:00
 -- url     : https://prove2.me/theorems/33801d2d-2c4a-556d-8af0-954335f8008b

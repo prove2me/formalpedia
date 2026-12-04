@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fd.Thm_GlobalTheory_SepReal_FormalDegreeRatio_fdeg_const
 -- name    : GlobalTheory.SepReal.FormalDegreeRatio.fdeg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T17:13:15.666737+00:00
 -- url     : https://prove2.me/theorems/fffd9128-875c-5637-a296-fd1d0b4a9892

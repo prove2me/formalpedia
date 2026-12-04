@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4c.Thm_GlobalTheory_GalOfCusp_Model_isGalRepOf_triv
 -- name    : GlobalTheory.GalOfCusp.Model.isGalRepOf_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:15.601099+00:00
 -- url     : https://prove2.me/theorems/424ccd97-863d-5a19-b7db-38e897094ebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_GlobalTheory_LowRow_ParWidth_lamAt_anti
 -- name    : GlobalTheory.LowRow.ParWidth.lamAt_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:48.06962+00:00
 -- url     : https://prove2.me/theorems/86168b55-b5f5-58ba-bc35-317018cea575

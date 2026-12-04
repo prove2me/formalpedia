@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_Reg_GenericFlagInj_comp_eq
 -- name    : GlobalTheory.Reg.GenericFlagInj.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:34:25.51329+00:00
 -- url     : https://prove2.me/theorems/725d9291-2100-550c-8da5-caf0828c4b2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_GlobalTheory_LocNoDef_N_unitary
 -- name    : GlobalTheory.LocNoDef.N_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:37.411506+00:00
 -- url     : https://prove2.me/theorems/4ee82f0f-9dae-5c84-8639-8432b2dcba8b

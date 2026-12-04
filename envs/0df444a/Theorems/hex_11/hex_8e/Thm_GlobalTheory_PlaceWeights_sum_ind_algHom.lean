@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8e.Thm_GlobalTheory_PlaceWeights_sum_ind_algHom
 -- name    : GlobalTheory.PlaceWeights.sum_ind_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:03.435484+00:00
 -- url     : https://prove2.me/theorems/118e8d7e-e040-5fb0-9453-cc9c8e094d71

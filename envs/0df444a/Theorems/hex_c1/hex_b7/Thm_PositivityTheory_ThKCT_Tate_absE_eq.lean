@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b7.Thm_PositivityTheory_ThKCT_Tate_absE_eq
 -- name    : PositivityTheory.ThKCT.Tate.absE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:40.88608+00:00
 -- url     : https://prove2.me/theorems/c1b788fc-8724-5b06-83df-d3f73737a720

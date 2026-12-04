@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_09.Thm_GlobalTheory_Mem_Col2_IndEq_pullV_add
 -- name    : GlobalTheory.Mem.Col2.IndEq.pullV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:50.475432+00:00
 -- url     : https://prove2.me/theorems/9b09579f-3011-5efb-85ab-1319a3baca9b

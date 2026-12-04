@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_29.Thm_GlobalTheory_OneMapRef_SplitProj_cartan_one
 -- name    : GlobalTheory.OneMapRef.SplitProj.cartan_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:20.282742+00:00
 -- url     : https://prove2.me/theorems/02295b5e-4a64-5b86-ac06-81f4a721174c

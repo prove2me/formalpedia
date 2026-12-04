@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_04.Thm_GlobalTheory_OneMapRef_anFib_move_renum
 -- name    : GlobalTheory.OneMapRef.anFib_move_renum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:01:38.523162+00:00
 -- url     : https://prove2.me/theorems/5504de46-84d5-5e69-ac81-6a03af560275

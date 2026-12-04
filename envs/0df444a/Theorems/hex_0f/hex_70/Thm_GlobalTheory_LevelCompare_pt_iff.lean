@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_GlobalTheory_LevelCompare_pt_iff
 -- name    : GlobalTheory.LevelCompare.pt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:07.049228+00:00
 -- url     : https://prove2.me/theorems/0f70a7fc-9d05-5976-8a37-030691af5b37

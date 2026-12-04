@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9c.Thm_GlobalTheory_PELFromSiegel_dense_range_generic
 -- name    : GlobalTheory.PELFromSiegel.dense_range_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:20.703693+00:00
 -- url     : https://prove2.me/theorems/669cd148-06d1-5f8e-9a8a-3f682a64d67e

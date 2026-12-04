@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_92.Thm_Formalism_L2_G_weak_of_locAt
 -- name    : Formalism.L2.G.weak_of_locAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:10.718132+00:00
 -- url     : https://prove2.me/theorems/1b92b80b-ca98-55ac-986a-1208802d7e55

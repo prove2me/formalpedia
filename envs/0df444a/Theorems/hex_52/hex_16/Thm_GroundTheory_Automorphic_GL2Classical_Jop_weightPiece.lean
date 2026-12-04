@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_16.Thm_GroundTheory_Automorphic_GL2Classical_Jop_weightPiece
 -- name    : GroundTheory.Automorphic.GL2Classical.Jop_weightPiece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:14:00.761496+00:00
 -- url     : https://prove2.me/theorems/521665dd-f41d-5aa0-811d-4674d0423379

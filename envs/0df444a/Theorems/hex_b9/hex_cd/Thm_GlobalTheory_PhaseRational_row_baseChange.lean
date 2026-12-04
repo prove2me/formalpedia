@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cd.Thm_GlobalTheory_PhaseRational_row_baseChange
 -- name    : GlobalTheory.PhaseRational.row_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:44.328266+00:00
 -- url     : https://prove2.me/theorems/b9cdf68f-aa89-5e4f-b1c7-1ffcda45c4a4

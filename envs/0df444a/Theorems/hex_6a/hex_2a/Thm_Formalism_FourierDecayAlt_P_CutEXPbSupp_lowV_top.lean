@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2a.Thm_Formalism_FourierDecayAlt_P_CutEXPbSupp_lowV_top
 -- name    : Formalism.FourierDecayAlt.P.CutEXPbSupp.lowV_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:48:55.214806+00:00
 -- url     : https://prove2.me/theorems/6a2a786f-5ae3-5ac4-92ac-7e1391f4071c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8c.Thm_GlobalTheory_QLog_ValEx_cauchy
 -- name    : GlobalTheory.QLog.ValEx.cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:25.638313+00:00
 -- url     : https://prove2.me/theorems/4f8c79d6-7df6-579f-b337-be3dddbe6ac5

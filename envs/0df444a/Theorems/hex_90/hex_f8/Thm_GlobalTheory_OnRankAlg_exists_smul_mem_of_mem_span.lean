@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f8.Thm_GlobalTheory_OnRankAlg_exists_smul_mem_of_mem_span
 -- name    : GlobalTheory.OnRankAlg.exists_smul_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:21:39.525396+00:00
 -- url     : https://prove2.me/theorems/90f8cb62-7105-55ca-90c3-8947882f9ee7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_81.Thm_PI_CntNotIntW_integral_on_pairs_holds
 -- name    : PI.CntNotIntW.integral_on_pairs_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:03:59.250176+00:00
 -- url     : https://prove2.me/theorems/0581ae90-bb32-5d85-8d31-2cf29259f361

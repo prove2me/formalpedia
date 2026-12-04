@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a0.Thm_GlobalTheory_T_gaussNormAcris_frobenius_eq_pow_root_radius
 -- name    : GlobalTheory.T.gaussNormAcris_frobenius_eq_pow_root_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:12.481493+00:00
 -- url     : https://prove2.me/theorems/93a06b78-4ec5-5eea-8016-c3d47f2c5daa

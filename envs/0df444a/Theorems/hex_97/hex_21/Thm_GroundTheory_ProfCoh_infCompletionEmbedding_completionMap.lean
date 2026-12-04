@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_21.Thm_GroundTheory_ProfCoh_infCompletionEmbedding_completionMap
 -- name    : GroundTheory.ProfCoh.infCompletionEmbedding_completionMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:23.526478+00:00
 -- url     : https://prove2.me/theorems/9721f5de-57e8-5071-9b31-8f05a4eca407

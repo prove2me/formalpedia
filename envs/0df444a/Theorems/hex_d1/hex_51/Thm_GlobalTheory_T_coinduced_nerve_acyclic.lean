@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_51.Thm_GlobalTheory_T_coinduced_nerve_acyclic
 -- name    : GlobalTheory.T.coinduced_nerve_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:17.012647+00:00
 -- url     : https://prove2.me/theorems/d15132d7-4a99-5581-8b05-ed9b8b2027ac

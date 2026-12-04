@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_15.Thm_GlobalTheory_T_reducible_of_stable_rational_rowSubspace
 -- name    : GlobalTheory.T.reducible_of_stable_rational_rowSubspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:24.350669+00:00
 -- url     : https://prove2.me/theorems/f8159b61-daf8-54d9-8656-45fbaee640d5

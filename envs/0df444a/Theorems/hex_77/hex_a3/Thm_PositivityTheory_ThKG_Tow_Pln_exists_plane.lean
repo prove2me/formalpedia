@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a3.Thm_PositivityTheory_ThKG_Tow_Pln_exists_plane
 -- name    : PositivityTheory.ThKG.Tow.Pln.exists_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:30:35.258914+00:00
 -- url     : https://prove2.me/theorems/77a3ec7a-006d-52bd-bd1c-63ebd5b42997

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_27.Thm_GlobalTheory_KeyRel_frame_last
 -- name    : GlobalTheory.KeyRel.frame_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:27.077475+00:00
 -- url     : https://prove2.me/theorems/6c2751a5-7a9c-5afd-876e-0517cd166a21

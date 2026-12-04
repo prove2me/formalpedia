@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_63.Thm_GlobalTheory_Poinc_Sep_theta_nonvanish_torsion
 -- name    : GlobalTheory.Poinc.Sep.theta_nonvanish_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:29.235866+00:00
 -- url     : https://prove2.me/theorems/f1631f7c-882a-5fba-acc6-f31fb3ded6fb

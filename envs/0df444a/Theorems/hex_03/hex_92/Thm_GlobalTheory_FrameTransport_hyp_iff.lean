@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_92.Thm_GlobalTheory_FrameTransport_hyp_iff
 -- name    : GlobalTheory.FrameTransport.hyp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:00:19.09557+00:00
 -- url     : https://prove2.me/theorems/0392c9f4-1a8d-5f42-b46d-2531beeb410c

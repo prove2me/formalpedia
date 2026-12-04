@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e6.Thm_Formalism_L2_KerInert_ISd_rep_of_fintype
 -- name    : Formalism.L2.KerInert.ISd.rep_of_fintype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:13.380509+00:00
 -- url     : https://prove2.me/theorems/6de6d52f-942d-52d9-9181-faabfb2e89b9

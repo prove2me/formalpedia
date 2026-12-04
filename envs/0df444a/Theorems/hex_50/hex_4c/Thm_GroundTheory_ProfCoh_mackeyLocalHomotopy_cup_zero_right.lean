@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4c.Thm_GroundTheory_ProfCoh_mackeyLocalHomotopy_cup_zero_right
 -- name    : GroundTheory.ProfCoh.mackeyLocalHomotopy_cup_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:07.659913+00:00
 -- url     : https://prove2.me/theorems/504cdd4e-86c9-5c9f-a2ae-f13890eff77f

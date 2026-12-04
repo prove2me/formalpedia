@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0a.Thm_GlobalTheory_GammaAct_exists_tensor_action
 -- name    : GlobalTheory.GammaAct.exists_tensor_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:42.501563+00:00
 -- url     : https://prove2.me/theorems/d60a266c-688d-5543-9b48-038c873f90db

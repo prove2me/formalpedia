@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a9.Thm_GroundTheory_Automorphic_CuspidalSpectrum_IsContRep_translate
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.IsContRep.translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:24:41.708592+00:00
 -- url     : https://prove2.me/theorems/2ea9119d-1899-51f6-b59c-4ea185ad2713

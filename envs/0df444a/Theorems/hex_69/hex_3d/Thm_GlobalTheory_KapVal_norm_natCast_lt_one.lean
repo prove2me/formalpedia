@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3d.Thm_GlobalTheory_KapVal_norm_natCast_lt_one
 -- name    : GlobalTheory.KapVal.norm_natCast_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:41.226117+00:00
 -- url     : https://prove2.me/theorems/693d0a04-969b-5277-bb0d-e91f777c20f8

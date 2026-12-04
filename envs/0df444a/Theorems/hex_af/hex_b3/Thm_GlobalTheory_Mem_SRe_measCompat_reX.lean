@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b3.Thm_GlobalTheory_Mem_SRe_measCompat_reX
 -- name    : GlobalTheory.Mem.SRe.measCompat_reX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:46.342617+00:00
 -- url     : https://prove2.me/theorems/afb393b4-8b10-501d-ae9e-8714b7ecd312

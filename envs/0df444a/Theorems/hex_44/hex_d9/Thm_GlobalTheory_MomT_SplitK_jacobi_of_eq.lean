@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d9.Thm_GlobalTheory_MomT_SplitK_jacobi_of_eq
 -- name    : GlobalTheory.MomT.SplitK.jacobi_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:20.103484+00:00
 -- url     : https://prove2.me/theorems/44d92685-8a34-5209-aabb-b5561e38c2e3

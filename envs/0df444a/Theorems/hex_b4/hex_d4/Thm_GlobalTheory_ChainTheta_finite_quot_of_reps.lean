@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d4.Thm_GlobalTheory_ChainTheta_finite_quot_of_reps
 -- name    : GlobalTheory.ChainTheta.finite_quot_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:01:17.122143+00:00
 -- url     : https://prove2.me/theorems/b4d4d897-d66e-599d-a4df-ce192cb22453

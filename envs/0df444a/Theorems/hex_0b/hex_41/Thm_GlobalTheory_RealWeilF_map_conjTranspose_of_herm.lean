@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_41.Thm_GlobalTheory_RealWeilF_map_conjTranspose_of_herm
 -- name    : GlobalTheory.RealWeilF.map_conjTranspose_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:31.912821+00:00
 -- url     : https://prove2.me/theorems/0b41c701-6f63-5bc3-b001-5ece6c4fd8c9

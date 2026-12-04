@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1c.Thm_UpperTheory_ConvolutionTheory_K_kerId
 -- name    : UpperTheory.ConvolutionTheory.K.kerId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:18:39.166497+00:00
 -- url     : https://prove2.me/theorems/df1cc8d2-5c30-53ff-9252-3583837b0611

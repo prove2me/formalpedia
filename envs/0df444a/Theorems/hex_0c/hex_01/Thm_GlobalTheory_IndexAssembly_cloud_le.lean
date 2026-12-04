@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_01.Thm_GlobalTheory_IndexAssembly_cloud_le
 -- name    : GlobalTheory.IndexAssembly.cloud_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:29.809394+00:00
 -- url     : https://prove2.me/theorems/0c01aa2f-3e52-5774-9533-1f92161adfae

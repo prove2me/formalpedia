@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_47.Thm_GlobalTheory_T_exists_affine_etale_pullback_coordinates_goodCover
 -- name    : GlobalTheory.T.exists_affine_etale_pullback_coordinates_goodCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:11.626753+00:00
 -- url     : https://prove2.me/theorems/1747ca1e-004e-5b5d-99b9-26bd6b30cde5

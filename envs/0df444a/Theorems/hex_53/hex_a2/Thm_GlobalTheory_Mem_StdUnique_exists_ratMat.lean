@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a2.Thm_GlobalTheory_Mem_StdUnique_exists_ratMat
 -- name    : GlobalTheory.Mem.StdUnique.exists_ratMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:32.545383+00:00
 -- url     : https://prove2.me/theorems/53a242a5-a4a7-567a-abcd-5c206112dc56

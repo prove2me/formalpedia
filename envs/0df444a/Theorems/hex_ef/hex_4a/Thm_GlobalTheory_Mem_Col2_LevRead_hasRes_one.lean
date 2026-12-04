@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4a.Thm_GlobalTheory_Mem_Col2_LevRead_hasRes_one
 -- name    : GlobalTheory.Mem.Col2.LevRead.hasRes_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:56.269035+00:00
 -- url     : https://prove2.me/theorems/ef4a6390-953e-55ab-9692-992d048d3e63

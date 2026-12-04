@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_22.Thm_Formalism_L2_KerInert_MMOnb_PZ_zero
 -- name    : Formalism.L2.KerInert.MMOnb.PZ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:34.238317+00:00
 -- url     : https://prove2.me/theorems/d1226110-7039-5d8a-8e7b-0886e0ad65d1

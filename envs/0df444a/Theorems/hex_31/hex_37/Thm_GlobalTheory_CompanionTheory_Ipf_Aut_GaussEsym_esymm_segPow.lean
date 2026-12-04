@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_37.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_GaussEsym_esymm_segPow
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.GaussEsym.esymm_segPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:38.577595+00:00
 -- url     : https://prove2.me/theorems/3137de67-d7c9-5c74-9ae1-d4d163450363

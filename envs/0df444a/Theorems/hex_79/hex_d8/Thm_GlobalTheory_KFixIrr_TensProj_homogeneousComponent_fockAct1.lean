@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d8.Thm_GlobalTheory_KFixIrr_TensProj_homogeneousComponent_fockAct1
 -- name    : GlobalTheory.KFixIrr.TensProj.homogeneousComponent_fockAct1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:50.374712+00:00
 -- url     : https://prove2.me/theorems/79d82866-3aa9-51a3-a005-f02964eafa07

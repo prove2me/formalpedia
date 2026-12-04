@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_27.Thm_GlobalTheory_KerT_UK_intAt_inv_mul
 -- name    : GlobalTheory.KerT.UK.intAt_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:20.910704+00:00
 -- url     : https://prove2.me/theorems/3c27a086-583c-52a5-811e-44d62493c776

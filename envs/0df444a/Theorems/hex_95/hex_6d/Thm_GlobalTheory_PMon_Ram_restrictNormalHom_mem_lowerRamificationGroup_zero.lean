@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6d.Thm_GlobalTheory_PMon_Ram_restrictNormalHom_mem_lowerRamificationGroup_zero
 -- name    : GlobalTheory.PMon.Ram.restrictNormalHom_mem_lowerRamificationGroup_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:47.460597+00:00
 -- url     : https://prove2.me/theorems/956d6880-650b-56ef-acbc-95d9b36c5092

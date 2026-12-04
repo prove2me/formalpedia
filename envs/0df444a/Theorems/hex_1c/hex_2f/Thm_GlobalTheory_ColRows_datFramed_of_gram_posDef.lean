@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2f.Thm_GlobalTheory_ColRows_datFramed_of_gram_posDef
 -- name    : GlobalTheory.ColRows.datFramed_of_gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:16:23.305678+00:00
 -- url     : https://prove2.me/theorems/1c2f5d6d-1ff7-5e07-bd87-ca33c138a0cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_72.Thm_GlobalTheory_PrismS_IoDescent_map_scalar
 -- name    : GlobalTheory.PrismS.IoDescent.map_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:44.203483+00:00
 -- url     : https://prove2.me/theorems/86724dff-03a8-5ec2-bcd6-fcdc5a199ff5

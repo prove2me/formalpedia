@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_83.Thm_GlobalTheory_Poinc_Origin_exists_sec_value_ne_zero
 -- name    : GlobalTheory.Poinc.Origin.exists_sec_value_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:55.123395+00:00
 -- url     : https://prove2.me/theorems/13833d6d-b16c-59f9-9f3e-7e2b8a2eee68

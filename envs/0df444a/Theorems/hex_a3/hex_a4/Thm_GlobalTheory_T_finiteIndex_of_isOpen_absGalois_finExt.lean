@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a4.Thm_GlobalTheory_T_finiteIndex_of_isOpen_absGalois_finExt
 -- name    : GlobalTheory.T.finiteIndex_of_isOpen_absGalois_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:54.263883+00:00
 -- url     : https://prove2.me/theorems/a3a42914-acd3-5f28-97f8-13f991a98a96

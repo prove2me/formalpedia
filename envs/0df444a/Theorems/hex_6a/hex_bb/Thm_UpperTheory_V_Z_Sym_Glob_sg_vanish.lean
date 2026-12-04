@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bb.Thm_UpperTheory_V_Z_Sym_Glob_sg_vanish
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:03.926491+00:00
 -- url     : https://prove2.me/theorems/6abbbbdb-9d62-5da5-b18e-1baef179050a

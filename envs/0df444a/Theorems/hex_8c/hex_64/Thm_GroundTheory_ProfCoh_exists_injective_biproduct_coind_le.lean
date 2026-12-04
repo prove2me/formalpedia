@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_64.Thm_GroundTheory_ProfCoh_exists_injective_biproduct_coind_le
 -- name    : GroundTheory.ProfCoh.exists_injective_biproduct_coind_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:24.653621+00:00
 -- url     : https://prove2.me/theorems/8c646309-a261-5a56-9816-f2888b0319bb

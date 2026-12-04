@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_UpperTheory_V_Loc_exists_emb
 -- name    : UpperTheory.V.Loc.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:09.341484+00:00
 -- url     : https://prove2.me/theorems/9effb78d-f056-5cb5-b4e3-3f9aa2842e44

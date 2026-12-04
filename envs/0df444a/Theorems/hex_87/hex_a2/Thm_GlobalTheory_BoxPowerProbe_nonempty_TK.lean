@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a2.Thm_GlobalTheory_BoxPowerProbe_nonempty_TK
 -- name    : GlobalTheory.BoxPowerProbe.nonempty_TK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:02.748032+00:00
 -- url     : https://prove2.me/theorems/87a2711b-d05f-5130-9bd4-f9db94195629

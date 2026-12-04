@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1b.Thm_GlobalTheory_QLog_in_span_smul
 -- name    : GlobalTheory.QLog.in_span_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:24.661546+00:00
 -- url     : https://prove2.me/theorems/ee1badd3-1b33-5888-95a1-ea445eaab9c5

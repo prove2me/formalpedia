@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_35.Thm_GlobalTheory_SmVec_WordCont_continuous_word
 -- name    : GlobalTheory.SmVec.WordCont.continuous_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:24:56.353612+00:00
 -- url     : https://prove2.me/theorems/c23521cc-b7a2-5127-8caf-728202986390

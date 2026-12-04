@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3c.Thm_GlobalTheory_T_birational_of_formRatios_full_trdeg
 -- name    : GlobalTheory.T.birational_of_formRatios_full_trdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:10.663328+00:00
 -- url     : https://prove2.me/theorems/1e3c051b-a28c-5ef0-ac32-01647d80073b

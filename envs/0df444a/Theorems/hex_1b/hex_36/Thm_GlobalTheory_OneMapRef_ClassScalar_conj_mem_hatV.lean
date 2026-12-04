@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_36.Thm_GlobalTheory_OneMapRef_ClassScalar_conj_mem_hatV
 -- name    : GlobalTheory.OneMapRef.ClassScalar.conj_mem_hatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:01.259274+00:00
 -- url     : https://prove2.me/theorems/1b3658b9-97cf-523d-ac11-6026cb654d88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f6.Thm_GroundTheory_ProfCoh_sUnitsKummerSequence_shortExact
 -- name    : GroundTheory.ProfCoh.sUnitsKummerSequence_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:04:01.049373+00:00
 -- url     : https://prove2.me/theorems/94f6ea42-08cc-5622-871a-e638a0fe9d41

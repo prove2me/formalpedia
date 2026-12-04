@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_PullGraph_X_le_perp_of
 -- name    : GlobalTheory.PullGraph.X_le_perp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:22.870419+00:00
 -- url     : https://prove2.me/theorems/9a59c62b-4eff-5f1c-9ed8-12be04b39f90

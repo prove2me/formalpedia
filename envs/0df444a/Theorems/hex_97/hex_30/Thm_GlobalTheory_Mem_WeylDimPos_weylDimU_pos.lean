@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_30.Thm_GlobalTheory_Mem_WeylDimPos_weylDimU_pos
 -- name    : GlobalTheory.Mem.WeylDimPos.weylDimU_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:41.775491+00:00
 -- url     : https://prove2.me/theorems/97307cdc-aead-5e82-a96c-2423e340f9d9

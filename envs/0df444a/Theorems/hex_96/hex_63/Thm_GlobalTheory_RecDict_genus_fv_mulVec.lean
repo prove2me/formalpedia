@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_63.Thm_GlobalTheory_RecDict_genus_fv_mulVec
 -- name    : GlobalTheory.RecDict.genus_fv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:27.526167+00:00
 -- url     : https://prove2.me/theorems/9663e1d6-95c2-50e3-acbc-4cc44d8b9634

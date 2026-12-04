@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_91.Thm_GlobalTheory_Mem_DatHecke_exists_units_lift
 -- name    : GlobalTheory.Mem.DatHecke.exists_units_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:03.221039+00:00
 -- url     : https://prove2.me/theorems/b891ce96-d315-5311-8eab-135b547394a8

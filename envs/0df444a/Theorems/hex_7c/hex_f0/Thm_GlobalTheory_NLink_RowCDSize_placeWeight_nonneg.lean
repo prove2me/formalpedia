@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f0.Thm_GlobalTheory_NLink_RowCDSize_placeWeight_nonneg
 -- name    : GlobalTheory.NLink.RowCDSize.placeWeight_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:24.898519+00:00
 -- url     : https://prove2.me/theorems/7cf0f4c1-4289-5cdc-afc1-fb843db0e16c

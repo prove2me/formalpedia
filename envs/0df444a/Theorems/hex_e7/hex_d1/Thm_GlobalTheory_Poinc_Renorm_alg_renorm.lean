@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d1.Thm_GlobalTheory_Poinc_Renorm_alg_renorm
 -- name    : GlobalTheory.Poinc.Renorm.alg_renorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:45.022828+00:00
 -- url     : https://prove2.me/theorems/e7d11f0e-9fed-5884-9770-b47af8fa7ba0

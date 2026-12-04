@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_79.Thm_GroundTheory_ProfCoh_localCochains_comp
 -- name    : GroundTheory.ProfCoh.localCochains_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:20:25.077224+00:00
 -- url     : https://prove2.me/theorems/51790fda-241b-59e8-b04b-185390044d02

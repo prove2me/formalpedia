@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GlobalTheory_QuotientMax_quot_near
 -- name    : GlobalTheory.QuotientMax.quot_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:45.587152+00:00
 -- url     : https://prove2.me/theorems/065a5453-385d-51d5-a6dc-cf59f3540e2e

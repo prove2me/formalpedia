@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_aa.Thm_GlobalTheory_LawTrace_support_term_subset
 -- name    : GlobalTheory.LawTrace.support_term_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:44.737694+00:00
 -- url     : https://prove2.me/theorems/e4aabf71-4ad1-5b65-bd32-5c7308add419

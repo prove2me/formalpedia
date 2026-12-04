@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c4.Thm_GlobalTheory_OmPhiInt_locChar_intOff
 -- name    : GlobalTheory.OmPhiInt.locChar_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:19.978705+00:00
 -- url     : https://prove2.me/theorems/38c46be8-a22b-53bb-91a7-c334db466f3e

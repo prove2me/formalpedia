@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fe.Thm_PositivityTheory_Xgn_GermSystem_genMap_from
 -- name    : PositivityTheory.Xgn.GermSystem.genMap_from
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:19:57.70725+00:00
 -- url     : https://prove2.me/theorems/5efebe03-8c3d-54ad-9770-a93999ad1c5c

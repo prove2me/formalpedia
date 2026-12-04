@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_72.Thm_GlobalTheory_GKPort_Closure_isURepOn_Kset
 -- name    : GlobalTheory.GKPort.Closure.isURepOn_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:45.096647+00:00
 -- url     : https://prove2.me/theorems/6972e147-992f-5f7b-9dab-0efd438e7ae0

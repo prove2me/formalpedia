@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_91.Thm_GlobalTheory_Mass_LineMass_orbSum_finsetSum
 -- name    : GlobalTheory.Mass.LineMass.orbSum_finsetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:19.639243+00:00
 -- url     : https://prove2.me/theorems/e791c4e2-d4c2-57b4-98e3-efded69faea0

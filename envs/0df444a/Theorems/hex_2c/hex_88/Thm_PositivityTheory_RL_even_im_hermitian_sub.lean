@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_88.Thm_PositivityTheory_RL_even_im_hermitian_sub
 -- name    : PositivityTheory.RL.even_im_hermitian_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:54:11.802137+00:00
 -- url     : https://prove2.me/theorems/2c88f573-8507-5135-97ad-edaece0dfcfc

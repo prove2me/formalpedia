@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_25.Thm_GlobalTheory_PositiveMeans_wpF_ne
 -- name    : GlobalTheory.PositiveMeans.wpF_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:15.490942+00:00
 -- url     : https://prove2.me/theorems/3525f82c-1bef-586d-b840-a2fd521ac6e8

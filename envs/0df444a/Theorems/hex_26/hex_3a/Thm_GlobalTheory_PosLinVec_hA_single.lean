@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3a.Thm_GlobalTheory_PosLinVec_hA_single
 -- name    : GlobalTheory.PosLinVec.hA_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:30:45.503238+00:00
 -- url     : https://prove2.me/theorems/263a9dfe-95f9-55f2-ba4a-d6a032886901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_33.Thm_GlobalTheory_OneMapAll_geo_rulBC
 -- name    : GlobalTheory.OneMapAll.geo_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:25:08.829296+00:00
 -- url     : https://prove2.me/theorems/41332ee6-3b4f-59d1-98cf-8164379b7ed7

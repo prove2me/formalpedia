@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9a.Thm_GlobalTheory_LevelPrimePoint_exists_val_le
 -- name    : GlobalTheory.LevelPrimePoint.exists_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:55.668532+00:00
 -- url     : https://prove2.me/theorems/ed9a4381-a0a1-5e85-a5bb-a7dc7c43dd1f

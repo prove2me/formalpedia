@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_73.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_toMK_inv
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.toMK_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:16.122693+00:00
 -- url     : https://prove2.me/theorems/be739d19-a9c0-53c6-9433-c30aef322e42

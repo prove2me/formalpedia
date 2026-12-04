@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9d.Thm_GlobalTheory_LowRow_parAt_overK
 -- name    : GlobalTheory.LowRow.parAt_overK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:23.813793+00:00
 -- url     : https://prove2.me/theorems/c69dadec-856d-5453-bb81-5cffa2135973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f7.Thm_GlobalTheory_ModelTypings_isQProjOver_incl
 -- name    : GlobalTheory.ModelTypings.isQProjOver_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:14.212139+00:00
 -- url     : https://prove2.me/theorems/52f7b651-1a43-585f-9e4e-038aef946ac3

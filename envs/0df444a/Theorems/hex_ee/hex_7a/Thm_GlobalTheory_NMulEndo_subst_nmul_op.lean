@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_7a.Thm_GlobalTheory_NMulEndo_subst_nmul_op
 -- name    : GlobalTheory.NMulEndo.subst_nmul_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:09.996606+00:00
 -- url     : https://prove2.me/theorems/ee7a891e-317c-5411-b817-8341de017398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_80.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_Tr_section_embedding_transport
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.Tr.section_embedding_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:29.716289+00:00
 -- url     : https://prove2.me/theorems/e480cda8-6373-5527-9c29-c7f30702c510

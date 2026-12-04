@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dd.Thm_GlobalTheory_UnrChar_exists_padic_of_compat
 -- name    : GlobalTheory.UnrChar.exists_padic_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:40.583004+00:00
 -- url     : https://prove2.me/theorems/f5dd9970-4b78-5f3a-8964-c81a0a09be40

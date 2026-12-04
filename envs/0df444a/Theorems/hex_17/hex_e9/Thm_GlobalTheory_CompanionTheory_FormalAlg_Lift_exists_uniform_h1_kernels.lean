@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e9.Thm_GlobalTheory_CompanionTheory_FormalAlg_Lift_exists_uniform_h1_kernels
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.Lift.exists_uniform_h1_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:58:01.920549+00:00
 -- url     : https://prove2.me/theorems/17e92b79-2348-55c0-aef4-964080caf24e

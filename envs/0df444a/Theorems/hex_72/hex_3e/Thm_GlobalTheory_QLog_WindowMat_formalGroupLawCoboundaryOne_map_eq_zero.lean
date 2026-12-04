@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3e.Thm_GlobalTheory_QLog_WindowMat_formalGroupLawCoboundaryOne_map_eq_zero
 -- name    : GlobalTheory.QLog.WindowMat.formalGroupLawCoboundaryOne_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:33.5564+00:00
 -- url     : https://prove2.me/theorems/723e49f5-0f96-536e-98f7-d3175b85363c

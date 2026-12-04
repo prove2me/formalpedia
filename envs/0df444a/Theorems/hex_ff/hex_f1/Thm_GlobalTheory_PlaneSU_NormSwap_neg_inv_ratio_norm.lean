@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f1.Thm_GlobalTheory_PlaneSU_NormSwap_neg_inv_ratio_norm
 -- name    : GlobalTheory.PlaneSU.NormSwap.neg_inv_ratio_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:25.031988+00:00
 -- url     : https://prove2.me/theorems/fff18875-b4c5-5aaa-b903-9e84610d0235

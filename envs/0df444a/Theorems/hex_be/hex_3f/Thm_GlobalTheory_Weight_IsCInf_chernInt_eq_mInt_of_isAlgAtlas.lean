@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3f.Thm_GlobalTheory_Weight_IsCInf_chernInt_eq_mInt_of_isAlgAtlas
 -- name    : GlobalTheory.Weight.IsCInf.chernInt_eq_mInt_of_isAlgAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:32:38.997703+00:00
 -- url     : https://prove2.me/theorems/be3fe155-f370-5184-9169-72181c17a59a

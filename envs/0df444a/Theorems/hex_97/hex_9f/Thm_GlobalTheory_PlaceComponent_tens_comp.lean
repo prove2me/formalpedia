@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9f.Thm_GlobalTheory_PlaceComponent_tens_comp
 -- name    : GlobalTheory.PlaceComponent.tens_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:32.078275+00:00
 -- url     : https://prove2.me/theorems/979f423b-eb46-5260-8867-e1f1331f00c6

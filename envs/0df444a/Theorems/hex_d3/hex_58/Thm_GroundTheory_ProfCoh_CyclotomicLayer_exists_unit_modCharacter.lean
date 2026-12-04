@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_58.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_unit_modCharacter
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_unit_modCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:27.343064+00:00
 -- url     : https://prove2.me/theorems/d3582a9e-5385-5165-ad5d-cf2ff8eb6582

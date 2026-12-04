@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_70.Thm_GlobalTheory_OneMapAll_place_unique
 -- name    : GlobalTheory.OneMapAll.place_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:01.738872+00:00
 -- url     : https://prove2.me/theorems/f570d4dd-9e77-5a13-90eb-ebbf31f509fb

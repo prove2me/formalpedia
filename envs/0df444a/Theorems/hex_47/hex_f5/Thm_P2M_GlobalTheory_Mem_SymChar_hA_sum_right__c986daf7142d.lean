@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f5.Thm_P2M_GlobalTheory_Mem_SymChar_hA_sum_right__c986daf7142d
 -- name    : P2M_GlobalTheory_Mem_SymChar_hA_sum_right__c986daf7142d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:42.032121+00:00
 -- url     : https://prove2.me/theorems/47f5e2d5-e699-5d2d-b366-41a71aa0c977

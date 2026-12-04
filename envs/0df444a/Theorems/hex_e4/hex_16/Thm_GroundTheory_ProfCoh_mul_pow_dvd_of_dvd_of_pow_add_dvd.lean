@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_16.Thm_GroundTheory_ProfCoh_mul_pow_dvd_of_dvd_of_pow_add_dvd
 -- name    : GroundTheory.ProfCoh.mul_pow_dvd_of_dvd_of_pow_add_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:58.178437+00:00
 -- url     : https://prove2.me/theorems/e4163325-9670-501f-b990-3bed31483eee

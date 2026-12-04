@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_53.Thm_GlobalTheory_T_sum_weights_inequivalent_hermFrameTerms_le
 -- name    : GlobalTheory.T.sum_weights_inequivalent_hermFrameTerms_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:50:04.492241+00:00
 -- url     : https://prove2.me/theorems/1f5329a9-f6f1-5742-bc5a-0993839a4843

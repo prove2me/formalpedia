@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ac.Thm_PI_hc_degree_gap
 -- name    : PI.hc_degree_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:44:59.488751+00:00
 -- url     : https://prove2.me/theorems/09ac25de-9839-5ab7-8b06-2cea8c40e605

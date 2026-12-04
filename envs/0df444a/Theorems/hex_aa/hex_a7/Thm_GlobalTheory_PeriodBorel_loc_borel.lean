@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a7.Thm_GlobalTheory_PeriodBorel_loc_borel
 -- name    : GlobalTheory.PeriodBorel.loc_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:05.24297+00:00
 -- url     : https://prove2.me/theorems/aaa7f807-ec12-5927-a365-d648a58e6582

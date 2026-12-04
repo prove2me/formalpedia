@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_19.Thm_GlobalTheory_WeakClosed_continuous_frac_act
 -- name    : GlobalTheory.WeakClosed.continuous_frac_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:43.127569+00:00
 -- url     : https://prove2.me/theorems/e71964b8-d687-54a1-bdbd-ecbd1abff801

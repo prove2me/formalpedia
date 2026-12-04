@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_PB_agreementPos
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.agreementPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:21.45538+00:00
 -- url     : https://prove2.me/theorems/5ab3fe1f-f75c-5ba6-9fe4-a6bf5dbe26fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5b.Thm_GlobalTheory_QhtUnip_cA_cA_eq
 -- name    : GlobalTheory.QhtUnip.cA_cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:13.024486+00:00
 -- url     : https://prove2.me/theorems/685be64a-1f6f-563a-8bd2-6d6c1737fadc

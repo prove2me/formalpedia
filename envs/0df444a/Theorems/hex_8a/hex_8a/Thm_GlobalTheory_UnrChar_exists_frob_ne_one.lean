@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8a.Thm_GlobalTheory_UnrChar_exists_frob_ne_one
 -- name    : GlobalTheory.UnrChar.exists_frob_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:38.021252+00:00
 -- url     : https://prove2.me/theorems/8a8abe9b-38ad-5c98-8ac7-5e77757ca34b

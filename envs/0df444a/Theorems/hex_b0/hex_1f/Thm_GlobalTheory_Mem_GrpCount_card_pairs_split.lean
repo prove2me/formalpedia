@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1f.Thm_GlobalTheory_Mem_GrpCount_card_pairs_split
 -- name    : GlobalTheory.Mem.GrpCount.card_pairs_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:24.410133+00:00
 -- url     : https://prove2.me/theorems/b01f4695-8eef-5c07-ac1f-4eab69d463fe

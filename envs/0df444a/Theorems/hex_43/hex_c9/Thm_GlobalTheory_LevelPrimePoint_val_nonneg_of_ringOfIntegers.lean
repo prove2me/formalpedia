@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c9.Thm_GlobalTheory_LevelPrimePoint_val_nonneg_of_ringOfIntegers
 -- name    : GlobalTheory.LevelPrimePoint.val_nonneg_of_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:52.617799+00:00
 -- url     : https://prove2.me/theorems/43c97761-cb7b-56e1-89cc-f95f1c952072

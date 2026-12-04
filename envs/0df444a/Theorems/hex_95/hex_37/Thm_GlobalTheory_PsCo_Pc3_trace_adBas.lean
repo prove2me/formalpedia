@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_37.Thm_GlobalTheory_PsCo_Pc3_trace_adBas
 -- name    : GlobalTheory.PsCo.Pc3.trace_adBas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:14.446942+00:00
 -- url     : https://prove2.me/theorems/953760e1-22d8-5f4d-8fc3-0d610cd283cd

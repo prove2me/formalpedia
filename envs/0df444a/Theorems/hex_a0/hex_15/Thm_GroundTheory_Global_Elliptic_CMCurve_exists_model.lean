@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_15.Thm_GroundTheory_Global_Elliptic_CMCurve_exists_model
 -- name    : GroundTheory.Global.Elliptic.CMCurve.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:33.764572+00:00
 -- url     : https://prove2.me/theorems/a015d57a-fe0d-5291-882a-a353430fd65f

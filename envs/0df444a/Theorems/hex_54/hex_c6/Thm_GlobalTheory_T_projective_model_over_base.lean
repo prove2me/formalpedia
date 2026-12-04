@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c6.Thm_GlobalTheory_T_projective_model_over_base
 -- name    : GlobalTheory.T.projective_model_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:14:42.665966+00:00
 -- url     : https://prove2.me/theorems/54c67dbe-a1a4-5573-9344-4fe1b42eab18

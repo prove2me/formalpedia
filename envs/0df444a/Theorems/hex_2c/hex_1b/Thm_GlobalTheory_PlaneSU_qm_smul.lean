@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_GlobalTheory_PlaneSU_qm_smul
 -- name    : GlobalTheory.PlaneSU.qm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:15.486489+00:00
 -- url     : https://prove2.me/theorems/2c1b1737-b56f-5f45-a13a-f3cdfb56ee1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_89.Thm_GlobalTheory_T_preservesRadicalPrincipalIdeals_of_affineSpaceCovered
 -- name    : GlobalTheory.T.preservesRadicalPrincipalIdeals_of_affineSpaceCovered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:31.740855+00:00
 -- url     : https://prove2.me/theorems/c5898ad5-db2b-5c7b-ab2c-df460e99921d

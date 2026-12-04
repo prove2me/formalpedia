@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_65.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_TA_iop
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.TA.iop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:04.02875+00:00
 -- url     : https://prove2.me/theorems/a265bbe2-8a80-5b43-b4be-9f565b468b6a

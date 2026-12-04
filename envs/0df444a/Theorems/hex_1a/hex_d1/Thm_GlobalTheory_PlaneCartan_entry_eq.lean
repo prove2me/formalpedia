@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d1.Thm_GlobalTheory_PlaneCartan_entry_eq
 -- name    : GlobalTheory.PlaneCartan.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:04.549482+00:00
 -- url     : https://prove2.me/theorems/1ad13e02-ddae-5158-bc5c-d24b9b04563d

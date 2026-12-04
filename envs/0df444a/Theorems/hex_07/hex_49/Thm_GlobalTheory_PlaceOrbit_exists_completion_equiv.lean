@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_49.Thm_GlobalTheory_PlaceOrbit_exists_completion_equiv
 -- name    : GlobalTheory.PlaceOrbit.exists_completion_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:52.094425+00:00
 -- url     : https://prove2.me/theorems/0749505a-256f-5fb4-a8da-6bd1f8e97fe3

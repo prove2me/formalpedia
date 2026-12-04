@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5f.Thm_GlobalTheory_ParHeckeSupp_diagT_mem_parahoric
 -- name    : GlobalTheory.ParHeckeSupp.diagT_mem_parahoric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:24.881313+00:00
 -- url     : https://prove2.me/theorems/825fc025-d46c-59a6-82db-a65b4d6c9a50

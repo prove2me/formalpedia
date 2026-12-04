@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_63.Thm_PositivityTheory_Xgf_DPer_conjugate_rt
 -- name    : PositivityTheory.Xgf.DPer.conjugate_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:14.074149+00:00
 -- url     : https://prove2.me/theorems/d3637c52-d261-5420-a4e3-49365c730788

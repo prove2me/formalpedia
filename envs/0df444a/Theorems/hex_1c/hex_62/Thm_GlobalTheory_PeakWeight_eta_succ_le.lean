@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_62.Thm_GlobalTheory_PeakWeight_eta_succ_le
 -- name    : GlobalTheory.PeakWeight.eta_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:11.744435+00:00
 -- url     : https://prove2.me/theorems/1c6240f9-8a66-5c3b-b359-b9d179a9129f

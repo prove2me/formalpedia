@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_37.Thm_GlobalTheory_PlaceComponent_mix_act
 -- name    : GlobalTheory.PlaceComponent.mix_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:28.762827+00:00
 -- url     : https://prove2.me/theorems/e13796b8-5229-5f39-a5ee-9f29b86a9680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c2.Thm_GlobalTheory_LevelCompare_serMul_add
 -- name    : GlobalTheory.LevelCompare.serMul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:09.596458+00:00
 -- url     : https://prove2.me/theorems/87c29bef-6cd9-583e-9002-aa1b175d470d

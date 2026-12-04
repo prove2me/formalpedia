@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3f.Thm_GlobalTheory_RelPtLift_upUni_mul
 -- name    : GlobalTheory.RelPtLift.upUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:01.09613+00:00
 -- url     : https://prove2.me/theorems/773f287f-c67b-598f-a0a8-deb298d14b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_30.Thm_GlobalTheory_KerStd_AdBas_exists_intBasis
 -- name    : GlobalTheory.KerStd.AdBas.exists_intBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:05.725557+00:00
 -- url     : https://prove2.me/theorems/ea30e2fd-ae71-59e6-954b-e36cf4bab85d

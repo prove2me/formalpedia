@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ed.Thm_GlobalTheory_DecTransport_decLow_holds
 -- name    : GlobalTheory.DecTransport.decLow_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:17.844811+00:00
 -- url     : https://prove2.me/theorems/34edfed2-1aad-51b1-9a40-bd8ed278329f

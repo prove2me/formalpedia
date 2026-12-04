@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fd.Thm_StableFees_UserGain_gain_le_spacing
 -- name    : StableFees.UserGain.gain_le_spacing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:35:23.650451+00:00
 -- url     : https://prove2.me/theorems/fdfda160-6380-41cb-be5e-a56a7c87410e

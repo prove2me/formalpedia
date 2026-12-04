@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_ProjVar_Var_HasVal_neg
 -- name    : GlobalTheory.ProjVar.Var.HasVal.neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:54:27.710271+00:00
 -- url     : https://prove2.me/theorems/2bccd3bc-cc37-5de9-be3c-826eafa0d6e0

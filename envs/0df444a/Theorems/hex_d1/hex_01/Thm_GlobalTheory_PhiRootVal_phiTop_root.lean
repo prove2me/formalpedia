@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_01.Thm_GlobalTheory_PhiRootVal_phiTop_root
 -- name    : GlobalTheory.PhiRootVal.phiTop_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:26.60809+00:00
 -- url     : https://prove2.me/theorems/d1016adb-0e27-54b3-9047-80fd0e461e60

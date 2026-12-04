@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e4.Thm_GlobalTheory_PsCo_PcEF_stKData_of
 -- name    : GlobalTheory.PsCo.PcEF.stKData_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:11.26795+00:00
 -- url     : https://prove2.me/theorems/ffe46d90-b0f3-5688-a8c2-ab80c1e13706

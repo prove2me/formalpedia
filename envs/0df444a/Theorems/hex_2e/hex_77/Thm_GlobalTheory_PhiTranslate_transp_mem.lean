@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_77.Thm_GlobalTheory_PhiTranslate_transp_mem
 -- name    : GlobalTheory.PhiTranslate.transp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:10.464516+00:00
 -- url     : https://prove2.me/theorems/2e774578-fc0c-51e8-bf84-8a475ab303ae

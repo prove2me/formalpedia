@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_80.Thm_GlobalTheory_WinLift_tau_dvd_sigma
 -- name    : GlobalTheory.WinLift.tau_dvd_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:56.003464+00:00
 -- url     : https://prove2.me/theorems/de8005a5-6d0b-52c1-a83a-a1583da1bbc1

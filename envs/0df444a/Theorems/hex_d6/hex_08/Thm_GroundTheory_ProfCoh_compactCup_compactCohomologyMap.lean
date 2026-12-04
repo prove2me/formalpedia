@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_08.Thm_GroundTheory_ProfCoh_compactCup_compactCohomologyMap
 -- name    : GroundTheory.ProfCoh.compactCup_compactCohomologyMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:55.795743+00:00
 -- url     : https://prove2.me/theorems/d608048b-8bc5-5fc5-bd3e-f76b0fdec5cc

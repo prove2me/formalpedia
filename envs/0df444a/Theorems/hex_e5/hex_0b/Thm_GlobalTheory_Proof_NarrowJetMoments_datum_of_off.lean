@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0b.Thm_GlobalTheory_Proof_NarrowJetMoments_datum_of_off
 -- name    : GlobalTheory.Proof.NarrowJetMoments.datum_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:45.81329+00:00
 -- url     : https://prove2.me/theorems/e50b4ede-ac5e-5a7a-bb54-e16cc6ac593f

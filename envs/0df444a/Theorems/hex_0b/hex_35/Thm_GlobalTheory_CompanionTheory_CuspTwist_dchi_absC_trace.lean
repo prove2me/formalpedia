@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_35.Thm_GlobalTheory_CompanionTheory_CuspTwist_dchi_absC_trace
 -- name    : GlobalTheory.CompanionTheory.CuspTwist.dchi_absC_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:54.354756+00:00
 -- url     : https://prove2.me/theorems/0b35f858-3dd4-55c2-b895-c3d4fc655cc8

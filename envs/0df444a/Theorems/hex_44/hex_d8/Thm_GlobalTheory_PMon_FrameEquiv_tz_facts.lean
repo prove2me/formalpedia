@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d8.Thm_GlobalTheory_PMon_FrameEquiv_tz_facts
 -- name    : GlobalTheory.PMon.FrameEquiv.tz_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:21:45.751035+00:00
 -- url     : https://prove2.me/theorems/44d81b1b-56c1-5545-a12a-02c1739ae0e0

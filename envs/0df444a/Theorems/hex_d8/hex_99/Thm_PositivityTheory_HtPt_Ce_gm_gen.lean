@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_99.Thm_PositivityTheory_HtPt_Ce_gm_gen
 -- name    : PositivityTheory.HtPt.Ce.gm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:28.919859+00:00
 -- url     : https://prove2.me/theorems/d899406b-1d11-55dc-a011-e5030053fdbe

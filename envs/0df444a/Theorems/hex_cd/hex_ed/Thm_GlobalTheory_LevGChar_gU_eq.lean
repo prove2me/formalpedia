@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ed.Thm_GlobalTheory_LevGChar_gU_eq
 -- name    : GlobalTheory.LevGChar.gU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:18.384704+00:00
 -- url     : https://prove2.me/theorems/cdedb43a-1f73-59ff-866d-c11fa9a08686

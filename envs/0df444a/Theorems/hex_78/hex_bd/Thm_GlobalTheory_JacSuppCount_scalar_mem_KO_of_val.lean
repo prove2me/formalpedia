@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bd.Thm_GlobalTheory_JacSuppCount_scalar_mem_KO_of_val
 -- name    : GlobalTheory.JacSuppCount.scalar_mem_KO_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:53.468105+00:00
 -- url     : https://prove2.me/theorems/78bded97-1828-56c8-9939-1e19cf4221ae

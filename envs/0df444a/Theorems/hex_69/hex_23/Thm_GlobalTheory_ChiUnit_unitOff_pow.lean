@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_23.Thm_GlobalTheory_ChiUnit_unitOff_pow
 -- name    : GlobalTheory.ChiUnit.unitOff_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:41.089494+00:00
 -- url     : https://prove2.me/theorems/69235a8c-af08-5d4e-9869-7e6383185fab

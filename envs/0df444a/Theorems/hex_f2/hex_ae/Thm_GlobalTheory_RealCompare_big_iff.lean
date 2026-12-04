@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ae.Thm_GlobalTheory_RealCompare_big_iff
 -- name    : GlobalTheory.RealCompare.big_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:41.447183+00:00
 -- url     : https://prove2.me/theorems/f2ae460d-876c-5002-84bc-2f15ee32ba1c

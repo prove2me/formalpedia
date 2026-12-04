@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_80.Thm_GlobalTheory_PMon_solve_mon_phi_fil
 -- name    : GlobalTheory.PMon.solve_mon_phi_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:20.723371+00:00
 -- url     : https://prove2.me/theorems/928090e3-4f95-5719-a98f-f231fef6a88f

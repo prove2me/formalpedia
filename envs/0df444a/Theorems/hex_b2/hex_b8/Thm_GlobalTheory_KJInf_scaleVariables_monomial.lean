@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b8.Thm_GlobalTheory_KJInf_scaleVariables_monomial
 -- name    : GlobalTheory.KJInf.scaleVariables_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:50.110032+00:00
 -- url     : https://prove2.me/theorems/b2b84998-7237-5516-bbee-2efa0f75dfc6

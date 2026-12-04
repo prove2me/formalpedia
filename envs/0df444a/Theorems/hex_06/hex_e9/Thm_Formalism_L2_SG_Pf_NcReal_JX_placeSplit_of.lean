@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_Formalism_L2_SG_Pf_NcReal_JX_placeSplit_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.placeSplit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:01:12.349095+00:00
 -- url     : https://prove2.me/theorems/06e9f556-6167-5e30-8ad1-6464e4e7459d

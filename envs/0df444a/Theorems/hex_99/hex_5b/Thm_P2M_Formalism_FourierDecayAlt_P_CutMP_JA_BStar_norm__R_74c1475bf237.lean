@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5b.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_norm__R_74c1475bf237
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_norm__R_74c1475bf237
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:41.662639+00:00
 -- url     : https://prove2.me/theorems/995bfee6-17b3-52b1-aa1f-30a400e91313

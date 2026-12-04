@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_52.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_VtMove_vtOver_move
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.VtMove.vtOver_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:07:46.47114+00:00
 -- url     : https://prove2.me/theorems/8e5240df-c4ca-58a0-9c87-6d9f410e17f6

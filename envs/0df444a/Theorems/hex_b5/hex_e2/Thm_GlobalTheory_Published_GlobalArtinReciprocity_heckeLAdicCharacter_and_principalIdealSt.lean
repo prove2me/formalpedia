@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e2.Thm_GlobalTheory_Published_GlobalArtinReciprocity_heckeLAdicCharacter_and_principalIdealSt
 -- name    : GlobalTheory.Published.GlobalArtinReciprocity.heckeLAdicCharacter_and_principalIdealSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:51:31.331493+00:00
 -- url     : https://prove2.me/theorems/b5e272ed-cc06-5ed3-b8f2-cfef2e8fe361

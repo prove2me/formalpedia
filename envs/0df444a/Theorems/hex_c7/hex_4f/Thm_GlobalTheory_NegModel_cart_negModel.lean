@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4f.Thm_GlobalTheory_NegModel_cart_negModel
 -- name    : GlobalTheory.NegModel.cart_negModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:23.262371+00:00
 -- url     : https://prove2.me/theorems/c74fb332-0ced-5eaf-bdd0-5bfc7e8bb0e8

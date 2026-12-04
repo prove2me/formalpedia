@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e2.Thm_GlobalTheory_IndexAssembly_one_le_PP
 -- name    : GlobalTheory.IndexAssembly.one_le_PP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:40.132891+00:00
 -- url     : https://prove2.me/theorems/5de2bfdb-048b-5e29-944d-425c127c7c4e

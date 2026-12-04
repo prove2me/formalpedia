@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b3.Thm_GlobalTheory_PsCo_PcEF_intertwiner_preserves_highestWeight
 -- name    : GlobalTheory.PsCo.PcEF.intertwiner_preserves_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:48.302685+00:00
 -- url     : https://prove2.me/theorems/b6b3cc21-1764-5aea-a074-67dd0ed1b3a6

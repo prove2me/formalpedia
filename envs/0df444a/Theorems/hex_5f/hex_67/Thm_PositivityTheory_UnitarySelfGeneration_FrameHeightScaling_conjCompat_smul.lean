@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_67.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_conjCompat_smul
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.conjCompat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:24.668475+00:00
 -- url     : https://prove2.me/theorems/5f67b5c1-4f53-5458-bdbb-b28552ade08c

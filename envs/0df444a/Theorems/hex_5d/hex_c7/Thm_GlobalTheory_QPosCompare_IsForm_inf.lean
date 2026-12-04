@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c7.Thm_GlobalTheory_QPosCompare_IsForm_inf
 -- name    : GlobalTheory.QPosCompare.IsForm.inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:46:27.562052+00:00
 -- url     : https://prove2.me/theorems/5dc7d997-4ccb-5968-81df-46035b83d2a3

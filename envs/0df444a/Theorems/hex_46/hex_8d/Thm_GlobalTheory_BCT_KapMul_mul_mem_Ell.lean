@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8d.Thm_GlobalTheory_BCT_KapMul_mul_mem_Ell
 -- name    : GlobalTheory.BCT.KapMul.mul_mem_Ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:11.810014+00:00
 -- url     : https://prove2.me/theorems/468dfdb9-df60-5c78-9238-7c7a6922766f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b3.Thm_GlobalTheory_T_row_representatives_up_to_frame_adapted_isometry
 -- name    : GlobalTheory.T.row_representatives_up_to_frame_adapted_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:26.538665+00:00
 -- url     : https://prove2.me/theorems/fcb3820a-c26c-56cc-8cc1-d09f5ff5b900

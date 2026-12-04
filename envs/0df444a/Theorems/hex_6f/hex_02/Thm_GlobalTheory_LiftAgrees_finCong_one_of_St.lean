@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_02.Thm_GlobalTheory_LiftAgrees_finCong_one_of_St
 -- name    : GlobalTheory.LiftAgrees.finCong_one_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:25:00.159185+00:00
 -- url     : https://prove2.me/theorems/6f02cc11-fbc1-58b3-aa65-a91e8677d334

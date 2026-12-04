@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2b.Thm_GlobalTheory_LocGlobAll_Model_Compat_unram_iff
 -- name    : GlobalTheory.LocGlobAll.Model.Compat.unram_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:36:15.311459+00:00
 -- url     : https://prove2.me/theorems/272b2d74-82bf-567d-a011-271e000a391b

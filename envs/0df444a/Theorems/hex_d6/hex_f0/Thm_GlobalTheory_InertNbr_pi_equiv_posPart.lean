@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f0.Thm_GlobalTheory_InertNbr_pi_equiv_posPart
 -- name    : GlobalTheory.InertNbr.pi_equiv_posPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:24.657563+00:00
 -- url     : https://prove2.me/theorems/d6f086cd-f7ba-5fcb-9a34-45bf86b6db0d

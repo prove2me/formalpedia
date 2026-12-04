@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_GlobalTheory_Per_ThetaAut_actHom_tPt
 -- name    : GlobalTheory.Per.ThetaAut.actHom_tPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:06:29.892488+00:00
 -- url     : https://prove2.me/theorems/9330cc72-9fb3-5eb1-9670-5672fb7c1602

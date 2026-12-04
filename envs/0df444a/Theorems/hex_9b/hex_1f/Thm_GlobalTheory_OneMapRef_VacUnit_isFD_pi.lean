@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1f.Thm_GlobalTheory_OneMapRef_VacUnit_isFD_pi
 -- name    : GlobalTheory.OneMapRef.VacUnit.isFD_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:14.375678+00:00
 -- url     : https://prove2.me/theorems/9b1fa98f-fe4e-5489-ae3a-931098bb67be

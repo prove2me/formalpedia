@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8e.Thm_GlobalTheory_HubX_exists_hubData
 -- name    : GlobalTheory.HubX.exists_hubData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:14.116924+00:00
 -- url     : https://prove2.me/theorems/c68eef0d-2a5c-5282-a286-9876c8d02572

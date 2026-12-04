@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0a.Thm_GlobalTheory_SubstMod_order_pow_sub_pow
 -- name    : GlobalTheory.SubstMod.order_pow_sub_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:06.237924+00:00
 -- url     : https://prove2.me/theorems/410aafa4-dbc3-5737-bd82-358d78f6fe99

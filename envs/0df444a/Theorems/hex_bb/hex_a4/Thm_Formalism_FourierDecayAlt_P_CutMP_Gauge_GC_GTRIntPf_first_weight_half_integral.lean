@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a4.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_GTRIntPf_first_weight_half_integral
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.GTRIntPf.first_weight_half_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:42.374539+00:00
 -- url     : https://prove2.me/theorems/bba4b411-668a-52a6-a6ae-50000de54fbf

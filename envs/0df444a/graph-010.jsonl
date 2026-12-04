@@ -96348,8 +96348,8 @@
 {"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_HasFourierRankCost", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_QueryCircuit_finalState", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_hardOracle", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signAvg", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signObj", "via": ["statement"]}
+{"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signAvg", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signObj", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_Zstat", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_alpha", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_muMinus", "via": ["statement"]}
@@ -96528,8 +96528,8 @@
 {"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_InChamber", "via": ["statement"]}
 {"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_IsCanonicalDecomposition", "via": ["statement"]}
 {"parent": "FowlerLSQC.Canonical.exists_real_orthogonal_diagonalization", "child": "FowlerLSQC_Canonical_magicQ", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_magicQ", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["statement"]}
+{"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_magicQ", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["statement"]}
 {"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_singleQubitExp", "via": ["statement"]}
 {"parent": "FowlerLSQC.Canonical.nonlocalGate_shift_half_pi", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["statement"]}

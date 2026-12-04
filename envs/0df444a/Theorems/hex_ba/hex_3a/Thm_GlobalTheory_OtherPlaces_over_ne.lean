@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3a.Thm_GlobalTheory_OtherPlaces_over_ne
 -- name    : GlobalTheory.OtherPlaces.over_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:38.931939+00:00
 -- url     : https://prove2.me/theorems/ba3aae01-a897-52dd-9a4e-fc8be6879a7c

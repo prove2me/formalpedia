@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1b.Thm_GlobalTheory_CompanionTheory_CMMirror_isHt_inv
 -- name    : GlobalTheory.CompanionTheory.CMMirror.isHt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:34.729187+00:00
 -- url     : https://prove2.me/theorems/a21b83b7-6ad4-5e12-ac1e-7cbc1c94335e

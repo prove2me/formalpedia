@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_89.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmW_omV_of_open
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmW.omV_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:34:37.500038+00:00
 -- url     : https://prove2.me/theorems/e0890a21-9096-5605-a89c-91f8d5aa6cec

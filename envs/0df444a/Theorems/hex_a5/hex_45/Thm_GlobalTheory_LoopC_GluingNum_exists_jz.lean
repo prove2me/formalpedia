@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_45.Thm_GlobalTheory_LoopC_GluingNum_exists_jz
 -- name    : GlobalTheory.LoopC.GluingNum.exists_jz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:52.05301+00:00
 -- url     : https://prove2.me/theorems/a5455e07-13f3-530f-9e35-78cd59e6b454

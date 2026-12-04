@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_Formalism_FourierDecayAlt_P_pullback_support
 -- name    : Formalism.FourierDecayAlt.P.pullback_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:37.939537+00:00
 -- url     : https://prove2.me/theorems/75102328-b971-566c-b501-f5b1fb06056b

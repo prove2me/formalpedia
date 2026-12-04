@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_GlobalTheory_KJInf_isCompact_entries_le_one
 -- name    : GlobalTheory.KJInf.isCompact_entries_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:01.520588+00:00
 -- url     : https://prove2.me/theorems/1b1dc4bc-6938-53b8-a290-d2db607ead52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ea.Thm_GlobalTheory_T_isHermitianNondegenerate_neg_traceZero_smul_inv_skewHermitian
 -- name    : GlobalTheory.T.isHermitianNondegenerate_neg_traceZero_smul_inv_skewHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:14.798009+00:00
 -- url     : https://prove2.me/theorems/41ea020e-fa84-5b92-87c9-69bf1e70ab93

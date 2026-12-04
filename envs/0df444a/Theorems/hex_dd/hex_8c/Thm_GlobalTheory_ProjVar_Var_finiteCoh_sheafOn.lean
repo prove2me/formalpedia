@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8c.Thm_GlobalTheory_ProjVar_Var_finiteCoh_sheafOn
 -- name    : GlobalTheory.ProjVar.Var.finiteCoh_sheafOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:37:56.753184+00:00
 -- url     : https://prove2.me/theorems/dd8c0b10-6ad1-5eb5-8c1b-2ea92203cb62

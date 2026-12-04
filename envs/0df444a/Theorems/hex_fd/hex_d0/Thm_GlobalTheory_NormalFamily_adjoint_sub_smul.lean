@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d0.Thm_GlobalTheory_NormalFamily_adjoint_sub_smul
 -- name    : GlobalTheory.NormalFamily.adjoint_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:40:25.297486+00:00
 -- url     : https://prove2.me/theorems/fdd0aee7-6502-579b-bede-a167364d1a14

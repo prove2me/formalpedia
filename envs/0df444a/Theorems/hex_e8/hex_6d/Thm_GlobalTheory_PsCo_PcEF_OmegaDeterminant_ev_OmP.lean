@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_GlobalTheory_PsCo_PcEF_OmegaDeterminant_ev_OmP
 -- name    : GlobalTheory.PsCo.PcEF.OmegaDeterminant.ev_OmP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:32.284482+00:00
 -- url     : https://prove2.me/theorems/e86d73a1-df9c-5cdc-be2a-e3a5c6ab1a63

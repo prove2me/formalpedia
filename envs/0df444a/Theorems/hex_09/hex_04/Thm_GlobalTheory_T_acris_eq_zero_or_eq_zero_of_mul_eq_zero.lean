@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_04.Thm_GlobalTheory_T_acris_eq_zero_or_eq_zero_of_mul_eq_zero
 -- name    : GlobalTheory.T.acris_eq_zero_or_eq_zero_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:20:27.871496+00:00
 -- url     : https://prove2.me/theorems/09048f25-c8de-5942-8acb-4c1e5f49add1

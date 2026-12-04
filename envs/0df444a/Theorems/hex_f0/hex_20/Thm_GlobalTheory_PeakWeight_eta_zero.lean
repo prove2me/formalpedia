@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_20.Thm_GlobalTheory_PeakWeight_eta_zero
 -- name    : GlobalTheory.PeakWeight.eta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:39.376381+00:00
 -- url     : https://prove2.me/theorems/f0205afb-ed20-51f5-85f7-c4409759f0d6

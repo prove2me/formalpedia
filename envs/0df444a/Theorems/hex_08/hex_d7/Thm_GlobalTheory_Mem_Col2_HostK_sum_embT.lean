@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d7.Thm_GlobalTheory_Mem_Col2_HostK_sum_embT
 -- name    : GlobalTheory.Mem.Col2.HostK.sum_embT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:05.864636+00:00
 -- url     : https://prove2.me/theorems/08d7476f-7c99-5bae-a63c-71f1f56f0e86

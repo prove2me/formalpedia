@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_55.Thm_GlobalTheory_LiftOther_proj_eq_comp
 -- name    : GlobalTheory.LiftOther.proj_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:28.315478+00:00
 -- url     : https://prove2.me/theorems/84553ca6-77c9-598e-a9c9-7cfc79ae4cb1

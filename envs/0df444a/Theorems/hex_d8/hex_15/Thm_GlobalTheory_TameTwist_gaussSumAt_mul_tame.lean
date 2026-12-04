@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_15.Thm_GlobalTheory_TameTwist_gaussSumAt_mul_tame
 -- name    : GlobalTheory.TameTwist.gaussSumAt_mul_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:27:51.558911+00:00
 -- url     : https://prove2.me/theorems/d8150ff5-1d5d-5d94-9bb0-e78290f14fe0

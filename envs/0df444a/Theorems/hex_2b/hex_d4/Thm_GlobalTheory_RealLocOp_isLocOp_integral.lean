@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d4.Thm_GlobalTheory_RealLocOp_isLocOp_integral
 -- name    : GlobalTheory.RealLocOp.isLocOp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:12.188919+00:00
 -- url     : https://prove2.me/theorems/2bd4e4e7-3111-5d5d-819a-269410c2c05a

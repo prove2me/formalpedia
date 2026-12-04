@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f1.Thm_GlobalTheory_StandardGramVectors_exists_auxiliaryHyperbolicVectors
 -- name    : GlobalTheory.StandardGramVectors.exists_auxiliaryHyperbolicVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:23:36.669779+00:00
 -- url     : https://prove2.me/theorems/7ef1d030-663d-5f27-b1e0-709223b81788

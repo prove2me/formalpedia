@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_52.Thm_GlobalTheory_TwOrbConj_map_conj_self
 -- name    : GlobalTheory.TwOrbConj.map_conj_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:10.417343+00:00
 -- url     : https://prove2.me/theorems/765298c4-d7fc-5b12-9410-d60dc3d738f5

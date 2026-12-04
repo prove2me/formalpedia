@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_07.Thm_GroundTheory_PAdicHodge_APFData_le_F_of_mem
 -- name    : GroundTheory.PAdicHodge.APFData.le_F_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:09.635635+00:00
 -- url     : https://prove2.me/theorems/1e07d3d5-aebb-5c01-a62c-38df5dbd533c

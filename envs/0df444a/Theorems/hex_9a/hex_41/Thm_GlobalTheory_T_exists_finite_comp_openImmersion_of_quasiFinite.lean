@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_41.Thm_GlobalTheory_T_exists_finite_comp_openImmersion_of_quasiFinite
 -- name    : GlobalTheory.T.exists_finite_comp_openImmersion_of_quasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:29:23.948871+00:00
 -- url     : https://prove2.me/theorems/9a4190ce-2c42-4226-b57c-af7ef33fa5da

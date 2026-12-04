@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5f.Thm_GlobalTheory_SepCech_aug_comm
 -- name    : GlobalTheory.SepCech.aug_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:34.622941+00:00
 -- url     : https://prove2.me/theorems/6d5f20e8-761d-512d-8d68-4df28cf9d841

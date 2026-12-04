@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f6.Thm_GlobalTheory_QuotRational_map_conjTranspose_twist
 -- name    : GlobalTheory.QuotRational.map_conjTranspose_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:05.008184+00:00
 -- url     : https://prove2.me/theorems/95f63a0d-0101-5d13-95db-276a1b508889

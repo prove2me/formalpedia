@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a8.Thm_GlobalTheory_RowIndex_sigI_mem
 -- name    : GlobalTheory.RowIndex.sigI_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:52.969629+00:00
 -- url     : https://prove2.me/theorems/e8a8bac6-ceeb-53b7-9fff-17e8049ee96b

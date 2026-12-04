@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3b.Thm_GlobalTheory_MemN_exists_units_orderOf_eq
 -- name    : GlobalTheory.MemN.exists_units_orderOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:05.682479+00:00
 -- url     : https://prove2.me/theorems/1d3b2c06-77dc-564d-bea5-c7da680bd083

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0e.Thm_GlobalTheory_Mem_Col2_Splice_adAt_pullV_congr
 -- name    : GlobalTheory.Mem.Col2.Splice.adAt_pullV_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:08.523312+00:00
 -- url     : https://prove2.me/theorems/0b0e05f2-291e-5bd9-ace0-de10a7034658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_07.Thm_PositivityTheory_RL_Up_Meta_covD
 -- name    : PositivityTheory.RL.Up.Meta.covD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:17.317149+00:00
 -- url     : https://prove2.me/theorems/9507e572-0981-57c5-ab8a-0246101df869

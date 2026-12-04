@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4e.Thm_GlobalTheory_NLink_twist_kills_selmer
 -- name    : GlobalTheory.NLink.twist_kills_selmer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:16.936668+00:00
 -- url     : https://prove2.me/theorems/a94e1312-d0d3-5fa8-8d53-dd40c63b7fed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7e.Thm_GlobalTheory_NormPullExp_rig_val
 -- name    : GlobalTheory.NormPullExp.rig_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:36.725486+00:00
 -- url     : https://prove2.me/theorems/877ecd07-1a16-57e2-a3a4-7bdff45f07a4

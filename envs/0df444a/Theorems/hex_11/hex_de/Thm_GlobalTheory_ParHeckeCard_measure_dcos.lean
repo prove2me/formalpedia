@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_GlobalTheory_ParHeckeCard_measure_dcos
 -- name    : GlobalTheory.ParHeckeCard.measure_dcos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:46.27163+00:00
 -- url     : https://prove2.me/theorems/11de2d0c-2b11-5f87-b16c-2d048a6fbe1b

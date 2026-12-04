@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4f.Thm_GlobalTheory_Mem_WtPar_univ_map_eq_range
 -- name    : GlobalTheory.Mem.WtPar.univ_map_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:00.346505+00:00
 -- url     : https://prove2.me/theorems/d64f2872-f594-5c50-9b7a-1df6bca54f64

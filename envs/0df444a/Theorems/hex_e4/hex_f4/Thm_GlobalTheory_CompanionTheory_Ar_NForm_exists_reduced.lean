@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_NForm_exists_reduced
 -- name    : GlobalTheory.CompanionTheory.Ar.NForm.exists_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:16:08.672748+00:00
 -- url     : https://prove2.me/theorems/e4f4fdab-a3a1-5cea-87e7-c46f5ce74df8

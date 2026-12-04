@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_be.Thm_GradSampling_Conv_lemma_2_1
 -- name    : GradSampling.Conv.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:48:27.836114+00:00
 -- url     : https://prove2.me/theorems/3abed632-fe97-4717-aed3-3694b1bd0a28

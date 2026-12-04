@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_08.Thm_GlobalTheory_PsCo_PcEF_UF_sumTypes_inner
 -- name    : GlobalTheory.PsCo.PcEF.UF.sumTypes_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:54:19.863623+00:00
 -- url     : https://prove2.me/theorems/1e080b99-bafc-552f-8d57-39342b1a536e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e3.Thm_GlobalTheory_PMon_period_resScalars
 -- name    : GlobalTheory.PMon.period_resScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:10.392184+00:00
 -- url     : https://prove2.me/theorems/63e36e0d-96d3-5cf5-9fd5-27590a7e4c87

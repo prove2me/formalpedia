@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_76.Thm_P2M_Riemann_LabelTwistMultipliesRootsOfTameLabels_main
 -- name    : P2M_Riemann_LabelTwistMultipliesRootsOfTameLabels_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:44:09.648152+00:00
 -- url     : https://prove2.me/theorems/cc761d38-be17-5032-a01d-e9f23cba8485

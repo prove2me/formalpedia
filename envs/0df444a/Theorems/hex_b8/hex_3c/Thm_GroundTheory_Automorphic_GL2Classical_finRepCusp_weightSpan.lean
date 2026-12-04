@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_GroundTheory_Automorphic_GL2Classical_finRepCusp_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.finRepCusp_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:44.265478+00:00
 -- url     : https://prove2.me/theorems/b83cd261-e501-59d0-9fc2-50ef41b50d1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4d.Thm_GlobalTheory_SobFrame_prod_conj_inv
 -- name    : GlobalTheory.SobFrame.prod_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:34:12.626408+00:00
 -- url     : https://prove2.me/theorems/194d2d3b-53da-5e71-9b28-d0ac88affb20

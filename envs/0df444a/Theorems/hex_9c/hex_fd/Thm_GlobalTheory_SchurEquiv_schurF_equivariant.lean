@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fd.Thm_GlobalTheory_SchurEquiv_schurF_equivariant
 -- name    : GlobalTheory.SchurEquiv.schurF_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:32:07.651631+00:00
 -- url     : https://prove2.me/theorems/9cfdb1a0-f065-5954-a31f-0a46c7321906

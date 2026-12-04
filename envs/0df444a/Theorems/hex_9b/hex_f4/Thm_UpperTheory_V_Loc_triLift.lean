@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f4.Thm_UpperTheory_V_Loc_triLift
 -- name    : UpperTheory.V.Loc.triLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:10:00.288751+00:00
 -- url     : https://prove2.me/theorems/9bf4173c-4b95-5c70-a96e-045e5e336efc

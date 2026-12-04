@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b8.Thm_GlobalTheory_RealGeo_peterson_norm_independent_of_unitary_character
 -- name    : GlobalTheory.RealGeo.peterson_norm_independent_of_unitary_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:18.163667+00:00
 -- url     : https://prove2.me/theorems/b6b87aae-9681-5c1a-9ac1-d466bb4528c1

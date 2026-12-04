@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_48.Thm_GlobalTheory_QuotExist_quot_exists
 -- name    : GlobalTheory.QuotExist.quot_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:01.51685+00:00
 -- url     : https://prove2.me/theorems/66482647-f0c8-5e9a-a8b4-0e7c8e46ed3a

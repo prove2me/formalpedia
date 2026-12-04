@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b6.Thm_GroundTheory_ProfCoh_GLevel_le_def
 -- name    : GroundTheory.ProfCoh.GLevel.le_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:24.294486+00:00
 -- url     : https://prove2.me/theorems/71b6fe05-f360-51f5-8240-33ec160243e3

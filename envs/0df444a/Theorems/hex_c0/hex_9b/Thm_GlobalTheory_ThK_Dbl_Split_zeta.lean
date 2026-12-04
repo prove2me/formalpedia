@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9b.Thm_GlobalTheory_ThK_Dbl_Split_zeta
 -- name    : GlobalTheory.ThK.Dbl.Split.zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:55.615583+00:00
 -- url     : https://prove2.me/theorems/c09bb8f4-d646-5c5b-badf-c45fdbbb4eeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_eb.Thm_GlobalTheory_Orb_tensor_mul_translate
 -- name    : GlobalTheory.Orb.tensor_mul_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:45:57.632744+00:00
 -- url     : https://prove2.me/theorems/83eb3c86-528f-578c-bf13-e4d369ff7487

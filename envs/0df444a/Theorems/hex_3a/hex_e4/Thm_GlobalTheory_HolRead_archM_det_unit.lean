@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e4.Thm_GlobalTheory_HolRead_archM_det_unit
 -- name    : GlobalTheory.HolRead.archM_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:27.885889+00:00
 -- url     : https://prove2.me/theorems/3ae4d2af-9772-5b17-9dc4-72c321e47b8a

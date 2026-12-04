@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6b.Thm_GlobalTheory_DRMat_exists_period_matrix_of_isDR
 -- name    : GlobalTheory.DRMat.exists_period_matrix_of_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:13:48.667551+00:00
 -- url     : https://prove2.me/theorems/dc6b2894-de9f-5272-985b-c78e00cd93c9

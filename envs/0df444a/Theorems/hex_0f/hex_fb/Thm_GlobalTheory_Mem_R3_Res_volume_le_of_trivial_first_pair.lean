@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fb.Thm_GlobalTheory_Mem_R3_Res_volume_le_of_trivial_first_pair
 -- name    : GlobalTheory.Mem.R3.Res.volume_le_of_trivial_first_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:35.795574+00:00
 -- url     : https://prove2.me/theorems/0ffb7154-f2a9-5440-ac56-46cc81cf48aa

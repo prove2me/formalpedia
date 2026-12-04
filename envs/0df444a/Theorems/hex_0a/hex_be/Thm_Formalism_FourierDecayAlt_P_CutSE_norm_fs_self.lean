@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_be.Thm_Formalism_FourierDecayAlt_P_CutSE_norm_fs_self
 -- name    : Formalism.FourierDecayAlt.P.CutSE.norm_fs_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:54.64779+00:00
 -- url     : https://prove2.me/theorems/0abec7b7-51ec-5583-af3c-8fed30f3fabd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_09.Thm_GlobalTheory_PMon_UnrDeg_exists_moved
 -- name    : GlobalTheory.PMon.UnrDeg.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:40.642509+00:00
 -- url     : https://prove2.me/theorems/5209d25f-e8dd-50da-983f-60e3f987bec4

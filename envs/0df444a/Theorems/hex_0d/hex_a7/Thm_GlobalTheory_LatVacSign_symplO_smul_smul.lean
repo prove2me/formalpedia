@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a7.Thm_GlobalTheory_LatVacSign_symplO_smul_smul
 -- name    : GlobalTheory.LatVacSign.symplO_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:36.325615+00:00
 -- url     : https://prove2.me/theorems/0da7224a-4868-5b5a-bd19-aaf9af3b99c1

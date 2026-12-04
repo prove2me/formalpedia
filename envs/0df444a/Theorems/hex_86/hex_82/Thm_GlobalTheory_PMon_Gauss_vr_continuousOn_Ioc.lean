@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_82.Thm_GlobalTheory_PMon_Gauss_vr_continuousOn_Ioc
 -- name    : GlobalTheory.PMon.Gauss.vr_continuousOn_Ioc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:30.44451+00:00
 -- url     : https://prove2.me/theorems/8682219d-d0a9-5c7b-b336-7021edb0ff41

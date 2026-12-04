@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c6.Thm_GlobalTheory_Mem_SRe_ConvStep_kset_inv
 -- name    : GlobalTheory.Mem.SRe.ConvStep.kset_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:41.835747+00:00
 -- url     : https://prove2.me/theorems/d7c618c5-d1e7-591d-8315-659464fd1811

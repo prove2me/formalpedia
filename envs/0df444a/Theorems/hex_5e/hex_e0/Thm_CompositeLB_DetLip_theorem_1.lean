@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e0.Thm_CompositeLB_DetLip_theorem_1
 -- name    : CompositeLB.DetLip.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T05:34:30.394762+00:00
 -- url     : https://prove2.me/theorems/5ee04f93-278b-4b61-b20b-a8871431163d

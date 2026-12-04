@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e8.Thm_GlobalTheory_PSer_Laws_lam_shift
 -- name    : GlobalTheory.PSer.Laws.lam_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:48.262669+00:00
 -- url     : https://prove2.me/theorems/58e83266-1c1d-539d-9303-fd07b792f1bb

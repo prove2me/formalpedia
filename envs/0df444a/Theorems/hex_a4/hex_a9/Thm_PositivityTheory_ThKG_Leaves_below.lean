@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a9.Thm_PositivityTheory_ThKG_Leaves_below
 -- name    : PositivityTheory.ThKG.Leaves.below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:30:22.088486+00:00
 -- url     : https://prove2.me/theorems/a4a957a6-4b9d-52e4-9a39-c4cd7fec17a0

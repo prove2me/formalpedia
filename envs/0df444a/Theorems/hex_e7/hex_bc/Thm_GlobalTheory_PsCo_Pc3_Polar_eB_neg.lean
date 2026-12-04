@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bc.Thm_GlobalTheory_PsCo_Pc3_Polar_eB_neg
 -- name    : GlobalTheory.PsCo.Pc3.Polar.eB_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:32.842481+00:00
 -- url     : https://prove2.me/theorems/e7bcc067-ddf1-5f4f-9f43-3dd455727a1e

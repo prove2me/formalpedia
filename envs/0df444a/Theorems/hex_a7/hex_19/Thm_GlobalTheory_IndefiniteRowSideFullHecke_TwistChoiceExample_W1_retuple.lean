@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_19.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_W1_retuple
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.TwistChoiceExample.W1_retuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:52.749491+00:00
 -- url     : https://prove2.me/theorems/a71921a3-01d2-5227-9d9a-1865020a4414

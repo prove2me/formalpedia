@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_66.Thm_PositivityTheory_RL_Up_hasDerivAt_rhoS
 -- name    : PositivityTheory.RL.Up.hasDerivAt_rhoS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:47:20.533288+00:00
 -- url     : https://prove2.me/theorems/8066eed4-7691-5233-a147-8eccefbfaf24

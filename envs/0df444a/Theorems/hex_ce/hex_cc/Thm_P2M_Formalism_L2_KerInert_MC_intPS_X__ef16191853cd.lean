@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cc.Thm_P2M_Formalism_L2_KerInert_MC_intPS_X__ef16191853cd
 -- name    : P2M_Formalism_L2_KerInert_MC_intPS_X__ef16191853cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:19.628311+00:00
 -- url     : https://prove2.me/theorems/ceccbf50-1d87-51fe-ad32-600c1741d64f

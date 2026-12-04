@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e0.Thm_GlobalTheory_InnerClassSum_finite_stab_of_measure
 -- name    : GlobalTheory.InnerClassSum.finite_stab_of_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:40.23505+00:00
 -- url     : https://prove2.me/theorems/cfe061a0-08e7-5e21-a5c7-1284ac889940

@@ -67880,8 +67880,8 @@
 {"parent": "MoneyBurningTrade_IndependentSurplus_Supplement_JointObjectives", "child": "MoneyBurningTrade_IndependentSurplus_Objectives", "via": ["statement"]}
 {"parent": "MoneyBurningTrade_IndependentSurplus_SymmetricGrid", "child": "MoneyBurningTrade_IndependentSurplus_Grid", "via": ["statement"]}
 {"parent": "MoneyBurningTrade_IndependentSurplus_Thresholds", "child": "MoneyBurningTrade_IndependentSurplus_Grid", "via": ["statement"]}
-{"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Monge", "via": ["statement"]}
-{"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
+{"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}
+{"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Quadrant", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.eq_14", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.eq_4", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.eq_5", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}

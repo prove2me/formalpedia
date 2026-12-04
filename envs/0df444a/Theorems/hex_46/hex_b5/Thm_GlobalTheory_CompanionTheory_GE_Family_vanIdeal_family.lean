@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b5.Thm_GlobalTheory_CompanionTheory_GE_Family_vanIdeal_family
 -- name    : GlobalTheory.CompanionTheory.GE.Family.vanIdeal_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:35.961517+00:00
 -- url     : https://prove2.me/theorems/46b59ed8-fde8-5b2d-ac0f-4a31b45bea00

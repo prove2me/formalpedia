@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4e.Thm_GlobalTheory_LiftLevel_tens_quot_finite
 -- name    : GlobalTheory.LiftLevel.tens_quot_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:22.89876+00:00
 -- url     : https://prove2.me/theorems/164e9165-21a2-5d5c-b66b-774db8b7c40e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ef.Thm_GlobalTheory_Models_FamTest_torsion_eq_one
 -- name    : GlobalTheory.Models.FamTest.torsion_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:50.477254+00:00
 -- url     : https://prove2.me/theorems/f1efb91e-0790-548d-b8db-8ac81839285a

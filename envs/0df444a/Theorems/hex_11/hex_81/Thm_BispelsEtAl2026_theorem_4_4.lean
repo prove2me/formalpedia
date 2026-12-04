@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:40:34.388683+00:00
 -- url     : https://prove2.me/theorems/11811a71-f650-5e24-96b2-3bbae8244682
 -- title:
---   $659_2^{(2;t)}$ is a Riesel number
+--   The two-digit-block repdigit 659 (base 2) is a Riesel number
 -- statement:
 --   For every $t$ with $t\equiv1369$ or $t\equiv2599\pmod{2730}$, the $2$-repstring $659_2^{(2;t)}$ is a Riesel number.
 -- source:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_cb.Thm_GlobalTheory_LevelDatum_omega_congr
 -- name    : GlobalTheory.LevelDatum.omega_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:32:07.739667+00:00
 -- url     : https://prove2.me/theorems/decb996b-ad33-5a0b-a4a2-10264e2135bd

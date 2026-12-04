@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fe.Thm_GlobalTheory_TauBalElem_prod_two_single
 -- name    : GlobalTheory.TauBalElem.prod_two_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:06.280322+00:00
 -- url     : https://prove2.me/theorems/55fef846-8016-5f50-b7d4-903759b3b26c

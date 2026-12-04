@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fb.Thm_Gp91_GlobalTheory_T_dual_tensor_cayley_compatible
 -- name    : Gp91.GlobalTheory.T.dual_tensor_cayley_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:32.947151+00:00
 -- url     : https://prove2.me/theorems/64fbfe4d-3f21-5025-a315-5bb09b3d4255

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9e.Thm_GlobalTheory_LeviCut_GridScalarProof_van_Ico_of_range
 -- name    : GlobalTheory.LeviCut.GridScalarProof.van_Ico_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:04.805987+00:00
 -- url     : https://prove2.me/theorems/f69e9761-ea6e-5b22-844d-a1d55ca03560

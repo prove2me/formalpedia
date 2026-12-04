@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2b.Thm_GlobalTheory_PullConst_pull_const_apply
 -- name    : GlobalTheory.PullConst.pull_const_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:46.808726+00:00
 -- url     : https://prove2.me/theorems/7f2bb754-2661-5cbd-b86d-445c2a8e5e63

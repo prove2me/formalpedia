@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_90.Thm_Formalism_L2_G_Cmp_weakApprox_of_approx_and_separation
 -- name    : Formalism.L2.G.Cmp.weakApprox_of_approx_and_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:16:12.857756+00:00
 -- url     : https://prove2.me/theorems/8590be9a-314b-5eac-9e4d-00f99225487e

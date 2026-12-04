@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e3.Thm_GlobalTheory_T_constantTermWeightZero_section_levelOne_formalSum
 -- name    : GlobalTheory.T.constantTermWeightZero_section_levelOne_formalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:15.256875+00:00
 -- url     : https://prove2.me/theorems/d4e39043-0a6c-5bd2-856e-5f555e0f8c15

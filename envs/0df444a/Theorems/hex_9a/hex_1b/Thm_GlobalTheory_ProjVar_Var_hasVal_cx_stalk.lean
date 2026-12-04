@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1b.Thm_GlobalTheory_ProjVar_Var_hasVal_cx_stalk
 -- name    : GlobalTheory.ProjVar.Var.hasVal_cx_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:54:24.843479+00:00
 -- url     : https://prove2.me/theorems/9a1b4ccb-91a2-5a5a-b5ed-258e76248d35

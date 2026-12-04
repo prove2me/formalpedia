@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cd.Thm_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of_hironaka
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.stokes_of_hironaka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:35.758334+00:00
 -- url     : https://prove2.me/theorems/d7cd9d64-8ad8-5ae1-990d-a2efb2a513d3

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:17.019348+00:00
 -- url     : https://prove2.me/theorems/ba7db770-e253-53c2-b228-5cd095732e0e
 -- title:
---   $18107_2^{(t)}$ is a Riesel number for $t\equiv31 \pmod{56}$
+--   The repdigit 18107 (base 2, t copies) is a Riesel number for t ≡ 31 mod 56
 -- statement:
 --   For every $t$ with $t\equiv31\pmod{56}$, the $2$-repinteger $18107_2^{(t)}$ is a Riesel number.
 --

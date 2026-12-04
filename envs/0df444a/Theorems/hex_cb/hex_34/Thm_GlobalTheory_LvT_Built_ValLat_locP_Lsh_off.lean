@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_34.Thm_GlobalTheory_LvT_Built_ValLat_locP_Lsh_off
 -- name    : GlobalTheory.LvT.Built.ValLat.locP_Lsh_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:45.182847+00:00
 -- url     : https://prove2.me/theorems/cb3464a9-a5ff-574f-b755-c4076e0b7041

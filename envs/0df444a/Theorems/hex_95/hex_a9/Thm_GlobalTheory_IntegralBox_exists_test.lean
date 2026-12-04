@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a9.Thm_GlobalTheory_IntegralBox_exists_test
 -- name    : GlobalTheory.IntegralBox.exists_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:53:54.584617+00:00
 -- url     : https://prove2.me/theorems/95a925bd-e833-5c8b-88c7-e15bb96a8dfc

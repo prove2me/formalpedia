@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ab.Thm_GlobalTheory_BSP_HeightSInt_exists_lim
 -- name    : GlobalTheory.BSP.HeightSInt.exists_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:28.041918+00:00
 -- url     : https://prove2.me/theorems/cdab295e-8bf1-5e96-bd0d-540cdfff9c89

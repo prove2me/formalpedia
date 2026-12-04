@@ -20783,7 +20783,7 @@
 {"parent": "QZeroSum19.GK.eps_optimal_of_gap", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.GK.eq_3", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
 {"parent": "QZeroSum19.GK.expected_potential_le", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
-{"parent": "QZeroSum19.GK.expected_potential_step", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
+{"parent": "QZeroSum19.GK.expected_potential_step", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
 {"parent": "QZeroSum19.GK.lemma_1", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
 {"parent": "QZeroSum19.GK.lemma_1_anytime", "child": "QZeroSum19_GK_Setting", "via": ["statement"]}
 {"parent": "QZeroSum19.GK.potential_update", "child": "QZeroSum19_GK_Setting", "via": ["solution", "statement"]}
@@ -33194,7 +33194,7 @@
 {"parent": "QuditSymCircuits.FermionLaw.eqs_27_29", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["statement"]}
 {"parent": "QuditSymCircuits.FermionLaw.eqs_C42_C43", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["statement"]}
 {"parent": "QuditSymCircuits.FermionLaw.lemma_3", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["statement"]}
-{"parent": "QuditSymCircuits.FermionLaw.picomp_perm_comm", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["statement"]}
+{"parent": "QuditSymCircuits.FermionLaw.picomp_perm_comm", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["solution", "statement"]}
 {"parent": "QuditSymCircuits.FermionLaw.theorem_2", "child": "QuditSymCircuits_FermionLaw_Model", "via": ["statement"]}
 {"parent": "QuditSymCircuits_FermionLaw_Model", "child": "QAlgorithms_Defs_MatrixMapPositivity", "via": ["statement"]}
 {"parent": "QueryDepthMIS.claim_3_6", "child": "QueryDepthMIS_ell", "via": ["statement"]}

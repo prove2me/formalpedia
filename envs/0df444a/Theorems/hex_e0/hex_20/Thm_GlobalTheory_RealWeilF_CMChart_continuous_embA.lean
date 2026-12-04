@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_20.Thm_GlobalTheory_RealWeilF_CMChart_continuous_embA
 -- name    : GlobalTheory.RealWeilF.CMChart.continuous_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:10.749181+00:00
 -- url     : https://prove2.me/theorems/e020d494-13c9-50ed-8847-dbc51e952d44

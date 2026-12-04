@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_63.Thm_GlobalTheory_OrbitSum_harnack
 -- name    : GlobalTheory.OrbitSum.harnack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:51.76314+00:00
 -- url     : https://prove2.me/theorems/d16337c9-339c-5563-96bf-0a7bb47c061f

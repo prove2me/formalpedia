@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0e.Thm_GlobalTheory_T_invariantIntegral_succ_position_eq_exchange
 -- name    : GlobalTheory.T.invariantIntegral_succ_position_eq_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:16.695487+00:00
 -- url     : https://prove2.me/theorems/080e5e1c-6001-5e32-a37b-093671e3893f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_71.Thm_GlobalTheory_SobFrame_sobCont_rep_of_bound
 -- name    : GlobalTheory.SobFrame.sobCont_rep_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:34:33.439605+00:00
 -- url     : https://prove2.me/theorems/667184c8-a2a5-55e2-a8bc-d91d094ca6a7

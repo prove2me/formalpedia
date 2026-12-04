@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_93.Thm_GlobalTheory_PMon_coef_unr_continuous
 -- name    : GlobalTheory.PMon.coef_unr_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:50:09.991693+00:00
 -- url     : https://prove2.me/theorems/6b93759c-9e21-530a-bef6-8609c54c7a19

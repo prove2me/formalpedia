@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ca.Thm_ContinuousRectangleTilings_RawWholeFingerGeometry_exists_coarse_normal_cuts
 -- name    : ContinuousRectangleTilings.RawWholeFingerGeometry.exists_coarse_normal_cuts
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:18:35.361729+00:00
 -- url     : https://prove2.me/theorems/c9cad6d5-1316-559c-82db-fd64eda19529

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d4.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_injective_two
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.injective_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:56.963855+00:00
 -- url     : https://prove2.me/theorems/5dd4dcfc-ac81-52ed-8c65-d69e764a4e81

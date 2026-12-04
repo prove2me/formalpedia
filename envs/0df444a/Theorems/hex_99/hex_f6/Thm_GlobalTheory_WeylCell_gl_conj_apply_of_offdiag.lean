@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f6.Thm_GlobalTheory_WeylCell_gl_conj_apply_of_offdiag
 -- name    : GlobalTheory.WeylCell.gl_conj_apply_of_offdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:38.260158+00:00
 -- url     : https://prove2.me/theorems/99f60523-883b-5263-a898-134e0dae870b

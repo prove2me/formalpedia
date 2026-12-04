@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6e.Thm_GlobalTheory_ChainStab_map_mem_tensSub
 -- name    : GlobalTheory.ChainStab.map_mem_tensSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:00.704384+00:00
 -- url     : https://prove2.me/theorems/a26e8b94-80b2-5e5a-91b9-bc61199e2295

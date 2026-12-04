@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_db.Thm_GlobalTheory_Mem_Col2_LevFun_mem_baseL
 -- name    : GlobalTheory.Mem.Col2.LevFun.mem_baseL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:14.443353+00:00
 -- url     : https://prove2.me/theorems/3bdbd7e6-99b7-5ed5-92c1-bd4d9f172520

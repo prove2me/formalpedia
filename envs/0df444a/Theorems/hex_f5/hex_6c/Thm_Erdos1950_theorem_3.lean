@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:35:42.226586+00:00
 -- url     : https://prove2.me/theorems/f56cdf37-1569-53d4-8ef8-d3370c494ea2
 -- title:
---   Erdős: an arithmetic progression of odd numbers avoiding $2^k+p$
+--   Erdős: an arithmetic progression of odd numbers avoiding 2^k + p
 -- statement:
 --   There are natural numbers $a$ and $d$ with $d>0$ such that
 --

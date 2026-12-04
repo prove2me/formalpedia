@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ef.Thm_GlobalTheory_T_continuous_one_tmul_latB
 -- name    : GlobalTheory.T.continuous_one_tmul_latB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:21:52.725477+00:00
 -- url     : https://prove2.me/theorems/72ef6965-3725-5101-98f4-664eaaac5b55

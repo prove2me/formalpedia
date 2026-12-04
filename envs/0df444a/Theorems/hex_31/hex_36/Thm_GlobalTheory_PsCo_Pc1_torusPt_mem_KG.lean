@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_36.Thm_GlobalTheory_PsCo_Pc1_torusPt_mem_KG
 -- name    : GlobalTheory.PsCo.Pc1.torusPt_mem_KG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:02.787511+00:00
 -- url     : https://prove2.me/theorems/3136a974-cab8-5b82-b5b4-b44d54d46100

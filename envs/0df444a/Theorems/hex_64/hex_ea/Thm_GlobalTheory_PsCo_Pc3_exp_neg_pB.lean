@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ea.Thm_GlobalTheory_PsCo_Pc3_exp_neg_pB
 -- name    : GlobalTheory.PsCo.Pc3.exp_neg_pB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:52.849614+00:00
 -- url     : https://prove2.me/theorems/64ea5763-3436-598b-bb10-4d75f99a1e33

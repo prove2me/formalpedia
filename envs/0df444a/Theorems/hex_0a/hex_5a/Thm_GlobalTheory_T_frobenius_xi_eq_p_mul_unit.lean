@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_GlobalTheory_T_frobenius_xi_eq_p_mul_unit
 -- name    : GlobalTheory.T.frobenius_xi_eq_p_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:35.513668+00:00
 -- url     : https://prove2.me/theorems/0a5ac151-1bdb-54cd-8c28-b9bcbe358479

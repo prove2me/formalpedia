@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8a.Thm_GlobalTheory_Mem_R3_DefLatBC_orthPr_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.orthPr_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:13.393153+00:00
 -- url     : https://prove2.me/theorems/058a85af-a2d5-5574-999c-432f4396712a

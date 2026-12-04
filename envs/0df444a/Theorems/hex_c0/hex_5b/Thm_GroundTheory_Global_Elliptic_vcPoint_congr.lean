@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5b.Thm_GroundTheory_Global_Elliptic_vcPoint_congr
 -- name    : GroundTheory.Global.Elliptic.vcPoint_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:33.083899+00:00
 -- url     : https://prove2.me/theorems/c05bc4bc-cd14-5ce9-b332-1956fe27ac1b

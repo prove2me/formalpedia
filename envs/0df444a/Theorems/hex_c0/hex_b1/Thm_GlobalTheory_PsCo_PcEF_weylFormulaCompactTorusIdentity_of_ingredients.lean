@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b1.Thm_GlobalTheory_PsCo_PcEF_weylFormulaCompactTorusIdentity_of_ingredients
 -- name    : GlobalTheory.PsCo.PcEF.weylFormulaCompactTorusIdentity_of_ingredients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:24.442839+00:00
 -- url     : https://prove2.me/theorems/c0b1015b-64fd-5ef1-a72a-8da5aa434078

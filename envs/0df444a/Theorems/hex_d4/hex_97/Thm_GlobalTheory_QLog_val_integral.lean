@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_97.Thm_GlobalTheory_QLog_val_integral
 -- name    : GlobalTheory.QLog.val_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:43.067732+00:00
 -- url     : https://prove2.me/theorems/d49764c0-270a-5eff-8128-5752541a9d4e

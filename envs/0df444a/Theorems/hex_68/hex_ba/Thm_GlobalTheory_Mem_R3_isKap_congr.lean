@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ba.Thm_GlobalTheory_Mem_R3_isKap_congr
 -- name    : GlobalTheory.Mem.R3.isKap_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:42.974631+00:00
 -- url     : https://prove2.me/theorems/68bae09b-d6bf-5599-aaf0-409e10fbd37f

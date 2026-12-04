@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1d.Thm_GroundTheory_ProfCoh_exists_level_factor
 -- name    : GroundTheory.ProfCoh.exists_level_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:48.91657+00:00
 -- url     : https://prove2.me/theorems/131d5e64-71ac-5716-b6fd-2285359d6898

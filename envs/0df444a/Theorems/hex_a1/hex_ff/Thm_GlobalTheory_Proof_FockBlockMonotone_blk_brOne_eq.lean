@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ff.Thm_GlobalTheory_Proof_FockBlockMonotone_blk_brOne_eq
 -- name    : GlobalTheory.Proof.FockBlockMonotone.blk_brOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:09.077318+00:00
 -- url     : https://prove2.me/theorems/a1ffdc86-2d1c-57b0-8f2e-a235d783d52b

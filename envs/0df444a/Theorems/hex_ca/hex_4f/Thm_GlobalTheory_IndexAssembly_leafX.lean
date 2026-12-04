@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4f.Thm_GlobalTheory_IndexAssembly_leafX
 -- name    : GlobalTheory.IndexAssembly.leafX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:18.246275+00:00
 -- url     : https://prove2.me/theorems/ca4fcad6-a56a-5fd2-9fc8-c062e491e58d

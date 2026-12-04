@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_GlobalTheory_Mem_Col2_DiaCl_cl_smul_eq
 -- name    : GlobalTheory.Mem.Col2.DiaCl.cl_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:56.798481+00:00
 -- url     : https://prove2.me/theorems/8a48a0f3-9b13-5729-811d-76c85d499638

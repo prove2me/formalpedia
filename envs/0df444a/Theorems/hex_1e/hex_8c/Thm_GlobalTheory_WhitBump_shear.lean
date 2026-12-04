@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8c.Thm_GlobalTheory_WhitBump_shear
 -- name    : GlobalTheory.WhitBump.shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:21.92417+00:00
 -- url     : https://prove2.me/theorems/1e8cd587-6476-5fdb-b876-da8a55ea1b2b

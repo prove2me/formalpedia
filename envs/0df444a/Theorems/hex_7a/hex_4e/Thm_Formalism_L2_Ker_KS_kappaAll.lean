@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4e.Thm_Formalism_L2_Ker_KS_kappaAll
 -- name    : Formalism.L2.Ker.KS.kappaAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:51.282678+00:00
 -- url     : https://prove2.me/theorems/7a4e3050-cbe9-5895-b323-2f486cfe6cda

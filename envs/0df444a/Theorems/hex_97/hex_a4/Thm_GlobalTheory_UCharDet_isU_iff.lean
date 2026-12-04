@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a4.Thm_GlobalTheory_UCharDet_isU_iff
 -- name    : GlobalTheory.UCharDet.isU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:11:15.446898+00:00
 -- url     : https://prove2.me/theorems/97a45706-c21f-5000-8dd6-ce6f02624314

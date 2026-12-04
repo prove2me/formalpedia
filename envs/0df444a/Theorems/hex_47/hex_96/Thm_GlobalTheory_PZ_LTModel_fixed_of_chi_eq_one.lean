@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_96.Thm_GlobalTheory_PZ_LTModel_fixed_of_chi_eq_one
 -- name    : GlobalTheory.PZ.LTModel.fixed_of_chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:02.992716+00:00
 -- url     : https://prove2.me/theorems/47968eb1-bff7-540f-88be-b503ccb1f7c6

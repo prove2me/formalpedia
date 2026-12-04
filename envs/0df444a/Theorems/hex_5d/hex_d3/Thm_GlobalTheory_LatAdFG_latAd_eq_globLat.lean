@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d3.Thm_GlobalTheory_LatAdFG_latAd_eq_globLat
 -- name    : GlobalTheory.LatAdFG.latAd_eq_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:37.70565+00:00
 -- url     : https://prove2.me/theorems/5dd3ed8c-bff6-5c2c-98de-f0bad3746d66

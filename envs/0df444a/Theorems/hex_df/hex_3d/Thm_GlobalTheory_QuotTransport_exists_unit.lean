@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3d.Thm_GlobalTheory_QuotTransport_exists_unit
 -- name    : GlobalTheory.QuotTransport.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:56:52.091898+00:00
 -- url     : https://prove2.me/theorems/df3d2692-3aab-5cdf-b324-b2b8ef2086fa

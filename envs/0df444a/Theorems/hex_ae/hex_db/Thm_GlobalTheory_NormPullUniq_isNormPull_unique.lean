@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_db.Thm_GlobalTheory_NormPullUniq_isNormPull_unique
 -- name    : GlobalTheory.NormPullUniq.isNormPull_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:51.854644+00:00
 -- url     : https://prove2.me/theorems/aedbd4fb-c9a2-527f-a231-92afe0798a07

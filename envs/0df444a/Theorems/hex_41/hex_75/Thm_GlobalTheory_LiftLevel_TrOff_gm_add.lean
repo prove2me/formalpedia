@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_75.Thm_GlobalTheory_LiftLevel_TrOff_gm_add
 -- name    : GlobalTheory.LiftLevel.TrOff.gm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:18.512396+00:00
 -- url     : https://prove2.me/theorems/4175cd30-67c0-5a52-8f3f-fc44a2ef2623

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e9.Thm_GlobalTheory_PdPlace_pD_nonempty
 -- name    : GlobalTheory.PdPlace.pD_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:41.512858+00:00
 -- url     : https://prove2.me/theorems/8ae993d5-1f03-5f4d-bdbb-7cfd64492265

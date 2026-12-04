@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f3.Thm_GlobalTheory_InertNbr_count_posPart
 -- name    : GlobalTheory.InertNbr.count_posPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:03.535754+00:00
 -- url     : https://prove2.me/theorems/ddf320df-7da7-5311-a6f7-83fcf269d2b1

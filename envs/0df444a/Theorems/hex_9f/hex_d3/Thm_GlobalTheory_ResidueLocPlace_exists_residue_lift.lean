@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d3.Thm_GlobalTheory_ResidueLocPlace_exists_residue_lift
 -- name    : GlobalTheory.ResidueLocPlace.exists_residue_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:33:36.224616+00:00
 -- url     : https://prove2.me/theorems/9fd3624a-7657-5566-888a-8cb276e3841a

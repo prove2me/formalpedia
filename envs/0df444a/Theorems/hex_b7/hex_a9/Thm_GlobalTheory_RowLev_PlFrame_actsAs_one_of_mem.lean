@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_GlobalTheory_RowLev_PlFrame_actsAs_one_of_mem
 -- name    : GlobalTheory.RowLev.PlFrame.actsAs_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:53.234356+00:00
 -- url     : https://prove2.me/theorems/b7a99fac-3526-57ca-ac25-e1ad7bcf24e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8f.Thm_GlobalTheory_Mem_SRe_re_FeqF
 -- name    : GlobalTheory.Mem.SRe.re_FeqF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:18:13.327934+00:00
 -- url     : https://prove2.me/theorems/c68f8f04-1151-5f6e-8a47-97a9343de0d8

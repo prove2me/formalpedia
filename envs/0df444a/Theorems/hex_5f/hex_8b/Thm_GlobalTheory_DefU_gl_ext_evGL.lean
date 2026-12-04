@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8b.Thm_GlobalTheory_DefU_gl_ext_evGL
 -- name    : GlobalTheory.DefU.gl_ext_evGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:15.169571+00:00
 -- url     : https://prove2.me/theorems/5f8bdb30-1a77-5a96-8949-65c430ee4ddf

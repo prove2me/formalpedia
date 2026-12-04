@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ee.Thm_P2M_GroundTheory_Heights__Theta_WmSysEquiv_det_glEquiv_3426bc5b6ee6
 -- name    : P2M_GroundTheory_Heights__Theta_WmSysEquiv_det_glEquiv_3426bc5b6ee6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:57.092483+00:00
 -- url     : https://prove2.me/theorems/b3ee427e-7a5e-58ab-9b1f-11f4bc65a692

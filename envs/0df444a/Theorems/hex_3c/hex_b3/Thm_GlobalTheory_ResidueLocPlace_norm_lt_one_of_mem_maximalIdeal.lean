@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b3.Thm_GlobalTheory_ResidueLocPlace_norm_lt_one_of_mem_maximalIdeal
 -- name    : GlobalTheory.ResidueLocPlace.norm_lt_one_of_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:52.53351+00:00
 -- url     : https://prove2.me/theorems/3cb39d23-fd72-5882-91f8-855d7b42ee33

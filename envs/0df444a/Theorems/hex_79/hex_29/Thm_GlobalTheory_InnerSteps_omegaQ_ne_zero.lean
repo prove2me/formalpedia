@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_29.Thm_GlobalTheory_InnerSteps_omegaQ_ne_zero
 -- name    : GlobalTheory.InnerSteps.omegaQ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:12.227803+00:00
 -- url     : https://prove2.me/theorems/792986b8-b694-573e-aa19-71d978fa0172

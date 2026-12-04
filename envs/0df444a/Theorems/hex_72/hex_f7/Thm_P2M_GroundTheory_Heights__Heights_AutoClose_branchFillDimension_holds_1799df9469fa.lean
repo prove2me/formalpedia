@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_branchFillDimension_holds_1799df9469fa
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_branchFillDimension_holds_1799df9469fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:40:25.406151+00:00
 -- url     : https://prove2.me/theorems/72f71a94-ba07-5ac9-9e22-710dcb0bfb88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c6.Thm_GlobalTheory_QPosCompare_IsForm_orthogonal
 -- name    : GlobalTheory.QPosCompare.IsForm.orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:34.22048+00:00
 -- url     : https://prove2.me/theorems/35c6aff9-4b2e-5599-ad94-bc4abf433a1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8c.Thm_GlobalTheory_SecTensor_isLocalizedModule_mulTensor
 -- name    : GlobalTheory.SecTensor.isLocalizedModule_mulTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:20.90419+00:00
 -- url     : https://prove2.me/theorems/718ced22-2c56-53e0-8e90-b7aaee19aa36

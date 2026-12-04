@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_77.Thm_GlobalTheory_Mem_LatGood_rho_rat
 -- name    : GlobalTheory.Mem.LatGood.rho_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:36.166397+00:00
 -- url     : https://prove2.me/theorems/80775479-d3ad-51eb-80d4-65770f259dcd

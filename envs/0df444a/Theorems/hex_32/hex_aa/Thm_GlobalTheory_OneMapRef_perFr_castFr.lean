@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_aa.Thm_GlobalTheory_OneMapRef_perFr_castFr
 -- name    : GlobalTheory.OneMapRef.perFr_castFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:52.06717+00:00
 -- url     : https://prove2.me/theorems/32aab7c0-0a12-5e0e-9ce8-cda5f4474b78

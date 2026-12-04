@@ -4116,7 +4116,7 @@
 {"parent": "LewensteinGreedy.Competitive.lemma_6_2", "child": "LewensteinGreedy_Competitive_Greedy", "via": ["statement"]}
 {"parent": "LewensteinGreedy.Competitive.lemma_6_2", "child": "LewensteinGreedy_Competitive_Quotient", "via": ["statement"]}
 {"parent": "LewensteinGreedy.Competitive.lemma_6_2", "child": "LewensteinGreedy_Competitive_TouchModel", "via": ["statement"]}
-{"parent": "LewensteinGreedy.Competitive.lemma_6_3", "child": "LewensteinGreedy_Competitive_Geometry", "via": ["statement"]}
+{"parent": "LewensteinGreedy.Competitive.lemma_6_3", "child": "LewensteinGreedy_Competitive_Geometry", "via": ["solution", "statement"]}
 {"parent": "LewensteinGreedy.Competitive.theorem_1_1", "child": "LewensteinGreedy_Competitive_Greedy", "via": ["statement"]}
 {"parent": "LewensteinGreedy.Competitive.theorem_1_1", "child": "LewensteinGreedy_Competitive_TouchModel", "via": ["statement"]}
 {"parent": "LewensteinGreedy.Competitive.theorem_1_1", "child": "SplayDynOpt_IsBSTOn", "via": ["statement"]}
@@ -17345,8 +17345,8 @@
 {"parent": "LiquidWelfareFPA.aggregate_bound", "child": "LiquidWelfareFPA_LW", "via": ["statement"]}
 {"parent": "LiquidWelfareFPA.aggregate_bound", "child": "LiquidWelfareFPA_LWstar", "via": ["statement"]}
 {"parent": "LiquidWelfareFPA.aggregate_bound", "child": "LiquidWelfareFPA_cfun", "via": ["statement"]}
-{"parent": "LiquidWelfareFPA.eq_12", "child": "LiquidWelfareFPA_gamma0", "via": ["statement"]}
-{"parent": "LiquidWelfareFPA.eq_12", "child": "LiquidWelfareFPA_lam2", "via": ["statement"]}
+{"parent": "LiquidWelfareFPA.eq_12", "child": "LiquidWelfareFPA_gamma0", "via": ["solution", "statement"]}
+{"parent": "LiquidWelfareFPA.eq_12", "child": "LiquidWelfareFPA_lam2", "via": ["solution", "statement"]}
 {"parent": "LiquidWelfareFPA.eq_2", "child": "LiquidWelfareFPA_CR", "via": ["statement"]}
 {"parent": "LiquidWelfareFPA.eq_2", "child": "LiquidWelfareFPA_IsTieRule", "via": ["statement"]}
 {"parent": "LiquidWelfareFPA.eq_2", "child": "LiquidWelfareFPA_cfun", "via": ["statement"]}
@@ -23963,8 +23963,8 @@
 {"parent": "LocalConjugacy_Targets", "child": "LocalConjugacy_Examples", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.case_I", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.case_II", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_interp", "via": ["statement"]}
+{"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
+{"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_interp", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_GoodEvent", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.eq_EC_16", "child": "LocalDOvS_SUS_histAt", "via": ["statement"]}
@@ -24909,7 +24909,7 @@
 {"parent": "LockingAccInfo.lemma5_conditional_entropy_bound", "child": "LockingAccInfo_conditionalEntropy", "via": ["statement"]}
 {"parent": "LockingAccInfo.lemma5_conditional_entropy_bound", "child": "LockingAccInfo_lemma5POVM", "via": ["statement"]}
 {"parent": "LockingAccInfo.lemma5_conditional_entropy_bound", "child": "LockingAccInfo_outcomeEntropy", "via": ["statement"]}
-{"parent": "LockingAccInfo.lemma6_pauliString", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["statement"]}
+{"parent": "LockingAccInfo.lemma6_pauliString", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["solution", "statement"]}
 {"parent": "LockingAccInfo_conditionalEntropy", "child": "QAlgorithms_Papers_Independent_Dependency50_P07", "via": ["statement"]}
 {"parent": "LockingAccInfo_keyEnsemble", "child": "LockingAccInfo_lockState", "via": ["statement"]}
 {"parent": "LockingAccInfo_keyEnsemble", "child": "QAlgorithms_Papers_Independent_Dependency50_P07", "via": ["statement"]}
@@ -25789,7 +25789,7 @@
 {"parent": "LogSupermodularBIS.Main.Supplement.lemma_A_6", "child": "LogSupermodularBIS_Main_Supplement_FiniteChoice", "via": ["statement"]}
 {"parent": "LogSupermodularBIS.Main.Supplement.theorem_A_1", "child": "LogSupermodularBIS_Main_Supplement_BitTasks", "via": ["statement"]}
 {"parent": "LogSupermodularBIS.Main.bipartite_counting_sampling", "child": "LogSupermodularBIS_Main_Algorithms", "via": ["statement"]}
-{"parent": "LogSupermodularBIS.Main.lemma_3_2", "child": "LogSupermodularBIS_Main_Interaction", "via": ["statement"]}
+{"parent": "LogSupermodularBIS.Main.lemma_3_2", "child": "LogSupermodularBIS_Main_Interaction", "via": ["solution", "statement"]}
 {"parent": "LogSupermodularBIS.Main.lemma_3_3", "child": "LogSupermodularBIS_Main_Interaction", "via": ["statement"]}
 {"parent": "LogSupermodularBIS.Main.lemma_3_6", "child": "LogSupermodularBIS_Main_Variational", "via": ["statement"]}
 {"parent": "LogSupermodularBIS.Main.lemma_4_2", "child": "LogSupermodularBIS_Main_Interaction", "via": ["solution", "statement"]}
@@ -31637,7 +31637,7 @@
 {"parent": "MHSpectralGap.GlobalLip.proposition_2_6", "child": "MHSpectralGap_GlobalLip_Wasserstein", "via": ["statement"]}
 {"parent": "MHSpectralGap.GlobalLip.theorem_2_12", "child": "MHSpectralGap_GlobalLip_Assumptions", "via": ["statement"]}
 {"parent": "MHSpectralGap.GlobalLip.theorem_2_12", "child": "MHSpectralGap_GlobalLip_Wasserstein", "via": ["statement"]}
-{"parent": "MHSpectralGap.LocalLip.lemma_3_5_i", "child": "MHSpectralGap_LocalLip_PathMetric", "via": ["statement"]}
+{"parent": "MHSpectralGap.LocalLip.lemma_3_5_i", "child": "MHSpectralGap_LocalLip_PathMetric", "via": ["solution", "statement"]}
 {"parent": "MHSpectralGap.LocalLip.lemma_3_5_ii", "child": "MHSpectralGap_LocalLip_PathMetric", "via": ["statement"]}
 {"parent": "MHSpectralGap.LocalLip.lemma_3_5_iii", "child": "MHSpectralGap_LocalLip_PCN", "via": ["statement"]}
 {"parent": "MHSpectralGap.LocalLip.lemma_3_5_iii", "child": "MHSpectralGap_LocalLip_PathMetric", "via": ["statement"]}

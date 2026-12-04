@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_28.Thm_GlobalTheory_LevelCompare_coeff_mem_of_graded
 -- name    : GlobalTheory.LevelCompare.coeff_mem_of_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:58.846957+00:00
 -- url     : https://prove2.me/theorems/f328736b-8f8d-5f3e-9c78-6cb7e4d3e9c5

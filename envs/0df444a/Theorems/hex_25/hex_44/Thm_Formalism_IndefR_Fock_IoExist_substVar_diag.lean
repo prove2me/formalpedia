@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_Formalism_IndefR_Fock_IoExist_substVar_diag
 -- name    : Formalism.IndefR.Fock.IoExist.substVar_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:03:26.125851+00:00
 -- url     : https://prove2.me/theorems/25446cd0-a1f3-59e6-a7b5-0869c46efc70

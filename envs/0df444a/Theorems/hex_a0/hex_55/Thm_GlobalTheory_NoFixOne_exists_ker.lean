@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_55.Thm_GlobalTheory_NoFixOne_exists_ker
 -- name    : GlobalTheory.NoFixOne.exists_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:37.228755+00:00
 -- url     : https://prove2.me/theorems/a055febe-1fb7-54ce-a86f-caba819b793a

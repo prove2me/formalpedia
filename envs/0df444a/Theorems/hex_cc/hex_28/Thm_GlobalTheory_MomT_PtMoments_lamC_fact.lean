@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_28.Thm_GlobalTheory_MomT_PtMoments_lamC_fact
 -- name    : GlobalTheory.MomT.PtMoments.lamC_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:11.926983+00:00
 -- url     : https://prove2.me/theorems/cc280aa7-7a73-5a14-a199-9b3130c99fee

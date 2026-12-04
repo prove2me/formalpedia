@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e9.Thm_GlobalTheory_MixedCross_sec_eq_of_thick
 -- name    : GlobalTheory.MixedCross.sec_eq_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:08.585662+00:00
 -- url     : https://prove2.me/theorems/4ae9bd3d-b759-5135-9bd6-e97c0f071c78

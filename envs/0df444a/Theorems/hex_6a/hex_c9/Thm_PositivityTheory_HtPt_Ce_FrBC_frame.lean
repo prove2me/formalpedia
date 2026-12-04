@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c9.Thm_PositivityTheory_HtPt_Ce_FrBC_frame
 -- name    : PositivityTheory.HtPt.Ce.FrBC.frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:44.832787+00:00
 -- url     : https://prove2.me/theorems/6ac96fa4-c409-54c7-b609-17e3bfc74056

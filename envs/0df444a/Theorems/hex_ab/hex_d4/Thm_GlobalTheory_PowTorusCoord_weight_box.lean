@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d4.Thm_GlobalTheory_PowTorusCoord_weight_box
 -- name    : GlobalTheory.PowTorusCoord.weight_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:54.6249+00:00
 -- url     : https://prove2.me/theorems/abd44a13-01e6-59c8-9812-6e17b0e68d1f

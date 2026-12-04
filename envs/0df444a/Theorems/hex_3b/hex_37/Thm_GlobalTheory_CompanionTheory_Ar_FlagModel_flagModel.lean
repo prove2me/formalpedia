@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_FlagModel_flagModel
 -- name    : GlobalTheory.CompanionTheory.Ar.FlagModel.flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:46:40.307292+00:00
 -- url     : https://prove2.me/theorems/3b376e4d-b1bb-58b7-9394-2252fa3033a2

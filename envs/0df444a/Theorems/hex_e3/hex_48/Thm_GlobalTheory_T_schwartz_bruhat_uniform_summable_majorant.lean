@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_48.Thm_GlobalTheory_T_schwartz_bruhat_uniform_summable_majorant
 -- name    : GlobalTheory.T.schwartz_bruhat_uniform_summable_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:32.877488+00:00
 -- url     : https://prove2.me/theorems/e34825c0-a14f-5982-906b-e70540b1a77e

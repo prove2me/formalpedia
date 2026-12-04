@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_96.Thm_Formalism_FourierDecayAlt_P_CutEX_MkCptPf_mkCpt
 -- name    : Formalism.FourierDecayAlt.P.CutEX.MkCptPf.mkCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:48:14.078577+00:00
 -- url     : https://prove2.me/theorems/e5961b60-468c-5dfa-92d2-d0cb691410ee

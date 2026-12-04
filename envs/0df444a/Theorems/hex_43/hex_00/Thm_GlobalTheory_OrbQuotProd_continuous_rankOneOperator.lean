@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_00.Thm_GlobalTheory_OrbQuotProd_continuous_rankOneOperator
 -- name    : GlobalTheory.OrbQuotProd.continuous_rankOneOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:56.077228+00:00
 -- url     : https://prove2.me/theorems/4300f41f-b479-50e3-b159-46d48263255d

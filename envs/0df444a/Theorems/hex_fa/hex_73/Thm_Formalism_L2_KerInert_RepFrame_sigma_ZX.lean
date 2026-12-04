@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_73.Thm_Formalism_L2_KerInert_RepFrame_sigma_ZX
 -- name    : Formalism.L2.KerInert.RepFrame.sigma_ZX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:57.843627+00:00
 -- url     : https://prove2.me/theorems/fa73bef3-2f8b-5a5a-bd1c-a92b860099ac

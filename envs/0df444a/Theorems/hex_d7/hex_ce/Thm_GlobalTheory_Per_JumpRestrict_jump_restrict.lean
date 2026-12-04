@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ce.Thm_GlobalTheory_Per_JumpRestrict_jump_restrict
 -- name    : GlobalTheory.Per.JumpRestrict.jump_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:18.427517+00:00
 -- url     : https://prove2.me/theorems/d7ce2926-5f44-598d-be91-d7895987fbb6

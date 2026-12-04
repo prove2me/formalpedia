@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b8.Thm_GlobalTheory_T_pow_dvd_eval_trunc_of_high_order
 -- name    : GlobalTheory.T.pow_dvd_eval_trunc_of_high_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:26.176411+00:00
 -- url     : https://prove2.me/theorems/46b87cdc-b4a6-5a03-9391-3fb091a2fa44

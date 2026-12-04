@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4d.Thm_GlobalTheory_InertRank_coeff_mem
 -- name    : GlobalTheory.InertRank.coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:18.055141+00:00
 -- url     : https://prove2.me/theorems/224ddd16-fc9c-5f47-9a8a-b54c2fea88ff

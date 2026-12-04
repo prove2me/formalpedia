@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_00.Thm_Tw_LatVacArith_psi_fin_rat
 -- name    : Tw.LatVacArith.psi_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:21.143506+00:00
 -- url     : https://prove2.me/theorems/cd00017e-61e7-5bb2-acb6-050670a966e7

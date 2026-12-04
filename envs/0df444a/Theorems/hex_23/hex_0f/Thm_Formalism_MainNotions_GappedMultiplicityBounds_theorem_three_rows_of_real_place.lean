@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0f.Thm_Formalism_MainNotions_GappedMultiplicityBounds_theorem_three_rows_of_real_place
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.theorem_three_rows_of_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:18.857533+00:00
 -- url     : https://prove2.me/theorems/230f572c-cf71-5c56-a089-76c9162cede8

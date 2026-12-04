@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2e.Thm_GlobalTheory_T_exists_smul_eq_of_forall_dual_dvd
 -- name    : GlobalTheory.T.exists_smul_eq_of_forall_dual_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:40.204405+00:00
 -- url     : https://prove2.me/theorems/a32ee899-20ae-5db5-9cbd-06c342cb6b65

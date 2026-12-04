@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_57.Thm_GlobalTheory_OneMapRef_VacUnit_norm_sq_gauss_prod
 -- name    : GlobalTheory.OneMapRef.VacUnit.norm_sq_gauss_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:53.134383+00:00
 -- url     : https://prove2.me/theorems/7857c357-d4fc-5dd2-853a-5dfcf83c0b5c

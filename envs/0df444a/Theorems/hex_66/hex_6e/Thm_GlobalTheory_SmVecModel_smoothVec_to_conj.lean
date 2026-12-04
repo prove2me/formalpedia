@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6e.Thm_GlobalTheory_SmVecModel_smoothVec_to_conj
 -- name    : GlobalTheory.SmVecModel.smoothVec_to_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:33:01.073626+00:00
 -- url     : https://prove2.me/theorems/666e1a79-0540-5b09-95cb-9c1a9f64db48

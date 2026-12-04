@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fe.Thm_GlobalTheory_KFinStable_range_restr
 -- name    : GlobalTheory.KFinStable.range_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:56.850123+00:00
 -- url     : https://prove2.me/theorems/c5fe8559-cef8-5b47-ba06-7de821d9f164

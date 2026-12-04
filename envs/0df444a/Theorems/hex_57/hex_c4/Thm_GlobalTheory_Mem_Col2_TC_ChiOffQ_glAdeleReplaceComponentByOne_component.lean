@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c4.Thm_GlobalTheory_Mem_Col2_TC_ChiOffQ_glAdeleReplaceComponentByOne_component
 -- name    : GlobalTheory.Mem.Col2.TC.ChiOffQ.glAdeleReplaceComponentByOne_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:20:29.675387+00:00
 -- url     : https://prove2.me/theorems/57c4ab20-d3c9-55bd-9963-611904114566

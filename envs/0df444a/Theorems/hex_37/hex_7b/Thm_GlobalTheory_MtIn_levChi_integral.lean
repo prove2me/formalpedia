@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7b.Thm_GlobalTheory_MtIn_levChi_integral
 -- name    : GlobalTheory.MtIn.levChi_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:30:45.02972+00:00
 -- url     : https://prove2.me/theorems/377bf605-e725-538f-9985-45c4ca9395fb

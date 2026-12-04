@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ca.Thm_GlobalTheory_T_unipotent_translation_measure_preserving
 -- name    : GlobalTheory.T.unipotent_translation_measure_preserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:00.457885+00:00
 -- url     : https://prove2.me/theorems/8cca4049-1906-528c-91e9-411e92ce4dd7

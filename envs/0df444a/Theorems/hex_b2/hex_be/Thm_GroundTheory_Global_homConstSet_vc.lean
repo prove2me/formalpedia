@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_be.Thm_GroundTheory_Global_homConstSet_vc
 -- name    : GroundTheory.Global.homConstSet_vc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:27.21749+00:00
 -- url     : https://prove2.me/theorems/b2be34ca-99ea-50d5-89b6-be445b4efef9

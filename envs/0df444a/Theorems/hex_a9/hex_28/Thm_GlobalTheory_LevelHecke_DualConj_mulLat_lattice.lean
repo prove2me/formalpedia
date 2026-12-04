@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_28.Thm_GlobalTheory_LevelHecke_DualConj_mulLat_lattice
 -- name    : GlobalTheory.LevelHecke.DualConj.mulLat_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:05.68478+00:00
 -- url     : https://prove2.me/theorems/a928da9f-eda1-5985-8315-eed9cb599e67

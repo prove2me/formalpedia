@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d2.Thm_GlobalTheory_PlaceRed_mem_max_iff
 -- name    : GlobalTheory.PlaceRed.mem_max_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:53.58456+00:00
 -- url     : https://prove2.me/theorems/93d2e242-8474-5e13-9b1b-15c4db661d77

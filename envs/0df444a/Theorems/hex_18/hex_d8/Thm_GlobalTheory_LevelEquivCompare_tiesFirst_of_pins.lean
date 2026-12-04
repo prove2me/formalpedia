@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d8.Thm_GlobalTheory_LevelEquivCompare_tiesFirst_of_pins
 -- name    : GlobalTheory.LevelEquivCompare.tiesFirst_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:35:11.749857+00:00
 -- url     : https://prove2.me/theorems/18d86b33-550f-5ca6-b93c-afe450b792c4

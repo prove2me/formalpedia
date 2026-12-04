@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7b.Thm_GlobalTheory_OneEmbeddingProbe_adelAut_of_dominant
 -- name    : GlobalTheory.OneEmbeddingProbe.adelAut_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:21:07.721792+00:00
 -- url     : https://prove2.me/theorems/9e7bf828-3eca-57bb-96fe-1f687cec41d2

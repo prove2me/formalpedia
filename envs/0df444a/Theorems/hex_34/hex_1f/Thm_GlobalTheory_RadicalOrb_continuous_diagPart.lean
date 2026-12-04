@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_GlobalTheory_RadicalOrb_continuous_diagPart
 -- name    : GlobalTheory.RadicalOrb.continuous_diagPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:01.633885+00:00
 -- url     : https://prove2.me/theorems/341faa92-052c-57c7-925a-a349199071c2

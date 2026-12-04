@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c8.Thm_GlobalTheory_QLog_WindowMat_ql_map
 -- name    : GlobalTheory.QLog.WindowMat.ql_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:07.602409+00:00
 -- url     : https://prove2.me/theorems/49c88077-456c-57d8-a96c-0250275c3a5b

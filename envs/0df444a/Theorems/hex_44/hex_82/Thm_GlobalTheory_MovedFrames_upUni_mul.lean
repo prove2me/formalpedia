@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_82.Thm_GlobalTheory_MovedFrames_upUni_mul
 -- name    : GlobalTheory.MovedFrames.upUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:20.065458+00:00
 -- url     : https://prove2.me/theorems/448249b0-135c-5f92-a09b-86037e071293

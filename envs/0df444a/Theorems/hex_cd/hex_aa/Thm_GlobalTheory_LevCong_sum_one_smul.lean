@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_aa.Thm_GlobalTheory_LevCong_sum_one_smul
 -- name    : GlobalTheory.LevCong.sum_one_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:29.883511+00:00
 -- url     : https://prove2.me/theorems/cdaa8031-8c31-5bff-b3d2-a82b17e35260

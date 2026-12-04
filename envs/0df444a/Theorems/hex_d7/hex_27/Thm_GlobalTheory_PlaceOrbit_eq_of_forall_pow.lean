@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_GlobalTheory_PlaceOrbit_eq_of_forall_pow
 -- name    : GlobalTheory.PlaceOrbit.eq_of_forall_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:56.213246+00:00
 -- url     : https://prove2.me/theorems/d727c6c7-90a5-5485-9eec-6373bbd8742c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_69.Thm_GlobalTheory_SwapRule_jointHW_swap
 -- name    : GlobalTheory.SwapRule.jointHW_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:01.528841+00:00
 -- url     : https://prove2.me/theorems/0269fa2f-51d9-593f-821c-fa7e0a1fa4cd

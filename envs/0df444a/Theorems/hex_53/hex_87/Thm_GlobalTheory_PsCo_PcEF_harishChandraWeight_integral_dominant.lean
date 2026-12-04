@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_87.Thm_GlobalTheory_PsCo_PcEF_harishChandraWeight_integral_dominant
 -- name    : GlobalTheory.PsCo.PcEF.harishChandraWeight_integral_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:47.310401+00:00
 -- url     : https://prove2.me/theorems/538786aa-67c7-59f7-aa38-51aa585f546b

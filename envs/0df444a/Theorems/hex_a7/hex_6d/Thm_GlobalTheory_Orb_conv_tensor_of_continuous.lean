@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6d.Thm_GlobalTheory_Orb_conv_tensor_of_continuous
 -- name    : GlobalTheory.Orb.conv_tensor_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:23.637297+00:00
 -- url     : https://prove2.me/theorems/a76dfa06-aeed-5174-a97d-a782675c1525

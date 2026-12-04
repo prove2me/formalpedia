@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_BCT_ev_int_exsplit
 -- name    : GlobalTheory.BCT.ev_int_exsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:29.739934+00:00
 -- url     : https://prove2.me/theorems/d6b54c7c-10e6-562e-a535-2cfd3923bb6d

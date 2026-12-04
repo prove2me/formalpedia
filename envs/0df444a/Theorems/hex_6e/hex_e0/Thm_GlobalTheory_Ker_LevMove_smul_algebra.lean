@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e0.Thm_GlobalTheory_Ker_LevMove_smul_algebra
 -- name    : GlobalTheory.Ker.LevMove.smul_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:22.662527+00:00
 -- url     : https://prove2.me/theorems/6ee0bcf4-4b34-5cbd-8119-289e81b38dff

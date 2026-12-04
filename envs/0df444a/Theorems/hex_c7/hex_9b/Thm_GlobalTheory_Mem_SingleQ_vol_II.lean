@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9b.Thm_GlobalTheory_Mem_SingleQ_vol_II
 -- name    : GlobalTheory.Mem.SingleQ.vol_II
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:33.198587+00:00
 -- url     : https://prove2.me/theorems/c79b0772-1bb8-537e-a2c4-6086c733dff2

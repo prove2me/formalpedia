@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_GlobalTheory_PendOf_SecProof_typeV_le_ker
 -- name    : GlobalTheory.PendOf.SecProof.typeV_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:31.418386+00:00
 -- url     : https://prove2.me/theorems/3dfe1b7c-566b-5c0c-9172-3f805f1f4c06

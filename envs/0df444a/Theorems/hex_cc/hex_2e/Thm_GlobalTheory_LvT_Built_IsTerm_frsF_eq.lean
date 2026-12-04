@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2e.Thm_GlobalTheory_LvT_Built_IsTerm_frsF_eq
 -- name    : GlobalTheory.LvT.Built.IsTerm.frsF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:18.246815+00:00
 -- url     : https://prove2.me/theorems/cc2edce6-b811-52bf-9079-be3f018c4500

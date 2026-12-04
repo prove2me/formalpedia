@@ -50618,7 +50618,7 @@
 {"parent": "KLSModular_LevyStochCalc_Probability_ProgressiveCadlag", "child": "KLSModular_LevyStochCalc_Probability_Progressive", "via": ["statement"]}
 {"parent": "KLSModular_LevyStochCalc_Probability_StoppedProgressive", "child": "KLSModular_LevyStochCalc_Probability_Progressive", "via": ["statement"]}
 {"parent": "KLSModular_LevyStochCalc_Probability_TrivialSigma", "child": "KLSModular_LevyStochCalc_Probability_IndepJoin", "via": ["statement"]}
-{"parent": "KLTNuclear.Completion.eq_1_4", "child": "KLTNuclear_Completion_Model", "via": ["statement"]}
+{"parent": "KLTNuclear.Completion.eq_1_4", "child": "KLTNuclear_Completion_Model", "via": ["solution", "statement"]}
 {"parent": "KLTNuclear.Completion.eq_6_2", "child": "KLTNuclear_Completion_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.Completion.lemma_1", "child": "KLTNuclear_Completion_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.Completion.proposition_1", "child": "KLTNuclear_Completion_Model", "via": ["statement"]}
@@ -56145,10 +56145,10 @@
 {"parent": "KelsoCrawford_OneSided_Fictitious", "child": "KelsoCrawford_OneSided_Model", "via": ["statement"]}
 {"parent": "KelsoCrawford_OneSided_Model", "child": "KelsoCrawford_ContinuousCore_Model", "via": ["statement"]}
 {"parent": "KelsoCrawford_Process_Process", "child": "KelsoCrawford_Process_Model", "via": ["statement"]}
-{"parent": "KempeCloning.cloneState_fidelity", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.cloneState_fidelity", "child": "KempeCloning_relFreqA1", "via": ["statement"]}
-{"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_normSq", "via": ["statement"]}
+{"parent": "KempeCloning.cloneState_fidelity", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.cloneState_fidelity", "child": "KempeCloning_relFreqA1", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_normSq", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_cloneState", "via": ["statement"]}
 {"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_evolve", "via": ["statement"]}
 {"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_initState", "via": ["statement"]}
@@ -57758,7 +57758,7 @@
 {"parent": "KieferWolfowitz.Convergence.sq_error_step", "child": "KieferWolfowitz_Convergence_Model", "via": ["statement"]}
 {"parent": "KieferWolfowitz.Convergence.subseq_tendstoInMeasure", "child": "KieferWolfowitz_Convergence_Model", "via": ["solution", "statement"]}
 {"parent": "KieferWolfowitz.Convergence.uplus_lt", "child": "KieferWolfowitz_Convergence_Model", "via": ["solution", "statement"]}
-{"parent": "KikuchiMoore.Moore.lemma_3_2", "child": "KikuchiMoore_Moore_Core", "via": ["statement"]}
+{"parent": "KikuchiMoore.Moore.lemma_3_2", "child": "KikuchiMoore_Moore_Core", "via": ["solution", "statement"]}
 {"parent": "KikuchiMoore.Moore.lemma_3_3", "child": "KikuchiMoore_Moore_Even", "via": ["statement"]}
 {"parent": "KikuchiMoore.Moore.lemma_3_4", "child": "KikuchiMoore_Moore_Even", "via": ["statement"]}
 {"parent": "KikuchiMoore.Moore.lemma_3_5", "child": "KikuchiMoore_Moore_Operators", "via": ["statement"]}

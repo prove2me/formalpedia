@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_45.Thm_GlobalTheory_RowsFinMult_half_le_least
 -- name    : GlobalTheory.RowsFinMult.half_le_least
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:01.831503+00:00
 -- url     : https://prove2.me/theorems/70451b2f-91b8-5521-99fe-ca82be54af7c

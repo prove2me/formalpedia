@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_df.Thm_GlobalTheory_LiftPoint_root_map_eq
 -- name    : GlobalTheory.LiftPoint.root_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:22:08.129855+00:00
 -- url     : https://prove2.me/theorems/57df0213-b57b-5d09-afbd-ed4aef11b21f

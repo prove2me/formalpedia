@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_StringDecomp_iso_unr
 -- name    : GlobalTheory.StringDecomp.iso_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:24:22.81454+00:00
 -- url     : https://prove2.me/theorems/d072f2b3-b081-590a-bc1e-b101d3b5597c

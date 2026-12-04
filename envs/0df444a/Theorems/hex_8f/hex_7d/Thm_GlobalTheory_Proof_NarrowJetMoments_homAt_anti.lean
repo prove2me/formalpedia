@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7d.Thm_GlobalTheory_Proof_NarrowJetMoments_homAt_anti
 -- name    : GlobalTheory.Proof.NarrowJetMoments.homAt_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:20.728636+00:00
 -- url     : https://prove2.me/theorems/8f7d2e21-9181-50e8-820a-3ea80592ef6b

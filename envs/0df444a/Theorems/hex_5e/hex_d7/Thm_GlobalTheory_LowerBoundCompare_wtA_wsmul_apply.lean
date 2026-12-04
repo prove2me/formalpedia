@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d7.Thm_GlobalTheory_LowerBoundCompare_wtA_wsmul_apply
 -- name    : GlobalTheory.LowerBoundCompare.wtA_wsmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:11.684828+00:00
 -- url     : https://prove2.me/theorems/5ed72e54-e862-5166-8df5-044c9d4db34a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_GlobalTheory_LawsFieldChange_goodOf_comp
 -- name    : GlobalTheory.LawsFieldChange.goodOf_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:38.524564+00:00
 -- url     : https://prove2.me/theorems/61484bcd-4420-5979-a703-24db15b496bc

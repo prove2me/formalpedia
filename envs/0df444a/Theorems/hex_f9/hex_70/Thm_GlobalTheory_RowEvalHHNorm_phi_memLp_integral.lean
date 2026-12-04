@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_70.Thm_GlobalTheory_RowEvalHHNorm_phi_memLp_integral
 -- name    : GlobalTheory.RowEvalHHNorm.phi_memLp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:28.631436+00:00
 -- url     : https://prove2.me/theorems/f97062ea-bfc6-57fa-8ca4-930ec4c8597c

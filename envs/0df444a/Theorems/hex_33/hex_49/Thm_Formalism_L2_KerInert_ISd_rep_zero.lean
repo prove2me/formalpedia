@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_49.Thm_Formalism_L2_KerInert_ISd_rep_zero
 -- name    : Formalism.L2.KerInert.ISd.rep_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:20.871622+00:00
 -- url     : https://prove2.me/theorems/33490044-3ec3-5fc1-988b-866aba5164e6

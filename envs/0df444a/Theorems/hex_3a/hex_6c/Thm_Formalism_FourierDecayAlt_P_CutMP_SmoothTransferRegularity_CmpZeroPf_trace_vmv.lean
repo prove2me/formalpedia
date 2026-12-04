@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6c.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_CmpZeroPf_trace_vmv
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.CmpZeroPf.trace_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:13:05.438231+00:00
 -- url     : https://prove2.me/theorems/3a6c4880-c684-5e24-a04b-0d2844f9d817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0d.Thm_PositivityTheory_HtPt_Ce_tanpf_inj_of
 -- name    : PositivityTheory.HtPt.Ce.tanpf_inj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:58.655951+00:00
 -- url     : https://prove2.me/theorems/0c0d1305-277d-57ef-9e1d-7eb6e6e050ae

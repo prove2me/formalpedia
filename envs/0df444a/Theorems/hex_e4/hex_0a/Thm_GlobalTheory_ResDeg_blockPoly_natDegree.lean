@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_GlobalTheory_ResDeg_blockPoly_natDegree
 -- name    : GlobalTheory.ResDeg.blockPoly_natDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:30.234215+00:00
 -- url     : https://prove2.me/theorems/e40ad60d-50c0-5faf-b1f9-4d8585aee533

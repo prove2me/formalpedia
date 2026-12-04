@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a9.Thm_GlobalTheory_OneFormTest_injective_and_rat
 -- name    : GlobalTheory.OneFormTest.injective_and_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:21.872791+00:00
 -- url     : https://prove2.me/theorems/55a9600e-573b-5203-99cc-3bcb80acce50

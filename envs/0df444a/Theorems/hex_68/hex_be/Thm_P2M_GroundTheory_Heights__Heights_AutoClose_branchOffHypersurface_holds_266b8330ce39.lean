@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_be.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_branchOffHypersurface_holds_266b8330ce39
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_branchOffHypersurface_holds_266b8330ce39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:35:05.858345+00:00
 -- url     : https://prove2.me/theorems/68bef07a-4a3d-59e2-a8e6-eed7474816b3

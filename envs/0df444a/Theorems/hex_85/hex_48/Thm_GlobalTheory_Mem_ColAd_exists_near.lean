@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_48.Thm_GlobalTheory_Mem_ColAd_exists_near
 -- name    : GlobalTheory.Mem.ColAd.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:12:41.605517+00:00
 -- url     : https://prove2.me/theorems/8548688d-8561-5d4a-9a45-5098f28d852a

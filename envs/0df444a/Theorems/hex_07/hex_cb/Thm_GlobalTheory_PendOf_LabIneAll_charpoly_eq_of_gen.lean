@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cb.Thm_GlobalTheory_PendOf_LabIneAll_charpoly_eq_of_gen
 -- name    : GlobalTheory.PendOf.LabIneAll.charpoly_eq_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:20.169319+00:00
 -- url     : https://prove2.me/theorems/07cbea1f-3c9f-5513-a155-34d777c459e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ac.Thm_GroundTheory_ProfCoh_mackeyLocalHomotopy_cup
 -- name    : GroundTheory.ProfCoh.mackeyLocalHomotopy_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:27.429259+00:00
 -- url     : https://prove2.me/theorems/dbac850f-0088-5d4e-8f4d-eaade47281df

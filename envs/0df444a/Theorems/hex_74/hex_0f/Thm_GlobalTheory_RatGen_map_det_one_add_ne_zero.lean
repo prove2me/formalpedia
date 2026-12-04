@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0f.Thm_GlobalTheory_RatGen_map_det_one_add_ne_zero
 -- name    : GlobalTheory.RatGen.map_det_one_add_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:35.187608+00:00
 -- url     : https://prove2.me/theorems/740f827d-a36f-57cf-9ba2-74ace956a202

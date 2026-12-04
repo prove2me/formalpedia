@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_GlobalTheory_WeilPower_commVal_pow
 -- name    : GlobalTheory.WeilPower.commVal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:21.240426+00:00
 -- url     : https://prove2.me/theorems/5252d8e6-8fd6-57d3-b51d-b73aeede987e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_05.Thm_GlobalTheory_LvT_Built_Box_pow_dvd_cA
 -- name    : GlobalTheory.LvT.Built.Box.pow_dvd_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:15.10002+00:00
 -- url     : https://prove2.me/theorems/ed059e01-c02f-5c0a-bcda-8e4c289fbdfc

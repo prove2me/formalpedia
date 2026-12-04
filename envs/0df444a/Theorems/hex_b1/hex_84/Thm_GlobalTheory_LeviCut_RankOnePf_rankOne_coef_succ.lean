@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_84.Thm_GlobalTheory_LeviCut_RankOnePf_rankOne_coef_succ
 -- name    : GlobalTheory.LeviCut.RankOnePf.rankOne_coef_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:11.068619+00:00
 -- url     : https://prove2.me/theorems/b184b7a3-3068-581b-8bcf-d2f6e7e9be53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_af.Thm_Formalism_FourierDecayAlt_P5_HerD_waveQQ_castSucc
 -- name    : Formalism.FourierDecayAlt.P5.HerD.waveQQ_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:56:53.431615+00:00
 -- url     : https://prove2.me/theorems/ffafa007-b161-5fc9-8678-933f070dda65

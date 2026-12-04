@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_eb.Thm_GlobalTheory_LevMov_finE_mem_St_of_isMov
 -- name    : GlobalTheory.LevMov.finE_mem_St_of_isMov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:34.625382+00:00
 -- url     : https://prove2.me/theorems/d3ebfef1-1ad4-52bd-954a-d71082c8475f

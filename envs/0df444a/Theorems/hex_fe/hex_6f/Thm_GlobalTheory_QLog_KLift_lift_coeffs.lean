@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6f.Thm_GlobalTheory_QLog_KLift_lift_coeffs
 -- name    : GlobalTheory.QLog.KLift.lift_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:59:46.31649+00:00
 -- url     : https://prove2.me/theorems/fe6f7fb4-e165-5ccf-911e-dd38a5e3a0d4

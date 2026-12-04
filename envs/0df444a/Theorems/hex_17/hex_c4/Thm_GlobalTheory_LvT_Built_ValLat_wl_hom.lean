@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c4.Thm_GlobalTheory_LvT_Built_ValLat_wl_hom
 -- name    : GlobalTheory.LvT.Built.ValLat.wl_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:41.268209+00:00
 -- url     : https://prove2.me/theorems/17c4c958-7001-5613-bb50-b28667490db3

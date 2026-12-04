@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c2.Thm_GroundTheory_ProfCoh_cohomologyCores_H0Iso_inv
 -- name    : GroundTheory.ProfCoh.cohomologyCores_H0Iso_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:45.272727+00:00
 -- url     : https://prove2.me/theorems/73c22a43-ff5e-50ed-8c6d-5d1b546a6169

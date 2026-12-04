@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5c.Thm_GlobalTheory_T_finrank_finiteFlat_torsion_subscheme_eq_card_points
 -- name    : GlobalTheory.T.finrank_finiteFlat_torsion_subscheme_eq_card_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:13.003488+00:00
 -- url     : https://prove2.me/theorems/0c5cf383-515d-59b2-833d-abd1f1a67da4

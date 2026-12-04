@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_53.Thm_PositivityTheory_ThKEst_Sieg_yx_eq_one
 -- name    : PositivityTheory.ThKEst.Sieg.yx_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:55.828848+00:00
 -- url     : https://prove2.me/theorems/7b530094-db4f-5195-a1e0-c6b3675b90ef

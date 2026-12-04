@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4d.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_conj_gaussI_82120a678652
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_conj_gaussI_82120a678652
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:29.513842+00:00
 -- url     : https://prove2.me/theorems/614d261f-30ef-5cb2-b8bd-203cdba9f3ff

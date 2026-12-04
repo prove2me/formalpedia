@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_75.Thm_GlobalTheory_RowVand_prod_le_pow_of_le
 -- name    : GlobalTheory.RowVand.prod_le_pow_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:59.175852+00:00
 -- url     : https://prove2.me/theorems/c0758e13-739f-5a89-945a-bb929f5f32f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a3.Thm_GlobalTheory_T_mem_span_restrictionLattice_columns
 -- name    : GlobalTheory.T.mem_span_restrictionLattice_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:49:09.463488+00:00
 -- url     : https://prove2.me/theorems/0ea39007-c154-571c-9b18-a6df8a2b6768

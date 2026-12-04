@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_18.Thm_GlobalTheory_PullHaarW_trG_surj
 -- name    : GlobalTheory.PullHaarW.trG_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:19.950696+00:00
 -- url     : https://prove2.me/theorems/e5180387-2051-5e0b-8ee8-b796599ca440

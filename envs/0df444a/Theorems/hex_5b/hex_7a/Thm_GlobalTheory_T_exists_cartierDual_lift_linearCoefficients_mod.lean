@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_7a.Thm_GlobalTheory_T_exists_cartierDual_lift_linearCoefficients_mod
 -- name    : GlobalTheory.T.exists_cartierDual_lift_linearCoefficients_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:27.804239+00:00
 -- url     : https://prove2.me/theorems/5b7ac6e6-7b8a-5865-9bd9-eec81d147381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e1.Thm_GlobalTheory_MoveTyped_isSubrep_inf
 -- name    : GlobalTheory.MoveTyped.isSubrep_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:10.356139+00:00
 -- url     : https://prove2.me/theorems/a4e1d79b-a04b-508b-87b0-1a3b22266eea

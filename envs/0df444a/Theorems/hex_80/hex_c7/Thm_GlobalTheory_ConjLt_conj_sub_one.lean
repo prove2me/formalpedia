@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c7.Thm_GlobalTheory_ConjLt_conj_sub_one
 -- name    : GlobalTheory.ConjLt.conj_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:50.287476+00:00
 -- url     : https://prove2.me/theorems/80c7df98-ad07-5412-a565-b1661e51c503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_84.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_Rop_refl_5500997e9596
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_Rop_refl_5500997e9596
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:49.415636+00:00
 -- url     : https://prove2.me/theorems/6d840a4e-917f-5eda-8062-dec37ddd58ce

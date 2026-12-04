@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0b.Thm_PositivityTheory_SiegelWeilFormula_Krd_unitary_iff
 -- name    : PositivityTheory.SiegelWeilFormula.Krd.unitary_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:10:36.101689+00:00
 -- url     : https://prove2.me/theorems/1d0b07ce-c6a0-58f7-954a-af0a3c3ec82a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d9.Thm_GlobalTheory_DefU_AutSub_isSmooth_finRep
 -- name    : GlobalTheory.DefU.AutSub.isSmooth_finRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:40.261684+00:00
 -- url     : https://prove2.me/theorems/01d96b94-bbf2-52b8-83bf-2602dd923044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_56.Thm_GlobalTheory_TowerResNonzero_lattice_ratMx
 -- name    : GlobalTheory.TowerResNonzero.lattice_ratMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:00.474494+00:00
 -- url     : https://prove2.me/theorems/6e562da9-a0a6-5c92-9683-20fab99e2557

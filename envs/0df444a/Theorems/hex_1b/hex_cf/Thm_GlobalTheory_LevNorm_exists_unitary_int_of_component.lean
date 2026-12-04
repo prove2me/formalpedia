@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cf.Thm_GlobalTheory_LevNorm_exists_unitary_int_of_component
 -- name    : GlobalTheory.LevNorm.exists_unitary_int_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:33:56.385057+00:00
 -- url     : https://prove2.me/theorems/1bcf1241-b230-5309-a57d-c9e695d6eff8

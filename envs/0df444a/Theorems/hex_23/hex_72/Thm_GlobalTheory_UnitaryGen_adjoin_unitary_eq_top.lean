@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_72.Thm_GlobalTheory_UnitaryGen_adjoin_unitary_eq_top
 -- name    : GlobalTheory.UnitaryGen.adjoin_unitary_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:04:07.579987+00:00
 -- url     : https://prove2.me/theorems/2372c925-096a-5801-a883-43159b505647

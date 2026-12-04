@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_gram_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:45.397487+00:00
 -- url     : https://prove2.me/theorems/41e42542-3474-59d2-81dd-ca4c68cbafe7

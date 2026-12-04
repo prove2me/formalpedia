@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b5.Thm_GlobalTheory_colRoots_exists_primitiveRoots
 -- name    : GlobalTheory.colRoots_exists_primitiveRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:17.952222+00:00
 -- url     : https://prove2.me/theorems/aab514f5-f112-5c20-a595-7f01cfd4c365

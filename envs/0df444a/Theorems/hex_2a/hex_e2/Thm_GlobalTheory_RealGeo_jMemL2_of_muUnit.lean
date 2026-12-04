@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e2.Thm_GlobalTheory_RealGeo_jMemL2_of_muUnit
 -- name    : GlobalTheory.RealGeo.jMemL2_of_muUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:39.547504+00:00
 -- url     : https://prove2.me/theorems/2ae2344d-a8b5-5be5-95e8-0a65925405ce

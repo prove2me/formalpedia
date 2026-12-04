@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5d.Thm_GlobalTheory_T_class_vanishes_away_nonzero_nonunit_domain
 -- name    : GlobalTheory.T.class_vanishes_away_nonzero_nonunit_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:20.050608+00:00
 -- url     : https://prove2.me/theorems/6e5d80f6-e6ef-5a3e-823a-b6c2eff9ac15

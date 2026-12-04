@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0b.Thm_GlobalTheory_LevelIndexCompare_index_eq_sum_val_det
 -- name    : GlobalTheory.LevelIndexCompare.index_eq_sum_val_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:54:39.298145+00:00
 -- url     : https://prove2.me/theorems/a90b2cb1-b3fd-558c-b67c-594e3cd381bf

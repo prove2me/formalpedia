@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e2.Thm_GlobalTheory_PullGerm_series_pull
 -- name    : GlobalTheory.PullGerm.series_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:05.443775+00:00
 -- url     : https://prove2.me/theorems/4ee29698-56a6-5c5e-971a-f9851b945a35

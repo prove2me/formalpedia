@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0b.Thm_GlobalTheory_Mem_SymFrameRed_sw
 -- name    : GlobalTheory.Mem.SymFrameRed.sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:25.154483+00:00
 -- url     : https://prove2.me/theorems/460b1136-4aef-5626-86b0-a919903fb682

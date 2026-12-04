@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_cyclic_layer_dvd_localDegree
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_cyclic_layer_dvd_localDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:47.239107+00:00
 -- url     : https://prove2.me/theorems/c9c59d41-5165-5611-82c1-6fd01db9e9d4

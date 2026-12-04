@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_49.Thm_GlobalTheory_T_matrixHom_periodMatrix_semistable
 -- name    : GlobalTheory.T.matrixHom_periodMatrix_semistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:55.491486+00:00
 -- url     : https://prove2.me/theorems/6d49d7c9-4046-5264-8c6e-48382ff99d33

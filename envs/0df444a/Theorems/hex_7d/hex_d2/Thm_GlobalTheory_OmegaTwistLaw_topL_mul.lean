@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d2.Thm_GlobalTheory_OmegaTwistLaw_topL_mul
 -- name    : GlobalTheory.OmegaTwistLaw.topL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:53.93148+00:00
 -- url     : https://prove2.me/theorems/7dd211a1-73ff-5ff8-8a96-26cfb93bb027

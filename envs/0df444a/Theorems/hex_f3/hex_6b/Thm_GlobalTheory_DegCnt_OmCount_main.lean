@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6b.Thm_GlobalTheory_DegCnt_OmCount_main
 -- name    : GlobalTheory.DegCnt.OmCount.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:23:18.401224+00:00
 -- url     : https://prove2.me/theorems/f36b8d53-280c-51c2-a577-86ccffee7e31

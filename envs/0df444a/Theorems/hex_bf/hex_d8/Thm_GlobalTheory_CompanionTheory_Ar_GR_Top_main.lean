@@ -1,0 +1,91 @@
+-- Prove2me | Theorems.hex_bf.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_GR_Top_main
+-- name    : GlobalTheory.CompanionTheory.Ar.GR.Top.main
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T12:59:20.727732+00:00
+-- url     : https://prove2.me/theorems/bfd8af3c-9885-501d-91c1-d24a2a8a1946
+-- title:
+--   Top: main
+-- statement:
+--   The Top construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/PtEqOneOfGZero.lean#L76-L129
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/PtEqOneOfGZero.lean#L76-L129
+
+import Definitions.hex_42.hex_3f.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsFinFlatSub
+import Definitions.hex_52.hex_a3.Def_Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateDatumStatement
+import Definitions.hex_ef.hex_e3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH
+import Definitions.hex_0c.hex_c7.Def_ReciprocityTheory_DualLattices_TowerZeroSurjective
+import Definitions.hex_f4.hex_79.Def_ReciprocityTheory_DualLattices_LinPairStatement
+import Definitions.hex_ab.hex_00.Def_ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety
+import Definitions.hex_67.hex_de.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses
+import Definitions.hex_11.hex_56.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion
+import Definitions.hex_e6.hex_60.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal
+import Definitions.hex_e3.hex_b4.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver
+import Definitions.hex_b5.hex_41.Def_Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff
+import Definitions.hex_9f.hex_15.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsNilpotentGroupChartSmoothCommGroup
+import Definitions.hex_e6.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsPowerSeriesReadingGroupHomNilpotentCharts
+import Definitions.hex_38.hex_82.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HopfPointMem
+import Definitions.hex_b4.hex_4f.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalGroupChartFamilyStatement
+import Definitions.hex_a5.hex_31.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HodgeTateDatumReduceScalarsStatement
+import Definitions.hex_a2.hex_66.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PolarisedVarietyIntegerActionStatement
+import Definitions.hex_9a.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AbelianSchemeTorsionRepresentationStatement
+import Definitions.hex_d9.hex_21.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_TrivialPolarizedAbelianPointEqOneStatement
+import Definitions.hex_f8.hex_33.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PtEqOneOfGZero
+import Theorems.hex_69.hex_6a.Thm_GlobalTheory_AbelianPeriodDatum_main
+import Theorems.hex_0d.hex_a9.Thm_GlobalTheory_BXOf_main
+import Theorems.hex_08.hex_4b.Thm_GlobalTheory_BiextSym_main
+import Theorems.hex_fc.hex_78.Thm_GlobalTheory_BilinCalc_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_b6.hex_d9.Thm_GlobalTheory_CubNondeg_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_08.hex_b3.Thm_GlobalTheory_DenseFibreIso_main
+import Theorems.hex_1b.hex_8f.Thm_GlobalTheory_EighthPower_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_44.hex_19.Thm_GlobalTheory_FinOf_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_8c.hex_4e.Thm_GlobalTheory_GroupPointsBX_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ac.hex_dc.Thm_GlobalTheory_KS_InvField_main
+import Theorems.hex_4b.hex_7e.Thm_GlobalTheory_KS_ProdLift_main
+import Theorems.hex_51.hex_7c.Thm_GlobalTheory_KS_SquareField_main
+import Theorems.hex_7b.hex_fe.Thm_GlobalTheory_LengthDualFunctional_main
+import Theorems.hex_1f.hex_56.Thm_GlobalTheory_LengthQuotientSpanValuation_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_30.hex_64.Thm_GlobalTheory_NearFibreIso_main
+import Theorems.hex_9a.hex_bb.Thm_GlobalTheory_PadicOrderAction_main
+import Theorems.hex_e5.hex_09.Thm_GlobalTheory_PeriodDatum_main
+import Theorems.hex_29.hex_03.Thm_GlobalTheory_PowerPullback_main
+import Theorems.hex_d5.hex_30.Thm_GlobalTheory_PowerTangent_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_8f.hex_58.Thm_GlobalTheory_SectionsDescent_main
+import Theorems.hex_be.hex_a1.Thm_GlobalTheory_SmoothNilLift_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_da.hex_a2.Thm_GlobalTheory_TorsionGen_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_6d.hex_3a.Thm_GlobalTheory_UnitBallVal_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry TensorProduct Matrix
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.Pdiv.ChartF ReciprocityTheory.ChartRestriction.G.Pdiv.AvDefs
+open ReciprocityTheory.PGsh ReciprocityTheory.PGsh.Up ReciprocityTheory.PGsh.Be2 GlobalTheory.ChF
+open ReciprocityTheory.ChartRestriction.G.Chart (sp spMap)
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.CompanionTheory.Ar.GR
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.GR GlobalTheory.CompanionTheory.Ar.GR.Top
+
+theorem GlobalTheory.CompanionTheory.Ar.GR.Top.main : HodgeTateDatumStatement := by sorry

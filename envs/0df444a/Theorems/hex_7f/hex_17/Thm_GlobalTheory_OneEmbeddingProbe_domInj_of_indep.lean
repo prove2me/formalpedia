@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_17.Thm_GlobalTheory_OneEmbeddingProbe_domInj_of_indep
 -- name    : GlobalTheory.OneEmbeddingProbe.domInj_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:25.072492+00:00
 -- url     : https://prove2.me/theorems/7f17a092-27c3-528d-89d0-f0ed36b27a44

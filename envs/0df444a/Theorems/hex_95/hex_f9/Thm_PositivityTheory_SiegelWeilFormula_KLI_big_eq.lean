@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f9.Thm_PositivityTheory_SiegelWeilFormula_KLI_big_eq
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.big_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:50.844278+00:00
 -- url     : https://prove2.me/theorems/95f9b86a-aabd-5c6e-a987-e777548d9682

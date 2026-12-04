@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2f.Thm_GlobalTheory_UnipFrame_n_es
 -- name    : GlobalTheory.UnipFrame.n_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:24:24.186985+00:00
 -- url     : https://prove2.me/theorems/382f934b-7a40-5973-b64c-53771b226e55

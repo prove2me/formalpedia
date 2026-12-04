@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a2.Thm_Formalism_L2_SG_RealObj_EnergyInst_inInfinityXAt
 -- name    : Formalism.L2.SG.RealObj.EnergyInst.inInfinityXAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:48.760107+00:00
 -- url     : https://prove2.me/theorems/f4a2a737-6613-596e-9bc9-7c828fb1204c

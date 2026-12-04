@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ac.Thm_GroundTheory_PAdicHodge_WABridge_gn_radA_natCast_p
 -- name    : GroundTheory.PAdicHodge.WABridge.gn_radA_natCast_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:26:46.829261+00:00
 -- url     : https://prove2.me/theorems/5cac1f8d-7365-5502-8306-8aa34d167b7e

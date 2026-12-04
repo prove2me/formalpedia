@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d2.Thm_P2M_Formalism_FourierDecayAlt_P_PBL_form_eq__a195bde182db
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBL_form_eq__a195bde182db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:44:05.897481+00:00
 -- url     : https://prove2.me/theorems/fcd2db33-06d9-513f-8a72-ebc990e5284c

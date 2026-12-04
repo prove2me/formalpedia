@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8d.Thm_GlobalTheory_PlaceTensor_AdjCoord_adjCo_actO
 -- name    : GlobalTheory.PlaceTensor.AdjCoord.adjCo_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:10.670418+00:00
 -- url     : https://prove2.me/theorems/578db4c5-2aa9-57a9-91a1-fbcf54724ce8

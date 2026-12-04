@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_29.Thm_GlobalTheory_WittSign_signCompat_of_isWittLower
 -- name    : GlobalTheory.WittSign.signCompat_of_isWittLower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:30.220484+00:00
 -- url     : https://prove2.me/theorems/1f2931a5-a883-5e3e-b832-3384c0f7103f

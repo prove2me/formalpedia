@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_92.Thm_GlobalTheory_TypeSum_exists_isAvg_apply_eq
 -- name    : GlobalTheory.TypeSum.exists_isAvg_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:31:09.245066+00:00
 -- url     : https://prove2.me/theorems/7d925f93-fcd6-5ba3-9179-b961857c99b5

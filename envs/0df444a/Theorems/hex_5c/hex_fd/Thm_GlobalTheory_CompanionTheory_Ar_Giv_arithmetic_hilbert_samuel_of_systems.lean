@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Giv_arithmetic_hilbert_samuel_of_systems
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.arithmetic_hilbert_samuel_of_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:43.576084+00:00
 -- url     : https://prove2.me/theorems/5cfd3776-a847-5a14-98f5-2708051e3209

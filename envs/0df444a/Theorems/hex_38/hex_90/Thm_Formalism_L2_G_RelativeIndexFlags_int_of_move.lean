@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_90.Thm_Formalism_L2_G_RelativeIndexFlags_int_of_move
 -- name    : Formalism.L2.G.RelativeIndexFlags.int_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:09:37.720476+00:00
 -- url     : https://prove2.me/theorems/38901b63-2f67-5ee8-a44d-dd2ffa7409ff

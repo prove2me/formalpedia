@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_76.Thm_GroundTheory_Global_Elliptic_cmRingEquiv_apply
 -- name    : GroundTheory.Global.Elliptic.cmRingEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:39.846107+00:00
 -- url     : https://prove2.me/theorems/6c7692c4-f0f4-531d-9a15-7be08b855943

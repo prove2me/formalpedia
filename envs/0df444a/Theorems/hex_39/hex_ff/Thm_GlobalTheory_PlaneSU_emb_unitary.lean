@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ff.Thm_GlobalTheory_PlaneSU_emb_unitary
 -- name    : GlobalTheory.PlaneSU.emb_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:50.303479+00:00
 -- url     : https://prove2.me/theorems/39ffc345-f791-5b65-bf7c-d5add6a5a860

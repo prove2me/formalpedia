@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_d9.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutBP_beta_self_real
+-- name    : Formalism.FourierDecayAlt.P.CutBP.beta_self_real
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-12-04T13:46:34.436232+00:00
+-- url     : https://prove2.me/theorems/d9ca2407-1e42-5478-b01b-0bdec13878d8
+-- title:
+--   Cut BP: beta self real
+-- statement:
+--   The Cut BP construction uses the beta self real property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutLimBdPf.lean#L80-L95
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutLimBdPf.lean#L80-L95
+
+import Definitions.hex_61.hex_7c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimE
+import Definitions.hex_69.hex_bf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutLimBdPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutBP
+open Formalism.FourierDecayAlt Formalism.REAL Formalism.QuantumDeterminants Filter Topology MeasureTheory
+open scoped ComplexConjugate
+noncomputable section
+variable {k r : ℕ} {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+  [InnerProductSpace ℂ Wq] [FiniteDimensional ℂ Wq]
+
+theorem Formalism.FourierDecayAlt.P.CutBP.beta_self_real (D : B.RealPlaceData k r Wp Wq) (F : B.Mat k r → (Wq →L[ℂ] Wp)) :
+    ∃ t : ℝ, 0 ≤ t ∧ B.beta D F F = t := by sorry

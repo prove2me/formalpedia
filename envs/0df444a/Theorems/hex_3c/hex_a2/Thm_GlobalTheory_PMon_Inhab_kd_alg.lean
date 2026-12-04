@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a2.Thm_GlobalTheory_PMon_Inhab_kd_alg
 -- name    : GlobalTheory.PMon.Inhab.kd_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:54.110487+00:00
 -- url     : https://prove2.me/theorems/3ca2573b-c537-5bac-a71b-4199e060d402

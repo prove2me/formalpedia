@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_89.Thm_GlobalTheory_DetInv_shift_linear_isom
 -- name    : GlobalTheory.DetInv.shift_linear_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:40:08.077948+00:00
 -- url     : https://prove2.me/theorems/6b8926e9-638e-57ad-a7f6-d12f7240fd47

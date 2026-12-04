@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_21.Thm_GlobalTheory_NormOneUnit_split_prod
 -- name    : GlobalTheory.NormOneUnit.split_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:48:58.935395+00:00
 -- url     : https://prove2.me/theorems/b1218aca-9c1d-523d-8788-93158b0e4c02

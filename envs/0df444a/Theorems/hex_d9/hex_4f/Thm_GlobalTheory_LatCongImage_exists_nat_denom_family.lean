@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4f.Thm_GlobalTheory_LatCongImage_exists_nat_denom_family
 -- name    : GlobalTheory.LatCongImage.exists_nat_denom_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:43.888354+00:00
 -- url     : https://prove2.me/theorems/d94f9bcc-caf9-52ce-b9a3-ab7c7ed2846d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_36.Thm_GlobalTheory_Mem_SRe_re_generic
 -- name    : GlobalTheory.Mem.SRe.re_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:40.326485+00:00
 -- url     : https://prove2.me/theorems/99369854-d421-59e8-8030-fe257219f033

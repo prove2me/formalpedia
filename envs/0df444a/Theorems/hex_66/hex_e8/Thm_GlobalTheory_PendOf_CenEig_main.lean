@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e8.Thm_GlobalTheory_PendOf_CenEig_main
 -- name    : GlobalTheory.PendOf.CenEig.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:23.086508+00:00
 -- url     : https://prove2.me/theorems/66e8f223-bc2d-507a-85c1-d2f5405a73bc

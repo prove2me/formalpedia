@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c6.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_eventually_ptY_ne_zero
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.eventually_ptY_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:17.815483+00:00
 -- url     : https://prove2.me/theorems/25c6c06e-bff2-53af-99bd-14956a54656f

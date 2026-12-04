@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0c.Thm_GlobalTheory_KFiniteDetermined_mem_kFin_of_mem_lowT
 -- name    : GlobalTheory.KFiniteDetermined.mem_kFin_of_mem_lowT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:33:59.307506+00:00
 -- url     : https://prove2.me/theorems/9f0cdc64-2f8b-5e0b-9c37-b87fda7eaacd

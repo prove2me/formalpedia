@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e7.Thm_GlobalTheory_NLink_Adm4Tab_le_supZ
 -- name    : GlobalTheory.NLink.Adm4Tab.le_supZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:21.335944+00:00
 -- url     : https://prove2.me/theorems/e1e7df07-89d8-5aa5-89c7-5746382b6d21

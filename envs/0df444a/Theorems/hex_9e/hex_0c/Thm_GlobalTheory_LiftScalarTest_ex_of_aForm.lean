@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0c.Thm_GlobalTheory_LiftScalarTest_ex_of_aForm
 -- name    : GlobalTheory.LiftScalarTest.ex_of_aForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:02.586488+00:00
 -- url     : https://prove2.me/theorems/9e0cb3b3-3165-50a8-b573-9f3bfb06ace0

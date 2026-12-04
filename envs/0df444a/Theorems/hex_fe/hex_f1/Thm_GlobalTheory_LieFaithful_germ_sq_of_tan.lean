@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f1.Thm_GlobalTheory_LieFaithful_germ_sq_of_tan
 -- name    : GlobalTheory.LieFaithful.germ_sq_of_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:04.23579+00:00
 -- url     : https://prove2.me/theorems/fef1d6b1-4742-56b9-8f31-5fc9ec549bb4

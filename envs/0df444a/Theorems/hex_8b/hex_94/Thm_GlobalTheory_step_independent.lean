@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_94.Thm_GlobalTheory_step_independent
 -- name    : GlobalTheory.step_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:22.859483+00:00
 -- url     : https://prove2.me/theorems/8b9452ee-eb0b-59af-9fc3-bcc689070525

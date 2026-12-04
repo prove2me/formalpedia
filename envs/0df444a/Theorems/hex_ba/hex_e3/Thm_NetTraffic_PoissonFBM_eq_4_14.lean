@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e3.Thm_NetTraffic_PoissonFBM_eq_4_14
 -- name    : NetTraffic.PoissonFBM.eq_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:14:46.214992+00:00
 -- url     : https://prove2.me/theorems/bae3d446-29be-4584-a03a-f8dcba0eb9e3

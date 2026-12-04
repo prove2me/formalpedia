@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_05.Thm_GlobalTheory_OpenChrRam_qprime_finite
 -- name    : GlobalTheory.OpenChrRam.qprime_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:25.346707+00:00
 -- url     : https://prove2.me/theorems/4505b709-34ef-5063-b48e-f73cb3572ea0

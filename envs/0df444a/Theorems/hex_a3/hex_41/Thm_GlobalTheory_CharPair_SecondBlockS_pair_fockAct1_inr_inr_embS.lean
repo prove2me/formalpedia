@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_41.Thm_GlobalTheory_CharPair_SecondBlockS_pair_fockAct1_inr_inr_embS
 -- name    : GlobalTheory.CharPair.SecondBlockS.pair_fockAct1_inr_inr_embS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:08:27.604273+00:00
 -- url     : https://prove2.me/theorems/a3417cc3-0c1c-5677-865c-6e20ae300ce1

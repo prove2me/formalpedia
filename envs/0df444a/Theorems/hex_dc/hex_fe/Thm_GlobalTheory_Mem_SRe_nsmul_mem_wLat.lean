@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fe.Thm_GlobalTheory_Mem_SRe_nsmul_mem_wLat
 -- name    : GlobalTheory.Mem.SRe.nsmul_mem_wLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:53.711592+00:00
 -- url     : https://prove2.me/theorems/dcfe4f33-5f19-5e8f-934a-3f816ca3e84e

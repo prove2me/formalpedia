@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_91.Thm_GlobalTheory_RatDenseEnd_lin_map_eval
 -- name    : GlobalTheory.RatDenseEnd.lin_map_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:02:25.860436+00:00
 -- url     : https://prove2.me/theorems/2c91d177-70a5-5776-9a5b-52dc210a702f

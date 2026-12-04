@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_78.Thm_GlobalTheory_untilt_sum_sub_le
 -- name    : GlobalTheory.untilt_sum_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:51.879738+00:00
 -- url     : https://prove2.me/theorems/48789096-772e-5a24-b39c-04cbf904df37

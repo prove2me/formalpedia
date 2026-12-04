@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2d.Thm_GlobalTheory_Conormal_isZero_conormal_id
 -- name    : GlobalTheory.Conormal.isZero_conormal_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:29:33.253736+00:00
 -- url     : https://prove2.me/theorems/f92db54b-2b35-5aa8-96dc-7ae2bc31b555

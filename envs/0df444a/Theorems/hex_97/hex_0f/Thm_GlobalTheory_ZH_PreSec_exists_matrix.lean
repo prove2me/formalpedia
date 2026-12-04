@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0f.Thm_GlobalTheory_ZH_PreSec_exists_matrix
 -- name    : GlobalTheory.ZH.PreSec.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:25.575833+00:00
 -- url     : https://prove2.me/theorems/970f8637-7ac6-584a-97c3-277b70e888f9

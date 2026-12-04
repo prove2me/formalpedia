@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7a.Thm_PositivityTheory_ThK_SplitDict_induced_vanish_of_vanish_on_integral
 -- name    : PositivityTheory.ThK.SplitDict.induced_vanish_of_vanish_on_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:17:18.113583+00:00
 -- url     : https://prove2.me/theorems/f87a76c3-ab7f-57ec-bd84-6fbf1e989b10

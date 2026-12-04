@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8f.Thm_GlobalTheory_LevelRigid_ros_pair
 -- name    : GlobalTheory.LevelRigid.ros_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:19.517422+00:00
 -- url     : https://prove2.me/theorems/ad8f2458-ed5e-50ae-846c-b6dae03388f0

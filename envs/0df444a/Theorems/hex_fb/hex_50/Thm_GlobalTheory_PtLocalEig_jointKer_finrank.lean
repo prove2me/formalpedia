@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_50.Thm_GlobalTheory_PtLocalEig_jointKer_finrank
 -- name    : GlobalTheory.PtLocalEig.jointKer_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:33.333637+00:00
 -- url     : https://prove2.me/theorems/fb507a3a-5ea5-503f-8493-2cfa75eabc99

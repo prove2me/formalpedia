@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_83.Thm_GlobalTheory_T_stableForms_eq_sum_thetaSeries_freeLowerRows
 -- name    : GlobalTheory.T.stableForms_eq_sum_thetaSeries_freeLowerRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:40:11.971645+00:00
 -- url     : https://prove2.me/theorems/11836859-fb00-5c22-bf35-586f3822a533

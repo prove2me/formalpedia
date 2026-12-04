@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_97.Thm_GlobalTheory_JointHarm_MinorBottom_inv_transpose_lo
 -- name    : GlobalTheory.JointHarm.MinorBottom.inv_transpose_lo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:41.544543+00:00
 -- url     : https://prove2.me/theorems/b997f353-5443-58db-8896-19000b703fc3

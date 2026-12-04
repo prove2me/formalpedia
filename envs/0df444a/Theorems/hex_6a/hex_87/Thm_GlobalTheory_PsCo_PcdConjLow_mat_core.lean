@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_PsCo_PcdConjLow_mat_core
 -- name    : GlobalTheory.PsCo.PcdConjLow.mat_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:28.266256+00:00
 -- url     : https://prove2.me/theorems/6a87083b-2613-554c-a9f9-e01f89314a67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_GlobalTheory_PrismS_coe_embW
 -- name    : GlobalTheory.PrismS.coe_embW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:45.386416+00:00
 -- url     : https://prove2.me/theorems/6693bcd3-f813-5b42-977f-38e8b776012c

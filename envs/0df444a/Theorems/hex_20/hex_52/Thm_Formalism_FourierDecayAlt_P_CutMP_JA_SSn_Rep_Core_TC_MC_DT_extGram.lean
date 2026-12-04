@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_52.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_extGram
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.extGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:30.345486+00:00
 -- url     : https://prove2.me/theorems/20526253-292a-571c-ab92-cb87e348d3ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_88.Thm_GlobalTheory_T_finite_exceptional_places_over_prime
 -- name    : GlobalTheory.T.finite_exceptional_places_over_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:05.842333+00:00
 -- url     : https://prove2.me/theorems/75889647-cb46-5911-be1b-da0ef1af2d98

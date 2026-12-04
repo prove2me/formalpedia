@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_77.Thm_GlobalTheory_Mem_SymFrameRed_ew_at
 -- name    : GlobalTheory.Mem.SymFrameRed.ew_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:25.857584+00:00
 -- url     : https://prove2.me/theorems/3e7795cb-422e-5a51-ab38-f882574bd88e

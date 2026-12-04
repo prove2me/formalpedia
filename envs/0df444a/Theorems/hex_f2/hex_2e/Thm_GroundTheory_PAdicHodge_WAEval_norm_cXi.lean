@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2e.Thm_GroundTheory_PAdicHodge_WAEval_norm_cXi
 -- name    : GroundTheory.PAdicHodge.WAEval.norm_cXi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:08:53.756657+00:00
 -- url     : https://prove2.me/theorems/f22edb84-322e-524d-a3b9-828e3418c3fd

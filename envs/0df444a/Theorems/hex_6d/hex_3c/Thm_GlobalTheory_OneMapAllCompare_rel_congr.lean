@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3c.Thm_GlobalTheory_OneMapAllCompare_rel_congr
 -- name    : GlobalTheory.OneMapAllCompare.rel_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:10:44.68939+00:00
 -- url     : https://prove2.me/theorems/6d3c00f2-7c7d-5dd6-b33b-868767e15cd2

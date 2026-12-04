@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ce.Thm_Formalism_L2_SG_Pf_StabIntLat_Psi_inv
 -- name    : Formalism.L2.SG.Pf.StabIntLat.Psi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:39.281719+00:00
 -- url     : https://prove2.me/theorems/51ce5bca-7cda-5453-a93c-e0e5f2046003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_GroundTheory_ProfCoh_exists_level_ker_le
 -- name    : GroundTheory.ProfCoh.exists_level_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:02.743769+00:00
 -- url     : https://prove2.me/theorems/bc6c33d3-2632-5e69-bdf2-bf93591daf9e

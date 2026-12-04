@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ce.Thm_GlobalTheory_LocalApprox_isPlaceIdem_single
 -- name    : GlobalTheory.LocalApprox.isPlaceIdem_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:53.552472+00:00
 -- url     : https://prove2.me/theorems/81ce4a00-849b-5703-bf16-5f2e367bd97d

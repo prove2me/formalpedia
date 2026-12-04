@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d6.Thm_GlobalTheory_KerT_above_finite_nonempty
 -- name    : GlobalTheory.KerT.above_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:37.442602+00:00
 -- url     : https://prove2.me/theorems/60d6382d-b6ec-5065-849f-f299638bbee2

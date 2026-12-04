@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c9.Thm_GlobalTheory_chartFrameTransport
 -- name    : GlobalTheory.chartFrameTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:06:07.615765+00:00
 -- url     : https://prove2.me/theorems/acc999a4-fc98-51ff-ac77-214f8a2b9607

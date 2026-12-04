@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d3.Thm_GlobalTheory_MirrorToda_chain_mirror
 -- name    : GlobalTheory.MirrorToda.chain_mirror
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:55.657514+00:00
 -- url     : https://prove2.me/theorems/33d344c3-4e7c-533f-ad04-2eba381f7cfa

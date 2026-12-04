@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_24.Thm_GlobalTheory_IndefiniteRowSideFullHecke_GenericFiniteMaps_degree_ch2_projective_plane_O1
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.GenericFiniteMaps.degree_ch2_projective_plane_O1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:25:12.795478+00:00
 -- url     : https://prove2.me/theorems/ae24a3df-220a-5881-a5bf-58c0e1f8b3bb

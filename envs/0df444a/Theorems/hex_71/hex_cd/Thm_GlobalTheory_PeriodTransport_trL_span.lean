@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cd.Thm_GlobalTheory_PeriodTransport_trL_span
 -- name    : GlobalTheory.PeriodTransport.trL_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:04.286653+00:00
 -- url     : https://prove2.me/theorems/71cdefde-8ee7-55ed-8545-91d8318f0ee5

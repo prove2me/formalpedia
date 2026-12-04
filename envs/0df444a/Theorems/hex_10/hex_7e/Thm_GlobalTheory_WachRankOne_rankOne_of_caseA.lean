@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7e.Thm_GlobalTheory_WachRankOne_rankOne_of_caseA
 -- name    : GlobalTheory.WachRankOne.rankOne_of_caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:32:06.858935+00:00
 -- url     : https://prove2.me/theorems/107eaf7e-62c3-5533-b324-0a758a9582cd

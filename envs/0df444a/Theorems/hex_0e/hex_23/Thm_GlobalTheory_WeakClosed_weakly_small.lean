@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_23.Thm_GlobalTheory_WeakClosed_weakly_small
 -- name    : GlobalTheory.WeakClosed.weakly_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:15.965157+00:00
 -- url     : https://prove2.me/theorems/0e23400b-dbf8-518b-b426-ab079ba61fc1

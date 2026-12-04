@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e2.Thm_GlobalTheory_WeakClosed_continuous_of_tail
 -- name    : GlobalTheory.WeakClosed.continuous_of_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:44.553327+00:00
 -- url     : https://prove2.me/theorems/d4e2f317-d6ae-529a-b387-7109a43f5e66

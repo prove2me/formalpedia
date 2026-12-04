@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_33.Thm_GlobalTheory_LatMulAd_mulVec_map_mem_hatL
 -- name    : GlobalTheory.LatMulAd.mulVec_map_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:51.166565+00:00
 -- url     : https://prove2.me/theorems/d733b098-4d81-545e-957a-758316b05370

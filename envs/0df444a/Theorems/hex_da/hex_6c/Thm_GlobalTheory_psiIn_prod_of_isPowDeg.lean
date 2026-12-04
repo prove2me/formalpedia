@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6c.Thm_GlobalTheory_psiIn_prod_of_isPowDeg
 -- name    : GlobalTheory.psiIn_prod_of_isPowDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:15.258645+00:00
 -- url     : https://prove2.me/theorems/da6cbf71-21e3-5df5-8c30-9ba8a1cbe95b

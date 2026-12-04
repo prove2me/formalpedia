@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3a.Thm_GlobalTheory_Mem_R3_RowWeight_sgHC_strictAnti
 -- name    : GlobalTheory.Mem.R3.RowWeight.sgHC_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:22.992675+00:00
 -- url     : https://prove2.me/theorems/723a22cd-eb84-51f3-b0e7-03c91701525b

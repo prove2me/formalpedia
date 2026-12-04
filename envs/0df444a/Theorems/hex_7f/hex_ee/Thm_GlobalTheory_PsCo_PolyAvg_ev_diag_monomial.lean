@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ee.Thm_GlobalTheory_PsCo_PolyAvg_ev_diag_monomial
 -- name    : GlobalTheory.PsCo.PolyAvg.ev_diag_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:14.752089+00:00
 -- url     : https://prove2.me/theorems/7fee091b-bb20-5dd6-aeb9-6d048b768f4a

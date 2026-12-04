@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_28.Thm_GroundTheory_Automorphic_CuspidalSpectrum_continuous_F0fun
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.continuous_F0fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:50:59.865564+00:00
 -- url     : https://prove2.me/theorems/9d288aee-95e2-55ae-919e-f425984f9919

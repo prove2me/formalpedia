@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a4.Thm_GlobalTheory_LawDer_constantCoeff_iterate_invDer_mul
 -- name    : GlobalTheory.LawDer.constantCoeff_iterate_invDer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:48.993941+00:00
 -- url     : https://prove2.me/theorems/2fa42ad5-9151-513f-b311-91112523b081

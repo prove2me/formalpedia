@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_76.Thm_GlobalTheory_InertNbr_count_neg
 -- name    : GlobalTheory.InertNbr.count_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:10.234226+00:00
 -- url     : https://prove2.me/theorems/af7692e5-c084-58ec-a33b-dc2d0a9747c8

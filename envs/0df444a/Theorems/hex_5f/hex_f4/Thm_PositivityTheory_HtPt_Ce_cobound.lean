@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f4.Thm_PositivityTheory_HtPt_Ce_cobound
 -- name    : PositivityTheory.HtPt.Ce.cobound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:12.462485+00:00
 -- url     : https://prove2.me/theorems/5ff4615e-5ca7-51f6-9f5a-61ee9b61e5b7

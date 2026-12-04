@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_46.Thm_GlobalTheory_QuadSignLocal_quadSign_split_inert
 -- name    : GlobalTheory.QuadSignLocal.quadSign_split_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:57.086649+00:00
 -- url     : https://prove2.me/theorems/ba46f883-af0e-5b4c-8782-39be89ef04ba

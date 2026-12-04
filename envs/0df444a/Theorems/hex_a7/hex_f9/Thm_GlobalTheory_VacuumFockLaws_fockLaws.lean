@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f9.Thm_GlobalTheory_VacuumFockLaws_fockLaws
 -- name    : GlobalTheory.VacuumFockLaws.fockLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:41.779478+00:00
 -- url     : https://prove2.me/theorems/a7f97a98-25cd-5244-875c-74c743e71db8

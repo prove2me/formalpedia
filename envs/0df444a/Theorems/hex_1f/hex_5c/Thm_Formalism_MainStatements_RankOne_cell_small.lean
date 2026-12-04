@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5c.Thm_Formalism_MainStatements_RankOne_cell_small
 -- name    : Formalism.MainStatements.RankOne.cell_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:07.789715+00:00
 -- url     : https://prove2.me/theorems/1f5c4292-a343-512d-8c50-8727efe5385c

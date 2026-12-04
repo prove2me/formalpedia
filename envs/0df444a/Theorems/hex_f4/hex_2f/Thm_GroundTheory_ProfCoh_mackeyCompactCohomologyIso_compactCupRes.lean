@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2f.Thm_GroundTheory_ProfCoh_mackeyCompactCohomologyIso_compactCupRes
 -- name    : GroundTheory.ProfCoh.mackeyCompactCohomologyIso_compactCupRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:19.394596+00:00
 -- url     : https://prove2.me/theorems/f42f1da9-ebd8-5db5-b09d-7d52fb565aa0

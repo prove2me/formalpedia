@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3e.Thm_GlobalTheory_Models_EllipticModel_isUnimodularSol_origin
 -- name    : GlobalTheory.Models.EllipticModel.isUnimodularSol_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:43.190337+00:00
 -- url     : https://prove2.me/theorems/ff3e854e-2fd5-5e09-aade-e4439590584c

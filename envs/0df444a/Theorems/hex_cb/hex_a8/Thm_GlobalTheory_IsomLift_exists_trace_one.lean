@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_GlobalTheory_IsomLift_exists_trace_one
 -- name    : GlobalTheory.IsomLift.exists_trace_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:03.691941+00:00
 -- url     : https://prove2.me/theorems/cba80ad9-574c-59b0-a58b-30d32b3b50b8

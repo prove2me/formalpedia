@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6d.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB__pow____dvd_bf188308351f
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB__pow____dvd_bf188308351f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:04:29.328814+00:00
 -- url     : https://prove2.me/theorems/b36d75dc-6cb8-5e7c-9095-de04bb3621b6

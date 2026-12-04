@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_GlobalTheory_NL_IoXQ_io_X
 -- name    : GlobalTheory.NL.IoXQ.io_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:32.593178+00:00
 -- url     : https://prove2.me/theorems/a7e505a4-fbef-5eba-bf84-7b4d3ac27235

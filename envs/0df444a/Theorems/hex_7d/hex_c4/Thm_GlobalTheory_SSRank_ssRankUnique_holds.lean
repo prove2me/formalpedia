@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c4.Thm_GlobalTheory_SSRank_ssRankUnique_holds
 -- name    : GlobalTheory.SSRank.ssRankUnique_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:18:34.387508+00:00
 -- url     : https://prove2.me/theorems/7dc4cdce-7a22-56e7-b442-76f5beab5652

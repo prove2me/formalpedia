@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_dc.Thm_GlobalTheory_PlaceInt_ChartRam_isRQ_of_not_isUnit
 -- name    : GlobalTheory.PlaceInt.ChartRam.isRQ_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:52.283554+00:00
 -- url     : https://prove2.me/theorems/91dcb627-8618-50f8-be36-7e1551b4a9f5

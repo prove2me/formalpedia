@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2b.Thm_GlobalTheory_PeriodClassSum_dual_gramV
 -- name    : GlobalTheory.PeriodClassSum.dual_gramV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:05.476502+00:00
 -- url     : https://prove2.me/theorems/882beba1-b26f-50f1-acb0-90d061ec4bb0

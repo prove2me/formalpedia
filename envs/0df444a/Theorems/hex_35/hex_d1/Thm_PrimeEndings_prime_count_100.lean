@@ -5,7 +5,7 @@
 -- created : 2026-12-02T03:15:03.2679+00:00
 -- url     : https://prove2.me/theorems/35d16c38-e31c-52b7-906c-b083c3895032
 -- title:
---   $\pi(100)=25$
+--   pi(100) = 25: there are 25 primes up to 100
 -- statement:
 --   $\pi(100)=25$, evaluated by the kernel through the sieve.
 -- source:

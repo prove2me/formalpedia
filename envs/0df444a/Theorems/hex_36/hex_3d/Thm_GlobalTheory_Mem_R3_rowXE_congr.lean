@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3d.Thm_GlobalTheory_Mem_R3_rowXE_congr
 -- name    : GlobalTheory.Mem.R3.rowXE_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:55.001547+00:00
 -- url     : https://prove2.me/theorems/363dc61e-d9c7-509b-997f-a8fb6926f4e6

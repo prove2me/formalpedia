@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_15.Thm_GlobalTheory_OneMapAllCompare_exists_abs
 -- name    : GlobalTheory.OneMapAllCompare.exists_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:04:41.95107+00:00
 -- url     : https://prove2.me/theorems/2b150fe8-2a76-5f2c-beb8-dc1f53b6dab3

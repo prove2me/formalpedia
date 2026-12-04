@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9d.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_inFP_smul_phi_lambda
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_inFP_smul_phi_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:52:30.193826+00:00
 -- url     : https://prove2.me/theorems/439d3a13-d023-5687-8a3f-61ff31464ddb

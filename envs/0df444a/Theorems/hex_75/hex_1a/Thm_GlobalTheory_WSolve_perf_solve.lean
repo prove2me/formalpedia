@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1a.Thm_GlobalTheory_WSolve_perf_solve
 -- name    : GlobalTheory.WSolve.perf_solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:33.583946+00:00
 -- url     : https://prove2.me/theorems/751a904c-5e15-5569-988f-b474f9eb07a0

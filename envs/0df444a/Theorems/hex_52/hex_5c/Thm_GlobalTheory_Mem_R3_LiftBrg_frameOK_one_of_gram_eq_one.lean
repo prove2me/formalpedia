@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5c.Thm_GlobalTheory_Mem_R3_LiftBrg_frameOK_one_of_gram_eq_one
 -- name    : GlobalTheory.Mem.R3.LiftBrg.frameOK_one_of_gram_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:07.530501+00:00
 -- url     : https://prove2.me/theorems/525cb11f-dd45-5b10-a201-c1da0b6cbcc5

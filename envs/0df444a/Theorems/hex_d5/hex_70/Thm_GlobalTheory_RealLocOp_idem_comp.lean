@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_70.Thm_GlobalTheory_RealLocOp_idem_comp
 -- name    : GlobalTheory.RealLocOp.idem_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:46.390907+00:00
 -- url     : https://prove2.me/theorems/d5702bc6-7214-5b8b-ab20-4fcd67981d07

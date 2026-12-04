@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e5.Thm_GlobalTheory_Survey_InertPlacesGoodSet_rowL_of_wordsB
 -- name    : GlobalTheory.Survey.InertPlacesGoodSet.rowL_of_wordsB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:44:44.238852+00:00
 -- url     : https://prove2.me/theorems/dee5b623-d542-5b06-a19b-9981e4a9b5b2

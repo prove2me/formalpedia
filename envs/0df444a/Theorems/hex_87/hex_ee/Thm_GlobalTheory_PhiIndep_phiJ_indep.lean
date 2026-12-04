@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ee.Thm_GlobalTheory_PhiIndep_phiJ_indep
 -- name    : GlobalTheory.PhiIndep.phiJ_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:51.834484+00:00
 -- url     : https://prove2.me/theorems/87eed974-1c8c-5f1a-979c-cea960768968

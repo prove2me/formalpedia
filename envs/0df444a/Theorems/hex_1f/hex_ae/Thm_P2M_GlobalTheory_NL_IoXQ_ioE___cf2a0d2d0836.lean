@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ae.Thm_P2M_GlobalTheory_NL_IoXQ_ioE___cf2a0d2d0836
 -- name    : P2M_GlobalTheory_NL_IoXQ_ioE___cf2a0d2d0836
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:10.954853+00:00
 -- url     : https://prove2.me/theorems/1fae78a0-26b7-513c-b50a-5a128208b7f1

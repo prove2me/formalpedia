@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2b.Thm_GlobalTheory_LiftAgrees_cong_mul
 -- name    : GlobalTheory.LiftAgrees.cong_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:05.083554+00:00
 -- url     : https://prove2.me/theorems/a12b5d9d-1dae-53af-a1d2-90d8995e6947

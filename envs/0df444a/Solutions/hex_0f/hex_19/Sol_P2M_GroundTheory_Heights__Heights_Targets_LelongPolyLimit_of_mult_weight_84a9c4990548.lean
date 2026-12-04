@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_Targets_LelongPolyLimit_of_mult_weight_84a9c4990548
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T11:59:18.261647+00:00
+-- url     : https://prove2.me/submissions/e5d78533-2a83-4603-aae4-c87e205fd29e
+
+import Mathlib
+import Definitions.hex_22.hex_a0.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StVarIntGraphCompact
+import Definitions.hex_c8.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PVarIntGraph
+import Definitions.hex_c0.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLelongPolyLimit
+import Definitions.hex_5a.hex_16.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_e6.hex_d3.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PVarIntGraphX
+import Theorems.hex_82.hex_34.Thm_P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphInt_closed_98ed654b3a5f
+import Theorems.hex_bf.hex_fb.Thm_P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_closed_c9313ce56196
+import Theorems.hex_b0.hex_79.Thm_P2M_GroundTheory_Heights__Heights_Targets_LelongPolyLimit_proof_of_compact_56c9cfadb2d6
+import Theorems.hex_7a.hex_21.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbExactDivide_closed_52aa7c2563e1
+import Theorems.hex_82.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_HilbertSamuel_HilbertIncrement_closed_4d09085c2c1d
+import Theorems.hex_a1.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_IntegralIndep_closed_849b9f91ade8
+import Theorems.hex_85.hex_49.Thm_P2M_GroundTheory_Heights__Heights_Swarm_HilbertPrime_closed_bbca0c879806
+import Theorems.hex_9e.hex_96.Thm_P2M_GroundTheory_Heights__Heights_Swarm_RankOfSections_closed_b7c95f0388bb
+import Theorems.hex_84.hex_c3.Thm_P2M_GroundTheory_Heights__Heights_linForm_single_50b347f8c25b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+open MvPolynomial Filter Topology Matrix
+open scoped ContDiff
+open GroundTheory.Heights₂.Heights (varInt SmoothNear localMult linEval linForm linForm_single)
+open GroundTheory.Heights₂.Heights.ComplexSets (zeroSet)
+namespace GroundTheory.Heights₂.Heights.Targets
+namespace LelongPolyLimit
+theorem _root_.solution (hMult : LocalMultComap.Statement) (hWeight : LelongWeightLimit.Statement) :
+    LelongPolyLimit.Statement :=
+  LelongPolyLimit.proof_of_compact VarIntGraphCompact.closed hMult hWeight
+end LelongPolyLimit
+end GroundTheory.Heights₂.Heights.Targets

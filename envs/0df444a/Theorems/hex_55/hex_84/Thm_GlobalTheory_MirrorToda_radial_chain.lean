@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_84.Thm_GlobalTheory_MirrorToda_radial_chain
 -- name    : GlobalTheory.MirrorToda.radial_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:06.384384+00:00
 -- url     : https://prove2.me/theorems/55848827-49de-5bd5-810d-6957276684e5

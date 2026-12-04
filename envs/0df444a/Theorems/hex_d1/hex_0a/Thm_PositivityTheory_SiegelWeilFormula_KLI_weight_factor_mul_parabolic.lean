@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0a.Thm_PositivityTheory_SiegelWeilFormula_KLI_weight_factor_mul_parabolic
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.weight_factor_mul_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:30:09.083055+00:00
 -- url     : https://prove2.me/theorems/d10a3c32-15b8-5f11-9335-209f6d3201d6

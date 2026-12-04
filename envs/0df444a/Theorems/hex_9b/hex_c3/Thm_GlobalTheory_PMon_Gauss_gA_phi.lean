@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c3.Thm_GlobalTheory_PMon_Gauss_gA_phi
 -- name    : GlobalTheory.PMon.Gauss.gA_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:02.892871+00:00
 -- url     : https://prove2.me/theorems/9bc3ca8b-3dc4-5c3a-bcbf-13931835ad78

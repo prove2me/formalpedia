@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7f.Thm_PI_UnitaryGroupMassFormula_IAT_integrality_at_forms_of_away
 -- name    : PI.UnitaryGroupMassFormula.IAT.integrality_at_forms_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:56:51.077422+00:00
 -- url     : https://prove2.me/theorems/3a7fea04-92aa-5741-b779-778be5ab6ed8

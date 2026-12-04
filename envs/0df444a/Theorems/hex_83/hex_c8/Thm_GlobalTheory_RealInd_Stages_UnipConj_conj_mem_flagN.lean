@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c8.Thm_GlobalTheory_RealInd_Stages_UnipConj_conj_mem_flagN
 -- name    : GlobalTheory.RealInd.Stages.UnipConj.conj_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:24.296585+00:00
 -- url     : https://prove2.me/theorems/83c87d14-c77f-5ed0-890a-c3bf1f868ebe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_85.Thm_PositivityTheory_SiegelWeilFormula_KLI_pg_mG
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.pg_mG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:56:00.302414+00:00
 -- url     : https://prove2.me/theorems/7f8590b0-6008-5cc4-a465-bf8bd60c53b4

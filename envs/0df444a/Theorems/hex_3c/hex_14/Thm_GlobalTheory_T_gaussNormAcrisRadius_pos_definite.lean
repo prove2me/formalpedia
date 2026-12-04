@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_14.Thm_GlobalTheory_T_gaussNormAcrisRadius_pos_definite
 -- name    : GlobalTheory.T.gaussNormAcrisRadius_pos_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:16:52.878578+00:00
 -- url     : https://prove2.me/theorems/3c147d79-2158-5ff1-b012-60c898cee33c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e1.Thm_GlobalTheory_KerT_sub_add_le_spread
 -- name    : GlobalTheory.KerT.sub_add_le_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:49.341601+00:00
 -- url     : https://prove2.me/theorems/17e16923-6d59-54b6-a629-fd7cd60112a1

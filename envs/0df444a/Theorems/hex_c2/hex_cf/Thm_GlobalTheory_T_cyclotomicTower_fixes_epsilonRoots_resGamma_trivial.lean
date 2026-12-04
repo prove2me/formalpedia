@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cf.Thm_GlobalTheory_T_cyclotomicTower_fixes_epsilonRoots_resGamma_trivial
 -- name    : GlobalTheory.T.cyclotomicTower_fixes_epsilonRoots_resGamma_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:30:41.09841+00:00
 -- url     : https://prove2.me/theorems/c2cf46ea-9b74-527e-b794-7a63e6196d35

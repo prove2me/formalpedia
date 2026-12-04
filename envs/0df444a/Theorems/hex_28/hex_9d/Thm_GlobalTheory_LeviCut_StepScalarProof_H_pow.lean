@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9d.Thm_GlobalTheory_LeviCut_StepScalarProof_H_pow
 -- name    : GlobalTheory.LeviCut.StepScalarProof.H_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:23.080376+00:00
 -- url     : https://prove2.me/theorems/289d0cbf-ee69-55ec-8458-023589b6388a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ba.Thm_Tw_VacIndic_acts_indicator
 -- name    : Tw.VacIndic.acts_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:45.887152+00:00
 -- url     : https://prove2.me/theorems/f6baa633-5a1a-50cd-8a56-8be3edb9f95b

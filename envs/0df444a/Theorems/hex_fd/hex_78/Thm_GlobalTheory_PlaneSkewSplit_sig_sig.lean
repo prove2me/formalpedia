@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_78.Thm_GlobalTheory_PlaneSkewSplit_sig_sig
 -- name    : GlobalTheory.PlaneSkewSplit.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:01.562742+00:00
 -- url     : https://prove2.me/theorems/fd782ac7-b3ef-5701-a720-729851920a77

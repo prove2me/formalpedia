@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d3.Thm_PositivityTheory_SiegelWeilFormula_KLI_automorphy_second_det_ne_zero
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.automorphy_second_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:28.671242+00:00
 -- url     : https://prove2.me/theorems/c3d3ae18-49ad-5fcf-87a2-b8b60da0a4f3

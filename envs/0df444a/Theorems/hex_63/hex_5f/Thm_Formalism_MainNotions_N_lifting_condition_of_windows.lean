@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5f.Thm_Formalism_MainNotions_N_lifting_condition_of_windows
 -- name    : Formalism.MainNotions.N.lifting_condition_of_windows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:01:03.332312+00:00
 -- url     : https://prove2.me/theorems/635f8276-98d3-58bf-8373-bfe1c3d50564

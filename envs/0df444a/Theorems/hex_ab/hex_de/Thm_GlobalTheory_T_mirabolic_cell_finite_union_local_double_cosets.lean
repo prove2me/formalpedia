@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_de.Thm_GlobalTheory_T_mirabolic_cell_finite_union_local_double_cosets
 -- name    : GlobalTheory.T.mirabolic_cell_finite_union_local_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:44:07.336674+00:00
 -- url     : https://prove2.me/theorems/abde5d06-3a99-524c-9130-24919638c173

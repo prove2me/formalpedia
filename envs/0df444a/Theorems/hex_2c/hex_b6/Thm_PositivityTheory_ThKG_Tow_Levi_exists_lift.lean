@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b6.Thm_PositivityTheory_ThKG_Tow_Levi_exists_lift
 -- name    : PositivityTheory.ThKG.Tow.Levi.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:48:46.110979+00:00
 -- url     : https://prove2.me/theorems/2cb684f0-6bec-550b-b121-24d3fe49d6d6

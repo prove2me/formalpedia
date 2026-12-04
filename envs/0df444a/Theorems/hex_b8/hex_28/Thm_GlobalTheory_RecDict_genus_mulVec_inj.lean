@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_28.Thm_GlobalTheory_RecDict_genus_mulVec_inj
 -- name    : GlobalTheory.RecDict.genus_mulVec_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:28.894572+00:00
 -- url     : https://prove2.me/theorems/b82806b2-0ba0-5f68-9f0a-4d00f4671e21

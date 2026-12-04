@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ce.Thm_GlobalTheory_MirrorToda_qminor_jf
 -- name    : GlobalTheory.MirrorToda.qminor_jf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:46.264929+00:00
 -- url     : https://prove2.me/theorems/ccce3ef6-5f0a-559e-9d42-2436868337d5

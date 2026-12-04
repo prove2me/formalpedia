@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7b.Thm_PositivityTheory_Xgn_GermSystem_germ_aff
 -- name    : PositivityTheory.Xgn.GermSystem.germ_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:20:00.471084+00:00
 -- url     : https://prove2.me/theorems/3b7b027f-5d73-5733-8042-72a8e750e174

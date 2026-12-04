@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_59.Thm_GlobalTheory_RawLift_FamSum_hasSum_reindex
 -- name    : GlobalTheory.RawLift.FamSum.hasSum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:27.408482+00:00
 -- url     : https://prove2.me/theorems/3e59902e-b912-5731-97fb-8a9460d1b1f2

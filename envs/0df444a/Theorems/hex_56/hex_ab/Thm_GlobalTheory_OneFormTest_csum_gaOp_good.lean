@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ab.Thm_GlobalTheory_OneFormTest_csum_gaOp_good
 -- name    : GlobalTheory.OneFormTest.csum_gaOp_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:47.592903+00:00
 -- url     : https://prove2.me/theorems/56ab572f-8794-5080-8aa0-40fffaec12e1

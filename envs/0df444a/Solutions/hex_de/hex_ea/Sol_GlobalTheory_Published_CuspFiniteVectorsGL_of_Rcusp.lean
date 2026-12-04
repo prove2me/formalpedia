@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.CuspFiniteVectorsGL.of_Rcusp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T10:29:51.228375+00:00
+-- url     : https://prove2.me/submissions/90a680c6-5492-4e38-a757-e0ad0d941721
+
+import Mathlib
+import Definitions.hex_0f.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_T2SpaceAdelicGeneralLinearGroupNumberField
+import Definitions.hex_67.hex_88.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsUnitaryOfCharIff
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_31.hex_b7.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IsCompactOperatorOfIsHilbertSchmidt
+import Definitions.hex_fd.hex_15.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHasCentChar
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Theorems.hex_e6.hex_c0.Thm_GlobalTheory_CuspRep_CuspidalL2GL_isIrredSubrep_map
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_fc.hex_7d.Thm_GlobalTheory_RestrMeas_IsHaarProd_map
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField MeasureTheory Matrix
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.DiscreteSum GlobalTheory.UnitaryBC GlobalTheory.DiscSpec GlobalTheory.CuspRep GlobalTheory.CuspRep.CuspidalL2GL
+open GlobalTheory GlobalTheory.Published
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {a : ℕ}
+namespace GlobalTheory.Published
+namespace CuspFiniteVectorsGL
+theorem _root_.solution (h : CuspFiniteVectorsGL) {μ : Measure (GA E a)} [μ.IsHaarMeasure]
+    [μ.IsMulRightInvariant] {W : Submodule ℂ (L2cusp μ)} (hW : IsIrredSubrep (Rcusp μ) W) :
+    ∃ π : CuspSub E a, IsFinitePartOf μ π (W.map (L2cusp μ).subtype) :=
+  h E a μ _ (Submodule.map_subtype_le _ _) (isIrredSubrep_map hW)
+end CuspFiniteVectorsGL
+end GlobalTheory.Published

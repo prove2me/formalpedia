@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_GlobalTheory_WeilUniq_exists_scalar
 -- name    : GlobalTheory.WeilUniq.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:29:54.441417+00:00
 -- url     : https://prove2.me/theorems/d9498c16-c08e-519b-9c15-1a2de8b0a5b9

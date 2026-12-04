@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6c.Thm_GlobalTheory_RowsFinMult_bessel
 -- name    : GlobalTheory.RowsFinMult.bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:01.967688+00:00
 -- url     : https://prove2.me/theorems/f26cba61-5410-5067-980f-7a48ee150038

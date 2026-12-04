@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_NForm_nform
 -- name    : GlobalTheory.CompanionTheory.Ar.NForm.nform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:16:25.221157+00:00
 -- url     : https://prove2.me/theorems/1014d9ca-4242-5e48-aa11-99611dddab42

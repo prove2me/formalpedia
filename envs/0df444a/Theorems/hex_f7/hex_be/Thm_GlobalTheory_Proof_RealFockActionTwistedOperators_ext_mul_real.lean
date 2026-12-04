@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_be.Thm_GlobalTheory_Proof_RealFockActionTwistedOperators_ext_mul_real
 -- name    : GlobalTheory.Proof.RealFockActionTwistedOperators.ext_mul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:17.752163+00:00
 -- url     : https://prove2.me/theorems/f7be9cc6-7291-54c3-a555-f07030d58214

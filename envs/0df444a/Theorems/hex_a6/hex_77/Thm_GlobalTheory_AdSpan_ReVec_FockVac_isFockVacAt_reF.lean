@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_AdSpan_ReVec_FockVac_isFockVacAt_reF
 -- name    : GlobalTheory.AdSpan.ReVec.FockVac.isFockVacAt_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:48:46.037423+00:00
 -- url     : https://prove2.me/theorems/a6779eea-f4cf-5c06-8ecd-7040df028b38

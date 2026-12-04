@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ba.Thm_GlobalTheory_ResidueLocPlace_exists_residueField_map
 -- name    : GlobalTheory.ResidueLocPlace.exists_residueField_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:24.528774+00:00
 -- url     : https://prove2.me/theorems/2fbae267-a680-5bb1-bd34-0312838406de

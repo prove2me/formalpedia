@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3b.Thm_GlobalTheory_LiftHeisW_form_skew
 -- name    : GlobalTheory.LiftHeisW.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:43.206605+00:00
 -- url     : https://prove2.me/theorems/5a3b3fee-569c-5803-a2b6-030ddb5d178e

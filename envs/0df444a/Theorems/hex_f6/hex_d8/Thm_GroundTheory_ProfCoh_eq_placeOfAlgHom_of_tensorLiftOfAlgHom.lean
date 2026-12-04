@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d8.Thm_GroundTheory_ProfCoh_eq_placeOfAlgHom_of_tensorLiftOfAlgHom
 -- name    : GroundTheory.ProfCoh.eq_placeOfAlgHom_of_tensorLiftOfAlgHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:31.202478+00:00
 -- url     : https://prove2.me/theorems/f6d8bad7-b73f-5e5a-95bb-402d2f5a6cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_Vert_toNat_length_eq_range_add_range
 -- name    : GlobalTheory.Vert.toNat_length_eq_range_add_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:05.456485+00:00
 -- url     : https://prove2.me/theorems/942d3868-a1fb-51a4-baed-331d88e7dedb

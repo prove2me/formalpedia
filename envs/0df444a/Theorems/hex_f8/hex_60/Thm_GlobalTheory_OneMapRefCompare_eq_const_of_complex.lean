@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_60.Thm_GlobalTheory_OneMapRefCompare_eq_const_of_complex
 -- name    : GlobalTheory.OneMapRefCompare.eq_const_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:45.328922+00:00
 -- url     : https://prove2.me/theorems/f8609455-6f42-5b7f-9ed7-776f43ee1b3a

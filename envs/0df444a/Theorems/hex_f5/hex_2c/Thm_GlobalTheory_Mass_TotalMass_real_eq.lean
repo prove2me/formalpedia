@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2c.Thm_GlobalTheory_Mass_TotalMass_real_eq
 -- name    : GlobalTheory.Mass.TotalMass.real_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:22.183065+00:00
 -- url     : https://prove2.me/theorems/f52c9fa4-c59a-5005-a527-7509934c5789

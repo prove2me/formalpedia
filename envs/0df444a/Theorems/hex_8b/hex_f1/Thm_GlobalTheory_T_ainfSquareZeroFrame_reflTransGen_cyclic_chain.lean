@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f1.Thm_GlobalTheory_T_ainfSquareZeroFrame_reflTransGen_cyclic_chain
 -- name    : GlobalTheory.T.ainfSquareZeroFrame_reflTransGen_cyclic_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:55.638251+00:00
 -- url     : https://prove2.me/theorems/8bf1fcd6-d6ec-5a1a-be46-6ad2fffdcca3

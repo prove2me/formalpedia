@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b8.Thm_GlobalTheory_PlaneCartan_swapI_pos
 -- name    : GlobalTheory.PlaneCartan.swapI_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:15.914505+00:00
 -- url     : https://prove2.me/theorems/65b81359-a414-5f1d-a9ec-d2eca756b61c

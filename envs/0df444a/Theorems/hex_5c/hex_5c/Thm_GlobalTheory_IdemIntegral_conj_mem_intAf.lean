@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5c.Thm_GlobalTheory_IdemIntegral_conj_mem_intAf
 -- name    : GlobalTheory.IdemIntegral.conj_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:23:38.853+00:00
 -- url     : https://prove2.me/theorems/5c5c0b76-9bc6-5df8-883e-2b25670209df

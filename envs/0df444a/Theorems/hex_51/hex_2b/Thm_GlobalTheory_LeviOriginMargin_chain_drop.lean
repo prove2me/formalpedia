@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2b.Thm_GlobalTheory_LeviOriginMargin_chain_drop
 -- name    : GlobalTheory.LeviOriginMargin.chain_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:40.692768+00:00
 -- url     : https://prove2.me/theorems/512b6a01-e0b9-577d-9fcc-a76a6badabb2

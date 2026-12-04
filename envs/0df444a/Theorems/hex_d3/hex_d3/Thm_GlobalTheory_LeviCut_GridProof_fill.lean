@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d3.Thm_GlobalTheory_LeviCut_GridProof_fill
 -- name    : GlobalTheory.LeviCut.GridProof.fill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:25.122696+00:00
 -- url     : https://prove2.me/theorems/d3d3f582-2744-55a7-9072-ae05f5c04931

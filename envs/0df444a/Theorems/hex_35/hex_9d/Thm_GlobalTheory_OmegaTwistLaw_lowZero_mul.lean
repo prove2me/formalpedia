@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9d.Thm_GlobalTheory_OmegaTwistLaw_lowZero_mul
 -- name    : GlobalTheory.OmegaTwistLaw.lowZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:25.549788+00:00
 -- url     : https://prove2.me/theorems/359d6598-be25-51d3-b8fc-8378ebba1bed

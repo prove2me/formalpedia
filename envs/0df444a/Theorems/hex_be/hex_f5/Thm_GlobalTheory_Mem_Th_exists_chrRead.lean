@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f5.Thm_GlobalTheory_Mem_Th_exists_chrRead
 -- name    : GlobalTheory.Mem.Th.exists_chrRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:20:41.356624+00:00
 -- url     : https://prove2.me/theorems/bef51346-6fac-53db-916a-b7245bebeff9

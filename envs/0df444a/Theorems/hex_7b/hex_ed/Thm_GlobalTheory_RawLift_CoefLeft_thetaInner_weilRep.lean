@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ed.Thm_GlobalTheory_RawLift_CoefLeft_thetaInner_weilRep
 -- name    : GlobalTheory.RawLift.CoefLeft.thetaInner_weilRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:06:15.697953+00:00
 -- url     : https://prove2.me/theorems/7bed87ab-de2a-5abb-b4cb-5bcb1fd9178d

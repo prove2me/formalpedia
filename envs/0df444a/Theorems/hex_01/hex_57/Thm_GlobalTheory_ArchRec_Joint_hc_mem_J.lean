@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_57.Thm_GlobalTheory_ArchRec_Joint_hc_mem_J
 -- name    : GlobalTheory.ArchRec.Joint.hc_mem_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:30.166473+00:00
 -- url     : https://prove2.me/theorems/01578061-6517-5272-bd15-bc5bc13b9c44

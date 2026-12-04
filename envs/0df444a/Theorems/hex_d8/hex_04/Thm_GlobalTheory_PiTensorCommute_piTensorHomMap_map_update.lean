@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_04.Thm_GlobalTheory_PiTensorCommute_piTensorHomMap_map_update
 -- name    : GlobalTheory.PiTensorCommute.piTensorHomMap_map_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:47:27.282568+00:00
 -- url     : https://prove2.me/theorems/d8049f36-aa50-5117-b5f0-6d64b1a1047b

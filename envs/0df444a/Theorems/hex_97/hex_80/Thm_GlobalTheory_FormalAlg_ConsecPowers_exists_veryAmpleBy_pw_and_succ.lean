@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_80.Thm_GlobalTheory_FormalAlg_ConsecPowers_exists_veryAmpleBy_pw_and_succ
 -- name    : GlobalTheory.FormalAlg.ConsecPowers.exists_veryAmpleBy_pw_and_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:09:34.123065+00:00
 -- url     : https://prove2.me/theorems/97804678-fc88-53f3-b3ea-c986100882a1

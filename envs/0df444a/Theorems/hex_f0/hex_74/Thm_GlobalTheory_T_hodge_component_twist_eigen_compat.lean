@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_74.Thm_GlobalTheory_T_hodge_component_twist_eigen_compat
 -- name    : GlobalTheory.T.hodge_component_twist_eigen_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:18.152911+00:00
 -- url     : https://prove2.me/theorems/f074aa62-818d-513a-ba15-9ddc0fb23761

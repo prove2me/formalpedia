@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c1.Thm_GlobalTheory_DefiniteEnd_adForms_left
 -- name    : GlobalTheory.DefiniteEnd.adForms_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:36.748857+00:00
 -- url     : https://prove2.me/theorems/54c15d0e-8bb1-5a6a-b6b0-39b9e5e2fec5

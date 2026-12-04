@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bc.Thm_Formalism_FourierDecayAlt_P_GermRateSplit_const_match
 -- name    : Formalism.FourierDecayAlt.P.GermRateSplit.const_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:19:38.066488+00:00
 -- url     : https://prove2.me/theorems/20bcc74e-c9c7-58e8-a99b-62b3687c828d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_66.Thm_GlobalTheory_Proof_LastStepChar_red_mat
 -- name    : GlobalTheory.Proof.LastStepChar.red_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:50.329636+00:00
 -- url     : https://prove2.me/theorems/5666d064-2565-5a97-a129-77f40f4ea421

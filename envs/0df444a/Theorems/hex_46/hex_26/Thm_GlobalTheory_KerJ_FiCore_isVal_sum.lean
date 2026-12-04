@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_26.Thm_GlobalTheory_KerJ_FiCore_isVal_sum
 -- name    : GlobalTheory.KerJ.FiCore.isVal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:41.423478+00:00
 -- url     : https://prove2.me/theorems/4626a7e5-a631-5dd6-9610-8f72980ea4f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_85.Thm_GlobalTheory_TiltInvariants_Ohat_mem
 -- name    : GlobalTheory.TiltInvariants.Ohat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:36.702942+00:00
 -- url     : https://prove2.me/theorems/1a85ea93-e791-58ab-9a4f-ccfbf864d138

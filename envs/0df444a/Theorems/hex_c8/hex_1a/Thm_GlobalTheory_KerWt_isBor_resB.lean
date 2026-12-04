@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1a.Thm_GlobalTheory_KerWt_isBor_resB
 -- name    : GlobalTheory.KerWt.isBor_resB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:49.80861+00:00
 -- url     : https://prove2.me/theorems/c81aba09-69a8-54c1-b95c-426c844be95e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_26.Thm_GlobalTheory_QLog_KLift_map_formalGroupLawCoboundaryTwo
 -- name    : GlobalTheory.QLog.KLift.map_formalGroupLawCoboundaryTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:01.083483+00:00
 -- url     : https://prove2.me/theorems/1f264bf9-a63d-568d-9fff-903d261b8e68

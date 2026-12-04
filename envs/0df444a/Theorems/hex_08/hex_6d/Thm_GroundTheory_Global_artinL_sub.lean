@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6d.Thm_GroundTheory_Global_artinL_sub
 -- name    : GroundTheory.Global.artinL_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:31.764798+00:00
 -- url     : https://prove2.me/theorems/086dbf4b-e715-56ee-a40e-f441d213df4e

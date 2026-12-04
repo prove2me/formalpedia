@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5a.Thm_GlobalTheory_T_dualWeyl_dim_formula_duality_bound
 -- name    : GlobalTheory.T.dualWeyl_dim_formula_duality_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:04:54.852348+00:00
 -- url     : https://prove2.me/theorems/3b5a0bc6-449d-548b-90bd-2c0868495485

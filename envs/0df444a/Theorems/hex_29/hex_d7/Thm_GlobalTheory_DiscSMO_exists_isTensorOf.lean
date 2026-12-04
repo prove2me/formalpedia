@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d7.Thm_GlobalTheory_DiscSMO_exists_isTensorOf
 -- name    : GlobalTheory.DiscSMO.exists_isTensorOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:32:57.313479+00:00
 -- url     : https://prove2.me/theorems/29d70013-a713-54cd-86a6-8c19af077918

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_00.Thm_GlobalTheory_HL_CoordTerm_h_add_right
 -- name    : GlobalTheory.HL.CoordTerm.h_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:40.882485+00:00
 -- url     : https://prove2.me/theorems/000061e0-aa6d-5a34-ad63-ef520732b26f

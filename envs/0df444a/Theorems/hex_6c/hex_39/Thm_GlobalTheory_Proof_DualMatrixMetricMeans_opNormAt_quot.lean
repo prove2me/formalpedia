@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_39.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_opNormAt_quot
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.opNormAt_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:27.266581+00:00
 -- url     : https://prove2.me/theorems/6c392ca9-2e59-5336-8751-100e57e6383a

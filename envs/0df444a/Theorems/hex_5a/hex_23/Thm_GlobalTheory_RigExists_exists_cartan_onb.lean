@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_23.Thm_GlobalTheory_RigExists_exists_cartan_onb
 -- name    : GlobalTheory.RigExists.exists_cartan_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:45.772728+00:00
 -- url     : https://prove2.me/theorems/5a23089c-2e1a-5f28-a6a3-667abf09b099

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_54.Thm_GlobalTheory_OneMapRef_SplitProj_th_sum
 -- name    : GlobalTheory.OneMapRef.SplitProj.th_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:41.480215+00:00
 -- url     : https://prove2.me/theorems/5154aba6-38c1-58f5-9167-8817048df304

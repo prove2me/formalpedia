@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e5.Thm_GlobalTheory_RigIsoDescent_ptSec_swap
 -- name    : GlobalTheory.RigIsoDescent.ptSec_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:57.051719+00:00
 -- url     : https://prove2.me/theorems/f1e5ec6e-cb96-5edc-9320-b4e15da93033

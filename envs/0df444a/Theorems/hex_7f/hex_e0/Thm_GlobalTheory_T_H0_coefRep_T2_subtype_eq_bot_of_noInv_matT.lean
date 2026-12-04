@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e0.Thm_GlobalTheory_T_H0_coefRep_T2_subtype_eq_bot_of_noInv_matT
 -- name    : GlobalTheory.T.H0_coefRep_T2_subtype_eq_bot_of_noInv_matT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:16:36.509131+00:00
 -- url     : https://prove2.me/theorems/7fe07b79-b8c3-5dac-b51b-c442982a2e7a

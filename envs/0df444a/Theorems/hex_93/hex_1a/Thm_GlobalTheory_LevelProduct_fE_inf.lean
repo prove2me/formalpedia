@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1a.Thm_GlobalTheory_LevelProduct_fE_inf
 -- name    : GlobalTheory.LevelProduct.fE_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:02.036496+00:00
 -- url     : https://prove2.me/theorems/931a45b6-866c-5733-b92c-0b532efb5a76

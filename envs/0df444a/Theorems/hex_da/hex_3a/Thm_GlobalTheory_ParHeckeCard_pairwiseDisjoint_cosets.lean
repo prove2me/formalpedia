@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3a.Thm_GlobalTheory_ParHeckeCard_pairwiseDisjoint_cosets
 -- name    : GlobalTheory.ParHeckeCard.pairwiseDisjoint_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:48.181526+00:00
 -- url     : https://prove2.me/theorems/da3a4db9-e699-5973-8c1d-22e675179113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c2.Thm_GlobalTheory_IndexAssembly_mul_DF_le
 -- name    : GlobalTheory.IndexAssembly.mul_DF_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:38.025391+00:00
 -- url     : https://prove2.me/theorems/38c28f40-c426-560b-b45d-a6dc4e11389c

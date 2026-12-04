@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_32.Thm_GlobalTheory_AinfSat_coeff_pow_mul_add
 -- name    : GlobalTheory.AinfSat.coeff_pow_mul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:36.59766+00:00
 -- url     : https://prove2.me/theorems/4132ac4c-2d1f-5d5b-9e35-56079771e4e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5b.Thm_GlobalTheory_StepLiftPf_sub_props
 -- name    : GlobalTheory.StepLiftPf.sub_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:13:05.709703+00:00
 -- url     : https://prove2.me/theorems/225b1e72-6a08-5294-8b61-52106731e3e0

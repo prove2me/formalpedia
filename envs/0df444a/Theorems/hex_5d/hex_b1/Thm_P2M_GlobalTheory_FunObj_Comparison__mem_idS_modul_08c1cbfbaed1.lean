@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b1.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_idS_modul_08c1cbfbaed1
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_idS_modul_08c1cbfbaed1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:47:17.792052+00:00
 -- url     : https://prove2.me/theorems/5db15afb-e53b-5897-bb7c-19a5340030a0

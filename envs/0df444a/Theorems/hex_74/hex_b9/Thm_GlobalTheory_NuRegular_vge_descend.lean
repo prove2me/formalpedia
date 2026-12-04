@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b9.Thm_GlobalTheory_NuRegular_vge_descend
 -- name    : GlobalTheory.NuRegular.vge_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:19:53.218583+00:00
 -- url     : https://prove2.me/theorems/74b97c26-2e29-5ee3-8cd4-c19c322fa525

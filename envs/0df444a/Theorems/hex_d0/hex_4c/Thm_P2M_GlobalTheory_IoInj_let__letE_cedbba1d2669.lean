@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4c.Thm_P2M_GlobalTheory_IoInj_let__letE_cedbba1d2669
 -- name    : P2M_GlobalTheory_IoInj_let__letE_cedbba1d2669
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:21.587219+00:00
 -- url     : https://prove2.me/theorems/d04cbb1b-0ccd-54ef-b4cc-2dd2221ee19b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_16.Thm_GlobalTheory_RowGood_exists_act
 -- name    : GlobalTheory.RowGood.exists_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:32.652188+00:00
 -- url     : https://prove2.me/theorems/441645c3-a532-5a11-abb1-909e0a2cfc97

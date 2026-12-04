@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0b.Thm_GlobalTheory_BKOrth_cob_of_cont
 -- name    : GlobalTheory.BKOrth.cob_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:55:57.178094+00:00
 -- url     : https://prove2.me/theorems/190b896c-920f-5d8e-a243-defe9de54489

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b1.Thm_GlobalTheory_T_galois_open_subgroup_local_units
 -- name    : GlobalTheory.T.galois_open_subgroup_local_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:29.881351+00:00
 -- url     : https://prove2.me/theorems/2db135df-c62b-55b9-b7fa-9899bc06bed0

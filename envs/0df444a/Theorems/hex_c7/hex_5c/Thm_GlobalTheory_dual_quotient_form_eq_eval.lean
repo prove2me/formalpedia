@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5c.Thm_GlobalTheory_dual_quotient_form_eq_eval
 -- name    : GlobalTheory.dual_quotient_form_eq_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:17.952295+00:00
 -- url     : https://prove2.me/theorems/c75ca87b-291c-53cf-afe2-76f1c37d54fa

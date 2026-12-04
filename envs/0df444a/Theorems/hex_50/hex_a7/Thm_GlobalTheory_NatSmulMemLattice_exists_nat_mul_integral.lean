@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a7.Thm_GlobalTheory_NatSmulMemLattice_exists_nat_mul_integral
 -- name    : GlobalTheory.NatSmulMemLattice.exists_nat_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:36.778622+00:00
 -- url     : https://prove2.me/theorems/50a7f2c8-9ed3-5332-8b4f-63d7c04d172b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_57.Thm_GlobalTheory_AdjRedOnto_exists_half_redM_eq
 -- name    : GlobalTheory.AdjRedOnto.exists_half_redM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:58:19.354478+00:00
 -- url     : https://prove2.me/theorems/1157b071-3063-5e58-87d9-eb2b4a697921

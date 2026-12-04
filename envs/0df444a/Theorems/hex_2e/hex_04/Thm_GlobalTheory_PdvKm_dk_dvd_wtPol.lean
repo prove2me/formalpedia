@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_04.Thm_GlobalTheory_PdvKm_dk_dvd_wtPol
 -- name    : GlobalTheory.PdvKm.dk_dvd_wtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:38.315751+00:00
 -- url     : https://prove2.me/theorems/2e0418e2-9f4b-5164-b746-cf398a58418e

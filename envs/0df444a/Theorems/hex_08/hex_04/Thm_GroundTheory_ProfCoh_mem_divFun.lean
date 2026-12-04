@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_04.Thm_GroundTheory_ProfCoh_mem_divFun
 -- name    : GroundTheory.ProfCoh.mem_divFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:10.94748+00:00
 -- url     : https://prove2.me/theorems/08046957-eaad-5b31-92ed-44c1e2e21b77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_20.Thm_PositivityTheory_Xgn_FunctionOnChart_zloc_le
 -- name    : PositivityTheory.Xgn.FunctionOnChart.zloc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:53.826479+00:00
 -- url     : https://prove2.me/theorems/ff2011f9-fd8a-585e-a831-9d4847838091

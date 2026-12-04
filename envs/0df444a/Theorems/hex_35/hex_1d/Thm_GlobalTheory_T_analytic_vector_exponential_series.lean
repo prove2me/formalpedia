@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1d.Thm_GlobalTheory_T_analytic_vector_exponential_series
 -- name    : GlobalTheory.T.analytic_vector_exponential_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:53:20.723574+00:00
 -- url     : https://prove2.me/theorems/351d53bb-090a-5973-a34d-c8e1f0e946c5

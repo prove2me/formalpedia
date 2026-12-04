@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_00.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_contDiffAt_tens
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.contDiffAt_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:45.096643+00:00
 -- url     : https://prove2.me/theorems/e7005bba-c17a-5319-af38-4600f853cb27

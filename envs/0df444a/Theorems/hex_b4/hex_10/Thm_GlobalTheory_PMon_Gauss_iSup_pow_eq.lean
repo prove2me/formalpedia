@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_10.Thm_GlobalTheory_PMon_Gauss_iSup_pow_eq
 -- name    : GlobalTheory.PMon.Gauss.iSup_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:11.405632+00:00
 -- url     : https://prove2.me/theorems/b4104768-277b-53b0-8faf-cf903856b99d

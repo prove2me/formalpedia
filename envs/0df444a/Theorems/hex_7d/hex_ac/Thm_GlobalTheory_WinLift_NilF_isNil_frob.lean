@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ac.Thm_GlobalTheory_WinLift_NilF_isNil_frob
 -- name    : GlobalTheory.WinLift.NilF.isNil_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:29.348589+00:00
 -- url     : https://prove2.me/theorems/7dac40eb-914c-5a6a-9611-2fba297391e7

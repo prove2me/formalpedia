@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3a.Thm_GlobalTheory_Core_Int_Model_gen_mem
 -- name    : GlobalTheory.Core.Int.Model.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:36.444411+00:00
 -- url     : https://prove2.me/theorems/203af13b-07e8-508e-a3cc-13dfdfa0cea8

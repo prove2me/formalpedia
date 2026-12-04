@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b3.Thm_GlobalTheory_ZM_NearBuild_exists_endomorphism_near
 -- name    : GlobalTheory.ZM.NearBuild.exists_endomorphism_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:34.225267+00:00
 -- url     : https://prove2.me/theorems/23b367c5-78e5-50ed-909b-d091f6808fb9

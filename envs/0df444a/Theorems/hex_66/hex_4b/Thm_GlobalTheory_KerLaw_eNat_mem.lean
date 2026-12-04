@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4b.Thm_GlobalTheory_KerLaw_eNat_mem
 -- name    : GlobalTheory.KerLaw.eNat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:21:20.511509+00:00
 -- url     : https://prove2.me/theorems/664b200b-e25b-519c-b57b-423c8f3e8fbf

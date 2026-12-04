@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7e.Thm_GlobalTheory_PsCo_Pc3_pB_mode
 -- name    : GlobalTheory.PsCo.Pc3.pB_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:54.869618+00:00
 -- url     : https://prove2.me/theorems/397e8ebe-c9db-5eb1-be13-1212664fe202

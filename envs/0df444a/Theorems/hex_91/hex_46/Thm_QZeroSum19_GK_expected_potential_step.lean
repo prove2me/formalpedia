@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_46.Thm_QZeroSum19_GK_expected_potential_step
 -- name    : QZeroSum19.GK.expected_potential_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T08:59:12.849975+00:00
 -- url     : https://prove2.me/theorems/9146f981-8b2f-4be9-9589-a36c93dd2171

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4f.Thm_GroundTheory_ProfCoh_mem_maxUnramifiedOutside_of_pow_eq_one
 -- name    : GroundTheory.ProfCoh.mem_maxUnramifiedOutside_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:19.672791+00:00
 -- url     : https://prove2.me/theorems/914fb40b-a0ce-504f-8b44-1159c5c34b75

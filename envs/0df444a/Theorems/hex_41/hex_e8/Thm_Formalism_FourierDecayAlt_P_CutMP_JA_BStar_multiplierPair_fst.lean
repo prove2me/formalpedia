@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e8.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_BStar_multiplierPair_fst
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.BStar.multiplierPair_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:12.157616+00:00
 -- url     : https://prove2.me/theorems/41e81330-797d-529d-bbf5-621e76964cfd

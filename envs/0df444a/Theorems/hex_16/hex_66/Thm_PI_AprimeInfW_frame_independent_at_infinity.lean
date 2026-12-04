@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_66.Thm_PI_AprimeInfW_frame_independent_at_infinity
 -- name    : PI.AprimeInfW.frame_independent_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:00:44.837504+00:00
 -- url     : https://prove2.me/theorems/1666461b-8153-5e91-babd-142c3ef470b6

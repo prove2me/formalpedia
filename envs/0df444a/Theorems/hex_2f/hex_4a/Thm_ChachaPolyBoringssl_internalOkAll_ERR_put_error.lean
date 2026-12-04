@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4a.Thm_ChachaPolyBoringssl_internalOkAll_ERR_put_error
 -- name    : ChachaPolyBoringssl.internalOkAll_ERR_put_error
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T02:26:03.205361+00:00
 -- url     : https://prove2.me/theorems/2f4ac931-c992-58a3-b11f-53d5b3732e49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_69.Thm_GlobalTheory_MomT_PtMoments_wPh_eq
 -- name    : GlobalTheory.MomT.PtMoments.wPh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:26.008322+00:00
 -- url     : https://prove2.me/theorems/fd69f733-bce2-500a-8bb7-860484334e02

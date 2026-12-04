@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_76.Thm_GlobalTheory_PeakWeight_exists_cutoff
 -- name    : GlobalTheory.PeakWeight.exists_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:09.199483+00:00
 -- url     : https://prove2.me/theorems/c976c7da-86da-51b0-976d-41af7a7ab914

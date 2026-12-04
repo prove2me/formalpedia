@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cc.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_localToCompact_two_surjective
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.localToCompact_two_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:04.179832+00:00
 -- url     : https://prove2.me/theorems/59cc3770-e4f2-5f2d-822f-851a1a67d1cb

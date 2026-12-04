@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4b.Thm_GlobalTheory_T_cohomology_restriction_between_stable_families
 -- name    : GlobalTheory.T.cohomology_restriction_between_stable_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:50:50.716721+00:00
 -- url     : https://prove2.me/theorems/364be782-6b74-5d9f-ac0c-a4c04349c5a7

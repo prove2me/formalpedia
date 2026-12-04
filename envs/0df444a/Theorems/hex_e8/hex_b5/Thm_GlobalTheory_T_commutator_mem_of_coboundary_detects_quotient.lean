@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b5.Thm_GlobalTheory_T_commutator_mem_of_coboundary_detects_quotient
 -- name    : GlobalTheory.T.commutator_mem_of_coboundary_detects_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:39.465242+00:00
 -- url     : https://prove2.me/theorems/e8b5b1d3-0433-5dc9-bd42-617bb24f4790

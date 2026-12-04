@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4d.Thm_Formalism_L2_G_weakRec_pf
 -- name    : Formalism.L2.G.weakRec_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:15:09.202158+00:00
 -- url     : https://prove2.me/theorems/814d00f0-d2ae-5845-8975-fc9aaccf7905

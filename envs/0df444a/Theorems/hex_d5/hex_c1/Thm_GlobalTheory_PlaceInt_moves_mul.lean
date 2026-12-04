@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c1.Thm_GlobalTheory_PlaceInt_moves_mul
 -- name    : GlobalTheory.PlaceInt.moves_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:33.336506+00:00
 -- url     : https://prove2.me/theorems/d5c14529-0fb0-5b3f-bd21-b38a9da8acf5

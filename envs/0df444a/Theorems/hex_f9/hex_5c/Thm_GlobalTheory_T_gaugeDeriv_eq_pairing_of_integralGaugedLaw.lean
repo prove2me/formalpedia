@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5c.Thm_GlobalTheory_T_gaugeDeriv_eq_pairing_of_integralGaugedLaw
 -- name    : GlobalTheory.T.gaugeDeriv_eq_pairing_of_integralGaugedLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T05:30:08.84786+00:00
 -- url     : https://prove2.me/theorems/f95c490a-fb7e-50f3-8b99-40925f6cd351

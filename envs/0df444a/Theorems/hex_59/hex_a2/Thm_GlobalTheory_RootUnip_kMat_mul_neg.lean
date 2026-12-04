@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a2.Thm_GlobalTheory_RootUnip_kMat_mul_neg
 -- name    : GlobalTheory.RootUnip.kMat_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:14:39.753733+00:00
 -- url     : https://prove2.me/theorems/59a277ab-0173-577e-8106-6e3d2d57aacc

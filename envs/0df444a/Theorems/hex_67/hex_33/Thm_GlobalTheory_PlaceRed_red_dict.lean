@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_33.Thm_GlobalTheory_PlaceRed_red_dict
 -- name    : GlobalTheory.PlaceRed.red_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:22:48.708998+00:00
 -- url     : https://prove2.me/theorems/67334262-cca0-505c-8df6-45015783b229

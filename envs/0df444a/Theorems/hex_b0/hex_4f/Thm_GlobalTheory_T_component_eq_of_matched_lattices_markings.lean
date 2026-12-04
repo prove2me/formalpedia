@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4f.Thm_GlobalTheory_T_component_eq_of_matched_lattices_markings
 -- name    : GlobalTheory.T.component_eq_of_matched_lattices_markings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:56:21.491598+00:00
 -- url     : https://prove2.me/theorems/b04f0dca-b485-5295-b3e9-927fa8a15283

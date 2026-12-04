@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_39.Thm_PositivityTheory_RgBcC_isLefK_of
 -- name    : PositivityTheory.RgBcC.isLefK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:29:08.731491+00:00
 -- url     : https://prove2.me/theorems/663971ed-6e68-5ae3-b5bb-9ab0c184bfb4

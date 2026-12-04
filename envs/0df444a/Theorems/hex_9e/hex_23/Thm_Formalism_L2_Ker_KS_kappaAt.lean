@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_23.Thm_Formalism_L2_Ker_KS_kappaAt
 -- name    : Formalism.L2.Ker.KS.kappaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:20.676633+00:00
 -- url     : https://prove2.me/theorems/9e23c6e9-f44e-55f7-9e66-d935c8cd244c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c7.Thm_GlobalTheory_PresRat_mem_cmComplex_of_pow
 -- name    : GlobalTheory.PresRat.mem_cmComplex_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:25:13.456324+00:00
 -- url     : https://prove2.me/theorems/8dc70b19-6853-54c3-94bf-0c19e3ed81f2

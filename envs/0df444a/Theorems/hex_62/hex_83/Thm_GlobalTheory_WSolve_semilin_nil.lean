@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_83.Thm_GlobalTheory_WSolve_semilin_nil
 -- name    : GlobalTheory.WSolve.semilin_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:13.051795+00:00
 -- url     : https://prove2.me/theorems/62833335-3ae3-5864-9b53-b74648c9efde

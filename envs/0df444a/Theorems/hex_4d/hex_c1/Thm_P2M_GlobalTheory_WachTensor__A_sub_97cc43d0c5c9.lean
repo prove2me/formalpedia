@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c1.Thm_P2M_GlobalTheory_WachTensor__A_sub_97cc43d0c5c9
 -- name    : P2M_GlobalTheory_WachTensor__A_sub_97cc43d0c5c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:32.533407+00:00
 -- url     : https://prove2.me/theorems/4dc1116e-89c2-55ed-a0f5-55384f8c6185

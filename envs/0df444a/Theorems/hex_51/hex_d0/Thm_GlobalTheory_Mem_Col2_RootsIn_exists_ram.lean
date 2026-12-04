@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d0.Thm_GlobalTheory_Mem_Col2_RootsIn_exists_ram
 -- name    : GlobalTheory.Mem.Col2.RootsIn.exists_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:24.996639+00:00
 -- url     : https://prove2.me/theorems/51d018d6-bfdb-5ca7-bc23-5cab345066d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4d.Thm_GlobalTheory_EigPlace_finite_and_mem
 -- name    : GlobalTheory.EigPlace.finite_and_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:41.696726+00:00
 -- url     : https://prove2.me/theorems/ea4d5fa1-b7e3-59df-83c6-00a583c6b195

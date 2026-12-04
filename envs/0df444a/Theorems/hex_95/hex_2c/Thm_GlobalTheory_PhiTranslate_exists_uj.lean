@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2c.Thm_GlobalTheory_PhiTranslate_exists_uj
 -- name    : GlobalTheory.PhiTranslate.exists_uj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:04.294787+00:00
 -- url     : https://prove2.me/theorems/952caa20-5545-57cd-9420-8c22bcd48a61

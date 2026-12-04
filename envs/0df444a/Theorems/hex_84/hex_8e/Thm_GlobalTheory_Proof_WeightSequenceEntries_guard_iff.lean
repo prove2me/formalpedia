@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8e.Thm_GlobalTheory_Proof_WeightSequenceEntries_guard_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.guard_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:03.167761+00:00
 -- url     : https://prove2.me/theorems/848e1009-74ad-594b-8c29-da0e0a644ad1

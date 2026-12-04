@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e8.Thm_GlobalTheory_T_tangentVector_existsUnique_uniformisingVector
 -- name    : GlobalTheory.T.tangentVector_existsUnique_uniformisingVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:40.444249+00:00
 -- url     : https://prove2.me/theorems/fae88f52-ba3a-5415-b20a-58b4d50413a3

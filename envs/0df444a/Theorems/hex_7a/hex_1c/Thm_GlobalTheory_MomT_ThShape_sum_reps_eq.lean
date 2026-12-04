@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_GlobalTheory_MomT_ThShape_sum_reps_eq
 -- name    : GlobalTheory.MomT.ThShape.sum_reps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:34.260085+00:00
 -- url     : https://prove2.me/theorems/7a1cf4d0-2bf6-5a04-8d25-b0d7b1678771

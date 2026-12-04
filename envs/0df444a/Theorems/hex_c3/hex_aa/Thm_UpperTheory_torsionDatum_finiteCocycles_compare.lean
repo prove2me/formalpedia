@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_aa.Thm_UpperTheory_torsionDatum_finiteCocycles_compare
 -- name    : UpperTheory.torsionDatum_finiteCocycles_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:23.957582+00:00
 -- url     : https://prove2.me/theorems/c3aa05ff-7987-5aab-87d7-ddcd867641b4

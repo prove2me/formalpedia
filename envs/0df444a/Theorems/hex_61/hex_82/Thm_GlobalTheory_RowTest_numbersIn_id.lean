@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_82.Thm_GlobalTheory_RowTest_numbersIn_id
 -- name    : GlobalTheory.RowTest.numbersIn_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:36:49.513495+00:00
 -- url     : https://prove2.me/theorems/61821d7e-c941-5abb-9451-b6a06ae6145a

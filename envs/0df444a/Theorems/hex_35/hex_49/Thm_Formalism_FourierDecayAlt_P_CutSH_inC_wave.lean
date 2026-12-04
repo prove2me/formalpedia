@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_49.Thm_Formalism_FourierDecayAlt_P_CutSH_inC_wave
 -- name    : Formalism.FourierDecayAlt.P.CutSH.inC_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:11:56.330894+00:00
 -- url     : https://prove2.me/theorems/354952f1-b9fb-505e-95c2-362b4c08bdb9

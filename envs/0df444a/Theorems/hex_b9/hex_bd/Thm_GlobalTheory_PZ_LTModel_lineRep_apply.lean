@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bd.Thm_GlobalTheory_PZ_LTModel_lineRep_apply
 -- name    : GlobalTheory.PZ.LTModel.lineRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:42.196701+00:00
 -- url     : https://prove2.me/theorems/b9bd4418-1879-5937-af6c-1cf9f2ef46c6

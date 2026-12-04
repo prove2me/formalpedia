@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8b.Thm_GroundTheory_ProfCoh_isIsoModCoprime_cohomologyInfl_one
 -- name    : GroundTheory.ProfCoh.isIsoModCoprime_cohomologyInfl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:20.156072+00:00
 -- url     : https://prove2.me/theorems/918b1dce-6829-5562-98cf-8b2c3ad8cc76

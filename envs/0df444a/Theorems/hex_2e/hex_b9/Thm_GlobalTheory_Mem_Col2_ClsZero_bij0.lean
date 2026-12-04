@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b9.Thm_GlobalTheory_Mem_Col2_ClsZero_bij0
 -- name    : GlobalTheory.Mem.Col2.ClsZero.bij0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:22:12.790194+00:00
 -- url     : https://prove2.me/theorems/2eb908a8-3a9c-51c4-85cf-45a55411452c

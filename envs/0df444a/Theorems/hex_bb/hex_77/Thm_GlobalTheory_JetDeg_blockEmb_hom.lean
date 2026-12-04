@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_77.Thm_GlobalTheory_JetDeg_blockEmb_hom
 -- name    : GlobalTheory.JetDeg.blockEmb_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:03.662478+00:00
 -- url     : https://prove2.me/theorems/bb7713ed-a152-53db-a45b-b0862ee50082

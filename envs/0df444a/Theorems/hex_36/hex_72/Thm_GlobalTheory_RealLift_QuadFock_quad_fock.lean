@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_72.Thm_GlobalTheory_RealLift_QuadFock_quad_fock
 -- name    : GlobalTheory.RealLift.QuadFock.quad_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:01:17.281595+00:00
 -- url     : https://prove2.me/theorems/3672b652-ec0c-5157-a288-70a3dd00816c

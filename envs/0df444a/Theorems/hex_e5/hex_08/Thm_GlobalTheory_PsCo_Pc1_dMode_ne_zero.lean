@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_08.Thm_GlobalTheory_PsCo_Pc1_dMode_ne_zero
 -- name    : GlobalTheory.PsCo.Pc1.dMode_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:34.395661+00:00
 -- url     : https://prove2.me/theorems/e50878da-ccf2-5448-8596-1e6ff41f7865

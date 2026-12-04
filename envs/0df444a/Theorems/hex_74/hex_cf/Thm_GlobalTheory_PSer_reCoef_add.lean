@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cf.Thm_GlobalTheory_PSer_reCoef_add
 -- name    : GlobalTheory.PSer.reCoef_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:45.918485+00:00
 -- url     : https://prove2.me/theorems/74cf62a2-410d-5d1e-8ed0-7853b690514b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_85.Thm_GlobalTheory_Survey_InertPlacesGoodSet_setting_of_wordsNT
 -- name    : GlobalTheory.Survey.InertPlacesGoodSet.setting_of_wordsNT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:03:14.999536+00:00
 -- url     : https://prove2.me/theorems/82859b9c-8ab3-5d04-8950-b93c43abcfd1

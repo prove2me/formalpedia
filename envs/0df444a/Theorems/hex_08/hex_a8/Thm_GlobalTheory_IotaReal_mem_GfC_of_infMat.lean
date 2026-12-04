@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a8.Thm_GlobalTheory_IotaReal_mem_GfC_of_infMat
 -- name    : GlobalTheory.IotaReal.mem_GfC_of_infMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:12.206049+00:00
 -- url     : https://prove2.me/theorems/08a898fb-673b-5b43-8e4a-5c889d5ad6ca

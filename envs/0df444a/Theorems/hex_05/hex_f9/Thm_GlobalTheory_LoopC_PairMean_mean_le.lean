@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f9.Thm_GlobalTheory_LoopC_PairMean_mean_le
 -- name    : GlobalTheory.LoopC.PairMean.mean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:47.99195+00:00
 -- url     : https://prove2.me/theorems/05f98a55-aa23-5462-a945-da9333ec9c39

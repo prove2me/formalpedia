@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_85.Thm_GlobalTheory_Mem_Col2_Law_Fi_ne_bot
 -- name    : GlobalTheory.Mem.Col2.Law.Fi_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:16.241684+00:00
 -- url     : https://prove2.me/theorems/a0859e06-371a-5c8c-a234-8772a39694f8

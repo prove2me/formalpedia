@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_74.Thm_GlobalTheory_ArcPts_chain_levels
 -- name    : GlobalTheory.ArcPts.chain_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:35:52.103809+00:00
 -- url     : https://prove2.me/theorems/d874f536-bb92-5727-a475-2c3bbd0162b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_TiedMu_eps_root_pow
 -- name    : GlobalTheory.TiedMu.eps_root_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:15.067586+00:00
 -- url     : https://prove2.me/theorems/72ff8e14-d6d9-5aed-bbfb-c5a73e3a9b5d

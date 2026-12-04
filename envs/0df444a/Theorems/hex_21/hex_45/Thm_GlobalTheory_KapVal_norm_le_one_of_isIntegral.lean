@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_45.Thm_GlobalTheory_KapVal_norm_le_one_of_isIntegral
 -- name    : GlobalTheory.KapVal.norm_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:41:51.338533+00:00
 -- url     : https://prove2.me/theorems/21451874-0f8d-5778-8d66-1e9ed9104ed0

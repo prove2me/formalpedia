@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c3.Thm_GlobalTheory_LvT_Built_ValLat_wl_zeta
 -- name    : GlobalTheory.LvT.Built.ValLat.wl_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:43.033491+00:00
 -- url     : https://prove2.me/theorems/69c3f149-7c51-54aa-a824-f9b556854c6e

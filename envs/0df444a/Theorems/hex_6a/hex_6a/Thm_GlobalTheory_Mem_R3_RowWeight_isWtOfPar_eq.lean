@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6a.Thm_GlobalTheory_Mem_R3_RowWeight_isWtOfPar_eq
 -- name    : GlobalTheory.Mem.R3.RowWeight.isWtOfPar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:04.717914+00:00
 -- url     : https://prove2.me/theorems/6a6a7865-d637-5d14-b9e0-340a34b1faf4

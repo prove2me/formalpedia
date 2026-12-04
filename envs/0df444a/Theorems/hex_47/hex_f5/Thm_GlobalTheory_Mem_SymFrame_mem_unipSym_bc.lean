@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f5.Thm_GlobalTheory_Mem_SymFrame_mem_unipSym_bc
 -- name    : GlobalTheory.Mem.SymFrame.mem_unipSym_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:22:17.489489+00:00
 -- url     : https://prove2.me/theorems/47f52431-8323-545f-897d-b40a285d3907

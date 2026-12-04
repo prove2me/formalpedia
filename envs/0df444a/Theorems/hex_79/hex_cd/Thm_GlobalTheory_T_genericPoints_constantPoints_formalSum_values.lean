@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cd.Thm_GlobalTheory_T_genericPoints_constantPoints_formalSum_values
 -- name    : GlobalTheory.T.genericPoints_constantPoints_formalSum_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:45.676862+00:00
 -- url     : https://prove2.me/theorems/79cd690c-88d0-52f1-99c2-1f8520dae585

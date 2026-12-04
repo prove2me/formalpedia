@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c1.Thm_PositivityTheory_Xgp_re_bridge_isNull_zeros
 -- name    : PositivityTheory.Xgp.re_bridge.isNull_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:22.642538+00:00
 -- url     : https://prove2.me/theorems/84c1734c-afdd-5cf5-b2d0-270c516c440c

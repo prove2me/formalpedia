@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0b.Thm_PositivityTheory_Lord_zeta_zo_nonpos
 -- name    : PositivityTheory.Lord.zeta_zo_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:02.520151+00:00
 -- url     : https://prove2.me/theorems/9b0bc864-f5ce-58e4-8b25-e2ba5e514864

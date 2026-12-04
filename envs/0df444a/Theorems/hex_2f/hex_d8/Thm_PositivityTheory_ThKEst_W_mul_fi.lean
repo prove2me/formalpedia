@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d8.Thm_PositivityTheory_ThKEst_W_mul_fi
 -- name    : PositivityTheory.ThKEst.W.mul_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:31.280054+00:00
 -- url     : https://prove2.me/theorems/2fd8ada2-6f80-5a53-9cd1-94b5f16d48a0

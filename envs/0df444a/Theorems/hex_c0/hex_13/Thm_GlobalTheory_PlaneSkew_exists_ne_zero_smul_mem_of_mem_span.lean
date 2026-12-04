@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_13.Thm_GlobalTheory_PlaneSkew_exists_ne_zero_smul_mem_of_mem_span
 -- name    : GlobalTheory.PlaneSkew.exists_ne_zero_smul_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:01.328315+00:00
 -- url     : https://prove2.me/theorems/c013a535-bbdb-591d-88af-7c144641fd0d

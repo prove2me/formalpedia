@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6f.Thm_GlobalTheory_Mem_R3_RowWeight_sgHC_mem
 -- name    : GlobalTheory.Mem.R3.RowWeight.sgHC_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:05.116708+00:00
 -- url     : https://prove2.me/theorems/236f8b4b-7a49-5e6e-bcb6-ca01c4a7bc88

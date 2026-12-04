@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5c.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_scalarLowerBound_iff
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.scalarLowerBound_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:38.444483+00:00
 -- url     : https://prove2.me/theorems/595c1275-0155-5630-a9f5-19c37a52c1e5

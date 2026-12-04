@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_RepCompare_push_mem
 -- name    : GlobalTheory.RepCompare.push_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:27.084188+00:00
 -- url     : https://prove2.me/theorems/94df198b-2686-5c7a-9d68-75d466ba38ca

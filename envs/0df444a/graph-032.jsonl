@@ -79025,7 +79025,7 @@
 {"parent": "OptAbstention.TLA.proposition_B_3", "child": "OptAbstention_TLA_CappedReweighting", "via": ["statement"]}
 {"parent": "OptAbstention.TLA.proposition_B_4", "child": "OptAbstention_TLA_CappedReweighting", "via": ["statement"]}
 {"parent": "OptAbstention.TLA.proposition_B_6", "child": "OptAbstention_TLA_CappedReweighting", "via": ["statement"]}
-{"parent": "OptAbstention.TLA.proposition_F_1", "child": "OptAbstention_TLA_Empirical", "via": ["statement"]}
+{"parent": "OptAbstention.TLA.proposition_F_1", "child": "OptAbstention_TLA_Empirical", "via": ["solution", "statement"]}
 {"parent": "OptAbstention.TLA.theorem_6_1", "child": "OptAbstention_TLA_Empirical", "via": ["statement"]}
 {"parent": "OptAbstention.TLA.theorem_6_1", "child": "OptAbstention_TLA_Learner", "via": ["statement"]}
 {"parent": "OptAbstention.TLA.theorem_6_1", "child": "OptAbstention_TLA_Machine", "via": ["statement"]}

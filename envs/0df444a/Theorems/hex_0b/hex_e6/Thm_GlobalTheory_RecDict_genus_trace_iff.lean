@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e6.Thm_GlobalTheory_RecDict_genus_trace_iff
 -- name    : GlobalTheory.RecDict.genus_trace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:37.728035+00:00
 -- url     : https://prove2.me/theorems/0be6cbdf-2c6b-5ea3-9f0e-bd4e6c1475d7

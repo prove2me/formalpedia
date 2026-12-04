@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_18.Thm_PositivityTheory_HtPt_Ce_actW_q
 -- name    : PositivityTheory.HtPt.Ce.actW_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:56.448919+00:00
 -- url     : https://prove2.me/theorems/2918e20b-4d33-5faa-8ffd-2a60d9cf3be0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2b.Thm_Formalism_L2_PairingIndexBounds_Eq_J_unitaryData
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.unitaryData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:57:32.028389+00:00
 -- url     : https://prove2.me/theorems/422b3029-7350-50f1-91c3-5fc9758f34af

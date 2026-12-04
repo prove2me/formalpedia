@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8c.Thm_GlobalTheory_InertLoc_Frame_gram_inv
 -- name    : GlobalTheory.InertLoc.Frame.gram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:58:59.844153+00:00
 -- url     : https://prove2.me/theorems/878c5d9e-11c1-51be-8e94-5f8ec6069d23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1b.Thm_GlobalTheory_OnCoord_gaMat_mem_coord
 -- name    : GlobalTheory.OnCoord.gaMat_mem_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:47:55.735102+00:00
 -- url     : https://prove2.me/theorems/0e1b9f86-26b9-5fe5-b865-ee16b80e41d4

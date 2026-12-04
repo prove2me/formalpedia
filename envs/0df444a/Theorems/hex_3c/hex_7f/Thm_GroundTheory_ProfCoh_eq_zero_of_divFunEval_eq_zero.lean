@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7f.Thm_GroundTheory_ProfCoh_eq_zero_of_divFunEval_eq_zero
 -- name    : GroundTheory.ProfCoh.eq_zero_of_divFunEval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:49:22.512481+00:00
 -- url     : https://prove2.me/theorems/3c7f3620-c14e-5ef0-ba0e-13c47ddbf674

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8a.Thm_GlobalTheory_PlaneCartan_cols_ker
 -- name    : GlobalTheory.PlaneCartan.cols_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:35.585515+00:00
 -- url     : https://prove2.me/theorems/f88a4ece-5026-52b9-97ba-a15b49dee5a2

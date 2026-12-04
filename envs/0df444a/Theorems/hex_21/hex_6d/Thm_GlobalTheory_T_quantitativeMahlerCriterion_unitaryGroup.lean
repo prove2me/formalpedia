@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6d.Thm_GlobalTheory_T_quantitativeMahlerCriterion_unitaryGroup
 -- name    : GlobalTheory.T.quantitativeMahlerCriterion_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:31:09.407637+00:00
 -- url     : https://prove2.me/theorems/216d7ce6-4891-5ecc-a03b-1368b035d7b5

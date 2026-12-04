@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_80.Thm_FunctorialResolution_Blowup_isBlowupAlongIdealSheaf_affineBlowup_toSpec
 -- name    : FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T13:25:36.041629+00:00
 -- url     : https://prove2.me/theorems/4080b022-ce1e-4de2-ad51-a0274f03fcf4

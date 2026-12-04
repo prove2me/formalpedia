@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e8.Thm_GlobalTheory_NL_EvdR_exists_ev_tied
 -- name    : GlobalTheory.NL.EvdR.exists_ev_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:24.543885+00:00
 -- url     : https://prove2.me/theorems/47e8d4ef-7a2f-5e7f-90b2-92a1481cc111

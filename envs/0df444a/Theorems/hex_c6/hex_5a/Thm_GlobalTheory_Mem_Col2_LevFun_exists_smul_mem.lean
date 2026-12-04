@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_GlobalTheory_Mem_Col2_LevFun_exists_smul_mem
 -- name    : GlobalTheory.Mem.Col2.LevFun.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:36.748748+00:00
 -- url     : https://prove2.me/theorems/c65ab9a3-f228-5c8b-aa7b-9e02e8fc383b

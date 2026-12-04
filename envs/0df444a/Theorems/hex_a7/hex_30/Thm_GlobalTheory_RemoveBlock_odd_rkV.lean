@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_30.Thm_GlobalTheory_RemoveBlock_odd_rkV
 -- name    : GlobalTheory.RemoveBlock.odd_rkV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:33.52613+00:00
 -- url     : https://prove2.me/theorems/a730e825-ea8a-5855-9b33-4336f6f4f9e1

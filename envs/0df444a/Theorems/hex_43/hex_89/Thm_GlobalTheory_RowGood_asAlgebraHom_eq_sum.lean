@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_89.Thm_GlobalTheory_RowGood_asAlgebraHom_eq_sum
 -- name    : GlobalTheory.RowGood.asAlgebraHom_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:47.627478+00:00
 -- url     : https://prove2.me/theorems/4389d921-84d7-59b7-ac94-d8cfbf93f0b6

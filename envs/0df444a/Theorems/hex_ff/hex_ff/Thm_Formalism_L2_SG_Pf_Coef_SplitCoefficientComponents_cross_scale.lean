@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_scale
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:17:04.785483+00:00
 -- url     : https://prove2.me/theorems/ffff39fe-1822-52a1-a34f-a95534ea3bf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4c.Thm_GlobalTheory_ArchRec_SideAt_dI_eq_sum
 -- name    : GlobalTheory.ArchRec.SideAt.dI_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:33.449743+00:00
 -- url     : https://prove2.me/theorems/c54cfaba-5d98-5c21-a52c-5d8d30afd7a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f2.Thm_Formalism_L2_S_Pv_AmpFinal_amplitude_uniform_of_parts
 -- name    : Formalism.L2.S.Pv.AmpFinal.amplitude_uniform_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:27.781486+00:00
 -- url     : https://prove2.me/theorems/55f22f13-067a-5eec-b573-2d9d1a3e0e4a

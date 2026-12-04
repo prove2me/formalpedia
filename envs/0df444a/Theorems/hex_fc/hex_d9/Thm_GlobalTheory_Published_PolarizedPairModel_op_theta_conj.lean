@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d9.Thm_GlobalTheory_Published_PolarizedPairModel_op_theta_conj
 -- name    : GlobalTheory.Published.PolarizedPairModel.op_theta_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:49.250632+00:00
 -- url     : https://prove2.me/theorems/fcd93aef-2809-5a80-b551-8bde4daf3f15

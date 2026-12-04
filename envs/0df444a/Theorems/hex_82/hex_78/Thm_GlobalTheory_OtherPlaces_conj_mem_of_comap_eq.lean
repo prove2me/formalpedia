@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_78.Thm_GlobalTheory_OtherPlaces_conj_mem_of_comap_eq
 -- name    : GlobalTheory.OtherPlaces.conj_mem_of_comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:52.426481+00:00
 -- url     : https://prove2.me/theorems/8278c5b0-29d5-526d-a3c5-65e058cbfb9f

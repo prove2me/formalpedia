@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_47.Thm_Formalism_MainNotions_N_Ln03_Pf_finalArc_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.finalArc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:16.959007+00:00
 -- url     : https://prove2.me/theorems/da4799bc-7864-5e42-9768-024574f3500b

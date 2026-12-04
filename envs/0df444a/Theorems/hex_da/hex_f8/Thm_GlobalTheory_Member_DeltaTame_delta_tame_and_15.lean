@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f8.Thm_GlobalTheory_Member_DeltaTame_delta_tame_and_15
 -- name    : GlobalTheory.Member.DeltaTame.delta_tame_and_15
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:49.838506+00:00
 -- url     : https://prove2.me/theorems/daf81ff0-6f03-5f90-8ca5-d8e267687d96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_20.Thm_GlobalTheory_T_swapVariableGroups_formalGroupLawCoboundaryOne_comm
 -- name    : GlobalTheory.T.swapVariableGroups_formalGroupLawCoboundaryOne_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:05.347698+00:00
 -- url     : https://prove2.me/theorems/a820a89b-dc19-510f-a7f8-2f0be8fe4f01

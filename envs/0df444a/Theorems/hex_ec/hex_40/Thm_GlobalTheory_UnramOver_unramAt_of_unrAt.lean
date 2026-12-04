@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_UnramOver_unramAt_of_unrAt
 -- name    : GlobalTheory.UnramOver.unramAt_of_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:44:16.804731+00:00
 -- url     : https://prove2.me/theorems/ec40166b-c381-5a87-b070-0073df6c488f

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_23.hex_51.Thm_GlobalTheory_St_hspace_gram_det_ne
+-- name    : GlobalTheory.St.hspace_gram_det_ne
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T11:18:59.409466+00:00
+-- url     : https://prove2.me/theorems/23514617-c06c-507c-9490-7b40b74729de
+-- title:
+--   St: hspace gram det ne
+-- statement:
+--   The St construction uses the hspace gram det ne property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ColumnWittFrameBasisBlockGram.lean#L12-L25
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ColumnWittFrameBasisBlockGram.lean#L12-L25
+
+import Definitions.hex_a9.hex_84.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LevelMatchIff
+import Definitions.hex_05.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ColumnWittFrameBasisBlockGram
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory NumberField IsDedekindDomain Matrix Formalism.BasicNotions Formalism.MainNotions.S Formalism.L2.SG.HidaSetting Formalism.L2.SG.PoincareInHH.PoincareSetting Formalism.L2.SG.ColDict GlobalTheory.St
+open scoped TensorProduct InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+noncomputable section
+open GlobalTheory GlobalTheory.St
+variable {D : D7}
+
+theorem GlobalTheory.St.hspace_gram_det_ne {E : Type} [Field E] [NumberField E] [StarRing E] (S : Formalism.BasicNotions.HSpace E) :
+    S.gram.det ≠ 0 := by sorry

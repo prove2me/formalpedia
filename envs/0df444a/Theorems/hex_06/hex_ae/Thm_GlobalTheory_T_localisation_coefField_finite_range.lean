@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ae.Thm_GlobalTheory_T_localisation_coefField_finite_range
 -- name    : GlobalTheory.T.localisation_coefField_finite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:30.470221+00:00
 -- url     : https://prove2.me/theorems/06aea4a3-804d-50d8-b865-50f9f9e730ba

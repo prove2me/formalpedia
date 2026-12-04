@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_29.Thm_Formalism_L2_SG_Pf_LocUnramB_shift_isGL
 -- name    : Formalism.L2.SG.Pf.LocUnramB.shift_isGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:10.578385+00:00
 -- url     : https://prove2.me/theorems/cf290a62-90b3-5a01-91af-6303b9119d0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c9.Thm_GlobalTheory_Orb_typeIdem_mul_real
 -- name    : GlobalTheory.Orb.typeIdem_mul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:11:10.647583+00:00
 -- url     : https://prove2.me/theorems/20c9e5fe-7664-5a77-839d-b21d13f3f5b3

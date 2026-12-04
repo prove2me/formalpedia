@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b7.Thm_GlobalTheory_PullGraph_famL_iff
 -- name    : GlobalTheory.PullGraph.famL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:52.712484+00:00
 -- url     : https://prove2.me/theorems/a0b7cf7c-1e8f-5e33-8a28-364f70ffb101

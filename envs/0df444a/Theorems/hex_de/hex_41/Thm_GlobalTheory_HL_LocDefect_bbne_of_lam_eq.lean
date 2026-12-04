@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_41.Thm_GlobalTheory_HL_LocDefect_bbne_of_lam_eq
 -- name    : GlobalTheory.HL.LocDefect.bbne_of_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:33:05.412439+00:00
 -- url     : https://prove2.me/theorems/de419338-74d6-47f5-bb1d-67138c719b3e

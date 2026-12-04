@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_16.Thm_GlobalTheory_Mem_PsiTie_ofLocal_chi_apply
 -- name    : GlobalTheory.Mem.PsiTie.ofLocal_chi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:46.090839+00:00
 -- url     : https://prove2.me/theorems/2d160066-b406-5bd0-8a07-85625b333419

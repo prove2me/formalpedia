@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9c.Thm_GlobalTheory_PeriodClassSum_gramAt_posDef
 -- name    : GlobalTheory.PeriodClassSum.gramAt_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:16:20.286065+00:00
 -- url     : https://prove2.me/theorems/0a9ccdbd-5296-5a14-9e78-73774384a264

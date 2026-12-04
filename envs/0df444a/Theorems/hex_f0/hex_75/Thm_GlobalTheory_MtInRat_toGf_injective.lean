@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_75.Thm_GlobalTheory_MtInRat_toGf_injective
 -- name    : GlobalTheory.MtInRat.toGf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:20.107027+00:00
 -- url     : https://prove2.me/theorems/f0754609-ad7b-5a61-8433-7a3442bd61b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fb.Thm_GlobalTheory_IntegralExt_exists_nonzero_of_generator
 -- name    : GlobalTheory.IntegralExt.exists_nonzero_of_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:17:22.406007+00:00
 -- url     : https://prove2.me/theorems/52fbdde8-048a-529e-973b-b4f7454724d2

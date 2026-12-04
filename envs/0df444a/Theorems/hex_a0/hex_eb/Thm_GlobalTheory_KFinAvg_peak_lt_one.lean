@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_a0.hex_eb.Thm_GlobalTheory_KFinAvg_peak_lt_one
+-- name    : GlobalTheory.KFinAvg.peak_lt_one
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T13:44:05.462964+00:00
+-- url     : https://prove2.me/theorems/a0eb33bd-22dc-5c2f-b0c6-4b4e61f0fce5
+-- title:
+--   KFin Avg: peak lt one
+-- statement:
+--   The KFin Avg construction uses the peak lt one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnitaryRealTraceBumpPeakProperties.lean#L104-L112
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnitaryRealTraceBumpPeakProperties.lean#L104-L112
+
+import Mathlib
+import Definitions.hex_93.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsCompactKH
+import Definitions.hex_38.hex_98.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitaryRealTraceBumpPeakProperties
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Filter Topology
+noncomputable section
+open GlobalTheory GlobalTheory.KFinAvg
+
+theorem GlobalTheory.KFinAvg.peak_lt_one {n : ℕ} (hn : 0 < n) {g : Matrix (Fin n) (Fin n) ℂ}
+    (hg : g ∈ (Matrix.unitaryGroup (Fin n) ℂ : Set (Matrix (Fin n) (Fin n) ℂ))) (h1 : g ≠ 1) :
+    peak n g < 1 := by sorry

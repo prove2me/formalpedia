@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c4.Thm_P2M_Formalism_L2_KerInert_RepFrame_norm_fK__14d45c30df77
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_norm_fK__14d45c30df77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:43.754221+00:00
 -- url     : https://prove2.me/theorems/70c4bb4d-3d18-594f-a354-e8a52d2764a3

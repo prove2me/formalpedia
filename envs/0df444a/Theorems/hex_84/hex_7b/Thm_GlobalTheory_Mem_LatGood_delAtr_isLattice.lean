@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7b.Thm_GlobalTheory_Mem_LatGood_delAtr_isLattice
 -- name    : GlobalTheory.Mem.LatGood.delAtr_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:19.524322+00:00
 -- url     : https://prove2.me/theorems/847bc194-6a52-5a07-8e65-cc971265237b

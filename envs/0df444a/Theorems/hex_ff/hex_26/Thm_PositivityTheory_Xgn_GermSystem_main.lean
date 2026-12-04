@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_26.Thm_PositivityTheory_Xgn_GermSystem_main
 -- name    : PositivityTheory.Xgn.GermSystem.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:20:09.498872+00:00
 -- url     : https://prove2.me/theorems/ff265f79-45d5-545d-a120-c10785c66e74

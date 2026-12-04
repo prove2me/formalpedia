@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_29.Thm_Formalism_FourierDecayAlt_P5_HerD_theorem_P_compact_of_step_density
 -- name    : Formalism.FourierDecayAlt.P5.HerD.theorem_P_compact_of_step_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:48:51.475551+00:00
 -- url     : https://prove2.me/theorems/ec297ca6-e20c-52bc-ad63-ab81138d6c7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_96.Thm_GlobalTheory_PlaneSkewSplit_fg_no_line
 -- name    : GlobalTheory.PlaneSkewSplit.fg_no_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:35:58.143589+00:00
 -- url     : https://prove2.me/theorems/d796999a-d2b4-58ab-a881-38e6608c895a

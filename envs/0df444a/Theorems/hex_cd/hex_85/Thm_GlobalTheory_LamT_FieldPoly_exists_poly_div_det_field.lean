@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_85.Thm_GlobalTheory_LamT_FieldPoly_exists_poly_div_det_field
 -- name    : GlobalTheory.LamT.FieldPoly.exists_poly_div_det_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:34.593798+00:00
 -- url     : https://prove2.me/theorems/cd8531f3-9b63-5555-91ac-d1678e82ab2e

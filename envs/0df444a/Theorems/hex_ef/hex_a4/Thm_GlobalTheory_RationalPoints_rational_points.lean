@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a4.Thm_GlobalTheory_RationalPoints_rational_points
 -- name    : GlobalTheory.RationalPoints.rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:43:00.790919+00:00
 -- url     : https://prove2.me/theorems/efa49a13-519b-5d0f-9736-dd6c183de5be

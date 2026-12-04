@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_20.Thm_GlobalTheory_LocOver_UnipLevi_es_gen
 -- name    : GlobalTheory.LocOver.UnipLevi.es_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:59.444749+00:00
 -- url     : https://prove2.me/theorems/9520c40a-0a90-549e-8374-1c6233b6a479

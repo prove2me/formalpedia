@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_30.Thm_DiscreteGroups_sglob_DzRed_exists_functional_ne
 -- name    : DiscreteGroups.sglob.DzRed.exists_functional_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:55:18.815795+00:00
 -- url     : https://prove2.me/theorems/18304592-8ec0-5c2e-b48e-dab4d62987d7

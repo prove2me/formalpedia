@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_47.Thm_GlobalTheory_WindowIso_kron_iter
 -- name    : GlobalTheory.WindowIso.kron_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:05.928418+00:00
 -- url     : https://prove2.me/theorems/70474bc3-26a2-5573-8722-c6d94e46375e

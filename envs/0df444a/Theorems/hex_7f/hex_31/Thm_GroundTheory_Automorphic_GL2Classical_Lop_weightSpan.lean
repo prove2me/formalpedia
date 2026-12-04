@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_31.Thm_GroundTheory_Automorphic_GL2Classical_Lop_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.Lop_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:14:44.36087+00:00
 -- url     : https://prove2.me/theorems/7f31ce3c-ebbe-576b-8b20-c737cbb3f5c4

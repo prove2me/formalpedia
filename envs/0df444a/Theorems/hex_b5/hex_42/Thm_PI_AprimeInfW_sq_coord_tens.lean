@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_42.Thm_PI_AprimeInfW_sq_coord_tens
 -- name    : PI.AprimeInfW.sq_coord_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:58:24.123483+00:00
 -- url     : https://prove2.me/theorems/b542dadd-e30f-522f-8888-b3daf8ec2a4d

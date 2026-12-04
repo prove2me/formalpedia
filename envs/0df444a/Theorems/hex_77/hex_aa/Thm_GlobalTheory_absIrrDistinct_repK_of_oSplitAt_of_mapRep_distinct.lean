@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_aa.Thm_GlobalTheory_absIrrDistinct_repK_of_oSplitAt_of_mapRep_distinct
 -- name    : GlobalTheory.absIrrDistinct_repK_of_oSplitAt_of_mapRep_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:38:01.424651+00:00
 -- url     : https://prove2.me/theorems/77aae2a4-24ac-4593-beeb-5c46a023eeac

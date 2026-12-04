@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_eb.Thm_GlobalTheory_ParabolicDatum_lowZero_move
 -- name    : GlobalTheory.ParabolicDatum.lowZero_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:14.765578+00:00
 -- url     : https://prove2.me/theorems/ccebc4bd-1aaf-5c49-b21c-8a3ceffa5241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fd.Thm_GlobalTheory_T_compatible_sections_glue_homogeneous
 -- name    : GlobalTheory.T.compatible_sections_glue_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:27.783477+00:00
 -- url     : https://prove2.me/theorems/62fd2e66-c444-5333-868f-c77901e44c1f

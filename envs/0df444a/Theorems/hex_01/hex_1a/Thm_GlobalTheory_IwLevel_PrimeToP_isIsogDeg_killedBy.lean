@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1a.Thm_GlobalTheory_IwLevel_PrimeToP_isIsogDeg_killedBy
 -- name    : GlobalTheory.IwLevel.PrimeToP.isIsogDeg_killedBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:11:09.861957+00:00
 -- url     : https://prove2.me/theorems/011a6afc-403c-545c-970a-976235f4c834

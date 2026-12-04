@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6c.Thm_GlobalTheory_CompanionTheory_Pins_RealPinsP_rational
 -- name    : GlobalTheory.CompanionTheory.Pins.RealPinsP.rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:53:30.857312+00:00
 -- url     : https://prove2.me/theorems/876cea96-68d4-5413-843b-3a4bb12df390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d5.Thm_P2M_GlobalTheory_FLam_____609491750281
 -- name    : P2M_GlobalTheory_FLam_____609491750281
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:14.878601+00:00
 -- url     : https://prove2.me/theorems/eed5e6a8-eb60-5ca2-9815-9f0068306fbf

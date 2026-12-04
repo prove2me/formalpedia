@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b8.Thm_GlobalTheory_PendOf_CenEig_onMt_mem_typeSum
 -- name    : GlobalTheory.PendOf.CenEig.onMt_mem_typeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:28.508935+00:00
 -- url     : https://prove2.me/theorems/26b8c723-9587-59ec-9276-501100dab849

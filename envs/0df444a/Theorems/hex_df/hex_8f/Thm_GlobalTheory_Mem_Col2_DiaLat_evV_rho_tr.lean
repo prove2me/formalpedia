@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8f.Thm_GlobalTheory_Mem_Col2_DiaLat_evV_rho_tr
 -- name    : GlobalTheory.Mem.Col2.DiaLat.evV_rho_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:49.561708+00:00
 -- url     : https://prove2.me/theorems/df8f692b-74c5-5f8b-8bdd-22d3da4ad522

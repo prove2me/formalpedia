@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_07.Thm_GlobalTheory_HeightCounting_galEx_of_cgTrue
 -- name    : GlobalTheory.HeightCounting.galEx_of_cgTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:15:39.977224+00:00
 -- url     : https://prove2.me/theorems/7307a4ce-206a-5225-9d59-aa35fe2f3e5a

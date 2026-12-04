@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1f.Thm_GlobalTheory_TypePlacesExhaust_eq_plGw_or_isConjPl
 -- name    : GlobalTheory.TypePlacesExhaust.eq_plGw_or_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:42.247748+00:00
 -- url     : https://prove2.me/theorems/4b1f79af-8e8d-5eaa-9471-282b75bb28ed

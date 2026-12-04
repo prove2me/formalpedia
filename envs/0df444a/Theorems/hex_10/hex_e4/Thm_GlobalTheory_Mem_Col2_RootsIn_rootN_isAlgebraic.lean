@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e4.Thm_GlobalTheory_Mem_Col2_RootsIn_rootN_isAlgebraic
 -- name    : GlobalTheory.Mem.Col2.RootsIn.rootN_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:11.040396+00:00
 -- url     : https://prove2.me/theorems/10e41be9-77d3-58ab-95a1-9f1b8c8750b8

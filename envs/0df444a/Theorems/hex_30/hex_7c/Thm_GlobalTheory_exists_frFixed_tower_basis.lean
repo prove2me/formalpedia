@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7c.Thm_GlobalTheory_exists_frFixed_tower_basis
 -- name    : GlobalTheory.exists_frFixed_tower_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:42.201365+00:00
 -- url     : https://prove2.me/theorems/307cf6e8-90a3-5eb8-bbe6-252b3dc15fc1

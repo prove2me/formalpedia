@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_52.Thm_GlobalTheory_LoopC_PairMean_Xflag_top
 -- name    : GlobalTheory.LoopC.PairMean.Xflag_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:16.316674+00:00
 -- url     : https://prove2.me/theorems/8b52e159-4581-54ed-9700-4205b1092110

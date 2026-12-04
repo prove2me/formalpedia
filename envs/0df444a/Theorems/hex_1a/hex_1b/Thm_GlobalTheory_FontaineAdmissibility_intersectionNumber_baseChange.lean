@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1b.Thm_GlobalTheory_FontaineAdmissibility_intersectionNumber_baseChange
 -- name    : GlobalTheory.FontaineAdmissibility.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:49.220705+00:00
 -- url     : https://prove2.me/theorems/1a1ba238-9ce5-51a1-927e-71af5fa19332

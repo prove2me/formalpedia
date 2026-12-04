@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d0.Thm_GlobalTheory_CompanionTheory_JSBound_whit_of_isFunctional
 -- name    : GlobalTheory.CompanionTheory.JSBound.whit_of_isFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:43.558489+00:00
 -- url     : https://prove2.me/theorems/ead0f908-f384-555e-a6fd-845933249b52

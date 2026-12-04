@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_72.Thm_GlobalTheory_KeyGroup_nrat_conj
 -- name    : GlobalTheory.KeyGroup.nrat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:30:26.74923+00:00
 -- url     : https://prove2.me/theorems/f1724eec-e8be-5f90-b185-592bd56b3aed

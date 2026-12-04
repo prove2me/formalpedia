@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_eb.Thm_GlobalTheory_RowTest_Choice_FieldIn_fieldOK
 -- name    : GlobalTheory.RowTest.Choice.FieldIn.fieldOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:36:45.090507+00:00
 -- url     : https://prove2.me/theorems/29ebbc07-5fe1-5a4f-a1d9-7b55726f8237

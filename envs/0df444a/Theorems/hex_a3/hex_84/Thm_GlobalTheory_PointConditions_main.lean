@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_84.Thm_GlobalTheory_PointConditions_main
 -- name    : GlobalTheory.PointConditions.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:58:19.455862+00:00
 -- url     : https://prove2.me/theorems/a38481b0-f734-523a-a6b5-d23c971c8baa

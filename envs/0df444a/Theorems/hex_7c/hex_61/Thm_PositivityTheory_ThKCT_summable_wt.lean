@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_61.Thm_PositivityTheory_ThKCT_summable_wt
 -- name    : PositivityTheory.ThKCT.summable_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:35.974773+00:00
 -- url     : https://prove2.me/theorems/7c614d92-f634-55ed-bf32-85b06f7dacd0

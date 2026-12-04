@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_58.Thm_GlobalTheory_IntTerm_ptOfMat_congr
 -- name    : GlobalTheory.IntTerm.ptOfMat_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:46.981221+00:00
 -- url     : https://prove2.me/theorems/c758309b-f870-5fba-a1bd-d0b63f33f25a

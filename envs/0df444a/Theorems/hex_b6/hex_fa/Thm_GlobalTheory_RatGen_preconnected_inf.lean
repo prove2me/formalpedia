@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_GlobalTheory_RatGen_preconnected_inf
 -- name    : GlobalTheory.RatGen.preconnected_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:36.985824+00:00
 -- url     : https://prove2.me/theorems/b6fad1cb-d04e-5dea-925e-481f4df91072

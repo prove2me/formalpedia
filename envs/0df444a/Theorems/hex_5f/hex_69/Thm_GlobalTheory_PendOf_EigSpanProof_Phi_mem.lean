@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_PendOf_EigSpanProof_Phi_mem
 -- name    : GlobalTheory.PendOf.EigSpanProof.Phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:17.656631+00:00
 -- url     : https://prove2.me/theorems/5f69ea1c-a1d5-5ade-b528-33d0b27db208

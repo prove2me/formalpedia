@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6a.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_restriction_brauer_surjective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.restriction_brauer_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:32:27.232076+00:00
 -- url     : https://prove2.me/theorems/306a6464-44d7-55d0-a541-208f2fee92ae

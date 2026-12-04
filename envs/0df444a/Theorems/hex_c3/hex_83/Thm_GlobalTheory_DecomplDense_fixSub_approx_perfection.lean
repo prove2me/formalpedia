@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_83.Thm_GlobalTheory_DecomplDense_fixSub_approx_perfection
 -- name    : GlobalTheory.DecomplDense.fixSub_approx_perfection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:40:42.70253+00:00
 -- url     : https://prove2.me/theorems/c3830b03-9b7c-5e68-b2ad-1ade7b04538b

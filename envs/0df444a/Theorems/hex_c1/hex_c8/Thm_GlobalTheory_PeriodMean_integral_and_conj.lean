@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c8.Thm_GlobalTheory_PeriodMean_integral_and_conj
 -- name    : GlobalTheory.PeriodMean.integral_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:19.685619+00:00
 -- url     : https://prove2.me/theorems/c1c8cfed-00a7-5a7b-a270-13b793deae42

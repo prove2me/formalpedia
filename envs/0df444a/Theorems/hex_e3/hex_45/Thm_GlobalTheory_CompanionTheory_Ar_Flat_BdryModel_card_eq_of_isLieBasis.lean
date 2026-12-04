@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryModel_card_eq_of_isLieBasis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryModel.card_eq_of_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:11.388056+00:00
 -- url     : https://prove2.me/theorems/e3453c84-6175-591c-a6ee-1c59e5041a04

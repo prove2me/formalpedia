@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2a.Thm_GlobalTheory_PMon_BdRTied_fil_anti_le
 -- name    : GlobalTheory.PMon.BdRTied.fil_anti_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:24.26957+00:00
 -- url     : https://prove2.me/theorems/d02a97a8-f7ba-5e00-aa08-070b61b24eec

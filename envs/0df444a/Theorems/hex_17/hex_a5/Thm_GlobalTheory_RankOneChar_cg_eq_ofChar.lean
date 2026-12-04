@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_GlobalTheory_RankOneChar_cg_eq_ofChar
 -- name    : GlobalTheory.RankOneChar.cg_eq_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:29.720929+00:00
 -- url     : https://prove2.me/theorems/17a53fb2-3d0c-52a8-8c4d-00389521cf4a

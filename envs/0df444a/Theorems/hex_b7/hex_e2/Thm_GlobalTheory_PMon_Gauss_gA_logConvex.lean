@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e2.Thm_GlobalTheory_PMon_Gauss_gA_logConvex
 -- name    : GlobalTheory.PMon.Gauss.gA_logConvex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:05.235678+00:00
 -- url     : https://prove2.me/theorems/b7e2d3c2-3f02-5305-83b7-b8e0697a2bc6

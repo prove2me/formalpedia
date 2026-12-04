@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cd.Thm_GlobalTheory_PlaceInt_ChartRam_vV_natCast_nonneg
 -- name    : GlobalTheory.PlaceInt.ChartRam.vV_natCast_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:07.565785+00:00
 -- url     : https://prove2.me/theorems/89cd11c7-39fd-54fa-99f0-cb7db4c37987

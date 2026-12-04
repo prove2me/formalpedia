@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ac.Thm_GlobalTheory_T_invariantDerivationFormalGroupLaw_leibniz
 -- name    : GlobalTheory.T.invariantDerivationFormalGroupLaw_leibniz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:23.8475+00:00
 -- url     : https://prove2.me/theorems/19ac4f15-70f7-5d29-b7c9-a4918346d5d1

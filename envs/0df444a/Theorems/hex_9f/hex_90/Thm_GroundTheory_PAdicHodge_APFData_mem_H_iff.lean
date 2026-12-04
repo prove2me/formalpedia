@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_90.Thm_GroundTheory_PAdicHodge_APFData_mem_H_iff
 -- name    : GroundTheory.PAdicHodge.APFData.mem_H_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:28.04609+00:00
 -- url     : https://prove2.me/theorems/9f90b307-4769-5eee-a1cb-456de7d685aa

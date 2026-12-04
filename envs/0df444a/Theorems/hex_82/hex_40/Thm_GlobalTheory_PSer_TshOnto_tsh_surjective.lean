@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_40.Thm_GlobalTheory_PSer_TshOnto_tsh_surjective
 -- name    : GlobalTheory.PSer.TshOnto.tsh_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:28:03.476832+00:00
 -- url     : https://prove2.me/theorems/8240e90c-a927-5937-b75c-d3d756c1aa5a

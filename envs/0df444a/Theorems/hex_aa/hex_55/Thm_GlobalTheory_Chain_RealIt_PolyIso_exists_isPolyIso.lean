@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_55.Thm_GlobalTheory_Chain_RealIt_PolyIso_exists_isPolyIso
 -- name    : GlobalTheory.Chain.RealIt.PolyIso.exists_isPolyIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:16:47.02658+00:00
 -- url     : https://prove2.me/theorems/aa55448c-f16f-57bd-8b87-e1791e5f8c7c

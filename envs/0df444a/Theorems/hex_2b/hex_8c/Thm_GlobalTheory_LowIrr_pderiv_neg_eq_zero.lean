@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_8c.Thm_GlobalTheory_LowIrr_pderiv_neg_eq_zero
 -- name    : GlobalTheory.LowIrr.pderiv_neg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:48:01.259943+00:00
 -- url     : https://prove2.me/theorems/2b8c241c-bb72-5609-ab17-8d2da0ecb153

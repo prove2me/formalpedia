@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e2.Thm_GlobalTheory_PairingLawZeroCounterexample_exists_value_ne_one
 -- name    : GlobalTheory.PairingLawZeroCounterexample.exists_value_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:16.443487+00:00
 -- url     : https://prove2.me/theorems/93e2b9ea-2ea3-5c94-83c7-15b582d5d9d9

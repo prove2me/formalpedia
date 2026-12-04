@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7d.Thm_GlobalTheory_T_chart_vanishing_kills_form_mul_pow
 -- name    : GlobalTheory.T.chart_vanishing_kills_form_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:52.146545+00:00
 -- url     : https://prove2.me/theorems/587d877f-264f-55f4-9fc5-f1248f2f383d

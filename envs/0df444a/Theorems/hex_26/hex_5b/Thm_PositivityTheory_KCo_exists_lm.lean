@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5b.Thm_PositivityTheory_KCo_exists_lm
 -- name    : PositivityTheory.KCo.exists_lm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:14:46.137848+00:00
 -- url     : https://prove2.me/theorems/265bc6f2-7d35-5f8c-ab6c-522198f732a3

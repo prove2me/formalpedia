@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8b.Thm_GlobalTheory_CuspLie_rder_mem_autForms_cuspForms
 -- name    : GlobalTheory.CuspLie.rder_mem_autForms_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:36.533311+00:00
 -- url     : https://prove2.me/theorems/748b2c2a-920f-5bd7-b88e-e8d307a7ea46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c1.Thm_GlobalTheory_Mem_Col2_Crd_Ortho_isStd
 -- name    : GlobalTheory.Mem.Col2.Crd.Ortho.isStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:36.292203+00:00
 -- url     : https://prove2.me/theorems/e7c17b2f-e8d1-5986-8695-6cb3d167127f

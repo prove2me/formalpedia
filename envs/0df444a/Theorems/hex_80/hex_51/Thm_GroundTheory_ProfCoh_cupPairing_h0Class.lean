@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_51.Thm_GroundTheory_ProfCoh_cupPairing_h0Class
 -- name    : GroundTheory.ProfCoh.cupPairing_h0Class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:59.817559+00:00
 -- url     : https://prove2.me/theorems/8051a77b-5560-57eb-9252-24969558e2c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e2.Thm_GlobalTheory_QhtUnip_HeightBound_htFin_eq_one_bd
 -- name    : GlobalTheory.QhtUnip.HeightBound.htFin_eq_one_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:18.925852+00:00
 -- url     : https://prove2.me/theorems/94e2c991-0223-5492-8efb-40be11ea4b81

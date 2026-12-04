@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_Mem_LiftForms_lE_mem
 -- name    : GlobalTheory.Mem.LiftForms.lE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:08.965299+00:00
 -- url     : https://prove2.me/theorems/abc7f927-ed18-5bd0-ab9f-1ad58b755df4

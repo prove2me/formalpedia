@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3c.Thm_GlobalTheory_T_complexifiedDerivedAction_isLieAction
 -- name    : GlobalTheory.T.complexifiedDerivedAction_isLieAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:41.222331+00:00
 -- url     : https://prove2.me/theorems/d43cd1ff-7cff-5279-85fc-cf85b96b7319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b5.Thm_GroundTheory_ProfCoh_exists_algEquiv_comp_eq
 -- name    : GroundTheory.ProfCoh.exists_algEquiv_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:40.033789+00:00
 -- url     : https://prove2.me/theorems/c0b521a9-d86b-55f5-9733-b090f0bd9155

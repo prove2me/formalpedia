@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_05.Thm_Formalism_FourierDecayAlt_P_minus_positive_of_parts
 -- name    : Formalism.FourierDecayAlt.P.minus_positive_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:06:47.691804+00:00
 -- url     : https://prove2.me/theorems/f505ff0d-a889-5a14-b76a-eb2a90ecc01f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5f.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_typings_iff_full
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.typings_iff_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:08.82949+00:00
 -- url     : https://prove2.me/theorems/ae5f896e-7d95-5841-9209-cd088413c669

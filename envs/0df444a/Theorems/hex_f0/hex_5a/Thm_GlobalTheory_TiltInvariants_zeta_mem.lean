@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5a.Thm_GlobalTheory_TiltInvariants_zeta_mem
 -- name    : GlobalTheory.TiltInvariants.zeta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:46.581481+00:00
 -- url     : https://prove2.me/theorems/f05ad2e9-a18c-592a-bce8-eda226e4d70c

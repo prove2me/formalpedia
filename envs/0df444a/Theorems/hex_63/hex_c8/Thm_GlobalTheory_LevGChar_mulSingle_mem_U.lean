@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c8.Thm_GlobalTheory_LevGChar_mulSingle_mem_U
 -- name    : GlobalTheory.LevGChar.mulSingle_mem_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:29.460478+00:00
 -- url     : https://prove2.me/theorems/63c8c2f0-8195-5ffd-9d8b-6c4ad21d681f

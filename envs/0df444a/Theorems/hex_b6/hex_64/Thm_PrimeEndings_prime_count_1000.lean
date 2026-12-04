@@ -5,7 +5,7 @@
 -- created : 2026-12-02T03:15:14.816173+00:00
 -- url     : https://prove2.me/theorems/b664485c-b78b-5fa6-8d5a-60d42ffc7302
 -- title:
---   $\pi(1000)=168$
+--   pi(1000) = 168: there are 168 primes up to 1000
 -- statement:
 --   $\pi(1000)=168$, evaluated by the kernel through the sieve.
 -- source:

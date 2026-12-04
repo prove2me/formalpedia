@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7a.Thm_GlobalTheory_PartDims_places
 -- name    : GlobalTheory.PartDims.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:07:20.427967+00:00
 -- url     : https://prove2.me/theorems/3a7aa04a-3b49-57e3-931b-11f8e77534fc

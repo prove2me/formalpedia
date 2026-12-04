@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_09.Thm_GlobalTheory_MuLift_det_restricted_block
 -- name    : GlobalTheory.MuLift.det_restricted_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:11.97249+00:00
 -- url     : https://prove2.me/theorems/9a0955ca-4fea-556c-8850-ac590cc0e4ae

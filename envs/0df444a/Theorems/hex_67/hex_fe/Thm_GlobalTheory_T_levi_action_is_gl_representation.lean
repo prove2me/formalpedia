@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fe.Thm_GlobalTheory_T_levi_action_is_gl_representation
 -- name    : GlobalTheory.T.levi_action_is_gl_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:27.700657+00:00
 -- url     : https://prove2.me/theorems/67feb0c2-0d50-5b9b-8e4b-be9736b27891

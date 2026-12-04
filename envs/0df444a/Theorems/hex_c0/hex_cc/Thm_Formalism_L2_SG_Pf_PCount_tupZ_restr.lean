@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cc.Thm_Formalism_L2_SG_Pf_PCount_tupZ_restr
 -- name    : Formalism.L2.SG.Pf.PCount.tupZ_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:30.786812+00:00
 -- url     : https://prove2.me/theorems/c0ccced6-5503-5985-9e76-afd30c6424d7

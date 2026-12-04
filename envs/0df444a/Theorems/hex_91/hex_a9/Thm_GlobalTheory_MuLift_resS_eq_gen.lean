@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a9.Thm_GlobalTheory_MuLift_resS_eq_gen
 -- name    : GlobalTheory.MuLift.resS_eq_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:52:51.870016+00:00
 -- url     : https://prove2.me/theorems/91a92a6b-f163-5f49-acd5-1c821d686327

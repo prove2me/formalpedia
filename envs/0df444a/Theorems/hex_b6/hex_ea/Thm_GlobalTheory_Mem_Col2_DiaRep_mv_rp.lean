@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ea.Thm_GlobalTheory_Mem_Col2_DiaRep_mv_rp
 -- name    : GlobalTheory.Mem.Col2.DiaRep.mv_rp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:04.133189+00:00
 -- url     : https://prove2.me/theorems/b6ea9a00-9ab6-58e1-a3cb-77f061586146

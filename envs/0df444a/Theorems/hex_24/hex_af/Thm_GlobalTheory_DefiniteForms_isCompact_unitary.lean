@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_af.Thm_GlobalTheory_DefiniteForms_isCompact_unitary
 -- name    : GlobalTheory.DefiniteForms.isCompact_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:54.385517+00:00
 -- url     : https://prove2.me/theorems/24afb29f-b4ce-5e9a-bf1b-b06335899711

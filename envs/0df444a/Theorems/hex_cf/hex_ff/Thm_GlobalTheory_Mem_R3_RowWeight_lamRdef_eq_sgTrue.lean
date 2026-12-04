@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ff.Thm_GlobalTheory_Mem_R3_RowWeight_lamRdef_eq_sgTrue
 -- name    : GlobalTheory.Mem.R3.RowWeight.lamRdef_eq_sgTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:06.679635+00:00
 -- url     : https://prove2.me/theorems/cfff9745-99ad-5218-926a-53a0338e2b3e

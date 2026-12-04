@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_4d.Thm_GlobalTheory_IntTerm_mulVec_mem_spanX
 -- name    : GlobalTheory.IntTerm.mulVec_mem_spanX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:33.802614+00:00
 -- url     : https://prove2.me/theorems/404d7a2f-ab2e-5528-9276-f5b28b5e7ba5

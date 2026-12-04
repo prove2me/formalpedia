@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5a.Thm_GlobalTheory_ChainStab_hw_rowHom
 -- name    : GlobalTheory.ChainStab.hw_rowHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:02.563883+00:00
 -- url     : https://prove2.me/theorems/3a5af619-ca30-5039-8c29-201f68300825

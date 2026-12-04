@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_48.Thm_P2M_Formalism_BasicNotions_Examples__NZ_row_nprime_f121a5edd772
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_row_nprime_f121a5edd772
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:52:27.973574+00:00
 -- url     : https://prove2.me/theorems/9f488d45-c097-5834-82ae-046c884e46a5

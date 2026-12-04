@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b9.Thm_GlobalTheory_Mem_Col2_JetEx_VacEqPf_vec_span
 -- name    : GlobalTheory.Mem.Col2.JetEx.VacEqPf.vec_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:50.475993+00:00
 -- url     : https://prove2.me/theorems/6ab95c47-6b06-50fb-94cd-93629e57ad8f

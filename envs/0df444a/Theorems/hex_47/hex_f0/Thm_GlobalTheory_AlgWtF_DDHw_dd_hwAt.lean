@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f0.Thm_GlobalTheory_AlgWtF_DDHw_dd_hwAt
 -- name    : GlobalTheory.AlgWtF.DDHw.dd_hwAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:55:20.801643+00:00
 -- url     : https://prove2.me/theorems/47f00275-c70f-5997-9b08-a963e733d9ca

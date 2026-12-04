@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_db.Thm_GlobalTheory_OrdLift_ordAt_lift
 -- name    : GlobalTheory.OrdLift.ordAt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:02.794485+00:00
 -- url     : https://prove2.me/theorems/78db2a23-34d9-585d-898a-3e77d1c063d2

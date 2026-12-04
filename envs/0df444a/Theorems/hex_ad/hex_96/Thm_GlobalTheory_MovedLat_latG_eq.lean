@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_96.Thm_GlobalTheory_MovedLat_latG_eq
 -- name    : GlobalTheory.MovedLat.latG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:20:58.399485+00:00
 -- url     : https://prove2.me/theorems/ad962ff1-60f5-5713-bbd5-4e77631c5337

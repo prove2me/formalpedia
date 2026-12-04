@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_39.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_unipotent_bound_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.geometry_unipotent_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:45:17.812341+00:00
 -- url     : https://prove2.me/theorems/cb390378-77d9-591f-ae14-f83b6fa97265

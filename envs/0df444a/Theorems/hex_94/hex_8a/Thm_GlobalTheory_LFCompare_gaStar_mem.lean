@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8a.Thm_GlobalTheory_LFCompare_gaStar_mem
 -- name    : GlobalTheory.LFCompare.gaStar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:29.00849+00:00
 -- url     : https://prove2.me/theorems/948a7e3e-9de8-5fc6-95b5-5a88c19d6136

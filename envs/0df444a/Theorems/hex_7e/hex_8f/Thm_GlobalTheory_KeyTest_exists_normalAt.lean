@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_GlobalTheory_KeyTest_exists_normalAt
 -- name    : GlobalTheory.KeyTest.exists_normalAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:23.561485+00:00
 -- url     : https://prove2.me/theorems/7e8f4c81-9cce-5ae8-9ee6-2d2fdd945ba0

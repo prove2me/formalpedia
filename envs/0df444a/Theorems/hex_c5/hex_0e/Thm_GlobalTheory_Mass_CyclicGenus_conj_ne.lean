@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0e.Thm_GlobalTheory_Mass_CyclicGenus_conj_ne
 -- name    : GlobalTheory.Mass.CyclicGenus.conj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:56.678007+00:00
 -- url     : https://prove2.me/theorems/c50e0a08-44b0-5553-8aa8-6390dd8bc0d3

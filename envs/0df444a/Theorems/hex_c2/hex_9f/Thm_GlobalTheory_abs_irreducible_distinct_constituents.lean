@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9f.Thm_GlobalTheory_abs_irreducible_distinct_constituents
 -- name    : GlobalTheory.abs_irreducible_distinct_constituents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:37:39.725405+00:00
 -- url     : https://prove2.me/theorems/c29f7ee1-d767-4b2d-adbd-3b6991c887aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_97.Thm_GlobalTheory_BCT_ClsFin_units_mod_sq
 -- name    : GlobalTheory.BCT.ClsFin.units_mod_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:25:40.793725+00:00
 -- url     : https://prove2.me/theorems/6697b5ce-3043-58a2-a5b4-85f990af91dc

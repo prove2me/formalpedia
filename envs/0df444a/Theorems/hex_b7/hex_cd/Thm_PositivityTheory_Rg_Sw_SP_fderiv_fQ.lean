@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cd.Thm_PositivityTheory_Rg_Sw_SP_fderiv_fQ
 -- name    : PositivityTheory.Rg.Sw.SP.fderiv_fQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:52:31.311826+00:00
 -- url     : https://prove2.me/theorems/b7cd45a8-2c9a-4149-96c9-b2afe4f7e72d

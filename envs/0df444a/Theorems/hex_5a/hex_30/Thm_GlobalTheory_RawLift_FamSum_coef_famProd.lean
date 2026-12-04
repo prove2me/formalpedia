@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_RawLift_FamSum_coef_famProd
 -- name    : GlobalTheory.RawLift.FamSum.coef_famProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:24.36364+00:00
 -- url     : https://prove2.me/theorems/5a306aa4-35e1-5ca7-b62b-d9ac41ab662b

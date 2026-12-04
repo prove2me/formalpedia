@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_11.Thm_GroundTheory_ProfCoh_compactCochainsResMap_comp
 -- name    : GroundTheory.ProfCoh.compactCochainsResMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:25.071475+00:00
 -- url     : https://prove2.me/theorems/43116987-1363-5396-a849-7fca7eb5e065

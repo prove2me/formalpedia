@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3e.Thm_GlobalTheory_InvariantLift_beta_clear
 -- name    : GlobalTheory.InvariantLift.beta_clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:14.219712+00:00
 -- url     : https://prove2.me/theorems/c43e8fa0-3b8f-5f84-8ca2-0c28e916e95c

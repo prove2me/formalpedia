@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_NLink_RowCDSize_one_le_hB
 -- name    : GlobalTheory.NLink.RowCDSize.one_le_hB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:12.787558+00:00
 -- url     : https://prove2.me/theorems/73dc57c5-3e11-50c1-9fc3-0dc2741fbe56

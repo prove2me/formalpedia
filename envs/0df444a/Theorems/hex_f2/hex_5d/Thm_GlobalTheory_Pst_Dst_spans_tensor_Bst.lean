@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5d.Thm_GlobalTheory_Pst_Dst_spans_tensor_Bst
 -- name    : GlobalTheory.Pst.Dst_spans_tensor_Bst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:41.980839+00:00
 -- url     : https://prove2.me/theorems/f25d924b-4cd8-5a36-883a-285c0ad37658

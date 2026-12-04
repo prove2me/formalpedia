@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a1.Thm_DPVerify_pure_dp_gate
 -- name    : DPVerify.pure_dp_gate
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:53:30.350029+00:00
 -- url     : https://prove2.me/theorems/c1a15649-9397-44cb-a5d2-7702048ce30b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_96.Thm_GlobalTheory_Mem_Col2_IndEq_index_per_ne_zero
 -- name    : GlobalTheory.Mem.Col2.IndEq.index_per_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:40.91249+00:00
 -- url     : https://prove2.me/theorems/da965b6f-7b92-5f17-b9bf-b1c654bdaf85

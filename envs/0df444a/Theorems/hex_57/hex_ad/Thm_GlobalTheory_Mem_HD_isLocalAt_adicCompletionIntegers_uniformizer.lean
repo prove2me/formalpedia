@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ad.Thm_GlobalTheory_Mem_HD_isLocalAt_adicCompletionIntegers_uniformizer
 -- name    : GlobalTheory.Mem.HD.isLocalAt_adicCompletionIntegers_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:28.311672+00:00
 -- url     : https://prove2.me/theorems/57adc239-bd2d-5f28-8d34-a8376fd72ff9

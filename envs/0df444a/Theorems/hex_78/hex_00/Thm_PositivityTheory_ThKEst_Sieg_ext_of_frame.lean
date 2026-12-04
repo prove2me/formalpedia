@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_00.Thm_PositivityTheory_ThKEst_Sieg_ext_of_frame
 -- name    : PositivityTheory.ThKEst.Sieg.ext_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:04.446371+00:00
 -- url     : https://prove2.me/theorems/7800fd7a-0557-51bd-a62f-4f1b4b048ae5

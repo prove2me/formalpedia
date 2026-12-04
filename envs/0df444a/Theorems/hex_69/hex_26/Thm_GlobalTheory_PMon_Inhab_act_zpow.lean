@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_26.Thm_GlobalTheory_PMon_Inhab_act_zpow
 -- name    : GlobalTheory.PMon.Inhab.act_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:48.016627+00:00
 -- url     : https://prove2.me/theorems/69262472-5889-5a09-9276-0fd3c28712d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5b.Thm_GroundTheory_Automorphic_GJGlobal_exists_summable_bound
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:26:39.486485+00:00
 -- url     : https://prove2.me/theorems/4d5bbae0-d16d-5a6c-9734-8bb0284c4dfc

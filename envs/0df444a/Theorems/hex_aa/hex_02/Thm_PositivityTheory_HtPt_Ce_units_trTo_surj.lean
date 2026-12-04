@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_02.Thm_PositivityTheory_HtPt_Ce_units_trTo_surj
 -- name    : PositivityTheory.HtPt.Ce.units_trTo_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:29.124581+00:00
 -- url     : https://prove2.me/theorems/aa02b658-c27c-5aba-b8bb-c9412d3d5289

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T12:42:58.727142+00:00
 -- url     : https://prove2.me/theorems/10fd1e8a-fd17-5b80-a460-49c757b932bc
 -- title:
---   Cohen–Selfridge: odd numbers that are neither $2^n+q$ nor $\pm(q-2^n)$ for prime powers $q$
+--   Cohen and Selfridge: odd numbers that are neither 2^n + q nor ±(q − 2^n) for prime powers q
 -- statement:
 --   There is an odd natural number $x$ such that for every $n\ge 0$ and every prime power $q$ (a prime raised to a positive power),
 --   $$x\ne 2^n+q,\qquad x+2^n\ne q,\qquad x+q\ne 2^n .$$

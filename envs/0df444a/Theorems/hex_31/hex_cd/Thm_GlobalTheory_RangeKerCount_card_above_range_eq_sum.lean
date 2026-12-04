@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cd.Thm_GlobalTheory_RangeKerCount_card_above_range_eq_sum
 -- name    : GlobalTheory.RangeKerCount.card_above_range_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:07.548908+00:00
 -- url     : https://prove2.me/theorems/31cde96b-2566-5983-99d6-c3edd3711846

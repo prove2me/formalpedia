@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2c.Thm_GlobalTheory_TiltInvariants_exists_between
 -- name    : GlobalTheory.TiltInvariants.exists_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:39.958246+00:00
 -- url     : https://prove2.me/theorems/be2cfa1f-7a64-54b5-b85d-ea14a1fd7839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5d.Thm_GlobalTheory_T_matrix_phi_equation_to_family_equation
 -- name    : GlobalTheory.T.matrix_phi_equation_to_family_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:39.490575+00:00
 -- url     : https://prove2.me/theorems/fb5df2b3-2c65-52ca-a466-652105cbe497

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_GlobalTheory_Mem_SRe_re_relevant
 -- name    : GlobalTheory.Mem.SRe.re_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:43.818512+00:00
 -- url     : https://prove2.me/theorems/ad3ce530-8908-50a7-b66f-5e6ddb354835

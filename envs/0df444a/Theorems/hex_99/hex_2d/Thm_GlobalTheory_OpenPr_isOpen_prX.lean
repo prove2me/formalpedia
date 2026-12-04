@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2d.Thm_GlobalTheory_OpenPr_isOpen_prX
 -- name    : GlobalTheory.OpenPr.isOpen_prX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:13:44.715482+00:00
 -- url     : https://prove2.me/theorems/992d4ebe-f3ae-50a4-b63c-18c8d469a5ca

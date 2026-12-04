@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3d.Thm_GlobalTheory_PhRatCommon_phRat_of_ser_core
 -- name    : GlobalTheory.PhRatCommon.phRat_of_ser_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:28.44146+00:00
 -- url     : https://prove2.me/theorems/663df6fb-5978-5e38-b640-62bfb583dd0e

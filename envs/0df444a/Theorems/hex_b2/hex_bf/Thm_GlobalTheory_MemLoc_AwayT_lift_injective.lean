@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bf.Thm_GlobalTheory_MemLoc_AwayT_lift_injective
 -- name    : GlobalTheory.MemLoc.AwayT.lift_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:45.591937+00:00
 -- url     : https://prove2.me/theorems/b2bf7f8a-d27f-568f-8ffa-67e27d036e79

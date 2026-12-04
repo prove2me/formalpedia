@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_53.Thm_HeightCancellation_G_grNorm_of
 -- name    : HeightCancellation.G.grNorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:14.865572+00:00
 -- url     : https://prove2.me/theorems/045369d3-af43-52d0-9c4e-c2e07f4ee587

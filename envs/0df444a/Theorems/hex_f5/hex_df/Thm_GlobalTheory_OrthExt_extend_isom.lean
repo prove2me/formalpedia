@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_df.Thm_GlobalTheory_OrthExt_extend_isom
 -- name    : GlobalTheory.OrthExt.extend_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:52.157489+00:00
 -- url     : https://prove2.me/theorems/f5dff358-e449-54a1-939e-12bb2ed9875d

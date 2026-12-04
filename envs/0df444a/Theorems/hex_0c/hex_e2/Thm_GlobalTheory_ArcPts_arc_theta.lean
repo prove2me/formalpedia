@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e2.Thm_GlobalTheory_ArcPts_arc_theta
 -- name    : GlobalTheory.ArcPts.arc_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:05:48.701888+00:00
 -- url     : https://prove2.me/theorems/0ce27b4c-216b-53e4-9df9-8e46847dcc23

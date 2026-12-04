@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_65.Thm_GlobalTheory_PsCo_Pc3_Polar_left
 -- name    : GlobalTheory.PsCo.Pc3.Polar.left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:40.600311+00:00
 -- url     : https://prove2.me/theorems/09652a04-029d-5724-9d55-fb740601d9c6

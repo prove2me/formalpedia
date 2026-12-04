@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9d.Thm_GlobalTheory_BignessCompare_separating
 -- name    : GlobalTheory.BignessCompare.separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:37:13.766414+00:00
 -- url     : https://prove2.me/theorems/0f9dbe29-972e-5e66-bac1-4d14f5bba40e

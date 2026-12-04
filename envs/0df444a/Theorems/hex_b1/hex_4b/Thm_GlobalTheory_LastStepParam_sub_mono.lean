@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4b.Thm_GlobalTheory_LastStepParam_sub_mono
 -- name    : GlobalTheory.LastStepParam.sub_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:13.283918+00:00
 -- url     : https://prove2.me/theorems/b14bbde9-9dcd-55ee-810e-15fe9c5103cc

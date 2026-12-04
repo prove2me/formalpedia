@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_95.Thm_GlobalTheory_IntTerm_spanX_mul
 -- name    : GlobalTheory.IntTerm.spanX_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:56.510661+00:00
 -- url     : https://prove2.me/theorems/78953c0c-f092-5415-ba0b-b92181df6214

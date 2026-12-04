@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_02.Thm_P2M_GlobalTheory_StringDecomp_charpoly_sumRep__dbfe09cf1374
 -- name    : P2M_GlobalTheory_StringDecomp_charpoly_sumRep__dbfe09cf1374
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:04.211374+00:00
 -- url     : https://prove2.me/theorems/9102e141-a570-599c-a6f8-2fac0fa2e648

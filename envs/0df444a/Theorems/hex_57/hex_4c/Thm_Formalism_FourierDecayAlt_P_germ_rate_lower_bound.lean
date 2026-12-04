@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4c.Thm_Formalism_FourierDecayAlt_P_germ_rate_lower_bound
 -- name    : Formalism.FourierDecayAlt.P.germ_rate_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:27:07.955491+00:00
 -- url     : https://prove2.me/theorems/574c862d-ce90-5e84-a538-257c46f9ae50

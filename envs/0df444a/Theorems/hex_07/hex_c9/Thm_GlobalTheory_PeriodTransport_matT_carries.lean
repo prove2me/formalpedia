@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c9.Thm_GlobalTheory_PeriodTransport_matT_carries
 -- name    : GlobalTheory.PeriodTransport.matT_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:44.417578+00:00
 -- url     : https://prove2.me/theorems/07c9f5bb-b17a-5594-9d51-1d14a2979ca5

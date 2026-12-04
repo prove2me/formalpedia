@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d1.Thm_GroundTheory_ProfCoh_localDecompHom_eq_one_of_le
 -- name    : GroundTheory.ProfCoh.localDecompHom_eq_one_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:11.660475+00:00
 -- url     : https://prove2.me/theorems/68d1419a-c5d2-5d86-b7b0-14856d57cf64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f5.Thm_GroundTheory_ProfCoh_tensorHom_unitHom_comp
 -- name    : GroundTheory.ProfCoh.tensorHom_unitHom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:12.70308+00:00
 -- url     : https://prove2.me/theorems/47f53977-13ca-51fd-ae9e-bee33d4bcf75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_66.Thm_GlobalTheory_T_quasiLogarithmBasis_transitionMatrices_inverse
 -- name    : GlobalTheory.T.quasiLogarithmBasis_transitionMatrices_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:15.839878+00:00
 -- url     : https://prove2.me/theorems/a3665637-732a-5e16-a04d-2899da983871

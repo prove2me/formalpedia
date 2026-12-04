@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f8.Thm_GlobalTheory_PowerThickIso_main
 -- name    : GlobalTheory.PowerThickIso.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:41.738225+00:00
 -- url     : https://prove2.me/theorems/5af8919d-a6d0-5f59-bbf1-f9a1dd626ed8

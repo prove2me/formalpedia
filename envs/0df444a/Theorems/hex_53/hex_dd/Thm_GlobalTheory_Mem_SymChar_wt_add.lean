@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dd.Thm_GlobalTheory_Mem_SymChar_wt_add
 -- name    : GlobalTheory.Mem.SymChar.wt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:03:18.713709+00:00
 -- url     : https://prove2.me/theorems/53ddcd16-c812-56ba-8e71-21329d1e3d7c

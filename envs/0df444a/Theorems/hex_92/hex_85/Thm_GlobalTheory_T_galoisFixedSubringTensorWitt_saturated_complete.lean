@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_85.Thm_GlobalTheory_T_galoisFixedSubringTensorWitt_saturated_complete
 -- name    : GlobalTheory.T.galoisFixedSubringTensorWitt_saturated_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:28.257397+00:00
 -- url     : https://prove2.me/theorems/9285c2db-c4ba-55f1-89e3-bee0331e3a3b

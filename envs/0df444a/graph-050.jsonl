@@ -44559,7 +44559,7 @@
 {"parent": "TightClock_treeWeight", "child": "TightClock_a", "via": ["statement"]}
 {"parent": "TightClock_y", "child": "TightClock_M", "via": ["statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_10", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_11", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_11", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "ContinualCounting_IsDP", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
@@ -47040,10 +47040,10 @@
 {"parent": "ToricFoliations.length_bound", "child": "ToricFoliations", "via": ["solution", "statement"]}
 {"parent": "ToricFoliations.projective_space_bundle", "child": "ToricFoliations", "via": ["solution", "statement"]}
 {"parent": "ToricFoliations.tail_coefficients_eq_one", "child": "ToricFoliations", "via": ["solution", "statement"]}
-{"parent": "ToricMemory.eq_49", "child": "ToricMemory_IsMLDecoder", "via": ["statement"]}
-{"parent": "ToricMemory.eq_49", "child": "ToricMemory_Lattice", "via": ["statement"]}
-{"parent": "ToricMemory.eq_50", "child": "ToricMemory_IsMLDecoder", "via": ["statement"]}
-{"parent": "ToricMemory.eq_50", "child": "ToricMemory_Lattice", "via": ["statement"]}
+{"parent": "ToricMemory.eq_49", "child": "ToricMemory_IsMLDecoder", "via": ["solution", "statement"]}
+{"parent": "ToricMemory.eq_49", "child": "ToricMemory_Lattice", "via": ["solution", "statement"]}
+{"parent": "ToricMemory.eq_50", "child": "ToricMemory_IsMLDecoder", "via": ["solution", "statement"]}
+{"parent": "ToricMemory.eq_50", "child": "ToricMemory_Lattice", "via": ["solution", "statement"]}
 {"parent": "ToricMemory.eq_52", "child": "ToricMemory_IsMLDecoder", "via": ["statement"]}
 {"parent": "ToricMemory.eq_52", "child": "ToricMemory_Lattice", "via": ["statement"]}
 {"parent": "ToricMemory.eq_54", "child": "ToricMemory_IsMLDecoder", "via": ["statement"]}

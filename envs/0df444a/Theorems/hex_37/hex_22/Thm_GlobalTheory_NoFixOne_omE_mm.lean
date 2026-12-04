@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_22.Thm_GlobalTheory_NoFixOne_omE_mm
 -- name    : GlobalTheory.NoFixOne.omE_mm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:30.160424+00:00
 -- url     : https://prove2.me/theorems/37228b96-9c54-5958-81bd-04091f8b8ee3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_38.Thm_GlobalTheory_LowerHeckeEig_realKey
 -- name    : GlobalTheory.LowerHeckeEig.realKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:30.030859+00:00
 -- url     : https://prove2.me/theorems/6f388f00-7992-511c-b254-fa2ef9269d12

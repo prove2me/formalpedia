@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b4.Thm_GlobalTheory_DegAsm_PerDat_one_class
 -- name    : GlobalTheory.DegAsm.PerDat.one_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:45:29.833558+00:00
 -- url     : https://prove2.me/theorems/dcb4504a-42b0-5f76-b908-6b65e794e3b2

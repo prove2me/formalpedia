@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5b.Thm_GlobalTheory_OnRankAlg_rankAtPlaces_alg
 -- name    : GlobalTheory.OnRankAlg.rankAtPlaces_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:18.90063+00:00
 -- url     : https://prove2.me/theorems/955bca8b-99d6-51f6-863e-1535bebe1ecd

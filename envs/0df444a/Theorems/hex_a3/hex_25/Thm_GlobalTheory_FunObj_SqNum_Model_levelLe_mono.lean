@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_25.Thm_GlobalTheory_FunObj_SqNum_Model_levelLe_mono
 -- name    : GlobalTheory.FunObj.SqNum.Model.levelLe_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:40.394091+00:00
 -- url     : https://prove2.me/theorems/a325c2c0-608a-5503-8aa6-f5fdffb8790a

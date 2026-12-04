@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_Auto_ChartPointSeparable
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.Auto.ChartPointSeparable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:40:27.358171+00:00
 -- url     : https://prove2.me/theorems/6cc0c729-2458-5393-ad21-85d1868d911b

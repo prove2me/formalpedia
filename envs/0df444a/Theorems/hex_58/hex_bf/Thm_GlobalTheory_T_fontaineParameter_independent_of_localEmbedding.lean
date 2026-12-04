@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bf.Thm_GlobalTheory_T_fontaineParameter_independent_of_localEmbedding
 -- name    : GlobalTheory.T.fontaineParameter_independent_of_localEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:18.460631+00:00
 -- url     : https://prove2.me/theorems/58bfe3c7-ca77-51d5-8800-3a8729a02698

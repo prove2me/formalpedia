@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3a.Thm_Formalism_IndefR_Fock_IoExist_polySubst_diag_deltaAt
 -- name    : Formalism.IndefR.Fock.IoExist.polySubst_diag_deltaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:31.95215+00:00
 -- url     : https://prove2.me/theorems/f03a3d60-8eb0-5c97-847d-954a9f2629c8

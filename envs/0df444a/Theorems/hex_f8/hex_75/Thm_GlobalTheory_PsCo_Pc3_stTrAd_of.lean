@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_75.Thm_GlobalTheory_PsCo_Pc3_stTrAd_of
 -- name    : GlobalTheory.PsCo.Pc3.stTrAd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:15.779216+00:00
 -- url     : https://prove2.me/theorems/f8756eb1-950a-5517-8d40-97b7c6beee51

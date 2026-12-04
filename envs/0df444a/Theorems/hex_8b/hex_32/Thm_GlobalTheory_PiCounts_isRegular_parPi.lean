@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_32.Thm_GlobalTheory_PiCounts_isRegular_parPi
 -- name    : GlobalTheory.PiCounts.isRegular_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:30.375972+00:00
 -- url     : https://prove2.me/theorems/8b32fb7e-07be-56f2-a8ab-d7c8ca887488

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ea.Thm_GlobalTheory_LocZetaSplit_prod_map_conj_eq
 -- name    : GlobalTheory.LocZetaSplit.prod_map_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:52.614795+00:00
 -- url     : https://prove2.me/theorems/4dea0a05-9ffd-5ade-be1c-33852c62c4b0

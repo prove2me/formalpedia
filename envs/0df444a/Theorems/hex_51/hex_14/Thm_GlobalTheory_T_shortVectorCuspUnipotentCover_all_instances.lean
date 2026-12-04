@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_14.Thm_GlobalTheory_T_shortVectorCuspUnipotentCover_all_instances
 -- name    : GlobalTheory.T.shortVectorCuspUnipotentCover_all_instances
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:31:25.07629+00:00
 -- url     : https://prove2.me/theorems/5114926e-9df1-57dc-94f6-e269b22bfdd5

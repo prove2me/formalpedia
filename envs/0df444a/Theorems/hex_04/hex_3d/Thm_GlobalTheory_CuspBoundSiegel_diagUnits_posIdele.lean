@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3d.Thm_GlobalTheory_CuspBoundSiegel_diagUnits_posIdele
 -- name    : GlobalTheory.CuspBoundSiegel.diagUnits_posIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:59:02.714281+00:00
 -- url     : https://prove2.me/theorems/043dbda3-036b-5595-861b-a0ce899b1c6a

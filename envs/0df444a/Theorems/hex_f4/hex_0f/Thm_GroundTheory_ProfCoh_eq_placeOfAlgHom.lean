@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0f.Thm_GroundTheory_ProfCoh_eq_placeOfAlgHom
 -- name    : GroundTheory.ProfCoh.eq_placeOfAlgHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:56:40.355566+00:00
 -- url     : https://prove2.me/theorems/f40ff707-e45c-5246-a525-0badc281aaad

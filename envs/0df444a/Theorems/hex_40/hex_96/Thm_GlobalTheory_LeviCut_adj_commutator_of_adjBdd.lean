@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_96.Thm_GlobalTheory_LeviCut_adj_commutator_of_adjBdd
 -- name    : GlobalTheory.LeviCut.adj_commutator_of_adjBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:02.22433+00:00
 -- url     : https://prove2.me/theorems/4096af8b-7afc-5266-b97b-75b4dd611bc0

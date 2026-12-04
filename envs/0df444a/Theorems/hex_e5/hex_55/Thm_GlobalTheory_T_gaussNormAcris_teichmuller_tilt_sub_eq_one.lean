@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_55.Thm_GlobalTheory_T_gaussNormAcris_teichmuller_tilt_sub_eq_one
 -- name    : GlobalTheory.T.gaussNormAcris_teichmuller_tilt_sub_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:09.514506+00:00
 -- url     : https://prove2.me/theorems/e5550b8f-f741-583f-92b8-f7791d9909a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_GlobalTheory_RemoveBlock_int_parD
 -- name    : GlobalTheory.RemoveBlock.int_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:24:24.060319+00:00
 -- url     : https://prove2.me/theorems/81c5a896-2aa5-509e-abb8-21cd3b94c4aa

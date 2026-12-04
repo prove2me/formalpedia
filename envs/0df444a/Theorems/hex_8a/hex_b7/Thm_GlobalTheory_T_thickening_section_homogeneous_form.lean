@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b7.Thm_GlobalTheory_T_thickening_section_homogeneous_form
 -- name    : GlobalTheory.T.thickening_section_homogeneous_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:29.689352+00:00
 -- url     : https://prove2.me/theorems/8ab7aebb-8035-57ed-8143-c44c0112a2ab

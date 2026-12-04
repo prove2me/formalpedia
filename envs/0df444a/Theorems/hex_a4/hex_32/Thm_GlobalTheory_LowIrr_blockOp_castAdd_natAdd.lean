@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_32.Thm_GlobalTheory_LowIrr_blockOp_castAdd_natAdd
 -- name    : GlobalTheory.LowIrr.blockOp_castAdd_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:58.907199+00:00
 -- url     : https://prove2.me/theorems/a43211b6-839d-5d94-886f-49a51eabd7c4

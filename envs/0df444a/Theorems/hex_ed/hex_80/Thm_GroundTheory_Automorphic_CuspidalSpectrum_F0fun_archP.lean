@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_80.Thm_GroundTheory_Automorphic_CuspidalSpectrum_F0fun_archP
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.F0fun_archP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:50:58.090598+00:00
 -- url     : https://prove2.me/theorems/ed80367a-02ba-5548-bc0a-b5b35d76146a

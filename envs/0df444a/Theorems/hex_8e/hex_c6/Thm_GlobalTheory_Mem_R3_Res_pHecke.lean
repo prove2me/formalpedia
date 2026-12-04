@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c6.Thm_GlobalTheory_Mem_R3_Res_pHecke
 -- name    : GlobalTheory.Mem.R3.Res.pHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:09.336615+00:00
 -- url     : https://prove2.me/theorems/8ec684ba-e28f-599a-84ce-d53c32a49af2

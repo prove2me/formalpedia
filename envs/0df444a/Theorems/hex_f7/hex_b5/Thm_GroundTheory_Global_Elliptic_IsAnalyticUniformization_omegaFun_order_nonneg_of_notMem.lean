@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b5.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_omegaFun_order_nonneg_of_notMem
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.omegaFun_order_nonneg_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:30.846777+00:00
 -- url     : https://prove2.me/theorems/f7b53041-e603-5ffc-9aab-b8f54ba952ca

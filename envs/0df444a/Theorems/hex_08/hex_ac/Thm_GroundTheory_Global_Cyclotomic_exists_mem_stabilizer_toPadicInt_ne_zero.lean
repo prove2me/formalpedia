@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ac.Thm_GroundTheory_Global_Cyclotomic_exists_mem_stabilizer_toPadicInt_ne_zero
 -- name    : GroundTheory.Global.Cyclotomic.exists_mem_stabilizer_toPadicInt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:36.286753+00:00
 -- url     : https://prove2.me/theorems/08ac6b81-e8cf-58b4-b7ab-b8648f033ea4

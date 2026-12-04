@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_71.Thm_GlobalTheory_OneMapAllCompare_prime_to_bad
 -- name    : GlobalTheory.OneMapAllCompare.prime_to_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:56.712998+00:00
 -- url     : https://prove2.me/theorems/9071f20d-5a05-502b-96c7-4cd15cd5e3f8

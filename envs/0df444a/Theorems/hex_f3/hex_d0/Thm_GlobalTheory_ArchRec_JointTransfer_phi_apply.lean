@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d0.Thm_GlobalTheory_ArchRec_JointTransfer_phi_apply
 -- name    : GlobalTheory.ArchRec.JointTransfer.phi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:19.532485+00:00
 -- url     : https://prove2.me/theorems/f3d0f36c-4651-527d-9877-f76d94a6d756

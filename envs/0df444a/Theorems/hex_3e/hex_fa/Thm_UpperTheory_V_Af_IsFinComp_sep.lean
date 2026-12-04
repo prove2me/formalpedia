@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fa.Thm_UpperTheory_V_Af_IsFinComp_sep
 -- name    : UpperTheory.V.Af.IsFinComp.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:07.964485+00:00
 -- url     : https://prove2.me/theorems/3efa65e6-ac01-5bb9-a30f-df2912866d36

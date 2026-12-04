@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_47.Thm_GlobalTheory_projective_dvd_of_forall_dual_dvd
 -- name    : GlobalTheory.projective_dvd_of_forall_dual_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:23.254572+00:00
 -- url     : https://prove2.me/theorems/bb47db5d-be30-5300-862d-8de675624d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6b.Thm_ReciprocityTheory_ChartRestriction_L1_kerProd_ideal
 -- name    : ReciprocityTheory.ChartRestriction.L1.kerProd_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:46:35.104039+00:00
 -- url     : https://prove2.me/theorems/1e6b8fe1-1b71-5820-b1ef-87daf46e9c25

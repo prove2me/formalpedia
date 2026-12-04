@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0a.Thm_GlobalTheory_PsCo_PcEF_polyOnK_conj
 -- name    : GlobalTheory.PsCo.PcEF.polyOnK_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:41.89572+00:00
 -- url     : https://prove2.me/theorems/6a0a02a6-e2a1-59dd-91bd-042b6bc3cf72

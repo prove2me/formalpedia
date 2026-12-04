@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9a.Thm_GlobalTheory_PSer_untiltFrobeniusLaurentSeries_zero
 -- name    : GlobalTheory.PSer.untiltFrobeniusLaurentSeries_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:08:13.638094+00:00
 -- url     : https://prove2.me/theorems/429a1638-04d6-5ecb-8c34-baa2b6af69cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_02.Thm_GlobalTheory_PullHaarW_pullH
 -- name    : GlobalTheory.PullHaarW.pullH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:05.966486+00:00
 -- url     : https://prove2.me/theorems/b6021152-26c8-5049-91b6-42b025537721

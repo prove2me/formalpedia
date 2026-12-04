@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_33.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_final_bound
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_final_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:19:30.755682+00:00
 -- url     : https://prove2.me/theorems/2333435e-d552-511d-ba07-6908432bcdd0

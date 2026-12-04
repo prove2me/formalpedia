@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_27.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_W1_iff_fiveSet_or_fiveSet_conjPl
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.TwistChoiceExample.W1_iff_fiveSet_or_fiveSet_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:56.203373+00:00
 -- url     : https://prove2.me/theorems/6e27a5f5-a8bd-5b5c-92a5-c95248a217ce

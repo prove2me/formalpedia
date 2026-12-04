@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d5.Thm_GlobalTheory_WedgeKappa_kappa_bound
 -- name    : GlobalTheory.WedgeKappa.kappa_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:22:26.889816+00:00
 -- url     : https://prove2.me/theorems/6ed58183-6563-5073-92e0-517760de1915

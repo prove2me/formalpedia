@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0f.Thm_GlobalTheory_RedAdjCong_conj_smul_entry
 -- name    : GlobalTheory.RedAdjCong.conj_smul_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:33.153554+00:00
 -- url     : https://prove2.me/theorems/930fe3b0-7ab4-518e-b356-d319fc90f42e

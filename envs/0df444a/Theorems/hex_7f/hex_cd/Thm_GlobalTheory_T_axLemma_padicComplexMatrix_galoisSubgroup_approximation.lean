@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cd.Thm_GlobalTheory_T_axLemma_padicComplexMatrix_galoisSubgroup_approximation
 -- name    : GlobalTheory.T.axLemma_padicComplexMatrix_galoisSubgroup_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:40.114578+00:00
 -- url     : https://prove2.me/theorems/7fcd33b1-6d85-5645-aeb6-ce32f3e529ec

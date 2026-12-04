@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5c.Thm_GlobalTheory_LatFull_CMInt_exists_denom
 -- name    : GlobalTheory.LatFull.CMInt.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:46.304887+00:00
 -- url     : https://prove2.me/theorems/9f5c9307-ec22-5dc3-8837-7ee0337e65e0

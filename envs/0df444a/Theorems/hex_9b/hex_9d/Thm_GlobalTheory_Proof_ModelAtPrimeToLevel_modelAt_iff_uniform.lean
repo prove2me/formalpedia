@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9d.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAt_iff_uniform
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAt_iff_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:55:33.544701+00:00
 -- url     : https://prove2.me/theorems/9b9d5f80-555b-5b97-9659-0c29f80ce056

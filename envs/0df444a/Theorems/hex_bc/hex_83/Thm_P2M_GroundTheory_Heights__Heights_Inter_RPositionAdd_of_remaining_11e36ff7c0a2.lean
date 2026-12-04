@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_83.Thm_P2M_GroundTheory_Heights__Heights_Inter_RPositionAdd_of_remaining_11e36ff7c0a2
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RPositionAdd_of_remaining_11e36ff7c0a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:36:43.717033+00:00
 -- url     : https://prove2.me/theorems/bc830aa9-65b1-57ef-bc1e-e3fc97c2317e

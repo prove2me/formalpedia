@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_db.Thm_GlobalTheory_OrbitCount_card_image_eq_relIndex
 -- name    : GlobalTheory.OrbitCount.card_image_eq_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:52.750667+00:00
 -- url     : https://prove2.me/theorems/6cdb4e66-7c01-5e62-8a97-810257f7c2e2

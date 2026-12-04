@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_63.Thm_GlobalTheory_LocStdInt_cj_mem
 -- name    : GlobalTheory.LocStdInt.cj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:15.598188+00:00
 -- url     : https://prove2.me/theorems/31635880-a604-521c-89ac-23ad6d571d38

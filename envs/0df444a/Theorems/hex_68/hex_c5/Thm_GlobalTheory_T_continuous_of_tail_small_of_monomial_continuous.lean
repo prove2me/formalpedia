@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c5.Thm_GlobalTheory_T_continuous_of_tail_small_of_monomial_continuous
 -- name    : GlobalTheory.T.continuous_of_tail_small_of_monomial_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:39:13.552749+00:00
 -- url     : https://prove2.me/theorems/68c56ecf-32e4-5e7a-992a-2da61be6f9e4

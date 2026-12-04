@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4d.Thm_UpperTheory_TP_RP_linDer_locFin
 -- name    : UpperTheory.TP.RP.linDer_locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:12.635619+00:00
 -- url     : https://prove2.me/theorems/044d17c9-507c-5ec5-9e53-e59f3a64de53

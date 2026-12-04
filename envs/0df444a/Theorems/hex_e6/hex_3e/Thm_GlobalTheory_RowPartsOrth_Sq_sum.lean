@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3e.Thm_GlobalTheory_RowPartsOrth_Sq_sum
 -- name    : GlobalTheory.RowPartsOrth.Sq.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:34:28.638331+00:00
 -- url     : https://prove2.me/theorems/e63eb883-f2f0-5b9f-b053-54df5cac6bd5

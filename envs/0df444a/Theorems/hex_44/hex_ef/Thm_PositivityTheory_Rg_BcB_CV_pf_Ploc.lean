@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_PositivityTheory_Rg_BcB_CV_pf_Ploc
 -- name    : PositivityTheory.Rg.BcB.CV.pf_Ploc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:11:51.100135+00:00
 -- url     : https://prove2.me/theorems/44efc5a6-9372-571d-9ad5-c82d2d29baa4

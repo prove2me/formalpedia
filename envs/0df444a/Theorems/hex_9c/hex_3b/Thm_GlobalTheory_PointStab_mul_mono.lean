@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3b.Thm_GlobalTheory_PointStab_mul_mono
 -- name    : GlobalTheory.PointStab.mul_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:31.346625+00:00
 -- url     : https://prove2.me/theorems/9c3ba075-1f08-5dcf-969a-15e62ff42859

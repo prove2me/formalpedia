@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_20.Thm_GlobalTheory_ZH_PreInh_TT_ofAffine
 -- name    : GlobalTheory.ZH.PreInh.TT_ofAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:26.666556+00:00
 -- url     : https://prove2.me/theorems/26209871-5a87-5225-835c-a55504823d00

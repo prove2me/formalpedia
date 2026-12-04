@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_37.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_DU_unitH_facts
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.DU.unitH_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:17.740551+00:00
 -- url     : https://prove2.me/theorems/d237199a-a5da-5bbd-8044-3d945223d2c2

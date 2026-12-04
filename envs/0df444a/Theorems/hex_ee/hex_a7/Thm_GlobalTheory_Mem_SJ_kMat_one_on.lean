@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a7.Thm_GlobalTheory_Mem_SJ_kMat_one_on
 -- name    : GlobalTheory.Mem.SJ.kMat_one_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:16:51.434616+00:00
 -- url     : https://prove2.me/theorems/eea7a62f-011f-5d85-bf3b-f9b8c754fce7

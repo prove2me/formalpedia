@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_53.Thm_GlobalTheory_T_exists_family_addition_morphism_thetaLevel
 -- name    : GlobalTheory.T.exists_family_addition_morphism_thetaLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:54.516258+00:00
 -- url     : https://prove2.me/theorems/9b538c41-8844-56e5-a888-45ef1467cef3

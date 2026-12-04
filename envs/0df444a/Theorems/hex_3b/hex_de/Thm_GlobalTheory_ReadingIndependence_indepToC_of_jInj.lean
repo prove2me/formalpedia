@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_de.Thm_GlobalTheory_ReadingIndependence_indepToC_of_jInj
 -- name    : GlobalTheory.ReadingIndependence.indepToC_of_jInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:37.717728+00:00
 -- url     : https://prove2.me/theorems/3bdeb160-24bd-5ba0-92ae-115c2cf6ded3

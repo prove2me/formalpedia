@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_90.Thm_GlobalTheory_PeriodOnStep_ipAt_sec
 -- name    : GlobalTheory.PeriodOnStep.ipAt_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:17.990957+00:00
 -- url     : https://prove2.me/theorems/8690e1b8-29d8-565f-b641-abdf6c09fc2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_00.Thm_GlobalTheory_PowGerm_FrameN_core_iff
 -- name    : GlobalTheory.PowGerm.FrameN.core_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:41:34.004003+00:00
 -- url     : https://prove2.me/theorems/a60099c2-869c-5552-a3e5-cbd0615bee6b

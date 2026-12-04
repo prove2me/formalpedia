@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_GlobalTheory_FieldPair_Place_isLocModel
 -- name    : GlobalTheory.FieldPair.Place.isLocModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:35.718624+00:00
 -- url     : https://prove2.me/theorems/dbb366f8-61e3-5e88-a502-d734a207d390

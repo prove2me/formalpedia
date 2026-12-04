@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_20.Thm_GlobalTheory_LevCong_one_mem_intAf
 -- name    : GlobalTheory.LevCong.one_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:28.36451+00:00
 -- url     : https://prove2.me/theorems/e120deab-3801-5c9b-8bc0-27f26a39f177

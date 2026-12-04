@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_27.Thm_LevelTowerAlt_nef_fibres_block_embedding
 -- name    : LevelTowerAlt.nef_fibres_block_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:50:49.59721+00:00
 -- url     : https://prove2.me/theorems/8c27eb8e-f52e-56e9-883d-a05d0e1a6949

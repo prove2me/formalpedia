@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9f.Thm_GlobalTheory_LiftRows_lowTNZ_holds
 -- name    : GlobalTheory.LiftRows.lowTNZ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:00.053531+00:00
 -- url     : https://prove2.me/theorems/359fd142-e650-512b-b5b7-914d5f8f0ddd

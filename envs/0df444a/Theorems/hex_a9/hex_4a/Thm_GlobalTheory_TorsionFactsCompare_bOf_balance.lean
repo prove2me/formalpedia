@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4a.Thm_GlobalTheory_TorsionFactsCompare_bOf_balance
 -- name    : GlobalTheory.TorsionFactsCompare.bOf_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:51:49.705176+00:00
 -- url     : https://prove2.me/theorems/a94a3b5a-6f2a-560e-9207-7032dcafd640

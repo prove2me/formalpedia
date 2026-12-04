@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fe.Thm_GlobalTheory_NatAtStd_detId_std
 -- name    : GlobalTheory.NatAtStd.detId_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:24.38354+00:00
 -- url     : https://prove2.me/theorems/59feec18-9294-5502-8dc5-77e83da021bb

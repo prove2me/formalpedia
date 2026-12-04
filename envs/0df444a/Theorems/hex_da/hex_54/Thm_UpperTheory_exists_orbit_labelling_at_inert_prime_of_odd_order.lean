@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_54.Thm_UpperTheory_exists_orbit_labelling_at_inert_prime_of_odd_order
 -- name    : UpperTheory.exists_orbit_labelling_at_inert_prime_of_odd_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:45:12.523102+00:00
 -- url     : https://prove2.me/theorems/da547490-203b-5ee5-8a7c-77e362aaade6

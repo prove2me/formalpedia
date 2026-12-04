@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_98.Thm_UpperTheory_V_Loc_PstExact_tri
 -- name    : UpperTheory.V.Loc.PstExact.tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:12:45.686162+00:00
 -- url     : https://prove2.me/theorems/1f982df0-258b-5fe4-a0b6-fb590f11cab4

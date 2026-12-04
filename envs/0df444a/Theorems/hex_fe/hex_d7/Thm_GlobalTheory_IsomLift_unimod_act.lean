@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d7.Thm_GlobalTheory_IsomLift_unimod_act
 -- name    : GlobalTheory.IsomLift.unimod_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:15.938239+00:00
 -- url     : https://prove2.me/theorems/fed71416-d97d-5d75-8638-8e1169e4ef4c

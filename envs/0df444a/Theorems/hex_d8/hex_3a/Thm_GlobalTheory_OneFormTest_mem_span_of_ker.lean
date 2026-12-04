@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3a.Thm_GlobalTheory_OneFormTest_mem_span_of_ker
 -- name    : GlobalTheory.OneFormTest.mem_span_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:30.297958+00:00
 -- url     : https://prove2.me/theorems/d83a5faa-2fb5-5033-9c99-345b51a29f05

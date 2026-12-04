@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2f.Thm_GlobalTheory_Poinc_Tors_CoefPull_coef_famPull_frac
 -- name    : GlobalTheory.Poinc.Tors.CoefPull.coef_famPull_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:48.590671+00:00
 -- url     : https://prove2.me/theorems/862ff582-fc98-5603-9b51-4b4745cfcea3

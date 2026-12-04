@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_66.Thm_GlobalTheory_LevelHecke_DualConj_hform_unitary
 -- name    : GlobalTheory.LevelHecke.DualConj.hform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:01.878799+00:00
 -- url     : https://prove2.me/theorems/6466c117-e329-597f-9d2b-496eb009bff9

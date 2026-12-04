@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1e.Thm_GlobalTheory_Mem_Col2_TC_ChiOffQ_ext_bc
 -- name    : GlobalTheory.Mem.Col2.TC.ChiOffQ.ext_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:16:56.235286+00:00
 -- url     : https://prove2.me/theorems/461ee0fd-8225-51a9-b036-720b2fd5156f

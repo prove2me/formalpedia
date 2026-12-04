@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_52.Thm_GlobalTheory_RowGood_pi_induction
 -- name    : GlobalTheory.RowGood.pi_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:19.617099+00:00
 -- url     : https://prove2.me/theorems/f952660f-c635-5059-a744-4f1bcbf0ab2a

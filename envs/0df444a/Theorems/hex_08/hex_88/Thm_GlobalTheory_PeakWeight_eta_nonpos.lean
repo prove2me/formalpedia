@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_88.Thm_GlobalTheory_PeakWeight_eta_nonpos
 -- name    : GlobalTheory.PeakWeight.eta_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:20.779478+00:00
 -- url     : https://prove2.me/theorems/08885364-c968-500d-89c9-ea2b7c53bd4a

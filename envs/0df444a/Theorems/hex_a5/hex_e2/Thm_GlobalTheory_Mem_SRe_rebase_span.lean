@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e2.Thm_GlobalTheory_Mem_SRe_rebase_span
 -- name    : GlobalTheory.Mem.SRe.rebase_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:51.212522+00:00
 -- url     : https://prove2.me/theorems/a5e21661-7d12-53e9-b6f1-7fe814d75789

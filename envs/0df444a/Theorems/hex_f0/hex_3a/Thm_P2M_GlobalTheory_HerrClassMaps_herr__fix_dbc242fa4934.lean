@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3a.Thm_P2M_GlobalTheory_HerrClassMaps_herr__fix_dbc242fa4934
 -- name    : P2M_GlobalTheory_HerrClassMaps_herr__fix_dbc242fa4934
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:32.87042+00:00
 -- url     : https://prove2.me/theorems/f03a2938-7ccb-5b8a-92b5-a822b415a5b9

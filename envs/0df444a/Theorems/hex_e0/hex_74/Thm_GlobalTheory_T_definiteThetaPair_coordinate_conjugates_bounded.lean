@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_74.Thm_GlobalTheory_T_definiteThetaPair_coordinate_conjugates_bounded
 -- name    : GlobalTheory.T.definiteThetaPair_coordinate_conjugates_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:14:57.752148+00:00
 -- url     : https://prove2.me/theorems/e0742f2b-cba1-5c88-acee-826e5355a59e

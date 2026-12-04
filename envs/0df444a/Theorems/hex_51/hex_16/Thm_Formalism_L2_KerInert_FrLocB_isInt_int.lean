@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_16.Thm_Formalism_L2_KerInert_FrLocB_isInt_int
 -- name    : Formalism.L2.KerInert.FrLocB.isInt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:28.860486+00:00
 -- url     : https://prove2.me/theorems/51161540-b189-525d-ace7-315316b36583

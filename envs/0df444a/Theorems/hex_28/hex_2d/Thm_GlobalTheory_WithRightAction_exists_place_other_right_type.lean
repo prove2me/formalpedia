@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2d.Thm_GlobalTheory_WithRightAction_exists_place_other_right_type
 -- name    : GlobalTheory.WithRightAction.exists_place_other_right_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:37.879092+00:00
 -- url     : https://prove2.me/theorems/282dc3c1-942e-5d50-b0a0-f616dde1a766

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bf.Thm_Formalism_L2_SG_Pf_FibQ_mem_R_of
 -- name    : Formalism.L2.SG.Pf.FibQ.mem_R_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:49.703639+00:00
 -- url     : https://prove2.me/theorems/70bf0cf8-6b2e-5b9b-880d-8a87b67e63ea

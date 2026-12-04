@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_27.Thm_PositivityTheory_ThKClose_matchEx_of
 -- name    : PositivityTheory.ThKClose.matchEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:10.710341+00:00
 -- url     : https://prove2.me/theorems/ad27c33c-2f9d-543b-83b0-b3d50511701c

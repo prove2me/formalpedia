@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e8.Thm_GlobalTheory_T_exists_fockPolynomial_operator_heisenberg_derivative
 -- name    : GlobalTheory.T.exists_fockPolynomial_operator_heisenberg_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:40.438763+00:00
 -- url     : https://prove2.me/theorems/cae89013-adf8-57c0-ab26-9fbcf51d8b10

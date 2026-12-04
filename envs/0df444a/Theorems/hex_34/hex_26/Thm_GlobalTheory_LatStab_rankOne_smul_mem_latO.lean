@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_26.Thm_GlobalTheory_LatStab_rankOne_smul_mem_latO
 -- name    : GlobalTheory.LatStab.rankOne_smul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:35.792695+00:00
 -- url     : https://prove2.me/theorems/3426dc6a-6618-577a-96bd-5f57dadff69c

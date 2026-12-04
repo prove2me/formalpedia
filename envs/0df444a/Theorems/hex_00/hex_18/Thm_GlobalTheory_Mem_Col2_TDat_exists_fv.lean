@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_18.Thm_GlobalTheory_Mem_Col2_TDat_exists_fv
 -- name    : GlobalTheory.Mem.Col2.TDat.exists_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:59.256631+00:00
 -- url     : https://prove2.me/theorems/0018b268-624b-5c60-9899-f14cf00784be

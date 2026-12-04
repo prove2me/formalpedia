@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_eq_fromOfGlobalSections_of_preimage_eq_top
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:23:58.918688+00:00
 -- url     : https://prove2.me/theorems/4a6b7739-404e-457c-8058-f4d025279d62

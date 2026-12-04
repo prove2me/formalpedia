@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c7.Thm_GroundTheory_Arith_SchemeCoh_RelSerre_embed_fst
 -- name    : GroundTheory.Arith.SchemeCoh.RelSerre.embed_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:19:43.91083+00:00
 -- url     : https://prove2.me/theorems/1ec7d035-31e9-57a7-bbc5-17f5a6b58dd5

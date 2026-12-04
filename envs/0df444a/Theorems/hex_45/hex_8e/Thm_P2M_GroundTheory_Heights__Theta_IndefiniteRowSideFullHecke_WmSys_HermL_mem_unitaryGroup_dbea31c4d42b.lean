@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_HermL_mem_unitaryGroup_dbea31c4d42b
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_HermL_mem_unitaryGroup_dbea31c4d42b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:43.270632+00:00
 -- url     : https://prove2.me/theorems/458e3c70-7d0f-5935-a7a0-efc6459a183f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_49.Thm_GlobalTheory_PlaneSkew_re_embedding_algebraMap
 -- name    : GlobalTheory.PlaneSkew.re_embedding_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:21.114483+00:00
 -- url     : https://prove2.me/theorems/e149cc72-78c7-55b3-9795-03ec1f219bf0

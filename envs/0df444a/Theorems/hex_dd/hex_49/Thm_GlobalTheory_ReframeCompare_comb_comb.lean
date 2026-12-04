@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_49.Thm_GlobalTheory_ReframeCompare_comb_comb
 -- name    : GlobalTheory.ReframeCompare.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:56.817315+00:00
 -- url     : https://prove2.me/theorems/dd4995fa-de30-5ea0-bffe-4e94ff9adb60

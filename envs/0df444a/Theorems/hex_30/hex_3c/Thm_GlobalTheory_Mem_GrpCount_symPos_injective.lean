@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3c.Thm_GlobalTheory_Mem_GrpCount_symPos_injective
 -- name    : GlobalTheory.Mem.GrpCount.symPos_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:10.629262+00:00
 -- url     : https://prove2.me/theorems/303c222a-6b69-53a3-8d6c-8e89e4ad139e

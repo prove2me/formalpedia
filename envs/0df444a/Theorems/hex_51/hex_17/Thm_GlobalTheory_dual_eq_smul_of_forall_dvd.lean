@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_17.Thm_GlobalTheory_dual_eq_smul_of_forall_dvd
 -- name    : GlobalTheory.dual_eq_smul_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:30.706479+00:00
 -- url     : https://prove2.me/theorems/5117e3e3-ccb5-59b4-a460-b1acb72ea89a

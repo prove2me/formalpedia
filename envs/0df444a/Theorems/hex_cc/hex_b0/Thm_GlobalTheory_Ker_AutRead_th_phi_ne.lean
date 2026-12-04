@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b0.Thm_GlobalTheory_Ker_AutRead_th_phi_ne
 -- name    : GlobalTheory.Ker.AutRead.th_phi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:39.608477+00:00
 -- url     : https://prove2.me/theorems/ccb05940-2413-54c3-9d60-d2a97baf7999

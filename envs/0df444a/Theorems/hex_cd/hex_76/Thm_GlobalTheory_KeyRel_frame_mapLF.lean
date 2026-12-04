@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_76.Thm_GlobalTheory_KeyRel_frame_mapLF
 -- name    : GlobalTheory.KeyRel.frame_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:12.618684+00:00
 -- url     : https://prove2.me/theorems/cd769f71-94c4-5494-923b-7aca44708afe

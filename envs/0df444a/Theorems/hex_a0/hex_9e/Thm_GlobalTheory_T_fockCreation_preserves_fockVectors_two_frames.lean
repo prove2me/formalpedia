@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9e.Thm_GlobalTheory_T_fockCreation_preserves_fockVectors_two_frames
 -- name    : GlobalTheory.T.fockCreation_preserves_fockVectors_two_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:39:43.129245+00:00
 -- url     : https://prove2.me/theorems/a09ef4fd-822a-522f-9f60-1821f335ec26

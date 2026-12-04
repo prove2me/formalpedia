@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9d.Thm_GlobalTheory_LocalApprox_indA_cons
 -- name    : GlobalTheory.LocalApprox.indA_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:56.769659+00:00
 -- url     : https://prove2.me/theorems/ed9d8752-2f68-5bf2-9939-43c2de530393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4f.Thm_GlobalTheory_PeriodMean_mean_log_area
 -- name    : GlobalTheory.PeriodMean.mean_log_area
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:28:50.752194+00:00
 -- url     : https://prove2.me/theorems/a84fa011-a58c-517e-bcd8-ba566247dd73

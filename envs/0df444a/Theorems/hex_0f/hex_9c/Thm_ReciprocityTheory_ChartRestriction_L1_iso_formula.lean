@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9c.Thm_ReciprocityTheory_ChartRestriction_L1_iso_formula
 -- name    : ReciprocityTheory.ChartRestriction.L1.iso_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:09:15.491134+00:00
 -- url     : https://prove2.me/theorems/0f9ced25-de33-54e0-8eb1-3f7945017fd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_22.Thm_GlobalTheory_OneMapAll_thAdIs_thAdOf
 -- name    : GlobalTheory.OneMapAll.thAdIs_thAdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:30.501694+00:00
 -- url     : https://prove2.me/theorems/942211ac-73b3-538b-963b-88d57dde6527

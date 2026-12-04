@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ac.Thm_GlobalTheory_ZM_BuildAdd_exists_add
 -- name    : GlobalTheory.ZM.BuildAdd.exists_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:28:21.557532+00:00
 -- url     : https://prove2.me/theorems/c6ac24ba-54f4-575c-ab33-4302564894bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f1.Thm_GlobalTheory_T_exists_eq_prod_choose_smul_of_choose_relation
 -- name    : GlobalTheory.T.exists_eq_prod_choose_smul_of_choose_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:04.36331+00:00
 -- url     : https://prove2.me/theorems/52f1ae93-2cec-5c00-b1f0-c76403d78b3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_85.Thm_GlobalTheory_Mem_R3_galD_zeroLam
 -- name    : GlobalTheory.Mem.R3.galD_zeroLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:23.262612+00:00
 -- url     : https://prove2.me/theorems/08853f3a-d07c-50a0-bd3f-6adaaf4f7ea8

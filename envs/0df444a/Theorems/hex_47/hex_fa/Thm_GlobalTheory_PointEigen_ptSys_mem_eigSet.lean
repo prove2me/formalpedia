@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fa.Thm_GlobalTheory_PointEigen_ptSys_mem_eigSet
 -- name    : GlobalTheory.PointEigen.ptSys_mem_eigSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:57:13.214741+00:00
 -- url     : https://prove2.me/theorems/47fa36a5-8aa5-59a7-a1aa-3037810c04de

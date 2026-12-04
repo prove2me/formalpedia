@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ff.Thm_GlobalTheory_RankOneMatrix_isRight_iff
 -- name    : GlobalTheory.RankOneMatrix.isRight_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:09.519507+00:00
 -- url     : https://prove2.me/theorems/e6fffb38-3ecd-5c0a-bdd0-15187272c2fb

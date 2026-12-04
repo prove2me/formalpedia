@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ca.Thm_GlobalTheory_contCone_bc_of_compact_separated
 -- name    : GlobalTheory.contCone_bc_of_compact_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:35.983781+00:00
 -- url     : https://prove2.me/theorems/73ca50c1-8186-5e9e-9158-008e2f523243

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9b.Thm_GlobalTheory_LocalBlockEntries_modBlocks_some
 -- name    : GlobalTheory.LocalBlockEntries.modBlocks_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:19.564485+00:00
 -- url     : https://prove2.me/theorems/b79be51d-6739-5809-928d-5a9b93f99d3c

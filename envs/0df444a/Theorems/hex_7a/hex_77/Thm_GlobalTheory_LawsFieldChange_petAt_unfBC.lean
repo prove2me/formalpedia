@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_77.Thm_GlobalTheory_LawsFieldChange_petAt_unfBC
 -- name    : GlobalTheory.LawsFieldChange.petAt_unfBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:58.337651+00:00
 -- url     : https://prove2.me/theorems/7a770525-ab2f-56d9-bc96-ccdbc630b99b

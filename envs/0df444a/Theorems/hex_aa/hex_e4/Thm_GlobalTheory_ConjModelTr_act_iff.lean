@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e4.Thm_GlobalTheory_ConjModelTr_act_iff
 -- name    : GlobalTheory.ConjModelTr.act_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:17.853661+00:00
 -- url     : https://prove2.me/theorems/aae4fd30-44e7-5bd3-8d5d-f700c649ce81

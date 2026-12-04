@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6e.Thm_PositivityTheory_HtPt_Ce_gs_topIso
 -- name    : PositivityTheory.HtPt.Ce.gs_topIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:16.345314+00:00
 -- url     : https://prove2.me/theorems/3d6e6d71-238a-559c-a1b3-e3848dc3e938

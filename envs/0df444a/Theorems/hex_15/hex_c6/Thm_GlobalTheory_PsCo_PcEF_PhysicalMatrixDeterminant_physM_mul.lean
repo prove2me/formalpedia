@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c6.Thm_GlobalTheory_PsCo_PcEF_PhysicalMatrixDeterminant_physM_mul
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalMatrixDeterminant.physM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:15.887693+00:00
 -- url     : https://prove2.me/theorems/15c66cad-4710-5cd5-9679-bd9fa9980c81

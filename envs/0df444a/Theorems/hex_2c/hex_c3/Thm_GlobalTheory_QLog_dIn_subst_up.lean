@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c3.Thm_GlobalTheory_QLog_dIn_subst_up
 -- name    : GlobalTheory.QLog.dIn_subst_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:17:48.607376+00:00
 -- url     : https://prove2.me/theorems/2cc3e54b-5293-5b7c-b342-e06a0d36f1da

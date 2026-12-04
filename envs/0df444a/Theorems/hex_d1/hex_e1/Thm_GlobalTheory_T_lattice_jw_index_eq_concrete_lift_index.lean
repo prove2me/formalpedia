@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e1.Thm_GlobalTheory_T_lattice_jw_index_eq_concrete_lift_index
 -- name    : GlobalTheory.T.lattice_jw_index_eq_concrete_lift_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:15.302059+00:00
 -- url     : https://prove2.me/theorems/d1e1d79d-5010-5e4e-bbc2-81e070b8756b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_50.Thm_GlobalTheory_PdvKm_gdet_dvd_sq
 -- name    : GlobalTheory.PdvKm.gdet_dvd_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:26.759755+00:00
 -- url     : https://prove2.me/theorems/88507de0-1713-53b8-8817-ff15de8cb980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_39.Thm_GlobalTheory_Mem_Col2_li_pi_of_basis
 -- name    : GlobalTheory.Mem.Col2.li_pi_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:55.588992+00:00
 -- url     : https://prove2.me/theorems/ee39f1f8-c688-5726-b012-4fcb29130d3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e6.Thm_GlobalTheory_Mem_HostFrames_thin_le
 -- name    : GlobalTheory.Mem.HostFrames.thin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:30.727271+00:00
 -- url     : https://prove2.me/theorems/e3e65dd7-4345-5cfa-8198-278859dc3768

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_GlobalTheory_NRatInv_inv_mem_of_map_le
 -- name    : GlobalTheory.NRatInv.inv_mem_of_map_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:13.098569+00:00
 -- url     : https://prove2.me/theorems/2f501fb9-f11b-5f9d-ac20-20e87cab7962

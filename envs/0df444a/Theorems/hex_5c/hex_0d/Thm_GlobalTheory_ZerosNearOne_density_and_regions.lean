@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0d.Thm_GlobalTheory_ZerosNearOne_density_and_regions
 -- name    : GlobalTheory.ZerosNearOne.density_and_regions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:46:47.627644+00:00
 -- url     : https://prove2.me/theorems/5c0dd87e-6e25-4a64-90d6-e294b632ec4d

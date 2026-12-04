@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7f.Thm_GlobalTheory_Hk3_SkewLift_skew_lift
 -- name    : GlobalTheory.Hk3.SkewLift.skew_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:10.478418+00:00
 -- url     : https://prove2.me/theorems/cd7f2d34-a383-5277-a960-1210bd84ebbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_28.Thm_GlobalTheory_LamT_isMetricAt_of_dim
 -- name    : GlobalTheory.LamT.isMetricAt_of_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:38.068594+00:00
 -- url     : https://prove2.me/theorems/8428b07c-2886-54c5-a339-8f0db514acbf

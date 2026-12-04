@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ca.Thm_ContinuousRectangleTilings_TwoAxisCondition_exists_upperCapArrayCollars_four
 -- name    : ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:22:36.052622+00:00
 -- url     : https://prove2.me/theorems/04ca0e39-d34a-5ce8-8a51-c7b736e74d7f

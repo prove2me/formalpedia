@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fe.Thm_GlobalTheory_RepsInj_hermA_mulVec_single
 -- name    : GlobalTheory.RepsInj.hermA_mulVec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:05.198735+00:00
 -- url     : https://prove2.me/theorems/a1fe001a-ca2b-5208-bd49-bc8e05f0bd25

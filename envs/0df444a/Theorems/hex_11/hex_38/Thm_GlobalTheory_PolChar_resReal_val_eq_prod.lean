@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_GlobalTheory_PolChar_resReal_val_eq_prod
 -- name    : GlobalTheory.PolChar.resReal_val_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:36:05.892482+00:00
 -- url     : https://prove2.me/theorems/11381a05-2854-5fac-927a-347927125c6a

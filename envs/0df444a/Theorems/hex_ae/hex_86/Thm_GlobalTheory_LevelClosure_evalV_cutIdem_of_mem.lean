@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_86.Thm_GlobalTheory_LevelClosure_evalV_cutIdem_of_mem
 -- name    : GlobalTheory.LevelClosure.evalV_cutIdem_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:22.725504+00:00
 -- url     : https://prove2.me/theorems/ae8667fd-56ca-56bf-bbf1-4c4c900cb52c

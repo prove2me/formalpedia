@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_79.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_chartRing_noetherian_normal_fraction
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.chartRing_noetherian_normal_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:48:11.101983+00:00
 -- url     : https://prove2.me/theorems/227941ee-f9c6-50bf-b93f-8a640ad71731

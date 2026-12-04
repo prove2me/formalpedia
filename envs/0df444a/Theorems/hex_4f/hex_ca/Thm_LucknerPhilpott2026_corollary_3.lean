@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:03:54.515616+00:00
 -- url     : https://prove2.me/theorems/4fca488d-adc0-5856-a0bd-02b53262f7ff
 -- title:
---   Luckner–Philpott Corollary 3: infinitely many prime Brier numbers in a progression
+--   Luckner and Philpott Corollary 3: infinitely many prime Brier numbers in a progression
 -- statement:
 --   For the explicit $A$ and $B$ of Corollary 3 there are infinitely many primes $p=Am+B$ ($m\ge0$) that are Brier numbers.
 --

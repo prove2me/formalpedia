@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_97.Thm_GlobalTheory_LeviFibre_sum_wd_mul
 -- name    : GlobalTheory.LeviFibre.sum_wd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:15.990913+00:00
 -- url     : https://prove2.me/theorems/4197019d-101c-5016-a32a-070a2dbb388b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d0.Thm_GlobalTheory_QLog_Window_in_neg
 -- name    : GlobalTheory.QLog.Window.in_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:20.142642+00:00
 -- url     : https://prove2.me/theorems/51d0d4a4-1ad3-5a72-bed5-104bdbba78d6

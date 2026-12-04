@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_79.Thm_GlobalTheory_T_gaussNormAcris_logConvex_in_radius
 -- name    : GlobalTheory.T.gaussNormAcris_logConvex_in_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:13.955537+00:00
 -- url     : https://prove2.me/theorems/c779ffde-8361-5123-bebe-c657a6760b8a

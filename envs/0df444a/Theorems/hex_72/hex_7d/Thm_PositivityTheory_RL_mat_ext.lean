@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7d.Thm_PositivityTheory_RL_mat_ext
 -- name    : PositivityTheory.RL.mat_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:05.324895+00:00
 -- url     : https://prove2.me/theorems/727d0f22-bc13-5768-b4ca-c42c2818a88c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_14.Thm_GlobalTheory_LamLoc_ChartCover_near
 -- name    : GlobalTheory.LamLoc.ChartCover.near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:38:13.674063+00:00
 -- url     : https://prove2.me/theorems/0c14098b-4dbf-5590-bb1d-18bc6029e978

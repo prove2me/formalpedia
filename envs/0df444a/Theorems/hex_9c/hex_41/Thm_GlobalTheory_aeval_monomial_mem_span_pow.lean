@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_41.Thm_GlobalTheory_aeval_monomial_mem_span_pow
 -- name    : GlobalTheory.aeval_monomial_mem_span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:21.874486+00:00
 -- url     : https://prove2.me/theorems/9c41c8da-d8a8-57ec-ba6f-7cc566f1c197

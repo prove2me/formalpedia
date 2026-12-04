@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6b.Thm_GlobalTheory_T_ainf_frobenius_semilinear_equation_existsUnique
 -- name    : GlobalTheory.T.ainf_frobenius_semilinear_equation_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:38.202699+00:00
 -- url     : https://prove2.me/theorems/5c6b1db8-cb66-5080-bcff-ff6a9e5e05b4

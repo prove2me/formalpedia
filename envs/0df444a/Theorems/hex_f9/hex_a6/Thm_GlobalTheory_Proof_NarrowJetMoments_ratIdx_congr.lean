@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a6.Thm_GlobalTheory_Proof_NarrowJetMoments_ratIdx_congr
 -- name    : GlobalTheory.Proof.NarrowJetMoments.ratIdx_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:39:49.475826+00:00
 -- url     : https://prove2.me/theorems/f9a642d3-7358-5848-b9ce-461f47658832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_97.Thm_GlobalTheory_OneFormTest_formsTie
 -- name    : GlobalTheory.OneFormTest.formsTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:42.808386+00:00
 -- url     : https://prove2.me/theorems/f2974764-7c50-5eb4-8ba1-4d5e5c07468a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a8.Thm_GlobalTheory_T_exists_semistable_tensor_pairing_of_dual
 -- name    : GlobalTheory.T.exists_semistable_tensor_pairing_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:27.095597+00:00
 -- url     : https://prove2.me/theorems/8aa83a9e-1cc8-50e1-bae6-af0b90fdefe2

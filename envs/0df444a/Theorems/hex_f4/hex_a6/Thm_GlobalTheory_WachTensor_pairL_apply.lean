@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a6.Thm_GlobalTheory_WachTensor_pairL_apply
 -- name    : GlobalTheory.WachTensor.pairL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:28.522173+00:00
 -- url     : https://prove2.me/theorems/f4a6cfe9-d2b6-51d3-919d-37963cf2eb23

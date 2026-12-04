@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_34.Thm_GlobalTheory_Mem_Col2_TC_GLev0_redM_mat
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.redM_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:07:02.502494+00:00
 -- url     : https://prove2.me/theorems/c4344926-6174-539c-948e-fe7853a603dc

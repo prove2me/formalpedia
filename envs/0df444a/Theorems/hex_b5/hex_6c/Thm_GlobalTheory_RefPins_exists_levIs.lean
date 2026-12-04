@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6c.Thm_GlobalTheory_RefPins_exists_levIs
 -- name    : GlobalTheory.RefPins.exists_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:40.053487+00:00
 -- url     : https://prove2.me/theorems/b56cc98f-6050-5b7b-9edb-3cadaccf6b65

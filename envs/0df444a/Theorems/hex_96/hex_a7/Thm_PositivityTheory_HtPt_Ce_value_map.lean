@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a7.Thm_PositivityTheory_HtPt_Ce_value_map
 -- name    : PositivityTheory.HtPt.Ce.value_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:44:11.03837+00:00
 -- url     : https://prove2.me/theorems/96a714d4-9750-5372-b77a-a0aaa09440ec

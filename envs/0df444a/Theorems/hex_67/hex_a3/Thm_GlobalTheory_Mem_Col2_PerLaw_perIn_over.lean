@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a3.Thm_GlobalTheory_Mem_Col2_PerLaw_perIn_over
 -- name    : GlobalTheory.Mem.Col2.PerLaw.perIn_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:59:43.00448+00:00
 -- url     : https://prove2.me/theorems/67a31275-8ee6-511c-946e-5e53c312ad96

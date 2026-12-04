@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_67.Thm_GlobalTheory_PartialFourierSum_adelicFourierPi_mul
 -- name    : GlobalTheory.PartialFourierSum.adelicFourierPi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:07.266622+00:00
 -- url     : https://prove2.me/theorems/aa67ef0a-272e-5e14-ba17-d3ff3819c637

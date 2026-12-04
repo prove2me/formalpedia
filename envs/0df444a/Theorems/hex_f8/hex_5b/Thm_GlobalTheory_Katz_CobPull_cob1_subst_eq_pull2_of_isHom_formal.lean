@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5b.Thm_GlobalTheory_Katz_CobPull_cob1_subst_eq_pull2_of_isHom_formal
 -- name    : GlobalTheory.Katz.CobPull.cob1_subst_eq_pull2_of_isHom_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:32:09.458584+00:00
 -- url     : https://prove2.me/theorems/f85b6265-4f13-5e4d-aa30-ef130b22ed07

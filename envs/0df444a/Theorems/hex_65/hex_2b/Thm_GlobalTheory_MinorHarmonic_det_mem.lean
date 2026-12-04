@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2b.Thm_GlobalTheory_MinorHarmonic_det_mem
 -- name    : GlobalTheory.MinorHarmonic.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:34.151579+00:00
 -- url     : https://prove2.me/theorems/652b3daf-d85a-5f81-b619-81919339857b

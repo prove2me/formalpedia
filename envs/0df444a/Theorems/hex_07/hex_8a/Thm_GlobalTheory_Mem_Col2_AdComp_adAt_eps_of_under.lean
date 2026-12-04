@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8a.Thm_GlobalTheory_Mem_Col2_AdComp_adAt_eps_of_under
 -- name    : GlobalTheory.Mem.Col2.AdComp.adAt_eps_of_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:16.892669+00:00
 -- url     : https://prove2.me/theorems/078acc15-86b2-5a74-9acb-3f0570027414

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_09.Thm_P2M_GroundTheory_ProfCoh_tateCompactRes_exact__96f0ce5eb690
 -- name    : P2M_GroundTheory_ProfCoh_tateCompactRes_exact__96f0ce5eb690
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:40.805554+00:00
 -- url     : https://prove2.me/theorems/bc09b47e-8075-5b0a-acff-ed5b88d0333f

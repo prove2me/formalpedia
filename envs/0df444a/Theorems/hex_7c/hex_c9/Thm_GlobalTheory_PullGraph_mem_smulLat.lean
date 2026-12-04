@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c9.Thm_GlobalTheory_PullGraph_mem_smulLat
 -- name    : GlobalTheory.PullGraph.mem_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:27.377903+00:00
 -- url     : https://prove2.me/theorems/7cc97ca1-21cb-5265-8302-b7f6f2758a58

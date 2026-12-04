@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e7.Thm_GlobalTheory_MinorWeight_subs_varF_of_one
 -- name    : GlobalTheory.MinorWeight.subs_varF_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:47.589253+00:00
 -- url     : https://prove2.me/theorems/d2e7c663-9ee3-5bde-9b2c-f4e27ce1d1dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0b.Thm_GlobalTheory_NormUnitInert_nPsi_inv
 -- name    : GlobalTheory.NormUnitInert.nPsi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:58.765936+00:00
 -- url     : https://prove2.me/theorems/0a0bd6c7-19f5-54b6-9479-e6b89914021f

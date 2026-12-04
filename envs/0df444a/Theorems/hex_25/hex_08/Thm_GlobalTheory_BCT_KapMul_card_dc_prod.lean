@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_08.Thm_GlobalTheory_BCT_KapMul_card_dc_prod
 -- name    : GlobalTheory.BCT.KapMul.card_dc_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:28.197387+00:00
 -- url     : https://prove2.me/theorems/25082b15-040d-5cfe-9b26-5c3da38889d7

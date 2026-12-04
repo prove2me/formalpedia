@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ac.Thm_GlobalTheory_MomT_CocInt_emb_injective
 -- name    : GlobalTheory.MomT.CocInt.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:29.129485+00:00
 -- url     : https://prove2.me/theorems/6dacdef0-5966-53f4-a1a6-17bc9bb069df

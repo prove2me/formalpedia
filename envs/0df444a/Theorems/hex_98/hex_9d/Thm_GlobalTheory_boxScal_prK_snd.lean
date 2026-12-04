@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9d.Thm_GlobalTheory_boxScal_prK_snd
 -- name    : GlobalTheory.boxScal_prK_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:18.810849+00:00
 -- url     : https://prove2.me/theorems/989df790-6ecc-5904-ac00-40b187cca91e

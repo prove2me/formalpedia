@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bc.Thm_UpperTheory_V_Loc_triDiag
 -- name    : UpperTheory.V.Loc.triDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:09:45.26562+00:00
 -- url     : https://prove2.me/theorems/43bc8bbb-c892-51ab-9338-0f53001a28b2

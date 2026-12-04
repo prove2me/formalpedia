@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c3.Thm_GlobalTheory_Mem_HFld_chiC_eq
 -- name    : GlobalTheory.Mem.HFld.chiC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:40.677249+00:00
 -- url     : https://prove2.me/theorems/07c36140-33bf-59ea-89d8-6310d746631a

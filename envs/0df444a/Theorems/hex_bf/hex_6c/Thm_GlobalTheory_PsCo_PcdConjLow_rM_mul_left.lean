@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6c.Thm_GlobalTheory_PsCo_PcdConjLow_rM_mul_left
 -- name    : GlobalTheory.PsCo.PcdConjLow.rM_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:22.700462+00:00
 -- url     : https://prove2.me/theorems/bf6cb64e-a980-58a8-b735-01d4be3cf810

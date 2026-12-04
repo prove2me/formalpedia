@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ef.Thm_GlobalTheory_LevelActAnyField_exists_div
 -- name    : GlobalTheory.LevelActAnyField.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:40.510168+00:00
 -- url     : https://prove2.me/theorems/21ef1ad5-7a88-56f6-b1e4-165f8aee1cf7

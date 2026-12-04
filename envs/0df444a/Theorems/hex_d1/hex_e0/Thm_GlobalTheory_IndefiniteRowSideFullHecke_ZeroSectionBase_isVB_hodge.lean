@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e0.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZeroSectionBase_isVB_hodge
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZeroSectionBase.isVB_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:51.311727+00:00
 -- url     : https://prove2.me/theorems/d1e095fe-6946-56d3-9a5f-e98f63eca4de

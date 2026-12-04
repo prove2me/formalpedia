@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_de.Thm_GlobalTheory_ParHecke_CosetSubL_KO_of_int
 -- name    : GlobalTheory.ParHecke.CosetSubL.KO_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:47.941647+00:00
 -- url     : https://prove2.me/theorems/71de3d55-a855-5844-8cbe-1b6be9e07c86

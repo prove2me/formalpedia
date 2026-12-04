@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_65.Thm_GlobalTheory_RefCharValues_exists_finset_char
 -- name    : GlobalTheory.RefCharValues.exists_finset_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:04.507564+00:00
 -- url     : https://prove2.me/theorems/d3659293-36fe-55be-aa6c-ce934be092c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f4.Thm_GlobalTheory_Mem_SRe_re_termInS
 -- name    : GlobalTheory.Mem.SRe.re_termInS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:05.89522+00:00
 -- url     : https://prove2.me/theorems/1ff40535-529f-5328-afe5-ee5f9f425fef

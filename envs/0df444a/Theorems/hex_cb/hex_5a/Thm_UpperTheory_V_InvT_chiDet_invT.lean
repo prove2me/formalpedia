@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5a.Thm_UpperTheory_V_InvT_chiDet_invT
 -- name    : UpperTheory.V.InvT.chiDet_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:16.819338+00:00
 -- url     : https://prove2.me/theorems/cb5a03d9-871e-58f9-b52b-6fdfe286a60e

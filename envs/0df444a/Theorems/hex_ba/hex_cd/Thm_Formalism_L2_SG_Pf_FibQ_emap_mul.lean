@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cd.Thm_Formalism_L2_SG_Pf_FibQ_emap_mul
 -- name    : Formalism.L2.SG.Pf.FibQ.emap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:19.933985+00:00
 -- url     : https://prove2.me/theorems/bacdeee6-75e8-58b8-ac4d-694c22567c39

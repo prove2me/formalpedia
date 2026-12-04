@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_80.Thm_PositivityTheory_HtPt_Twhopf_points_div
 -- name    : PositivityTheory.HtPt.Twhopf.points_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:07.994897+00:00
 -- url     : https://prove2.me/theorems/e380ab6a-6633-589e-a34e-d18c9b82425e

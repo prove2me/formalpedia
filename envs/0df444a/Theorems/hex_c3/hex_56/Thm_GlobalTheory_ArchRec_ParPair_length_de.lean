@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_56.Thm_GlobalTheory_ArchRec_ParPair_length_de
 -- name    : GlobalTheory.ArchRec.ParPair.length_de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:25:31.482543+00:00
 -- url     : https://prove2.me/theorems/c3563df1-3c97-508d-b1eb-257ad6ec64bc

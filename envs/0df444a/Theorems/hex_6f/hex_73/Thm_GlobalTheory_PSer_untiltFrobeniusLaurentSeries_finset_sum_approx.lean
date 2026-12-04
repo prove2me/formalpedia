@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_73.Thm_GlobalTheory_PSer_untiltFrobeniusLaurentSeries_finset_sum_approx
 -- name    : GlobalTheory.PSer.untiltFrobeniusLaurentSeries_finset_sum_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:04.880628+00:00
 -- url     : https://prove2.me/theorems/6f73425d-9b0f-517e-96ca-36df65ff8744

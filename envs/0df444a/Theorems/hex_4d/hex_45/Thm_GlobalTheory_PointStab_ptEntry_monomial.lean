@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_45.Thm_GlobalTheory_PointStab_ptEntry_monomial
 -- name    : GlobalTheory.PointStab.ptEntry_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:03.987802+00:00
 -- url     : https://prove2.me/theorems/4d452592-5b2b-520d-9716-6c6ab871a162

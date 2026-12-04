@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_29.Thm_P2M_Formalism_BasicNotions_Examples__NZ_nprime_of_5f5d6d647597
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_nprime_of_5f5d6d647597
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:55.705106+00:00
 -- url     : https://prove2.me/theorems/a02911e5-05e4-53bc-b693-b14c45166cd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0c.Thm_Formalism_MainStatements_RankOne_cell_factor
 -- name    : Formalism.MainStatements.RankOne.cell_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:45:25.529676+00:00
 -- url     : https://prove2.me/theorems/4e0ca824-cd52-5e92-9057-9d3040b85cf0

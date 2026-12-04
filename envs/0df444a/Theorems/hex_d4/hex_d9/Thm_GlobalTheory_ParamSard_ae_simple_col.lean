@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d9.Thm_GlobalTheory_ParamSard_ae_simple_col
 -- name    : GlobalTheory.ParamSard.ae_simple_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:31.871533+00:00
 -- url     : https://prove2.me/theorems/d4d95f29-5793-59f7-87f7-3476affb79d0

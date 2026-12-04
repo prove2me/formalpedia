@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bb.Thm_GroundTheory_Global_IdeleClassLimit_galFixed_ext
 -- name    : GroundTheory.Global.IdeleClassLimit.galFixed_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:14.723685+00:00
 -- url     : https://prove2.me/theorems/98bbc21a-43d3-5002-9331-a40e1fe547ed

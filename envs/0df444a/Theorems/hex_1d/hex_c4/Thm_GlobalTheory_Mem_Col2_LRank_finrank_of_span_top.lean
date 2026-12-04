@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c4.Thm_GlobalTheory_Mem_Col2_LRank_finrank_of_span_top
 -- name    : GlobalTheory.Mem.Col2.LRank.finrank_of_span_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:13.876907+00:00
 -- url     : https://prove2.me/theorems/1dc4cda7-83e6-5ce8-b654-c534c4361bba

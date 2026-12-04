@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bd.Thm_P2M_GlobalTheory_CompanionTheory_EisRankOne_weakFEPair____of_smul_d69f2c6722fa
 -- name    : P2M_GlobalTheory_CompanionTheory_EisRankOne_weakFEPair____of_smul_d69f2c6722fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:15.76549+00:00
 -- url     : https://prove2.me/theorems/28bdf462-459d-504e-ba37-589b7c45949d

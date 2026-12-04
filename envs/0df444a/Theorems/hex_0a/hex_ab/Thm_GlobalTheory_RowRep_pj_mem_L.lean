@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ab.Thm_GlobalTheory_RowRep_pj_mem_L
 -- name    : GlobalTheory.RowRep.pj_mem_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:06:05.298575+00:00
 -- url     : https://prove2.me/theorems/0aab4eb4-cd74-58cf-9b24-0240eb438144

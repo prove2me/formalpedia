@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_34.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_layerInf_Kur_mem_BrLK_Kn_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.layerInf_Kur_mem_BrLK_Kn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:47:11.539215+00:00
 -- url     : https://prove2.me/theorems/9034fdf5-4dc5-52ba-aafd-dd778b8d8d71

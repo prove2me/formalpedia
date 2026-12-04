@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_33.Thm_GlobalTheory_MoveUpLat_localization_L_eq_localization_kerAt
 -- name    : GlobalTheory.MoveUpLat.localization_L_eq_localization_kerAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:12:05.078199+00:00
 -- url     : https://prove2.me/theorems/d6336159-9b1d-593a-aee6-8cd3423bb2cb

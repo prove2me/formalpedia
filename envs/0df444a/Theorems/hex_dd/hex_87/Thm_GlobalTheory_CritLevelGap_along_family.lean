@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_87.Thm_GlobalTheory_CritLevelGap_along_family
 -- name    : GlobalTheory.CritLevelGap.along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:30.40695+00:00
 -- url     : https://prove2.me/theorems/dd870a2b-7b91-5c29-a025-de3f39b0eb05

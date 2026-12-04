@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_13.Thm_UpperTheory_Lit_Full_count
 -- name    : UpperTheory.Lit.Full.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:15:34.02829+00:00
 -- url     : https://prove2.me/theorems/5113ce22-33ec-5cfb-9ae7-e6a649b27e5a

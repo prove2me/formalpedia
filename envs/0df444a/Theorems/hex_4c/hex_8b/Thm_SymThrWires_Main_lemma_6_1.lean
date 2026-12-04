@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8b.Thm_SymThrWires_Main_lemma_6_1
 -- name    : SymThrWires.Main.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:17:05.468063+00:00
 -- url     : https://prove2.me/theorems/4c8b9ed1-e860-4642-9cd4-f51c1d8acfe5

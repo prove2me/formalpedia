@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_14.Thm_GlobalTheory_RhoSum_filter_lt_eq_Iio
 -- name    : GlobalTheory.RhoSum.filter_lt_eq_Iio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:04.428596+00:00
 -- url     : https://prove2.me/theorems/65141341-ac01-54d3-9c86-f3efde90d667

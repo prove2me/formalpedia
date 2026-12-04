@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_95.Thm_GlobalTheory_OnRankAlg_locP_subset_span
 -- name    : GlobalTheory.OnRankAlg.locP_subset_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:21:42.055488+00:00
 -- url     : https://prove2.me/theorems/6b958ccc-7ec6-5dd8-bf73-2446d81c64df

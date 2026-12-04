@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e1.Thm_GlobalTheory_PSer_sum_mul_Lam_eq_zero
 -- name    : GlobalTheory.PSer.sum_mul_Lam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:33.653558+00:00
 -- url     : https://prove2.me/theorems/6ae18c9b-4cc4-5f69-903f-07d525724796

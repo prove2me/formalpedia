@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b7.Thm_GlobalTheory_RealInd_Stages_isSplit_of_refine
 -- name    : GlobalTheory.RealInd.Stages.isSplit_of_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:17.846986+00:00
 -- url     : https://prove2.me/theorems/89b7807b-a3b2-5f9c-92a3-3d5203e0bf0c

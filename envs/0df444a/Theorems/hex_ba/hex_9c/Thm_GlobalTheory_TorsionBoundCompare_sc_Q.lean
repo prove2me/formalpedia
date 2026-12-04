@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9c.Thm_GlobalTheory_TorsionBoundCompare_sc_Q
 -- name    : GlobalTheory.TorsionBoundCompare.sc_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:47:22.312798+00:00
 -- url     : https://prove2.me/theorems/ba9c03c3-949d-43a2-8351-7c94e5ea3ae1

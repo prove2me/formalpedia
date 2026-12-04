@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_22.Thm_GlobalTheory_TypeSum_FrameChange_prod_mem
 -- name    : GlobalTheory.TypeSum.FrameChange.prod_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:25:09.326506+00:00
 -- url     : https://prove2.me/theorems/312299cd-d324-502f-9027-80437ed16a4d

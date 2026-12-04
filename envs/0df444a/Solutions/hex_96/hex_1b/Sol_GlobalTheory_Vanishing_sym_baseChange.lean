@@ -1,0 +1,59 @@
+-- Prove2me | solution 1 for GlobalTheory.Vanishing.sym_baseChange
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T11:29:56.421772+00:00
+-- url     : https://prove2.me/submissions/71efabff-aaad-4308-ace5-aed42264af74
+
+import Mathlib
+import Definitions.hex_ab.hex_35.Def_Development_AbelianVarietyTheory_Definitions_Divisors_QuasiRegularAlongOfEtale
+import Definitions.hex_e6.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageOfIsPullback
+import Definitions.hex_48.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VanishesToPullChartIffOfFlat
+import Theorems.hex_84.hex_87.Thm_GlobalTheory_Vanishing_sym_pullChart
+import Theorems.hex_19.hex_aa.Thm_GlobalTheory_IsBig_tens
+import Theorems.hex_d6.hex_99.Thm_GlobalTheory_IsQuasiRegularSeq_baseChange
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_f5.hex_4a.Thm_ReciprocityTheory_AnForm_R_ds_stalkId_eq_map
+import Theorems.hex_16.hex_91.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_ArcWit_baseChange
+import Theorems.hex_a9.hex_70.Thm_ReciprocityTheory_ChartRestriction_G_Semi_LB_isLB_pull
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Vanishing
+open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open ReciprocityTheory.ChartRestriction.G.DVR.FlatBC (algX isPushout_sections)
+open ReciprocityTheory.AnForm.R (ds_stalkId_eq_map)
+open ReciprocityTheory.AnForm.R.FinalTheorems (stalkId)
+open GlobalTheory.LB GlobalTheory.CechPic GlobalTheory.TangentOrigin
+open GlobalTheory.Adelic (cutIdeal)
+open H0
+variable {k k' : Type} [CommRing k] [CommRing k'] {Y Y' T : Scheme.{0}} {φ : Y' ⟶ Y}
+variable {E E' : Type} [Field E] [Field E'] {σ : E →+* E'} {p : Y ⟶ Sp E} {p' : Y' ⟶ Sp E'}
+  (H : IsPullback φ p' p (spMap σ)) {L : LB Y} (hL : L.IsLB)
+variable {D : ℕ} [SmoothOfRelativeDimension D p] [SmoothOfRelativeDimension D p'] (K : CanonLB p D)
+  {A B : LB Y} {A' B' : LB Y'} (hA : A.IsLB) (hB : B.IsLB) (hA' : A'.IsLB) (hB' : B'.IsLB)
+  (a : ChartPull A' A φ) (b : ChartPull B' B φ) (s : Fin D → L.Sec)
+  (hS : Etale ((cutIdeal hL s).subschemeι ≫ p)) (e : (LB.div A (tw B L D)).Sec)
+  (he : SuppIn (nonzeroLocus e) (cutIdeal hL s)) {O : Y.Opens} (hO : SuppIn O (cutIdeal hL s))
+namespace GlobalTheory.Vanishing
+theorem _root_.solution {n d : ℤ} {r : ℕ} (h : n + r = d)
+    (V : Submodule E (H0 p (tw (tens K.bundle A) L d) O)) (f : Fil (cutIdeal hL s) r V) :
+    sym (K.baseChange H) (LB.isLB_pull hL φ) hA' hB' (fun i => secPull (s i) φ)
+        (etale_baseChange H (stalkId_cutIdeal_secPull hL s) hS)
+        (pullQuotSec (GlobalTheory.chartPullPull L φ) a b e)
+        (suppIn_pullQuotSec _ a b s hL _ hA' hB' e he)
+        (hO.preimage (stalkId_cutIdeal_secPull hL s)) h
+        (Submodule.span E' (pullAdj H K a d '' V)) ⟨pullAdj H K a d f.1, pullChart_mem_Fil H hL s _ f⟩ =
+      fun α => pullCut H hL b s n (sym K hL hA hB s hS e he hO h V f α) :=
+  sym_pullChart H K _ a b s hL hA hB _ hA' hB' e hS _ he _ (cutMap_ι φ hL s) le_rfl hO _ h f _ rfl
+end GlobalTheory.Vanishing

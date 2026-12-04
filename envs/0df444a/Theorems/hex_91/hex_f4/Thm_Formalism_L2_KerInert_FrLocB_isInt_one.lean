@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f4.Thm_Formalism_L2_KerInert_FrLocB_isInt_one
 -- name    : Formalism.L2.KerInert.FrLocB.isInt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:02.715159+00:00
 -- url     : https://prove2.me/theorems/91f48128-db80-58ca-8b90-ed00610fab74

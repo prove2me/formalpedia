@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_47.Thm_PI_AprimeInfW_jacOneFor_of
 -- name    : PI.AprimeInfW.jacOneFor_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:06.07443+00:00
 -- url     : https://prove2.me/theorems/2147d6df-afe4-5c24-bf83-338b10af482b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_89.Thm_Formalism_L2_KerInert_ModelP_biaddInertAll_of
 -- name    : Formalism.L2.KerInert.ModelP.biaddInertAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:27:27.820832+00:00
 -- url     : https://prove2.me/theorems/cd8923fe-d351-52b8-8156-4677a925abff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_69.Thm_GlobalTheory_MetricChange_isMetric_frChg
 -- name    : GlobalTheory.MetricChange.isMetric_frChg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:11:33.38663+00:00
 -- url     : https://prove2.me/theorems/8869635e-4a47-5a8e-bed1-caac3c48bd92

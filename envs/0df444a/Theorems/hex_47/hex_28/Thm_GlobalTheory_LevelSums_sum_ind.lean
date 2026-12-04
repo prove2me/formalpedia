@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_28.Thm_GlobalTheory_LevelSums_sum_ind
 -- name    : GlobalTheory.LevelSums.sum_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:36:58.093488+00:00
 -- url     : https://prove2.me/theorems/47284e0b-a46a-5534-a77b-44a38ca904a0

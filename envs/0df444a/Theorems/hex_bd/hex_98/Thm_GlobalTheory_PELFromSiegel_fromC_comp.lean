@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_98.Thm_GlobalTheory_PELFromSiegel_fromC_comp
 -- name    : GlobalTheory.PELFromSiegel.fromC_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:44.326713+00:00
 -- url     : https://prove2.me/theorems/bd986562-2a74-5e08-b483-4468dee41a4f

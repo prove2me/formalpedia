@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_11.Thm_GlobalTheory_T_integral_frames_transport_to_framed_point
 -- name    : GlobalTheory.T.integral_frames_transport_to_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:22.653736+00:00
 -- url     : https://prove2.me/theorems/9811e523-e026-5c5a-9d58-39a7fdccf008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ac.Thm_GlobalTheory_PcrisTwist_isCrys_cyc
 -- name    : GlobalTheory.PcrisTwist.isCrys_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:30.140033+00:00
 -- url     : https://prove2.me/theorems/c6ac6850-ca39-52c2-b826-9a73aed69701

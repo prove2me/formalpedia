@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e3.Thm_GlobalTheory_UnitaryBC_UA_ext_cEmb
 -- name    : GlobalTheory.UnitaryBC.UA_ext_cEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:55.181492+00:00
 -- url     : https://prove2.me/theorems/b3e35227-20c5-5f81-a183-99e1fe4e02fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_04.Thm_GlobalTheory_LamSpread_le_sumA
 -- name    : GlobalTheory.LamSpread.le_sumA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:46.966319+00:00
 -- url     : https://prove2.me/theorems/fa04ac21-9ad0-5c91-b445-775892614698

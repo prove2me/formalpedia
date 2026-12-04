@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_25.Thm_GlobalTheory_Published_CycleHeights_isSelfInter_shift
 -- name    : GlobalTheory.Published.CycleHeights.isSelfInter_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:24.362993+00:00
 -- url     : https://prove2.me/theorems/7b252a07-207f-510d-8f0b-55abf126aae1

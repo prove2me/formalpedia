@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_03.Thm_GlobalTheory_Mem_CoefInv_eventually_coef_actO
 -- name    : GlobalTheory.Mem.CoefInv.eventually_coef_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:13:50.397176+00:00
 -- url     : https://prove2.me/theorems/f003289c-45d3-5e13-8fe7-1195e5d10a42

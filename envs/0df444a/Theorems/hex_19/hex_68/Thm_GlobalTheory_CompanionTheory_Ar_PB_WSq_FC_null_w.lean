@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FC_null_w
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FC.null_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:05:10.332092+00:00
 -- url     : https://prove2.me/theorems/19684190-ddbd-55f0-ae9d-0d7e41b04658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6c.Thm_GlobalTheory_RootEx_FourierJacobi_target
 -- name    : GlobalTheory.RootEx.FourierJacobi.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T22:44:13.020621+00:00
 -- url     : https://prove2.me/theorems/086c2e2b-7ac8-4d59-a161-9bb5088738b7

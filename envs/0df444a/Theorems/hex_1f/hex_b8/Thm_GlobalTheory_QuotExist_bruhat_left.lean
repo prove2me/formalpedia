@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b8.Thm_GlobalTheory_QuotExist_bruhat_left
 -- name    : GlobalTheory.QuotExist.bruhat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:47.905484+00:00
 -- url     : https://prove2.me/theorems/1fb8f06b-c1bc-5fd6-a69f-c89765e9bf7f

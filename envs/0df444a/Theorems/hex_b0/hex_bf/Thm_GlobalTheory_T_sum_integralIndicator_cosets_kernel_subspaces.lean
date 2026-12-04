@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bf.Thm_GlobalTheory_T_sum_integralIndicator_cosets_kernel_subspaces
 -- name    : GlobalTheory.T.sum_integralIndicator_cosets_kernel_subspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:17.481859+00:00
 -- url     : https://prove2.me/theorems/b0bf3320-8b34-5c09-a960-553a6e73d04a

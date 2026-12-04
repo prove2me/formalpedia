@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_54.Thm_GlobalTheory_DownLift_SplitCoef_sbHalf_locConst_cptSupp
 -- name    : GlobalTheory.DownLift.SplitCoef.sbHalf_locConst_cptSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:52:20.946827+00:00
 -- url     : https://prove2.me/theorems/7b5400ac-8c69-5cca-85ab-73881e776698

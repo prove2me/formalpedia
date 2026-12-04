@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9b.Thm_GroundTheory_Global_DirichletHecke_coeff_asIdeal
 -- name    : GroundTheory.Global.DirichletHecke.coeff_asIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:26:01.849404+00:00
 -- url     : https://prove2.me/theorems/f39b2fb2-b0d9-5aca-84b5-a77d11832970

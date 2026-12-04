@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_GlobalTheory_T_linearIndependent_cyclotomicEigenvectors_weights
 -- name    : GlobalTheory.T.linearIndependent_cyclotomicEigenvectors_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:58.983238+00:00
 -- url     : https://prove2.me/theorems/90308833-6da7-55ea-8bff-8d723c75c9ee

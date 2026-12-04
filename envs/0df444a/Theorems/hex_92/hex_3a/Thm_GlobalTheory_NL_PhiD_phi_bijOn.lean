@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3a.Thm_GlobalTheory_NL_PhiD_phi_bijOn
 -- name    : GlobalTheory.NL.PhiD.phi_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:16.505432+00:00
 -- url     : https://prove2.me/theorems/923a3511-1853-5be7-b294-a42e6b1d36bf

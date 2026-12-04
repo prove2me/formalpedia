@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a1.Thm_GlobalTheory_ProjectedLift_proj_thDn_mem
 -- name    : GlobalTheory.ProjectedLift.proj_thDn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:16:20.474836+00:00
 -- url     : https://prove2.me/theorems/cfa1da4a-1fa6-5ddd-aad1-f18491017ee2

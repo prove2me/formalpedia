@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_28.Thm_GlobalTheory_PullExpField_of_generic
 -- name    : GlobalTheory.PullExpField.of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:37:22.908791+00:00
 -- url     : https://prove2.me/theorems/7a28ed03-dff7-5d5f-849b-6c75c34b1f90

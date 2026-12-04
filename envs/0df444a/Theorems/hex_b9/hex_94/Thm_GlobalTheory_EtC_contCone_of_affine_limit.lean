@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_94.Thm_GlobalTheory_EtC_contCone_of_affine_limit
 -- name    : GlobalTheory.EtC.contCone_of_affine_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:41:57.985947+00:00
 -- url     : https://prove2.me/theorems/b9949642-1d34-56da-abcc-d454650d05e3

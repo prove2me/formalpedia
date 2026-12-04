@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c3.Thm_GlobalTheory_TypePlacesExhaust_isConjPl_conjPl
 -- name    : GlobalTheory.TypePlacesExhaust.isConjPl_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:42.059315+00:00
 -- url     : https://prove2.me/theorems/5ec32f21-93e5-539d-ada3-64c64f9ac643

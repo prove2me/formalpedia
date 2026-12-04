@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_GlobalTheory_LocOver_Check_NU_zero
 -- name    : GlobalTheory.LocOver.Check.NU_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:57.159589+00:00
 -- url     : https://prove2.me/theorems/2cea1dc4-6348-5b81-bc96-d430b03af3bc

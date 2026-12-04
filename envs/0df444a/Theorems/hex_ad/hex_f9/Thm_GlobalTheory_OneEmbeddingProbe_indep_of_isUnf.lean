@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f9.Thm_GlobalTheory_OneEmbeddingProbe_indep_of_isUnf
 -- name    : GlobalTheory.OneEmbeddingProbe.indep_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:11.241614+00:00
 -- url     : https://prove2.me/theorems/adf9e685-2031-5b24-bfd7-d923c9a8f337

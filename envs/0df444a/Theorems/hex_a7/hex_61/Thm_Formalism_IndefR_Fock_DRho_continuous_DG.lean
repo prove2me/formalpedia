@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_61.Thm_Formalism_IndefR_Fock_DRho_continuous_DG
 -- name    : Formalism.IndefR.Fock.DRho.continuous_DG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:10:30.570717+00:00
 -- url     : https://prove2.me/theorems/a76180df-64b9-5161-9e2f-0c70e0a581f1

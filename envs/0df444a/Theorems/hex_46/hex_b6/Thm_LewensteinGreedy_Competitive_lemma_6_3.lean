@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b6.Thm_LewensteinGreedy_Competitive_lemma_6_3
 -- name    : LewensteinGreedy.Competitive.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:31:47.140028+00:00
 -- url     : https://prove2.me/theorems/46b6f132-88d0-4119-b95c-69fc3c699ad3

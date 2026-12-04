@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_GlobalTheory_Mem_LevelOK_levOK_all
 -- name    : GlobalTheory.Mem.LevelOK.levOK_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:15:09.080006+00:00
 -- url     : https://prove2.me/theorems/f20743d3-6511-5847-8090-4504efee25fe

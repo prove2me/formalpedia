@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_52.Thm_GlobalTheory_LineDegMono_latRank_lineLat_le
 -- name    : GlobalTheory.LineDegMono.latRank_lineLat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:35:15.933487+00:00
 -- url     : https://prove2.me/theorems/e35245fb-c962-51af-88ae-b1b581b3b961

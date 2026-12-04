@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d5.Thm_GlobalTheory_Mem_JetChain_eq_sum_coordX
 -- name    : GlobalTheory.Mem.JetChain.eq_sum_coordX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:35.27819+00:00
 -- url     : https://prove2.me/theorems/cfd56717-9920-5fd0-9a4b-b676030821e9

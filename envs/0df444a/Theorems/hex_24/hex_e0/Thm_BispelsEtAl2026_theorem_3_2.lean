@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:38:48.323669+00:00
 -- url     : https://prove2.me/theorems/24e0cc7d-332c-56fd-a616-2e63c9fb0a00
 -- title:
---   No $2$-repdigit Sierpiński number from the covering method
+--   No base-2 repdigit Sierpiński number from the covering method
 -- statement:
 --   For every positive integer $t$ and every list of triples $(r_j,m_j,p_j)$, the $2$-repdigit $1_2^{(t)}=2^t-1$ does not satisfy the covering system method for Sierpiński numbers.
 --

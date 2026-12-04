@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_51.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_frame_cols
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.frame_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:09.985315+00:00
 -- url     : https://prove2.me/theorems/ee5190f6-eecb-55eb-ad01-ba21c7869ba8

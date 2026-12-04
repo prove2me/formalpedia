@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1b.Thm_GlobalTheory_Proof_PlaceExtensionValues_typeIn_of_valuesIn
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.typeIn_of_valuesIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:57:04.18987+00:00
 -- url     : https://prove2.me/theorems/f91b5264-243d-5180-9d55-6ba93830cb9f

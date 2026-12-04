@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c2.Thm_GlobalTheory_NonzeroIntegerSmulMem_exists_ne_zero_smul_mem
 -- name    : GlobalTheory.NonzeroIntegerSmulMem.exists_ne_zero_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:04.159258+00:00
 -- url     : https://prove2.me/theorems/a2c2aed6-4dc3-5faf-beb6-b0778c9c79c6

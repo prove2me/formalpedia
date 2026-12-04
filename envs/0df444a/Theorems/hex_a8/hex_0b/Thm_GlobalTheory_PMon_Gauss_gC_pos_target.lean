@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0b.Thm_GlobalTheory_PMon_Gauss_gC_pos_target
 -- name    : GlobalTheory.PMon.Gauss.gC_pos_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:32.890481+00:00
 -- url     : https://prove2.me/theorems/a80b5dff-130f-50c3-8288-8a157097b468

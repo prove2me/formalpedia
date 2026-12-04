@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_13.Thm_PositivityTheory_Lord_gammaInv_zo
 -- name    : PositivityTheory.Lord.gammaInv_zo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:59.857571+00:00
 -- url     : https://prove2.me/theorems/5013f3e6-61be-5f6a-9a6b-500319b303b7

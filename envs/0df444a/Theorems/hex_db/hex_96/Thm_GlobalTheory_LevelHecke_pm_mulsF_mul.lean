@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_96.Thm_GlobalTheory_LevelHecke_pm_mulsF_mul
 -- name    : GlobalTheory.LevelHecke.pm_mulsF_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:52.124482+00:00
 -- url     : https://prove2.me/theorems/db969c12-8ebf-5f07-9515-76b24d529742

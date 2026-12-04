@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_GlobalTheory_EtC_KummerStep_exists_class_agreeing_near_zeros
 -- name    : GlobalTheory.EtC.KummerStep.exists_class_agreeing_near_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:26.190938+00:00
 -- url     : https://prove2.me/theorems/3419a4b9-68f8-550b-8953-05f5f90716d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_af.Thm_P2M_Formalism_L2_SG_Pf_StabShape__Of_mul_f1f41a134886
 -- name    : P2M_Formalism_L2_SG_Pf_StabShape__Of_mul_f1f41a134886
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:25:13.034814+00:00
 -- url     : https://prove2.me/theorems/24af9c21-caa4-54af-9799-d5c70e94e4ae

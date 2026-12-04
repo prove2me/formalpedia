@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1c.Thm_GroundTheory_ProfCoh_mem_shaSubmodule_iff_cohomologyRes
 -- name    : GroundTheory.ProfCoh.mem_shaSubmodule_iff_cohomologyRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:44.226478+00:00
 -- url     : https://prove2.me/theorems/401c778c-dbec-5b25-b9d3-8e0801adaa51

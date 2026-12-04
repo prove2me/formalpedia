@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9d.Thm_GlobalTheory_PlaneSkewScale_exists_smul_mem
 -- name    : GlobalTheory.PlaneSkewScale.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:36.754476+00:00
 -- url     : https://prove2.me/theorems/8b9d0d5d-b1d3-5d4d-9908-a839a2d3c190

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_90.Thm_GlobalTheory_RowIndex_mem_span_of_zmod
 -- name    : GlobalTheory.RowIndex.mem_span_of_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:33.973262+00:00
 -- url     : https://prove2.me/theorems/de9047f1-fd32-5159-9c27-d095c8324aed

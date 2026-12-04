@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4b.Thm_PI_AprimeInfW_aprimeInfS_of
 -- name    : PI.AprimeInfW.aprimeInfS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:01.852507+00:00
 -- url     : https://prove2.me/theorems/324bdd6d-9350-5e50-8769-ec424f5da039

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a7.Thm_GlobalTheory_LeviCut_resT_lpMinor_ge
 -- name    : GlobalTheory.LeviCut.resT_lpMinor_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:44.307485+00:00
 -- url     : https://prove2.me/theorems/e8a7a8c6-4396-562a-b5ce-be561c3df664

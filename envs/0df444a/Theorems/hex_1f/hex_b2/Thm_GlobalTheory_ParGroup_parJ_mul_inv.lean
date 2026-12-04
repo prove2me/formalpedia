@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b2.Thm_GlobalTheory_ParGroup_parJ_mul_inv
 -- name    : GlobalTheory.ParGroup.parJ_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:18.035146+00:00
 -- url     : https://prove2.me/theorems/1fb2f90e-f5f6-5841-a2d1-2727f5f5d87b

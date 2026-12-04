@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7d.Thm_GlobalTheory_T_matrixHomRepresentation_restrict_rational_continuous
 -- name    : GlobalTheory.T.matrixHomRepresentation_restrict_rational_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:55.597488+00:00
 -- url     : https://prove2.me/theorems/927d9d44-f0ca-5c0a-b716-6c4aad5d5efe

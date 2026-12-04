@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_93.Thm_Formalism_L2_KerInert_MMOnb_tE_add_l
 -- name    : Formalism.L2.KerInert.MMOnb.tE_add_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:52.2868+00:00
 -- url     : https://prove2.me/theorems/a4931efb-5a3a-5c95-83fb-c563a219638a

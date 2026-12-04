@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_65.Thm_GlobalTheory_FlagChange_z_orth_X
 -- name    : GlobalTheory.FlagChange.z_orth_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:20.239669+00:00
 -- url     : https://prove2.me/theorems/c065b6f2-c0f6-5855-acab-fae28ba69150

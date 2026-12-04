@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_42.Thm_GlobalTheory_BSP_TopBasis_c_mem_of_mem_map
 -- name    : GlobalTheory.BSP.TopBasis.c_mem_of_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:22.352627+00:00
 -- url     : https://prove2.me/theorems/ef42468b-b65d-5a42-9484-823864ca3e60

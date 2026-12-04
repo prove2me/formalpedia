@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f7.Thm_GlobalTheory_Ex_OneGen_main
 -- name    : GlobalTheory.Ex.OneGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:43:26.492607+00:00
 -- url     : https://prove2.me/theorems/14f716a1-7088-5389-b57f-eec00e9467e3

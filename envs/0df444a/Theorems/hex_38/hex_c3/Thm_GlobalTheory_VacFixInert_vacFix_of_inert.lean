@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c3.Thm_GlobalTheory_VacFixInert_vacFix_of_inert
 -- name    : GlobalTheory.VacFixInert.vacFix_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:08.298318+00:00
 -- url     : https://prove2.me/theorems/38c3d365-509d-57f5-a896-7b3dbf43521a

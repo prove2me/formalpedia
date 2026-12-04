@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9b.Thm_GlobalTheory_T_galois_character_artin_compat
 -- name    : GlobalTheory.T.galois_character_artin_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:25.323718+00:00
 -- url     : https://prove2.me/theorems/7b9baaeb-d78c-5cc9-b8b7-d2c93cb778ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_cc.Thm_GlobalTheory_PsCo_PcEF_UF_typesIn_fd
 -- name    : GlobalTheory.PsCo.PcEF.UF.typesIn_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:49.572412+00:00
 -- url     : https://prove2.me/theorems/63cc308d-99c3-57b5-a21a-c42ed8c64dc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f0.Thm_GlobalTheory_MtIn_exists_int_of_finite
 -- name    : GlobalTheory.MtIn.exists_int_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:12.672494+00:00
 -- url     : https://prove2.me/theorems/e9f0f12c-cdcf-50c9-baa6-a8bb64f84b6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ca.Thm_GroundTheory_GroupCoh_tateTheoremIso_hom_apply
 -- name    : GroundTheory.GroupCoh.tateTheoremIso_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:04.810374+00:00
 -- url     : https://prove2.me/theorems/dccabd47-d4e8-5029-9950-a19b42d9f3fd

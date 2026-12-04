@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4b.Thm_PositivityTheory_Rg_Rs_SatakeVectors_Core_exists_tensor
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.Core.exists_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:38.004156+00:00
 -- url     : https://prove2.me/theorems/1e4bdb8a-94e7-574d-b58d-7b8951d7bc25

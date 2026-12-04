@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fc.Thm_LateralTheory_Fin_LeafAW_etale_purity_aw
 -- name    : LateralTheory.Fin.LeafAW.etale_purity_aw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:16.54948+00:00
 -- url     : https://prove2.me/theorems/f8fcda51-3d4e-58a4-a85f-51503da6171b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_87.Thm_GlobalTheory_Chain_RealIt_GlueProof_glueLaw
 -- name    : GlobalTheory.Chain.RealIt.GlueProof.glueLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:19:38.804874+00:00
 -- url     : https://prove2.me/theorems/c487c5bd-1c59-59f2-99fe-0e40992ea523

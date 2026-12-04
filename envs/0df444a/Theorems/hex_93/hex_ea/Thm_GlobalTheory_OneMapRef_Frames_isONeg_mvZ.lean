@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ea.Thm_GlobalTheory_OneMapRef_Frames_isONeg_mvZ
 -- name    : GlobalTheory.OneMapRef.Frames.isONeg_mvZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:11:32.966534+00:00
 -- url     : https://prove2.me/theorems/93ea0de3-3cb6-5db9-af87-75e1905a90ac

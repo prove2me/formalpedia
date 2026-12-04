@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9f.Thm_GlobalTheory_PsCo_Pc3_rangeShape
 -- name    : GlobalTheory.PsCo.Pc3.rangeShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:34.401599+00:00
 -- url     : https://prove2.me/theorems/769f1675-84b2-5204-90d7-724af774465b

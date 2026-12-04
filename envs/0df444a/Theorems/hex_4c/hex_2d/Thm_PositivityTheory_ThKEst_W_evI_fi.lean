@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2d.Thm_PositivityTheory_ThKEst_W_evI_fi
 -- name    : PositivityTheory.ThKEst.W.evI_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:31.939698+00:00
 -- url     : https://prove2.me/theorems/4c2d0e6d-bd28-5250-ae42-26eb13fd8c91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_GlobalTheory_T_exists_rank_one_nonproper_power_series
 -- name    : GlobalTheory.T.exists_rank_one_nonproper_power_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:38.423395+00:00
 -- url     : https://prove2.me/theorems/49a7b11d-33d3-5ec6-9b71-66a61ceabc82

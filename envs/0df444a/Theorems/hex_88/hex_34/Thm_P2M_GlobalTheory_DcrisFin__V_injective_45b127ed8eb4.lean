@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_34.Thm_P2M_GlobalTheory_DcrisFin__V_injective_45b127ed8eb4
 -- name    : P2M_GlobalTheory_DcrisFin__V_injective_45b127ed8eb4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:19.266996+00:00
 -- url     : https://prove2.me/theorems/88347f9f-b29a-560b-a153-945c7b521082

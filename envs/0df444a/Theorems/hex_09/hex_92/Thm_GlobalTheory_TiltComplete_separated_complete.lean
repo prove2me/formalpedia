@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_92.Thm_GlobalTheory_TiltComplete_separated_complete
 -- name    : GlobalTheory.TiltComplete.separated_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:30.07148+00:00
 -- url     : https://prove2.me/theorems/0992c85e-b77f-5082-8502-b6b5a928ade2

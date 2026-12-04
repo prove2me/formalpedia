@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_dd.Thm_GlobalTheory_PsCo_Pc3_RangeSh_toMK_inv
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.toMK_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:57.41674+00:00
 -- url     : https://prove2.me/theorems/1bddafd7-cba3-57a6-b156-a0ec9ecc2076

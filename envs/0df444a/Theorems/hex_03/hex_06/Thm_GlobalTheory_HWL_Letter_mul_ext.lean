@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_06.Thm_GlobalTheory_HWL_Letter_mul_ext
 -- name    : GlobalTheory.HWL.Letter.mul_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:12:29.896708+00:00
 -- url     : https://prove2.me/theorems/0306b73d-2c0d-58ac-a06c-6f5eecc1ea02

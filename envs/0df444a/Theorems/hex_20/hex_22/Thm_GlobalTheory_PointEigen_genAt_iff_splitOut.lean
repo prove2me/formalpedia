@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GlobalTheory_PointEigen_genAt_iff_splitOut
 -- name    : GlobalTheory.PointEigen.genAt_iff_splitOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:13.615723+00:00
 -- url     : https://prove2.me/theorems/2022e1b2-0e19-524d-9c9c-cd9878caf0a1

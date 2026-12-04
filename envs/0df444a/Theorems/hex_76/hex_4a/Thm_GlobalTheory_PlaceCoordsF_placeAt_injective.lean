@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4a.Thm_GlobalTheory_PlaceCoordsF_placeAt_injective
 -- name    : GlobalTheory.PlaceCoordsF.placeAt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:33.096344+00:00
 -- url     : https://prove2.me/theorems/764ace12-da2e-51c6-97cb-d6a297b9b185

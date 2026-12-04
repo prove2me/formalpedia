@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7e.Thm_GlobalTheory_LKMid_Pair_term_one_eq_pointSum
 -- name    : GlobalTheory.LKMid.Pair.term_one_eq_pointSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:32:30.460159+00:00
 -- url     : https://prove2.me/theorems/117e7c22-9de0-59a5-a663-95e804008551

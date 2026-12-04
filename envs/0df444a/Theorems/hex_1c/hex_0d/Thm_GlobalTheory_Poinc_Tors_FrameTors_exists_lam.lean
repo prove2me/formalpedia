@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0d.Thm_GlobalTheory_Poinc_Tors_FrameTors_exists_lam
 -- name    : GlobalTheory.Poinc.Tors.FrameTors.exists_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:13.305869+00:00
 -- url     : https://prove2.me/theorems/1c0d3261-f2d7-563e-82ac-ea0ab3fba494

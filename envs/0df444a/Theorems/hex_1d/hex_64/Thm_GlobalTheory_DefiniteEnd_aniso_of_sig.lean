@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_64.Thm_GlobalTheory_DefiniteEnd_aniso_of_sig
 -- name    : GlobalTheory.DefiniteEnd.aniso_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:43.602486+00:00
 -- url     : https://prove2.me/theorems/1d64ab96-68c2-523a-901c-887c08da62fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f8.Thm_GlobalTheory_TripleLocal_isSSRep_twistBy
 -- name    : GlobalTheory.TripleLocal.isSSRep_twistBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:26:00.469572+00:00
 -- url     : https://prove2.me/theorems/a4f8eff6-ade7-5445-b495-fa7640d31795

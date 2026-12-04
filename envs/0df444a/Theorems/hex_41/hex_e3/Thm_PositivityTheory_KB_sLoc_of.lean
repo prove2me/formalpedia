@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e3.Thm_PositivityTheory_KB_sLoc_of
 -- name    : PositivityTheory.KB.sLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:39:31.250621+00:00
 -- url     : https://prove2.me/theorems/41e3ca4a-48cf-595e-9df5-4a64e9eabd61

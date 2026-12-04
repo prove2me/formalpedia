@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_99.Thm_GlobalTheory_LvT_Built_ValLat_forms_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.forms_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:07.446486+00:00
 -- url     : https://prove2.me/theorems/8499e82c-e3a5-59f9-af66-82e6469194c1

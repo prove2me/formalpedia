@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Num_FurtherIndep_segreFlagIndep
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FurtherIndep.segreFlagIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:12:22.469867+00:00
 -- url     : https://prove2.me/theorems/1053524b-bb54-52d8-bf32-44753bb9e269

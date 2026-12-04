@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2d.Thm_GlobalTheory_PSer_emod_at
 -- name    : GlobalTheory.PSer.emod_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:01.445715+00:00
 -- url     : https://prove2.me/theorems/ed2d8dce-0022-5735-9276-61fc028b610e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_57.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_colN
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.colN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:53:37.921526+00:00
 -- url     : https://prove2.me/theorems/d757ab0e-937d-5b71-bf9f-b9e9bad37d3b

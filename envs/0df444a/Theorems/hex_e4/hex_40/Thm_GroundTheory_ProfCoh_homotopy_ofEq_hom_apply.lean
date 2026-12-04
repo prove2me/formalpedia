@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_40.Thm_GroundTheory_ProfCoh_homotopy_ofEq_hom_apply
 -- name    : GroundTheory.ProfCoh.homotopy_ofEq_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:47.504184+00:00
 -- url     : https://prove2.me/theorems/e440a327-f4ee-557a-a4cd-2f5fca21a0bd

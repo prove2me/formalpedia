@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1c.Thm_GlobalTheory_Mem_SymFrame_basisChange_quot
 -- name    : GlobalTheory.Mem.SymFrame.basisChange_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:35.809123+00:00
 -- url     : https://prove2.me/theorems/1b1cfbc5-2512-54d7-b2f8-782fcc9380af

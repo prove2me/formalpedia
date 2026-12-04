@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fe.Thm_GlobalTheory_Size_unifModGrowth_iff_growthSob
 -- name    : GlobalTheory.Size.unifModGrowth_iff_growthSob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:04:25.654594+00:00
 -- url     : https://prove2.me/theorems/71fe7c5a-4620-56f5-af7c-3fef4e9564c8

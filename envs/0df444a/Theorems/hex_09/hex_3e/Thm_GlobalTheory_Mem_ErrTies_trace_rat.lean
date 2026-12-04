@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3e.Thm_GlobalTheory_Mem_ErrTies_trace_rat
 -- name    : GlobalTheory.Mem.ErrTies.trace_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:52.839428+00:00
 -- url     : https://prove2.me/theorems/093e9f0c-3255-5c9c-8d05-e1145282ee04

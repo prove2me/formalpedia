@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e4.Thm_CompanionTheory_DM_dixmierMalliavinFactorisation_holds
 -- name    : CompanionTheory.DM.dixmierMalliavinFactorisation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:38:18.064747+00:00
 -- url     : https://prove2.me/theorems/f7e4bb21-7a82-533d-939f-7e91a5f0571f

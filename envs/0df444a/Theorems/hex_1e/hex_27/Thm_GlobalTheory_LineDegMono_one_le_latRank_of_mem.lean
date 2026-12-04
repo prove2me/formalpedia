@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_27.Thm_GlobalTheory_LineDegMono_one_le_latRank_of_mem
 -- name    : GlobalTheory.LineDegMono.one_le_latRank_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:59.953545+00:00
 -- url     : https://prove2.me/theorems/1e274dd3-01f8-5fdb-8e40-2f28378142e9

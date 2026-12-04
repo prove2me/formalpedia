@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_10.Thm_GroundTheory_ProfCoh_tateCompactCupResLeibniz_naturality
 -- name    : GroundTheory.ProfCoh.tateCompactCupResLeibniz_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:43.344495+00:00
 -- url     : https://prove2.me/theorems/31105b3a-65d7-5725-bdc9-7d250f22dc32

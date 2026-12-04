@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ff.Thm_GlobalTheory_ConjModelTr_mult_fw
 -- name    : GlobalTheory.ConjModelTr.mult_fw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:35.697231+00:00
 -- url     : https://prove2.me/theorems/3aff235f-b12d-5450-a33f-6376ae0f6f1b

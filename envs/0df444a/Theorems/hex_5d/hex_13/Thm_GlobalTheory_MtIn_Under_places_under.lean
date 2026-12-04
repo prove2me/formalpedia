@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_13.Thm_GlobalTheory_MtIn_Under_places_under
 -- name    : GlobalTheory.MtIn.Under.places_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:00.868723+00:00
 -- url     : https://prove2.me/theorems/5d135314-1a70-52b1-968a-8ee2ec662121

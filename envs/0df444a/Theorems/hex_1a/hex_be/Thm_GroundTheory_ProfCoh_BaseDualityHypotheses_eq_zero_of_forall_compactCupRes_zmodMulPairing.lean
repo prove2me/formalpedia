@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_be.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_eq_zero_of_forall_compactCupRes_zmodMulPairing
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.eq_zero_of_forall_compactCupRes_zmodMulPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:59.812656+00:00
 -- url     : https://prove2.me/theorems/1abe130b-023e-5bbb-b63f-6cd869f7a730

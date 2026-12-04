@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_05.Thm_GlobalTheory_T_exists_class_map_correspondence
 -- name    : GlobalTheory.T.exists_class_map_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:21.268434+00:00
 -- url     : https://prove2.me/theorems/b905327f-1349-5e6f-a2e7-14b96d0f0d83

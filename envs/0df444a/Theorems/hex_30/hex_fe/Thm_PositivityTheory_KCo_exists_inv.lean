@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fe.Thm_PositivityTheory_KCo_exists_inv
 -- name    : PositivityTheory.KCo.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:56:24.290296+00:00
 -- url     : https://prove2.me/theorems/30fe0249-c5bb-530b-be5c-bf3f14a963e4

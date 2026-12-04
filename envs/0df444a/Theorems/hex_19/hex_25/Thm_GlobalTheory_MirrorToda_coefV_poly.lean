@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_GlobalTheory_MirrorToda_coefV_poly
 -- name    : GlobalTheory.MirrorToda.coefV_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:42.580433+00:00
 -- url     : https://prove2.me/theorems/19257567-fc29-550f-a18b-f105adc06cb3

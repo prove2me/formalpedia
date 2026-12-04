@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_12.Thm_GlobalTheory_CompanionTheory_CuspFinDeriv_cExp_zero
 -- name    : GlobalTheory.CompanionTheory.CuspFinDeriv.cExp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:44.059213+00:00
 -- url     : https://prove2.me/theorems/98126df6-77e8-5e56-a66f-dd79e7af7a2b

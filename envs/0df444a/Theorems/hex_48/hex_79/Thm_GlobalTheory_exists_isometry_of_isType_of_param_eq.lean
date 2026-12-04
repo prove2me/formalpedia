@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_79.Thm_GlobalTheory_exists_isometry_of_isType_of_param_eq
 -- name    : GlobalTheory.exists_isometry_of_isType_of_param_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:34:14.902566+00:00
 -- url     : https://prove2.me/theorems/48795e3b-edc5-5f9b-865d-5e6e1fc8a04b

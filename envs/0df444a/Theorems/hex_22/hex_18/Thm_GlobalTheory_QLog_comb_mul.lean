@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_18.Thm_GlobalTheory_QLog_comb_mul
 -- name    : GlobalTheory.QLog.comb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:10:28.904488+00:00
 -- url     : https://prove2.me/theorems/221833d6-b62d-544d-b353-7de20234c6a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d6.Thm_P2M_GlobalTheory_MixedCross_gs_sub__b56b76c45b56
 -- name    : P2M_GlobalTheory_MixedCross_gs_sub__b56b76c45b56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:21.629207+00:00
 -- url     : https://prove2.me/theorems/4dd6bde6-032b-5c62-9f26-2b81d80b6ee0

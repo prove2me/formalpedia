@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_19.Thm_GlobalTheory_LocBaseRel_zhat_scaled
 -- name    : GlobalTheory.LocBaseRel.zhat_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:07.420984+00:00
 -- url     : https://prove2.me/theorems/d01976c6-2ab6-582e-bbc9-c50b4be17608

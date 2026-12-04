@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e0.Thm_GlobalTheory_T_weil_representation_continuous
 -- name    : GlobalTheory.T.weil_representation_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:34:57.560857+00:00
 -- url     : https://prove2.me/theorems/e8e0e0b3-7cfa-5697-a894-cbbac975c072

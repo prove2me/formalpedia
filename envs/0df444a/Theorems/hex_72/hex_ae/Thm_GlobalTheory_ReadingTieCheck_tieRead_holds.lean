@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ae.Thm_GlobalTheory_ReadingTieCheck_tieRead_holds
 -- name    : GlobalTheory.ReadingTieCheck.tieRead_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:29.80628+00:00
 -- url     : https://prove2.me/theorems/72ae7e53-304c-54f0-808d-7fdea26d15ef

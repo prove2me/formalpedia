@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e1.Thm_GlobalTheory_Mem_R3_Res_isThPW
 -- name    : GlobalTheory.Mem.R3.Res.isThPW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:54.611817+00:00
 -- url     : https://prove2.me/theorems/66e14582-5abd-5869-ab3b-bbb3c5513776

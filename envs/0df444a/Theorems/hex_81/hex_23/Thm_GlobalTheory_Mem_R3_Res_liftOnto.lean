@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_23.Thm_GlobalTheory_Mem_R3_Res_liftOnto
 -- name    : GlobalTheory.Mem.R3.Res.liftOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:57.313703+00:00
 -- url     : https://prove2.me/theorems/81233e93-51a8-5188-8474-a421d461fd44

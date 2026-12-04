@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_T_arcCoordinatesCaseA_of_admArcA_of_P1free_of_adm11
 -- name    : GlobalTheory.T.arcCoordinatesCaseA_of_admArcA_of_P1free_of_adm11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T13:56:49.588577+00:00
 -- url     : https://prove2.me/theorems/c0148da4-1e75-5453-9eb4-0aa023617f52

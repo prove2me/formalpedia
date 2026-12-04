@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b8.Thm_GlobalTheory_OneMapRef_RatPt_rational_points
 -- name    : GlobalTheory.OneMapRef.RatPt.rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:55.136023+00:00
 -- url     : https://prove2.me/theorems/43b812db-ae37-537f-9d76-0724e1d91a9c

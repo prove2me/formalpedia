@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2c.Thm_PI_AprimeInfW_lieSkew_holds
 -- name    : PI.AprimeInfW.lieSkew_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:41:42.336297+00:00
 -- url     : https://prove2.me/theorems/cd2c0bd5-43b2-59e2-8288-315327e28136

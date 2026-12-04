@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_73.Thm_GlobalTheory_TypeRec_exists_isRc_isClassMap
 -- name    : GlobalTheory.TypeRec.exists_isRc_isClassMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:18:22.818757+00:00
 -- url     : https://prove2.me/theorems/d773a3a7-a654-5ad3-85fc-d0a70b8ac1ad

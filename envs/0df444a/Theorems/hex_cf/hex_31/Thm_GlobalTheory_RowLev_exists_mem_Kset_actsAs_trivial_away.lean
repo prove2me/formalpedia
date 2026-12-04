@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_31.Thm_GlobalTheory_RowLev_exists_mem_Kset_actsAs_trivial_away
 -- name    : GlobalTheory.RowLev.exists_mem_Kset_actsAs_trivial_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:39.645099+00:00
 -- url     : https://prove2.me/theorems/cf310905-8e59-5640-87c5-89ffa22fc791

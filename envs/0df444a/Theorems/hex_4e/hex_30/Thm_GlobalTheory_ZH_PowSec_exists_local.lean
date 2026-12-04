@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_30.Thm_GlobalTheory_ZH_PowSec_exists_local
 -- name    : GlobalTheory.ZH.PowSec.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:37:47.235077+00:00
 -- url     : https://prove2.me/theorems/4e307b86-021e-5e42-8f98-5270028c4074

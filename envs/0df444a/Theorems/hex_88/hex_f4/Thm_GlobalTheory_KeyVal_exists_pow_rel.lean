@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f4.Thm_GlobalTheory_KeyVal_exists_pow_rel
 -- name    : GlobalTheory.KeyVal.exists_pow_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:20.087036+00:00
 -- url     : https://prove2.me/theorems/88f4c67f-3296-5bbc-977f-5f4c7242d8f7

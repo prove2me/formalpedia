@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a3.Thm_GlobalTheory_Prism_LocalValue_main
 -- name    : GlobalTheory.Prism.LocalValue.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:24:15.640989+00:00
 -- url     : https://prove2.me/theorems/d5a34177-e7d8-5068-848f-245f4d02ee5c

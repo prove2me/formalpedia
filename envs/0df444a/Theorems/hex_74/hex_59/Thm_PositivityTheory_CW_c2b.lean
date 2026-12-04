@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_59.Thm_PositivityTheory_CW_c2b
 -- name    : PositivityTheory.CW.c2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:00:33.372638+00:00
 -- url     : https://prove2.me/theorems/74593127-4081-5ee0-85f4-e2fe554dfcb6

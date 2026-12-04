@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ef.Thm_GlobalTheory_LevelDatum_exists_omega_field
 -- name    : GlobalTheory.LevelDatum.exists_omega_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:36.515078+00:00
 -- url     : https://prove2.me/theorems/1fef6831-f0db-5db6-a814-b0b60ce78d8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_47.Thm_CompanionTheory_WaveGrid_grids_text
 -- name    : CompanionTheory.WaveGrid.grids_text
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:56:27.763553+00:00
 -- url     : https://prove2.me/theorems/1047a150-32a4-5c24-85ce-77a64d6f719e

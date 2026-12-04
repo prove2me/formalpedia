@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4e.Thm_GlobalTheory_HL_KernelWeight_kernel_weight
 -- name    : GlobalTheory.HL.KernelWeight.kernel_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:07:57.652704+00:00
 -- url     : https://prove2.me/theorems/074e2b7c-7503-4ff4-bd0a-958c8bc05f57

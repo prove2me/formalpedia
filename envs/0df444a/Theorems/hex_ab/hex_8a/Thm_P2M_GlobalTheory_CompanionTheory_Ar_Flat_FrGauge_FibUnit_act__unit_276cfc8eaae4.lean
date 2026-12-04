@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8a.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__unit_276cfc8eaae4
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__unit_276cfc8eaae4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:47:41.33156+00:00
 -- url     : https://prove2.me/theorems/ab8aaf30-1d2e-59d2-9238-f2d581caec6b

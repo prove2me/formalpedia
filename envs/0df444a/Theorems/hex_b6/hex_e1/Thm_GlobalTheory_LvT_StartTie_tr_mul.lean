@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e1.Thm_GlobalTheory_LvT_StartTie_tr_mul
 -- name    : GlobalTheory.LvT.StartTie.tr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:20.298567+00:00
 -- url     : https://prove2.me/theorems/b6e1b648-2f7b-5d8d-b8e5-f42e590affe8

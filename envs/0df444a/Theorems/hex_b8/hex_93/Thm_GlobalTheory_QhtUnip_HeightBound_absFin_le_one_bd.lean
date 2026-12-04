@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_93.Thm_GlobalTheory_QhtUnip_HeightBound_absFin_le_one_bd
 -- name    : GlobalTheory.QhtUnip.HeightBound.absFin_le_one_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:32.097657+00:00
 -- url     : https://prove2.me/theorems/b89337f3-7c53-5e9b-95fa-220949c0a9c6

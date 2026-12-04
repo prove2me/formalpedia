@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_GlobalTheory_Mem_SRe_incl_mem_wLf
 -- name    : GlobalTheory.Mem.SRe.incl_mem_wLf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:27.50895+00:00
 -- url     : https://prove2.me/theorems/53a9cf13-41f6-5168-a7d7-8a22f8edf708

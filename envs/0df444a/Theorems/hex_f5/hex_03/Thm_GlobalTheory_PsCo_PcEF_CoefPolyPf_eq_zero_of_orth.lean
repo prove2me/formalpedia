@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_03.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_eq_zero_of_orth
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.eq_zero_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:25.496478+00:00
 -- url     : https://prove2.me/theorems/f50340d3-a50e-5842-9423-d591ac1e1a5a

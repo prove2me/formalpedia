@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_Fl_exists_curve0_hasPeriod
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.exists_curve0_hasPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:15:58.146959+00:00
 -- url     : https://prove2.me/theorems/26c84298-0114-5612-9e68-8800a7605232

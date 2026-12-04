@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_04.Thm_GlobalTheory_T_ordinary_lift_local_iso
 -- name    : GlobalTheory.T.ordinary_lift_local_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:08:18.820024+00:00
 -- url     : https://prove2.me/theorems/e204690e-c253-5f9d-aa02-ab8fbc863922

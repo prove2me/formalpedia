@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7f.Thm_GroundTheory_ProfCoh_neg_conjHomotopyFun_coindPairing_apply
 -- name    : GroundTheory.ProfCoh.neg_conjHomotopyFun_coindPairing_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:55.508025+00:00
 -- url     : https://prove2.me/theorems/487fccaf-c0fe-5d8d-8e0e-bcb1c9424d7b

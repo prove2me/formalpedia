@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_28.Thm_GlobalTheory_Mem_SymFrameRed_natCast_wB
 -- name    : GlobalTheory.Mem.SymFrameRed.natCast_wB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:45.019593+00:00
 -- url     : https://prove2.me/theorems/4d284a46-43ad-5b6e-86fc-ca7031818ca9

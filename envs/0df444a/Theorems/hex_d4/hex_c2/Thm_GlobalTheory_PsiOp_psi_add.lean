@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c2.Thm_GlobalTheory_PsiOp_psi_add
 -- name    : GlobalTheory.PsiOp.psi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:40.606228+00:00
 -- url     : https://prove2.me/theorems/d4c255d0-40ea-51bd-9795-4ac34190cfa8

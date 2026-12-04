@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_05.Thm_GlobalTheory_T_exists_integral_eq_sum_zeta_pow_level_one
 -- name    : GlobalTheory.T.exists_integral_eq_sum_zeta_pow_level_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:10.228946+00:00
 -- url     : https://prove2.me/theorems/df0524b4-449e-592f-857e-c97d813a5d31

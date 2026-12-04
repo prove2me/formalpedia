@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_32.Thm_GlobalTheory_PullHaarW_trG_fix_single
 -- name    : GlobalTheory.PullHaarW.trG_fix_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:02.695228+00:00
 -- url     : https://prove2.me/theorems/5532b6c8-4277-5719-8bab-3c18944775e1

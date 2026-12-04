@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_23.Thm_GlobalTheory_TameRes_redThrough_eq_of_val_sub
 -- name    : GlobalTheory.TameRes.redThrough_eq_of_val_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:31.871049+00:00
 -- url     : https://prove2.me/theorems/2423aef0-6115-5877-b228-d1b741d08db8

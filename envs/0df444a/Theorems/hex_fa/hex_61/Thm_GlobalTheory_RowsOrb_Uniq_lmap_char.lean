@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_61.Thm_GlobalTheory_RowsOrb_Uniq_lmap_char
 -- name    : GlobalTheory.RowsOrb.Uniq.lmap_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:14.62937+00:00
 -- url     : https://prove2.me/theorems/fa61495e-297f-5e0e-b9f7-954e209294b6

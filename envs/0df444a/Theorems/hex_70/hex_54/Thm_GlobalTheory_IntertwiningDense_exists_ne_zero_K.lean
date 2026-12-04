@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_54.Thm_GlobalTheory_IntertwiningDense_exists_ne_zero_K
 -- name    : GlobalTheory.IntertwiningDense.exists_ne_zero_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:39.176786+00:00
 -- url     : https://prove2.me/theorems/70547a85-d28a-5b9c-bb3f-c1b950e4056a

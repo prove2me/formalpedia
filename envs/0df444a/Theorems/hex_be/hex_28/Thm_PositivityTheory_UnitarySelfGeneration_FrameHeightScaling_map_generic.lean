@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_map_generic
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.map_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:03.170919+00:00
 -- url     : https://prove2.me/theorems/be28575f-f6c9-56da-a240-07626fcd7b1f

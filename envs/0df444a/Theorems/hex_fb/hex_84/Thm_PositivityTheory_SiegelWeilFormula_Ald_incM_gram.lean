@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_84.Thm_PositivityTheory_SiegelWeilFormula_Ald_incM_gram
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.incM_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:31:12.831583+00:00
 -- url     : https://prove2.me/theorems/fb846026-e644-5089-bf1e-c8410acd2434

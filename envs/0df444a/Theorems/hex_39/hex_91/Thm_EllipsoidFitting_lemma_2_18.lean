@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_91.Thm_EllipsoidFitting_lemma_2_18
 -- name    : EllipsoidFitting.lemma_2_18
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:45:10.755911+00:00
 -- url     : https://prove2.me/theorems/3991582c-e4bb-4797-ae85-47b7d409cb90

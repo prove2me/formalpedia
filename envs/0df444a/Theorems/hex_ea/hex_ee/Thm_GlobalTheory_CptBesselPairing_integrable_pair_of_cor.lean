@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_GlobalTheory_CptBesselPairing_integrable_pair_of_cor
 -- name    : GlobalTheory.CptBesselPairing.integrable_pair_of_cor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:01.613302+00:00
 -- url     : https://prove2.me/theorems/eaee6535-eafa-5bed-908e-dab968056aeb

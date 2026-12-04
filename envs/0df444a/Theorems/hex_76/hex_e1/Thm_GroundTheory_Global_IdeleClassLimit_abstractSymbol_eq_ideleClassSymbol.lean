@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e1.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_eq_ideleClassSymbol
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_eq_ideleClassSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:23:07.017413+00:00
 -- url     : https://prove2.me/theorems/76e16c79-220d-58a8-bc7a-522911d6ac0c

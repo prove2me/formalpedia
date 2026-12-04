@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.Mod.esGen_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T12:06:26.010485+00:00
+-- url     : https://prove2.me/submissions/d2805eda-870f-4785-a405-961f6a5267bf
+
+import Definitions.hex_28.hex_93.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PFrobTors
+import Definitions.hex_97.hex_6b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PFrobQ
+import Definitions.hex_4a.hex_01.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PBaseFacts
+import Definitions.hex_a6.hex_bd.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PDenseGen
+import Definitions.hex_7a.hex_1f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_FrEx
+import Definitions.hex_9a.hex_21.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCorrPull
+import Definitions.hex_77.hex_a4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCorrComm
+import Definitions.hex_92.hex_98.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PEsGen
+import Definitions.hex_e8.hex_28.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCorrOpEq
+import Definitions.hex_d6.hex_4c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_CycAllHolds
+import Definitions.hex_a0.hex_28.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_EsTotHolds
+import Theorems.hex_ca.hex_5b.Thm_UpperTheory_Gal_Mod_baseFacts
+import Theorems.hex_30.hex_09.Thm_UpperTheory_Gal_Mod_corrComm
+import Theorems.hex_88.hex_83.Thm_UpperTheory_Gal_Mod_corrPull
+import Theorems.hex_38.hex_e2.Thm_UpperTheory_Gal_Mod_denseGen
+import Theorems.hex_a2.hex_fc.Thm_UpperTheory_Gal_Mod_esGen
+import Theorems.hex_bd.hex_2c.Thm_UpperTheory_Gal_Mod_esPt_holds
+import Theorems.hex_e6.hex_9b.Thm_UpperTheory_Gal_Mod_frEx
+import Theorems.hex_86.hex_da.Thm_UpperTheory_Gal_Mod_frobQ
+import Theorems.hex_b7.hex_7b.Thm_UpperTheory_Gal_Mod_frobTors
+import Theorems.hex_cc.hex_d5.Thm_UpperTheory_Gal_Mod_nwtOne
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.Mod
+namespace UpperTheory.Gal.Mod
+theorem _root_.solution (h : GlobalTheory.EtC.SpecGood) : ESGen :=
+  esGen h esPt_holds nwtOne (frobQ frobTors) baseFacts denseGen frEx @corrPull @corrComm
+end UpperTheory.Gal.Mod

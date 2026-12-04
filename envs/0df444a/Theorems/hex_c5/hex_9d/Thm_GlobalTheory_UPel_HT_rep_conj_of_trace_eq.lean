@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9d.Thm_GlobalTheory_UPel_HT_rep_conj_of_trace_eq
 -- name    : GlobalTheory.UPel.HT.rep_conj_of_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:55.198496+00:00
 -- url     : https://prove2.me/theorems/c59d61d2-055b-5cce-b931-cc9cc7a95689

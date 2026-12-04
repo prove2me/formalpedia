@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f6.Thm_GlobalTheory_Mem_Col2_BasePoint_exists_unit
 -- name    : GlobalTheory.Mem.Col2.BasePoint.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:24.024563+00:00
 -- url     : https://prove2.me/theorems/52f6fe3c-6360-55c3-b4f8-43db7447f5f4

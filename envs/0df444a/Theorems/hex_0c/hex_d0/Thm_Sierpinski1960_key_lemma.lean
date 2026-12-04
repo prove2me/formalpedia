@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:13:34.418413+00:00
 -- url     : https://prove2.me/theorems/0cd07f8a-6787-504d-809e-567027ddbc07
 -- title:
---   Sierpiński's covering lemma for $k\cdot 2^n+1$
+--   Sierpiński's covering lemma for k·2^n + 1
 -- statement:
 --   Let $p = F_5/641 = 6700417$, where $F_5 = 2^{32}+1$. Let $k$ be a natural number with $k>p$ satisfying the two congruences
 --   $$k \equiv 1 \pmod{(2^{32}-1)\cdot 641}, \qquad k \equiv -1 \pmod{p}.$$

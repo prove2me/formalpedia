@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bf.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_VtMove_vtMoveSt
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.VtMove.vtMoveSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:07:27.106441+00:00
 -- url     : https://prove2.me/theorems/fcbf1a4a-a768-5a46-a8f9-4d675150a7d5

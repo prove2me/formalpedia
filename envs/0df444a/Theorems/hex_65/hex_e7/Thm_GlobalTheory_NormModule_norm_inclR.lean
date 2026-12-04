@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e7.Thm_GlobalTheory_NormModule_norm_inclR
 -- name    : GlobalTheory.NormModule.norm_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:43.256024+00:00
 -- url     : https://prove2.me/theorems/65e782af-5f62-59f4-9668-65f481e0f7d7

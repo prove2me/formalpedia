@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e5.Thm_PI_AprimeInfW_norm_entL_sq
 -- name    : PI.AprimeInfW.norm_entL_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:03:34.521146+00:00
 -- url     : https://prove2.me/theorems/a8e5e2e3-c7f4-5702-a510-15175f958fb6

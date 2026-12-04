@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_18.Thm_GlobalTheory_T_card_padicAlgCl_padicComplex_eq_complex
 -- name    : GlobalTheory.T.card_padicAlgCl_padicComplex_eq_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:37:59.447792+00:00
 -- url     : https://prove2.me/theorems/b7188ca4-2e44-5095-9a6d-154102fe989e

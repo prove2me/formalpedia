@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_59.Thm_GlobalTheory_OneCover_halfIs_of_eq
 -- name    : GlobalTheory.OneCover.halfIs_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:36.075689+00:00
 -- url     : https://prove2.me/theorems/2b5926b9-a849-5353-bcae-29d5da7a4fae

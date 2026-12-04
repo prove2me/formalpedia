@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7f.Thm_GlobalTheory_JetPoint_ptEval_monomial
 -- name    : GlobalTheory.JetPoint.ptEval_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:46.661556+00:00
 -- url     : https://prove2.me/theorems/ed7fea7a-c04c-5b24-a074-08d6b41e2a41

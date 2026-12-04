@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2d.Thm_GlobalTheory_AinfSat_exists_of_pow_eq
 -- name    : GlobalTheory.AinfSat.exists_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:22.759607+00:00
 -- url     : https://prove2.me/theorems/562d18a5-624f-5e61-b275-5bb6c63f8008

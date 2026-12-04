@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_27.Thm_GroundTheory_ProfCoh_index_mackeySubgroup_dvd
 -- name    : GroundTheory.ProfCoh.index_mackeySubgroup_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:38.59494+00:00
 -- url     : https://prove2.me/theorems/4a27e4ff-633e-5ac9-922b-f8ade6e001e6

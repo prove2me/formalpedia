@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7e.Thm_GlobalTheory_MomT_ThShape_exists_smul_le
 -- name    : GlobalTheory.MomT.ThShape.exists_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:43.191374+00:00
 -- url     : https://prove2.me/theorems/d97e85c0-207b-5726-893a-d5dea844320c

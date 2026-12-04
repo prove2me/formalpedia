@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9c.Thm_GlobalTheory_RemoveBlock_isRegular_of_gapOver
 -- name    : GlobalTheory.RemoveBlock.isRegular_of_gapOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:26:04.707887+00:00
 -- url     : https://prove2.me/theorems/199c60cc-c68a-5a2e-bd04-0f89f6df9f87

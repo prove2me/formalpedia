@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3f.Thm_GlobalTheory_LeviCut_aeval_isWeightedHomogeneous
 -- name    : GlobalTheory.LeviCut.aeval_isWeightedHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:12.692608+00:00
 -- url     : https://prove2.me/theorems/773f3748-0606-5ca9-8ac6-0a909b7bd9fc

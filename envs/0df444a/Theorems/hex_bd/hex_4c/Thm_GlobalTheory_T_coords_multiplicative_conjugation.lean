@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4c.Thm_GlobalTheory_T_coords_multiplicative_conjugation
 -- name    : GlobalTheory.T.coords_multiplicative_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:56.119192+00:00
 -- url     : https://prove2.me/theorems/bd4c900e-d5f1-5ae9-9378-c6ba7825a6a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_10.Thm_TemporalVoter_main_theorem_1
 -- name    : TemporalVoter.main_theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:12:07.919645+00:00
 -- url     : https://prove2.me/theorems/3d10127f-f63c-4d11-a941-fb706a48e2d4

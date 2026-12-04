@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3a.Thm_GlobalTheory_BSP_galois_discMap
 -- name    : GlobalTheory.BSP.galois_discMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:12.168485+00:00
 -- url     : https://prove2.me/theorems/ab3a671d-6a7b-5b78-94c5-2171072d30c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ec.Thm_GlobalTheory_PhiOperatorCompare_phiRel_transfer
 -- name    : GlobalTheory.PhiOperatorCompare.phiRel_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:16.229488+00:00
 -- url     : https://prove2.me/theorems/97ec8b68-b6cb-51e0-937f-8e7aa7accdd7

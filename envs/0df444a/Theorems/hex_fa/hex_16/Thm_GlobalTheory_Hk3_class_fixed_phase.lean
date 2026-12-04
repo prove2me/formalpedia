@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_16.Thm_GlobalTheory_Hk3_class_fixed_phase
 -- name    : GlobalTheory.Hk3.class_fixed_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:51.803413+00:00
 -- url     : https://prove2.me/theorems/fa160256-1beb-5c2e-a139-8de3b891b090

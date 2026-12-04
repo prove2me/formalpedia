@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e9.Thm_GlobalTheory_OrbitSum_exists_det_le_two
 -- name    : GlobalTheory.OrbitSum.exists_det_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:45.398941+00:00
 -- url     : https://prove2.me/theorems/5ce94ea4-5e9e-5917-9722-43d623caf7ba

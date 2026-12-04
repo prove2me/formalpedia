@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_07.Thm_GlobalTheory_PSer_Laws_norm_lam_le
 -- name    : GlobalTheory.PSer.Laws.norm_lam_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:26:34.930011+00:00
 -- url     : https://prove2.me/theorems/6407381b-0c2c-50a4-bdb5-d5c6f13318e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c1.Thm_GlobalTheory_KJInf_VnStable_lft_rename
 -- name    : GlobalTheory.KJInf.VnStable.lft_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:46.311469+00:00
 -- url     : https://prove2.me/theorems/04c1407d-aade-539a-895a-b440e75ccb77

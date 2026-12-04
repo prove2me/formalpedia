@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2f.Thm_GlobalTheory_Mem_R3_cx_galD_scal
 -- name    : GlobalTheory.Mem.R3.cx_galD_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:48.317807+00:00
 -- url     : https://prove2.me/theorems/322face6-f9ef-5d9c-a0e6-7b15e8d79db4

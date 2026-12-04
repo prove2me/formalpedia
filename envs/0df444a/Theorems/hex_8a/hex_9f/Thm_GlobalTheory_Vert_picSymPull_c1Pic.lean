@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9f.Thm_GlobalTheory_Vert_picSymPull_c1Pic
 -- name    : GlobalTheory.Vert.picSymPull_c1Pic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:33:44.697918+00:00
 -- url     : https://prove2.me/theorems/8a9f72f3-b91f-5bcb-b03f-7606dd431006

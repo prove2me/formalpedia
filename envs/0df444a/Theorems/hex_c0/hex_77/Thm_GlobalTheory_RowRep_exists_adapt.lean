@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_77.Thm_GlobalTheory_RowRep_exists_adapt
 -- name    : GlobalTheory.RowRep.exists_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:28.442143+00:00
 -- url     : https://prove2.me/theorems/c0776efa-df7d-54b6-bf8e-a91f36b73212

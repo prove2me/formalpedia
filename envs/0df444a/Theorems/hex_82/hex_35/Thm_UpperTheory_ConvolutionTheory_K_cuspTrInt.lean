@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_35.Thm_UpperTheory_ConvolutionTheory_K_cuspTrInt
 -- name    : UpperTheory.ConvolutionTheory.K.cuspTrInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:07.192624+00:00
 -- url     : https://prove2.me/theorems/8235e1b6-51f1-534d-8138-895923520352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0f.Thm_LL_EMHalf1201_EM_main_beats_level_eight
 -- name    : LL_EMHalf1201.EM_main_beats_level_eight
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:38:55.511842+00:00
 -- url     : https://prove2.me/theorems/400f8588-c8c7-5cd3-9448-b2c7dce64342

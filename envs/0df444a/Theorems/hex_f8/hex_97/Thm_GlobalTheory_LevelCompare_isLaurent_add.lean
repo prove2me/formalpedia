@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_97.Thm_GlobalTheory_LevelCompare_isLaurent_add
 -- name    : GlobalTheory.LevelCompare.isLaurent_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:53.216978+00:00
 -- url     : https://prove2.me/theorems/f8970b40-36a3-5f09-a15a-424f8c8ca7e9

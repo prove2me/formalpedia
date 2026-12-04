@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_00.Thm_Formalism_L2_SG_Pf_KppFrameW_conj_basis
 -- name    : Formalism.L2.SG.Pf.KppFrameW.conj_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:13:01.736096+00:00
 -- url     : https://prove2.me/theorems/14006c6f-681a-5d73-ba52-9276305fa3d3

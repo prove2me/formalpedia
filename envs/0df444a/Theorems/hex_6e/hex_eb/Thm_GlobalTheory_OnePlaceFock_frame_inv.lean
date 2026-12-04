@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_eb.Thm_GlobalTheory_OnePlaceFock_frame_inv
 -- name    : GlobalTheory.OnePlaceFock.frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:08:22.451579+00:00
 -- url     : https://prove2.me/theorems/6eebbea0-a42a-5efb-9dc9-5d4dc7ed748d

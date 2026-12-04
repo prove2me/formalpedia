@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d6.Thm_GlobalTheory_MomT_FromComb_liftY_eq
 -- name    : GlobalTheory.MomT.FromComb.liftY_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:35:06.725085+00:00
 -- url     : https://prove2.me/theorems/f3d68751-ae89-5e8b-9b09-ebfed7dfaf63

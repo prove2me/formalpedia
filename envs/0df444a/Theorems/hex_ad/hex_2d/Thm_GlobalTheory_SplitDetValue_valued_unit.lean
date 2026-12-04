@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2d.Thm_GlobalTheory_SplitDetValue_valued_unit
 -- name    : GlobalTheory.SplitDetValue.valued_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:35.791187+00:00
 -- url     : https://prove2.me/theorems/ad2d79c8-ec5d-5f9a-8dbd-b1bac97170ab

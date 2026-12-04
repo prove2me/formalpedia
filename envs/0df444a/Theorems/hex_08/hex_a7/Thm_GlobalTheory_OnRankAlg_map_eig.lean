@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a7.Thm_GlobalTheory_OnRankAlg_map_eig
 -- name    : GlobalTheory.OnRankAlg.map_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:38.58376+00:00
 -- url     : https://prove2.me/theorems/08a7578a-e718-54fb-8803-6a7f38e83625

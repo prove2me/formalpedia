@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_53.Thm_GlobalTheory_TraceLevel_mem_fixed_iff
 -- name    : GlobalTheory.TraceLevel.mem_fixed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:39.752799+00:00
 -- url     : https://prove2.me/theorems/0353a459-7c0f-51f9-8b6c-d73b4eec264a

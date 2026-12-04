@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_unit_eq_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.FibUnit.unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:17:00.039648+00:00
 -- url     : https://prove2.me/theorems/1dc86670-bd3c-51c7-bb91-bbd869547b60

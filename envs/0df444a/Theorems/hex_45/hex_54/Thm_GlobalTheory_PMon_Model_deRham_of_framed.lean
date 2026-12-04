@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_54.Thm_GlobalTheory_PMon_Model_deRham_of_framed
 -- name    : GlobalTheory.PMon.Model.deRham_of_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:06.46679+00:00
 -- url     : https://prove2.me/theorems/455467f5-d85a-5a2f-a5e6-5bca4f238eeb

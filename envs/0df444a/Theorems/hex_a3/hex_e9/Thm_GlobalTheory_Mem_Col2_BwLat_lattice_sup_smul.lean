@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e9.Thm_GlobalTheory_Mem_Col2_BwLat_lattice_sup_smul
 -- name    : GlobalTheory.Mem.Col2.BwLat.lattice_sup_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:51.030155+00:00
 -- url     : https://prove2.me/theorems/a3e98ee9-d833-5279-84e3-4c40fa0a7e28

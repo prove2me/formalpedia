@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1f.Thm_GroundTheory_ProfCoh_mem_shaSubmodule_iff_coprimeTwistEquiv
 -- name    : GroundTheory.ProfCoh.mem_shaSubmodule_iff_coprimeTwistEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:43.859172+00:00
 -- url     : https://prove2.me/theorems/1f1fdea4-6628-5f89-8e9d-a2b4115c80ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9b.Thm_GlobalTheory_Mass_CyclicGenus_smul_loc
 -- name    : GlobalTheory.Mass.CyclicGenus.smul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:39.003574+00:00
 -- url     : https://prove2.me/theorems/349bcaae-3a52-5d06-bdb6-517c4847c8ec

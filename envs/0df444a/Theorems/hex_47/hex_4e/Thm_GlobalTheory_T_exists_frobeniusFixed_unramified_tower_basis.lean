@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4e.Thm_GlobalTheory_T_exists_frobeniusFixed_unramified_tower_basis
 -- name    : GlobalTheory.T.exists_frobeniusFixed_unramified_tower_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:13.083744+00:00
 -- url     : https://prove2.me/theorems/474e2deb-e71a-5d06-9039-2a13f4d10ec8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b8.Thm_GlobalTheory_RowVand_vlast_le
 -- name    : GlobalTheory.RowVand.vlast_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:22.203686+00:00
 -- url     : https://prove2.me/theorems/81b8c253-56c9-5f7a-a657-00a44ea05db6

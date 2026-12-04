@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cf.Thm_GlobalTheory_InertDivUniq_card_killedBy_inType
 -- name    : GlobalTheory.InertDivUniq.card_killedBy_inType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:18.620489+00:00
 -- url     : https://prove2.me/theorems/f7cf28b9-d7fd-5c23-8d43-0be6bb882352

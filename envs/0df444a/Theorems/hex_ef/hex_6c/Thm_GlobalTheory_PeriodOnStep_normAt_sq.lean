@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6c.Thm_GlobalTheory_PeriodOnStep_normAt_sq
 -- name    : GlobalTheory.PeriodOnStep.normAt_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:11:39.185657+00:00
 -- url     : https://prove2.me/theorems/ef6ceeba-3b08-5a63-9c96-29cd99b5dac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_df.Thm_Gp91_GlobalTheory_T_quantum_determinant_eigenvalue
 -- name    : Gp91.GlobalTheory.T.quantum_determinant_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:11.151159+00:00
 -- url     : https://prove2.me/theorems/0fdf0755-0736-5e42-8b12-e5d01181f953

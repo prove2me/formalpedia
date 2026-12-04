@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_GlobalTheory_T_harrisTaylor_inverse_heckeTranslates_forget_level
 -- name    : GlobalTheory.T.harrisTaylor_inverse_heckeTranslates_forget_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:50:56.008715+00:00
 -- url     : https://prove2.me/theorems/f2d062e0-dd37-545b-82ed-280b67933a92

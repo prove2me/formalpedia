@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fa.Thm_GlobalTheory_CuspAE_locallyIntegrable_lift
 -- name    : GlobalTheory.CuspAE.locallyIntegrable_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:24.173629+00:00
 -- url     : https://prove2.me/theorems/7cfa3da1-275e-594d-9b6e-83d65d307680

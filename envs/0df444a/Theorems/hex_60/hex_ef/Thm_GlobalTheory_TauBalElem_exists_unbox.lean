@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ef.Thm_GlobalTheory_TauBalElem_exists_unbox
 -- name    : GlobalTheory.TauBalElem.exists_unbox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:55.100722+00:00
 -- url     : https://prove2.me/theorems/60efe88c-c799-5cc0-873c-8ce9ef32fcb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8c.Thm_GlobalTheory_NL_LevInj_conv_single
 -- name    : GlobalTheory.NL.LevInj.conv_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:01.859495+00:00
 -- url     : https://prove2.me/theorems/7d8c6538-35e1-52e4-bb63-e8b3e71404d7

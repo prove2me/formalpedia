@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c6.Thm_PositivityTheory_ThK_SplitLoc_shells_left
 -- name    : PositivityTheory.ThK.SplitLoc.shells_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:08:33.568478+00:00
 -- url     : https://prove2.me/theorems/eac6b29d-6033-57b5-a6e0-1e7283b0362c

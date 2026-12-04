@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e3.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_average
 -- name    : GroundTheory.Automorphic.AutomorphicForm.exists_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:45:09.372512+00:00
 -- url     : https://prove2.me/theorems/44e3d51b-b89c-520d-9129-3d7c1f062958

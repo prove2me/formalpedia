@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_df.Thm_GlobalTheory_VacRealForm_omO_frame
 -- name    : GlobalTheory.VacRealForm.omO_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:00.895833+00:00
 -- url     : https://prove2.me/theorems/9edf55e1-85d6-5986-8adb-9efd622bc96c

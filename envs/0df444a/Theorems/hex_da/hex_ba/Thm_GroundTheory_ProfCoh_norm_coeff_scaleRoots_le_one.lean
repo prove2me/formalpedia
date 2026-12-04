@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ba.Thm_GroundTheory_ProfCoh_norm_coeff_scaleRoots_le_one
 -- name    : GroundTheory.ProfCoh.norm_coeff_scaleRoots_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:38.928948+00:00
 -- url     : https://prove2.me/theorems/dabad99c-cc9d-5849-bbfb-485bddbfaf39

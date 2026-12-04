@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_48.Thm_GlobalTheory_NL_RightExactKs_compactSpace_sub
 -- name    : GlobalTheory.NL.RightExactKs.compactSpace_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:07.460635+00:00
 -- url     : https://prove2.me/theorems/f048d2c8-0101-5cd4-ba46-9a594d2c0541

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bc.Thm_GlobalTheory_SwapRule_swap_rule
 -- name    : GlobalTheory.SwapRule.swap_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:49.851495+00:00
 -- url     : https://prove2.me/theorems/60bced15-2b4f-5578-bf7d-eb1392519323

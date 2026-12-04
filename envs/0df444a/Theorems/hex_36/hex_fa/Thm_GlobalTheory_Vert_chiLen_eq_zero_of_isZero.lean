@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fa.Thm_GlobalTheory_Vert_chiLen_eq_zero_of_isZero
 -- name    : GlobalTheory.Vert.chiLen_eq_zero_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:07.093194+00:00
 -- url     : https://prove2.me/theorems/36fa229c-6a75-5c51-a61b-102b82123897

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_60.Thm_GlobalTheory_Mem_GoodExpand_eg_eq_step
 -- name    : GlobalTheory.Mem.GoodExpand.eg_eq_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:12.548946+00:00
 -- url     : https://prove2.me/theorems/79605e11-e1fc-5b8d-8614-a1b9901457ba

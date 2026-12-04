@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_33.Thm_GlobalTheory_T_exists_integralModel_of_galoisStable_torsion
 -- name    : GlobalTheory.T.exists_integralModel_of_galoisStable_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:49:26.977141+00:00
 -- url     : https://prove2.me/theorems/f033afcc-0599-5368-9c06-c5940979c263

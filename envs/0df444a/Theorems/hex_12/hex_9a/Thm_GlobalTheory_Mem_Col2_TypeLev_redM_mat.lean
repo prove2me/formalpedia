@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9a.Thm_GlobalTheory_Mem_Col2_TypeLev_redM_mat
 -- name    : GlobalTheory.Mem.Col2.TypeLev.redM_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:46.353947+00:00
 -- url     : https://prove2.me/theorems/129ad3ee-e3a2-5f53-9c6c-aa13a76d678b

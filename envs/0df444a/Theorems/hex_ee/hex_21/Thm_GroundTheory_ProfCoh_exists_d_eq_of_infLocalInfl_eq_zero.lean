@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_21.Thm_GroundTheory_ProfCoh_exists_d_eq_of_infLocalInfl_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_d_eq_of_infLocalInfl_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:19.030677+00:00
 -- url     : https://prove2.me/theorems/ee21ea6b-43a5-5e0c-b2b2-84d9f72d5c63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2f.Thm_GlobalTheory_WeakClosed_continuous_autCb_cbTop
 -- name    : GlobalTheory.WeakClosed.continuous_autCb_cbTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:42.267604+00:00
 -- url     : https://prove2.me/theorems/9a2f1ff7-16d8-5104-8c0e-8fcdd204e57d

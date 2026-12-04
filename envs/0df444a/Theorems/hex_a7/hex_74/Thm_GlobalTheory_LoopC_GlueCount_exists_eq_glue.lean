@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_74.Thm_GlobalTheory_LoopC_GlueCount_exists_eq_glue
 -- name    : GlobalTheory.LoopC.GlueCount.exists_eq_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:48:23.42452+00:00
 -- url     : https://prove2.me/theorems/a7746102-a84a-5cd8-b508-20a1ee7b143d

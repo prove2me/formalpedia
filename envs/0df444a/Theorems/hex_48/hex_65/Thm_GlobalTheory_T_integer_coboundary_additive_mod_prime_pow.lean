@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_65.Thm_GlobalTheory_T_integer_coboundary_additive_mod_prime_pow
 -- name    : GlobalTheory.T.integer_coboundary_additive_mod_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:39:35.594481+00:00
 -- url     : https://prove2.me/theorems/4865e2ed-3021-5c83-8ecc-20eb145af643

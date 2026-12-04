@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_de.Thm_GlobalTheory_RowLev_IsChoice_ne_of_ne
 -- name    : GlobalTheory.RowLev.IsChoice.ne_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:42.196817+00:00
 -- url     : https://prove2.me/theorems/b9de198b-b67f-5755-a215-4e1c0159a503

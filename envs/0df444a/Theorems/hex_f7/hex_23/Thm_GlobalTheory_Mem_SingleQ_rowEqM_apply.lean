@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_23.Thm_GlobalTheory_Mem_SingleQ_rowEqM_apply
 -- name    : GlobalTheory.Mem.SingleQ.rowEqM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:30.281651+00:00
 -- url     : https://prove2.me/theorems/f723b0e2-95ca-5dde-a200-b739871cd732

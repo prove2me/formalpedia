@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_95.Thm_GlobalTheory_CoverFrameMod_norm_gen_eq_one_of_frOver
 -- name    : GlobalTheory.CoverFrameMod.norm_gen_eq_one_of_frOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:25:26.458604+00:00
 -- url     : https://prove2.me/theorems/5b950c23-f680-5d61-b4a4-b6b8776cd4e1

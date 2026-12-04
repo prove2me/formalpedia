@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_49.Thm_GlobalTheory_MatDeg_c_sum
 -- name    : GlobalTheory.MatDeg.c_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:33.182477+00:00
 -- url     : https://prove2.me/theorems/a2491a19-46bd-5575-8eff-4785903e9f92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8f.Thm_GlobalTheory_Models_RankZeroFamily_fullObj_zero
 -- name    : GlobalTheory.Models.RankZeroFamily.fullObj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:04.232317+00:00
 -- url     : https://prove2.me/theorems/df8f5773-7f82-5651-8dcb-bba129aa008f

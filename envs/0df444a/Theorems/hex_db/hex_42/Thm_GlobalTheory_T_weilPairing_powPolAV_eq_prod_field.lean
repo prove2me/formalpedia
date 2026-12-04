@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_42.Thm_GlobalTheory_T_weilPairing_powPolAV_eq_prod_field
 -- name    : GlobalTheory.T.weilPairing_powPolAV_eq_prod_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:27.547299+00:00
 -- url     : https://prove2.me/theorems/db422113-3a8f-5742-937a-7fead1267f26

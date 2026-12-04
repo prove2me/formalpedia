@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_33.Thm_GlobalTheory_PartialFourierSum_exists_summable
 -- name    : GlobalTheory.PartialFourierSum.exists_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:26.276707+00:00
 -- url     : https://prove2.me/theorems/9733dfc5-df32-54cf-8dbe-aa7e37690dfd

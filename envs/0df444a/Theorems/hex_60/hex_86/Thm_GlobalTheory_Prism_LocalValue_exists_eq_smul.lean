@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_86.Thm_GlobalTheory_Prism_LocalValue_exists_eq_smul
 -- name    : GlobalTheory.Prism.LocalValue.exists_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:01:21.856299+00:00
 -- url     : https://prove2.me/theorems/60865e86-1f11-5b6b-be0a-9e9aac930c8b

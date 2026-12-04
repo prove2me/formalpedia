@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_64.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_statement_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.statement_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:10.01094+00:00
 -- url     : https://prove2.me/theorems/1a6442c4-b4c1-5434-bc60-469995f4ccd6

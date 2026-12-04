@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_88.Thm_GlobalTheory_PMon_Ram_ite_add_two_mul_card_inf_sub_one_le
 -- name    : GlobalTheory.PMon.Ram.ite_add_two_mul_card_inf_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:28.9616+00:00
 -- url     : https://prove2.me/theorems/738878fb-e619-56ef-a7ca-023a10d09aff

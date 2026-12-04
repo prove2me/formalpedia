@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_PMon_exists_eq_tmul_one_of_mon_phi_fil
 -- name    : GlobalTheory.PMon.exists_eq_tmul_one_of_mon_phi_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:50:16.435605+00:00
 -- url     : https://prove2.me/theorems/bce3e1d1-9241-5301-89d5-f7bbf194d27a

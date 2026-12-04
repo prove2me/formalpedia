@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7d.Thm_PositivityTheory_Xgf_DPer_rt0_conj_neg_ne_zero
 -- name    : PositivityTheory.Xgf.DPer.rt0_conj_neg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:13.401869+00:00
 -- url     : https://prove2.me/theorems/637dc404-9c40-5f05-85be-d0774da8fcaa

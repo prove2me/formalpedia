@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_42.Thm_GlobalTheory_PMon_Twist_unit_zpow_mem
 -- name    : GlobalTheory.PMon.Twist.unit_zpow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:42.196812+00:00
 -- url     : https://prove2.me/theorems/d342e50f-9130-5985-b4b9-34d64921e765

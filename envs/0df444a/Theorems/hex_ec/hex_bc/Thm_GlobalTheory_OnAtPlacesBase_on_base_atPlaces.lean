@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bc.Thm_GlobalTheory_OnAtPlacesBase_on_base_atPlaces
 -- name    : GlobalTheory.OnAtPlacesBase.on_base_atPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:48:22.783419+00:00
 -- url     : https://prove2.me/theorems/ecbc9105-9863-51cb-8fb5-332e4c1b5996

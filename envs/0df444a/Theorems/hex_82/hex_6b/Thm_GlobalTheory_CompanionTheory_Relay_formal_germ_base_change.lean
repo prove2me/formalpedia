@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6b.Thm_GlobalTheory_CompanionTheory_Relay_formal_germ_base_change
 -- name    : GlobalTheory.CompanionTheory.Relay.formal_germ_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:52:27.128346+00:00
 -- url     : https://prove2.me/theorems/826b8b8e-d2e6-5ec0-8922-2e5c1226655b

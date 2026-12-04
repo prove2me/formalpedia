@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0b.Thm_GlobalTheory_LamT_LocLie_lieInt_change
 -- name    : GlobalTheory.LamT.LocLie.lieInt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:20:56.097106+00:00
 -- url     : https://prove2.me/theorems/3c0befc0-dc37-5319-918c-141a5f0fb6e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_GlobalTheory_TypePlacesExhaust_finrank_E
 -- name    : GlobalTheory.TypePlacesExhaust.finrank_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:34.342478+00:00
 -- url     : https://prove2.me/theorems/fc90ef7b-c22b-537f-a0a4-3d271d2bcd96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a9.Thm_GroundTheory_ProfCoh_map_monicOfCoeffs
 -- name    : GroundTheory.ProfCoh.map_monicOfCoeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:26.176558+00:00
 -- url     : https://prove2.me/theorems/c9a92a73-1068-5eb7-85b4-52b031a81467

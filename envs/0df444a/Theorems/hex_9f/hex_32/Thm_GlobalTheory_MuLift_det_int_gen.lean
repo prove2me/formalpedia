@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_32.Thm_GlobalTheory_MuLift_det_int_gen
 -- name    : GlobalTheory.MuLift.det_int_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:11.549796+00:00
 -- url     : https://prove2.me/theorems/9f32cc62-6f31-5f53-a2ed-5c0fe0acf823

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_70.Thm_GlobalTheory_Mem_Col2_HostK_embT_K
 -- name    : GlobalTheory.Mem.Col2.HostK.embT_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:49.77562+00:00
 -- url     : https://prove2.me/theorems/e870a1c2-7e11-5486-9648-83b2bf3f8aaf

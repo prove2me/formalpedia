@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_76.Thm_GlobalTheory_Mem_LastGrp_symmetric_level_bound_le
 -- name    : GlobalTheory.Mem.LastGrp.symmetric_level_bound_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:56.09985+00:00
 -- url     : https://prove2.me/theorems/bb763e89-b77b-51ef-bd50-b861bcbb3da8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_13.Thm_GlobalTheory_Mem_R3_qp_bot
 -- name    : GlobalTheory.Mem.R3.qp_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:33.385257+00:00
 -- url     : https://prove2.me/theorems/a7132458-41fa-55cc-881f-fdfc3f60055f

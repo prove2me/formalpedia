@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_71.Thm_GlobalTheory_JetAlg_coeff_isAlgebraic
 -- name    : GlobalTheory.JetAlg.coeff_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:44.206082+00:00
 -- url     : https://prove2.me/theorems/1b71f0fc-c126-54ef-b0db-68be115c5cd1

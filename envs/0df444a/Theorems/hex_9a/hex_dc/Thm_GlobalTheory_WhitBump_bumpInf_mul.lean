@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_dc.Thm_GlobalTheory_WhitBump_bumpInf_mul
 -- name    : GlobalTheory.WhitBump.bumpInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:59:51.261373+00:00
 -- url     : https://prove2.me/theorems/9adc9dbc-d2ed-5723-a99d-ac4b1076d4d8

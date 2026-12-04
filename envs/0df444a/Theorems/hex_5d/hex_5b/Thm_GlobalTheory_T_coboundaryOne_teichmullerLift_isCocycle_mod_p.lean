@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_T_coboundaryOne_teichmullerLift_isCocycle_mod_p
 -- name    : GlobalTheory.T.coboundaryOne_teichmullerLift_isCocycle_mod_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:01.147599+00:00
 -- url     : https://prove2.me/theorems/5d5b9ce4-70b2-5506-a739-b9e70faa16df

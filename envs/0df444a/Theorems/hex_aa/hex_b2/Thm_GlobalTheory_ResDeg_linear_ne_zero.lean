@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b2.Thm_GlobalTheory_ResDeg_linear_ne_zero
 -- name    : GlobalTheory.ResDeg.linear_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:01.910588+00:00
 -- url     : https://prove2.me/theorems/aab29fd8-2695-59c8-a4ee-84c2cb59b0f7

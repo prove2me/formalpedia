@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_32.Thm_GlobalTheory_RepCompare_trivAt_mul
 -- name    : GlobalTheory.RepCompare.trivAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:20:04.344084+00:00
 -- url     : https://prove2.me/theorems/0b321ba7-41f7-5b6b-95e3-c811935be650

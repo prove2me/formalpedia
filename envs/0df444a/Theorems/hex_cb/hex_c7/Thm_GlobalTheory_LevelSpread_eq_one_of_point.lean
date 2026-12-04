@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c7.Thm_GlobalTheory_LevelSpread_eq_one_of_point
 -- name    : GlobalTheory.LevelSpread.eq_one_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:05.642485+00:00
 -- url     : https://prove2.me/theorems/cbc78dd2-316d-50e3-86ae-3ba769f17abf

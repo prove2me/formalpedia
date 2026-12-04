@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_36.Thm_GlobalTheory_PairingLawZeroCounterexample_value_pow
 -- name    : GlobalTheory.PairingLawZeroCounterexample.value_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:55.533562+00:00
 -- url     : https://prove2.me/theorems/e33621f8-59b8-5791-a54e-8180080d4d04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_88.Thm_GlobalTheory_LowerHeckeEig_det_torus_indic
 -- name    : GlobalTheory.LowerHeckeEig.det_torus_indic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:14.601573+00:00
 -- url     : https://prove2.me/theorems/b488da27-33be-551b-b0c3-876f209a2dde

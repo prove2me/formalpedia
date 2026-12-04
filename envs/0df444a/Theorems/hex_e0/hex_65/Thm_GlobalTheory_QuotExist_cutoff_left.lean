@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_65.Thm_GlobalTheory_QuotExist_cutoff_left
 -- name    : GlobalTheory.QuotExist.cutoff_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:08.320422+00:00
 -- url     : https://prove2.me/theorems/e0650584-fdcd-56e9-a152-c9be1adfc21f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_44.Thm_GlobalTheory_AdSpan_pureTensorO_reF
 -- name    : GlobalTheory.AdSpan.pureTensorO_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:55:16.833736+00:00
 -- url     : https://prove2.me/theorems/d644e701-0383-51f6-ad87-cdbb50bc843f

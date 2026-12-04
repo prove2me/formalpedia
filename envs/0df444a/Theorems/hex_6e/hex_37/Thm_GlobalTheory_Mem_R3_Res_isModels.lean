@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_37.Thm_GlobalTheory_Mem_R3_Res_isModels
 -- name    : GlobalTheory.Mem.R3.Res.isModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:58.122758+00:00
 -- url     : https://prove2.me/theorems/6e378436-ddbb-514f-acfe-d9b4ab20806e

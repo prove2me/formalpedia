@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_de.Thm_GlobalTheory_LvT_Built_BarPass_act_zeta_mem
 -- name    : GlobalTheory.LvT.Built.BarPass.act_zeta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:10.327833+00:00
 -- url     : https://prove2.me/theorems/54decc0d-22e5-557c-bb32-271f3586b74f

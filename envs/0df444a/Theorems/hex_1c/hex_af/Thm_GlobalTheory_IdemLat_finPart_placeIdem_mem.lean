@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_af.Thm_GlobalTheory_IdemLat_finPart_placeIdem_mem
 -- name    : GlobalTheory.IdemLat.finPart_placeIdem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:44.029739+00:00
 -- url     : https://prove2.me/theorems/1caf6a8f-28fa-56c0-befb-20c0ad181ed1

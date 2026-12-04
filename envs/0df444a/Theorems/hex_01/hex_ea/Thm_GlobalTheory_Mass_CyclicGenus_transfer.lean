@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ea.Thm_GlobalTheory_Mass_CyclicGenus_transfer
 -- name    : GlobalTheory.Mass.CyclicGenus.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:52.854832+00:00
 -- url     : https://prove2.me/theorems/01ea0a02-4fb8-5f64-9b68-fda9f2e20b3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_38.Thm_GlobalTheory_NL_FreeEE_surj
 -- name    : GlobalTheory.NL.FreeEE.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:11.15089+00:00
 -- url     : https://prove2.me/theorems/88384dd7-fc44-554d-853c-b8cc8e45a424

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_af.Thm_PositivityTheory_ThK_isCompact_KAt
 -- name    : PositivityTheory.ThK.isCompact_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:31:14.08195+00:00
 -- url     : https://prove2.me/theorems/59af9e6f-75b6-5153-9123-9ee09d089f42

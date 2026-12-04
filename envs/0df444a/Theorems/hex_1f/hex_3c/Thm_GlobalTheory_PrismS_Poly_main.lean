@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3c.Thm_GlobalTheory_PrismS_Poly_main
 -- name    : GlobalTheory.PrismS.Poly.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:19.794921+00:00
 -- url     : https://prove2.me/theorems/1f3ca47d-85a6-5cf9-9eb7-81376451f034

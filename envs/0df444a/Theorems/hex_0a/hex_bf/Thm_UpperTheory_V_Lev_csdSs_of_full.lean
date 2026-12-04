@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bf.Thm_UpperTheory_V_Lev_csdSs_of_full
 -- name    : UpperTheory.V.Lev.csdSs_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:51:46.29715+00:00
 -- url     : https://prove2.me/theorems/0abfda6c-d641-5fbb-896f-1ae6872e63fb

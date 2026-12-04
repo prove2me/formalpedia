@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_23.Thm_Formalism_L2_SG_Pf_NcReal_JX_placeStep
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.placeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:48:59.095092+00:00
 -- url     : https://prove2.me/theorems/d72303ac-2bbf-5f0c-b2dd-aa7a58a3d761

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cf.Thm_GlobalTheory_WeilDeligne_WDRep_mono0Ine_tw
 -- name    : GlobalTheory.WeilDeligne.WDRep.mono0Ine_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:56.903534+00:00
 -- url     : https://prove2.me/theorems/21cfc555-53a8-5f5a-81d3-8b66fc620eb0

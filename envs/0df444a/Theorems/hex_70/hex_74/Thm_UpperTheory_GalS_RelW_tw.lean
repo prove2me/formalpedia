@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_74.Thm_UpperTheory_GalS_RelW_tw
 -- name    : UpperTheory.GalS.RelW.tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:39:14.370772+00:00
 -- url     : https://prove2.me/theorems/70742bcf-7985-588a-9116-ac78d62221ae

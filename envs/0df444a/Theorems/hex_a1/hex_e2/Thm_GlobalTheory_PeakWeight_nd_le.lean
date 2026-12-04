@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e2.Thm_GlobalTheory_PeakWeight_nd_le
 -- name    : GlobalTheory.PeakWeight.nd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:54.894057+00:00
 -- url     : https://prove2.me/theorems/a1e22a9c-4e73-5037-9930-e224c04a7416

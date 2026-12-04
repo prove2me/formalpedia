@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_65.Thm_GlobalTheory_Proof_NarrowJetMoments_conjP_notMem_rowSG
 -- name    : GlobalTheory.Proof.NarrowJetMoments.conjP_notMem_rowSG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:27:57.949246+00:00
 -- url     : https://prove2.me/theorems/e3650735-ee69-576d-99e7-b98c07a47b65

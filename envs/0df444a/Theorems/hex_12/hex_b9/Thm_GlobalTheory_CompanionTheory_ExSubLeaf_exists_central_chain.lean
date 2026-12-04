@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b9.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_exists_central_chain
 -- name    : GlobalTheory.CompanionTheory.ExSubLeaf.exists_central_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:40.353508+00:00
 -- url     : https://prove2.me/theorems/12b96731-ce09-592c-a238-dea2ae0b7829

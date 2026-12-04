@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_51.Thm_GlobalTheory_MomT_CocInt_hv_smul
 -- name    : GlobalTheory.MomT.CocInt.hv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:23.927766+00:00
 -- url     : https://prove2.me/theorems/01510156-d549-5225-94e6-a664b7d45f5d

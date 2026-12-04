@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d2.Thm_GlobalTheory_BCT_KapMul_isClosedEmbedding_unitsMap
 -- name    : GlobalTheory.BCT.KapMul.isClosedEmbedding_unitsMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:10.718289+00:00
 -- url     : https://prove2.me/theorems/54d213ad-66b4-5156-909f-caf8f15fab8a

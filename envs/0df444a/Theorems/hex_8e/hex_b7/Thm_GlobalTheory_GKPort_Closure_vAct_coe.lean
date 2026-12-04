@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b7.Thm_GlobalTheory_GKPort_Closure_vAct_coe
 -- name    : GlobalTheory.GKPort.Closure.vAct_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:57.117134+00:00
 -- url     : https://prove2.me/theorems/8eb74b97-6609-5c87-b5e2-2899a149ca71

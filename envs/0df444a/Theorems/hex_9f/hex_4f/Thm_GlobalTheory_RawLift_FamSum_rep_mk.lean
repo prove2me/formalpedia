@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4f.Thm_GlobalTheory_RawLift_FamSum_rep_mk
 -- name    : GlobalTheory.RawLift.FamSum.rep_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:31.983825+00:00
 -- url     : https://prove2.me/theorems/9f4f6f89-fbe1-548a-956f-76483a912bcb

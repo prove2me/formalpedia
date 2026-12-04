@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2e.Thm_GlobalTheory_LevelEquivCompare_reading_iff
 -- name    : GlobalTheory.LevelEquivCompare.reading_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:39.700149+00:00
 -- url     : https://prove2.me/theorems/cd2ef44a-a030-5ef4-bb71-28dbfc26d569

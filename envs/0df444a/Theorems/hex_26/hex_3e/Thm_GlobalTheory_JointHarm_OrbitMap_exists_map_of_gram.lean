@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3e.Thm_GlobalTheory_JointHarm_OrbitMap_exists_map_of_gram
 -- name    : GlobalTheory.JointHarm.OrbitMap.exists_map_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:36.029143+00:00
 -- url     : https://prove2.me/theorems/263e7ffc-d9bc-5c25-be8d-e9d5140b3667

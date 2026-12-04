@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_62.Thm_GlobalTheory_OneMapRefCompare_trace_value
 -- name    : GlobalTheory.OneMapRefCompare.trace_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:44:15.396487+00:00
 -- url     : https://prove2.me/theorems/c4629c67-3e1c-5b9a-9460-1b36db67dbea

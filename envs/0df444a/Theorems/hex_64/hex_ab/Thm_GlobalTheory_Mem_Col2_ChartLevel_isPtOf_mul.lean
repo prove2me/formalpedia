@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_GlobalTheory_Mem_Col2_ChartLevel_isPtOf_mul
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.isPtOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:26.867751+00:00
 -- url     : https://prove2.me/theorems/64ab1741-ff57-5424-bb28-61c4bb81443d

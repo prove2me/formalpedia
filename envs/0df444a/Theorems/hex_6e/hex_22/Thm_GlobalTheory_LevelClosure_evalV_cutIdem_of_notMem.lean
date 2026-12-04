@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_22.Thm_GlobalTheory_LevelClosure_evalV_cutIdem_of_notMem
 -- name    : GlobalTheory.LevelClosure.evalV_cutIdem_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:26.616094+00:00
 -- url     : https://prove2.me/theorems/6e2245d5-8a06-5588-8822-b6855d0feb97

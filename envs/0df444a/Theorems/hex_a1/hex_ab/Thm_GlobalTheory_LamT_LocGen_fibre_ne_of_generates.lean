@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ab.Thm_GlobalTheory_LamT_LocGen_fibre_ne_of_generates
 -- name    : GlobalTheory.LamT.LocGen.fibre_ne_of_generates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:20:44.625632+00:00
 -- url     : https://prove2.me/theorems/a1abc8e6-541b-52f5-8a47-a78b32c9711c

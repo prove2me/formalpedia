@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f8.Thm_GlobalTheory_LowRow_CompactDualCoef_frameInv_permFrame
 -- name    : GlobalTheory.LowRow.CompactDualCoef.frameInv_permFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:50.034485+00:00
 -- url     : https://prove2.me/theorems/36f8072c-c318-5b33-a105-096d0b007eab

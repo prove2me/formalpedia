@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_83.Thm_GlobalTheory_LTChar_char_cont
 -- name    : GlobalTheory.LTChar.char_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:39:22.573402+00:00
 -- url     : https://prove2.me/theorems/91839a99-1071-5435-a56c-9a527ed81d01

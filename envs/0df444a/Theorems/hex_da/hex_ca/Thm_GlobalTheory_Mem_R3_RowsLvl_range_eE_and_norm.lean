@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ca.Thm_GlobalTheory_Mem_R3_RowsLvl_range_eE_and_norm
 -- name    : GlobalTheory.Mem.R3.RowsLvl.range_eE_and_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:47.749813+00:00
 -- url     : https://prove2.me/theorems/dacab0d6-f453-55d0-a217-f548cace3861

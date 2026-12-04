@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_50.Thm_GlobalTheory_Mem_Col2_DetSpec_val_det_sub_one_lt
 -- name    : GlobalTheory.Mem.Col2.DetSpec.val_det_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:48.142573+00:00
 -- url     : https://prove2.me/theorems/93502be5-075e-50b6-a3a1-0f0cdaf3ab8f

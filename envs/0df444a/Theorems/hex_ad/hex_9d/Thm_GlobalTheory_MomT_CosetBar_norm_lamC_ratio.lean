@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9d.Thm_GlobalTheory_MomT_CosetBar_norm_lamC_ratio
 -- name    : GlobalTheory.MomT.CosetBar.norm_lamC_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:27.194882+00:00
 -- url     : https://prove2.me/theorems/ad9d9caa-051c-5009-92a9-701bf1c5ceb0

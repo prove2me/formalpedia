@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7b.Thm_GlobalTheory_Mass_CyclicGenus_Cyc_localise
 -- name    : GlobalTheory.Mass.CyclicGenus.Cyc.localise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:47.140482+00:00
 -- url     : https://prove2.me/theorems/f07b668f-9e4b-59b2-9b8c-30cfadb4bb43

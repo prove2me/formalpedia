@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cb.Thm_GlobalTheory_LieLin_exists_of_in
 -- name    : GlobalTheory.LieLin.exists_of_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:23.021486+00:00
 -- url     : https://prove2.me/theorems/ebcbab39-8d12-559d-8c36-d2076d5463c6

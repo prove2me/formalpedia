@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2b.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_conj_of_coprime
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.conj_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:54.180636+00:00
 -- url     : https://prove2.me/theorems/1a2b4bf1-41a3-5197-b82f-cbd0bacb09d9

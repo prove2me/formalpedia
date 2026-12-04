@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_07.Thm_Formalism_L2_KerInert_RepFrame_frameStd_of
 -- name    : Formalism.L2.KerInert.RepFrame.frameStd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:46.961777+00:00
 -- url     : https://prove2.me/theorems/3b07fbcd-cfd3-5e1b-9154-dab84cbc0f50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a8.Thm_Formalism_L2_SG_Pf_AllRowsEtAlg_eT_pos
 -- name    : Formalism.L2.SG.Pf.AllRowsEtAlg.eT_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:42.731988+00:00
 -- url     : https://prove2.me/theorems/a7a83904-a4d3-548f-8e54-01cdf79c3c09

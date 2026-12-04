@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_05.Thm_GlobalTheory_PtTie_addVal_eq_zero_of_pow_eq_one
 -- name    : GlobalTheory.PtTie.addVal_eq_zero_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:06.841579+00:00
 -- url     : https://prove2.me/theorems/8005cdb7-e6c8-582a-b03c-07884d1392b4

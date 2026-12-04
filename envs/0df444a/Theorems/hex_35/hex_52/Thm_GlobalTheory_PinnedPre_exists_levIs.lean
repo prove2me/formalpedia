@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_52.Thm_GlobalTheory_PinnedPre_exists_levIs
 -- name    : GlobalTheory.PinnedPre.exists_levIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:49:47.533474+00:00
 -- url     : https://prove2.me/theorems/355215b9-00e8-5d2d-9749-7bc736826b5c

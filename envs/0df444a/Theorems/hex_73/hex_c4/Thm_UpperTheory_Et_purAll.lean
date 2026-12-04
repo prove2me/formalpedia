@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c4.Thm_UpperTheory_Et_purAll
 -- name    : UpperTheory.Et.purAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:07:54.105207+00:00
 -- url     : https://prove2.me/theorems/73c402c4-00f1-54fe-92a1-ff589e6c061b

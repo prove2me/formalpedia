@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_90.Thm_GlobalTheory_ExpImage_Tail_tail
 -- name    : GlobalTheory.ExpImage.Tail.tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:43.395124+00:00
 -- url     : https://prove2.me/theorems/7990f569-f882-5c7a-ad08-39705bbeb7f3

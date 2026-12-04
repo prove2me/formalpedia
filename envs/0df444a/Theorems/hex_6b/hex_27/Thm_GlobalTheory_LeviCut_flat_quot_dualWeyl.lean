@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_27.Thm_GlobalTheory_LeviCut_flat_quot_dualWeyl
 -- name    : GlobalTheory.LeviCut.flat_quot_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:37.562641+00:00
 -- url     : https://prove2.me/theorems/6b27785d-86b6-573e-b0a7-69192eafe1f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7e.Thm_GlobalTheory_Mem_Col2_tdatAt_tied
 -- name    : GlobalTheory.Mem.Col2.tdatAt_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:48.641746+00:00
 -- url     : https://prove2.me/theorems/7d7eadbe-4f12-5fb5-bb5f-60e798a4da0d

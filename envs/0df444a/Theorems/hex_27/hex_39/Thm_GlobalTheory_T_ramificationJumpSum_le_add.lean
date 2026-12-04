@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_39.Thm_GlobalTheory_T_ramificationJumpSum_le_add
 -- name    : GlobalTheory.T.ramificationJumpSum_le_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:41.615581+00:00
 -- url     : https://prove2.me/theorems/27392b7b-7c15-59ee-93db-174ec45a1b58

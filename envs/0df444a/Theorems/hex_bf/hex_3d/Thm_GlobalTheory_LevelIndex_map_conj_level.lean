@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3d.Thm_GlobalTheory_LevelIndex_map_conj_level
 -- name    : GlobalTheory.LevelIndex.map_conj_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:00.920701+00:00
 -- url     : https://prove2.me/theorems/bf3da02c-22e6-543f-bda1-46727d249341

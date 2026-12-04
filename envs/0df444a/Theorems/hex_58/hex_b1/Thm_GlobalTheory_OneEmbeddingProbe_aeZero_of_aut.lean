@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b1.Thm_GlobalTheory_OneEmbeddingProbe_aeZero_of_aut
 -- name    : GlobalTheory.OneEmbeddingProbe.aeZero_of_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:13.347802+00:00
 -- url     : https://prove2.me/theorems/58b10509-e2af-5c85-ae98-67e8f09c1365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a3.Thm_GlobalTheory_RowRegAlg_nodup_int_shift
 -- name    : GlobalTheory.RowRegAlg.nodup_int_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:01.094576+00:00
 -- url     : https://prove2.me/theorems/fea37a4a-34ce-500a-b5b7-b967946cc218

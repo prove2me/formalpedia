@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_62.Thm_GlobalTheory_PMon_Model_no_neg
 -- name    : GlobalTheory.PMon.Model.no_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:43.712607+00:00
 -- url     : https://prove2.me/theorems/516250ca-05f6-5aff-ac99-036a75c9b283

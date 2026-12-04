@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ce.Thm_GlobalTheory_AdIsom_dual_hat_lat
 -- name    : GlobalTheory.AdIsom.dual_hat_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:28.31239+00:00
 -- url     : https://prove2.me/theorems/4cce6d60-eeb1-5c14-9b48-24ebb3b039fa

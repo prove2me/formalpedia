@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_93.Thm_GlobalTheory_Mem_Col2_DetSpec_val_det_le
 -- name    : GlobalTheory.Mem.Col2.DetSpec.val_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:43.061596+00:00
 -- url     : https://prove2.me/theorems/fe938790-694c-58ab-9811-62e389e0b229

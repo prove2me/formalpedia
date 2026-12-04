@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_44.Thm_GlobalTheory_PartDims_fixed_of_killed
 -- name    : GlobalTheory.PartDims.fixed_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:19.152329+00:00
 -- url     : https://prove2.me/theorems/b544a7c9-6b4d-5d77-bc19-94de5f46482e

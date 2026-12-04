@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6d.Thm_GlobalTheory_OneOrder_exists_jetAt
 -- name    : GlobalTheory.OneOrder.exists_jetAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:18.126091+00:00
 -- url     : https://prove2.me/theorems/fc6d288d-383c-57e7-b4a3-6f8f0e0f4a91

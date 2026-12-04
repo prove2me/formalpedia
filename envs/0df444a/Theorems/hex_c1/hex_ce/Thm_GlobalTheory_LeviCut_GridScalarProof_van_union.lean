@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ce.Thm_GlobalTheory_LeviCut_GridScalarProof_van_union
 -- name    : GlobalTheory.LeviCut.GridScalarProof.van_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:05.331755+00:00
 -- url     : https://prove2.me/theorems/c1ce0209-ec7c-573b-89f9-a6dd341d0597

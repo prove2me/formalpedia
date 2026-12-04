@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_dc.Thm_GroundTheory_Automorphic_CuspidalSpectrum_coeFn_cuspToL2
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.coeFn_cuspToL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:08:58.435485+00:00
 -- url     : https://prove2.me/theorems/addc1b08-c85b-50e6-a660-e5a6b9871cee

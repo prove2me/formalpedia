@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2a.Thm_GroundTheory_ProfCoh_exists_infLocalTransition_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_infLocalTransition_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:38.654526+00:00
 -- url     : https://prove2.me/theorems/f32a54e8-b540-5235-9e22-e9dff2bec981

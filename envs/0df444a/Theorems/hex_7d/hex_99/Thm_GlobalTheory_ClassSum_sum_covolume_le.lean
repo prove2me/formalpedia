@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_99.Thm_GlobalTheory_ClassSum_sum_covolume_le
 -- name    : GlobalTheory.ClassSum.sum_covolume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:07:49.293589+00:00
 -- url     : https://prove2.me/theorems/7d9969c1-4937-5bb6-8990-305b0f8d596d

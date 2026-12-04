@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_04.Thm_GlobalTheory_Closing_closing_at_record
 -- name    : GlobalTheory.Closing.closing_at_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:35:38.114308+00:00
 -- url     : https://prove2.me/theorems/5e048284-3c5e-54e2-9a15-8c5245b84eea

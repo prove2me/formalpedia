@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_ResExists_proof_bda0281caf9c
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_ResExists_proof_bda0281caf9c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:08:43.855036+00:00
 -- url     : https://prove2.me/theorems/d27b15df-04e2-5243-9583-b3f6f85b01c2

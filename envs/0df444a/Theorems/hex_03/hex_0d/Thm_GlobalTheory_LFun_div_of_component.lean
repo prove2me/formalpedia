@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0d.Thm_GlobalTheory_LFun_div_of_component
 -- name    : GlobalTheory.LFun.div_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:03.085641+00:00
 -- url     : https://prove2.me/theorems/030dd9e1-6af0-551b-86d9-440401f39297

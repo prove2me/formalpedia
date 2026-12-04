@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_63.Thm_GlobalTheory_CellFirstDet_cellEquiv_act
 -- name    : GlobalTheory.CellFirstDet.cellEquiv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:39:11.261854+00:00
 -- url     : https://prove2.me/theorems/626321ed-a10c-5fdc-a26c-3c715afaa75e

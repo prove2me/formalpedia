@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_02.Thm_GlobalTheory_MomT_HalfIncl_mem_of_loc
 -- name    : GlobalTheory.MomT.HalfIncl.mem_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:07.409843+00:00
 -- url     : https://prove2.me/theorems/6e028d7b-33b4-5367-8218-49bfca2d5aae

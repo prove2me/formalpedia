@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e8.Thm_GlobalTheory_Per_DdREqDcris_record_caseA
 -- name    : GlobalTheory.Per.DdREqDcris.record_caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:49.686478+00:00
 -- url     : https://prove2.me/theorems/22e80de8-2e81-50c5-b42f-9f4660591a84

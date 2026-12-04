@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e5.Thm_GlobalTheory_DiscSMO_IsTensorOf_deriv
 -- name    : GlobalTheory.DiscSMO.IsTensorOf.deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:34:45.027132+00:00
 -- url     : https://prove2.me/theorems/4be50bbe-7708-56ea-9e9e-4c345d9ff6e7

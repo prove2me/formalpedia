@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2b.Thm_GlobalTheory_LvT_Built_ValLat_localization_kerAt_eq
 -- name    : GlobalTheory.LvT.Built.ValLat.localization_kerAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:48.608669+00:00
 -- url     : https://prove2.me/theorems/772b33a5-f721-5b82-a316-1fd8b10be390

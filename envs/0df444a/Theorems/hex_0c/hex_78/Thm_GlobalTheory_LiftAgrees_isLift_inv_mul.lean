@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_78.Thm_GlobalTheory_LiftAgrees_isLift_inv_mul
 -- name    : GlobalTheory.LiftAgrees.isLift_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:46.028369+00:00
 -- url     : https://prove2.me/theorems/0c78ce22-a216-58d1-be0a-f3c7c0636c58

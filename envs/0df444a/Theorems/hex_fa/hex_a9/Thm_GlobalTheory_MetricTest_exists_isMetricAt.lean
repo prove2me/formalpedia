@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a9.Thm_GlobalTheory_MetricTest_exists_isMetricAt
 -- name    : GlobalTheory.MetricTest.exists_isMetricAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:55.780593+00:00
 -- url     : https://prove2.me/theorems/faa9a000-7c5c-536c-9b45-0bd10663806b

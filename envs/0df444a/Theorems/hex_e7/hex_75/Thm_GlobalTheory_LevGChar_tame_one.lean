@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_75.Thm_GlobalTheory_LevGChar_tame_one
 -- name    : GlobalTheory.LevGChar.tame_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:20.319006+00:00
 -- url     : https://prove2.me/theorems/e7752671-f132-5670-8096-c40a81fe3ad2

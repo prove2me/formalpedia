@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9d.Thm_GlobalTheory_PsCo_PcEF_avg_inner_map
 -- name    : GlobalTheory.PsCo.PcEF.avg_inner_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:52:37.471606+00:00
 -- url     : https://prove2.me/theorems/859df4a0-0e8e-5e03-b114-1ac0253b5786

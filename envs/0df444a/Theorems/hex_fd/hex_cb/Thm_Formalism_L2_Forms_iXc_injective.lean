@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cb.Thm_Formalism_L2_Forms_iXc_injective
 -- name    : Formalism.L2.Forms.iXc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:16:16.532147+00:00
 -- url     : https://prove2.me/theorems/fdcb3782-5c0f-5ce9-9b1b-5199cf507b7f

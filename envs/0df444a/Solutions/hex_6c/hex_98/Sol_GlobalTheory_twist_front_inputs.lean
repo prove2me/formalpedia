@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.twist_front_inputs
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T12:50:53.820484+00:00
+-- url     : https://prove2.me/submissions/8d47b614-d6ce-4a60-a183-92540a70865c
+
+import Mathlib
+import Definitions.hex_95.hex_e9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsPrimitiveRootPow_85cddf4c39d1fc1a
+import Definitions.hex_21.hex_6c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CohDimTwoLocalOfLocalFiniteness_b2c2e165733ad400
+import Definitions.hex_8b.hex_b2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsCoprimePowOfMemIneKer_d346f247f6a3e155
+import Definitions.hex_8d.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsIdealsPrimeToEqSpan_24d5071d8cd4efff
+import Definitions.hex_73.hex_45.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevOpenNormalIffDegreeOne_e5bb70bc307b329d
+import Definitions.hex_9c.hex_da.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne
+import Definitions.hex_07.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_LengthEqLengthInvariantsOfTorsionLevels
+import Definitions.hex_d6.hex_be.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistFrontInputs
+import Theorems.hex_c3.hex_92.Thm_GlobalTheory_Published_GlobalArtinReciprocity_rayCharacterArtin
+import Theorems.hex_66.hex_62.Thm_GlobalTheory_Published_PoitouTateDuality_cohDimTwoGlobal
+import Theorems.hex_05.hex_cc.Thm_GlobalTheory_Published_PoitouTateDuality_totallyComplex
+import Theorems.hex_4d.hex_40.Thm_GlobalTheory_Published_TameLocal_of_duality
+import Theorems.hex_fe.hex_26.Thm_GlobalTheory_Published_cheb_holds
+import Theorems.hex_5d.hex_75.Thm_GlobalTheory_Published_cohDimTwoLocal_of_localFiniteness
+import Theorems.hex_a0.hex_45.Thm_GlobalTheory_TateLimit_twist_cohomology_inputs
+import Theorems.hex_6d.hex_31.Thm_P2M_GlobalTheory_Published_chebotarevDegreeOne__50981e18e528
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory.Gal Formalism.GaloisCohomology GlobalTheory.Published
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : PoitouTateDuality → LocalFiniteness → LocalTateDuality → LocalFinitenessK → LocalTateDualityK → LocalEulerCharK → GlobalArtinReciprocity → GlobalTheory.TwSys.Cheb ∧ ChebotarevDegreeOne ∧ ChebotarevOpenNormal ∧ PoitouTateTotallyComplex ∧ CohDimTwo ∧ TameLocal ∧ Formalism.MainNotions.BlochKatoReduction.Gen.ArchimedeanSignatureMatching ∧ RayCharacterArtin :=
+  fun hP hF hT a b c hA => ⟨cheb_holds, chebotarevDegreeOne', cheb_holds, hP.totallyComplex, ⟨hP.cohDimTwoGlobal, cohDimTwoLocal_of_localFiniteness hF⟩, TameLocal_of_duality hT, (GlobalTheory.TateLimit.twist_cohomology_inputs hP a b c).1, hA.rayCharacterArtin⟩
+end GlobalTheory

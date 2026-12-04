@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5c.Thm_GlobalTheory_NL_FreeEE_step_surj
 -- name    : GlobalTheory.NL.FreeEE.step_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:07.553527+00:00
 -- url     : https://prove2.me/theorems/555ce0df-910c-5ac9-b7fb-6326ab96a6ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_32.Thm_GlobalTheory_SmVec_GelfScalar_linAdjOn_zero
 -- name    : GlobalTheory.SmVec.GelfScalar.linAdjOn_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:35:35.618615+00:00
 -- url     : https://prove2.me/theorems/e032e1b2-e622-5e5c-810b-a62db2927344

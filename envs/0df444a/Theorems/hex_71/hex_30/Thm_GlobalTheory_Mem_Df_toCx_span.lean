@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_30.Thm_GlobalTheory_Mem_Df_toCx_span
 -- name    : GlobalTheory.Mem.Df.toCx_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:44.03258+00:00
 -- url     : https://prove2.me/theorems/7130a495-ef1a-5b34-9425-988b26881cbe

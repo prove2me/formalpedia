@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e9.Thm_GlobalTheory_LevOrbit_smul_top_comap
 -- name    : GlobalTheory.LevOrbit.smul_top_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:24.702165+00:00
 -- url     : https://prove2.me/theorems/a5e93b2b-3ad2-5929-b85b-2901a600a381

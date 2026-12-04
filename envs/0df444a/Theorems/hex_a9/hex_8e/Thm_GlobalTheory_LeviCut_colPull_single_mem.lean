@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8e.Thm_GlobalTheory_LeviCut_colPull_single_mem
 -- name    : GlobalTheory.LeviCut.colPull_single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:28.386003+00:00
 -- url     : https://prove2.me/theorems/a98ebe15-762b-56e4-ab92-747f66b6f97b

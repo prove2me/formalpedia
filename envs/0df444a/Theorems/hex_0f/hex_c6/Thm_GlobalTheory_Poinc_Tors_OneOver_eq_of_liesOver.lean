@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c6.Thm_GlobalTheory_Poinc_Tors_OneOver_eq_of_liesOver
 -- name    : GlobalTheory.Poinc.Tors.OneOver.eq_of_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:57:51.372148+00:00
 -- url     : https://prove2.me/theorems/0fc6d6ff-e77c-515b-b2e3-9cbb00238580

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1b.Thm_Formalism_L2_KerInert_MC_exp_eq
 -- name    : Formalism.L2.KerInert.MC.exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:10.588817+00:00
 -- url     : https://prove2.me/theorems/a41bed8a-10f7-5e8a-afcb-cb8b2c058f3a

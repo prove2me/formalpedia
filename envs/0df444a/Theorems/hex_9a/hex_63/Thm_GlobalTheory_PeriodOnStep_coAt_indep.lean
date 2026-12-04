@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_63.Thm_GlobalTheory_PeriodOnStep_coAt_indep
 -- name    : GlobalTheory.PeriodOnStep.coAt_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:14.605955+00:00
 -- url     : https://prove2.me/theorems/9a6332a1-d334-5feb-86f8-cb6ebbd705b6

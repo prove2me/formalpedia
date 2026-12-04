@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b4.Thm_GlobalTheory_TypePrimeEta_val_cardG0g_le
 -- name    : GlobalTheory.TypePrimeEta.val_cardG0g_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:08.446234+00:00
 -- url     : https://prove2.me/theorems/00b487e0-43a6-59e1-9fe8-e29c6db72423

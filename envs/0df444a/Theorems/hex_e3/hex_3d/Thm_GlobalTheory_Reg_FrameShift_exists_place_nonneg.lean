@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3d.Thm_GlobalTheory_Reg_FrameShift_exists_place_nonneg
 -- name    : GlobalTheory.Reg.FrameShift.exists_place_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:32.949813+00:00
 -- url     : https://prove2.me/theorems/e33d250d-752a-5520-bb7a-73d6f742a06f

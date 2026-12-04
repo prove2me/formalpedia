@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_P2M_CompanionTheory_WaveGrid_grid__le_ce736726f7bd
 -- name    : P2M_CompanionTheory_WaveGrid_grid__le_ce736726f7bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:33.335002+00:00
 -- url     : https://prove2.me/theorems/495fbc98-2809-5c0c-babd-c87fa00340e9

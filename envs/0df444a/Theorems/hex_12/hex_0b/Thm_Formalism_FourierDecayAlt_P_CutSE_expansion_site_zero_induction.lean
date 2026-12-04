@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutSE_expansion_site_zero_induction
 -- name    : Formalism.FourierDecayAlt.P.CutSE.expansion_site_zero_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:17.793488+00:00
 -- url     : https://prove2.me/theorems/120ba8a0-ddb6-5875-b6e9-710588cb35cb

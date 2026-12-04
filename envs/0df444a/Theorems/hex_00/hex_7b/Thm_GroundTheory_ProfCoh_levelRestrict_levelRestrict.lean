@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7b.Thm_GroundTheory_ProfCoh_levelRestrict_levelRestrict
 -- name    : GroundTheory.ProfCoh.levelRestrict_levelRestrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:47.848614+00:00
 -- url     : https://prove2.me/theorems/007bc7ea-6656-596c-b70c-ebb86685e5ec

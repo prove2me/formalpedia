@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3e.Thm_GlobalTheory_MomT_IdxBound_smul_mem_per
 -- name    : GlobalTheory.MomT.IdxBound.smul_mem_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:55.892604+00:00
 -- url     : https://prove2.me/theorems/3d3e23ce-a60c-51f9-bfbf-befb39a9be4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e8.Thm_GlobalTheory_WinLift_NilF_map_inv_transpose_blk
 -- name    : GlobalTheory.WinLift.NilF.map_inv_transpose_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:45.662904+00:00
 -- url     : https://prove2.me/theorems/30e83daa-eca5-5bf3-a230-9596220da8e5

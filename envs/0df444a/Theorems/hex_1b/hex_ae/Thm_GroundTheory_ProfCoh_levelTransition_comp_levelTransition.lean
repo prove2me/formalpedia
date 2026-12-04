@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ae.Thm_GroundTheory_ProfCoh_levelTransition_comp_levelTransition
 -- name    : GroundTheory.ProfCoh.levelTransition_comp_levelTransition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:15.265947+00:00
 -- url     : https://prove2.me/theorems/1bae5e27-5f6c-55a4-a744-4fac9b3a249b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5a.Thm_GlobalTheory_RecDict_genus_traceIdeal
 -- name    : GlobalTheory.RecDict.genus_traceIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:33.806501+00:00
 -- url     : https://prove2.me/theorems/b95ac441-5951-5d16-8266-a3d05a33c558

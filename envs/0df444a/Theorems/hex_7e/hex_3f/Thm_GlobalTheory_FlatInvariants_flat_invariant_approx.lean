@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3f.Thm_GlobalTheory_FlatInvariants_flat_invariant_approx
 -- name    : GlobalTheory.FlatInvariants.flat_invariant_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:40:47.893723+00:00
 -- url     : https://prove2.me/theorems/7e3fa799-26c0-5385-8039-fb9bf64c6f36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0a.Thm_GlobalTheory_MomT_CosetSum_per_smul
 -- name    : GlobalTheory.MomT.CosetSum.per_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:53.322551+00:00
 -- url     : https://prove2.me/theorems/780a9179-d2cd-518a-8167-ee9171b64288

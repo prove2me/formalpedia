@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cd.Thm_GlobalTheory_LvT_StabOrder_exists_embed_deco
 -- name    : GlobalTheory.LvT.StabOrder.exists_embed_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:17.603923+00:00
 -- url     : https://prove2.me/theorems/37cd6b58-e1c2-5303-8acc-5be2cccf91ab

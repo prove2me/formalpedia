@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_GlobalTheory_T_exists_finiteAdelic_element_marking_component
 -- name    : GlobalTheory.T.exists_finiteAdelic_element_marking_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:29.612295+00:00
 -- url     : https://prove2.me/theorems/24b40e57-2c1d-53ac-9487-b895f0e37ec1

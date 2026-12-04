@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9a.Thm_GlobalTheory_Mem_R3_DTheta_stepLev_change
 -- name    : GlobalTheory.Mem.R3.DTheta.stepLev_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:57.83504+00:00
 -- url     : https://prove2.me/theorems/149a0d41-aa45-5a74-98d3-3d8f0a2d39a8

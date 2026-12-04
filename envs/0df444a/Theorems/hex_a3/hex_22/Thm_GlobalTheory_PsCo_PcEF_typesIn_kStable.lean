@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_22.Thm_GlobalTheory_PsCo_PcEF_typesIn_kStable
 -- name    : GlobalTheory.PsCo.PcEF.typesIn_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:53.882484+00:00
 -- url     : https://prove2.me/theorems/a3228ebd-36ae-5777-94b5-6ee9ebf1dd6d

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:03:16.382368+00:00
 -- url     : https://prove2.me/theorems/610316c2-9f28-56b4-9acf-3effb99f6358
 -- title:
---   Luckner–Philpott Theorem 1: infinitely many $[0,\infty)$-translated unit sensitive primes
+--   Luckner and Philpott Theorem 1: infinitely many translated unit sensitive primes (shifts in [0, ∞))
 -- statement:
 --   Let $A=124703827160493827160493827160493827160493827160493827035790$ and $B=41459060189171787548442999328384678040412832671445258454633$. There are infinitely many primes $p=Am+B$ ($m\ge0$) that are $[0,\infty)$-translated unit sensitive.
 --

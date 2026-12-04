@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_GlobalTheory_T_isOpen_isCompact_parahoric_GL_completion
 -- name    : GlobalTheory.T.isOpen_isCompact_parahoric_GL_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:23.163512+00:00
 -- url     : https://prove2.me/theorems/c9f3f66f-4b0a-58a6-962d-cfae2549f319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_31.Thm_GlobalTheory_Hk3_VacPhase_locH_sub_trace_mem
 -- name    : GlobalTheory.Hk3.VacPhase.locH_sub_trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:45.91959+00:00
 -- url     : https://prove2.me/theorems/19319904-e063-5139-81aa-b3b7d8652131

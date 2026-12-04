@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c1.Thm_GlobalTheory_OneGenerator_transport_level
 -- name    : GlobalTheory.OneGenerator.transport_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:47.267996+00:00
 -- url     : https://prove2.me/theorems/3bc1978e-f595-504e-90dc-fb1940b5f484

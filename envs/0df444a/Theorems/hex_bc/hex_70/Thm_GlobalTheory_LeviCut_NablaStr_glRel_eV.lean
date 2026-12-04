@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_70.Thm_GlobalTheory_LeviCut_NablaStr_glRel_eV
 -- name    : GlobalTheory.LeviCut.NablaStr.glRel_eV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:57.401009+00:00
 -- url     : https://prove2.me/theorems/bc70f55a-e631-5dd8-bbbf-bb08b3cfaba9

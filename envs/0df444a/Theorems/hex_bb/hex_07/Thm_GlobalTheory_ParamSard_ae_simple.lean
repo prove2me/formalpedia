@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_07.Thm_GlobalTheory_ParamSard_ae_simple
 -- name    : GlobalTheory.ParamSard.ae_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:47.652642+00:00
 -- url     : https://prove2.me/theorems/bb07b9c1-20dd-5a23-bfa6-7e2d67b3dfdf

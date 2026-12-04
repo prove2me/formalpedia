@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_08.Thm_GlobalTheory_OneMapAllCompare_first_iff
 -- name    : GlobalTheory.OneMapAllCompare.first_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:22.232917+00:00
 -- url     : https://prove2.me/theorems/4a08774b-f3bc-5ca4-a6de-8023fba8513d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b8.Thm_PositivityTheory_ThKG_Tow_Stab_exists_section
 -- name    : PositivityTheory.ThKG.Tow.Stab.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:38.177325+00:00
 -- url     : https://prove2.me/theorems/eab820cf-98c3-569f-9405-55ae5f349ece

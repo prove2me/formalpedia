@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f8.Thm_GlobalTheory_LevelEquivCompare_mem_cusp_of_isBC
 -- name    : GlobalTheory.LevelEquivCompare.mem_cusp_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:59.73106+00:00
 -- url     : https://prove2.me/theorems/adf88165-7693-5e75-8c04-8db69c18f364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_53.Thm_GlobalTheory_PMon_BdRTied_fil_act
 -- name    : GlobalTheory.PMon.BdRTied.fil_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:21.573706+00:00
 -- url     : https://prove2.me/theorems/4753e638-bea6-59bf-b2cd-129fb78e68c2

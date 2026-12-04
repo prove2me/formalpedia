@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_kfour_auxEx
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.auxEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:16.39681+00:00
 -- url     : https://prove2.me/theorems/69d5aca2-9a0c-52ec-9e06-4d0def695163

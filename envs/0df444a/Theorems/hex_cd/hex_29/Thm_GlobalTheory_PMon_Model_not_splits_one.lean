@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_29.Thm_GlobalTheory_PMon_Model_not_splits_one
 -- name    : GlobalTheory.PMon.Model.not_splits_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:30.494844+00:00
 -- url     : https://prove2.me/theorems/cd29c5e6-edca-5645-aada-5843f55c579d

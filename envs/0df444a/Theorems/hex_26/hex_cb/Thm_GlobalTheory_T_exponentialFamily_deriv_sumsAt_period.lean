@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cb.Thm_GlobalTheory_T_exponentialFamily_deriv_sumsAt_period
 -- name    : GlobalTheory.T.exponentialFamily_deriv_sumsAt_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:59:24.893526+00:00
 -- url     : https://prove2.me/theorems/26cbe16c-edae-59b6-b094-ea99e6c4dd5a

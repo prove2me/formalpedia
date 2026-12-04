@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0f.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_dZb_sm
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.dZb_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:03.253488+00:00
 -- url     : https://prove2.me/theorems/660f1eda-09d5-5ee7-927a-19b005e9ca28

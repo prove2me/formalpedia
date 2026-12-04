@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_UpperTheory_TP_RP_dual_eq_top_of_sep
 -- name    : UpperTheory.TP.RP.dual_eq_top_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:04:29.586689+00:00
 -- url     : https://prove2.me/theorems/383a58e0-bca7-5a54-8d72-829166947bcb

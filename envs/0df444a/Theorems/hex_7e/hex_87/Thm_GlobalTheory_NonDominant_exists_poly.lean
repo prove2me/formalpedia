@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_87.Thm_GlobalTheory_NonDominant_exists_poly
 -- name    : GlobalTheory.NonDominant.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:05.197488+00:00
 -- url     : https://prove2.me/theorems/7e87a5fe-dda4-5d30-bcb3-dc1598a3aab4

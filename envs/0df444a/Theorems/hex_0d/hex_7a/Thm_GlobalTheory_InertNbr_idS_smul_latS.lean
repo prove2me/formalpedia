@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_InertNbr_idS_smul_latS
 -- name    : GlobalTheory.InertNbr.idS_smul_latS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:11.953754+00:00
 -- url     : https://prove2.me/theorems/0d7a0ef9-a0f4-5ea1-9c2a-aedab7c0cf34

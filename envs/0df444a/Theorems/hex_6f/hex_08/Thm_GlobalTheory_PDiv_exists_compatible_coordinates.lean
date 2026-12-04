@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_08.Thm_GlobalTheory_PDiv_exists_compatible_coordinates
 -- name    : GlobalTheory.PDiv.exists_compatible_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:59.645345+00:00
 -- url     : https://prove2.me/theorems/6f083a1f-2b29-51e1-be60-3126f7ae0841

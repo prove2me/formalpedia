@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_66.Thm_GlobalTheory_LatSplit_latLoc_fg
 -- name    : GlobalTheory.LatSplit.latLoc_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:52.66149+00:00
 -- url     : https://prove2.me/theorems/db660898-4d0a-5a18-893e-c023edd56537

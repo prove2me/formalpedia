@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4f.Thm_GroundTheory_ProfCoh_isIsoModCoprime_cohomologyMap_f
 -- name    : GroundTheory.ProfCoh.isIsoModCoprime_cohomologyMap_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:15.058662+00:00
 -- url     : https://prove2.me/theorems/9e4f1b8d-9b95-55a8-92dc-43768198d31d

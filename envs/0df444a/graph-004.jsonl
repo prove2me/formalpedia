@@ -3062,7 +3062,7 @@
 {"parent": "ClearingUnique_Cycles_Model", "child": "ClearingUnique_Cycles_Network", "via": ["statement"]}
 {"parent": "CleveDiVincenzo.Schumacher.eq_21", "child": "CleveDiVincenzo_Schumacher_schumacher", "via": ["solution", "statement"]}
 {"parent": "CleveDiVincenzo.Schumacher.eq_23", "child": "CleveDiVincenzo_Schumacher_schumacher", "via": ["solution", "statement"]}
-{"parent": "CleveDiVincenzo.Schumacher.eq_9", "child": "CleveDiVincenzo_Schumacher_schumacher", "via": ["statement"]}
+{"parent": "CleveDiVincenzo.Schumacher.eq_9", "child": "CleveDiVincenzo_Schumacher_schumacher", "via": ["solution", "statement"]}
 {"parent": "CleveDiVincenzo.Schumacher.final_inverse_correct", "child": "CleveDiVincenzo_Schumacher_finalProg", "via": ["statement"]}
 {"parent": "CleveDiVincenzo.Schumacher.final_inverse_correct", "child": "CleveDiVincenzo_Schumacher_schumacher", "via": ["statement"]}
 {"parent": "CleveDiVincenzo.Schumacher.final_inverse_correct", "child": "CleveDiVincenzo_Schumacher_trunc", "via": ["statement"]}
@@ -16385,7 +16385,7 @@
 {"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_IsPath", "via": ["statement"]}
 {"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_SectorUniversal", "via": ["statement"]}
 {"parent": "CollectiveDFS.mix_partner_su2", "child": "CollectiveDFS_pathSpace", "via": ["statement"]}
-{"parent": "CollectiveDFS.partial_casimir_commute", "child": "CollectiveDFS_partialS", "via": ["statement"]}
+{"parent": "CollectiveDFS.partial_casimir_commute", "child": "CollectiveDFS_partialS", "via": ["solution", "statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_IsPath", "via": ["statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalJ", "via": ["statement"]}
 {"parent": "CollectiveDFS.path_basis", "child": "CollectiveDFS_LegalM", "via": ["statement"]}
@@ -16674,8 +16674,8 @@
 {"parent": "CombOpt.MatroidPolytope.greedy_optimal_iff_isMatroid", "child": "CombOpt_MatroidPolytope_IsMaxWeightIndep", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidPolytope.isMaxWeightIndep_iff", "child": "CombOpt_MatroidPolytope_IsMatroid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidPolytope.isMaxWeightIndep_iff", "child": "CombOpt_MatroidPolytope_IsMaxWeightIndep", "via": ["solution", "statement"]}
-{"parent": "CombOpt.MatroidPolytope.matchingIndep_isMatroid", "child": "CombOpt_MatroidPolytope_Graph_matchingIndep", "via": ["statement"]}
-{"parent": "CombOpt.MatroidPolytope.matchingIndep_isMatroid", "child": "CombOpt_MatroidPolytope_IsMatroid", "via": ["statement"]}
+{"parent": "CombOpt.MatroidPolytope.matchingIndep_isMatroid", "child": "CombOpt_MatroidPolytope_Graph_matchingIndep", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidPolytope.matchingIndep_isMatroid", "child": "CombOpt_MatroidPolytope_IsMatroid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidPolytope.maxWeightBasis_iff", "child": "CombOpt_MatroidPolytope_IsMatroid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidPolytope.maxWeightBasis_iff", "child": "CombOpt_MatroidPolytope_weight", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.exists_integral_dual", "child": "CombOpt_MinCostFlow_Digraph_IsOptimalDual", "via": ["statement"]}
@@ -30373,7 +30373,7 @@
 {"parent": "CompositeLB.DetLip.lemma_3", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetLip.query_count", "child": "CompositeLB_DetLip_Model", "via": ["statement"]}
 {"parent": "CompositeLB.DetLip.suboptimality_bound", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
-{"parent": "CompositeLB.DetLip.theorem_1", "child": "CompositeLB_DetLip_Model", "via": ["statement"]}
+{"parent": "CompositeLB.DetLip.theorem_1", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.avgF_closed_form", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.final_count", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.ratio_bound", "child": "CompositeLB_DetSC_HardInstance", "via": ["statement"]}
@@ -93142,7 +93142,7 @@
 {"parent": "CycleCanceling_MinMean_Supplement_CancelTighten", "child": "CycleCanceling_MinMean_Supplement_Admissible", "via": ["statement"]}
 {"parent": "CycleCanceling_MinMean_Supplement_CancelTighten", "child": "CycleCanceling_MinMean_Supplement_PairError", "via": ["statement"]}
 {"parent": "CycleCanceling_MinMean_Supplement_PairError", "child": "CycleCanceling_MinMean_EpsOptimal", "via": ["statement"]}
-{"parent": "CycleLengthsExp.BetaGraph.arithmetic_p17", "child": "CycleLengthsExp_BetaGraph_Setting", "via": ["statement"]}
+{"parent": "CycleLengthsExp.BetaGraph.arithmetic_p17", "child": "CycleLengthsExp_BetaGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "CycleLengthsExp.BetaGraph.condition_1_claim_1", "child": "CycleLengthsExp_BetaGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "CycleLengthsExp.BetaGraph.condition_1_claim_2", "child": "CycleLengthsExp_BetaGraph_Setting", "via": ["solution", "statement"]}
 {"parent": "CycleLengthsExp.BetaGraph.cycle_of_copy", "child": "CycleLengthsExp_BetaGraph_Setting", "via": ["statement"]}

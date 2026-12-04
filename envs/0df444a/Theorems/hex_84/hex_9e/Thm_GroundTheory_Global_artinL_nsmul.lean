@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9e.Thm_GroundTheory_Global_artinL_nsmul
 -- name    : GroundTheory.Global.artinL_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:51.524863+00:00
 -- url     : https://prove2.me/theorems/849ea634-a3f3-5bc7-b869-accd50ad43a4

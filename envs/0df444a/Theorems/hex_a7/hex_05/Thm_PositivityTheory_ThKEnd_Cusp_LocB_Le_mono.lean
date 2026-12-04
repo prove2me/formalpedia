@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_05.Thm_PositivityTheory_ThKEnd_Cusp_LocB_Le_mono
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.Le.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:21.921184+00:00
 -- url     : https://prove2.me/theorems/a7050183-c612-577b-9464-1e7f71c4d8d4

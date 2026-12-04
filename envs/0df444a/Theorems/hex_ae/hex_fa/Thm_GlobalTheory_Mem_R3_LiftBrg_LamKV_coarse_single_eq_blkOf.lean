@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fa.Thm_GlobalTheory_Mem_R3_LiftBrg_LamKV_coarse_single_eq_blkOf
 -- name    : GlobalTheory.Mem.R3.LiftBrg.LamKV.coarse_single_eq_blkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:10:57.127565+00:00
 -- url     : https://prove2.me/theorems/aefaaecd-0eeb-5f46-b489-2d204241f013

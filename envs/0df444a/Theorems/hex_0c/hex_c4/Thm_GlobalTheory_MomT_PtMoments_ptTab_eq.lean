@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c4.Thm_GlobalTheory_MomT_PtMoments_ptTab_eq
 -- name    : GlobalTheory.MomT.PtMoments.ptTab_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:58.058402+00:00
 -- url     : https://prove2.me/theorems/0cc45455-821b-54ee-a01a-6918824352df

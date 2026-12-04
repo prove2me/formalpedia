@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ae.Thm_GroundTheory_Automorphic_AutomorphicForm_inner_aeval_map_rel
 -- name    : GroundTheory.Automorphic.AutomorphicForm.inner_aeval_map_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:52.962107+00:00
 -- url     : https://prove2.me/theorems/50aebef9-0464-5b9f-aed7-afbea03956e1

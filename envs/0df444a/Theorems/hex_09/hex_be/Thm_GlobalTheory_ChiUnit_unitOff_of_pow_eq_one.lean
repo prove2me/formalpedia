@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_be.Thm_GlobalTheory_ChiUnit_unitOff_of_pow_eq_one
 -- name    : GlobalTheory.ChiUnit.unitOff_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:55:37.960882+00:00
 -- url     : https://prove2.me/theorems/09be568a-e002-5360-843d-4582fe9f3930

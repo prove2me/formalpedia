@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_dd.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_unifOfModel_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.unifOfModel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:06.314828+00:00
 -- url     : https://prove2.me/theorems/4dddd5c4-de84-51b4-8bea-7277e1b6c8df

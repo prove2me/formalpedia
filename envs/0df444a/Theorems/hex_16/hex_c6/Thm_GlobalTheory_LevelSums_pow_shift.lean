@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c6.Thm_GlobalTheory_LevelSums_pow_shift
 -- name    : GlobalTheory.LevelSums.pow_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:36:52.58122+00:00
 -- url     : https://prove2.me/theorems/16c685e3-f2bd-56c3-aa30-e2235a620a7a

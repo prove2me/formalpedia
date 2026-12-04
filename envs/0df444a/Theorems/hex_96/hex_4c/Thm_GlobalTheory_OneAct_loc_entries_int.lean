@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4c.Thm_GlobalTheory_OneAct_loc_entries_int
 -- name    : GlobalTheory.OneAct.loc_entries_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:16.372213+00:00
 -- url     : https://prove2.me/theorems/964caf5c-56ad-5d53-abab-7560bd4a1d9b

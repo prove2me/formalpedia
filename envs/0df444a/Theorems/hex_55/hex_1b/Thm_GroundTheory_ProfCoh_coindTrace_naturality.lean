@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1b.Thm_GroundTheory_ProfCoh_coindTrace_naturality
 -- name    : GroundTheory.ProfCoh.coindTrace_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:17.097654+00:00
 -- url     : https://prove2.me/theorems/551b01d7-119c-5dbd-88f9-6875464f4347

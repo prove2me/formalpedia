@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_05.Thm_GlobalTheory_BinomRight_coeff_prod_pow_second_add_third_threeGroups
 -- name    : GlobalTheory.BinomRight.coeff_prod_pow_second_add_third_threeGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:55:41.864859+00:00
 -- url     : https://prove2.me/theorems/3105eb27-0dc5-508b-9d8a-e6f4947f2510

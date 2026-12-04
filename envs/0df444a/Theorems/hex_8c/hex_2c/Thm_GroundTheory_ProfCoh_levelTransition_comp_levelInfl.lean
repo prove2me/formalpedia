@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GroundTheory_ProfCoh_levelTransition_comp_levelInfl
 -- name    : GroundTheory.ProfCoh.levelTransition_comp_levelInfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:51.107465+00:00
 -- url     : https://prove2.me/theorems/8c2c5541-fa37-5a75-9396-218f70161e9a

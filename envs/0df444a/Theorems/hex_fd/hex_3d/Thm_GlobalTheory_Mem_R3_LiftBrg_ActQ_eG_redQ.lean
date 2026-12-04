@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3d.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_eG_redQ
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.eG_redQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:49.15548+00:00
 -- url     : https://prove2.me/theorems/fd3ddeff-be0d-5c26-97ab-3c900753e905

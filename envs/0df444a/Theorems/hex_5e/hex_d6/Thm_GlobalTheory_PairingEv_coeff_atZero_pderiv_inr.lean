@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_GlobalTheory_PairingEv_coeff_atZero_pderiv_inr
 -- name    : GlobalTheory.PairingEv.coeff_atZero_pderiv_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:25:14.341063+00:00
 -- url     : https://prove2.me/theorems/5ed6fee6-0687-5e64-8fed-5bc7ec858264

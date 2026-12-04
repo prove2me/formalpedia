@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b3.Thm_GlobalTheory_LawDer_IterateLocal_constantCoeff_iterate_invDer_congr
 -- name    : GlobalTheory.LawDer.IterateLocal.constantCoeff_iterate_invDer_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:09.533353+00:00
 -- url     : https://prove2.me/theorems/3bb37b09-3280-5be5-b36b-b71b3297c32e

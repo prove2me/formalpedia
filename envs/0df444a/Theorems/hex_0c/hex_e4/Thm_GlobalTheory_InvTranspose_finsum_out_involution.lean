@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e4.Thm_GlobalTheory_InvTranspose_finsum_out_involution
 -- name    : GlobalTheory.InvTranspose.finsum_out_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:43.398836+00:00
 -- url     : https://prove2.me/theorems/0ce46065-4890-5041-8530-fbf2185b0745

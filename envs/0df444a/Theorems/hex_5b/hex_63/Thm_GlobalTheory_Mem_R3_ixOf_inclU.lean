@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_63.Thm_GlobalTheory_Mem_R3_ixOf_inclU
 -- name    : GlobalTheory.Mem.R3.ixOf_inclU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:26.49281+00:00
 -- url     : https://prove2.me/theorems/5b63dc76-1f46-5c74-8ba2-24d3f19b9878

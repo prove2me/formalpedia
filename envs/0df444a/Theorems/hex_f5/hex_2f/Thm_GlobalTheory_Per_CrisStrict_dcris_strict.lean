@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2f.Thm_GlobalTheory_Per_CrisStrict_dcris_strict
 -- name    : GlobalTheory.Per.CrisStrict.dcris_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:10.800489+00:00
 -- url     : https://prove2.me/theorems/f52f3ca4-713f-56aa-9a64-204656b5ee36

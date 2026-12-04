@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2e.Thm_GlobalTheory_T_cuspSection_adelic_leftInvariant_continuous
 -- name    : GlobalTheory.T.cuspSection_adelic_leftInvariant_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:58.454246+00:00
 -- url     : https://prove2.me/theorems/a82ed56d-6337-5163-9780-c7fc25a4e388

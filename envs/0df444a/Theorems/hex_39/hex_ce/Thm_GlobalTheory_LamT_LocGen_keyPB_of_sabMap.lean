@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_GlobalTheory_LamT_LocGen_keyPB_of_sabMap
 -- name    : GlobalTheory.LamT.LocGen.keyPB_of_sabMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:10.964126+00:00
 -- url     : https://prove2.me/theorems/39cedf30-f903-537c-9d41-1fdd4b20a88a

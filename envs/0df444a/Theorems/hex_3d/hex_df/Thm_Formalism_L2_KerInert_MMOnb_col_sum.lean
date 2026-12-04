@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_df.Thm_Formalism_L2_KerInert_MMOnb_col_sum
 -- name    : Formalism.L2.KerInert.MMOnb.col_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:04.508583+00:00
 -- url     : https://prove2.me/theorems/3ddfc927-564b-5240-9c38-10cee18ef94f

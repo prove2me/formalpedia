@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_54.Thm_GlobalTheory_Dict_stabForms_eq_sum_thP
 -- name    : GlobalTheory.Dict.stabForms_eq_sum_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:38:33.150312+00:00
 -- url     : https://prove2.me/theorems/02540a33-a70a-5d3e-ac23-2639cdb5938b

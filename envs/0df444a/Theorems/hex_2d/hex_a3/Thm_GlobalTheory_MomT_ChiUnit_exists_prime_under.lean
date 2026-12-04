@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a3.Thm_GlobalTheory_MomT_ChiUnit_exists_prime_under
 -- name    : GlobalTheory.MomT.ChiUnit.exists_prime_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:42.996727+00:00
 -- url     : https://prove2.me/theorems/2da3088f-12dc-5665-9896-37883f189991

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2a.Thm_GlobalTheory_PendOf_Model_exists_tameOm
 -- name    : GlobalTheory.PendOf.Model.exists_tameOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:12:18.071115+00:00
 -- url     : https://prove2.me/theorems/d22a4e05-eb5d-5748-b87a-59477c627986

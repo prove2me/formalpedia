@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_de.Thm_GlobalTheory_LocOver_WitChange_frame_projection_last_eq_self
 -- name    : GlobalTheory.LocOver.WitChange.frame_projection_last_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:09.006489+00:00
 -- url     : https://prove2.me/theorems/84de5095-46aa-5e67-b166-8891d67a374a

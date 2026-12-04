@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_42.Thm_GlobalTheory_T_groupExpansion_bijective_of_completeDVR
 -- name    : GlobalTheory.T.groupExpansion_bijective_of_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:23.701218+00:00
 -- url     : https://prove2.me/theorems/32422ec0-8a2f-51c7-9abb-4c1ebc02ec9e

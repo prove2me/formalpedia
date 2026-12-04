@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0a.Thm_GlobalTheory_PDivGroup_finrank_quot_kerIdeal_succ_le
 -- name    : GlobalTheory.PDivGroup.finrank_quot_kerIdeal_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:38:35.503192+00:00
 -- url     : https://prove2.me/theorems/a60afcbe-91f9-5c92-a049-36aa40947c9d

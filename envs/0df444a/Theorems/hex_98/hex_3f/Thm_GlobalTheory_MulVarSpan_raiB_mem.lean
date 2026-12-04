@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3f.Thm_GlobalTheory_MulVarSpan_raiB_mem
 -- name    : GlobalTheory.MulVarSpan.raiB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:32.45604+00:00
 -- url     : https://prove2.me/theorems/983fd5c4-6cfe-5572-bedc-def740f7e98c

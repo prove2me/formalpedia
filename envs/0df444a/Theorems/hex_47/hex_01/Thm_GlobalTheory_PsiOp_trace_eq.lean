@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_01.Thm_GlobalTheory_PsiOp_trace_eq
 -- name    : GlobalTheory.PsiOp.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:46.15599+00:00
 -- url     : https://prove2.me/theorems/47010eaf-9a15-5334-ba9c-a8ef35362148

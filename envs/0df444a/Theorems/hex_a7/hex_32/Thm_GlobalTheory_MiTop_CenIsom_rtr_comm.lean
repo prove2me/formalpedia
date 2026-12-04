@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_32.Thm_GlobalTheory_MiTop_CenIsom_rtr_comm
 -- name    : GlobalTheory.MiTop.CenIsom.rtr_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:09.852277+00:00
 -- url     : https://prove2.me/theorems/a7325a19-a6de-5670-8307-d692e22374db

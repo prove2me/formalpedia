@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_10.Thm_GlobalTheory_CuspSpectrum_L2cusp_le_L2disc
 -- name    : GlobalTheory.CuspSpectrum.L2cusp_le_L2disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:35:11.915888+00:00
 -- url     : https://prove2.me/theorems/92104733-7ff4-5743-9e73-8f0e5a5f3d23

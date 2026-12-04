@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fd.Thm_GlobalTheory_IrrAdm_isIrrAdm_of_irred
 -- name    : GlobalTheory.IrrAdm.isIrrAdm_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:14.822607+00:00
 -- url     : https://prove2.me/theorems/5efd5ca7-63ab-5135-bd3b-058f62a713b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_02.Thm_GlobalTheory_StabRef_mem_locStd
 -- name    : GlobalTheory.StabRef.mem_locStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:54:55.314781+00:00
 -- url     : https://prove2.me/theorems/ae02e624-d55f-58a7-b0f0-7039f380a2f3

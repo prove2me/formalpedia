@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_af.hex_d2.Thm_P2M_GlobalTheory_SymBridge_ComplRes_coe_int__b7fba477679f
+-- name    : P2M_GlobalTheory_SymBridge_ComplRes_coe_int__b7fba477679f
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-04T11:50:37.425942+00:00
+-- url     : https://prove2.me/theorems/afd223c1-8618-5438-94e1-0e37fe7b4911
+-- title:
+--   P2 M Global Theory Sym Bridge Compl Res coe int  b7fba477679f: P2 M Global Theory Sym Bridge Compl Res coe int  b7fba477679f
+-- statement:
+--   The P2 M Global Theory Sym Bridge Compl Res coe int  b7fba477679f construction uses the P2 M Global Theory Sym Bridge Compl Res coe int  b7fba477679f property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ResiduesOfCompletionAtPrimeWithUniformizer.lean#L62-L62
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ResiduesOfCompletionAtPrimeWithUniformizer.lean#L62-L62
+
+import Mathlib
+import Definitions.hex_7e.hex_c3.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_PhiTopAgree
+import Definitions.hex_0a.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ResiduesOfCompletionAtPrimeWithUniformizer
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory ValuativeRel Matrix Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col GlobalTheory.SplitWeil GlobalTheory.RootEx GlobalTheory.StepData GlobalTheory.SymChain GlobalTheory.SymBridge
+noncomputable section
+open GlobalTheory GlobalTheory.SymBridge GlobalTheory.SymBridge.ComplRes
+variable {E k : Type} [Field E] [NumberField E] [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+  {P : HeightOneSpectrum (𝓞 E)} {q : ℕ} {ι : E →+* k} {ϖ : kˣ}
+
+theorem P2M_GlobalTheory_SymBridge_ComplRes_coe_int__b7fba477679f (n : ℤ) : (((n : ℤ) : 𝓞 E) : E) = (n : E) := by sorry
+
+alias «GlobalTheory».«SymBridge».«ComplRes».«coe_int'» := P2M_GlobalTheory_SymBridge_ComplRes_coe_int__b7fba477679f

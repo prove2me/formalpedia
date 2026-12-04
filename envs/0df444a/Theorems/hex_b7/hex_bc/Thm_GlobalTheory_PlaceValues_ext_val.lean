@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bc.Thm_GlobalTheory_PlaceValues_ext_val
 -- name    : GlobalTheory.PlaceValues.ext_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:49.475973+00:00
 -- url     : https://prove2.me/theorems/b7bcb617-c88e-5fc1-a4cf-5064eaa46e07

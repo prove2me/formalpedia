@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a4.Thm_GlobalTheory_PolyRoot_poly_root_mod_l
 -- name    : GlobalTheory.PolyRoot.poly_root_mod_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:19.584124+00:00
 -- url     : https://prove2.me/theorems/71a4a6c3-81b7-519c-98e4-4c80ac9c970e

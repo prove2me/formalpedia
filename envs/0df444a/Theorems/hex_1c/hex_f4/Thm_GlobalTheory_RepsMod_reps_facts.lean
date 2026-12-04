@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f4.Thm_GlobalTheory_RepsMod_reps_facts
 -- name    : GlobalTheory.RepsMod.reps_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:28:34.795733+00:00
 -- url     : https://prove2.me/theorems/1cf45aa1-9bce-5674-ad82-76cc23caccae

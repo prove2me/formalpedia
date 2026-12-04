@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_GlobalTheory_LowerHeckeEig_realNeg
 -- name    : GlobalTheory.LowerHeckeEig.realNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:14.299141+00:00
 -- url     : https://prove2.me/theorems/5c8d6acd-3b80-59c2-88b7-5a7e9874a61b

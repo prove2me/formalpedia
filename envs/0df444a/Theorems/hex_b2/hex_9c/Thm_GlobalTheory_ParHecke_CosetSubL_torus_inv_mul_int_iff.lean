@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9c.Thm_GlobalTheory_ParHecke_CosetSubL_torus_inv_mul_int_iff
 -- name    : GlobalTheory.ParHecke.CosetSubL.torus_inv_mul_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:20.042569+00:00
 -- url     : https://prove2.me/theorems/b29c8bf0-ebd2-5098-995c-485898af9d68

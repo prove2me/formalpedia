@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_65.Thm_PositivityTheory_SiegelWeilFormula_KFock_away_inv
 -- name    : PositivityTheory.SiegelWeilFormula.KFock.away_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:31.604275+00:00
 -- url     : https://prove2.me/theorems/f365b50c-802b-518e-9982-97bb27239e21

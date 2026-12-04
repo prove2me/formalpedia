@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1b.Thm_GlobalTheory_RawLift_Eu_localCoefficient_summable_nontrivialCosets
 -- name    : GlobalTheory.RawLift.Eu.localCoefficient_summable_nontrivialCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:28.179886+00:00
 -- url     : https://prove2.me/theorems/a91b3230-6d76-57d9-bbf5-d3c8dbcddffb

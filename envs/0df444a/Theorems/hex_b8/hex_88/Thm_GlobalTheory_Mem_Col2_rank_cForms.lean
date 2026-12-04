@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_88.Thm_GlobalTheory_Mem_Col2_rank_cForms
 -- name    : GlobalTheory.Mem.Col2.rank_cForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:29.468588+00:00
 -- url     : https://prove2.me/theorems/b8880cdf-629e-5163-9456-6c241e55d6c5

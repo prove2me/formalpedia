@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ba.Thm_GlobalTheory_Mem_Col2_DiaCl_cl_rep_eq
 -- name    : GlobalTheory.Mem.Col2.DiaCl.cl_rep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:41.159388+00:00
 -- url     : https://prove2.me/theorems/1fba069d-a773-517b-8a96-07e3d25ab020

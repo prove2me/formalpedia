@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4c.Thm_PI_IwaMeasEx_Nrm_isCompact_IntAf
 -- name    : PI.IwaMeasEx.Nrm.isCompact_IntAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:59:00.426156+00:00
 -- url     : https://prove2.me/theorems/344c5ff2-fb86-51a1-b96c-67c3ebd06128

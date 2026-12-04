@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_GlobalTheory_T_exists_pow_mul_coeff_mem_span_coeff_zero_pow
 -- name    : GlobalTheory.T.exists_pow_mul_coeff_mem_span_coeff_zero_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:02.095201+00:00
 -- url     : https://prove2.me/theorems/f2d0d0b3-c2ac-58ef-83d6-03f6e27c7318

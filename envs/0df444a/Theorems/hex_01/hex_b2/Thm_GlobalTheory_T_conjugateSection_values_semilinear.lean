@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b2.Thm_GlobalTheory_T_conjugateSection_values_semilinear
 -- name    : GlobalTheory.T.conjugateSection_values_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:57.255507+00:00
 -- url     : https://prove2.me/theorems/01b242f2-0d18-52ae-9f38-7556c270bcb3

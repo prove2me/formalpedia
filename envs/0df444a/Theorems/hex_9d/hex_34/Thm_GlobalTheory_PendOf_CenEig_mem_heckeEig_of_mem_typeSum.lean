@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_PendOf_CenEig_mem_heckeEig_of_mem_typeSum
 -- name    : GlobalTheory.PendOf.CenEig.mem_heckeEig_of_mem_typeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:27.817919+00:00
 -- url     : https://prove2.me/theorems/9d3474b9-7069-5870-bf65-936c30c12454

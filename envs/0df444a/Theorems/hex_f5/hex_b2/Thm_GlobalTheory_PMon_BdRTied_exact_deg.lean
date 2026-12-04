@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b2.Thm_GlobalTheory_PMon_BdRTied_exact_deg
 -- name    : GlobalTheory.PMon.BdRTied.exact_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:22.859535+00:00
 -- url     : https://prove2.me/theorems/f5b2162a-325b-51d9-b6f9-18716d446042

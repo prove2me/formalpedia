@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_08.Thm_GlobalTheory_MinorHarmonic_varF_mem
 -- name    : GlobalTheory.MinorHarmonic.varF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:17.792934+00:00
 -- url     : https://prove2.me/theorems/6f0821ac-6b3b-57bc-a59a-d7163c242a51

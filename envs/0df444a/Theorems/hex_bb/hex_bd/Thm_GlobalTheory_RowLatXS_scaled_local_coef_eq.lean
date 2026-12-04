@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bd.Thm_GlobalTheory_RowLatXS_scaled_local_coef_eq
 -- name    : GlobalTheory.RowLatXS.scaled_local_coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:56.538528+00:00
 -- url     : https://prove2.me/theorems/bbbde01e-404e-55f6-ae9d-8112183c35c0

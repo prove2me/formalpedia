@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c1.Thm_GlobalTheory_OpenVolIndex_measure_toReal_inv_eq_relIndex
 -- name    : GlobalTheory.OpenVolIndex.measure_toReal_inv_eq_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:29.864011+00:00
 -- url     : https://prove2.me/theorems/31c18dd2-8163-5056-953f-f33cee305417

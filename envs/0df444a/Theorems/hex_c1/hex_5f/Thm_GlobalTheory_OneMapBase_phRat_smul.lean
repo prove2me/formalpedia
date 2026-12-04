@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_GlobalTheory_OneMapBase_phRat_smul
 -- name    : GlobalTheory.OneMapBase.phRat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:58.743618+00:00
 -- url     : https://prove2.me/theorems/c15f02f2-d8e9-5945-80ac-a7321c3b35e9

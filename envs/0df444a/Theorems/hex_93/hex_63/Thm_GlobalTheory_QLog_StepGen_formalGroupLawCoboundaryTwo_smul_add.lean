@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_QLog_StepGen_formalGroupLawCoboundaryTwo_smul_add
 -- name    : GlobalTheory.QLog.StepGen.formalGroupLawCoboundaryTwo_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:13.364079+00:00
 -- url     : https://prove2.me/theorems/93634054-9b4c-50ba-bce1-9bae030a7aad

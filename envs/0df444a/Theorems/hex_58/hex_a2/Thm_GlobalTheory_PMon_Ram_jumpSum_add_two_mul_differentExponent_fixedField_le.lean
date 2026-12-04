@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a2.Thm_GlobalTheory_PMon_Ram_jumpSum_add_two_mul_differentExponent_fixedField_le
 -- name    : GlobalTheory.PMon.Ram.jumpSum_add_two_mul_differentExponent_fixedField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:37.30867+00:00
 -- url     : https://prove2.me/theorems/58a2188b-48da-5cce-8c83-4a534b7b2548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0d.Thm_GlobalTheory_Mass_MaxGenus_loc_int
 -- name    : GlobalTheory.Mass.MaxGenus.loc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:42.709439+00:00
 -- url     : https://prove2.me/theorems/8a0d5274-0950-5225-991f-70d9481e7566

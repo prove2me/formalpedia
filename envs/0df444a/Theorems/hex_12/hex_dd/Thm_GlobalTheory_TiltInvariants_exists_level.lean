@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_dd.Thm_GlobalTheory_TiltInvariants_exists_level
 -- name    : GlobalTheory.TiltInvariants.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:45.5737+00:00
 -- url     : https://prove2.me/theorems/12dd2abb-b52b-5b2b-bb74-b078a884e3e7

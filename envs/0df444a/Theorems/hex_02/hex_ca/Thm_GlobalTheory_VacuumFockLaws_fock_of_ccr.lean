@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ca.Thm_GlobalTheory_VacuumFockLaws_fock_of_ccr
 -- name    : GlobalTheory.VacuumFockLaws.fock_of_ccr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:45:50.642311+00:00
 -- url     : https://prove2.me/theorems/02ca86df-2942-5d38-b567-5f7b48b273e7

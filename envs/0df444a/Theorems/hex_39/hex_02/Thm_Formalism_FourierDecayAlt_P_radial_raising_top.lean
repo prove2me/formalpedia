@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_02.Thm_Formalism_FourierDecayAlt_P_radial_raising_top
 -- name    : Formalism.FourierDecayAlt.P.radial_raising_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:43:29.019408+00:00
 -- url     : https://prove2.me/theorems/39027d24-968c-5138-b18b-724571aec2c4

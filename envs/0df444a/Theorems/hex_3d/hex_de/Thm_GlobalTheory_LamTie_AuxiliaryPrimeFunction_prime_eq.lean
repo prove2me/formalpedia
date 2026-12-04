@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_de.Thm_GlobalTheory_LamTie_AuxiliaryPrimeFunction_prime_eq
 -- name    : GlobalTheory.LamTie.AuxiliaryPrimeFunction.prime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:52.511374+00:00
 -- url     : https://prove2.me/theorems/3ddef5d6-4f15-5350-9204-f444871e3777

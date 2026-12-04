@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3b.Thm_GlobalTheory_MiTop_CenIsom_rtr_mem_of_norm
 -- name    : GlobalTheory.MiTop.CenIsom.rtr_mem_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:57.831636+00:00
 -- url     : https://prove2.me/theorems/683b738d-32a8-58e0-b48a-6f37b7169d68

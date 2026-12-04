@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7e.Thm_GlobalTheory_T_tangent_eq_zero_of_formalGroupLawCoboundaryOne_eq_zero
 -- name    : GlobalTheory.T.tangent_eq_zero_of_formalGroupLawCoboundaryOne_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:51.24324+00:00
 -- url     : https://prove2.me/theorems/d07e9b88-657f-577b-aa16-1e880f8e56fa

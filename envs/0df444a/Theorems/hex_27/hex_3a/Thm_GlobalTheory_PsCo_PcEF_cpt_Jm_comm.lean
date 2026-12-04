@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3a.Thm_GlobalTheory_PsCo_PcEF_cpt_Jm_comm
 -- name    : GlobalTheory.PsCo.PcEF.cpt_Jm_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:50.654675+00:00
 -- url     : https://prove2.me/theorems/273a0a6a-38d7-5f52-a984-a407011624d1

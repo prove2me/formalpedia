@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e0.Thm_GlobalTheory_Published_arBirational_of_arProj
 -- name    : GlobalTheory.Published.arBirational_of_arProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:36.871111+00:00
 -- url     : https://prove2.me/theorems/f4e07ad8-d6e0-592a-bd7e-664b7e8fa79b

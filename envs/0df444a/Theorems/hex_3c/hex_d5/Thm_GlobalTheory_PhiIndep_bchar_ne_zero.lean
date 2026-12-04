@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d5.Thm_GlobalTheory_PhiIndep_bchar_ne_zero
 -- name    : GlobalTheory.PhiIndep.bchar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:35:54.168674+00:00
 -- url     : https://prove2.me/theorems/3cd5f90e-2c23-53d6-98b6-6fb95cf44419

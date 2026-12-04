@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fb.Thm_GlobalTheory_LevelHecke_ValAt_inv_loc
 -- name    : GlobalTheory.LevelHecke.ValAt.inv_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:22.340846+00:00
 -- url     : https://prove2.me/theorems/adfbc5d1-edbb-54c3-a7b8-ebe2287979e0

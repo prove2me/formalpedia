@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d0.Thm_GlobalTheory_KerLaw_nsmul_of_tw
 -- name    : GlobalTheory.KerLaw.nsmul_of_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:39.632221+00:00
 -- url     : https://prove2.me/theorems/7dd07db7-8aa6-5570-a54c-c21b9db68573

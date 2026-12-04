@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f8.Thm_GlobalTheory_RowGood_hasType_rows
 -- name    : GlobalTheory.RowGood.hasType_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:28.599495+00:00
 -- url     : https://prove2.me/theorems/22f86343-1b26-5b0f-a561-d86aa8f24c84

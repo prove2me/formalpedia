@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_GlobalTheory_LevelVecNorm_NormFac_locH_of_not
 -- name    : GlobalTheory.LevelVecNorm.NormFac.locH_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:51.140488+00:00
 -- url     : https://prove2.me/theorems/da5d9d6d-241a-5cdf-b107-1251d103338b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_92.Thm_Formalism_FourierDecayAlt_P5_HerD_rRL2Lev0Pos
 -- name    : Formalism.FourierDecayAlt.P5.HerD.rRL2Lev0Pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:07:55.346288+00:00
 -- url     : https://prove2.me/theorems/f2927067-9764-5c4d-a2d0-b4db20d37b74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fd.Thm_GroundTheory_ProfCoh_toFun_eq_modN_add_torsN
 -- name    : GroundTheory.ProfCoh.toFun_eq_modN_add_torsN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:39.138479+00:00
 -- url     : https://prove2.me/theorems/85fd78a1-a894-5cbc-8b56-12c80e61f2c9

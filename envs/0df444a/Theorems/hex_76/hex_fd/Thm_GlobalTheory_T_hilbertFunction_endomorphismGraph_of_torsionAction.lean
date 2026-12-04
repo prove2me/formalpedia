@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fd.Thm_GlobalTheory_T_hilbertFunction_endomorphismGraph_of_torsionAction
 -- name    : GlobalTheory.T.hilbertFunction_endomorphismGraph_of_torsionAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:13.696545+00:00
 -- url     : https://prove2.me/theorems/76fddb84-cf36-584f-90d8-bf769053c7d5

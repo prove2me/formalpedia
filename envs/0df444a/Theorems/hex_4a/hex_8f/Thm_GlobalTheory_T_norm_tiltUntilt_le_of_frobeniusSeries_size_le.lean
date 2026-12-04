@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8f.Thm_GlobalTheory_T_norm_tiltUntilt_le_of_frobeniusSeries_size_le
 -- name    : GlobalTheory.T.norm_tiltUntilt_le_of_frobeniusSeries_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:30.258309+00:00
 -- url     : https://prove2.me/theorems/4a8fbab0-ba85-5dee-a45f-33eb08693876

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c2.Thm_Formalism_FourierDecayAlt_P_CutSE_rd_iter_pow
 -- name    : Formalism.FourierDecayAlt.P.CutSE.rd_iter_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:22:28.822656+00:00
 -- url     : https://prove2.me/theorems/bec2af7a-6dcf-572e-aee9-e289a716d373

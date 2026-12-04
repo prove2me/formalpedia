@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2a.Thm_GlobalTheory_PowJets_sum_single_add
 -- name    : GlobalTheory.PowJets.sum_single_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:21.592053+00:00
 -- url     : https://prove2.me/theorems/e72ada21-ab05-54a8-9a8a-8f8c139fe2f4

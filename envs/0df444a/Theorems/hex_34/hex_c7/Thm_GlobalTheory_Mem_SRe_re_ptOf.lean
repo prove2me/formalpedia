@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c7.Thm_GlobalTheory_Mem_SRe_re_ptOf
 -- name    : GlobalTheory.Mem.SRe.re_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:43.403519+00:00
 -- url     : https://prove2.me/theorems/34c7a4f0-97c1-58e5-8de3-498f2238bfcf

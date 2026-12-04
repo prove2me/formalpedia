@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b3.Thm_GlobalTheory_NuRegular_sval_isPullSec
 -- name    : GlobalTheory.NuRegular.sval_isPullSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:59.187482+00:00
 -- url     : https://prove2.me/theorems/eeb33303-d9ca-5df6-80ce-6281b0cb607e

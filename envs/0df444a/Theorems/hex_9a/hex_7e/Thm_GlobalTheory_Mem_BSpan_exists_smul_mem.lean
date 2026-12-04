@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7e.Thm_GlobalTheory_Mem_BSpan_exists_smul_mem
 -- name    : GlobalTheory.Mem.BSpan.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:00.599707+00:00
 -- url     : https://prove2.me/theorems/9a7ea624-bebd-5ba6-9d72-1722bee6814e

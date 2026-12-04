@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e1.Thm_Formalism_L2_Ker_KS_det_in_K
 -- name    : Formalism.L2.Ker.KS.det_in_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:17:46.0512+00:00
 -- url     : https://prove2.me/theorems/eee1af1e-0678-59de-b0f3-d15b3a4ab415

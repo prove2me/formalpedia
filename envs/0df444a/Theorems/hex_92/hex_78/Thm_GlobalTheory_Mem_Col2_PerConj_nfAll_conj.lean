@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_78.Thm_GlobalTheory_Mem_Col2_PerConj_nfAll_conj
 -- name    : GlobalTheory.Mem.Col2.PerConj.nfAll_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:09.099576+00:00
 -- url     : https://prove2.me/theorems/9278dfce-a2d0-5655-aadf-eadb5d9310b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_53.Thm_GlobalTheory_CompactIntertwiner_hasDerivAt_pol
 -- name    : GlobalTheory.CompactIntertwiner.hasDerivAt_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:22.92965+00:00
 -- url     : https://prove2.me/theorems/2d5375c1-d2ea-55f0-9de7-6744390af4d7

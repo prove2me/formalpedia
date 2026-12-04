@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_99.Thm_GlobalTheory_TypePlacesExhaust_conjPl_injective
 -- name    : GlobalTheory.TypePlacesExhaust.conjPl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:25.433503+00:00
 -- url     : https://prove2.me/theorems/9d994339-1c4f-5100-9df6-69d3cf4d2ce3

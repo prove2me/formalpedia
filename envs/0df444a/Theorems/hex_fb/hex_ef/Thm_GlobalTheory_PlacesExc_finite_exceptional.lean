@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ef.Thm_GlobalTheory_PlacesExc_finite_exceptional
 -- name    : GlobalTheory.PlacesExc.finite_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:14.523394+00:00
 -- url     : https://prove2.me/theorems/fbef0bbe-4bbf-5cf6-b4fa-003d0c24ccab

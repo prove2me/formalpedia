@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5a.Thm_Formalism_L2_KerInert_FrLocB_isInt_cast
 -- name    : Formalism.L2.KerInert.FrLocB.isInt_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:40.699844+00:00
 -- url     : https://prove2.me/theorems/f45ab742-7304-55d4-a1b7-27b4c9a69d4b

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:40:25.771434+00:00
 -- url     : https://prove2.me/theorems/2e398850-35d7-5cc0-ae1d-ed82748e23ee
 -- title:
---   $659_2^{(2;t)}$ is a Sierpiński number
+--   The two-digit-block repdigit 659 (base 2) is a Sierpiński number
 -- statement:
 --   For every $t$ with $t\equiv131$ or $t\equiv1361\pmod{2730}$, the $2$-repstring $659_2^{(2;t)}=659\,(2^{12t}-1)/(2^{12}-1)$ (the binary block of $659$ written $t$ times with two zeros between copies) is a Sierpiński number.
 --

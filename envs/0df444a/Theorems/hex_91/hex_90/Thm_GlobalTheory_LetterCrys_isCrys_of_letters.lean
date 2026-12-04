@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_90.Thm_GlobalTheory_LetterCrys_isCrys_of_letters
 -- name    : GlobalTheory.LetterCrys.isCrys_of_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:05.342567+00:00
 -- url     : https://prove2.me/theorems/919047ea-62ae-5bd2-943e-085af2fcfece

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_97.Thm_GlobalTheory_LocExt_isUnitary_of_span
 -- name    : GlobalTheory.LocExt.isUnitary_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:24.803542+00:00
 -- url     : https://prove2.me/theorems/07971fa0-9260-58b4-8a1c-906c2afd98c7

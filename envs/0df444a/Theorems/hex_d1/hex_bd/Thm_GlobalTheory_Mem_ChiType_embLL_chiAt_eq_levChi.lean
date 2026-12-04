@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bd.Thm_GlobalTheory_Mem_ChiType_embLL_chiAt_eq_levChi
 -- name    : GlobalTheory.Mem.ChiType.embLL_chiAt_eq_levChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:23.245483+00:00
 -- url     : https://prove2.me/theorems/d1bdccbd-25c6-57e7-b596-0ccc462f0ee4

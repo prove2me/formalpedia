@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_81.Thm_GlobalTheory_NL_WCont_blk_mul
 -- name    : GlobalTheory.NL.WCont.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:21.311183+00:00
 -- url     : https://prove2.me/theorems/c681871c-9b8a-5ad5-8792-639c5355b555

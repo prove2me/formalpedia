@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d0.Thm_GlobalTheory_LocCompSplit_rtRep_apply
 -- name    : GlobalTheory.LocCompSplit.rtRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:51:18.68449+00:00
 -- url     : https://prove2.me/theorems/34d05332-bbd1-5efd-adb7-ff7b713dee05

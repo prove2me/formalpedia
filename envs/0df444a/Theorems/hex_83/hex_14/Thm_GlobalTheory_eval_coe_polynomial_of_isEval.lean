@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_14.Thm_GlobalTheory_eval_coe_polynomial_of_isEval
 -- name    : GlobalTheory.eval_coe_polynomial_of_isEval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:41.260198+00:00
 -- url     : https://prove2.me/theorems/8314c202-dee3-5bf6-9b1b-ec1262c1aaaa

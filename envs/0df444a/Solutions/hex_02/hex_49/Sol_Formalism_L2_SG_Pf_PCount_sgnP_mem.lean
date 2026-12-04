@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.PCount.sgnP_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T13:36:40.569291+00:00
+-- url     : https://prove2.me/submissions/b65a6125-5d5b-4380-9022-7fd27a2115dc
+
+import Definitions.hex_38.hex_5a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_PartnerCountP
+import Definitions.hex_3c.hex_69.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_PcIntGen
+import Definitions.hex_79.hex_c8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ZzPlusSecondProjection
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.PCount
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.DataCut
+  Formalism.L2.SG.LsDatumB
+open Classical ValuativeRel
+open Formalism.L2.SG.Pf.AtPt Formalism.L2.SG.TermLoc
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : Formalism.BasicNotions.D7} {M : ∀ p : PlF D, Loc.Model (D.s.atP p).Fp (D.s.atP p).Ep}
+namespace Formalism.L2.SG.Pf.PCount
+theorem _root_.solution (p : PlF D) (a b : Fin (D.R.rS + 1)) : LsDatumB.sgnP p a b ∈ (M p).R := by
+  unfold LsDatumB.sgnP
+  rw [Matrix.diagonal_apply]
+  split_ifs
+  · exact pow_mem (neg_mem (one_mem _)) _
+  · exact zero_mem _
+end Formalism.L2.SG.Pf.PCount

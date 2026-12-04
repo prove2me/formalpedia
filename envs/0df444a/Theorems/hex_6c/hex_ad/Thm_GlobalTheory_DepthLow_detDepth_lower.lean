@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ad.Thm_GlobalTheory_DepthLow_detDepth_lower
 -- name    : GlobalTheory.DepthLow.detDepth_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T12:16:38.658057+00:00
 -- url     : https://prove2.me/theorems/6cadc300-5156-440c-8cba-c98e346dde43

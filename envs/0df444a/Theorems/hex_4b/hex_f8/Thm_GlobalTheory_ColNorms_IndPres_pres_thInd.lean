@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f8.Thm_GlobalTheory_ColNorms_IndPres_pres_thInd
 -- name    : GlobalTheory.ColNorms.IndPres.pres_thInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:46:33.944461+00:00
 -- url     : https://prove2.me/theorems/4bf89716-b2f6-51c5-86ad-61bb8657eed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_17.Thm_Formalism_L2_SG_Pf_LocUnramB_orb_int
 -- name    : Formalism.L2.SG.Pf.LocUnramB.orb_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:21.633183+00:00
 -- url     : https://prove2.me/theorems/8b17206d-5e74-5ea5-973e-09b8a5fd2e20

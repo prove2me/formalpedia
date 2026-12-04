@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b0.Thm_GlobalTheory_OffIdem_exists_den
 -- name    : GlobalTheory.OffIdem.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:22:44.070033+00:00
 -- url     : https://prove2.me/theorems/34b013b5-9a0a-5e58-bffe-730ab65a536e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9e.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_surjective_zero
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.surjective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:47.921525+00:00
 -- url     : https://prove2.me/theorems/669ef512-122b-5953-8891-ec00caf266bc

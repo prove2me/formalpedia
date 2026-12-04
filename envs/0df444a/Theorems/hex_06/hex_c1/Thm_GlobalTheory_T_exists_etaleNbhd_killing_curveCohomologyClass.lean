@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c1.Thm_GlobalTheory_T_exists_etaleNbhd_killing_curveCohomologyClass
 -- name    : GlobalTheory.T.exists_etaleNbhd_killing_curveCohomologyClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:37.828402+00:00
 -- url     : https://prove2.me/theorems/06c1cc97-1261-54a8-a406-f64d84166a45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_46.Thm_GlobalTheory_HeckeEx_exists_lift_deriv
 -- name    : GlobalTheory.HeckeEx.exists_lift_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:40:32.950268+00:00
 -- url     : https://prove2.me/theorems/5046c7bf-da4f-5a21-9dcd-6de25fb71128

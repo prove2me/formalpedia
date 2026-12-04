@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_77.Thm_GlobalTheory_Mem_GoodLatFree_chiKs_of_pins
 -- name    : GlobalTheory.Mem.GoodLatFree.chiKs_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:17.280066+00:00
 -- url     : https://prove2.me/theorems/5c77540f-4313-5ac0-8f06-b7d1da205f48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_72.Thm_GlobalTheory_RedFun_exists_pres
 -- name    : GlobalTheory.RedFun.exists_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:34:30.257329+00:00
 -- url     : https://prove2.me/theorems/14722ecb-84a4-5ffa-b0e7-81e63234f80d

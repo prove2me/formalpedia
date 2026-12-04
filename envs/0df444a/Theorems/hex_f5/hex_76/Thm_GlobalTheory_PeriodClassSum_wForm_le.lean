@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_76.Thm_GlobalTheory_PeriodClassSum_wForm_le
 -- name    : GlobalTheory.PeriodClassSum.wForm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:34.957779+00:00
 -- url     : https://prove2.me/theorems/f576c5c9-d4b0-5bd7-96a9-81e56b0bab21

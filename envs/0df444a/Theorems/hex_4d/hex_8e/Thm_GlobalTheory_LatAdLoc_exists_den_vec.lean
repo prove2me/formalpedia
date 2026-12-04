@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8e.Thm_GlobalTheory_LatAdLoc_exists_den_vec
 -- name    : GlobalTheory.LatAdLoc.exists_den_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:55.716574+00:00
 -- url     : https://prove2.me/theorems/4d8e35d1-35f7-5e97-9fcb-5641329e530b

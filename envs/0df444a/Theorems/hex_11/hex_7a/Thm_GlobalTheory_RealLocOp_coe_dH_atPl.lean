@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7a.Thm_GlobalTheory_RealLocOp_coe_dH_atPl
 -- name    : GlobalTheory.RealLocOp.coe_dH_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:13.714802+00:00
 -- url     : https://prove2.me/theorems/117a8859-3080-5cb8-9a33-4c667a8ebeff

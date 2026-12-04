@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d1.Thm_GlobalTheory_SymCocycleMV_eq_zero_of_le
 -- name    : GlobalTheory.SymCocycleMV.eq_zero_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:35.036325+00:00
 -- url     : https://prove2.me/theorems/6dd1684a-dabb-5592-baea-c5aaa7e56e74

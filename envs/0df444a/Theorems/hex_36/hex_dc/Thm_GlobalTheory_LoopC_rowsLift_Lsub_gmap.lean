@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_dc.Thm_GlobalTheory_LoopC_rowsLift_Lsub_gmap
 -- name    : GlobalTheory.LoopC.rowsLift_Lsub_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:48:36.600493+00:00
 -- url     : https://prove2.me/theorems/36dc335e-a17d-53fe-a884-11bea89ec09e

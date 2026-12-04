@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_61.Thm_Formalism_L2_KerInert_MMOnb_Zp_div_pow
 -- name    : Formalism.L2.KerInert.MMOnb.Zp_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:12.725548+00:00
 -- url     : https://prove2.me/theorems/a9615cd9-608e-5cd7-b34a-c02e9229ea13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_df.Thm_GlobalTheory_Grid_parPi_counts
 -- name    : GlobalTheory.Grid.parPi_counts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:23.18248+00:00
 -- url     : https://prove2.me/theorems/29df1b85-c421-5ea2-a035-152182d38ede

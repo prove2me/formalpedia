@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d0.Thm_Formalism_FourierDecayAlt_P_CutHL_MPos_map_AAv
 -- name    : Formalism.FourierDecayAlt.P.CutHL.MPos.map_AAv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:07:12.158167+00:00
 -- url     : https://prove2.me/theorems/44d0f763-61c0-54e1-826a-4ea6f3211e16

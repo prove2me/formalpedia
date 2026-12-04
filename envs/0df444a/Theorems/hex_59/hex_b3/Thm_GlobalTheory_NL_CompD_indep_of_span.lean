@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b3.Thm_GlobalTheory_NL_CompD_indep_of_span
 -- name    : GlobalTheory.NL.CompD.indep_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:26.127772+00:00
 -- url     : https://prove2.me/theorems/59b36873-845f-5c29-87ab-14b18add2678

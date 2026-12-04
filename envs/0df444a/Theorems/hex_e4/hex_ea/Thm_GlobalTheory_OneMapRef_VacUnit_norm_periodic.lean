@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ea.Thm_GlobalTheory_OneMapRef_VacUnit_norm_periodic
 -- name    : GlobalTheory.OneMapRef.VacUnit.norm_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:18.534595+00:00
 -- url     : https://prove2.me/theorems/e4ea7acc-c0c7-5bc5-a6a3-ba67a198eafa

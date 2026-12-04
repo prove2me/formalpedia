@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a4.Thm_GlobalTheory_ParRead_map_inc_mem_KO
 -- name    : GlobalTheory.ParRead.map_inc_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:34.089478+00:00
 -- url     : https://prove2.me/theorems/d5a42c8d-ef1a-53fa-b66b-b590d2fd97e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d1.Thm_NondetConn_card_bConn_ones
 -- name    : NondetConn.card_bConn_ones
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:26:54.646863+00:00
 -- url     : https://prove2.me/theorems/f3d18332-6507-4cd7-ae43-934899922410

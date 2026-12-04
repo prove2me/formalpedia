@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_47.Thm_GlobalTheory_ArchFree_coord_coord_conj_le
 -- name    : GlobalTheory.ArchFree.coord.coord_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:55:25.571366+00:00
 -- url     : https://prove2.me/theorems/d9472c81-58fa-5c1a-8406-1f3b6e4495c7

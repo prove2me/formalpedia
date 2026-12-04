@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_36.Thm_GlobalTheory_RealWeilF_CMChart_compF_eq
 -- name    : GlobalTheory.RealWeilF.CMChart.compF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:01.686698+00:00
 -- url     : https://prove2.me/theorems/88367b41-52a1-5a1f-9347-6f6fdfcb2455

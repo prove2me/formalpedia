@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_16.Thm_GlobalTheory_T_card_residueRing_completion_chosenUniformiser
 -- name    : GlobalTheory.T.card_residueRing_completion_chosenUniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:20:59.056487+00:00
 -- url     : https://prove2.me/theorems/7316814d-5b4e-5c0f-ae7d-e1e490a69398

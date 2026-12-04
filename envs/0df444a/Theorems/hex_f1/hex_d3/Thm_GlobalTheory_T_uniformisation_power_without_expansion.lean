@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d3.Thm_GlobalTheory_T_uniformisation_power_without_expansion
 -- name    : GlobalTheory.T.uniformisation_power_without_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:21.110273+00:00
 -- url     : https://prove2.me/theorems/f1d3f0fc-de6f-54fc-aaf9-7d8816962d7c

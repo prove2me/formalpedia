@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_53.Thm_GlobalTheory_LeviCut_mul_mem_range_rTensor
 -- name    : GlobalTheory.LeviCut.mul_mem_range_rTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:29:34.456273+00:00
 -- url     : https://prove2.me/theorems/6153aebe-05dc-546f-b07b-e3902d05813b

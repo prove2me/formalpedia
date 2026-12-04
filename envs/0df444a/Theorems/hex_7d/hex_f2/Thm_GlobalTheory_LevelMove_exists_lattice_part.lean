@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f2.Thm_GlobalTheory_LevelMove_exists_lattice_part
 -- name    : GlobalTheory.LevelMove.exists_lattice_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:59.737872+00:00
 -- url     : https://prove2.me/theorems/7df27cef-0a4f-5acd-b235-6d83a0e0b64c

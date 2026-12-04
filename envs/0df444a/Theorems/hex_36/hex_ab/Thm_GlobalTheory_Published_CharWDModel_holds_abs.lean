@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ab.Thm_GlobalTheory_Published_CharWDModel_holds_abs
 -- name    : GlobalTheory.Published.CharWDModel.holds_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:33.943937+00:00
 -- url     : https://prove2.me/theorems/36ab6fb9-667c-5718-933e-f1a492049d6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2c.Thm_Formalism_MainNotions_DIV_HookProducts_HookProductBasics_hh_of_inputs
 -- name    : Formalism.MainNotions.DIV.HookProducts.HookProductBasics.hh_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:29:44.069336+00:00
 -- url     : https://prove2.me/theorems/682cbe6a-3b76-5808-b1a0-cdea46bb0592

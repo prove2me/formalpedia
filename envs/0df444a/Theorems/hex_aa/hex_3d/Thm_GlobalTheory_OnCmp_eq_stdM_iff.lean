@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3d.Thm_GlobalTheory_OnCmp_eq_stdM_iff
 -- name    : GlobalTheory.OnCmp.eq_stdM_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:42.232911+00:00
 -- url     : https://prove2.me/theorems/aa3de28c-a8d5-53dd-bf35-3ff8188757d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d1.Thm_GlobalTheory_TiedMu_tied_mu_units
 -- name    : GlobalTheory.TiedMu.tied_mu_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:14:31.02338+00:00
 -- url     : https://prove2.me/theorems/46d11b1a-bc6c-5d8d-80b4-2a1aacd13553

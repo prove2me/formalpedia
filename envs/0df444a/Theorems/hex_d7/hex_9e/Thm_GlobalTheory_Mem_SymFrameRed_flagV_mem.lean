@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9e.Thm_GlobalTheory_Mem_SymFrameRed_flagV_mem
 -- name    : GlobalTheory.Mem.SymFrameRed.flagV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:10.784725+00:00
 -- url     : https://prove2.me/theorems/d79e9902-01d3-5a32-bd15-f6b0659a04b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_18.Thm_GlobalTheory_AinfSat_coeff_pow_mul_lt
 -- name    : GlobalTheory.AinfSat.coeff_pow_mul_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:16.69046+00:00
 -- url     : https://prove2.me/theorems/8c182d00-3d38-515a-96fc-f6838f3bbf93

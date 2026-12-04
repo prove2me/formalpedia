@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_60.Thm_GlobalTheory_T_existsUnique_padic_of_frobenius_eigen_ainf
 -- name    : GlobalTheory.T.existsUnique_padic_of_frobenius_eigen_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:07.481012+00:00
 -- url     : https://prove2.me/theorems/36609667-59ca-571d-93e3-8ef706d4bc5d

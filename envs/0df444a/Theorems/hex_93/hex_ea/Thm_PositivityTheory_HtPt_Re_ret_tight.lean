@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ea.Thm_PositivityTheory_HtPt_Re_ret_tight
 -- name    : PositivityTheory.HtPt.Re.ret_tight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:48:58.786153+00:00
 -- url     : https://prove2.me/theorems/93eaa114-b269-5af7-9c5c-abae1955a0c7

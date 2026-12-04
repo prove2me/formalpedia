@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ef.Thm_GlobalTheory_KJInf_mvZ_subY_comp
 -- name    : GlobalTheory.KJInf.mvZ_subY_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:58.004435+00:00
 -- url     : https://prove2.me/theorems/08efb7f2-ade4-5fa5-b348-7e78660b55aa

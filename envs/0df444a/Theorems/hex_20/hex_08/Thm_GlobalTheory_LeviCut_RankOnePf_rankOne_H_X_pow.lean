@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_GlobalTheory_LeviCut_RankOnePf_rankOne_H_X_pow
 -- name    : GlobalTheory.LeviCut.RankOnePf.rankOne_H_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:47.864364+00:00
 -- url     : https://prove2.me/theorems/2008ccee-add3-5a19-8ec6-a7f38ef2fdfe

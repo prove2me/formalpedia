@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5e.Thm_GlobalTheory_Per_CharJumps_inf_of_line
 -- name    : GlobalTheory.Per.CharJumps.inf_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:26.542609+00:00
 -- url     : https://prove2.me/theorems/705e46f1-6e55-5821-a42d-d0046c70f0a1

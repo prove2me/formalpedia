@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c4.Thm_GlobalTheory_SurjTens_exists_eval_pushVars
 -- name    : GlobalTheory.SurjTens.exists_eval_pushVars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:19.634814+00:00
 -- url     : https://prove2.me/theorems/d8c46479-3492-5664-881a-9e69bad3c198

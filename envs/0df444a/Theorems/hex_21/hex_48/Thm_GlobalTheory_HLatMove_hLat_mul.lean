@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_48.Thm_GlobalTheory_HLatMove_hLat_mul
 -- name    : GlobalTheory.HLatMove.hLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:22:19.902315+00:00
 -- url     : https://prove2.me/theorems/21483ef3-d1ca-50a9-837e-90a5fa06cac4

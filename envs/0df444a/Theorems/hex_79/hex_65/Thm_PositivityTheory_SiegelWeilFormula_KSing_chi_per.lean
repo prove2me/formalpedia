@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_65.Thm_PositivityTheory_SiegelWeilFormula_KSing_chi_per
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.chi_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:57:58.417482+00:00
 -- url     : https://prove2.me/theorems/79654ed3-e403-5fc8-8739-a293ffcf6062

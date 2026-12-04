@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_95.Thm_GlobalTheory_Mem_Col2_LevRead_phi_lt_of_lt
 -- name    : GlobalTheory.Mem.Col2.LevRead.phi_lt_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:11.062128+00:00
 -- url     : https://prove2.me/theorems/a2957705-ce36-50c5-a786-1fe4de258b23

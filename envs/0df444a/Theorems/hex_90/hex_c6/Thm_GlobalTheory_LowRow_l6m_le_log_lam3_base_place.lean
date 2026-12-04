@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c6.Thm_GlobalTheory_LowRow_l6m_le_log_lam3_base_place
 -- name    : GlobalTheory.LowRow.l6m_le_log_lam3_base_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:19:08.303931+00:00
 -- url     : https://prove2.me/theorems/90c6b8a4-922d-5a54-a457-ca950e5ef1cb

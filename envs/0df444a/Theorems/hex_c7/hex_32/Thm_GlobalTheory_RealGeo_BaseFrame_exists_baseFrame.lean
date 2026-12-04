@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_32.Thm_GlobalTheory_RealGeo_BaseFrame_exists_baseFrame
 -- name    : GlobalTheory.RealGeo.BaseFrame.exists_baseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:21.68151+00:00
 -- url     : https://prove2.me/theorems/c7323a10-ccb8-5463-afe8-b493d0f6c453

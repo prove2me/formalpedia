@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c7.Thm_P2M_GlobalTheory_PullBaseChange_bc_pull__546987de4f4b
 -- name    : P2M_GlobalTheory_PullBaseChange_bc_pull__546987de4f4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:25.585092+00:00
 -- url     : https://prove2.me/theorems/84c7e6aa-ac6e-51f3-8db4-f5c7c7506d1c

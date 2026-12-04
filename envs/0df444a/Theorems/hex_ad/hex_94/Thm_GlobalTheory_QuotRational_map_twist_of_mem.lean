@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_94.Thm_GlobalTheory_QuotRational_map_twist_of_mem
 -- name    : GlobalTheory.QuotRational.map_twist_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:08.584485+00:00
 -- url     : https://prove2.me/theorems/ad94255a-7375-5fb0-8f2a-b7ac408e4616

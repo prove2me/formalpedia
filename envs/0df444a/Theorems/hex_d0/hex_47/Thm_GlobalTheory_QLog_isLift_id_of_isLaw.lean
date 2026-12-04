@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_47.Thm_GlobalTheory_QLog_isLift_id_of_isLaw
 -- name    : GlobalTheory.QLog.isLift_id_of_isLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:21.172644+00:00
 -- url     : https://prove2.me/theorems/d047a8d8-3249-5fca-81bd-1d19c1e41f8a

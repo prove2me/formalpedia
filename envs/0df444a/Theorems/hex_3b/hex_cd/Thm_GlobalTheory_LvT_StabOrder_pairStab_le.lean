@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_cd.Thm_GlobalTheory_LvT_StabOrder_pairStab_le
 -- name    : GlobalTheory.LvT.StabOrder.pairStab_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:06.273871+00:00
 -- url     : https://prove2.me/theorems/3bcd0287-886a-54cd-8ad5-7489b4ea591a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_74.Thm_GlobalTheory_ThetaMean_integrableOn_lagr
 -- name    : GlobalTheory.ThetaMean.integrableOn_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:27:02.948685+00:00
 -- url     : https://prove2.me/theorems/ea74a31d-a945-5d18-81b6-d9c4983512d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_GlobalTheory_PSer_Laws_norm_sh_pw
 -- name    : GlobalTheory.PSer.Laws.norm_sh_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:26:39.732732+00:00
 -- url     : https://prove2.me/theorems/36a38fd5-ba28-517a-bd59-aed65012db67

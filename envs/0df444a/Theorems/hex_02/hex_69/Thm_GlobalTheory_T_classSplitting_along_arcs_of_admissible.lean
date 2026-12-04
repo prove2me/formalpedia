@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_69.Thm_GlobalTheory_T_classSplitting_along_arcs_of_admissible
 -- name    : GlobalTheory.T.classSplitting_along_arcs_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:20:01.454326+00:00
 -- url     : https://prove2.me/theorems/026956f2-e84f-53fc-8c23-82e91e71a1ef

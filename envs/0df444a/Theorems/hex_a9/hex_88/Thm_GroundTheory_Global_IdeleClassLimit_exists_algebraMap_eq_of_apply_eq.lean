@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_88.Thm_GroundTheory_Global_IdeleClassLimit_exists_algebraMap_eq_of_apply_eq
 -- name    : GroundTheory.Global.IdeleClassLimit.exists_algebraMap_eq_of_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:50.536347+00:00
 -- url     : https://prove2.me/theorems/a988287c-a121-5422-9630-52fad54699d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d8.Thm_GlobalTheory_PMon_RestrScalars_fr_comm_pow
 -- name    : GlobalTheory.PMon.RestrScalars.fr_comm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:50:04.33865+00:00
 -- url     : https://prove2.me/theorems/e5d88e2e-21ab-5676-b77a-7d13511f587f

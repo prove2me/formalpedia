@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_97.Thm_Formalism_FourierDecayAlt_P_pb_degTop_of_polyTop
 -- name    : Formalism.FourierDecayAlt.P.pb_degTop_of_polyTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:52:56.770873+00:00
 -- url     : https://prove2.me/theorems/7a975397-e312-53d3-8718-37ef0831a151

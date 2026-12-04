@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_21.Thm_GlobalTheory_Mem_SRe_re_massTerm
 -- name    : GlobalTheory.Mem.SRe.re_massTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:38.171478+00:00
 -- url     : https://prove2.me/theorems/ef21c94a-9f74-5bfe-bd42-33ae9f189ba3

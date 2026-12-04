@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_62.Thm_GlobalTheory_PositiveMeans_means_le
 -- name    : GlobalTheory.PositiveMeans.means_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:12:42.342719+00:00
 -- url     : https://prove2.me/theorems/b16273a0-45dd-588b-b211-f1a217216856

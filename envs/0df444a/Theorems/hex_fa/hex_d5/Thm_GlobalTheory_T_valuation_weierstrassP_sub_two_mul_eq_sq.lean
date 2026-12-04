@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d5.Thm_GlobalTheory_T_valuation_weierstrassP_sub_two_mul_eq_sq
 -- name    : GlobalTheory.T.valuation_weierstrassP_sub_two_mul_eq_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:19:24.883956+00:00
 -- url     : https://prove2.me/theorems/fad531ff-9910-4299-bdf2-73eed5f09747

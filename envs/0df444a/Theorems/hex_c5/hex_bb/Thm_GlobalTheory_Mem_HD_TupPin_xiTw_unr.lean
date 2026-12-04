@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bb.Thm_GlobalTheory_Mem_HD_TupPin_xiTw_unr
 -- name    : GlobalTheory.Mem.HD.TupPin.xiTw_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:40.995627+00:00
 -- url     : https://prove2.me/theorems/c5bb44ac-f473-5c41-b034-2572c5d05a8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c1.Thm_GlobalTheory_LevelRigid_pairing_isoPullback
 -- name    : GlobalTheory.LevelRigid.pairing_isoPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:47.862489+00:00
 -- url     : https://prove2.me/theorems/1fc179b9-28b5-51ff-9e80-33726a5921b2

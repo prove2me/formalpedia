@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a1.Thm_GlobalTheory_Proof_TwistedNormalForms_comb_castAdd
 -- name    : GlobalTheory.Proof.TwistedNormalForms.comb_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:17.720482+00:00
 -- url     : https://prove2.me/theorems/1ca18d47-3e28-540b-8298-afa748e06059

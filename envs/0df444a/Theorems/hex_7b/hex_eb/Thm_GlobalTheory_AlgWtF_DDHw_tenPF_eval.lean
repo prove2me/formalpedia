@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_eb.Thm_GlobalTheory_AlgWtF_DDHw_tenPF_eval
 -- name    : GlobalTheory.AlgWtF.DDHw.tenPF_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:47:13.260584+00:00
 -- url     : https://prove2.me/theorems/7beb7ee1-add2-51b9-8724-b0b1619f87d1

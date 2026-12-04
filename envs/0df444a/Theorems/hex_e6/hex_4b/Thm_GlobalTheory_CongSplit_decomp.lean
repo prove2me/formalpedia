@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4b.Thm_GlobalTheory_CongSplit_decomp
 -- name    : GlobalTheory.CongSplit.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:19:34.30361+00:00
 -- url     : https://prove2.me/theorems/e64b1afa-1634-5f01-80f3-a27a7c062336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c3.Thm_GlobalTheory_HWL_IoComm_main
 -- name    : GlobalTheory.HWL.IoComm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:50:36.820484+00:00
 -- url     : https://prove2.me/theorems/8fc36c24-cb08-5e5b-b9d0-9f24695ad2bd

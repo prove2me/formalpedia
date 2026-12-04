@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c3.Thm_GlobalTheory_TraceDiagonal_tsum_setIntegral_eq
 -- name    : GlobalTheory.TraceDiagonal.tsum_setIntegral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:13.220735+00:00
 -- url     : https://prove2.me/theorems/3dc30c2d-38e6-5bed-ba91-0c924c52c7f3

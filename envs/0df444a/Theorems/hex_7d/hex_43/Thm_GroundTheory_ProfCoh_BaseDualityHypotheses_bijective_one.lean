@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_43.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_bijective_one
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.bijective_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:57.141165+00:00
 -- url     : https://prove2.me/theorems/7d436160-00af-5a74-9d4f-9d43871d96c3

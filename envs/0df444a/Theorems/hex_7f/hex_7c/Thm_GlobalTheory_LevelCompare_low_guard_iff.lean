@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7c.Thm_GlobalTheory_LevelCompare_low_guard_iff
 -- name    : GlobalTheory.LevelCompare.low_guard_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:36.995633+00:00
 -- url     : https://prove2.me/theorems/7f7c74f1-4c9c-5b99-80cb-ec154c5bffb9

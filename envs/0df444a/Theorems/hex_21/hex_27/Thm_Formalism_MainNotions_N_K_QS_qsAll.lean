@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_27.Thm_Formalism_MainNotions_N_K_QS_qsAll
 -- name    : Formalism.MainNotions.N.K.QS.qsAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:10.845288+00:00
 -- url     : https://prove2.me/theorems/21278d3a-8356-55c6-996c-02a6764b99e9

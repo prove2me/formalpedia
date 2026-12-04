@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fb.Thm_GlobalTheory_JacBlock_deltaHalf_single
 -- name    : GlobalTheory.JacBlock.deltaHalf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:01.337805+00:00
 -- url     : https://prove2.me/theorems/46fb49a9-323a-544f-90aa-908066cb3bee

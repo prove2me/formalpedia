@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f2.Thm_GlobalTheory_TrivDescentCompare_exists_gen_of_rep
 -- name    : GlobalTheory.TrivDescentCompare.exists_gen_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:25.654488+00:00
 -- url     : https://prove2.me/theorems/0df29ddc-4d4a-530e-a85c-18a6e58a0f6e

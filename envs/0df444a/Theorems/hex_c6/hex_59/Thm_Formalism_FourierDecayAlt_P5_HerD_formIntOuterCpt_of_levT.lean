@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_59.Thm_Formalism_FourierDecayAlt_P5_HerD_formIntOuterCpt_of_levT
 -- name    : Formalism.FourierDecayAlt.P5.HerD.formIntOuterCpt_of_levT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:06:40.742582+00:00
 -- url     : https://prove2.me/theorems/c659052c-cbf7-5607-99e2-233f1994c596

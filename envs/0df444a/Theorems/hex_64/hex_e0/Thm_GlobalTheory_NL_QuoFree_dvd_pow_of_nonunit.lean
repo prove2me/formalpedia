@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e0.Thm_GlobalTheory_NL_QuoFree_dvd_pow_of_nonunit
 -- name    : GlobalTheory.NL.QuoFree.dvd_pow_of_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:24.084748+00:00
 -- url     : https://prove2.me/theorems/64e01635-a0f4-5356-8ace-725a97e60c06

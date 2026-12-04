@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dd.Thm_GlobalTheory_IsomTheta_isTheta_eNat_comp
 -- name    : GlobalTheory.IsomTheta.isTheta_eNat_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:20.266657+00:00
 -- url     : https://prove2.me/theorems/22ddf6fa-c4ce-5de6-8da7-d2fb8c658f90

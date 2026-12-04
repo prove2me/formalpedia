@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e3.Thm_GlobalTheory_RowIndex_exists_choice_of_idem
 -- name    : GlobalTheory.RowIndex.exists_choice_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:42.222623+00:00
 -- url     : https://prove2.me/theorems/1ce37936-bdc4-5a93-a205-6f88496ad405

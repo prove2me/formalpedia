@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_36.Thm_GlobalTheory_AboveL_restrictScalars_mem_Ine_iff
 -- name    : GlobalTheory.AboveL.restrictScalars_mem_Ine_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:10.557168+00:00
 -- url     : https://prove2.me/theorems/3136e580-af06-503b-b295-b72cd31e0be7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cf.Thm_GlobalTheory_PlaneSkew_exists_algebraMap_eq_of_fixed
 -- name    : GlobalTheory.PlaneSkew.exists_algebraMap_eq_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:20.767572+00:00
 -- url     : https://prove2.me/theorems/46cfd68c-187b-5d7b-9a93-aa33db16834b

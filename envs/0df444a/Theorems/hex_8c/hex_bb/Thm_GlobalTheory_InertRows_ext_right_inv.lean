@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_GlobalTheory_InertRows_ext_right_inv
 -- name    : GlobalTheory.InertRows.ext_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:58:36.835563+00:00
 -- url     : https://prove2.me/theorems/8cbb6a36-1bd7-5e4c-b093-2fa39848f26a

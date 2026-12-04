@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_60.Thm_GlobalTheory_LeviCut_nuNext_castAdd
 -- name    : GlobalTheory.LeviCut.nuNext_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:41.029677+00:00
 -- url     : https://prove2.me/theorems/2460abfd-c8e4-5753-8caa-d5fe45f93603

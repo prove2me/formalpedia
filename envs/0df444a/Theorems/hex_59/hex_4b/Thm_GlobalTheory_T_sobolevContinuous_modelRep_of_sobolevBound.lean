@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4b.Thm_GlobalTheory_T_sobolevContinuous_modelRep_of_sobolevBound
 -- name    : GlobalTheory.T.sobolevContinuous_modelRep_of_sobolevBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:21.857481+00:00
 -- url     : https://prove2.me/theorems/594b7f26-d7a0-52f9-bd56-8d048cfe94e9

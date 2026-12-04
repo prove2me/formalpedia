@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b2.Thm_GlobalTheory_HolRead_mu_eq_one_of_mem_level
 -- name    : GlobalTheory.HolRead.mu_eq_one_of_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:23.127742+00:00
 -- url     : https://prove2.me/theorems/17b2ef9e-0316-5f0e-af43-6d44d243f315

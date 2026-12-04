@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b5.Thm_GlobalTheory_BSP_FlatDisc_flat_ne_zero
 -- name    : GlobalTheory.BSP.FlatDisc.flat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:05.501767+00:00
 -- url     : https://prove2.me/theorems/94b5c48b-511e-5f68-a0ba-a2f68ec0ccb6

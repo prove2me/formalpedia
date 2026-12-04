@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_76.Thm_GlobalTheory_Mean4O_CalcModel_expand
 -- name    : GlobalTheory.Mean4O.CalcModel.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:13.800486+00:00
 -- url     : https://prove2.me/theorems/85760ab5-c0a0-5cab-9659-b157afde622d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_55.Thm_GroundTheory_Global_DirichletHecke_eqOn_continuedLFunction
 -- name    : GroundTheory.Global.DirichletHecke.eqOn_continuedLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:28:15.411743+00:00
 -- url     : https://prove2.me/theorems/475509bf-b525-5741-8251-e2cd74805ddb

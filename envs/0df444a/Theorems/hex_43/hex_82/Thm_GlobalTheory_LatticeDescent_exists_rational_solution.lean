@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_82.Thm_GlobalTheory_LatticeDescent_exists_rational_solution
 -- name    : GlobalTheory.LatticeDescent.exists_rational_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:00.189485+00:00
 -- url     : https://prove2.me/theorems/43826e8b-aeb3-5b0d-8afd-b6a2b84c1cb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_07.Thm_GroundTheory_GroupCoh_map_topBackHom_map_subtype
 -- name    : GroundTheory.GroupCoh.map_topBackHom_map_subtype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:19.35619+00:00
 -- url     : https://prove2.me/theorems/87074ed1-86fa-5b79-b3f3-785b259647d6

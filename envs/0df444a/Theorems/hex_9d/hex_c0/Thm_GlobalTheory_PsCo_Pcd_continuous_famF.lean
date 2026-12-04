@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c0.Thm_GlobalTheory_PsCo_Pcd_continuous_famF
 -- name    : GlobalTheory.PsCo.Pcd.continuous_famF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:06.23581+00:00
 -- url     : https://prove2.me/theorems/9dc0ae2f-a11c-519b-ac52-25ff3181af81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a6.Thm_GlobalTheory_CM_PureDeg_degSt
 -- name    : GlobalTheory.CM.PureDeg.degSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:52:53.321682+00:00
 -- url     : https://prove2.me/theorems/36a692fb-b835-5909-a8b8-2962bf0b2623

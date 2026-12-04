@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1e.Thm_GlobalTheory_RealGeo_FrameModels_goodPar_parAt
 -- name    : GlobalTheory.RealGeo.FrameModels.goodPar_parAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:22.609604+00:00
 -- url     : https://prove2.me/theorems/581e4387-09af-56a4-be60-c7a406d76822

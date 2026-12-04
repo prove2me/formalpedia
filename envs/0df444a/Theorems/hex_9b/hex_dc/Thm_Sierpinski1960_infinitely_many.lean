@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:13:51.492268+00:00
 -- url     : https://prove2.me/theorems/9bdc4291-125f-5d6b-9616-ced0cbefa82f
 -- title:
---   Sierpiński's theorem: infinitely many $k$ with every $k\cdot 2^n+1$ composite
+--   Sierpiński's theorem: infinitely many k with every k·2^n + 1 composite
 -- statement:
 --   There are infinitely many natural numbers $k \ge 1$ such that the number $k\cdot 2^n+1$ is composite for every $n = 1, 2, 3, \dots$. That is, the set
 --   $$\bigl\{\, k\in\mathbb N : k\ge 1 \text{ and } k\cdot 2^n+1 > 1 \text{ is not prime for every } n \ge 1 \,\bigr\}$$

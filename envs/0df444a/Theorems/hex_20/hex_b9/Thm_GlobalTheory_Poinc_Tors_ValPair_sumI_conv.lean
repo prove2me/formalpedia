@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_GlobalTheory_Poinc_Tors_ValPair_sumI_conv
 -- name    : GlobalTheory.Poinc.Tors.ValPair.sumI_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:26.608892+00:00
 -- url     : https://prove2.me/theorems/20b9c5dc-70a5-51a0-bc57-aababd79a0ff

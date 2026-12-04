@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3b.Thm_GlobalTheory_HWLBeta_exists_beta
 -- name    : GlobalTheory.HWLBeta.exists_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:36:48.435253+00:00
 -- url     : https://prove2.me/theorems/e33bfb5b-fd6b-572d-9c28-c52b5123c007

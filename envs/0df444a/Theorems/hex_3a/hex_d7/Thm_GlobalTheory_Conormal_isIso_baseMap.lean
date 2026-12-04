@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d7.Thm_GlobalTheory_Conormal_isIso_baseMap
 -- name    : GlobalTheory.Conormal.isIso_baseMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:29:39.433554+00:00
 -- url     : https://prove2.me/theorems/3ad7788e-dbc4-5596-aedf-06d5a27bb689

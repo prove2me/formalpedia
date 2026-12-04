@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_98.Thm_GlobalTheory_Vanishing_Res_baseChange
 -- name    : GlobalTheory.Vanishing.Res_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:55.115271+00:00
 -- url     : https://prove2.me/theorems/ae989829-eefd-5b44-910e-3c61c0f92a49

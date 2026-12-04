@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7c.Thm_Formalism_L2_Col_LevFam_coefMap_reidx
 -- name    : Formalism.L2.Col.LevFam.coefMap_reidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:25.096535+00:00
 -- url     : https://prove2.me/theorems/997c3780-0184-5520-aa79-e46f280532e6

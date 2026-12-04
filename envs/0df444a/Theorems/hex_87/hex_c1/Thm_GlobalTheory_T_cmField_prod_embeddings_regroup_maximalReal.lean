@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c1.Thm_GlobalTheory_T_cmField_prod_embeddings_regroup_maximalReal
 -- name    : GlobalTheory.T.cmField_prod_embeddings_regroup_maximalReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:02.812766+00:00
 -- url     : https://prove2.me/theorems/87c1073a-19d0-5459-b6a5-60460dff078a

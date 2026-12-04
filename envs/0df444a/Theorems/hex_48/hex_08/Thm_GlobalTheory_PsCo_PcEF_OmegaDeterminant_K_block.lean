@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_08.Thm_GlobalTheory_PsCo_PcEF_OmegaDeterminant_K_block
 -- name    : GlobalTheory.PsCo.PcEF.OmegaDeterminant.K_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:14.523269+00:00
 -- url     : https://prove2.me/theorems/4808b5c9-6953-5181-8842-3abb5b1a6d66

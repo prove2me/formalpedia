@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_63.Thm_GlobalTheory_NonDomVanish_lowerTriangularTwoBlock_mul_weylTwoBlock_eq_transvection
 -- name    : GlobalTheory.NonDomVanish.lowerTriangularTwoBlock_mul_weylTwoBlock_eq_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:46.539353+00:00
 -- url     : https://prove2.me/theorems/0963a190-fc91-5005-9550-d446ce90f227

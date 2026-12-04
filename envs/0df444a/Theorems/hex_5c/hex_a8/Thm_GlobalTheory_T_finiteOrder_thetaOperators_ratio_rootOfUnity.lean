@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a8.Thm_GlobalTheory_T_finiteOrder_thetaOperators_ratio_rootOfUnity
 -- name    : GlobalTheory.T.finiteOrder_thetaOperators_ratio_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:55.182982+00:00
 -- url     : https://prove2.me/theorems/5ca8288c-fb6f-5544-86e6-a689e9296e8e

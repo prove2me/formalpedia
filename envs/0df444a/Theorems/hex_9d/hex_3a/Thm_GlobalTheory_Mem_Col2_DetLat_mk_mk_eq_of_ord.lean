@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3a.Thm_GlobalTheory_Mem_Col2_DetLat_mk_mk_eq_of_ord
 -- name    : GlobalTheory.Mem.Col2.DetLat.mk_mk_eq_of_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:48.854478+00:00
 -- url     : https://prove2.me/theorems/9d3a19e7-6d8b-5b07-af65-c39c8d66d658

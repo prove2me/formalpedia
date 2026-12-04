@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_30.Thm_GlobalTheory_LocDiffGen_diff_sub
 -- name    : GlobalTheory.LocDiffGen.diff_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:32.369485+00:00
 -- url     : https://prove2.me/theorems/9530bd29-307e-59ff-84d4-f1a168cbc757

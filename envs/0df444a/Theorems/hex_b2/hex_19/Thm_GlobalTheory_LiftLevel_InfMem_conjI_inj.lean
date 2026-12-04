@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_19.Thm_GlobalTheory_LiftLevel_InfMem_conjI_inj
 -- name    : GlobalTheory.LiftLevel.InfMem.conjI_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:02.213551+00:00
 -- url     : https://prove2.me/theorems/b219c2f8-b71f-5891-bb73-3d2c2a3d412a

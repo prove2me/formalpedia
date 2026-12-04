@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_54.Thm_GlobalTheory_KerT_UK_inBox_congr
 -- name    : GlobalTheory.KerT.UK.inBox_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:52.270404+00:00
 -- url     : https://prove2.me/theorems/d1540adf-61aa-55f4-9c71-e5454cccfab3

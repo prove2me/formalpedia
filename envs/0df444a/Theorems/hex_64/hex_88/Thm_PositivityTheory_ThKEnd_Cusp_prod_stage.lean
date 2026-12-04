@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_88.Thm_PositivityTheory_ThKEnd_Cusp_prod_stage
 -- name    : PositivityTheory.ThKEnd.Cusp.prod_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:25:39.463224+00:00
 -- url     : https://prove2.me/theorems/6488856f-a6b3-51be-8a69-dd8dd674ebab

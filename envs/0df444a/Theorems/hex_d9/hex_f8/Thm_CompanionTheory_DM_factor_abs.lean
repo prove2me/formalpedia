@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f8.Thm_CompanionTheory_DM_factor_abs
 -- name    : CompanionTheory.DM.factor_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:38:19.243799+00:00
 -- url     : https://prove2.me/theorems/d9f87aca-5a27-5b40-805b-92806b2c746d

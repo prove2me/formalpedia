@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a7.Thm_GlobalTheory_crystalline_cocycle_twisted_extension_of_quotient
 -- name    : GlobalTheory.crystalline_cocycle_twisted_extension_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:59:54.460708+00:00
 -- url     : https://prove2.me/theorems/3ba7c3fd-fe6f-5541-a69b-7a2bd9fc241d

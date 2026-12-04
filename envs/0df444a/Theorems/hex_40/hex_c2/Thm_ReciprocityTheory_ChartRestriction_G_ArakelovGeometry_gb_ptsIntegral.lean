@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c2.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_gb_ptsIntegral
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gb_ptsIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:25:23.462348+00:00
 -- url     : https://prove2.me/theorems/40c225da-c789-4fad-a056-4470b62ddc76

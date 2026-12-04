@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dc.Thm_GlobalTheory_PcrisTwist_inertia_of_pair
 -- name    : GlobalTheory.PcrisTwist.inertia_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:01.34461+00:00
 -- url     : https://prove2.me/theorems/31dc5f49-32f5-50de-89c0-49d34fe323aa

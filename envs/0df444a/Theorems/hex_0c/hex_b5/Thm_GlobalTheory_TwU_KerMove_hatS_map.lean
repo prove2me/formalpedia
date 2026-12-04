@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b5.Thm_GlobalTheory_TwU_KerMove_hatS_map
 -- name    : GlobalTheory.TwU.KerMove.hatS_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:07:02.016466+00:00
 -- url     : https://prove2.me/theorems/0cb56fb4-5e12-5aa4-b0ec-89ff0dc290ce

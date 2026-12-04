@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ad.Thm_P2M_PositivityTheory_ThKEnd_Cusp_LocB_what__f6c6b1a37eec
 -- name    : P2M_PositivityTheory_ThKEnd_Cusp_LocB_what__f6c6b1a37eec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:41:47.539573+00:00
 -- url     : https://prove2.me/theorems/87ad607c-d221-5cf3-a496-8281d5135ee4

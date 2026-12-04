@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9e.Thm_GlobalTheory_Mem_R3_Rw_SpOfMat_rho_symm
 -- name    : GlobalTheory.Mem.R3.Rw.SpOfMat.rho_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:18.436995+00:00
 -- url     : https://prove2.me/theorems/449e99a7-9f2a-559f-a662-24e5756c8143

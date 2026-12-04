@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d5.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_existsLiftMapEqPrimePowSmul
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.existsLiftMapEqPrimePowSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:50:51.556142+00:00
 -- url     : https://prove2.me/theorems/b4d5d147-47d1-5b86-b8d0-c5f1e2db98de

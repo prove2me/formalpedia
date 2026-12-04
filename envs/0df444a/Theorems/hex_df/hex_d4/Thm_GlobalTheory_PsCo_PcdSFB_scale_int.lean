@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d4.Thm_GlobalTheory_PsCo_PcdSFB_scale_int
 -- name    : GlobalTheory.PsCo.PcdSFB.scale_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:03:02.016682+00:00
 -- url     : https://prove2.me/theorems/dfd4f835-e19f-53d2-a513-9986470d55a8

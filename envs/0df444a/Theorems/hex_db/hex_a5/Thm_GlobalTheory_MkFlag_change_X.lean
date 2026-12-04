@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a5.Thm_GlobalTheory_MkFlag_change_X
 -- name    : GlobalTheory.MkFlag.change_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:16.859734+00:00
 -- url     : https://prove2.me/theorems/dba58659-b62a-5c6e-bf52-861e0f1ed553

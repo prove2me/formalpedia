@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_31.Thm_GlobalTheory_NL_BaseField_jD_mem
 -- name    : GlobalTheory.NL.BaseField.jD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:36.373482+00:00
 -- url     : https://prove2.me/theorems/d431138d-f71f-53d6-954d-f666c2c50cb9

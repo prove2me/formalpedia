@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_6b.Thm_GlobalTheory_PowUnif_rig_box
 -- name    : GlobalTheory.PowUnif.rig_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:19.6016+00:00
 -- url     : https://prove2.me/theorems/c76beb1a-924b-50c4-9f9c-0a4cd85b3da4

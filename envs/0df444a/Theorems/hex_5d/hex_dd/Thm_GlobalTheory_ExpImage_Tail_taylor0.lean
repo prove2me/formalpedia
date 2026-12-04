@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_dd.Thm_GlobalTheory_ExpImage_Tail_taylor0
 -- name    : GlobalTheory.ExpImage.Tail.taylor0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:45.15699+00:00
 -- url     : https://prove2.me/theorems/5ddd3316-21ad-56be-b382-e066e8f2da05

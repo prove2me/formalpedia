@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8b.Thm_PositivityTheory_SiegelWeilFormula_KSing_psi_rat
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.psi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:12.161253+00:00
 -- url     : https://prove2.me/theorems/d68b4f3e-b0f6-5a24-a57f-d767265be4b4

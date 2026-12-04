@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c3.Thm_UpperTheory_Et_purGysin
 -- name    : UpperTheory.Et.purGysin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:15.502468+00:00
 -- url     : https://prove2.me/theorems/c3c3721e-5e8a-5fcd-aed9-cf9964cdddbf

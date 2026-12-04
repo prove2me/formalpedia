@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c6.Thm_GlobalTheory_WeakClosed_TiltUnif_eq_zero_of_forall_dvd
 -- name    : GlobalTheory.WeakClosed.TiltUnif.eq_zero_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:38.872925+00:00
 -- url     : https://prove2.me/theorems/74c6eb22-ce4f-508e-8bd2-fe940854c733

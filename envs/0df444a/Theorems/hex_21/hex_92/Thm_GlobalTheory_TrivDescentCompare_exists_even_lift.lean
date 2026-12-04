@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_92.Thm_GlobalTheory_TrivDescentCompare_exists_even_lift
 -- name    : GlobalTheory.TrivDescentCompare.exists_even_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:21:54.87072+00:00
 -- url     : https://prove2.me/theorems/2192e87e-0822-5d3f-9549-49dbefb86cf7

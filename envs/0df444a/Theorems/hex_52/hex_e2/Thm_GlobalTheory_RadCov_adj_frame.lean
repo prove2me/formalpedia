@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e2.Thm_GlobalTheory_RadCov_adj_frame
 -- name    : GlobalTheory.RadCov.adj_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:34.551691+00:00
 -- url     : https://prove2.me/theorems/52e22543-11d1-5c9f-9072-ca4797791bd0

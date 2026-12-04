@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_45.Thm_GlobalTheory_PMon_Gauss_vr_concave_cont_rightSlope
 -- name    : GlobalTheory.PMon.Gauss.vr_concave_cont_rightSlope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:25.629828+00:00
 -- url     : https://prove2.me/theorems/5145f0be-d601-570a-8a0a-62a3756c1921

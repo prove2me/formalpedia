@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_06.Thm_GroundTheory_ProfCoh_exists_level_infCompletionEmbedding_surjective
 -- name    : GroundTheory.ProfCoh.exists_level_infCompletionEmbedding_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:54.422959+00:00
 -- url     : https://prove2.me/theorems/2906cc2b-771f-5bfb-8e22-71a537a7a09f

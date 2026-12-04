@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2b.Thm_GlobalTheory_ConjCrys_linOf_repE
 -- name    : GlobalTheory.ConjCrys.linOf_repE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:08.094479+00:00
 -- url     : https://prove2.me/theorems/942b86fb-366a-56e2-ba1c-eb4047c22573

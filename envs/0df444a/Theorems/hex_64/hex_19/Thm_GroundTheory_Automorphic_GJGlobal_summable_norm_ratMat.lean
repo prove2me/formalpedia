@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_19.Thm_GroundTheory_Automorphic_GJGlobal_summable_norm_ratMat
 -- name    : GroundTheory.Automorphic.GJGlobal.summable_norm_ratMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:37:59.02346+00:00
 -- url     : https://prove2.me/theorems/64192cff-5642-54d7-a34a-c3766e9344b2

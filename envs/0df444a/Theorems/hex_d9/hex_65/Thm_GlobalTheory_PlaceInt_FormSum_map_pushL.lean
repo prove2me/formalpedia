@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_65.Thm_GlobalTheory_PlaceInt_FormSum_map_pushL
 -- name    : GlobalTheory.PlaceInt.FormSum.map_pushL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:47.149487+00:00
 -- url     : https://prove2.me/theorems/d96513cc-4346-51fe-abf9-109224571859

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3e.Thm_GlobalTheory_RowLev_exists_addEquiv_of_card
 -- name    : GlobalTheory.RowLev.exists_addEquiv_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:11.061042+00:00
 -- url     : https://prove2.me/theorems/ab3e1b9b-c896-543d-a40c-70847739fcd1

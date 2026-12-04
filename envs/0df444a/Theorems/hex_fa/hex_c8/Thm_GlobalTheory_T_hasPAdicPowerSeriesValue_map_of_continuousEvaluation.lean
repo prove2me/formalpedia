@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c8.Thm_GlobalTheory_T_hasPAdicPowerSeriesValue_map_of_continuousEvaluation
 -- name    : GlobalTheory.T.hasPAdicPowerSeriesValue_map_of_continuousEvaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:30.803382+00:00
 -- url     : https://prove2.me/theorems/fac80022-7a3d-5fc0-833c-218bb2e83778

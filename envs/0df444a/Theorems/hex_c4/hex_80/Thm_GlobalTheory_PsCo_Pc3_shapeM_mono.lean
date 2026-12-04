@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_80.Thm_GlobalTheory_PsCo_Pc3_shapeM_mono
 -- name    : GlobalTheory.PsCo.Pc3.shapeM_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:24.943485+00:00
 -- url     : https://prove2.me/theorems/c4802bdf-74c2-5ba3-8e20-9514c7956062

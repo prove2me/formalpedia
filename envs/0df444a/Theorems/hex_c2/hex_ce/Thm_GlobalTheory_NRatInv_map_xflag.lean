@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ce.Thm_GlobalTheory_NRatInv_map_xflag
 -- name    : GlobalTheory.NRatInv.map_xflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:23.470568+00:00
 -- url     : https://prove2.me/theorems/c2ce6964-8823-5470-a3f7-bb9518472921

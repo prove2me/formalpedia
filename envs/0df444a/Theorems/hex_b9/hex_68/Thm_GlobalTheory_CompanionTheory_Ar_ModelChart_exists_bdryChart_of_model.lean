@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_ModelChart_exists_bdryChart_of_model
 -- name    : GlobalTheory.CompanionTheory.Ar.ModelChart.exists_bdryChart_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:42:21.992207+00:00
 -- url     : https://prove2.me/theorems/b968c871-0340-5220-aab5-dc52d53ffcce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_24.Thm_GlobalTheory_PatResidue_places_to_pattern
 -- name    : GlobalTheory.PatResidue.places_to_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:35.95407+00:00
 -- url     : https://prove2.me/theorems/8c2459c2-049e-5e5c-b804-b7c3c54f836d

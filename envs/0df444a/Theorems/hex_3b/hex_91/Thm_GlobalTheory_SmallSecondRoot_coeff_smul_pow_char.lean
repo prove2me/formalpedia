@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_91.Thm_GlobalTheory_SmallSecondRoot_coeff_smul_pow_char
 -- name    : GlobalTheory.SmallSecondRoot.coeff_smul_pow_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:36.660365+00:00
 -- url     : https://prove2.me/theorems/3b91edd2-4196-589e-a9c2-f01011f0a37e

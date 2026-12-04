@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ca.Thm_GlobalTheory_Mass_MaxGenus_extForm_nondeg
 -- name    : GlobalTheory.Mass.MaxGenus.extForm_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:08:09.608479+00:00
 -- url     : https://prove2.me/theorems/e4ca8ea6-3ba5-5fea-b00c-d082fd695c39

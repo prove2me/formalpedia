@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0b.Thm_GlobalTheory_FinWeilForm_finWeil_eq
 -- name    : GlobalTheory.FinWeilForm.finWeil_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:28:20.610479+00:00
 -- url     : https://prove2.me/theorems/be0b094b-331e-59d8-a611-2f38e03a41bc

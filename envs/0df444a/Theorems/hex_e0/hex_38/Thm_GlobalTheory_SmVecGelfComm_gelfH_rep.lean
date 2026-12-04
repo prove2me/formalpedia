@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_38.Thm_GlobalTheory_SmVecGelfComm_gelfH_rep
 -- name    : GlobalTheory.SmVecGelfComm.gelfH_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:19:33.513482+00:00
 -- url     : https://prove2.me/theorems/e038ae64-36ff-542f-8849-6a814394e266

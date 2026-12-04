@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ba.Thm_GlobalTheory_PMon_BdRTied_fil_tz
 -- name    : GlobalTheory.PMon.BdRTied.fil_tz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:23.672485+00:00
 -- url     : https://prove2.me/theorems/e2bad2c4-42e6-52e2-baa2-3c457f06448f

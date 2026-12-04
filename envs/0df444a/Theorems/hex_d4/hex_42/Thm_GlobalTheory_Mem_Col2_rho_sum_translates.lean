@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_42.Thm_GlobalTheory_Mem_Col2_rho_sum_translates
 -- name    : GlobalTheory.Mem.Col2.rho_sum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:02.635305+00:00
 -- url     : https://prove2.me/theorems/d442192b-4507-5c6c-ba58-23cefa68d89d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4b.Thm_Formalism_L2_SG_LsDatumB_atPtG_holds
 -- name    : Formalism.L2.SG.LsDatumB.atPtG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:59.927906+00:00
 -- url     : https://prove2.me/theorems/144b360e-e532-57fc-9365-8f024cfb27cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0d.Thm_GlobalTheory_WinLift_lift_solves_div_frob_xi_mu
 -- name    : GlobalTheory.WinLift.lift_solves_div_frob_xi_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:41.36271+00:00
 -- url     : https://prove2.me/theorems/290db2b4-ad66-57f9-a74b-cae547698153

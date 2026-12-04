@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_11.Thm_GlobalTheory_Mem_Col2_DetLat_ordSub_std
 -- name    : GlobalTheory.Mem.Col2.DetLat.ordSub_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:09.517333+00:00
 -- url     : https://prove2.me/theorems/a511008e-4ea9-5cd7-bb1b-0fb3e6bf56ad

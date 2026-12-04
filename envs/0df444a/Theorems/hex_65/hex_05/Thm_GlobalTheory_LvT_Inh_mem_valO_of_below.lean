@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_05.Thm_GlobalTheory_LvT_Inh_mem_valO_of_below
 -- name    : GlobalTheory.LvT.Inh.mem_valO_of_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:17:15.753999+00:00
 -- url     : https://prove2.me/theorems/65057e1a-f493-5a44-902d-a96d26fe4a8f

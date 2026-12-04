@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_GlobalTheory_QLogDefect_in_subst
 -- name    : GlobalTheory.QLogDefect.in_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:44.39875+00:00
 -- url     : https://prove2.me/theorems/87ba3215-b726-5dcd-864b-11ac289b454b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_be.Thm_LateralTheory_Fin_LeafAW_intersectionNumber_baseChange
 -- name    : LateralTheory.Fin.LeafAW.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:28.393113+00:00
 -- url     : https://prove2.me/theorems/39bec942-c1e8-5563-ab80-1fca374a7734

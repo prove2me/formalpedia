@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3f.Thm_Formalism_FourierDecayAlt_P_CutMP_GrpMA_lvlA_last
 -- name    : Formalism.FourierDecayAlt.P.CutMP.GrpMA.lvlA_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:41:38.077543+00:00
 -- url     : https://prove2.me/theorems/c43f840f-ccfa-5445-a61d-a6c57da8187d

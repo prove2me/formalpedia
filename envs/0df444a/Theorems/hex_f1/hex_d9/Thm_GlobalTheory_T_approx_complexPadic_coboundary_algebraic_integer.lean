@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d9.Thm_GlobalTheory_T_approx_complexPadic_coboundary_algebraic_integer
 -- name    : GlobalTheory.T.approx_complexPadic_coboundary_algebraic_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:58.947666+00:00
 -- url     : https://prove2.me/theorems/f1d905c1-7300-573a-afe4-1efa3954d4ad

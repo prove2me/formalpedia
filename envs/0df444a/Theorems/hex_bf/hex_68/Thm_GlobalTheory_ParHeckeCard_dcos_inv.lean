@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_GlobalTheory_ParHeckeCard_dcos_inv
 -- name    : GlobalTheory.ParHeckeCard.dcos_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:45.251239+00:00
 -- url     : https://prove2.me/theorems/bf68e4cc-bd67-57df-b1aa-2adf7287678a

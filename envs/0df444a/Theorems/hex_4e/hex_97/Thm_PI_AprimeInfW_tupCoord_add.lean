@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_97.Thm_PI_AprimeInfW_tupCoord_add
 -- name    : PI.AprimeInfW.tupCoord_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:30:08.60838+00:00
 -- url     : https://prove2.me/theorems/4e973835-1d5b-5ff5-a377-25bbc1acbac7

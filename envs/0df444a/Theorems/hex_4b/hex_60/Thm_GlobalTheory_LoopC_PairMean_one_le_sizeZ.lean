@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_60.Thm_GlobalTheory_LoopC_PairMean_one_le_sizeZ
 -- name    : GlobalTheory.LoopC.PairMean.one_le_sizeZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:34.968915+00:00
 -- url     : https://prove2.me/theorems/4b605bc4-00e9-5a8e-b27f-704df4ea4f74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c5.Thm_GroundTheory_ProfCoh_infLocalCochains_comp
 -- name    : GroundTheory.ProfCoh.infLocalCochains_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:27.709482+00:00
 -- url     : https://prove2.me/theorems/88c5d946-1fcd-5eb2-92e8-fe3d95f4ebb5

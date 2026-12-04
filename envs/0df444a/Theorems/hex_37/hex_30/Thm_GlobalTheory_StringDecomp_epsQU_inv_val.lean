@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_30.Thm_GlobalTheory_StringDecomp_epsQU_inv_val
 -- name    : GlobalTheory.StringDecomp.epsQU_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:51.249476+00:00
 -- url     : https://prove2.me/theorems/37301a9a-708c-5e75-89fc-8781a11e0601

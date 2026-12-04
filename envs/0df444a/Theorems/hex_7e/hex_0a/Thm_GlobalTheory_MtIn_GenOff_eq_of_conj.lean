@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0a.Thm_GlobalTheory_MtIn_GenOff_eq_of_conj
 -- name    : GlobalTheory.MtIn.GenOff.eq_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:21:27.956936+00:00
 -- url     : https://prove2.me/theorems/7e0ab04a-d842-5e47-97b7-d3f5607b929b

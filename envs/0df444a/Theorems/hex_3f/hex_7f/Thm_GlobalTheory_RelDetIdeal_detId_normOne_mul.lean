@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7f.Thm_GlobalTheory_RelDetIdeal_detId_normOne_mul
 -- name    : GlobalTheory.RelDetIdeal.detId_normOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:28:17.712914+00:00
 -- url     : https://prove2.me/theorems/3f7f3d90-5fa6-521a-ae29-5e18da77e7d2

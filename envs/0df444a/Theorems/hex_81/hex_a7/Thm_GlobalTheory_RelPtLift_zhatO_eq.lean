@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a7.Thm_GlobalTheory_RelPtLift_zhatO_eq
 -- name    : GlobalTheory.RelPtLift.zhatO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:57.651483+00:00
 -- url     : https://prove2.me/theorems/81a791c4-c0ea-5308-828a-ce25061bebd4

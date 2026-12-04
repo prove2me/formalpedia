@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cb.Thm_GlobalTheory_PcrisTwist_inertia_twist
 -- name    : GlobalTheory.PcrisTwist.inertia_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:13.964379+00:00
 -- url     : https://prove2.me/theorems/41cbbf10-7cce-5b24-a3cd-ac6185c233e1

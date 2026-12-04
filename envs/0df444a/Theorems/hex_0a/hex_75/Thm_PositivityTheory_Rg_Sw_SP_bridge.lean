@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_75.Thm_PositivityTheory_Rg_Sw_SP_bridge
 -- name    : PositivityTheory.Rg.Sw.SP.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:59:40.858396+00:00
 -- url     : https://prove2.me/theorems/0a758521-2b9f-41b4-867f-28ee3815ef69

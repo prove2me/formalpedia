@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d2.Thm_GlobalTheory_MomT_Move_neg_one_zpow_round
 -- name    : GlobalTheory.MomT.Move.neg_one_zpow_round
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:19.883634+00:00
 -- url     : https://prove2.me/theorems/1ad23f20-50e4-508d-bbf9-c0af9b9aec8e

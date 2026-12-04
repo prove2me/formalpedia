@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_66.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_VtMove_symLift_move
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.VtMove.symLift_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:07:10.033136+00:00
 -- url     : https://prove2.me/theorems/4466ba99-bf72-5148-892c-a1ad85831c08

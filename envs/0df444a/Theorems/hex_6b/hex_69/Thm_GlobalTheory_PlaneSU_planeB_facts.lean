@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_69.Thm_GlobalTheory_PlaneSU_planeB_facts
 -- name    : GlobalTheory.PlaneSU.planeB_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:23.622598+00:00
 -- url     : https://prove2.me/theorems/6b695b59-28cb-5fc4-a82f-64cf874792fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7b.Thm_GlobalTheory_Proof_NarrowJetMoments_conjP_ne_self_of_split
 -- name    : GlobalTheory.Proof.NarrowJetMoments.conjP_ne_self_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:16.745624+00:00
 -- url     : https://prove2.me/theorems/407b5510-ddb8-5bf9-94ca-a29b925df0f9

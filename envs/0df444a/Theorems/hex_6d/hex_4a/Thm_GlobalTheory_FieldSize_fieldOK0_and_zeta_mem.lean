@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4a.Thm_GlobalTheory_FieldSize_fieldOK0_and_zeta_mem
 -- name    : GlobalTheory.FieldSize.fieldOK0_and_zeta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:27.363895+00:00
 -- url     : https://prove2.me/theorems/6d4ad998-c283-5af7-bd86-4c11eda52a01

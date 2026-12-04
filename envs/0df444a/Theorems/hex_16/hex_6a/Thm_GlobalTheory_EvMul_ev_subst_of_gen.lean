@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6a.Thm_GlobalTheory_EvMul_ev_subst_of_gen
 -- name    : GlobalTheory.EvMul.ev_subst_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:41:22.595194+00:00
 -- url     : https://prove2.me/theorems/166af07c-030d-5228-96f1-a26e46bbd23b

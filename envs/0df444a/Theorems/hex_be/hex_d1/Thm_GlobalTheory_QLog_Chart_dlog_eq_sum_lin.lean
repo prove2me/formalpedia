@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d1.Thm_GlobalTheory_QLog_Chart_dlog_eq_sum_lin
 -- name    : GlobalTheory.QLog.Chart.dlog_eq_sum_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:17.256175+00:00
 -- url     : https://prove2.me/theorems/bed12d2e-8ce5-5b81-bb15-e14bb80c5d87

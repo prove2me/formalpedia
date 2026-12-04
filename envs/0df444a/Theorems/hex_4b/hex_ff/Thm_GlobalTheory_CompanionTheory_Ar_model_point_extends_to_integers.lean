@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_model_point_extends_to_integers
 -- name    : GlobalTheory.CompanionTheory.Ar.model_point_extends_to_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:52:52.583687+00:00
 -- url     : https://prove2.me/theorems/4bff0a99-77d0-5845-8013-bd0e4277f81f

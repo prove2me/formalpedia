@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2f.Thm_GlobalTheory_Published_arIso_holds
 -- name    : GlobalTheory.Published.arIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:52:57.643966+00:00
 -- url     : https://prove2.me/theorems/ce2f7473-3fd1-5ef0-aa9a-9ce52a0d7f75

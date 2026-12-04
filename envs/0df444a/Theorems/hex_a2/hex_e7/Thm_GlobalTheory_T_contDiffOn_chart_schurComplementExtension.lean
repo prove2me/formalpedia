@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e7.Thm_GlobalTheory_T_contDiffOn_chart_schurComplementExtension
 -- name    : GlobalTheory.T.contDiffOn_chart_schurComplementExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:21.973539+00:00
 -- url     : https://prove2.me/theorems/a2e74604-c63d-5d16-81fa-ab13addf42b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9d.Thm_GlobalTheory_Mass_Transp_orbSum_img
 -- name    : GlobalTheory.Mass.Transp.orbSum_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:45.046484+00:00
 -- url     : https://prove2.me/theorems/ad9d64b0-3387-5bfe-8951-4110351eebe5

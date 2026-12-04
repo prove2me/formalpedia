@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_49.Thm_GlobalTheory_PlaceInt_zero_le_val_of_pow_eq_one
 -- name    : GlobalTheory.PlaceInt.zero_le_val_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:23.59048+00:00
 -- url     : https://prove2.me/theorems/2f4984f9-212c-52ee-82b8-a2b5c8a972c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7b.Thm_GlobalTheory_OrdDetConj_ordDet_conjP
 -- name    : GlobalTheory.OrdDetConj.ordDet_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:31:50.686692+00:00
 -- url     : https://prove2.me/theorems/137b9928-f8ae-52d1-911c-1cb875c301f5

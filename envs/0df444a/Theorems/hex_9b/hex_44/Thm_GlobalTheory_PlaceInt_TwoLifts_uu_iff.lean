@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_44.Thm_GlobalTheory_PlaceInt_TwoLifts_uu_iff
 -- name    : GlobalTheory.PlaceInt.TwoLifts.uu_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:28.787604+00:00
 -- url     : https://prove2.me/theorems/9b442ec4-9e5d-59d6-b441-67c7a0783126

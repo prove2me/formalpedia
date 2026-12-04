@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_34.Thm_GlobalTheory_PMon_Ram_jumpSum_le_add
 -- name    : GlobalTheory.PMon.Ram.jumpSum_le_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:23.619971+00:00
 -- url     : https://prove2.me/theorems/fe34191e-762e-59b2-b6a6-8de455ed2ef9

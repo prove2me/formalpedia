@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_78.Thm_GlobalTheory_NL_BaseField_series_ext
 -- name    : GlobalTheory.NL.BaseField.series_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:49.467477+00:00
 -- url     : https://prove2.me/theorems/21782440-4775-5765-a74d-5c84e3c0e861

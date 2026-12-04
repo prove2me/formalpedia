@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ce.Thm_GlobalTheory_UnipFrame_unitary
 -- name    : GlobalTheory.UnipFrame.unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:27.867491+00:00
 -- url     : https://prove2.me/theorems/87ce1b31-9d8d-5ea0-940d-44d53814e65b

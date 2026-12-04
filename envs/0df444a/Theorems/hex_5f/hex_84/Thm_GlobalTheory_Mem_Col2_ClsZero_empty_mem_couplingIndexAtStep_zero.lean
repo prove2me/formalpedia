@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_84.Thm_GlobalTheory_Mem_Col2_ClsZero_empty_mem_couplingIndexAtStep_zero
 -- name    : GlobalTheory.Mem.Col2.ClsZero.empty_mem_couplingIndexAtStep_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:16:56.643197+00:00
 -- url     : https://prove2.me/theorems/5f840342-6286-5b81-bea3-1245c0e99d9f

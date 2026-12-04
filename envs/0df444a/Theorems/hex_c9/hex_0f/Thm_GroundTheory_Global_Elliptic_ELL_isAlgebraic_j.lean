@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0f.Thm_GroundTheory_Global_Elliptic_ELL_isAlgebraic_j
 -- name    : GroundTheory.Global.Elliptic.ELL.isAlgebraic_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:19.626818+00:00
 -- url     : https://prove2.me/theorems/c90fc8d4-ab9f-5b8a-98e9-d22cc8540c9f

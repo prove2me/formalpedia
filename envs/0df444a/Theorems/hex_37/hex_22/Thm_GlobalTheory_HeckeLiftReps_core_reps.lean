@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_22.Thm_GlobalTheory_HeckeLiftReps_core_reps
 -- name    : GlobalTheory.HeckeLiftReps.core_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:49.55053+00:00
 -- url     : https://prove2.me/theorems/37225b0e-3760-56f3-a637-1de77d52b3f6

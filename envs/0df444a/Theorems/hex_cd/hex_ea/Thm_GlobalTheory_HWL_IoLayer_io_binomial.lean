@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_HWL_IoLayer_io_binomial
 -- name    : GlobalTheory.HWL.IoLayer.io_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:12.628942+00:00
 -- url     : https://prove2.me/theorems/cdeac378-57d5-5566-a5e7-713dfe783e0e

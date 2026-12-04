@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e7.Thm_GlobalTheory_RawLift_FamSum_trPair_out
 -- name    : GlobalTheory.RawLift.FamSum.trPair_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:41.021786+00:00
 -- url     : https://prove2.me/theorems/cee79035-073e-50b4-9098-79063ed3aba1

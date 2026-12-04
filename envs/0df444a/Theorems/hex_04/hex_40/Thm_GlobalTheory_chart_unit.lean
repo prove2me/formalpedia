@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_40.Thm_GlobalTheory_chart_unit
 -- name    : GlobalTheory.chart_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:33.659855+00:00
 -- url     : https://prove2.me/theorems/0440def8-2d84-589b-a7a9-1c16899b4cb2

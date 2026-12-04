@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_45.Thm_GlobalTheory_WeakClosed_lt_of_mem_span_pow
 -- name    : GlobalTheory.WeakClosed.lt_of_mem_span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:10.848378+00:00
 -- url     : https://prove2.me/theorems/3c45c6cc-3b03-5f26-bba9-92d41df5d422

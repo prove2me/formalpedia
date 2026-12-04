@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_01.Thm_PI_AprimeInfW_ainfValue_of
 -- name    : PI.AprimeInfW.ainfValue_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:04.751188+00:00
 -- url     : https://prove2.me/theorems/6d018467-6e8c-5736-bd45-5380ed978715

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_32.Thm_GlobalTheory_PlaceTensor_SplitProduct_isFam_update
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.isFam_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:21.215486+00:00
 -- url     : https://prove2.me/theorems/b332d083-246b-5fd8-a80b-042869318997

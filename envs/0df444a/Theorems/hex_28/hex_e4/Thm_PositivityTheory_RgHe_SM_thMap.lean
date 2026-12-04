@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e4.Thm_PositivityTheory_RgHe_SM_thMap
 -- name    : PositivityTheory.RgHe.SM.thMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:03:44.838604+00:00
 -- url     : https://prove2.me/theorems/28e40f16-2b10-56ad-a1b1-829620380524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f1.Thm_GlobalTheory_PsCo_Pc3_trace_neg_side
 -- name    : GlobalTheory.PsCo.Pc3.trace_neg_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:47.28564+00:00
 -- url     : https://prove2.me/theorems/47f13f18-45a6-56bd-9e01-d756be5175be

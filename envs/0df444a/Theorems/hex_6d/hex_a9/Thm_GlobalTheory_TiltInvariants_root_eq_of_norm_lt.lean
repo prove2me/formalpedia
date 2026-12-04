@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a9.Thm_GlobalTheory_TiltInvariants_root_eq_of_norm_lt
 -- name    : GlobalTheory.TiltInvariants.root_eq_of_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:53.285946+00:00
 -- url     : https://prove2.me/theorems/6da91900-c7ec-5601-a60b-89e61ccb48bd

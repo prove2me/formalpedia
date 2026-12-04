@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f8.Thm_GroundTheory_ProfCoh_bijective_compactDualityMap_of_primePow
 -- name    : GroundTheory.ProfCoh.bijective_compactDualityMap_of_primePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:21.761099+00:00
 -- url     : https://prove2.me/theorems/6df85066-4f1b-5b19-aee6-5353bdf55872

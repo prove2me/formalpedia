@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_42.Thm_GlobalTheory_LocOver_MoveTerm_map_mem_span_range
 -- name    : GlobalTheory.LocOver.MoveTerm.map_mem_span_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:31.676487+00:00
 -- url     : https://prove2.me/theorems/b0421f04-ad41-5866-b9e9-82a3b8590221

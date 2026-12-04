@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_29.Thm_GlobalTheory_AdjLawPf_hO_herm
 -- name    : GlobalTheory.AdjLawPf.hO_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:05:26.151711+00:00
 -- url     : https://prove2.me/theorems/9b29dd60-e28e-5407-9564-db9ef6817aff

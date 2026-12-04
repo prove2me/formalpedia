@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_GlobalTheory_DefiniteForms_gelf_one
 -- name    : GlobalTheory.DefiniteForms.gelf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:27:48.056439+00:00
 -- url     : https://prove2.me/theorems/5b5d9332-2b77-5b7f-9779-8ebddb16d93d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_88.Thm_GlobalTheory_LeviCut_phiL_psiL
 -- name    : GlobalTheory.LeviCut.phiL_psiL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:02.766605+00:00
 -- url     : https://prove2.me/theorems/af88a5a9-ec83-5a1e-ba6d-803bdea85054

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5d.Thm_PositivityTheory_HtPt_Ce_psIn_map
 -- name    : PositivityTheory.HtPt.Ce.psIn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:52.478984+00:00
 -- url     : https://prove2.me/theorems/aa5d0ae9-0e54-5a54-ad4f-1ef0cafe788f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_67.Thm_GlobalTheory_PMon_ResR_mem_span_colv
 -- name    : GlobalTheory.PMon.ResR.mem_span_colv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:50.98043+00:00
 -- url     : https://prove2.me/theorems/b56751e8-b4fb-5f87-a2b2-99ce4eec46b6

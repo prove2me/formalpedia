@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_73.Thm_GlobalTheory_LevelHecke_exists_of_mem_ratSpan
 -- name    : GlobalTheory.LevelHecke.exists_of_mem_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:50.212807+00:00
 -- url     : https://prove2.me/theorems/287346f3-a28d-5f0b-b720-05192a3e3071

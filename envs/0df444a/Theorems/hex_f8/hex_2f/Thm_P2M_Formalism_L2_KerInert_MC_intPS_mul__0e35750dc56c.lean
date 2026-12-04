@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2f.Thm_P2M_Formalism_L2_KerInert_MC_intPS_mul__0e35750dc56c
 -- name    : P2M_Formalism_L2_KerInert_MC_intPS_mul__0e35750dc56c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:46.66587+00:00
 -- url     : https://prove2.me/theorems/f82fdebd-a393-5a6e-a4f0-e1499c80a618

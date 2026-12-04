@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_18.Thm_GlobalTheory_PullGraph_fam_pt
 -- name    : GlobalTheory.PullGraph.fam_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:16.568786+00:00
 -- url     : https://prove2.me/theorems/52181351-2178-5061-81b4-f6e80a16a3d3

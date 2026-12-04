@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_77.Thm_UncoupledDyn_Continuum_jacobian_block_form
 -- name    : UncoupledDyn.Continuum.jacobian_block_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:20.966636+00:00
 -- url     : https://prove2.me/theorems/537760d3-eafb-4be0-a2df-99979fc5271e

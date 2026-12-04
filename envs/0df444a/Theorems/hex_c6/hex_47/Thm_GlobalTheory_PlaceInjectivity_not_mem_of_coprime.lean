@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_47.Thm_GlobalTheory_PlaceInjectivity_not_mem_of_coprime
 -- name    : GlobalTheory.PlaceInjectivity.not_mem_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:42.467702+00:00
 -- url     : https://prove2.me/theorems/c647a6a0-50b3-5bf9-a50b-1656198984f6

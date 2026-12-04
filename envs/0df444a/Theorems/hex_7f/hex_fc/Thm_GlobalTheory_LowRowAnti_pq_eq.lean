@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fc.Thm_GlobalTheory_LowRowAnti_pq_eq
 -- name    : GlobalTheory.LowRowAnti.pq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:46:58.67386+00:00
 -- url     : https://prove2.me/theorems/7ffc4a0b-307c-5908-84e9-76127ef32703

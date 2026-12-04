@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c3.Thm_GlobalTheory_LevelCompare_div_mem_iff
 -- name    : GlobalTheory.LevelCompare.div_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:59.62448+00:00
 -- url     : https://prove2.me/theorems/57c3451b-533c-5ee1-a57c-2b50a0d6b346

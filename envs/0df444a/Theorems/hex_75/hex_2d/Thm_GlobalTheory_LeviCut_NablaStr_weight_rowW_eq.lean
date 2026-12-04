@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2d.Thm_GlobalTheory_LeviCut_NablaStr_weight_rowW_eq
 -- name    : GlobalTheory.LeviCut.NablaStr.weight_rowW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:05.085954+00:00
 -- url     : https://prove2.me/theorems/752d3f02-ff6c-577b-9d2c-6d1c5a8d3283

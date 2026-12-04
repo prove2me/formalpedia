@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_52.Thm_PositivityTheory_HtPt_Ce_unit_ext_flat
 -- name    : PositivityTheory.HtPt.Ce.unit_ext_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:26.607884+00:00
 -- url     : https://prove2.me/theorems/125284e7-a195-545f-b0ff-36894b766d49

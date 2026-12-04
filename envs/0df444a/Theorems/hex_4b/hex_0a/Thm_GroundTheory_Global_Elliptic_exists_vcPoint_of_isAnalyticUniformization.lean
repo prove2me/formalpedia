@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0a.Thm_GroundTheory_Global_Elliptic_exists_vcPoint_of_isAnalyticUniformization
 -- name    : GroundTheory.Global.Elliptic.exists_vcPoint_of_isAnalyticUniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:07.608294+00:00
 -- url     : https://prove2.me/theorems/4b0a753a-3ec3-5622-94b3-b74853dddb41

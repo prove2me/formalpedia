@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_17.Thm_GlobalTheory_LevelHecke_DualConj_dual_lattice_bidual
 -- name    : GlobalTheory.LevelHecke.DualConj.dual_lattice_bidual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:14.542482+00:00
 -- url     : https://prove2.me/theorems/9e17c6f6-e072-5f32-b4aa-626ed9847f24

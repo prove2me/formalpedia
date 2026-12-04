@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_37.Thm_GlobalTheory_MirAvg_bc_ringEquiv_eq_one_iff
 -- name    : GlobalTheory.MirAvg.bc_ringEquiv_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:37.802156+00:00
 -- url     : https://prove2.me/theorems/b737def8-6af5-5d11-9774-afe3519ebb32

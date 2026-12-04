@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f2.Thm_Formalism_L2_SG_Pf_ScalarFramePf_perpEquiv_coe
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.perpEquiv_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:47.18293+00:00
 -- url     : https://prove2.me/theorems/04f24598-83ea-5b8c-8bf4-70f714e61685

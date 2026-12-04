@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_GlobalTheory_Proof_PlaceExtensionValues_valuesIn_iff_placeEx_of_typeIn
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.valuesIn_iff_placeEx_of_typeIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:33:48.688676+00:00
 -- url     : https://prove2.me/theorems/5e9bf15b-adc4-5d39-8ca0-28af9e96b2b5

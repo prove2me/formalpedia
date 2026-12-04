@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_GlobalTheory_CovPull_exists_pull
 -- name    : GlobalTheory.CovPull.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:39.589959+00:00
 -- url     : https://prove2.me/theorems/8ca68728-dfdf-582d-bd79-cfffcd4428c8

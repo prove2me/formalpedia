@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_72.Thm_GlobalTheory_FunObj_GivenAdm_intM_coord
 -- name    : GlobalTheory.FunObj.GivenAdm.intM_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:16:03.827489+00:00
 -- url     : https://prove2.me/theorems/be725eab-05f5-5d50-b00f-e187c5af2b74

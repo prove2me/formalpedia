@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1b.Thm_GlobalTheory_NL_CompD_om_mul_mem_Fil
 -- name    : GlobalTheory.NL.CompD.om_mul_mem_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:34.900586+00:00
 -- url     : https://prove2.me/theorems/961b9faf-2ef0-50e7-a764-8eb06afc30fb

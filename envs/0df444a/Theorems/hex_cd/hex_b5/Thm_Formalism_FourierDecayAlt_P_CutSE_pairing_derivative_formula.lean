@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_Formalism_FourierDecayAlt_P_CutSE_pairing_derivative_formula
 -- name    : Formalism.FourierDecayAlt.P.CutSE.pairing_derivative_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:19.171584+00:00
 -- url     : https://prove2.me/theorems/cdb5f52a-8262-5dea-9d45-e54fbeef48be

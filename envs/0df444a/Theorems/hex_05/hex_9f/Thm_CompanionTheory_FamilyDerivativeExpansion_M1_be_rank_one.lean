@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9f.Thm_CompanionTheory_FamilyDerivativeExpansion_M1_be_rank_one
 -- name    : CompanionTheory.FamilyDerivativeExpansion.M1.be_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T17:15:49.033065+00:00
 -- url     : https://prove2.me/theorems/059face5-8269-518e-b31b-36a26e775a2b

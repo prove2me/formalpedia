@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_81.Thm_GlobalTheory_NL_InvX_compare
 -- name    : GlobalTheory.NL.InvX.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:45.412814+00:00
 -- url     : https://prove2.me/theorems/a5818a0a-8c22-57f1-bee6-704d326f7ebe

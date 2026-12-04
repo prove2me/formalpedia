@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_QuotUnif_exists_chart_at_of_polydisc
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotUnif.exists_chart_at_of_polydisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:35:36.862424+00:00
 -- url     : https://prove2.me/theorems/63b8da94-ba5e-5d3c-850a-aa13ddbcbaf2

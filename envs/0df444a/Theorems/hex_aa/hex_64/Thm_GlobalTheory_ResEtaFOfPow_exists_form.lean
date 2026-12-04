@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_64.Thm_GlobalTheory_ResEtaFOfPow_exists_form
 -- name    : GlobalTheory.ResEtaFOfPow.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:33:26.690732+00:00
 -- url     : https://prove2.me/theorems/aa64ad95-86dc-520a-afd0-2acda66a3907

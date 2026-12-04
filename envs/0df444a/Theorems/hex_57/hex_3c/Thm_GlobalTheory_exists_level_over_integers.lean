@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3c.Thm_GlobalTheory_exists_level_over_integers
 -- name    : GlobalTheory.exists_level_over_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:20.719044+00:00
 -- url     : https://prove2.me/theorems/573ca00d-39db-515e-a7c7-ef7ef01cac12

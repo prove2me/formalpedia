@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d2.Thm_GlobalTheory_PsCo_Pc3_conjDiag_re_nonneg
 -- name    : GlobalTheory.PsCo.Pc3.conjDiag_re_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:49.848655+00:00
 -- url     : https://prove2.me/theorems/d8d26d17-08af-568f-a478-973f5be1b9b5

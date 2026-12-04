@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6d.Thm_GlobalTheory_T_psi_embedding_determinant_property
 -- name    : GlobalTheory.T.psi_embedding_determinant_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:48.079511+00:00
 -- url     : https://prove2.me/theorems/5a6defeb-70a0-5f40-b68d-1844baa15ccb

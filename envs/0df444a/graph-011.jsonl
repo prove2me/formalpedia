@@ -17083,13 +17083,13 @@
 {"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_bhattacharyya", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_shannonDist", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_5_45", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qBhattacharyya", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qErrorProb", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qKolmogorov", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qShannonDist", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qBhattacharyya", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qErrorProb", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qKolmogorov", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qShannonDist", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.theorem_1", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf_qBhattacharyya", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "FuchsVdGraaf_qBhattacharyya", "child": "FuchsVdGraaf_bhattacharyya", "via": ["statement"]}
 {"parent": "FuchsVdGraaf_qBhattacharyya", "child": "FuchsVdGraaf_outcomeDist", "via": ["statement"]}
@@ -24579,14 +24579,14 @@
 {"parent": "FunctorialResolution.Blowup.exists_lift_affineBlowup", "child": "FunctorialResolution.Blowup.reesAlgebraLift_algebraMap", "via": ["solution"]}
 {"parent": "FunctorialResolution.Blowup.exists_lift_affineBlowup", "child": "FunctorialResolution.Blowup.reesDegreeZeroEquiv_apply", "via": ["solution"]}
 {"parent": "FunctorialResolution.Blowup.exists_lift_affineBlowup", "child": "FunctorialResolution.Blowup.reesDegreeZeroEquiv_coe_coe", "via": ["solution"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversal", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversalLift", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupOpenCover", "via": ["statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversal", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversalLift", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.exists_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupOpenCover", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.exists_local_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.exists_local_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.exists_local_lift_toSpec_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
@@ -24635,14 +24635,14 @@
 {"parent": "FunctorialResolution.Blowup.ideal_comap_toSpec_chart_eq_span", "child": "FunctorialResolution.Blowup.chartRingHom_comp_chartSectionsIso_hom", "via": ["solution"]}
 {"parent": "FunctorialResolution.Blowup.ideal_comap_toSpec_chart_eq_span", "child": "FunctorialResolution.Blowup.map_chartRingHom_eq_span_singleton", "via": ["solution"]}
 {"parent": "FunctorialResolution.Blowup.ideal_comap_toSpec_chart_eq_span", "child": "FunctorialResolution.Blowup.specIdealSheaf_ideal_top", "via": ["solution"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversal", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversalLift", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupOpenCover", "via": ["statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversal", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversalLift", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_affineBlowup_toSpec", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupOpenCover", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_id_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_id_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.isBlowupAlongIdealSheaf_id_of_isLocallyGeneratedByNonZeroDivisor", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
@@ -65625,10 +65625,10 @@
 {"parent": "GeomRescale.lemma_3_11", "child": "GeomRescale_qnorm", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.lemma_3_11", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.lemma_3_11", "child": "SchrijverSFM_Alg_Setting", "via": ["solution", "statement"]}
-{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_Ltwo", "via": ["statement"]}
-{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_Reachable", "via": ["statement"]}
-{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_fR", "via": ["statement"]}
-{"parent": "GeomRescale.lemma_3_12", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["statement"]}
+{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_Ltwo", "via": ["solution", "statement"]}
+{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_Reachable", "via": ["solution", "statement"]}
+{"parent": "GeomRescale.lemma_3_12", "child": "GeomRescale_fR", "via": ["solution", "statement"]}
+{"parent": "GeomRescale.lemma_3_12", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.lemma_3_13", "child": "GeomRescale_Ltwo", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.lemma_3_13", "child": "GeomRescale_Reachable", "via": ["solution", "statement"]}
 {"parent": "GeomRescale.lemma_3_13", "child": "GeomRescale_fR", "via": ["solution", "statement"]}
@@ -67371,7 +67371,7 @@
 {"parent": "GivenDegreeSeq.GraphLimit.lemma_6_1", "child": "GivenDegreeSeq_GraphLimit_HomDensity", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.GraphLimit.lemma_6_2", "child": "GivenDegreeSeq_GraphLimit_EdgeModel", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.GraphLimit.lemma_6_2", "child": "GivenDegreeSeq_Interior_IsGraphic", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.GraphLimit.slackE_min_initial_segment", "child": "GivenDegreeSeq_GraphLimit_Phi", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.GraphLimit.slackE_min_initial_segment", "child": "GivenDegreeSeq_GraphLimit_Phi", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.GraphLimit.theorem_1_1", "child": "GivenDegreeSeq_GraphLimit_EdgeModel", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.GraphLimit.theorem_1_1", "child": "GivenDegreeSeq_GraphLimit_HomDensity", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.GraphLimit.theorem_1_1", "child": "GivenDegreeSeq_Interior_DPrime", "via": ["statement"]}
@@ -67396,7 +67396,7 @@
 {"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.lemma_3_1", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.theorem_1_4", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}

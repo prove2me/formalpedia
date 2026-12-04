@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9f.Thm_GlobalTheory_LineBCTower_latBC_tower
 -- name    : GlobalTheory.LineBCTower.latBC_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:50.602272+00:00
 -- url     : https://prove2.me/theorems/499f1046-ed64-59b6-8378-d7d5733ed079

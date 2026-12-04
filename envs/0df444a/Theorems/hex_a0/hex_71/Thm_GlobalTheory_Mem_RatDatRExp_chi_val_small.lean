@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_71.Thm_GlobalTheory_Mem_RatDatRExp_chi_val_small
 -- name    : GlobalTheory.Mem.RatDatRExp.chi_val_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:20.471604+00:00
 -- url     : https://prove2.me/theorems/a0719949-c227-5b06-85bf-10ecc4bbdcbf

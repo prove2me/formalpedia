@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b5.Thm_GlobalTheory_LevelRigid_pairing_weilInv
 -- name    : GlobalTheory.LevelRigid.pairing_weilInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:53.164024+00:00
 -- url     : https://prove2.me/theorems/3ab54a80-d0b3-5403-9960-0b8a572af013

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_58.Thm_GlobalTheory_Vert_topForm_eq_add
 -- name    : GlobalTheory.Vert.topForm_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:24.400872+00:00
 -- url     : https://prove2.me/theorems/1058f438-e87b-5ab2-b399-4e94dcce8209

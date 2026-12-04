@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c6.Thm_Formalism_L2_SG_Pf_ScalarFramePf_gfacts_of
 -- name    : Formalism.L2.SG.Pf.ScalarFramePf.gfacts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:01:40.988935+00:00
 -- url     : https://prove2.me/theorems/a6c6b11c-baae-5a84-b363-edcc310c83f3

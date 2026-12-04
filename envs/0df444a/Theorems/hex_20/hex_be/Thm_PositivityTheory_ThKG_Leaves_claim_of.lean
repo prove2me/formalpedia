@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_be.Thm_PositivityTheory_ThKG_Leaves_claim_of
 -- name    : PositivityTheory.ThKG.Leaves.claim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:25.332669+00:00
 -- url     : https://prove2.me/theorems/20be55f8-c944-59a7-bfbf-4eb3bb187237

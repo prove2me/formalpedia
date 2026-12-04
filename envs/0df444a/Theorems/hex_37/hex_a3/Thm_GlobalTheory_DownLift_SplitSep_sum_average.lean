@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_GlobalTheory_DownLift_SplitSep_sum_average
 -- name    : GlobalTheory.DownLift.SplitSep.sum_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:45:00.841694+00:00
 -- url     : https://prove2.me/theorems/37a3aee3-500f-5fe9-ab10-a9e2823b3e4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_32.Thm_PositivityTheory_Rg_Rs_SatakeVectors_isSatVecGL_of_ind
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.isSatVecGL_of_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:08:47.077465+00:00
 -- url     : https://prove2.me/theorems/0a32f3e9-6240-5a9b-8f85-faced32dc086

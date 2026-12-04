@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c6.Thm_GlobalTheory_WeakClosed_compactSpace_aTop
 -- name    : GlobalTheory.WeakClosed.compactSpace_aTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:42.38624+00:00
 -- url     : https://prove2.me/theorems/7ec6361a-fdd8-5c7a-971c-cc76b02cbeeb

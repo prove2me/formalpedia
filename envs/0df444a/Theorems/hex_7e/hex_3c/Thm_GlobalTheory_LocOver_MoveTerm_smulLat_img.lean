@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3c.Thm_GlobalTheory_LocOver_MoveTerm_smulLat_img
 -- name    : GlobalTheory.LocOver.MoveTerm.smulLat_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:36.026909+00:00
 -- url     : https://prove2.me/theorems/7e3caaa8-38a8-5edc-b338-9644686147e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_61.Thm_GlobalTheory_JointHarm_vhol_diff_inv
 -- name    : GlobalTheory.JointHarm.vhol_diff_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:38.938266+00:00
 -- url     : https://prove2.me/theorems/c861efa9-380a-5982-8f0d-2ca494a3bc1a

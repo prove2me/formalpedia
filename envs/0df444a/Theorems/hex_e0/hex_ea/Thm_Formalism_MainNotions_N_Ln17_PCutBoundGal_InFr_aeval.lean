@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ea.Thm_Formalism_MainNotions_N_Ln17_PCutBoundGal_InFr_aeval
 -- name    : Formalism.MainNotions.N.Ln17.PCutBoundGal.InFr_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:31:23.089203+00:00
 -- url     : https://prove2.me/theorems/e0ea3aaa-4839-5303-9290-6ee20ada57ad

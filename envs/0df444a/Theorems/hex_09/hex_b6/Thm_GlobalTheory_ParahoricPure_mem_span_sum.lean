@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b6.Thm_GlobalTheory_ParahoricPure_mem_span_sum
 -- name    : GlobalTheory.ParahoricPure.mem_span_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:26.275794+00:00
 -- url     : https://prove2.me/theorems/09b6a38a-3904-5488-a059-85c8e52c8508

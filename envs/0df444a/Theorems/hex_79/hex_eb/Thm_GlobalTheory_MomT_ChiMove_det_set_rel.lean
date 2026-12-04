@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_eb.Thm_GlobalTheory_MomT_ChiMove_det_set_rel
 -- name    : GlobalTheory.MomT.ChiMove.det_set_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:39:24.17752+00:00
 -- url     : https://prove2.me/theorems/79eb68d1-7abd-5048-a8a0-d7fccb3128c3

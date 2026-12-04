@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_70.Thm_GlobalTheory_PdvKm_range_evC
 -- name    : GlobalTheory.PdvKm.range_evC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:09.580675+00:00
 -- url     : https://prove2.me/theorems/6e70fe7a-2edb-5428-9e47-4458ea336183

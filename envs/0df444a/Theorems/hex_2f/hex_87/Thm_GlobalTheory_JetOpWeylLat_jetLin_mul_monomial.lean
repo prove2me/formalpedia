@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_87.Thm_GlobalTheory_JetOpWeylLat_jetLin_mul_monomial
 -- name    : GlobalTheory.JetOpWeylLat.jetLin_mul_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:20.843324+00:00
 -- url     : https://prove2.me/theorems/2f871e6b-74e6-5634-8db8-66d44561ac6a

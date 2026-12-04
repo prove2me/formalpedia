@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d6.Thm_GlobalTheory_LamT_letters_lines
 -- name    : GlobalTheory.LamT.letters_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:49.046371+00:00
 -- url     : https://prove2.me/theorems/4fd66120-dcd9-52cb-b59d-37ca9bb5d30d

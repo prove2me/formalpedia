@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c8.Thm_GlobalTheory_RationalValuesObj_ext_linearIndependent
 -- name    : GlobalTheory.RationalValuesObj.ext_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:21.922607+00:00
 -- url     : https://prove2.me/theorems/abc8b3bf-5c95-50f1-8bf8-95fe8bf0e92c

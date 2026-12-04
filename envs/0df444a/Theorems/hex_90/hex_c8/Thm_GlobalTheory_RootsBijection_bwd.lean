@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_GlobalTheory_RootsBijection_bwd
 -- name    : GlobalTheory.RootsBijection.bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:27.505432+00:00
 -- url     : https://prove2.me/theorems/90c8d65c-dcce-5228-a1e3-73ca006f5c56

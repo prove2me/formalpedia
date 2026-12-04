@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f3.Thm_GlobalTheory_KeyRel_tri_fwd
 -- name    : GlobalTheory.KeyRel.tri_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:19.789492+00:00
 -- url     : https://prove2.me/theorems/c3f38bb8-e5b9-5afc-b4fd-af3a2ac13777

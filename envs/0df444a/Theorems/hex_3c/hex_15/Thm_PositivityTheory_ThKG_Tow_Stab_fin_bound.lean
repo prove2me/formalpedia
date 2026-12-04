@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_15.Thm_PositivityTheory_ThKG_Tow_Stab_fin_bound
 -- name    : PositivityTheory.ThKG.Tow.Stab.fin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:38.56928+00:00
 -- url     : https://prove2.me/theorems/3c15e38f-89f3-53f2-a246-03b95f7d0e46

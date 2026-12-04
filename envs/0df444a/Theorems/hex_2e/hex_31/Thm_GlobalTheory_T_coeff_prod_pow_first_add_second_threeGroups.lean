@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_31.Thm_GlobalTheory_T_coeff_prod_pow_first_add_second_threeGroups
 -- name    : GlobalTheory.T.coeff_prod_pow_first_add_second_threeGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:53.783243+00:00
 -- url     : https://prove2.me/theorems/2e312fbe-3260-5d98-bbc2-61bd952510f9

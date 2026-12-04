@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_GroundTheory_ProfCoh_pairWith_pairingRes_zmodMulPairingRight
 -- name    : GroundTheory.ProfCoh.pairWith_pairingRes_zmodMulPairingRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:07.218373+00:00
 -- url     : https://prove2.me/theorems/4136538d-16af-59b9-a24a-71f594835c44

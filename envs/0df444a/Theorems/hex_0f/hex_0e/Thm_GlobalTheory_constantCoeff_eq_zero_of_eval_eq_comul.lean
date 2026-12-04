@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_GlobalTheory_constantCoeff_eq_zero_of_eval_eq_comul
 -- name    : GlobalTheory.constantCoeff_eq_zero_of_eval_eq_comul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:19.201991+00:00
 -- url     : https://prove2.me/theorems/0f0e3934-7f40-5312-a371-d67f1009e092

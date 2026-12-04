@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f2.Thm_GlobalTheory_PeriodSpaceCount_exists_representatives
 -- name    : GlobalTheory.PeriodSpaceCount.exists_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:34:04.348566+00:00
 -- url     : https://prove2.me/theorems/d8f2338b-ae29-514a-b0ff-cc3e30e95252

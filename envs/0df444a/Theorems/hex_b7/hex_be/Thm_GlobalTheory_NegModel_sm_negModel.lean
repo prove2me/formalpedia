@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_be.Thm_GlobalTheory_NegModel_sm_negModel
 -- name    : GlobalTheory.NegModel.sm_negModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:37.728291+00:00
 -- url     : https://prove2.me/theorems/b7be04fa-318c-5af9-8acf-543a490ccefb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3b.Thm_GlobalTheory_ParabolicDatum_det_blockTriangular_eq_mul_diagBlocks
 -- name    : GlobalTheory.ParabolicDatum.det_blockTriangular_eq_mul_diagBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:06.494392+00:00
 -- url     : https://prove2.me/theorems/f53b41f8-b8eb-5801-825c-9783f4a6a43f

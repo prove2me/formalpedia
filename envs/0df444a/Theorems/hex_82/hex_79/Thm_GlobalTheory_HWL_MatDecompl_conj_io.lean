@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_79.Thm_GlobalTheory_HWL_MatDecompl_conj_io
 -- name    : GlobalTheory.HWL.MatDecompl.conj_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:23.161781+00:00
 -- url     : https://prove2.me/theorems/8279b997-e428-55bf-ad6b-a07da37ae811

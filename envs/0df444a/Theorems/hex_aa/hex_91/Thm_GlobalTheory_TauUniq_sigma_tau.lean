@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_91.Thm_GlobalTheory_TauUniq_sigma_tau
 -- name    : GlobalTheory.TauUniq.sigma_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:37:45.094884+00:00
 -- url     : https://prove2.me/theorems/aa912b90-348d-5b85-bad1-47d55dca3132

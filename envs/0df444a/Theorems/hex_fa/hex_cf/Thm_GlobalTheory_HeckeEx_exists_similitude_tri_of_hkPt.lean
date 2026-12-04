@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cf.Thm_GlobalTheory_HeckeEx_exists_similitude_tri_of_hkPt
 -- name    : GlobalTheory.HeckeEx.exists_similitude_tri_of_hkPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:16:41.982483+00:00
 -- url     : https://prove2.me/theorems/facf40be-e4e9-5ae1-b537-fda962913343

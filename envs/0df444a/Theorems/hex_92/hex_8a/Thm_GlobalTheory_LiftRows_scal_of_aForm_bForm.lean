@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8a.Thm_GlobalTheory_LiftRows_scal_of_aForm_bForm
 -- name    : GlobalTheory.LiftRows.scal_of_aForm_bForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:40.609483+00:00
 -- url     : https://prove2.me/theorems/928a65b2-4d4b-51fa-a22b-421df87c8983

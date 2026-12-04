@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_00.Thm_GlobalTheory_Formalism_L2_Col_QDat_overOnePrime_of_hasBase
 -- name    : GlobalTheory.Formalism.L2.Col.QDat.overOnePrime_of_hasBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:16.984217+00:00
 -- url     : https://prove2.me/theorems/f800e520-427e-5f4d-ac91-a224a7647207

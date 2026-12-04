@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c0.Thm_GlobalTheory_T_coeff_edges_mem_of_coboundaryTwo_coeffsInIdeal
 -- name    : GlobalTheory.T.coeff_edges_mem_of_coboundaryTwo_coeffsInIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:45.701801+00:00
 -- url     : https://prove2.me/theorems/51c0af4d-3893-5d3b-a449-7155fab04a16

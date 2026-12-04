@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2c.Thm_GlobalTheory_TiltInvariants_exists_tilt
 -- name    : GlobalTheory.TiltInvariants.exists_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:46.068482+00:00
 -- url     : https://prove2.me/theorems/d42c2f94-a059-5b3e-87c7-d2997a0a55e1

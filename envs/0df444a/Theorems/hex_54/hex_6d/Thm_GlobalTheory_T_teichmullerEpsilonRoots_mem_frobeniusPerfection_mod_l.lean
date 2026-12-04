@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6d.Thm_GlobalTheory_T_teichmullerEpsilonRoots_mem_frobeniusPerfection_mod_l
 -- name    : GlobalTheory.T.teichmullerEpsilonRoots_mem_frobeniusPerfection_mod_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:24.981556+00:00
 -- url     : https://prove2.me/theorems/546dd090-57f2-536f-a1bd-d094bed7ec81

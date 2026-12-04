@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5c.Thm_GlobalTheory_T_exists_tilt_root_of_unity_approx_ratio
 -- name    : GlobalTheory.T.exists_tilt_root_of_unity_approx_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:32.361673+00:00
 -- url     : https://prove2.me/theorems/bd5c1006-bf50-54c6-9185-9d778d21032d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d0.Thm_GlobalTheory_LabLaws_lab_lpTw
 -- name    : GlobalTheory.LabLaws.lab_lpTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:01:48.3716+00:00
 -- url     : https://prove2.me/theorems/58d094bf-5fc9-542e-8860-cb27a36b2414

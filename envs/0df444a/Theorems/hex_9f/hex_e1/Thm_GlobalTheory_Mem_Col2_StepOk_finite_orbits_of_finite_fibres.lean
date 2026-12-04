@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e1.Thm_GlobalTheory_Mem_Col2_StepOk_finite_orbits_of_finite_fibres
 -- name    : GlobalTheory.Mem.Col2.StepOk.finite_orbits_of_finite_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:12.137628+00:00
 -- url     : https://prove2.me/theorems/9fe1d37e-626b-57ac-84ed-e818228e136c

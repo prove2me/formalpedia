@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_eb.Thm_GlobalTheory_LiveDescent_span_eq_top_of_map
 -- name    : GlobalTheory.LiveDescent.span_eq_top_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:25.575277+00:00
 -- url     : https://prove2.me/theorems/29ebcdeb-16f5-5414-a9b0-3f250c051a71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_56.Thm_GlobalTheory_RealGeo_FrameModels_parAt_congr
 -- name    : GlobalTheory.RealGeo.FrameModels.parAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:21.214622+00:00
 -- url     : https://prove2.me/theorems/23565fae-db47-5267-9dcb-5f1b7411a8b4

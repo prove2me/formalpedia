@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_77.Thm_GlobalTheory_Mem_LatGood_map_mulVec_injective
 -- name    : GlobalTheory.Mem.LatGood.map_mulVec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:41.952481+00:00
 -- url     : https://prove2.me/theorems/7d779da0-b2b0-5aa4-89c9-ddd5fe210ec4

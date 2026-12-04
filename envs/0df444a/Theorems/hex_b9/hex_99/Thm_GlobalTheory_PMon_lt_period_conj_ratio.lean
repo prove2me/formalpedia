@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_99.Thm_GlobalTheory_PMon_lt_period_conj_ratio
 -- name    : GlobalTheory.PMon.lt_period_conj_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:49:02.937368+00:00
 -- url     : https://prove2.me/theorems/b999c1f2-296e-59a2-a09b-010d9f062551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_06.Thm_UpperTheory_cech_cocycle_line_bundle
 -- name    : UpperTheory.cech_cocycle_line_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T00:30:57.538215+00:00
 -- url     : https://prove2.me/theorems/b4064a7c-e7f9-54ed-b835-a5ad985ffd1d

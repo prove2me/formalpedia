@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_Mem_SingleQ_rowEq_mul
 -- name    : GlobalTheory.Mem.SingleQ.rowEq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:21.240628+00:00
 -- url     : https://prove2.me/theorems/63fd7287-f9c2-56ab-9c8f-a515d7a48e6d

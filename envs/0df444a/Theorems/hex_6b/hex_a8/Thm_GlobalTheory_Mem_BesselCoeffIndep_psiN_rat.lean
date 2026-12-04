@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a8.Thm_GlobalTheory_Mem_BesselCoeffIndep_psiN_rat
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.psiN_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:23.18181+00:00
 -- url     : https://prove2.me/theorems/6ba8bd14-5c50-509f-ae37-616932807a31

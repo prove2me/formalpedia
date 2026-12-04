@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_65.Thm_GlobalTheory_PsCo_PcEF_UF_MatrixRepresentation_mat_injective
 -- name    : GlobalTheory.PsCo.PcEF.UF.MatrixRepresentation.mat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:38.60112+00:00
 -- url     : https://prove2.me/theorems/6e65405b-7cde-5cf9-a952-9d78b9713bb5

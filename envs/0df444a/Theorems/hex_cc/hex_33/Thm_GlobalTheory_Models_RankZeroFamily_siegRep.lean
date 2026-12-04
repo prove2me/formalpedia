@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_33.Thm_GlobalTheory_Models_RankZeroFamily_siegRep
 -- name    : GlobalTheory.Models.RankZeroFamily.siegRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:15.395551+00:00
 -- url     : https://prove2.me/theorems/cc33908e-8a18-5f4f-9ac1-420dfbb38c37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_32.Thm_GlobalTheory_LowRow_CompactDualScale_omegaDensity_unique
 -- name    : GlobalTheory.LowRow.CompactDualScale.omegaDensity_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:27.989109+00:00
 -- url     : https://prove2.me/theorems/5732a861-d6ba-5748-aca2-2464e10b12b0

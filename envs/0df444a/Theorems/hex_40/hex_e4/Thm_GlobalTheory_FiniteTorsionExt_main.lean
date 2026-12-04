@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e4.Thm_GlobalTheory_FiniteTorsionExt_main
 -- name    : GlobalTheory.FiniteTorsionExt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:28:19.448846+00:00
 -- url     : https://prove2.me/theorems/40e4692c-0f79-5fed-bf75-faaa6f0ec412

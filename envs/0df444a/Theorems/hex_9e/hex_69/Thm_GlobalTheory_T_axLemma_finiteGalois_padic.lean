@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_69.Thm_GlobalTheory_T_axLemma_finiteGalois_padic
 -- name    : GlobalTheory.T.axLemma_finiteGalois_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:58.680938+00:00
 -- url     : https://prove2.me/theorems/9e694ad2-d9d7-59e7-b87b-05701f2994d8

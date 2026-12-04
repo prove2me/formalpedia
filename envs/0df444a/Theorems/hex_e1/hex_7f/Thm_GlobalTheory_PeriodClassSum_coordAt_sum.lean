@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7f.Thm_GlobalTheory_PeriodClassSum_coordAt_sum
 -- name    : GlobalTheory.PeriodClassSum.coordAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:14.957366+00:00
 -- url     : https://prove2.me/theorems/e17f5352-dcce-5662-8ccf-4519b1ab0787

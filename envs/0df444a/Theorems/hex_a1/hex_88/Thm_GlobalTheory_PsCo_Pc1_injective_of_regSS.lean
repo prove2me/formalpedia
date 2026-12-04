@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_88.Thm_GlobalTheory_PsCo_Pc1_injective_of_regSS
 -- name    : GlobalTheory.PsCo.Pc1.injective_of_regSS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:01:15.849054+00:00
 -- url     : https://prove2.me/theorems/a188b0f4-884c-5763-badb-1d2cd8498ec4

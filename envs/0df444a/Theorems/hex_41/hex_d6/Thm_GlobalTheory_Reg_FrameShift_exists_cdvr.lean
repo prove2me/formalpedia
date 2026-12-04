@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d6.Thm_GlobalTheory_Reg_FrameShift_exists_cdvr
 -- name    : GlobalTheory.Reg.FrameShift.exists_cdvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:29.342329+00:00
 -- url     : https://prove2.me/theorems/41d6fc91-2974-5376-b8d3-9fca6908a1f9

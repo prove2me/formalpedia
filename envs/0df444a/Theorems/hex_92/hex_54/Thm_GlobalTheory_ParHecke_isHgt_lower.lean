@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_54.Thm_GlobalTheory_ParHecke_isHgt_lower
 -- name    : GlobalTheory.ParHecke.isHgt_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:08.281834+00:00
 -- url     : https://prove2.me/theorems/9254ee6b-4c47-56a2-a411-102da1b38e49

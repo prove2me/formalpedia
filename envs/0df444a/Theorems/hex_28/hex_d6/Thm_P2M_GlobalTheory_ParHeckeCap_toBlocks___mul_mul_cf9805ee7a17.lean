@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d6.Thm_P2M_GlobalTheory_ParHeckeCap_toBlocks___mul_mul_cf9805ee7a17
 -- name    : P2M_GlobalTheory_ParHeckeCap_toBlocks___mul_mul_cf9805ee7a17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:25.076526+00:00
 -- url     : https://prove2.me/theorems/28d6f364-18a9-598e-9794-63337c92f654

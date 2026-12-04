@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1f.Thm_GlobalTheory_CompanionTheory_LinearODE_lower_eq_zero
 -- name    : GlobalTheory.CompanionTheory.LinearODE.lower_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:03.771191+00:00
 -- url     : https://prove2.me/theorems/981fcd0a-8c09-54d1-b873-84ade160004b

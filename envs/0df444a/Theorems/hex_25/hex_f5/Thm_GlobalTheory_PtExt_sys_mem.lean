@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f5.Thm_GlobalTheory_PtExt_sys_mem
 -- name    : GlobalTheory.PtExt.sys_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:36.310479+00:00
 -- url     : https://prove2.me/theorems/25f5fac6-6f0f-55af-a464-0ee90a5a08e5

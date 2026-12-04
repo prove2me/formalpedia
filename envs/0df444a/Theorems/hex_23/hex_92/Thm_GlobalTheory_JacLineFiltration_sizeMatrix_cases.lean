@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_GlobalTheory_JacLineFiltration_sizeMatrix_cases
 -- name    : GlobalTheory.JacLineFiltration.sizeMatrix_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:27.766567+00:00
 -- url     : https://prove2.me/theorems/239207ef-0b42-5c92-baf8-bb03cad0d984

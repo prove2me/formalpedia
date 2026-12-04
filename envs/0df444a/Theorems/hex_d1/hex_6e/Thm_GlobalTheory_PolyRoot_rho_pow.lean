@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6e.Thm_GlobalTheory_PolyRoot_rho_pow
 -- name    : GlobalTheory.PolyRoot.rho_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:19.584771+00:00
 -- url     : https://prove2.me/theorems/d16ec389-d78d-5f86-b1e6-42f5a182d391

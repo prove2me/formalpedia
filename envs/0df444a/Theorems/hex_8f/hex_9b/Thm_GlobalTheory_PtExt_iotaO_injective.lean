@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9b.Thm_GlobalTheory_PtExt_iotaO_injective
 -- name    : GlobalTheory.PtExt.iotaO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:35.917642+00:00
 -- url     : https://prove2.me/theorems/8f9b908f-2b1e-538a-9cff-6198d31c8864

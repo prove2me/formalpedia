@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e7.Thm_GlobalTheory_HL_StdPlace_good_place
 -- name    : GlobalTheory.HL.StdPlace.good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T08:23:01.766593+00:00
 -- url     : https://prove2.me/theorems/a5e7fc04-257e-4963-9eda-df22fbe2feec

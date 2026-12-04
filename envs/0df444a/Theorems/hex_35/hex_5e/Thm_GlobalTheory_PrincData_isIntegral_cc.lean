@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5e.Thm_GlobalTheory_PrincData_isIntegral_cc
 -- name    : GlobalTheory.PrincData.isIntegral_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:52.860497+00:00
 -- url     : https://prove2.me/theorems/355e62b0-d352-5b5c-84b5-f7d2e2851f9e

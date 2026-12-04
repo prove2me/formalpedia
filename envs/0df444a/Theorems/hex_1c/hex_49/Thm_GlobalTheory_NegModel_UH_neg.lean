@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_49.Thm_GlobalTheory_NegModel_UH_neg
 -- name    : GlobalTheory.NegModel.UH_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:30.651558+00:00
 -- url     : https://prove2.me/theorems/1c492872-9750-55b7-966a-3e1ccc42f1ab

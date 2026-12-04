@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c8.Thm_GlobalTheory_WSolve_nilp_mod_p
 -- name    : GlobalTheory.WSolve.nilp_mod_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:05.786919+00:00
 -- url     : https://prove2.me/theorems/41c8d39a-9a2a-5f7d-a608-242105b2713e

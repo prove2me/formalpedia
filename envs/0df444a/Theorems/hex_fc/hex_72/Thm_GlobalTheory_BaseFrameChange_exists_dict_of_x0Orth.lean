@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_72.Thm_GlobalTheory_BaseFrameChange_exists_dict_of_x0Orth
 -- name    : GlobalTheory.BaseFrameChange.exists_dict_of_x0Orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:57.129597+00:00
 -- url     : https://prove2.me/theorems/fc72a06c-69f1-50f5-af89-9a66286997bf

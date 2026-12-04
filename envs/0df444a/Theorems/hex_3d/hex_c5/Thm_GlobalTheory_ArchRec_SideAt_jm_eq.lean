@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c5.Thm_GlobalTheory_ArchRec_SideAt_jm_eq
 -- name    : GlobalTheory.ArchRec.SideAt.jm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:37.220689+00:00
 -- url     : https://prove2.me/theorems/3dc589f2-afb1-543a-9770-f365d3c7523b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7e.Thm_GlobalTheory_OneMapRef_Lift_redFn_sign
 -- name    : GlobalTheory.OneMapRef.Lift.redFn_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:43.706758+00:00
 -- url     : https://prove2.me/theorems/a47ede78-0e2c-5868-ac6b-e98473c6fe19

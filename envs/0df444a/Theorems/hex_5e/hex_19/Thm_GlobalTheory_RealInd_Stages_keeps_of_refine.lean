@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_19.Thm_GlobalTheory_RealInd_Stages_keeps_of_refine
 -- name    : GlobalTheory.RealInd.Stages.keeps_of_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:26.390476+00:00
 -- url     : https://prove2.me/theorems/5e195e8d-7985-5406-b5e3-08e30c91f9cf

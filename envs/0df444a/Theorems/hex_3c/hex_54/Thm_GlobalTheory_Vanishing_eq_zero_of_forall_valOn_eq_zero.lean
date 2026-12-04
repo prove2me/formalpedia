@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_54.Thm_GlobalTheory_Vanishing_eq_zero_of_forall_valOn_eq_zero
 -- name    : GlobalTheory.Vanishing.eq_zero_of_forall_valOn_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:24:35.152491+00:00
 -- url     : https://prove2.me/theorems/3c54e2ea-56b1-54a4-8cd1-790ea7db3046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9b.Thm_GlobalTheory_Mem_R3_GoodProj_rowForm_rE
 -- name    : GlobalTheory.Mem.R3.GoodProj.rowForm_rE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:17.187185+00:00
 -- url     : https://prove2.me/theorems/c39bfa88-41f7-516e-ab6d-7f2f9fd70e55

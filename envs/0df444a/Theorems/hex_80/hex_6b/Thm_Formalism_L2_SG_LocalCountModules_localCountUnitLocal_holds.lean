@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6b.Thm_Formalism_L2_SG_LocalCountModules_localCountUnitLocal_holds
 -- name    : Formalism.L2.SG.LocalCountModules.localCountUnitLocal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:57:28.431627+00:00
 -- url     : https://prove2.me/theorems/806b9d52-2c97-5d44-8adf-1f1635b3e1c0

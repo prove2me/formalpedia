@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_81.Thm_GlobalTheory_LowIrr_eig_inr
 -- name    : GlobalTheory.LowIrr.eig_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:27.435718+00:00
 -- url     : https://prove2.me/theorems/1c811e35-c07a-5a6e-8663-03339c666d86

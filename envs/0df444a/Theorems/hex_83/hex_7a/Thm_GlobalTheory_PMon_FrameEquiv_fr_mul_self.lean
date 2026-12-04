@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7a.Thm_GlobalTheory_PMon_FrameEquiv_fr_mul_self
 -- name    : GlobalTheory.PMon.FrameEquiv.fr_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:48.672413+00:00
 -- url     : https://prove2.me/theorems/837ae2d2-ea5a-5b97-a52b-801e71532219

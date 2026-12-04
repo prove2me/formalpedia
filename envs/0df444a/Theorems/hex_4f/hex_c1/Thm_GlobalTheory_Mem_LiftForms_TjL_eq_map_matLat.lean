@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c1.Thm_GlobalTheory_Mem_LiftForms_TjL_eq_map_matLat
 -- name    : GlobalTheory.Mem.LiftForms.TjL_eq_map_matLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:58.005078+00:00
 -- url     : https://prove2.me/theorems/4fc11d71-317e-5ac1-a5bf-cefc25cb3ced

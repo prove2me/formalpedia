@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8d.Thm_SparseLowFactors_BoundedDeg_lemma_2_20
 -- name    : SparseLowFactors.BoundedDeg.lemma_2_20
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:23:31.809198+00:00
 -- url     : https://prove2.me/theorems/b08dcc7a-1047-4fdc-83c2-23e1128e8228

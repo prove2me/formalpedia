@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b4.Thm_GlobalTheory_LamSize_neg_log_epStar_le
 -- name    : GlobalTheory.LamSize.neg_log_epStar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:25.414121+00:00
 -- url     : https://prove2.me/theorems/8fb46872-c618-552e-ba18-f8471fc85eb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_GlobalTheory_Mem_Col2_BwLat_localization_LshKer_eq_localization_sup
 -- name    : GlobalTheory.Mem.Col2.BwLat.localization_LshKer_eq_localization_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:51.117105+00:00
 -- url     : https://prove2.me/theorems/ae677920-5538-5d30-96fb-ac769e00783c

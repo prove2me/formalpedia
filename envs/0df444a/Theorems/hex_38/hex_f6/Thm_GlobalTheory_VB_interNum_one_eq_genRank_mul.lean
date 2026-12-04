@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f6.Thm_GlobalTheory_VB_interNum_one_eq_genRank_mul
 -- name    : GlobalTheory.VB.interNum_one_eq_genRank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:25:05.811034+00:00
 -- url     : https://prove2.me/theorems/38f63a88-9d03-5b77-805b-5c078d4a52c0

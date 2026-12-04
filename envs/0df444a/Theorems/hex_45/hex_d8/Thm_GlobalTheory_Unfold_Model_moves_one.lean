@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d8.Thm_GlobalTheory_Unfold_Model_moves_one
 -- name    : GlobalTheory.Unfold.Model.moves_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:30.130498+00:00
 -- url     : https://prove2.me/theorems/45d8b86e-65b4-5520-b0eb-ca4a74256a15

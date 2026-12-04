@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_aa.Thm_GlobalTheory_T_germ_boxProduct_eq_prod_germs
 -- name    : GlobalTheory.T.germ_boxProduct_eq_prod_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:24.540516+00:00
 -- url     : https://prove2.me/theorems/82aaad35-826d-5f67-95a7-55d0f38d4294

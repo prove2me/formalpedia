@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9d.Thm_GlobalTheory_LocBaseRel_finrank_eq
 -- name    : GlobalTheory.LocBaseRel.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:55.158874+00:00
 -- url     : https://prove2.me/theorems/209d4b26-0ae8-5b08-9a6c-757cf759a22f

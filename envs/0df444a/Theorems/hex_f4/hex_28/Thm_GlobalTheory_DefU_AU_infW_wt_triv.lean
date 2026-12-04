@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_28.Thm_GlobalTheory_DefU_AU_infW_wt_triv
 -- name    : GlobalTheory.DefU.AU.infW_wt_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:13.210805+00:00
 -- url     : https://prove2.me/theorems/f4281033-2619-52d8-869c-3c8b790fca95

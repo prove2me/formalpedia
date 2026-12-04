@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_43.Thm_GlobalTheory_WinLift_mu_dvd_of_p_mul
 -- name    : GlobalTheory.WinLift.mu_dvd_of_p_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:27.760075+00:00
 -- url     : https://prove2.me/theorems/9f43762b-1202-5045-9d3f-25dc527a1198

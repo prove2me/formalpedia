@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1d.Thm_GroundTheory_ProfCoh_cohomologyMap_mackeyTranslateMor_injective
 -- name    : GroundTheory.ProfCoh.cohomologyMap_mackeyTranslateMor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:07.952836+00:00
 -- url     : https://prove2.me/theorems/db1d3166-1f3e-56a6-be18-d764ccab169d

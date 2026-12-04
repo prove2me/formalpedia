@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7c.Thm_GroundTheory_ProfCoh_exists_placeOfAlgHom_eq
 -- name    : GroundTheory.ProfCoh.exists_placeOfAlgHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:38.964769+00:00
 -- url     : https://prove2.me/theorems/dc7cb00f-e19b-5086-8702-307fc0cf330e

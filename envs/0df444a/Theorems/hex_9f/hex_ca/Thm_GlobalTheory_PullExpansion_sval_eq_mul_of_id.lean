@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ca.Thm_GlobalTheory_PullExpansion_sval_eq_mul_of_id
 -- name    : GlobalTheory.PullExpansion.sval_eq_mul_of_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:09.480313+00:00
 -- url     : https://prove2.me/theorems/9fcacbeb-fa20-5050-bcee-ad8d1303d720

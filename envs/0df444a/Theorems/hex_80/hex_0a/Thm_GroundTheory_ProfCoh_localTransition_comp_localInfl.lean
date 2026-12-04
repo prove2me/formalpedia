@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_GroundTheory_ProfCoh_localTransition_comp_localInfl
 -- name    : GroundTheory.ProfCoh.localTransition_comp_localInfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:14.219601+00:00
 -- url     : https://prove2.me/theorems/800ad7bf-5b3d-5dc5-b07f-c8d62fa379d4

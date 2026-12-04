@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_22.Thm_GlobalTheory_LevelCompare_map_shiftSer
 -- name    : GlobalTheory.LevelCompare.map_shiftSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:44.503398+00:00
 -- url     : https://prove2.me/theorems/8c221eb4-731d-52cd-bd72-3331bfe1028f

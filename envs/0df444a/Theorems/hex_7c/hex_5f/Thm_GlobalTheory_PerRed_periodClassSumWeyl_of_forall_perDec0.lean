@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5f.Thm_GlobalTheory_PerRed_periodClassSumWeyl_of_forall_perDec0
 -- name    : GlobalTheory.PerRed.periodClassSumWeyl_of_forall_perDec0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:56.914488+00:00
 -- url     : https://prove2.me/theorems/7c5fb8cf-665b-5984-ad51-5b67f05a6062

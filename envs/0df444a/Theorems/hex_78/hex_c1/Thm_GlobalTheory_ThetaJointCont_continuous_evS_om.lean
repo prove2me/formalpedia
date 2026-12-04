@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_GlobalTheory_ThetaJointCont_continuous_evS_om
 -- name    : GlobalTheory.ThetaJointCont.continuous_evS_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:27:57.231484+00:00
 -- url     : https://prove2.me/theorems/78c158bd-a558-5c86-8650-c6ef8f4cb069

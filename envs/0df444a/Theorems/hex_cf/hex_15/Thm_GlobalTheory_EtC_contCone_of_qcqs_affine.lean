@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_15.Thm_GlobalTheory_EtC_contCone_of_qcqs_affine
 -- name    : GlobalTheory.EtC.contCone_of_qcqs_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:25.635773+00:00
 -- url     : https://prove2.me/theorems/cf151ba9-f40c-5aa0-8ec2-37a82236c59d

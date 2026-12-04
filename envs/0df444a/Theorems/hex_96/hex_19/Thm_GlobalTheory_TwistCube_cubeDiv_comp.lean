@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_19.Thm_GlobalTheory_TwistCube_cubeDiv_comp
 -- name    : GlobalTheory.TwistCube.cubeDiv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:27.868431+00:00
 -- url     : https://prove2.me/theorems/961972fe-2ea5-5af0-bd33-871f17366ecb

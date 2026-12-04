@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d9.Thm_GlobalTheory_TangentCob_exists_unit
 -- name    : GlobalTheory.TangentCob.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:39.510707+00:00
 -- url     : https://prove2.me/theorems/1dd92da0-8f45-536d-acfb-6f697e343164

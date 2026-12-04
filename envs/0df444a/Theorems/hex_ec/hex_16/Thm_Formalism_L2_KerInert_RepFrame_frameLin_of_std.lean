@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_16.Thm_Formalism_L2_KerInert_RepFrame_frameLin_of_std
 -- name    : Formalism.L2.KerInert.RepFrame.frameLin_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:59.019943+00:00
 -- url     : https://prove2.me/theorems/ec169129-456a-5fd4-9cde-fd95805b2d16

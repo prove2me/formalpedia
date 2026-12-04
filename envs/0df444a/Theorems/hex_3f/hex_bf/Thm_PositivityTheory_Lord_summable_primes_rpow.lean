@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_bf.Thm_PositivityTheory_Lord_summable_primes_rpow
 -- name    : PositivityTheory.Lord.summable_primes_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:54.742542+00:00
 -- url     : https://prove2.me/theorems/3fbf71c6-1af4-5a14-97e7-87302b8f9179

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e7.Thm_GlobalTheory_SmVecModel_exp_smul_conj_inv
 -- name    : GlobalTheory.SmVecModel.exp_smul_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:33:31.71168+00:00
 -- url     : https://prove2.me/theorems/45e7f7a5-760a-5a62-9ff3-6ffc7e773ce1

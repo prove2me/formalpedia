@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_02.Thm_GroundTheory_ProfCoh_injective_cohomologyMapAlong_zero
 -- name    : GroundTheory.ProfCoh.injective_cohomologyMapAlong_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:56.965748+00:00
 -- url     : https://prove2.me/theorems/87026a58-b932-5e1d-8f69-785a57d7658e

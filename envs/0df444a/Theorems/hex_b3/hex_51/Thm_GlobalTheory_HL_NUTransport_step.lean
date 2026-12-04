@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_51.Thm_GlobalTheory_HL_NUTransport_step
 -- name    : GlobalTheory.HL.NUTransport.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:28.082009+00:00
 -- url     : https://prove2.me/theorems/b35159e9-9a87-538d-bef9-94c71784f485

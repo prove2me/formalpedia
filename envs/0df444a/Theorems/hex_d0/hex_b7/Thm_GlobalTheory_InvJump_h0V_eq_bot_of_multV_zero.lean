@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b7.Thm_GlobalTheory_InvJump_h0V_eq_bot_of_multV_zero
 -- name    : GlobalTheory.InvJump.h0V_eq_bot_of_multV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:14.657986+00:00
 -- url     : https://prove2.me/theorems/d0b73804-b050-5eb8-a0fa-f5c6be07aed1

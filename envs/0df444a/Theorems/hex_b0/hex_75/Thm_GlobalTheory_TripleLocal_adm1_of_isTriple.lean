@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_75.Thm_GlobalTheory_TripleLocal_adm1_of_isTriple
 -- name    : GlobalTheory.TripleLocal.adm1_of_isTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:56.969578+00:00
 -- url     : https://prove2.me/theorems/b0757398-f4e5-5c12-9665-2575ede41ccb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_GlobalTheory_PrismS_C_dvd_of_map_eq_zero
 -- name    : GlobalTheory.PrismS.C_dvd_of_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:56.15107+00:00
 -- url     : https://prove2.me/theorems/eae1825e-a6f4-5d66-8f9c-14e0d941b0d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7b.Thm_GlobalTheory_T_sphere_pair_log_sine_moment
 -- name    : GlobalTheory.T.sphere_pair_log_sine_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:31.919691+00:00
 -- url     : https://prove2.me/theorems/667b247d-e3ff-54be-8cb5-9139d92afbde

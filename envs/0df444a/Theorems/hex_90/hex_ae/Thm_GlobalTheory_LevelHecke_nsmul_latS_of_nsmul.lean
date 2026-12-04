@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ae.Thm_GlobalTheory_LevelHecke_nsmul_latS_of_nsmul
 -- name    : GlobalTheory.LevelHecke.nsmul_latS_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:06.63048+00:00
 -- url     : https://prove2.me/theorems/90aefce5-a33c-5ec0-be9d-8330873e9365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3b.Thm_GlobalTheory_RealCoefSq_sq_of_isFdeg
 -- name    : GlobalTheory.RealCoefSq.sq_of_isFdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:03.588848+00:00
 -- url     : https://prove2.me/theorems/293b79dd-9639-5587-8a8e-eb48fc4f025c

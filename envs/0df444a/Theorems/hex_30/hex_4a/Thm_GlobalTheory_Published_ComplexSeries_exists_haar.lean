@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4a.Thm_GlobalTheory_Published_ComplexSeries_exists_haar
 -- name    : GlobalTheory.Published.ComplexSeries.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:09.078692+00:00
 -- url     : https://prove2.me/theorems/304a45b9-86b6-5d65-b583-155c0208850d

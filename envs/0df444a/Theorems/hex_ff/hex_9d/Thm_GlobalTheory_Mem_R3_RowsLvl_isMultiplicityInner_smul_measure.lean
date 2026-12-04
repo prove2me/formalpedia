@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9d.Thm_GlobalTheory_Mem_R3_RowsLvl_isMultiplicityInner_smul_measure
 -- name    : GlobalTheory.Mem.R3.RowsLvl.isMultiplicityInner_smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:02.446617+00:00
 -- url     : https://prove2.me/theorems/ff9de9a5-27fb-55b6-bd76-7331fed2780b

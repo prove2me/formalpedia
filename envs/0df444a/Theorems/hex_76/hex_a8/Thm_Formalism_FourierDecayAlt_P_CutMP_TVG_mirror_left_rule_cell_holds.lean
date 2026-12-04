@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a8.Thm_Formalism_FourierDecayAlt_P_CutMP_TVG_mirror_left_rule_cell_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.TVG.mirror_left_rule_cell_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:19:05.880065+00:00
 -- url     : https://prove2.me/theorems/76a8f69f-bde2-5c34-88f3-35c6ddad8e9c

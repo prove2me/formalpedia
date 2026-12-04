@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ae.Thm_Formalism_IndefR_Fock_DRho_thetaDRho
 -- name    : Formalism.IndefR.Fock.DRho.thetaDRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:12:27.986114+00:00
 -- url     : https://prove2.me/theorems/a3aed8d7-bae6-520c-b437-a63b847ca2dd

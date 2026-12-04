@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_92.Thm_GlobalTheory_MomT_CosetBar_relIndex_dvd
 -- name    : GlobalTheory.MomT.CosetBar.relIndex_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:21.848849+00:00
 -- url     : https://prove2.me/theorems/f29237a5-3ed2-58ab-b6ad-5a40c23ecaba

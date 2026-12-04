@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b4.Thm_GlobalTheory_T_coeff_p_logarithms_congr_inv_frobenius_matrix_mod_p
 -- name    : GlobalTheory.T.coeff_p_logarithms_congr_inv_frobenius_matrix_mod_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:09.429741+00:00
 -- url     : https://prove2.me/theorems/1cb4d1bf-296f-567d-a7f1-c256662642ad

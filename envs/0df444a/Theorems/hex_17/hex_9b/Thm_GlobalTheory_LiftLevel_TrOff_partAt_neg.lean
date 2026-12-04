@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9b.Thm_GlobalTheory_LiftLevel_TrOff_partAt_neg
 -- name    : GlobalTheory.LiftLevel.TrOff.partAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:32.909734+00:00
 -- url     : https://prove2.me/theorems/179b1eb6-570f-5132-af02-cd9feba6ea71

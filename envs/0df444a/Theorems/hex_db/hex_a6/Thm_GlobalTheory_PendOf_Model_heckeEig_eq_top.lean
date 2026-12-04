@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a6.Thm_GlobalTheory_PendOf_Model_heckeEig_eq_top
 -- name    : GlobalTheory.PendOf.Model.heckeEig_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:39.742687+00:00
 -- url     : https://prove2.me/theorems/dba60ea2-aa19-5935-bd3c-b3147a0196e8

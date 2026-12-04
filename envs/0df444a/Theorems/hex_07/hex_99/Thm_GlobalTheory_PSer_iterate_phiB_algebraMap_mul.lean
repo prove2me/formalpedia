@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_99.Thm_GlobalTheory_PSer_iterate_phiB_algebraMap_mul
 -- name    : GlobalTheory.PSer.iterate_phiB_algebraMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:57.916512+00:00
 -- url     : https://prove2.me/theorems/079952dc-09d8-54c0-a754-e939c5d529c4

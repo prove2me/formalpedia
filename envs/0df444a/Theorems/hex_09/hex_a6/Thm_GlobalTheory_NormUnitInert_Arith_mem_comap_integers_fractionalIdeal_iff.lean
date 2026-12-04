@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a6.Thm_GlobalTheory_NormUnitInert_Arith_mem_comap_integers_fractionalIdeal_iff
 -- name    : GlobalTheory.NormUnitInert.Arith.mem_comap_integers_fractionalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:22.077096+00:00
 -- url     : https://prove2.me/theorems/09a64d89-b7c0-539f-a47d-a3383370f349

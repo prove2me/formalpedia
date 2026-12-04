@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_83.Thm_GlobalTheory_Mem_Col2_StepOk_ufGL_mulVec
 -- name    : GlobalTheory.Mem.Col2.StepOk.ufGL_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:51.833481+00:00
 -- url     : https://prove2.me/theorems/65837d95-378c-50c4-a286-fc62abceaab5

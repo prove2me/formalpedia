@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_GlobalTheory_Proof_AbsNormSplitPlace_plc_eq_absNorm
 -- name    : GlobalTheory.Proof.AbsNormSplitPlace.plc_eq_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:03.635477+00:00
 -- url     : https://prove2.me/theorems/6f03ffb9-74e6-59cb-a844-a7a4380a29b9

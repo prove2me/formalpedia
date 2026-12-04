@@ -20615,10 +20615,10 @@
 {"parent": "AddictivePlatforms.Costly.proposition_5", "child": "AddictivePlatforms.Costly.lemma_D_4", "via": ["solution"]}
 {"parent": "AddictivePlatforms.Costly.proposition_5", "child": "AddictivePlatforms_Costly_Model", "via": ["solution", "statement"]}
 {"parent": "AddictivePlatforms_Costly_Model", "child": "AddictivePlatforms_Compete_Model", "via": ["statement"]}
-{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_IncreasingInCoord", "via": ["statement"]}
-{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_IsAdditivelyConvexOn", "via": ["statement"]}
-{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_chainDomain", "via": ["statement"]}
-{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_transformSet", "via": ["statement"]}
+{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_IncreasingInCoord", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_IsAdditivelyConvexOn", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_chainDomain", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.equation_EC_7", "child": "AdditiveConvexity_transformSet", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity.lemma_1", "child": "AdditiveConvexity_IncreasingInCoord", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity.lemma_1", "child": "AdditiveConvexity_chainDomain", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity.lemma_1", "child": "AdditiveConvexity_serialSet", "via": ["solution", "statement"]}
@@ -23237,7 +23237,7 @@
 {"parent": "AlgSemNondet.Main.theorem_4_5", "child": "AlgSemNondet_Main_relabel", "via": ["statement"]}
 {"parent": "AlgSemNondet.Main.theorem_4_5_any_property", "child": "AlgSemNondet_Main_AlgebraicEncoding", "via": ["statement"]}
 {"parent": "AlgSemNondet.Main.theorem_4_5_any_property", "child": "AlgSemNondet_Main_TuringMachine", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.theorem_4_5_step_2", "child": "AlgSemNondet_Main_Incommensurable", "via": ["statement"]}
+{"parent": "AlgSemNondet.Main.theorem_4_5_step_2", "child": "AlgSemNondet_Main_Incommensurable", "via": ["solution", "statement"]}
 {"parent": "AlgSemNondet_Main_AlgebraicEncoding", "child": "AlgSemNondet_Main_Incommensurable", "via": ["statement"]}
 {"parent": "AlgSemNondet_Main_IsIntrinsic", "child": "AlgSemNondet_Main_TuringMachine", "via": ["statement"]}
 {"parent": "AlgSemNondet_Main_IsIntrinsic", "child": "AlgSemNondet_Main_relabel", "via": ["statement"]}
@@ -67861,7 +67861,7 @@
 {"parent": "ApproachRegret_Calibration_Game", "child": "ApproachRegret_ToOLO_Cones", "via": ["statement"]}
 {"parent": "ApproachRegret_ToApproach_Setup", "child": "ApproachRegret_ToOLO_Cones", "via": ["statement"]}
 {"parent": "ApproachRegret_ToOLO_AlgorithmOne", "child": "ApproachRegret_ToOLO_Cones", "via": ["statement"]}
-{"parent": "ApprovalCore.HarmonicEntropy.lemma_5_1", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["statement"]}
+{"parent": "ApprovalCore.HarmonicEntropy.lemma_5_1", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["solution", "statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.lemma_6_4", "child": "ApprovalCore_HarmonicEntropy_Election", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.lemma_6_4", "child": "ApprovalCore_HarmonicEntropy_Rule", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.lemma_B_1", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["solution", "statement"]}
@@ -67869,7 +67869,7 @@
 {"parent": "ApprovalCore.HarmonicEntropy.lemma_C_2", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.proposition_5_2", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.section_3_core_plus_implies_core", "child": "ApprovalCore_HarmonicEntropy_Election", "via": ["solution", "statement"]}
-{"parent": "ApprovalCore.HarmonicEntropy.section_5_1_uniformity", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["statement"]}
+{"parent": "ApprovalCore.HarmonicEntropy.section_5_1_uniformity", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["solution", "statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.section_5_2_robin_hood_identity", "child": "ApprovalCore_HarmonicEntropy_RobinHood", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.section_6_attainment", "child": "ApprovalCore_HarmonicEntropy_Election", "via": ["statement"]}
 {"parent": "ApprovalCore.HarmonicEntropy.section_6_attainment", "child": "ApprovalCore_HarmonicEntropy_Rule", "via": ["statement"]}

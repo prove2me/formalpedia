@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_84.Thm_GlobalTheory_congrFiltration
 -- name    : GlobalTheory.congrFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:28.006264+00:00
 -- url     : https://prove2.me/theorems/a5846171-9e12-5e3d-a3f7-d5ef14dd93e9

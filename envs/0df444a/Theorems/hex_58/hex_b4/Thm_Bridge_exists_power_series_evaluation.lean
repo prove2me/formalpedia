@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b4.Thm_Bridge_exists_power_series_evaluation
 -- name    : Bridge.exists_power_series_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:52:02.48367+00:00
 -- url     : https://prove2.me/theorems/58b404a4-f4c8-524a-a516-5635565df891

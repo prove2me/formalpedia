@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4f.Thm_Formalism_L2_KerInert_MMOnb_lamC_one
 -- name    : Formalism.L2.KerInert.MMOnb.lamC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:20.923397+00:00
 -- url     : https://prove2.me/theorems/474fffb0-5725-5137-8a77-2da33eb596ca

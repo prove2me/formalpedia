@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GroundTheory_ProfCoh_mem_ptSha_iff_mem_shaSubmodule
 -- name    : GroundTheory.ProfCoh.mem_ptSha_iff_mem_shaSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:33.985807+00:00
 -- url     : https://prove2.me/theorems/3524fa7d-482e-576c-9816-24aa39c5eb77

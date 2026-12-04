@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3f.Thm_GlobalTheory_MuNPi_muN_eq_pi_muNl
 -- name    : GlobalTheory.MuNPi.muN_eq_pi_muNl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:00.489486+00:00
 -- url     : https://prove2.me/theorems/be3f58b9-0618-5d13-9607-40240e688985

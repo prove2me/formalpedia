@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f8.Thm_GlobalTheory_Mem_LamMul_mul_dd_of_lower_zero
 -- name    : GlobalTheory.Mem.LamMul.mul_dd_of_lower_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:10:53.024866+00:00
 -- url     : https://prove2.me/theorems/20f8cce3-2e09-51cb-9479-a74845aecd68

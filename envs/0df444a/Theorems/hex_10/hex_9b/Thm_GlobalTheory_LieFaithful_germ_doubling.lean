@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9b.Thm_GlobalTheory_LieFaithful_germ_doubling
 -- name    : GlobalTheory.LieFaithful.germ_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:57.97417+00:00
 -- url     : https://prove2.me/theorems/109b3f81-2640-5b75-8318-ab820e2a4eab

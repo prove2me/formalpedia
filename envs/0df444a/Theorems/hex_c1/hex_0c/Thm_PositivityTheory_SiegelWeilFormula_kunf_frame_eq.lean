@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0c.Thm_PositivityTheory_SiegelWeilFormula_kunf_frame_eq
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.frame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:24.900497+00:00
 -- url     : https://prove2.me/theorems/c10c50b8-79ea-50ae-bbfc-17aee517c619

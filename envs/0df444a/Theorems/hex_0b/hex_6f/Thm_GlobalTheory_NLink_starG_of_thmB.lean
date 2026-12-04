@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6f.Thm_GlobalTheory_NLink_starG_of_thmB
 -- name    : GlobalTheory.NLink.starG_of_thmB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:10:25.140404+00:00
 -- url     : https://prove2.me/theorems/0b6f01dc-671e-5962-8adf-0801477206bb

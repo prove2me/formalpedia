@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_31.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_meromorphic_omegaFun
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.meromorphic_omegaFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:26.193325+00:00
 -- url     : https://prove2.me/theorems/b5318ff9-65ed-524a-9727-4a3a57d59513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_GlobalTheory_NoPiTorsion_exists_small_mem
 -- name    : GlobalTheory.NoPiTorsion.exists_small_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:45.063479+00:00
 -- url     : https://prove2.me/theorems/9c62cadc-90eb-56ce-aec1-6c507bfbcefc

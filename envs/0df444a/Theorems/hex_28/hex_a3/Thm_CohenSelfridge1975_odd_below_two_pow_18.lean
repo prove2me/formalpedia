@@ -5,7 +5,7 @@
 -- created : 2026-12-01T12:42:46.913374+00:00
 -- url     : https://prove2.me/theorems/28a3942e-71bf-5ab4-85a9-dc6428658131
 -- title:
---   Every odd number below $2^{18}$ is $2^n+p$, $p-2^n$ or $2^n-p$
+--   Every odd number below 2^18 is 2^n + p, p − 2^n or 2^n − p
 -- statement:
 --   Every odd natural number $M<2^{18}=262144$ is a sum or difference of a power of two and a prime: there are $n\ge0$ and a prime $p$ with
 --   $$M=2^n+p\quad\text{or}\quad M+2^n=p\quad\text{or}\quad M+p=2^n .$$

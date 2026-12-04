@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e2.Thm_GroundTheory_ProfCoh_IdeleLimit_smul_def
 -- name    : GroundTheory.ProfCoh.IdeleLimit.smul_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:50.407485+00:00
 -- url     : https://prove2.me/theorems/48e26ca2-82b6-5529-90b9-70f8d0a04f4c

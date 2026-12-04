@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2c.Thm_Formalism_L2_KerInert_ISd_lamC_of_mem
 -- name    : Formalism.L2.KerInert.ISd.lamC_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:01.601256+00:00
 -- url     : https://prove2.me/theorems/d72c93ef-048f-5e32-ae93-7d0908752595

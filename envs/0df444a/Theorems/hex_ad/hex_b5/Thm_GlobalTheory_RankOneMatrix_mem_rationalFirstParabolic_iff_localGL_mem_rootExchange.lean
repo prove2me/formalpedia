@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b5.Thm_GlobalTheory_RankOneMatrix_mem_rationalFirstParabolic_iff_localGL_mem_rootExchange
 -- name    : GlobalTheory.RankOneMatrix.mem_rationalFirstParabolic_iff_localGL_mem_rootExchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:52:57.616931+00:00
 -- url     : https://prove2.me/theorems/adb5f920-1a9d-5c14-a21f-6b252a65372a

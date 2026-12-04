@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f8.Thm_ReciprocityTheory_ChartRestriction_G_Geo_resExists
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.resExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:13:39.336812+00:00
 -- url     : https://prove2.me/theorems/0af8d377-2d0d-51d3-95b4-34c02941dfff

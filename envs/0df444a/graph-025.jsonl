@@ -2153,7 +2153,7 @@
 {"parent": "NetTraffic.OnOffStable.theorem_2", "child": "NetTraffic_OnOffStable_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.G_stationary_increments", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_2_14", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
-{"parent": "NetTraffic.PoissonFBM.eq_4_14", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
+{"parent": "NetTraffic.PoissonFBM.eq_4_14", "child": "NetTraffic_PoissonFBM_Setting", "via": ["solution", "statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_4_9", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_6_3", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
 {"parent": "NetTraffic.PoissonFBM.eq_6_5_corrected", "child": "NetTraffic_PoissonFBM_Setting", "via": ["statement"]}
@@ -9525,7 +9525,7 @@
 {"parent": "NonconvexDRS_ImageSmooth_Setting", "child": "NonconvexDRS_DRS_Setting", "via": ["statement"]}
 {"parent": "NonconvexDRS_ImageSmooth_Setting", "child": "NonconvexSplitting_Shared_LimitingSubdiff", "via": ["statement"]}
 {"parent": "NonconvexDRS_Tight_Setting", "child": "NonconvexDRS_DRS_Setting", "via": ["statement"]}
-{"parent": "NonconvexSaddle.PGDVar.lemma_19", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
+{"parent": "NonconvexSaddle.PGDVar.lemma_19", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["solution", "statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_20", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_21", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
 {"parent": "NonconvexSaddle.PGDVar.lemma_22", "child": "NonconvexSaddle_PGDVar_Setting", "via": ["statement"]}
@@ -9760,7 +9760,7 @@
 {"parent": "NondetConn.Supplement.theorem_C_1", "child": "NondetConn_Supplement_ippc", "via": ["statement"]}
 {"parent": "NondetConn.Supplement.theorem_C_1", "child": "NondetConn_Supplement_solves", "via": ["statement"]}
 {"parent": "NondetConn.Supplement.theorem_C_1", "child": "NondetConn_Supplement_startsWith", "via": ["statement"]}
-{"parent": "NondetConn.card_bConn_ones", "child": "NondetConn_bConn", "via": ["statement"]}
+{"parent": "NondetConn.card_bConn_ones", "child": "NondetConn_bConn", "via": ["solution", "statement"]}
 {"parent": "NondetConn.cover_lower_bound", "child": "ExtensionComplexity_TSP_SlackMatrix", "via": ["statement"]}
 {"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_S", "via": ["statement"]}
 {"parent": "NondetConn.cover_lower_bound", "child": "NondetConn_bConn", "via": ["statement"]}

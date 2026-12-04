@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_GlobalTheory_RowIndex_entry_eq
 -- name    : GlobalTheory.RowIndex.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:15.277481+00:00
 -- url     : https://prove2.me/theorems/dbef871e-7268-5722-a4f2-c5c5500fe275

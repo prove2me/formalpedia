@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_01.Thm_GlobalTheory_PlaceInt_weilIs_eq_one_of_coprime
 -- name    : GlobalTheory.PlaceInt.weilIs_eq_one_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:28.819316+00:00
 -- url     : https://prove2.me/theorems/b5012850-bf3c-5de5-82ad-4ce54eb4a6c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_08.Thm_GlobalTheory_tensor_projective_dvd_of_coord_dvd
 -- name    : GlobalTheory.tensor_projective_dvd_of_coord_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:58.601598+00:00
 -- url     : https://prove2.me/theorems/7f08f0da-8720-5d00-aa13-0be107a32cf9

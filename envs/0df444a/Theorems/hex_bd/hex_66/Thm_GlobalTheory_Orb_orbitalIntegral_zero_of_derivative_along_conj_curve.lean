@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_66.Thm_GlobalTheory_Orb_orbitalIntegral_zero_of_derivative_along_conj_curve
 -- name    : GlobalTheory.Orb.orbitalIntegral_zero_of_derivative_along_conj_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:37.255578+00:00
 -- url     : https://prove2.me/theorems/bd66b3e6-7c9f-5c92-8f32-56bf1ec12150

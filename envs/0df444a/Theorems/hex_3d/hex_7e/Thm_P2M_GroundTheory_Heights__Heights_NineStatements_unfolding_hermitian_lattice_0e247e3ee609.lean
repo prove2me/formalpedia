@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_unfolding_hermitian_lattice_0e247e3ee609
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_unfolding_hermitian_lattice_0e247e3ee609
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:12:42.12976+00:00
 -- url     : https://prove2.me/theorems/3d7e93ac-8075-5312-8628-b5e3ee6035cc

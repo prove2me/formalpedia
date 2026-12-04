@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d5.Thm_GlobalTheory_QLog_map_inj_of_inj
 -- name    : GlobalTheory.QLog.map_inj_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:16.589195+00:00
 -- url     : https://prove2.me/theorems/d6d5319b-4c51-597b-9358-9b7e190de749

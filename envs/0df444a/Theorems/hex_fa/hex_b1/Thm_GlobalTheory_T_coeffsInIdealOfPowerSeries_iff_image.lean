@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b1.Thm_GlobalTheory_T_coeffsInIdealOfPowerSeries_iff_image
 -- name    : GlobalTheory.T.coeffsInIdealOfPowerSeries_iff_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:07.917897+00:00
 -- url     : https://prove2.me/theorems/fab1c3c8-8f08-5739-b987-09ac45e2fe25

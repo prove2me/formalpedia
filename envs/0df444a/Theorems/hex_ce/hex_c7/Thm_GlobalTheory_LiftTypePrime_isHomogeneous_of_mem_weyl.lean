@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c7.Thm_GlobalTheory_LiftTypePrime_isHomogeneous_of_mem_weyl
 -- name    : GlobalTheory.LiftTypePrime.isHomogeneous_of_mem_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:35.982255+00:00
 -- url     : https://prove2.me/theorems/cec74799-412c-5cbb-bce0-d3db0a43c399

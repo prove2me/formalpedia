@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a3.Thm_GlobalTheory_T_mem_smoothVectors_discreteSeriesModel_iff
 -- name    : GlobalTheory.T.mem_smoothVectors_discreteSeriesModel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:10.461485+00:00
 -- url     : https://prove2.me/theorems/ada3f956-ffc4-5082-aefd-5b30b781453b

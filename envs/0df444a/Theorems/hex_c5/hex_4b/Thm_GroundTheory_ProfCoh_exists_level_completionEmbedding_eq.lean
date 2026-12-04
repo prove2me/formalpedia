@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4b.Thm_GroundTheory_ProfCoh_exists_level_completionEmbedding_eq
 -- name    : GroundTheory.ProfCoh.exists_level_completionEmbedding_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:40.893832+00:00
 -- url     : https://prove2.me/theorems/c54bbdbd-1e54-541d-b2ba-cb887fd4b4ed

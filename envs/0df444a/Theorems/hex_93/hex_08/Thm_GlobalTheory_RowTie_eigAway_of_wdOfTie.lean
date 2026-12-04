@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_RowTie_eigAway_of_wdOfTie
 -- name    : GlobalTheory.RowTie.eigAway_of_wdOfTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:27.386561+00:00
 -- url     : https://prove2.me/theorems/93088fb3-c9d6-5efa-9a14-8bc65cbe0a46

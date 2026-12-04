@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3a.Thm_GroundTheory_ProfCoh_eq_zero_of_neg_neg_one_pow_zsmul
 -- name    : GroundTheory.ProfCoh.eq_zero_of_neg_neg_one_pow_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:41.037306+00:00
 -- url     : https://prove2.me/theorems/b73a3648-a1d1-5628-8df5-6f4acc7fcc19

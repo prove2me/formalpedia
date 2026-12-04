@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5b.Thm_GlobalTheory_InvariantLift_finrank_maxUnramified_cyclotomicLevel
 -- name    : GlobalTheory.InvariantLift.finrank_maxUnramified_cyclotomicLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:55.978531+00:00
 -- url     : https://prove2.me/theorems/8c5bf40b-313b-5063-876d-eb5200f337a0

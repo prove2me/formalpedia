@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_exists_sat_model
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_sat_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:32:03.71174+00:00
 -- url     : https://prove2.me/theorems/c006ea46-3729-547b-a2be-e98cd04f6f9e

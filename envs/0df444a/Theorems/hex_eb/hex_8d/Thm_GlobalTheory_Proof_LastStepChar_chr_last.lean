@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8d.Thm_GlobalTheory_Proof_LastStepChar_chr_last
 -- name    : GlobalTheory.Proof.LastStepChar.chr_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:25.725699+00:00
 -- url     : https://prove2.me/theorems/eb8d1552-fbfd-5101-8076-498d027669d9

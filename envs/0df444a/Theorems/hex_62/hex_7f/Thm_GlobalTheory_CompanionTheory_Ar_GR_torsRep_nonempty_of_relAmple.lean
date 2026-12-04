@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_GR_torsRep_nonempty_of_relAmple
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.torsRep_nonempty_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:52:04.3054+00:00
 -- url     : https://prove2.me/theorems/627fdff6-df5f-5113-8c3c-fa2ac8f8a584

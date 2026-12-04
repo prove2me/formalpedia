@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_43.Thm_P2M_Formalism_L2_KerInert_MC_intPS_sub__d6df5ff4a327
 -- name    : P2M_Formalism_L2_KerInert_MC_intPS_sub__d6df5ff4a327
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:23.709872+00:00
 -- url     : https://prove2.me/theorems/0d43aef7-1d6d-5a90-8553-23da59c0ee46

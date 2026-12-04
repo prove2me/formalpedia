@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_08.Thm_GlobalTheory_DecomplFrob_const_dvd
 -- name    : GlobalTheory.DecomplFrob.const_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:49.152176+00:00
 -- url     : https://prove2.me/theorems/f808f091-10da-5073-abfa-04d621b7c4dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_07.Thm_Formalism_L2_SG_Pf_MassDataX_one_sub_eta_nonneg
 -- name    : Formalism.L2.SG.Pf.MassDataX.one_sub_eta_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:00.940145+00:00
 -- url     : https://prove2.me/theorems/3c0744fa-8766-5247-9a00-5ed9fc9ff0df

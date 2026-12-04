@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9c.Thm_GlobalTheory_T_hermitianTerm_stabilizer_commensurable
 -- name    : GlobalTheory.T.hermitianTerm_stabilizer_commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:55:35.749447+00:00
 -- url     : https://prove2.me/theorems/a89c269a-f291-47de-8d29-9a5842788800

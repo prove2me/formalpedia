@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_84.Thm_GlobalTheory_ThetaTorus_I_holds
 -- name    : GlobalTheory.ThetaTorus.I_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:36.122161+00:00
 -- url     : https://prove2.me/theorems/a084e886-ce7a-50f0-a9ca-01bb4ee66e81

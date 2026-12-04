@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_GlobalTheory_Proof_ConjugateTransposeMajorant_csumAt_toF
 -- name    : GlobalTheory.Proof.ConjugateTransposeMajorant.csumAt_toF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:52.004113+00:00
 -- url     : https://prove2.me/theorems/75c18e71-56f8-5482-8a7d-e526a6a1d668

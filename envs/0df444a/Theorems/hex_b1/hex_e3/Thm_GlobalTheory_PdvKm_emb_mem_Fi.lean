@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e3.Thm_GlobalTheory_PdvKm_emb_mem_Fi
 -- name    : GlobalTheory.PdvKm.emb_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:59.160631+00:00
 -- url     : https://prove2.me/theorems/b1e39bc4-5496-54b9-b9eb-fbe238618976

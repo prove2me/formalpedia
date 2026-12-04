@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1c.Thm_GlobalTheory_MarkLocal_markSpec_arch
 -- name    : GlobalTheory.MarkLocal.markSpec_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:20.179992+00:00
 -- url     : https://prove2.me/theorems/821c1fce-7796-56f6-aa86-d8e3e589c4da

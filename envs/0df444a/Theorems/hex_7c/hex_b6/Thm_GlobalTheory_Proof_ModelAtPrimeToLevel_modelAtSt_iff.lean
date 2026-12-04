@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b6.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAtSt_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAtSt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:18.263807+00:00
 -- url     : https://prove2.me/theorems/7cb65ed4-837e-5226-8b4a-579a8a6aae08

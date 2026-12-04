@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_22.Thm_GlobalTheory_PlaceComponent_gAt_gAt_ne
 -- name    : GlobalTheory.PlaceComponent.gAt_gAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:50.708308+00:00
 -- url     : https://prove2.me/theorems/782233fa-c0f1-5776-ade9-c69cef87de3f

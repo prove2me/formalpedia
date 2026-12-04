@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_GlobalTheory_Mem_HostFrames_stdLat_of_eq
 -- name    : GlobalTheory.Mem.HostFrames.stdLat_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:19.460666+00:00
 -- url     : https://prove2.me/theorems/116d6596-adf4-524b-ace0-d887e9b20233

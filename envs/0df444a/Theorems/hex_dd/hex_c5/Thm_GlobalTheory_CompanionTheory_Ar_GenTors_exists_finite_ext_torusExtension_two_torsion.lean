@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c5.Thm_GlobalTheory_CompanionTheory_Ar_GenTors_exists_finite_ext_torusExtension_two_torsion
 -- name    : GlobalTheory.CompanionTheory.Ar.GenTors.exists_finite_ext_torusExtension_two_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:36:18.069903+00:00
 -- url     : https://prove2.me/theorems/ddc5a9ab-fc3c-5d9a-bcb0-54a7952ca41c

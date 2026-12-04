@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_57.Thm_GlobalTheory_RowRep_rowReps
 -- name    : GlobalTheory.RowRep.rowReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:06:05.221665+00:00
 -- url     : https://prove2.me/theorems/0b573395-017f-53cc-bc82-5010d9ffba40

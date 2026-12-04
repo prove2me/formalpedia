@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bf.Thm_GlobalTheory_KapLat_conjRel_equiv
 -- name    : GlobalTheory.KapLat.conjRel_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:56.799499+00:00
 -- url     : https://prove2.me/theorems/75bf6917-dd20-5c37-8791-e9dc05a47a5e

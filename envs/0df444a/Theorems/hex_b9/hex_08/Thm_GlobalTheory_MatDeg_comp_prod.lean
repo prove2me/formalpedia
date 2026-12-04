@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_08.Thm_GlobalTheory_MatDeg_comp_prod
 -- name    : GlobalTheory.MatDeg.comp_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:43.49248+00:00
 -- url     : https://prove2.me/theorems/b908b8c0-5a03-5e9b-9e15-d235027ac45c

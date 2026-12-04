@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ea.Thm_GlobalTheory_KJInf_frDet_unit_ne_zero
 -- name    : GlobalTheory.KJInf.frDet_unit_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:09.057244+00:00
 -- url     : https://prove2.me/theorems/eeea4cfa-20bd-54eb-afcb-c696415b1110

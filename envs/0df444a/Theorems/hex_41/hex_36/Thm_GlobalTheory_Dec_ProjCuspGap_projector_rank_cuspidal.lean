@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_GlobalTheory_Dec_ProjCuspGap_projector_rank_cuspidal
 -- name    : GlobalTheory.Dec.ProjCuspGap.projector_rank_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:46:21.77494+00:00
 -- url     : https://prove2.me/theorems/4136b763-21a5-58c4-95b9-17f3b250c51d

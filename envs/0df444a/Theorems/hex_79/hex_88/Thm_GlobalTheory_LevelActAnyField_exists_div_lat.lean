@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_88.Thm_GlobalTheory_LevelActAnyField_exists_div_lat
 -- name    : GlobalTheory.LevelActAnyField.exists_div_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:39.687729+00:00
 -- url     : https://prove2.me/theorems/7988740f-455e-535d-a081-05e3c804518c

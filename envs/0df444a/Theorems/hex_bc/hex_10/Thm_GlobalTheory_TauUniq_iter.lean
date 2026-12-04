@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_10.Thm_GlobalTheory_TauUniq_iter
 -- name    : GlobalTheory.TauUniq.iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:24.073987+00:00
 -- url     : https://prove2.me/theorems/bc10fcd5-980e-566d-9582-b38d3496011a

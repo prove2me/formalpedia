@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_04.Thm_GlobalTheory_KerT_PStd_admissible_of_integral_conj_le
 -- name    : GlobalTheory.KerT.PStd.admissible_of_integral_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:09.137504+00:00
 -- url     : https://prove2.me/theorems/8f04dcb0-54df-5ccb-9a1a-76c099431d74

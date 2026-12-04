@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7e.Thm_GlobalTheory_T_exists_series_limit_Lat_alt
 -- name    : GlobalTheory.T.exists_series_limit_Lat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:26.193104+00:00
 -- url     : https://prove2.me/theorems/ac7ef395-f7d3-5536-8a6b-7a23ebfedc6d

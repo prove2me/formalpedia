@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_96.Thm_GlobalTheory_RowFrame_frame_mem_rowLat
 -- name    : GlobalTheory.RowFrame.frame_mem_rowLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:32.426001+00:00
 -- url     : https://prove2.me/theorems/2d9680a3-ae03-5e70-9895-c920197a06ad

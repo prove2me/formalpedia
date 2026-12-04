@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fc.Thm_GlobalTheory_OneMapRef_SplitProj_exists_selfDualC
 -- name    : GlobalTheory.OneMapRef.SplitProj.exists_selfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:41.810707+00:00
 -- url     : https://prove2.me/theorems/42fceac2-676b-5520-b9df-fe8848bef9da

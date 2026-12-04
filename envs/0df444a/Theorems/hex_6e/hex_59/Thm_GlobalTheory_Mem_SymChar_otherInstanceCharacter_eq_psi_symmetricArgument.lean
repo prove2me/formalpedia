@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_59.Thm_GlobalTheory_Mem_SymChar_otherInstanceCharacter_eq_psi_symmetricArgument
 -- name    : GlobalTheory.Mem.SymChar.otherInstanceCharacter_eq_psi_symmetricArgument
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:03:30.085396+00:00
 -- url     : https://prove2.me/theorems/6e59286b-37d5-54b6-8d0d-d910dc87b610

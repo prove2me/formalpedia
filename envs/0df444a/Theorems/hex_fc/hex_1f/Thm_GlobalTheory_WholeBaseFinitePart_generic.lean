@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1f.Thm_GlobalTheory_WholeBaseFinitePart_generic
 -- name    : GlobalTheory.WholeBaseFinitePart.generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:38:02.511137+00:00
 -- url     : https://prove2.me/theorems/fc1f37ab-abda-5d7d-b003-e0f962bb37d3

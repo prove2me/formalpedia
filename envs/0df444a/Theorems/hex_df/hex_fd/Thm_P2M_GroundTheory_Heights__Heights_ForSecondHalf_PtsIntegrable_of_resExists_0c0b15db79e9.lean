@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_PtsIntegrable_of_resExists_0c0b15db79e9
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_PtsIntegrable_of_resExists_0c0b15db79e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:05.355315+00:00
 -- url     : https://prove2.me/theorems/dffd6595-b315-57ff-8cbf-892ecbb8a7c2

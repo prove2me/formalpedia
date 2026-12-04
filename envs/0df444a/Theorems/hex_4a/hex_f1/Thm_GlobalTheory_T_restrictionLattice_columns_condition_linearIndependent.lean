@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f1.Thm_GlobalTheory_T_restrictionLattice_columns_condition_linearIndependent
 -- name    : GlobalTheory.T.restrictionLattice_columns_condition_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:43.695569+00:00
 -- url     : https://prove2.me/theorems/4af15e84-6c80-5483-9cd6-32c92150e233

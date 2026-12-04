@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_00.Thm_GlobalTheory_Mass_PrimMeanOne_orbMass_stabilizer_le
 -- name    : GlobalTheory.Mass.PrimMeanOne.orbMass_stabilizer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:43.025714+00:00
 -- url     : https://prove2.me/theorems/58004a6d-4b45-5508-8833-c4d37914ee38

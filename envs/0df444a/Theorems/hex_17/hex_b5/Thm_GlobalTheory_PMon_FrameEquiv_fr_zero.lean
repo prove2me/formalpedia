@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b5.Thm_GlobalTheory_PMon_FrameEquiv_fr_zero
 -- name    : GlobalTheory.PMon.FrameEquiv.fr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:21:32.845615+00:00
 -- url     : https://prove2.me/theorems/17b59804-2c79-57a5-82c0-b9f614730fb8

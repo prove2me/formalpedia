@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b4.Thm_Tw_VacLoc_exists_schr_eigen
 -- name    : Tw.VacLoc.exists_schr_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:44.451494+00:00
 -- url     : https://prove2.me/theorems/ddb49d50-402a-5b06-85fc-9fb357865094

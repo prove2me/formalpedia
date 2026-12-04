@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c6.Thm_GlobalTheory_T_dvr_embedding_determinant_value
 -- name    : GlobalTheory.T.dvr_embedding_determinant_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:05.646029+00:00
 -- url     : https://prove2.me/theorems/bfc64d58-5168-578b-bcad-dea90a40aa44

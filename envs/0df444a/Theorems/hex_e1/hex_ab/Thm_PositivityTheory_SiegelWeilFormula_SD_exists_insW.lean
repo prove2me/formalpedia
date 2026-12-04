@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ab.Thm_PositivityTheory_SiegelWeilFormula_SD_exists_insW
 -- name    : PositivityTheory.SiegelWeilFormula.SD.exists_insW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:31:11.955565+00:00
 -- url     : https://prove2.me/theorems/e1ab739c-83e9-563e-b7cd-ff776ca88502

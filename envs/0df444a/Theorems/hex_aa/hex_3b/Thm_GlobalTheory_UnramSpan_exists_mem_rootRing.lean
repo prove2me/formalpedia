@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3b.Thm_GlobalTheory_UnramSpan_exists_mem_rootRing
 -- name    : GlobalTheory.UnramSpan.exists_mem_rootRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:25.599389+00:00
 -- url     : https://prove2.me/theorems/aa3b127e-939e-543e-b922-6b2af867f2ad

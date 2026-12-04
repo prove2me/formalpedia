@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fb.Thm_GlobalTheory_Mem_SRe_ConvStep_kset_mul
 -- name    : GlobalTheory.Mem.SRe.ConvStep.kset_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:44.557081+00:00
 -- url     : https://prove2.me/theorems/0cfb98f1-0b14-5b4c-8b43-2491935457d8

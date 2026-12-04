@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_66.Thm_GlobalTheory_NormOneTwist_finQuot_incA
 -- name    : GlobalTheory.NormOneTwist.finQuot_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:54.206609+00:00
 -- url     : https://prove2.me/theorems/8566a0a1-0ff0-5370-bdcb-eb3724459c23

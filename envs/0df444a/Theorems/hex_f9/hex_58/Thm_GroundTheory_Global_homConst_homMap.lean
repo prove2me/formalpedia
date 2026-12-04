@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_58.Thm_GroundTheory_Global_homConst_homMap
 -- name    : GroundTheory.Global.homConst_homMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:48.211478+00:00
 -- url     : https://prove2.me/theorems/f95829d7-804f-5229-a807-eb200fdaef19

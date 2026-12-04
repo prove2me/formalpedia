@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d8.Thm_GlobalTheory_Proof_latticeJetsIntegral_iff_integralFrames_jetsIntegral_iff
 -- name    : GlobalTheory.Proof.latticeJetsIntegral_iff_integralFrames.jetsIntegral_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:54.313857+00:00
 -- url     : https://prove2.me/theorems/7fd8a8ef-a64d-5996-857f-bba59355eaa6

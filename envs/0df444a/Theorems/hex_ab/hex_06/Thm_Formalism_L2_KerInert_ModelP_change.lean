@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_06.Thm_Formalism_L2_KerInert_ModelP_change
 -- name    : Formalism.L2.KerInert.ModelP.change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:16:47.91769+00:00
 -- url     : https://prove2.me/theorems/ab0678cf-0f3d-50e5-bca9-017943cf3863

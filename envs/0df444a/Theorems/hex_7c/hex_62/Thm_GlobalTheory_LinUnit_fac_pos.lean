@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_62.Thm_GlobalTheory_LinUnit_fac_pos
 -- name    : GlobalTheory.LinUnit.fac_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:56.087477+00:00
 -- url     : https://prove2.me/theorems/7c6256eb-6e63-5d94-872b-fc7bb2914af0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_61.Thm_GlobalTheory_MultAction_isMultMap_translate
 -- name    : GlobalTheory.MultAction.isMultMap_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:55.919641+00:00
 -- url     : https://prove2.me/theorems/ab61aad2-7404-5a87-a8ca-40fe9f994214

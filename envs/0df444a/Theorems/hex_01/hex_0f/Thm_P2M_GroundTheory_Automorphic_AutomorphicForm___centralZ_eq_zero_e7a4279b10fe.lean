@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0f.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm___centralZ_eq_zero_e7a4279b10fe
 -- name    : P2M_GroundTheory_Automorphic_AutomorphicForm___centralZ_eq_zero_e7a4279b10fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:10.740706+00:00
 -- url     : https://prove2.me/theorems/010f12db-bef4-5df4-8bcf-9954b0f2033d

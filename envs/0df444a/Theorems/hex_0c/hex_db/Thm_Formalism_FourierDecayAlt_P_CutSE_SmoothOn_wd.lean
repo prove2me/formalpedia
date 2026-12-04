@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_db.Thm_Formalism_FourierDecayAlt_P_CutSE_SmoothOn_wd
 -- name    : Formalism.FourierDecayAlt.P.CutSE.SmoothOn.wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:20:09.477486+00:00
 -- url     : https://prove2.me/theorems/0cdb42f7-73a5-5eb1-bf54-d87f42c39da9

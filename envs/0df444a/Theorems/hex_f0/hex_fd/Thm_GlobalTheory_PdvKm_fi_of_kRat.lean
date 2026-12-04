@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fd.Thm_GlobalTheory_PdvKm_fi_of_kRat
 -- name    : GlobalTheory.PdvKm.fi_of_kRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:16.396187+00:00
 -- url     : https://prove2.me/theorems/f0fdab65-a12c-51ea-b4ad-3fa3272f448d

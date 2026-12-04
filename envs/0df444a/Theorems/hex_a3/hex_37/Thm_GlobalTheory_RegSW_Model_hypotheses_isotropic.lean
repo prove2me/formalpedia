@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_37.Thm_GlobalTheory_RegSW_Model_hypotheses_isotropic
 -- name    : GlobalTheory.RegSW.Model.hypotheses_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:09.266425+00:00
 -- url     : https://prove2.me/theorems/a337b5eb-fb7e-5937-8c38-328dc883a7f0

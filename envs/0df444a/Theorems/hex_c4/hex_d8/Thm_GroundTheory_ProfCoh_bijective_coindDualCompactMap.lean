@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_GroundTheory_ProfCoh_bijective_coindDualCompactMap
 -- name    : GroundTheory.ProfCoh.bijective_coindDualCompactMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:56.63158+00:00
 -- url     : https://prove2.me/theorems/c4d88f67-0ee5-5474-8d8c-28d4a6e47f3b

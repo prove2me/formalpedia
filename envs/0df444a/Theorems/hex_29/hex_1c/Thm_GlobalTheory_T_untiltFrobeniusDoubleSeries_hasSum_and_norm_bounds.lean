@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1c.Thm_GlobalTheory_T_untiltFrobeniusDoubleSeries_hasSum_and_norm_bounds
 -- name    : GlobalTheory.T.untiltFrobeniusDoubleSeries_hasSum_and_norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:36:10.193495+00:00
 -- url     : https://prove2.me/theorems/291cd0c2-1ec3-5121-b426-29acdb15bba6

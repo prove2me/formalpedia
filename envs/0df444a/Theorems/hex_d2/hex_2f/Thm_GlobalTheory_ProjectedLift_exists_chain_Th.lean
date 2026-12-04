@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2f.Thm_GlobalTheory_ProjectedLift_exists_chain_Th
 -- name    : GlobalTheory.ProjectedLift.exists_chain_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:16:17.700725+00:00
 -- url     : https://prove2.me/theorems/d22f8242-7aa2-5470-b6c1-ae419c954ace

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_54.Thm_GlobalTheory_PMon_ResR_fil_mul_entries
 -- name    : GlobalTheory.PMon.ResR.fil_mul_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:02.229559+00:00
 -- url     : https://prove2.me/theorems/0854b156-3eb2-5d1d-acc7-46b213452dc6

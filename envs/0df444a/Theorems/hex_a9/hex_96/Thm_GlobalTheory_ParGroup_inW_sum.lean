@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_96.Thm_GlobalTheory_ParGroup_inW_sum
 -- name    : GlobalTheory.ParGroup.inW_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:37.132594+00:00
 -- url     : https://prove2.me/theorems/a99660de-7a97-5ae5-a5d9-89e632a18c1a

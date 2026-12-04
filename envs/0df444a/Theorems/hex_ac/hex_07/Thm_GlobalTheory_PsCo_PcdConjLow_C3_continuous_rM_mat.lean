@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_07.Thm_GlobalTheory_PsCo_PcdConjLow_C3_continuous_rM_mat
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.continuous_rM_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:52.680491+00:00
 -- url     : https://prove2.me/theorems/ac07962b-913b-55a5-b42e-31d4194d2564

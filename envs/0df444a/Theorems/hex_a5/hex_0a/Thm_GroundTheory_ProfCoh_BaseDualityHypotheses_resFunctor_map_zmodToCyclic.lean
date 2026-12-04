@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0a.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_resFunctor_map_zmodToCyclic
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.resFunctor_map_zmodToCyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:22.382278+00:00
 -- url     : https://prove2.me/theorems/a50acb08-62f6-5543-8cb3-8af23b1143f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f1.Thm_GlobalTheory_Proof_subst_one_add_X_pow_log_eq_nsmul_subst_pow_log
 -- name    : GlobalTheory.Proof.subst_one_add_X_pow_log_eq_nsmul.subst_pow_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:02.731827+00:00
 -- url     : https://prove2.me/theorems/eaf17a37-38f1-5db4-88ee-9a1eb9351ec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ac.Thm_GlobalTheory_CritLevelGap_form_of_ranks
 -- name    : GlobalTheory.CritLevelGap.form_of_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:38:56.596154+00:00
 -- url     : https://prove2.me/theorems/b2acda1a-1e2d-56ac-aeea-c89e76ef89fc

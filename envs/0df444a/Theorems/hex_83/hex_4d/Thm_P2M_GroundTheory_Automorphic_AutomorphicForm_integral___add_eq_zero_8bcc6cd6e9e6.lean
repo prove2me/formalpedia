@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4d.Thm_P2M_GroundTheory_Automorphic_AutomorphicForm_integral___add_eq_zero_8bcc6cd6e9e6
 -- name    : P2M_GroundTheory_Automorphic_AutomorphicForm_integral___add_eq_zero_8bcc6cd6e9e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:20.896493+00:00
 -- url     : https://prove2.me/theorems/834d7a4c-5fbf-5586-b80b-2f683fdc688d

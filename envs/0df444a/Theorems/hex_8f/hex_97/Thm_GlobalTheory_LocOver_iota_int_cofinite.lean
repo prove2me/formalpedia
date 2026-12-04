@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_97.Thm_GlobalTheory_LocOver_iota_int_cofinite
 -- name    : GlobalTheory.LocOver.iota_int_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:19.080602+00:00
 -- url     : https://prove2.me/theorems/8f97613b-6614-5caf-a186-3260f73033bf

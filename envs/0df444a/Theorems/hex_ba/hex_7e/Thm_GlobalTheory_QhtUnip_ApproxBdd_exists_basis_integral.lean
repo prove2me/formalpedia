@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7e.Thm_GlobalTheory_QhtUnip_ApproxBdd_exists_basis_integral
 -- name    : GlobalTheory.QhtUnip.ApproxBdd.exists_basis_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:01.480121+00:00
 -- url     : https://prove2.me/theorems/ba7ee6d6-1dad-5559-ad59-031774eefe10

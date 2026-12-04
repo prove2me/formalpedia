@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b1.Thm_GlobalTheory_NL_CompD_mu_mem_Dcris
 -- name    : GlobalTheory.NL.CompD.mu_mem_Dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:38.433483+00:00
 -- url     : https://prove2.me/theorems/bdb10b3b-50ae-5ee2-a159-fb54367bed8d

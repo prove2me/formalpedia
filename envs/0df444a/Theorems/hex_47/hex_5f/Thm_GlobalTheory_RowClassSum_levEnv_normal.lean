@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5f.Thm_GlobalTheory_RowClassSum_levEnv_normal
 -- name    : GlobalTheory.RowClassSum.levEnv_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:08.32224+00:00
 -- url     : https://prove2.me/theorems/475fc68b-ddc9-57f1-a2b2-f0b518333cf5

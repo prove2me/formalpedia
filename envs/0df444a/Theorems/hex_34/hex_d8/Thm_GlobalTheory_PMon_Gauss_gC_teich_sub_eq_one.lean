@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d8.Thm_GlobalTheory_PMon_Gauss_gC_teich_sub_eq_one
 -- name    : GlobalTheory.PMon.Gauss.gC_teich_sub_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:08.227385+00:00
 -- url     : https://prove2.me/theorems/34d81ba7-536d-58c3-9337-4b53535c70b6

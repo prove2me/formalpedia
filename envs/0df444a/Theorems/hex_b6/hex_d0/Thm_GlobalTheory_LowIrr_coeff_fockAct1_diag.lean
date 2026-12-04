@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d0.Thm_GlobalTheory_LowIrr_coeff_fockAct1_diag
 -- name    : GlobalTheory.LowIrr.coeff_fockAct1_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:57.205374+00:00
 -- url     : https://prove2.me/theorems/b6d0a8dd-33be-591e-88a7-e68fcf87420f

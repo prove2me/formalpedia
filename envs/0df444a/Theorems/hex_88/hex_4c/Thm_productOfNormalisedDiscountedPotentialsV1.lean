@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4c.Thm_productOfNormalisedDiscountedPotentialsV1
 -- name    : productOfNormalisedDiscountedPotentialsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T13:34:20.470588+00:00
 -- url     : https://prove2.me/theorems/884c2508-1d16-5320-ae55-84388e5ef3cb

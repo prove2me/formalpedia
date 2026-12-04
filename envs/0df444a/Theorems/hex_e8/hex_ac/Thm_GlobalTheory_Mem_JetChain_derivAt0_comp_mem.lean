@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ac.Thm_GlobalTheory_Mem_JetChain_derivAt0_comp_mem
 -- name    : GlobalTheory.Mem.JetChain.derivAt0_comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:48.148552+00:00
 -- url     : https://prove2.me/theorems/e8acd586-0a32-543c-8b8b-63641878571e

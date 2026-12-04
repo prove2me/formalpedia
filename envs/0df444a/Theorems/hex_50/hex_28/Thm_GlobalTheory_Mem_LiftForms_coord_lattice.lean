@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_GlobalTheory_Mem_LiftForms_coord_lattice
 -- name    : GlobalTheory.Mem.LiftForms.coord_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:10.340481+00:00
 -- url     : https://prove2.me/theorems/5028ed6e-21b0-5cf7-b034-17bbd310f582

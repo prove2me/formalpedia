@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_69.Thm_GlobalTheory_LFCompare_natW_cast
 -- name    : GlobalTheory.LFCompare.natW_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:56.994988+00:00
 -- url     : https://prove2.me/theorems/3469a64a-9a54-5ca3-a6ff-62c6cbcd1f9d

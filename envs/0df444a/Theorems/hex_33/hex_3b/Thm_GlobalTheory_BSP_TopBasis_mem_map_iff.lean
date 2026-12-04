@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3b.Thm_GlobalTheory_BSP_TopBasis_mem_map_iff
 -- name    : GlobalTheory.BSP.TopBasis.mem_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:56.822286+00:00
 -- url     : https://prove2.me/theorems/333b845e-1131-5515-9754-4fdd42c3da4a

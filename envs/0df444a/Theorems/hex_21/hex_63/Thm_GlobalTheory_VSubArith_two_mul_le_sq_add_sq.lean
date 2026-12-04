@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_63.Thm_GlobalTheory_VSubArith_two_mul_le_sq_add_sq
 -- name    : GlobalTheory.VSubArith.two_mul_le_sq_add_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:43.450489+00:00
 -- url     : https://prove2.me/theorems/21635b30-f50f-5d22-a227-4de568a3671a

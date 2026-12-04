@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_08.Thm_P2M_GlobalTheory_HWL_Cmp_OpenDisc___mem_0e946f350aa0
 -- name    : P2M_GlobalTheory_HWL_Cmp_OpenDisc___mem_0e946f350aa0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:35:00.614138+00:00
 -- url     : https://prove2.me/theorems/c6081677-7031-5487-9422-367a04eb4471

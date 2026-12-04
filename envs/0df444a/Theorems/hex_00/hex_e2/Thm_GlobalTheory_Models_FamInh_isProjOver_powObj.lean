@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e2.Thm_GlobalTheory_Models_FamInh_isProjOver_powObj
 -- name    : GlobalTheory.Models.FamInh.isProjOver_powObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:39.758566+00:00
 -- url     : https://prove2.me/theorems/00e2fb44-4072-5afe-a082-f7025e442c58

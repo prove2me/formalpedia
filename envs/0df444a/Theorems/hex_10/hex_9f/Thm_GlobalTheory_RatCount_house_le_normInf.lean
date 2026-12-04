@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9f.Thm_GlobalTheory_RatCount_house_le_normInf
 -- name    : GlobalTheory.RatCount.house_le_normInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:08.573668+00:00
 -- url     : https://prove2.me/theorems/109f68c4-419d-59ba-b176-d3e5fa1b88d6

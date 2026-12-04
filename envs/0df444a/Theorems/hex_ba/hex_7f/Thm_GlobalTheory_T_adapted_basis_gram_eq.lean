@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7f.Thm_GlobalTheory_T_adapted_basis_gram_eq
 -- name    : GlobalTheory.T.adapted_basis_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:52:01.581889+00:00
 -- url     : https://prove2.me/theorems/ba7fc2a7-bb86-51ee-bae9-7578bd978635

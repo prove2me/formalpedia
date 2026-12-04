@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c8.Thm_GlobalTheory_CompanionTheory_GE_Family_exists_X_pow_mul_mem
 -- name    : GlobalTheory.CompanionTheory.GE.Family.exists_X_pow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:11:43.008264+00:00
 -- url     : https://prove2.me/theorems/1ec823aa-e6fc-53d9-979d-378ef4960bf8

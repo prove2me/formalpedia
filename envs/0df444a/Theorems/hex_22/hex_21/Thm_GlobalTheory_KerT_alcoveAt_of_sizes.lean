@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_21.Thm_GlobalTheory_KerT_alcoveAt_of_sizes
 -- name    : GlobalTheory.KerT.alcoveAt_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:41.097575+00:00
 -- url     : https://prove2.me/theorems/2221fd86-9366-5bfb-98f6-fe0fd7b44bd0

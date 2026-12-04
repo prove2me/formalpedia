@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a0.Thm_GlobalTheory_ArchRec_ParPair_mem_block
 -- name    : GlobalTheory.ArchRec.ParPair.mem_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:00.013301+00:00
 -- url     : https://prove2.me/theorems/46a0fec7-b850-5055-ab1c-5dd381ad598c

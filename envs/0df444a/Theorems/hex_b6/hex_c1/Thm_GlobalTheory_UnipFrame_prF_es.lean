@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_GlobalTheory_UnipFrame_prF_es
 -- name    : GlobalTheory.UnipFrame.prF_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:58.271948+00:00
 -- url     : https://prove2.me/theorems/b6c1f584-b942-50db-a70a-51119a6e1da5

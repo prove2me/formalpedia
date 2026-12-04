@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b2.Thm_GlobalTheory_JointHarm_MinorBottom_KC_inv_transpose
 -- name    : GlobalTheory.JointHarm.MinorBottom.KC_inv_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:49.686092+00:00
 -- url     : https://prove2.me/theorems/5cb2026e-4b1a-5434-9bc6-e249551e1cf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4c.Thm_GlobalTheory_Mem_R3_DTheta_isIo_transfer
 -- name    : GlobalTheory.Mem.R3.DTheta.isIo_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:11.911675+00:00
 -- url     : https://prove2.me/theorems/7d4c847d-40a8-5948-89c3-560c3de64f6a

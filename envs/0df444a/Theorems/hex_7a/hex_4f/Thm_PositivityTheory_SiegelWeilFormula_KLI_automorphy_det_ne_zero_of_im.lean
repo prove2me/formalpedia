@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4f.Thm_PositivityTheory_SiegelWeilFormula_KLI_automorphy_det_ne_zero_of_im
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.automorphy_det_ne_zero_of_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:28.485229+00:00
 -- url     : https://prove2.me/theorems/7a4f9ef2-2da9-5d43-ad69-e7d3002dc00b

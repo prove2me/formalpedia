@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_77.Thm_GlobalTheory_CovDomGrp_Transp_transp
 -- name    : GlobalTheory.CovDomGrp.Transp.transp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:56.204955+00:00
 -- url     : https://prove2.me/theorems/f277ac21-59eb-5173-a8f7-3f54b877534c

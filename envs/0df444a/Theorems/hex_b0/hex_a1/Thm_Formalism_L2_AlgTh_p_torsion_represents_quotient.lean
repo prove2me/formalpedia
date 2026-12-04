@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a1.Thm_Formalism_L2_AlgTh_p_torsion_represents_quotient
 -- name    : Formalism.L2.AlgTh.p_torsion_represents_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:15:12.804065+00:00
 -- url     : https://prove2.me/theorems/b0a1b3d6-c119-560e-9317-0112946768af

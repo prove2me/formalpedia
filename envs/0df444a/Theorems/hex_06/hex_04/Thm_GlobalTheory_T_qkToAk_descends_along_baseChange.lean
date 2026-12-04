@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_04.Thm_GlobalTheory_T_qkToAk_descends_along_baseChange
 -- name    : GlobalTheory.T.qkToAk_descends_along_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:48.913825+00:00
 -- url     : https://prove2.me/theorems/06043cff-6aa5-5d2e-8cf8-2a70a35536e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0d.Thm_GlobalTheory_Mem_Col2_LevFun_hasRes_mul
 -- name    : GlobalTheory.Mem.Col2.LevFun.hasRes_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:10.255456+00:00
 -- url     : https://prove2.me/theorems/c40de934-cf69-5b86-ac3f-9632646166b8

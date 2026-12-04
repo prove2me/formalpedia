@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_96.Thm_GlobalTheory_MtInRat_finE_toV
 -- name    : GlobalTheory.MtInRat.finE_toV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:18.537835+00:00
 -- url     : https://prove2.me/theorems/bc96a9c9-809a-54e0-b947-0c940a37a586

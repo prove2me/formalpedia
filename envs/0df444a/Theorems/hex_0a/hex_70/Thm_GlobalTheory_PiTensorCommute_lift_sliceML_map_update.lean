@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_70.Thm_GlobalTheory_PiTensorCommute_lift_sliceML_map_update
 -- name    : GlobalTheory.PiTensorCommute.lift_sliceML_map_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:35:12.516858+00:00
 -- url     : https://prove2.me/theorems/0a70dc79-2869-5d69-8126-46a3c65d67e9

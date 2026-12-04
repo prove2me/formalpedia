@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_15.Thm_GlobalTheory_HeightCounting_Blocks_cuspFam
 -- name    : GlobalTheory.HeightCounting.Blocks.cuspFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:53:25.380045+00:00
 -- url     : https://prove2.me/theorems/c715c3eb-d410-5705-948a-4d84379f0b26

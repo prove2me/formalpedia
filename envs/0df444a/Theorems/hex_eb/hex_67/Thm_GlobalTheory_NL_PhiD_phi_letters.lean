@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_GlobalTheory_NL_PhiD_phi_letters
 -- name    : GlobalTheory.NL.PhiD.phi_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:06:52.346899+00:00
 -- url     : https://prove2.me/theorems/eb678f1f-9b87-5fe7-8538-d845915e9022

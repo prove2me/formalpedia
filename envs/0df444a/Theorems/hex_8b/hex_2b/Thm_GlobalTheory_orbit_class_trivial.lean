@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2b.Thm_GlobalTheory_orbit_class_trivial
 -- name    : GlobalTheory.orbit_class_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:17.893503+00:00
 -- url     : https://prove2.me/theorems/8b2b6b8d-a35e-54d6-86b7-cf4e834623e2

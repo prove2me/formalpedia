@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dd.Thm_GlobalTheory_QuotGlue_cover_glue
 -- name    : GlobalTheory.QuotGlue.cover_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:57.695702+00:00
 -- url     : https://prove2.me/theorems/34dd5cbb-d530-5200-98bc-a94280759b1b

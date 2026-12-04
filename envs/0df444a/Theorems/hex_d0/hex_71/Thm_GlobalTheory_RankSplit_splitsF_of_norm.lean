@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_71.Thm_GlobalTheory_RankSplit_splitsF_of_norm
 -- name    : GlobalTheory.RankSplit.splitsF_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:01:36.673995+00:00
 -- url     : https://prove2.me/theorems/d071ccf1-e1c8-52e1-928f-89f4aac55f07

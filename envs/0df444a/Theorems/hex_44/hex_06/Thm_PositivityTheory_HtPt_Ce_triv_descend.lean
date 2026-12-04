@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_06.Thm_PositivityTheory_HtPt_Ce_triv_descend
 -- name    : PositivityTheory.HtPt.Ce.triv_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:55.784497+00:00
 -- url     : https://prove2.me/theorems/4406abeb-fc5e-5ebc-9876-6b9f170d33dd

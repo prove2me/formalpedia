@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_GroundTheory_ProfCoh_divFunEval_hom_apply
 -- name    : GroundTheory.ProfCoh.divFunEval_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:23.314499+00:00
 -- url     : https://prove2.me/theorems/bbaf1759-1e00-5790-b698-b2dadb9c60f9

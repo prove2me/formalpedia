@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7e.Thm_PositivityTheory_ThKEnd_Two_cusp_of
 -- name    : PositivityTheory.ThKEnd.Two.cusp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:38:05.792132+00:00
 -- url     : https://prove2.me/theorems/f17e6f82-58f5-5797-aa21-c11edcdd3865

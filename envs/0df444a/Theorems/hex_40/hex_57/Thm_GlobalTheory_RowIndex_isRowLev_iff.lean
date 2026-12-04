@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_57.Thm_GlobalTheory_RowIndex_isRowLev_iff
 -- name    : GlobalTheory.RowIndex.isRowLev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:10.757648+00:00
 -- url     : https://prove2.me/theorems/4057b800-412e-5a75-b4d1-342cee9ff3a3

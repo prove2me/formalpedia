@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_10.Thm_GlobalTheory_PsCo_Pc3_stExpDeriv
 -- name    : GlobalTheory.PsCo.Pc3.stExpDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:40:59.150885+00:00
 -- url     : https://prove2.me/theorems/38104243-cef6-54c0-ae48-2d529812d36e

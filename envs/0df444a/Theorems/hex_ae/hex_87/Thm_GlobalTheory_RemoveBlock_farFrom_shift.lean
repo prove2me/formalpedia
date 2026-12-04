@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_87.Thm_GlobalTheory_RemoveBlock_farFrom_shift
 -- name    : GlobalTheory.RemoveBlock.farFrom_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:56.148966+00:00
 -- url     : https://prove2.me/theorems/ae876d97-a20e-5e6e-b53c-591ab8a6b4a9

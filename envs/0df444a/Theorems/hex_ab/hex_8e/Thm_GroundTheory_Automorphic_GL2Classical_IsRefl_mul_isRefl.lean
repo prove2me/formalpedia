@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GroundTheory_Automorphic_GL2Classical_IsRefl_mul_isRefl
 -- name    : GroundTheory.Automorphic.GL2Classical.IsRefl.mul_isRefl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:13:34.480602+00:00
 -- url     : https://prove2.me/theorems/ab8e43c8-e37f-5ecb-82b5-8643e73cfd24

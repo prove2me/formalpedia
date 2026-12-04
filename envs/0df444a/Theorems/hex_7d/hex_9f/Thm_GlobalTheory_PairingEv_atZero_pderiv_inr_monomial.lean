@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_GlobalTheory_PairingEv_atZero_pderiv_inr_monomial
 -- name    : GlobalTheory.PairingEv.atZero_pderiv_inr_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:34.2139+00:00
 -- url     : https://prove2.me/theorems/7d9f0025-d6c7-53c6-af06-215264446185

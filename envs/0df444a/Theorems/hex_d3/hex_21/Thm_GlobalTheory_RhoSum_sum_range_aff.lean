@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_21.Thm_GlobalTheory_RhoSum_sum_range_aff
 -- name    : GlobalTheory.RhoSum.sum_range_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:49.434522+00:00
 -- url     : https://prove2.me/theorems/d32149c8-ca4b-5f6f-83ba-03932faabbc9

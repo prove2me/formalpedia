@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f2.Thm_GlobalTheory_QLog_Chart_dUnit_ev_of_two
 -- name    : GlobalTheory.QLog.Chart.dUnit_ev_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:05.885646+00:00
 -- url     : https://prove2.me/theorems/5ef202dd-d59d-5e62-b4e9-1aee12a9299d

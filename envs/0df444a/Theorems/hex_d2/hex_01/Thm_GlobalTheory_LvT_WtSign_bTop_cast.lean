@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GlobalTheory_LvT_WtSign_bTop_cast
 -- name    : GlobalTheory.LvT.WtSign.bTop_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:26.682865+00:00
 -- url     : https://prove2.me/theorems/d2019a5c-0c2c-548b-847f-8d9f0789420e

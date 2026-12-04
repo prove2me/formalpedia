@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_85.Thm_GroundTheory_ProfCoh_exists_pow_eq_of_mem_sUnitsMax
 -- name    : GroundTheory.ProfCoh.exists_pow_eq_of_mem_sUnitsMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:22.734707+00:00
 -- url     : https://prove2.me/theorems/5985ca36-7735-5e46-9668-fb3b4b688720

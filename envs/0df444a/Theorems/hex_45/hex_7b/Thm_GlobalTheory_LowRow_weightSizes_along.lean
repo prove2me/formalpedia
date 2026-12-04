@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7b.Thm_GlobalTheory_LowRow_weightSizes_along
 -- name    : GlobalTheory.LowRow.weightSizes_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:46:59.608716+00:00
 -- url     : https://prove2.me/theorems/457bb691-5993-5f04-8294-5e8c6309603e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_48.Thm_Formalism_FourierDecayAlt_P_kernel_continuity_built
 -- name    : Formalism.FourierDecayAlt.P.kernel_continuity_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:54:42.587216+00:00
 -- url     : https://prove2.me/theorems/0b4861e9-e076-5c17-9f43-bb018886759c

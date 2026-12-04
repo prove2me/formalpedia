@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_53.Thm_GlobalTheory_PsCo_Pc3_RangeSh_ev_conjTranspose
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.ev_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:24.996687+00:00
 -- url     : https://prove2.me/theorems/4d53c280-3135-5a8e-8d29-3d69c675f06f

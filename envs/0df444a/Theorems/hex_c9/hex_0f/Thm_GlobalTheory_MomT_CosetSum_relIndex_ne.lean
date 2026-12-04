@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0f.Thm_GlobalTheory_MomT_CosetSum_relIndex_ne
 -- name    : GlobalTheory.MomT.CosetSum.relIndex_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:55.934588+00:00
 -- url     : https://prove2.me/theorems/c90fbefc-fc96-5079-9dc4-616e94c6fe43

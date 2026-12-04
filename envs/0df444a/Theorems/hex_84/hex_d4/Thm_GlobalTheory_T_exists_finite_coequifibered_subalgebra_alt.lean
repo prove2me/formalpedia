@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d4.Thm_GlobalTheory_T_exists_finite_coequifibered_subalgebra_alt
 -- name    : GlobalTheory.T.exists_finite_coequifibered_subalgebra_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T20:36:04.811913+00:00
 -- url     : https://prove2.me/theorems/84d400a4-114b-4e3e-bb87-4311515f1679

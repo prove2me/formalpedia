@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4f.Thm_GlobalTheory_NGClass_vec_eq_zero_of_oo
 -- name    : GlobalTheory.NGClass.vec_eq_zero_of_oo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:54.597487+00:00
 -- url     : https://prove2.me/theorems/884fe3d4-def4-5e17-bc0d-e8ba13ae7d1b

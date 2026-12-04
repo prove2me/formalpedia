@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_12.Thm_GlobalTheory_SurjTens_eval_coe
 -- name    : GlobalTheory.SurjTens.eval_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:09.923584+00:00
 -- url     : https://prove2.me/theorems/8a1263b3-ead0-56a9-969e-cc7a2074b92c

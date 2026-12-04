@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b9.Thm_GlobalTheory_JointHarm_cyc_rowAct_rowAct
 -- name    : GlobalTheory.JointHarm.cyc_rowAct_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:01.113516+00:00
 -- url     : https://prove2.me/theorems/90b90244-10c0-5b73-b154-b61ceec47948

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_02.Thm_GlobalTheory_CompanionTheory_Published_Rd_PurityModel_hasInfChar_of_isRegAlg
 -- name    : GlobalTheory.CompanionTheory.Published.Rd.PurityModel.hasInfChar_of_isRegAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:17.117478+00:00
 -- url     : https://prove2.me/theorems/51021e52-d277-517a-ab97-a46094a657d9

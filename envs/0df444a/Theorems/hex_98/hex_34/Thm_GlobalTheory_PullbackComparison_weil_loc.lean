@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_34.Thm_GlobalTheory_PullbackComparison_weil_loc
 -- name    : GlobalTheory.PullbackComparison.weil_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:21.508492+00:00
 -- url     : https://prove2.me/theorems/9834db76-a787-58a7-9059-e4d1cf3a2377

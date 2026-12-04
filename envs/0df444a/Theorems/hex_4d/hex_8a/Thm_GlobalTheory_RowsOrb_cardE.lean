@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8a.Thm_GlobalTheory_RowsOrb_cardE
 -- name    : GlobalTheory.RowsOrb.cardE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:23:34.110712+00:00
 -- url     : https://prove2.me/theorems/4d8a56ef-9d8f-5b1a-acde-2611112150c0

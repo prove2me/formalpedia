@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_PMon_ResR_fil_blockDiagonal_entries
 -- name    : GlobalTheory.PMon.ResR.fil_blockDiagonal_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:01.552264+00:00
 -- url     : https://prove2.me/theorems/322c8ce5-396f-54ea-b4b0-74e7b54dfb88

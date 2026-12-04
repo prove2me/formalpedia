@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6f.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_BrKer_le_of_prime_pow
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_BrKer_le_of_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:33:45.211227+00:00
 -- url     : https://prove2.me/theorems/456f1fc8-8ab4-5528-89c4-2d77760f43b1

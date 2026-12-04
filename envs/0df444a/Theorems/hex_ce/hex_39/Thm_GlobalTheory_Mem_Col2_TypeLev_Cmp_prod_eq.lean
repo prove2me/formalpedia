@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_39.Thm_GlobalTheory_Mem_Col2_TypeLev_Cmp_prod_eq
 -- name    : GlobalTheory.Mem.Col2.TypeLev.Cmp.prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:47.731357+00:00
 -- url     : https://prove2.me/theorems/ce39755b-68bf-5f7d-a246-b42c69b9ebe1

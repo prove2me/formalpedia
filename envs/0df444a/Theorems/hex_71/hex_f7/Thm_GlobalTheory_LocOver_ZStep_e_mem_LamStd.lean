@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f7.Thm_GlobalTheory_LocOver_ZStep_e_mem_LamStd
 -- name    : GlobalTheory.LocOver.ZStep.e_mem_LamStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:06.768691+00:00
 -- url     : https://prove2.me/theorems/71f73717-7184-58d7-8d2a-37292b6e579f

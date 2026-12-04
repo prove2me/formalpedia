@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f3.Thm_PI_IntegralAtBasePointLattice_integral_at_t0_lattice
 -- name    : PI.IntegralAtBasePointLattice.integral_at_t0_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:32.556365+00:00
 -- url     : https://prove2.me/theorems/adf350a5-6658-5dfd-9fe9-2530ff09f866

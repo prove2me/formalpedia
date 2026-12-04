@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f3.Thm_GlobalTheory_PeriodBorelQ_natPer_natCast_smul
 -- name    : GlobalTheory.PeriodBorelQ.natPer_natCast_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:11.93541+00:00
 -- url     : https://prove2.me/theorems/74f3687b-d39e-59af-8fe0-ad39490f4d95

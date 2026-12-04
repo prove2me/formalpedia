@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_31.Thm_GlobalTheory_QuotGlue_kerSet
 -- name    : GlobalTheory.QuotGlue.kerSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:58.099923+00:00
 -- url     : https://prove2.me/theorems/6b31e23d-bad6-50eb-b3ab-b52ee441b44e

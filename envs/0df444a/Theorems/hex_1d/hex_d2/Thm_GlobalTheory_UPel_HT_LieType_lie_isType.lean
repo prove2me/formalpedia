@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d2.Thm_GlobalTheory_UPel_HT_LieType_lie_isType
 -- name    : GlobalTheory.UPel.HT.LieType.lie_isType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:41:05.541668+00:00
 -- url     : https://prove2.me/theorems/1dd24389-4c99-5653-bafd-1c5dbec23ef8

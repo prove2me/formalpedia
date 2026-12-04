@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5f.Thm_GlobalTheory_ReachRegular_isSymAct_baseChange
 -- name    : GlobalTheory.ReachRegular.isSymAct_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:43.817487+00:00
 -- url     : https://prove2.me/theorems/f45fe8f0-9dc8-5698-b692-d46a74a8fb9d

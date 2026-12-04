@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3f.Thm_ContinuousRectangleTilings_exists_capCornerEscapePlacement
 -- name    : ContinuousRectangleTilings.exists_capCornerEscapePlacement
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:41:21.62129+00:00
 -- url     : https://prove2.me/theorems/7b3fa8e1-2091-5aec-a20e-af2b7d80fdf3

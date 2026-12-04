@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_70.Thm_P2M_GlobalTheory_ParHeckeCap_mul_lowUni_toBlocks___d5ef03d2cdc1
 -- name    : P2M_GlobalTheory_ParHeckeCap_mul_lowUni_toBlocks___d5ef03d2cdc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:46.396907+00:00
 -- url     : https://prove2.me/theorems/09700fed-53cc-5fbe-9b2a-d6bf32adcf08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6d.Thm_GlobalTheory_PullComb_aF_fst
 -- name    : GlobalTheory.PullComb.aF_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:29.143093+00:00
 -- url     : https://prove2.me/theorems/626d2e03-0f63-59d2-9cc4-aa934f7f2ae2

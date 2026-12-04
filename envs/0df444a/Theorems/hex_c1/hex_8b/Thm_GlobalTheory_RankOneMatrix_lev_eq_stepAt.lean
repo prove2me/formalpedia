@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8b.Thm_GlobalTheory_RankOneMatrix_lev_eq_stepAt
 -- name    : GlobalTheory.RankOneMatrix.lev_eq_stepAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:17.664414+00:00
 -- url     : https://prove2.me/theorems/c18ba391-7c20-5572-8b54-bf58512f0ef4

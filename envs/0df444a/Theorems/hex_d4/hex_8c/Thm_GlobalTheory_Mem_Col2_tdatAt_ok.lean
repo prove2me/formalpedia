@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8c.Thm_GlobalTheory_Mem_Col2_tdatAt_ok
 -- name    : GlobalTheory.Mem.Col2.tdatAt_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:13.556898+00:00
 -- url     : https://prove2.me/theorems/d48c778b-13ec-5314-8652-eea8c0b02c8a

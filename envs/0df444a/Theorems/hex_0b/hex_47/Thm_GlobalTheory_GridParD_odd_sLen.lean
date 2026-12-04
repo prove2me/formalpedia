@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_47.Thm_GlobalTheory_GridParD_odd_sLen
 -- name    : GlobalTheory.GridParD.odd_sLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:49:39.005484+00:00
 -- url     : https://prove2.me/theorems/0b47a2b2-c10c-5ab9-9983-08c2ba25a6d4

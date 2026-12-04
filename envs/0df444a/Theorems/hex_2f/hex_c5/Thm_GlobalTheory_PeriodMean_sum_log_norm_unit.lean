@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c5.Thm_GlobalTheory_PeriodMean_sum_log_norm_unit
 -- name    : GlobalTheory.PeriodMean.sum_log_norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:59.791484+00:00
 -- url     : https://prove2.me/theorems/2fc5b54d-d255-58a7-864d-133c37062aae

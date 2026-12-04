@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_88.Thm_GlobalTheory_PMon_UnrDeg_fixed_field_deg
 -- name    : GlobalTheory.PMon.UnrDeg.fixed_field_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:29.813396+00:00
 -- url     : https://prove2.me/theorems/9388e6d5-d4bf-58a7-8469-9aad030a0b1f

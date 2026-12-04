@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_11.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_Ain_eq
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.Ain_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:47.534877+00:00
 -- url     : https://prove2.me/theorems/7b113f0a-c8b5-5dbf-8ae4-2952a347f349

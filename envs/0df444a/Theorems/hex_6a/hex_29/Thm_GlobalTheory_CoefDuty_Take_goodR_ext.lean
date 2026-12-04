@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_29.Thm_GlobalTheory_CoefDuty_Take_goodR_ext
 -- name    : GlobalTheory.CoefDuty.Take.goodR_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:07:18.58744+00:00
 -- url     : https://prove2.me/theorems/6a297f1c-2a2b-55a3-9741-4d8879ebc4c1

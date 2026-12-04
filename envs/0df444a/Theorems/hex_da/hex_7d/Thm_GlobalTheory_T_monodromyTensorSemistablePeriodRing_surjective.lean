@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7d.Thm_GlobalTheory_T_monodromyTensorSemistablePeriodRing_surjective
 -- name    : GlobalTheory.T.monodromyTensorSemistablePeriodRing_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:16.30101+00:00
 -- url     : https://prove2.me/theorems/da7d00be-f004-584f-8ddd-f417f03bd757

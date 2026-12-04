@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0c.Thm_GlobalTheory_OnTies_exists_cuspRep_of_injective
 -- name    : GlobalTheory.OnTies.exists_cuspRep_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:48.008408+00:00
 -- url     : https://prove2.me/theorems/830c01ee-3f4b-5168-a0d3-aa1b3906b008

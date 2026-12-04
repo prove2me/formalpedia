@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f6.Thm_GlobalTheory_SwapCoeff_coeff_swap
 -- name    : GlobalTheory.SwapCoeff.coeff_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:29:50.744646+00:00
 -- url     : https://prove2.me/theorems/bdf6d2bb-732e-576e-a071-8586283b72fe

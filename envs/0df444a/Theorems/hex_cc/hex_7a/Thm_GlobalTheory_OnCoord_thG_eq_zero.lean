@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7a.Thm_GlobalTheory_OnCoord_thG_eq_zero
 -- name    : GlobalTheory.OnCoord.thG_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:43.275635+00:00
 -- url     : https://prove2.me/theorems/cc7a948a-0852-5e16-b1f3-cdf1ddde7b16

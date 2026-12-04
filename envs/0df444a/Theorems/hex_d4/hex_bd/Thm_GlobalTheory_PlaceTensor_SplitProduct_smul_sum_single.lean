@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bd.Thm_GlobalTheory_PlaceTensor_SplitProduct_smul_sum_single
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.smul_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:38.622488+00:00
 -- url     : https://prove2.me/theorems/d4bd0980-8a16-5c1f-b5bb-e850bb1af4ee

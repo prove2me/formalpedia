@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b8.Thm_GlobalTheory_RawLift_Eu_famProd_mem_GfC
 -- name    : GlobalTheory.RawLift.Eu.famProd_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:23.406943+00:00
 -- url     : https://prove2.me/theorems/e4b8aed8-468c-562b-a63f-132b1d425b9e

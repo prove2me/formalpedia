@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e2.Thm_GlobalTheory_Proof_PlaceExtensionValues_scalar_mem
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.scalar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:55.784646+00:00
 -- url     : https://prove2.me/theorems/55e22e7a-54f4-5738-b9f4-4e6e78ea4bf3

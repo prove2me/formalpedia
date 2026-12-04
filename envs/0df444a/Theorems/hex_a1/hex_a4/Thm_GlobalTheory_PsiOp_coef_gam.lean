@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a4.Thm_GlobalTheory_PsiOp_coef_gam
 -- name    : GlobalTheory.PsiOp.coef_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:02.431492+00:00
 -- url     : https://prove2.me/theorems/a1a4b811-8c2d-5efc-9c91-9e7c0f53871b

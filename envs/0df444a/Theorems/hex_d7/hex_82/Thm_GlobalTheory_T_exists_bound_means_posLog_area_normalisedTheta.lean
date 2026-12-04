@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_82.Thm_GlobalTheory_T_exists_bound_means_posLog_area_normalisedTheta
 -- name    : GlobalTheory.T.exists_bound_means_posLog_area_normalisedTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:52.53877+00:00
 -- url     : https://prove2.me/theorems/d782e641-1037-5f64-bc72-aa19270c38ad

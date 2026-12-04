@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_12.Thm_GlobalTheory_T_unif_metric_scalar
 -- name    : GlobalTheory.T.unif_metric_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:47:37.74873+00:00
 -- url     : https://prove2.me/theorems/ee12d6bd-cb98-509b-a42e-43605b2dd994

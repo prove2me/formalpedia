@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f6.Thm_GlobalTheory_PMon_BdRTied_act_tz
 -- name    : GlobalTheory.PMon.BdRTied.act_tz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:10.953427+00:00
 -- url     : https://prove2.me/theorems/c2f62f8e-8e93-5fc0-abd2-bb687b4531ff

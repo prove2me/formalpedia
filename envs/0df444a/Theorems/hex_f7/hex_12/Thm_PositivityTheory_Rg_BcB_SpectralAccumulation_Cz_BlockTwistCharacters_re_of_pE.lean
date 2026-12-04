@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_12.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockTwistCharacters_re_of_pE
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockTwistCharacters.re_of_pE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:51:20.599819+00:00
 -- url     : https://prove2.me/theorems/f7120ff4-e1f3-5d0c-a610-79dad713891d

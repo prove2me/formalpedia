@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_55.Thm_GlobalTheory_DefU_infW_conjugate
 -- name    : GlobalTheory.DefU.infW_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:48.710182+00:00
 -- url     : https://prove2.me/theorems/4f559146-22bc-5ddf-9a4e-7cf4f4313ce5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6c.Thm_GlobalTheory_Mass_MaxGenus_abs_unimod
 -- name    : GlobalTheory.Mass.MaxGenus.abs_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:59.864889+00:00
 -- url     : https://prove2.me/theorems/ad6ce929-e275-5685-a371-81da262241bc

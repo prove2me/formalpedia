@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1b.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_alg_of_span
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.alg_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:54.610922+00:00
 -- url     : https://prove2.me/theorems/a61b590b-56a5-5fcc-aa77-660faf6c4c8a

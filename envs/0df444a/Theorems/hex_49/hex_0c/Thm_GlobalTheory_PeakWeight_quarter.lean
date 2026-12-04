@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0c.Thm_GlobalTheory_PeakWeight_quarter
 -- name    : GlobalTheory.PeakWeight.quarter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:18.313577+00:00
 -- url     : https://prove2.me/theorems/490ca10e-82fd-5598-8e2b-c97b344a2927

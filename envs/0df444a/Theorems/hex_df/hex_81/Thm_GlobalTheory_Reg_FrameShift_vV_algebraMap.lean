@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_81.Thm_GlobalTheory_Reg_FrameShift_vV_algebraMap
 -- name    : GlobalTheory.Reg.FrameShift.vV_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:39.022945+00:00
 -- url     : https://prove2.me/theorems/df81a3ec-95d8-5d71-b735-daf48a593337

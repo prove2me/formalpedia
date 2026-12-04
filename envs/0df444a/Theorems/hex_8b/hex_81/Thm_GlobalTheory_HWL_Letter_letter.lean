@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_81.Thm_GlobalTheory_HWL_Letter_letter
 -- name    : GlobalTheory.HWL.Letter.letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:02.135925+00:00
 -- url     : https://prove2.me/theorems/8b81eb9e-0063-502e-9a9d-c96d8cd3500b

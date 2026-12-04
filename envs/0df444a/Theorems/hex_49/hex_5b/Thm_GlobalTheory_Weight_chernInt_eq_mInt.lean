@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5b.Thm_GlobalTheory_Weight_chernInt_eq_mInt
 -- name    : GlobalTheory.Weight.chernInt_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:07.911545+00:00
 -- url     : https://prove2.me/theorems/495ba8df-1097-5259-a1ba-328c55bfaccd

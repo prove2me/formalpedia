@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_eb.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_inflation_unramified_closure_h2_bijective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.inflation_unramified_closure_h2_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:47:12.650122+00:00
 -- url     : https://prove2.me/theorems/daebc01e-0ed3-5cd5-b01b-a7ecff0e9846

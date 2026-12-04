@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ad.Thm_GlobalTheory_LieLin_exists_form
 -- name    : GlobalTheory.LieLin.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:13.716296+00:00
 -- url     : https://prove2.me/theorems/7aad9259-5f9a-53dc-8afd-56a57704bd57

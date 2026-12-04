@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7a.Thm_GlobalTheory_TangentCob_exists_alg
 -- name    : GlobalTheory.TangentCob.exists_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:36.477921+00:00
 -- url     : https://prove2.me/theorems/fb7ae8b1-820c-5d56-9e78-1e4af2ea5790

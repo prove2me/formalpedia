@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_98.Thm_GlobalTheory_RowIndex_split_facts
 -- name    : GlobalTheory.RowIndex.split_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:21.90348+00:00
 -- url     : https://prove2.me/theorems/c598ad7c-ae75-5351-8f9d-bec5d1ae3e3d

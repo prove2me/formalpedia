@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_14.Thm_GlobalTheory_Published_AbVarRed_hasGoodReduction_genericFibre
 -- name    : GlobalTheory.Published.AbVarRed.hasGoodReduction_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:24.376624+00:00
 -- url     : https://prove2.me/theorems/bd14e511-579a-5da5-8376-7d6383496fce

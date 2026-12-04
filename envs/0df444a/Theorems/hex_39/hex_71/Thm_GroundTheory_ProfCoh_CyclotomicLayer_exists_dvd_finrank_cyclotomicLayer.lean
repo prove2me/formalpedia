@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_71.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_dvd_finrank_cyclotomicLayer
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_dvd_finrank_cyclotomicLayer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:41.195624+00:00
 -- url     : https://prove2.me/theorems/39711d30-a3c1-5136-91d5-947120d52c8e

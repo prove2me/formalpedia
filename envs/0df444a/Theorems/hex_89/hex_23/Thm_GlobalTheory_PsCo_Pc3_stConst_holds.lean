@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_23.Thm_GlobalTheory_PsCo_Pc3_stConst_holds
 -- name    : GlobalTheory.PsCo.Pc3.stConst_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:10.58842+00:00
 -- url     : https://prove2.me/theorems/89238ef2-70aa-57de-9992-4faa9c4b584b

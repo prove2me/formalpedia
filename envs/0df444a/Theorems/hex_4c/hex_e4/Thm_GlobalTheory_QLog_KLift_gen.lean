@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e4.Thm_GlobalTheory_QLog_KLift_gen
 -- name    : GlobalTheory.QLog.KLift.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:33.368991+00:00
 -- url     : https://prove2.me/theorems/4ce4a3c4-d715-5cab-89bd-bad6bd34da02

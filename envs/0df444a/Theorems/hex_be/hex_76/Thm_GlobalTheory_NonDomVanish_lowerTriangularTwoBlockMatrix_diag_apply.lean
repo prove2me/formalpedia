@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_GlobalTheory_NonDomVanish_lowerTriangularTwoBlockMatrix_diag_apply
 -- name    : GlobalTheory.NonDomVanish.lowerTriangularTwoBlockMatrix_diag_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:35:10.618514+00:00
 -- url     : https://prove2.me/theorems/be762623-a4f0-5df1-9061-e6d0dd713be3

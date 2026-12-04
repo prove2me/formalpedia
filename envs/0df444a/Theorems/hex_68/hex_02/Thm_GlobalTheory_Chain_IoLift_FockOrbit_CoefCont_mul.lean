@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_02.Thm_GlobalTheory_Chain_IoLift_FockOrbit_CoefCont_mul
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.CoefCont.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:49.88956+00:00
 -- url     : https://prove2.me/theorems/680203bb-4e5d-5cdb-87cb-4863ed2de073

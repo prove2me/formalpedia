@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c4.Thm_GlobalTheory_PtLocalPin_fixed_of_iso
 -- name    : GlobalTheory.PtLocalPin.fixed_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:17.713231+00:00
 -- url     : https://prove2.me/theorems/28c48f32-a2c9-513b-8a47-f42fe84678c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_27.Thm_ReciprocityTheory_ChartRestriction_G_Geo_resExists_of_hironaka
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.resExists_of_hironaka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:17:43.722631+00:00
 -- url     : https://prove2.me/theorems/99278c50-4a20-503d-af61-ec9f3a489f08

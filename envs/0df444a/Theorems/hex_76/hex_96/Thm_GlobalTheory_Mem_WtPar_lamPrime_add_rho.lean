@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_96.Thm_GlobalTheory_Mem_WtPar_lamPrime_add_rho
 -- name    : GlobalTheory.Mem.WtPar.lamPrime_add_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:00.348481+00:00
 -- url     : https://prove2.me/theorems/7696ba79-2f8d-5e37-98e9-d8b81292c533

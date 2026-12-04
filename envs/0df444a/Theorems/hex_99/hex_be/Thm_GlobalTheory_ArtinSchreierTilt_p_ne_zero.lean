@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_be.Thm_GlobalTheory_ArtinSchreierTilt_p_ne_zero
 -- name    : GlobalTheory.ArtinSchreierTilt.p_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:49.776928+00:00
 -- url     : https://prove2.me/theorems/99be0d65-17b2-51a5-ad62-121cd8295411

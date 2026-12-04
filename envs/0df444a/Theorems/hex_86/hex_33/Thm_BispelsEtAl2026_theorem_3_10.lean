@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:59.087944+00:00
 -- url     : https://prove2.me/theorems/863340ae-e01a-569c-b2ed-9f06a14f2028
 -- title:
---   $101_b^{(t)}$ is a $b$-repdigit Riesel number
+--   The repdigit 101 (base b, t copies) is a b-repdigit Riesel number
 -- statement:
 --   Let $b\ge2$ with $b\equiv180\pmod{11184810}$ and let $t\ge1$ with $t\equiv171\pmod{240}$. Then $101<b$ and $101_b^{(t)}$ is a Riesel number; in particular a $b$-repdigit Riesel number.
 --

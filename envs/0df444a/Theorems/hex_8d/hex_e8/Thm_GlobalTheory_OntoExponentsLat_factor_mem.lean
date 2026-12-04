@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e8.Thm_GlobalTheory_OntoExponentsLat_factor_mem
 -- name    : GlobalTheory.OntoExponentsLat.factor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:22.213348+00:00
 -- url     : https://prove2.me/theorems/8de8d4f5-24be-5ac3-86ce-5f0d6de91aab

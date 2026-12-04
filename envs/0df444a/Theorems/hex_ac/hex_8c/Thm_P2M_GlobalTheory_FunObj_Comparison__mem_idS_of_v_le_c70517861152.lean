@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8c.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_idS_of_v_le_c70517861152
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_idS_of_v_le_c70517861152
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:15.176825+00:00
 -- url     : https://prove2.me/theorems/ac8c70be-3d2b-5b93-8dca-96b008f1d9dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_98.Thm_GlobalTheory_CuspGeo_near
 -- name    : GlobalTheory.CuspGeo.near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:25:57.934315+00:00
 -- url     : https://prove2.me/theorems/d198b930-4d75-5669-ab89-5e0958475596

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_32.Thm_GlobalTheory_WachTensor_exists_mul
 -- name    : GlobalTheory.WachTensor.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:27.382524+00:00
 -- url     : https://prove2.me/theorems/d03255c4-569b-5608-a59a-72d7d292e176

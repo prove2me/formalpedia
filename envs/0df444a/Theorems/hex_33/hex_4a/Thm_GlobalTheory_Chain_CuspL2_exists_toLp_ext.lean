@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4a.Thm_GlobalTheory_Chain_CuspL2_exists_toLp_ext
 -- name    : GlobalTheory.Chain.CuspL2.exists_toLp_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:26.554402+00:00
 -- url     : https://prove2.me/theorems/334a6b58-9ef7-5fba-91b9-2b8e109c0874

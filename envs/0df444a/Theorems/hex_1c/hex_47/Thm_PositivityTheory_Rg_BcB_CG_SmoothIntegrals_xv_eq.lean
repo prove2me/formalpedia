@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_47.Thm_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_xv_eq
 -- name    : PositivityTheory.Rg.BcB.CG.SmoothIntegrals.xv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:23.292582+00:00
 -- url     : https://prove2.me/theorems/1c4779ad-3a29-5e25-af3a-aae927c0a53f

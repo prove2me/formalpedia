@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_44.Thm_Formalism_MainStatements_RankOne_side_nz
 -- name    : Formalism.MainStatements.RankOne.side_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:44:26.217688+00:00
 -- url     : https://prove2.me/theorems/48442ddb-33bf-578f-96c8-03bb975c602c

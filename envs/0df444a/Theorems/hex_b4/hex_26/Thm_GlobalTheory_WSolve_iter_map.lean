@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_26.Thm_GlobalTheory_WSolve_iter_map
 -- name    : GlobalTheory.WSolve.iter_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:06.56298+00:00
 -- url     : https://prove2.me/theorems/b4263f13-e2f3-5409-93d1-d7d9b24e423f

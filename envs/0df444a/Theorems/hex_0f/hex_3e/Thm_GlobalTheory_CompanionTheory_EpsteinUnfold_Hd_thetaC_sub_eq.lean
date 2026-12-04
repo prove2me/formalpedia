@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3e.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_thetaC_sub_eq
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.thetaC_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:17:49.291191+00:00
 -- url     : https://prove2.me/theorems/0f3e8a5c-d089-534a-8959-5de318215b0e

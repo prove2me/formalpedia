@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_db.Thm_PositivityTheory_ThK_SplitLoc_pRam_inv
 -- name    : PositivityTheory.ThK.SplitLoc.pRam_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:08:39.054606+00:00
 -- url     : https://prove2.me/theorems/15dbd816-f50e-54c6-99ba-9f0b688de083

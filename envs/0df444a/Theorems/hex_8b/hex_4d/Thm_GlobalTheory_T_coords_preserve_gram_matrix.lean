@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4d.Thm_GlobalTheory_T_coords_preserve_gram_matrix
 -- name    : GlobalTheory.T.coords_preserve_gram_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:49:02.37368+00:00
 -- url     : https://prove2.me/theorems/8b4d5585-af95-51c1-a010-3a3200228a4e

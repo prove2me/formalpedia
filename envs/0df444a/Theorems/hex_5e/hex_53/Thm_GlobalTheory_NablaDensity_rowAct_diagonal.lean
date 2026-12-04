@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_53.Thm_GlobalTheory_NablaDensity_rowAct_diagonal
 -- name    : GlobalTheory.NablaDensity.rowAct_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:51.543185+00:00
 -- url     : https://prove2.me/theorems/5e53822c-f13c-59ed-a2d8-3123f69d15e6

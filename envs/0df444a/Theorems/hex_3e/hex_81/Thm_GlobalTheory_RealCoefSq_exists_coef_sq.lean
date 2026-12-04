@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_81.Thm_GlobalTheory_RealCoefSq_exists_coef_sq
 -- name    : GlobalTheory.RealCoefSq.exists_coef_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:39.596969+00:00
 -- url     : https://prove2.me/theorems/3e813e81-574a-50f8-a165-c7e6128e3636

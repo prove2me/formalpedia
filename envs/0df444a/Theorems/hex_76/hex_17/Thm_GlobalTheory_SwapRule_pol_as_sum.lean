@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_17.Thm_GlobalTheory_SwapRule_pol_as_sum
 -- name    : GlobalTheory.SwapRule.pol_as_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:53.231765+00:00
 -- url     : https://prove2.me/theorems/761743ba-851c-577e-8a21-a77160fc0c25

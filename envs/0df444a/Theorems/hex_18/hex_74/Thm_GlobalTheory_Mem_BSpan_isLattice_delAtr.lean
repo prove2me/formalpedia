@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_74.Thm_GlobalTheory_Mem_BSpan_isLattice_delAtr
 -- name    : GlobalTheory.Mem.BSpan.isLattice_delAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:02.181126+00:00
 -- url     : https://prove2.me/theorems/1874b892-baf6-5df1-9b79-c3b34be39f5b

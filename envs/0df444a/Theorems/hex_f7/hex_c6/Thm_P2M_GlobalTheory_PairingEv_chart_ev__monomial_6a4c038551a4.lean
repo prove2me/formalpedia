@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c6.Thm_P2M_GlobalTheory_PairingEv_chart_ev__monomial_6a4c038551a4
 -- name    : P2M_GlobalTheory_PairingEv_chart_ev__monomial_6a4c038551a4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:24.893314+00:00
 -- url     : https://prove2.me/theorems/f7c6ab96-4baf-577b-a01e-66969c7692ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fc.Thm_GlobalTheory_T_prime_pow_mul_inv_pow_mem_ainfFilLattice
 -- name    : GlobalTheory.T.prime_pow_mul_inv_pow_mem_ainfFilLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:31.594918+00:00
 -- url     : https://prove2.me/theorems/59fc5911-f3f4-5b66-80af-5f80bcb3671e

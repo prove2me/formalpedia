@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_61.Thm_GlobalTheory_TypeBlockConj_trivOutside_inv
 -- name    : GlobalTheory.TypeBlockConj.trivOutside_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:26:32.659713+00:00
 -- url     : https://prove2.me/theorems/bb61c23f-7959-51ef-9c2c-cbe0c80ba1f9

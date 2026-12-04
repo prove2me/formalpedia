@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ad.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_dNC_toMod
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.dNC_toMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:03.062486+00:00
 -- url     : https://prove2.me/theorems/aeadf711-8954-5a74-9dd6-0db66750e210

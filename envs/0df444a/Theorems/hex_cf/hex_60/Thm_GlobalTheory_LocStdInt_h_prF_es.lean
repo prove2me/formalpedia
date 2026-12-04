@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_60.Thm_GlobalTheory_LocStdInt_h_prF_es
 -- name    : GlobalTheory.LocStdInt.h_prF_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:33.206813+00:00
 -- url     : https://prove2.me/theorems/cf60c694-0314-5240-9e71-b20566ccfd8e

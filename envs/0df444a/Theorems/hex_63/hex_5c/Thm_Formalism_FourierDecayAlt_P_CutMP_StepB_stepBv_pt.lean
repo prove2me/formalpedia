@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5c.Thm_Formalism_FourierDecayAlt_P_CutMP_StepB_stepBv_pt
 -- name    : Formalism.FourierDecayAlt.P.CutMP.StepB.stepBv_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:21:19.389492+00:00
 -- url     : https://prove2.me/theorems/635cc6ff-72f1-56f9-a6f4-e2b6e42c7d03

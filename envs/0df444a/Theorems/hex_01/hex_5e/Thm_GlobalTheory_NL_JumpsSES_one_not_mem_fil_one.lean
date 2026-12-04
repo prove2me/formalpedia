@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_GlobalTheory_NL_JumpsSES_one_not_mem_fil_one
 -- name    : GlobalTheory.NL.JumpsSES.one_not_mem_fil_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:45.146357+00:00
 -- url     : https://prove2.me/theorems/015e49d7-3433-5cd4-9bc5-f6f7a108738d

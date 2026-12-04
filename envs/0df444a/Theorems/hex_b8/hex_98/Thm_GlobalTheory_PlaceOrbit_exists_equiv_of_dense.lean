@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_98.Thm_GlobalTheory_PlaceOrbit_exists_equiv_of_dense
 -- name    : GlobalTheory.PlaceOrbit.exists_equiv_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:04.620882+00:00
 -- url     : https://prove2.me/theorems/b898bfbe-247e-55bc-af4a-87da38a8e9df

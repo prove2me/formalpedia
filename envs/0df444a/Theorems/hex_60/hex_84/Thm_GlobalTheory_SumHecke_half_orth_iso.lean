@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_84.Thm_GlobalTheory_SumHecke_half_orth_iso
 -- name    : GlobalTheory.SumHecke.half_orth_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:02.969186+00:00
 -- url     : https://prove2.me/theorems/6084337f-bf1a-5064-9b45-799485d4b1d3

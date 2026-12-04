@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_19.Thm_MHSpectralGap_LocalLip_lemma_3_5_i
 -- name    : MHSpectralGap.LocalLip.lemma_3_5_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:55:01.493408+00:00
 -- url     : https://prove2.me/theorems/13190483-f434-4d40-9e91-7c3b84050332

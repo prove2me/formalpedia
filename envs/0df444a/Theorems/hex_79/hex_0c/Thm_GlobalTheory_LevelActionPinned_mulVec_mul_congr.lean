@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0c.Thm_GlobalTheory_LevelActionPinned_mulVec_mul_congr
 -- name    : GlobalTheory.LevelActionPinned.mulVec_mul_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:06.914214+00:00
 -- url     : https://prove2.me/theorems/790ceee6-c9e3-5401-b095-e0509d126253

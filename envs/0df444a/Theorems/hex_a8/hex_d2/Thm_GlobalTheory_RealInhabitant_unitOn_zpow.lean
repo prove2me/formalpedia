@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d2.Thm_GlobalTheory_RealInhabitant_unitOn_zpow
 -- name    : GlobalTheory.RealInhabitant.unitOn_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:01:05.414937+00:00
 -- url     : https://prove2.me/theorems/a8d20591-ce2b-5062-a7c4-aa0de5f02200

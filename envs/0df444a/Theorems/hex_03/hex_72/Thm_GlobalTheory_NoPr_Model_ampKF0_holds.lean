@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_72.Thm_GlobalTheory_NoPr_Model_ampKF0_holds
 -- name    : GlobalTheory.NoPr.Model.ampKF0_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:44.154568+00:00
 -- url     : https://prove2.me/theorems/03720af5-d2c2-544e-b2d1-22bea3e85ed4

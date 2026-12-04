@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_df.Thm_GlobalTheory_T_dvd_of_forall_invariantDifferential_dvd
 -- name    : GlobalTheory.T.dvd_of_forall_invariantDifferential_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:30:22.336109+00:00
 -- url     : https://prove2.me/theorems/2bdfb4b0-5577-5976-ac59-50ae7e315a8a

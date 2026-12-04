@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_47.Thm_GlobalTheory_UnfoldedEntries_cosetMeasure
 -- name    : GlobalTheory.UnfoldedEntries.cosetMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T22:38:28.496184+00:00
 -- url     : https://prove2.me/theorems/39475055-d340-450c-a054-67cb414ade8f

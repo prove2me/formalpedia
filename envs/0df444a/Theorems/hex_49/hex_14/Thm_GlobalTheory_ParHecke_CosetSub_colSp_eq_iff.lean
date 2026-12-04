@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_14.Thm_GlobalTheory_ParHecke_CosetSub_colSp_eq_iff
 -- name    : GlobalTheory.ParHecke.CosetSub.colSp_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:43.66724+00:00
 -- url     : https://prove2.me/theorems/4914c0a7-c7ad-512c-8f6a-28946374e4c1

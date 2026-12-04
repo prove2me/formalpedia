@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2b.Thm_GlobalTheory_LeviCut_eV_coe
 -- name    : GlobalTheory.LeviCut.eV_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:58.046335+00:00
 -- url     : https://prove2.me/theorems/a82b4d49-c552-5053-937b-2e7d271c9d8d

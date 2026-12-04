@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7f.Thm_GlobalTheory_RankOneReduction_exists_gen
 -- name    : GlobalTheory.RankOneReduction.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:02.061923+00:00
 -- url     : https://prove2.me/theorems/7a7f1fe1-a900-50da-88b9-fb5a536f9293

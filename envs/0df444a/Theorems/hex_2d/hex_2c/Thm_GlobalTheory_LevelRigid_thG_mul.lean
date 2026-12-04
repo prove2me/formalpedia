@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2c.Thm_GlobalTheory_LevelRigid_thG_mul
 -- name    : GlobalTheory.LevelRigid.thG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:09.145576+00:00
 -- url     : https://prove2.me/theorems/2d2c9571-704c-5c32-b600-23e89bdd915c

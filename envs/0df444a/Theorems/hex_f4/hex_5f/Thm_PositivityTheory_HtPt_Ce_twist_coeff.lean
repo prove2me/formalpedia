@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5f.Thm_PositivityTheory_HtPt_Ce_twist_coeff
 -- name    : PositivityTheory.HtPt.Ce.twist_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:07.51405+00:00
 -- url     : https://prove2.me/theorems/f45fb695-d323-56d6-8713-8229d1e0db49

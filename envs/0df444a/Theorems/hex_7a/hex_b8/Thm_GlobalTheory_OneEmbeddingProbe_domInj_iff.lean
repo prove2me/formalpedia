@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b8.Thm_GlobalTheory_OneEmbeddingProbe_domInj_iff
 -- name    : GlobalTheory.OneEmbeddingProbe.domInj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:11.497495+00:00
 -- url     : https://prove2.me/theorems/7ab89dd4-18bb-53da-bbd2-efa695cf5497

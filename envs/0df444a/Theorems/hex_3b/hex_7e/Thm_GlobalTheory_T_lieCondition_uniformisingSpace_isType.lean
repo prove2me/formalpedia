@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7e.Thm_GlobalTheory_T_lieCondition_uniformisingSpace_isType
 -- name    : GlobalTheory.T.lieCondition_uniformisingSpace_isType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:26.53849+00:00
 -- url     : https://prove2.me/theorems/3b7e81d0-03d6-5e4c-a4d3-7a0b8796a9a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_GlobalTheory_Prism_LocalValue_general
 -- name    : GlobalTheory.Prism.LocalValue.general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:24:52.093076+00:00
 -- url     : https://prove2.me/theorems/909af2f0-55fc-5591-b2ff-648d7343ee0f

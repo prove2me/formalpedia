@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_01.Thm_Formalism_L2_SG_Pf_KppFwdPf_kppFwd_holds
 -- name    : Formalism.L2.SG.Pf.KppFwdPf.kppFwd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:20:26.093455+00:00
 -- url     : https://prove2.me/theorems/b001c981-874b-5cf5-9394-9ef4c3ce02d9

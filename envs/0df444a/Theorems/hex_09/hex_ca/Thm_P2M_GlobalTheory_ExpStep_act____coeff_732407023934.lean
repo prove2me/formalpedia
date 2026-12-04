@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ca.Thm_P2M_GlobalTheory_ExpStep_act____coeff_732407023934
 -- name    : P2M_GlobalTheory_ExpStep_act____coeff_732407023934
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:04.651494+00:00
 -- url     : https://prove2.me/theorems/09ca9bf6-85d6-58f1-ab7f-fc6e400aa7e7

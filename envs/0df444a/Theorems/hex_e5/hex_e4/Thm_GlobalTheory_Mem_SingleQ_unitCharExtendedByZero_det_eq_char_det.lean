@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e4.Thm_GlobalTheory_Mem_SingleQ_unitCharExtendedByZero_det_eq_char_det
 -- name    : GlobalTheory.Mem.SingleQ.unitCharExtendedByZero_det_eq_char_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:26.515112+00:00
 -- url     : https://prove2.me/theorems/e5e465d5-4ce4-50d2-8091-d18c92bbb801

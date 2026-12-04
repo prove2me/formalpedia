@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6a.Thm_GlobalTheory_CompanionTheory_EisRk1Theta_continuous_translatedIntegrand
 -- name    : GlobalTheory.CompanionTheory.EisRk1Theta.continuous_translatedIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:24:39.44843+00:00
 -- url     : https://prove2.me/theorems/bb6a8c63-eca8-5fc7-a22c-ac0731ea582d

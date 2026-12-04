@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_dd.Thm_GlobalTheory_MomT_PtMoments_continuous_toZMod_comp
 -- name    : GlobalTheory.MomT.PtMoments.continuous_toZMod_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:42.475483+00:00
 -- url     : https://prove2.me/theorems/21dd3f43-6dc4-502b-bd53-8aeaff5c6dbf

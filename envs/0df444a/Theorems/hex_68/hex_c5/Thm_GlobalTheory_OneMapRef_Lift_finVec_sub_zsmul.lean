@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c5.Thm_GlobalTheory_OneMapRef_Lift_finVec_sub_zsmul
 -- name    : GlobalTheory.OneMapRef.Lift.finVec_sub_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:30.859502+00:00
 -- url     : https://prove2.me/theorems/68c58449-0e18-5161-902f-c043c88ea3d3

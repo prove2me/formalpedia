@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e5.Thm_GlobalTheory_PeriodTransport_trL_fg
 -- name    : GlobalTheory.PeriodTransport.trL_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:17.299762+00:00
 -- url     : https://prove2.me/theorems/44e5b2a5-1716-5e13-bdf3-56b144da9e6a

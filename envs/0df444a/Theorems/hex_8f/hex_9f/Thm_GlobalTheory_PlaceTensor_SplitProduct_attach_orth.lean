@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9f.Thm_GlobalTheory_PlaceTensor_SplitProduct_attach_orth
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.attach_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:53.617662+00:00
 -- url     : https://prove2.me/theorems/8f9fc025-806a-56bb-9f68-30ff0da97360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_90.Thm_GlobalTheory_KernelSeminorm_cube_dilate_bound
 -- name    : GlobalTheory.KernelSeminorm.cube_dilate_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:33:59.020804+00:00
 -- url     : https://prove2.me/theorems/f0903920-4c11-5fcf-9f30-b61f4a100e36

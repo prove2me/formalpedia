@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_99.Thm_PositivityTheory_HtPt_Ce_exists_glob
 -- name    : PositivityTheory.HtPt.Ce.exists_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:51.113493+00:00
 -- url     : https://prove2.me/theorems/c99965d6-f086-5f54-bac0-e92bcc7e8faf

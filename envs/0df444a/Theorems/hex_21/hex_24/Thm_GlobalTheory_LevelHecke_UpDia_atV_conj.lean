@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_24.Thm_GlobalTheory_LevelHecke_UpDia_atV_conj
 -- name    : GlobalTheory.LevelHecke.UpDia.atV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:42.252742+00:00
 -- url     : https://prove2.me/theorems/2124e5d9-b179-561c-826f-e8ad5d3045d5

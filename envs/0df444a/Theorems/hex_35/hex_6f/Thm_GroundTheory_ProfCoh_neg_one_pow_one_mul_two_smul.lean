@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_GroundTheory_ProfCoh_neg_one_pow_one_mul_two_smul
 -- name    : GroundTheory.ProfCoh.neg_one_pow_one_mul_two_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:34.386408+00:00
 -- url     : https://prove2.me/theorems/356fcb6c-ce20-55b4-a847-d3418f9e8fde

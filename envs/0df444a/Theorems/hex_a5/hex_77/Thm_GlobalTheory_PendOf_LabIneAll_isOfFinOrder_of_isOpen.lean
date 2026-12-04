@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_77.Thm_GlobalTheory_PendOf_LabIneAll_isOfFinOrder_of_isOpen
 -- name    : GlobalTheory.PendOf.LabIneAll.isOfFinOrder_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:56.527533+00:00
 -- url     : https://prove2.me/theorems/a57757a8-c10c-52fb-a1c9-f70ac24abdaf

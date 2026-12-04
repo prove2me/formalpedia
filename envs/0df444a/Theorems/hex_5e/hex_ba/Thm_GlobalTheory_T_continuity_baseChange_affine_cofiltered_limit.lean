@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ba.Thm_GlobalTheory_T_continuity_baseChange_affine_cofiltered_limit
 -- name    : GlobalTheory.T.continuity_baseChange_affine_cofiltered_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:30.022659+00:00
 -- url     : https://prove2.me/theorems/5eba83a2-9596-5ddb-b23f-dcec2c4e76a9

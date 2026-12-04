@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_14.Thm_Formalism_L2_SG_Pf_PCount_tupZ_eq_x0L_at
 -- name    : Formalism.L2.SG.Pf.PCount.tupZ_eq_x0L_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:12.589623+00:00
 -- url     : https://prove2.me/theorems/a614cf79-150d-5f40-9d20-11a3fcef84b1

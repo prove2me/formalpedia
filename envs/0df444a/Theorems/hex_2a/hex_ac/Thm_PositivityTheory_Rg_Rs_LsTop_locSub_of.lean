@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ac.Thm_PositivityTheory_Rg_Rs_LsTop_locSub_of
 -- name    : PositivityTheory.Rg.Rs.LsTop.locSub_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:06:06.262139+00:00
 -- url     : https://prove2.me/theorems/2aac2edc-ad8c-551c-94fa-b6034e5d8632

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e1.Thm_Formalism_FourierDecayAlt_P_PBP_headPic_of
 -- name    : Formalism.FourierDecayAlt.P.PBP.headPic_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:30:06.694912+00:00
 -- url     : https://prove2.me/theorems/b1e17ffb-4cb0-5294-96c4-3c06b46ba5cf

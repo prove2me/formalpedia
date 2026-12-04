@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e7.Thm_GlobalTheory_LeviCut_GridProof_glRel_twist
 -- name    : GlobalTheory.LeviCut.GridProof.glRel_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:21.879489+00:00
 -- url     : https://prove2.me/theorems/96e7a524-85a9-5eb0-8b2a-77007f38e596

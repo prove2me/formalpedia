@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b2.Thm_PositivityTheory_HtPt_Cd_chart_affine
 -- name    : PositivityTheory.HtPt.Cd.chart_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:12:17.060854+00:00
 -- url     : https://prove2.me/theorems/37b22818-24ee-506d-adbf-9a990a2d795e

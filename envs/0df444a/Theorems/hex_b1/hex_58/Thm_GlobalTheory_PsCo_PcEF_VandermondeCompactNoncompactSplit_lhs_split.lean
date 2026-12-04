@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_58.Thm_GlobalTheory_PsCo_PcEF_VandermondeCompactNoncompactSplit_lhs_split
 -- name    : GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.lhs_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:50.193064+00:00
 -- url     : https://prove2.me/theorems/b158d2d0-185a-5e50-9356-d14014867d7a

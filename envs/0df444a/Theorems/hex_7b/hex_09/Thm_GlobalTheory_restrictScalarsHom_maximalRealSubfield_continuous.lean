@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_09.Thm_GlobalTheory_restrictScalarsHom_maximalRealSubfield_continuous
 -- name    : GlobalTheory.restrictScalarsHom_maximalRealSubfield_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:34:07.927586+00:00
 -- url     : https://prove2.me/theorems/7b0977c4-bcc0-5ea8-941c-1aac4ce1a49f

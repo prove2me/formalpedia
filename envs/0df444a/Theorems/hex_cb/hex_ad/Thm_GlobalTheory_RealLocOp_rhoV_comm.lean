@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ad.Thm_GlobalTheory_RealLocOp_rhoV_comm
 -- name    : GlobalTheory.RealLocOp.rhoV_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:00.164756+00:00
 -- url     : https://prove2.me/theorems/cbad63e6-547c-5ef8-a564-68a055fa24e9

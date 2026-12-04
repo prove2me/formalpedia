@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a2.Thm_GlobalTheory_PSer_iterate_phiB_eB_symm
 -- name    : GlobalTheory.PSer.iterate_phiB_eB_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:31.124715+00:00
 -- url     : https://prove2.me/theorems/22a29ea7-bba7-5cb3-86f0-982268110926

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f5.Thm_GlobalTheory_TiltComplete_exists_limit
 -- name    : GlobalTheory.TiltComplete.exists_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:45.262698+00:00
 -- url     : https://prove2.me/theorems/e1f5aa87-86b9-57d4-8039-56981f7e338c

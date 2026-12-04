@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_79.Thm_GlobalTheory_T_exists_type_components
 -- name    : GlobalTheory.T.exists_type_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:05.651313+00:00
 -- url     : https://prove2.me/theorems/cc79ab76-4011-5778-9eb7-42b14de46788

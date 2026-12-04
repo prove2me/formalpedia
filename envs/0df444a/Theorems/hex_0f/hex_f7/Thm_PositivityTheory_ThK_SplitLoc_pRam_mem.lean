@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f7.Thm_PositivityTheory_ThK_SplitLoc_pRam_mem
 -- name    : PositivityTheory.ThK.SplitLoc.pRam_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:09:42.834509+00:00
 -- url     : https://prove2.me/theorems/0ff778e9-c12f-5a77-869b-69f95c7e55fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_83.Thm_GlobalTheory_Mem_LamMul_det_eq_of_lower_zero
 -- name    : GlobalTheory.Mem.LamMul.det_eq_of_lower_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:24.312142+00:00
 -- url     : https://prove2.me/theorems/06836155-2c44-5b71-99ab-622cd3029f56

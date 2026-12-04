@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1a.Thm_GlobalTheory_MomT_Riemann_resid_mem
 -- name    : GlobalTheory.MomT.Riemann.resid_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:24.173753+00:00
 -- url     : https://prove2.me/theorems/b11a327b-f1f5-592c-b7cf-df07d494bd73

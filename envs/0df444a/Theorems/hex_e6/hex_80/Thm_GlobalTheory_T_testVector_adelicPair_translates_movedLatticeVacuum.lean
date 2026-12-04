@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_GlobalTheory_T_testVector_adelicPair_translates_movedLatticeVacuum
 -- name    : GlobalTheory.T.testVector_adelicPair_translates_movedLatticeVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:08:37.204115+00:00
 -- url     : https://prove2.me/theorems/e680fdf6-270a-55ba-8325-073160a2324f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ee.Thm_GlobalTheory_NRatInv_xflag_mono
 -- name    : GlobalTheory.NRatInv.xflag_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:22.389629+00:00
 -- url     : https://prove2.me/theorems/7bee2079-b038-5bbb-a9e5-aeb5fb8b8c98

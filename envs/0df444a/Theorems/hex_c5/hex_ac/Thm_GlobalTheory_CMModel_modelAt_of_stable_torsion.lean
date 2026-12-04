@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ac.Thm_GlobalTheory_CMModel_modelAt_of_stable_torsion
 -- name    : GlobalTheory.CMModel.modelAt_of_stable_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:40:58.477484+00:00
 -- url     : https://prove2.me/theorems/c5acac68-5677-546a-89cb-fb229f570818

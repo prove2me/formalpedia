@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_65.Thm_GlobalTheory_LtCharCont_continuous_char_of_act
 -- name    : GlobalTheory.LtCharCont.continuous_char_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:30.993726+00:00
 -- url     : https://prove2.me/theorems/35653fbf-c387-5fbf-aefc-bc88cef964c7

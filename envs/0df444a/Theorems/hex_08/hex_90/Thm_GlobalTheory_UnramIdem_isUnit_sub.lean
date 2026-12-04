@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_GlobalTheory_UnramIdem_isUnit_sub
 -- name    : GlobalTheory.UnramIdem.isUnit_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:20.559499+00:00
 -- url     : https://prove2.me/theorems/089018d8-9a3a-5690-81c8-37d421123e21

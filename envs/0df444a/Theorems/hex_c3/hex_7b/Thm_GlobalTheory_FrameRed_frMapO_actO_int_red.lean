@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7b.Thm_GlobalTheory_FrameRed_frMapO_actO_int_red
 -- name    : GlobalTheory.FrameRed.frMapO_actO_int_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:25.377392+00:00
 -- url     : https://prove2.me/theorems/c37b7046-e0a0-5b12-9e00-f5979e49fe31

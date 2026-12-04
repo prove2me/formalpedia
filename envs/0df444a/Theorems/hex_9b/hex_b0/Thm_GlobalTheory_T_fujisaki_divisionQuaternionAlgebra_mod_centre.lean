@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b0.Thm_GlobalTheory_T_fujisaki_divisionQuaternionAlgebra_mod_centre
 -- name    : GlobalTheory.T.fujisaki_divisionQuaternionAlgebra_mod_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:56.117385+00:00
 -- url     : https://prove2.me/theorems/9bb0b8e6-3d8d-51e6-a02c-136d9dc7e804

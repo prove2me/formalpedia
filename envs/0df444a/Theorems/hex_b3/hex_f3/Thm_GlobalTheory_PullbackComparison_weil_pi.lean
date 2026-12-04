@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f3.Thm_GlobalTheory_PullbackComparison_weil_pi
 -- name    : GlobalTheory.PullbackComparison.weil_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:01.81886+00:00
 -- url     : https://prove2.me/theorems/b3f31c67-43b6-5a4c-a855-d7f4a44a0643

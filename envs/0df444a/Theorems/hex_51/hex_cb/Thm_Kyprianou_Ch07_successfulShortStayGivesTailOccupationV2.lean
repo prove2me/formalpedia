@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cb.Thm_Kyprianou_Ch07_successfulShortStayGivesTailOccupationV2
 -- name    : Kyprianou.Ch07.successfulShortStayGivesTailOccupationV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T15:57:50.948272+00:00
 -- url     : https://prove2.me/theorems/51cbc5f8-a976-5d77-90bc-2f85807575f2

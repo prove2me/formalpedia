@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_chart_form_basis
 -- name    : GlobalTheory.chart_form_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:27.894242+00:00
 -- url     : https://prove2.me/theorems/49393467-c23e-5bbd-80b2-9437f2f31ee5

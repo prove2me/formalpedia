@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_89.Thm_GlobalTheory_HoweR_cas_mul_off
 -- name    : GlobalTheory.HoweR.cas_mul_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:33.977493+00:00
 -- url     : https://prove2.me/theorems/8e89a4c2-f678-54d4-8fbf-782a3829b823

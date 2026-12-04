@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3c.Thm_PositivityTheory_ThKCT_anySmall
 -- name    : PositivityTheory.ThKCT.anySmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:18.945316+00:00
 -- url     : https://prove2.me/theorems/d33cf750-435e-57b0-af85-0fc6745aa7ec

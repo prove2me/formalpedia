@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e0.Thm_GlobalTheory_RowTest_exists_choice
 -- name    : GlobalTheory.RowTest.exists_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:27:26.354144+00:00
 -- url     : https://prove2.me/theorems/70e00f21-4f58-54ac-b6aa-569c5aa52c97

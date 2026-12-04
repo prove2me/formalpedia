@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1c.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_herm_sum_right
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.herm_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:43:14.130681+00:00
 -- url     : https://prove2.me/theorems/e01c2962-f49a-5a8f-b36b-c45f842f8462

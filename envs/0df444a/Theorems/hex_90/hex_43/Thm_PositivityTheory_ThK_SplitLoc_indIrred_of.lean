@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_43.Thm_PositivityTheory_ThK_SplitLoc_indIrred_of
 -- name    : PositivityTheory.ThK.SplitLoc.indIrred_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:17:18.66767+00:00
 -- url     : https://prove2.me/theorems/9043d77f-e420-57ed-aa40-bf938dff184c

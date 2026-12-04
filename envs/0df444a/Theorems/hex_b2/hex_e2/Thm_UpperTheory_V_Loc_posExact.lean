@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e2.Thm_UpperTheory_V_Loc_posExact
 -- name    : UpperTheory.V.Loc.posExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:21:35.704683+00:00
 -- url     : https://prove2.me/theorems/b2e29962-39e5-58ec-83a2-80dc27ce3bd2

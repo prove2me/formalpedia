@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6f.Thm_GroundTheory_ProfCoh_ideleClassRep_of_isPGroup_of_finrank
 -- name    : GroundTheory.ProfCoh.ideleClassRep_of_isPGroup_of_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:02.822646+00:00
 -- url     : https://prove2.me/theorems/326f5536-9525-56ca-aa2d-5254a4756f9a

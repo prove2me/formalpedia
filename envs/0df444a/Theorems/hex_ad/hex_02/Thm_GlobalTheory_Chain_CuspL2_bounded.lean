@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_02.Thm_GlobalTheory_Chain_CuspL2_bounded
 -- name    : GlobalTheory.Chain.CuspL2.bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:38.399487+00:00
 -- url     : https://prove2.me/theorems/ad0282de-0768-54c0-bead-982ebcb966cf

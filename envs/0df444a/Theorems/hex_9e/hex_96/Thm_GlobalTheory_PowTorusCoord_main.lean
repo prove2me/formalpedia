@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_96.Thm_GlobalTheory_PowTorusCoord_main
 -- name    : GlobalTheory.PowTorusCoord.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:29.497866+00:00
 -- url     : https://prove2.me/theorems/9e9675e2-ca99-5462-9aa5-c985a0cec07d

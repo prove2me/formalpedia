@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_01.Thm_GlobalTheory_BCT_KapMul_charpoly_ratF_norm
 -- name    : GlobalTheory.BCT.KapMul.charpoly_ratF_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:38.621616+00:00
 -- url     : https://prove2.me/theorems/90013a10-9776-5abf-9e32-9c7d9164d4cf

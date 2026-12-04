@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e2.Thm_CompanionTheory_FamilyDerivativeExpansion_DecS_decay_low_range
 -- name    : CompanionTheory.FamilyDerivativeExpansion.DecS.decay_low_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:14:30.675661+00:00
 -- url     : https://prove2.me/theorems/1de210db-59e6-5bce-acd0-f8d39c404c6e

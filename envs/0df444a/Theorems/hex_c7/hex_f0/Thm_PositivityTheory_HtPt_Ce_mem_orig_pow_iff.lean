@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f0.Thm_PositivityTheory_HtPt_Ce_mem_orig_pow_iff
 -- name    : PositivityTheory.HtPt.Ce.mem_orig_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:47.598719+00:00
 -- url     : https://prove2.me/theorems/c7f0420e-cbd9-5e3e-9274-1eb953ba5521

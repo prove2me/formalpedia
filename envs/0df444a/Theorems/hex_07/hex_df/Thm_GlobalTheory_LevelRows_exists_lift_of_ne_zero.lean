@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_df.Thm_GlobalTheory_LevelRows_exists_lift_of_ne_zero
 -- name    : GlobalTheory.LevelRows.exists_lift_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:48.770645+00:00
 -- url     : https://prove2.me/theorems/07dff9c9-7533-5006-b62a-61259cd24206

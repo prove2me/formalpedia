@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1b.Thm_Formalism_L2_KerInert_MMOnb_mem_stdL
 -- name    : Formalism.L2.KerInert.MMOnb.mem_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:09.959338+00:00
 -- url     : https://prove2.me/theorems/d31b2db1-439f-55df-b597-a88ed79fcee4

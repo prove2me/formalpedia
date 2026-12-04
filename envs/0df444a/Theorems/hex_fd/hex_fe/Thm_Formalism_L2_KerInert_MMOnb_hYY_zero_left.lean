@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fe.Thm_Formalism_L2_KerInert_MMOnb_hYY_zero_left
 -- name    : Formalism.L2.KerInert.MMOnb.hYY_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:55.926219+00:00
 -- url     : https://prove2.me/theorems/fdfed615-c73b-5acf-9d0c-c1513759f85a

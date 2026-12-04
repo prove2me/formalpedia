@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a5.Thm_PositivityTheory_HtPt_Ce_FrBC_trunc
 -- name    : PositivityTheory.HtPt.Ce.FrBC.trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:45.320021+00:00
 -- url     : https://prove2.me/theorems/0aa505cf-59ad-510c-b590-d5f70ae592aa

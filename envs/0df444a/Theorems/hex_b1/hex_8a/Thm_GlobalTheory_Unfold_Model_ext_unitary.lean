@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8a.Thm_GlobalTheory_Unfold_Model_ext_unitary
 -- name    : GlobalTheory.Unfold.Model.ext_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:22.9328+00:00
 -- url     : https://prove2.me/theorems/b18a9053-8728-5a16-938a-ead2a349b9df

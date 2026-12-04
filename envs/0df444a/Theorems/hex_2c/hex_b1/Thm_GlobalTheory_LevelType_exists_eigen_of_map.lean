@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b1.Thm_GlobalTheory_LevelType_exists_eigen_of_map
 -- name    : GlobalTheory.LevelType.exists_eigen_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:36.598861+00:00
 -- url     : https://prove2.me/theorems/2cb14a5e-7637-5ed0-b185-ecdd490a3686

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bf.Thm_GlobalTheory_OccRowVec_exists_vec_of_occRows
 -- name    : GlobalTheory.OccRowVec.exists_vec_of_occRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:03.125827+00:00
 -- url     : https://prove2.me/theorems/73bfa1b3-f470-59d7-9db7-4e9178f102f1

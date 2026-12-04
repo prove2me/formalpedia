@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_78.Thm_HighDimCLT_Hyperrect_lemma_C_1
 -- name    : HighDimCLT.Hyperrect.lemma_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T08:38:33.302053+00:00
 -- url     : https://prove2.me/theorems/b6789846-2e94-40b7-b072-533e9b8e95bd

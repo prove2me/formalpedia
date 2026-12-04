@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_82.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_bcEx_laws
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.bcEx_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:34:03.782777+00:00
 -- url     : https://prove2.me/theorems/468205ac-5255-555c-beb1-a041e26c1100

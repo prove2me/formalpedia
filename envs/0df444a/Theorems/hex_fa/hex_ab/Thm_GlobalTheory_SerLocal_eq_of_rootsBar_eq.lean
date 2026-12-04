@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_GlobalTheory_SerLocal_eq_of_rootsBar_eq
 -- name    : GlobalTheory.SerLocal.eq_of_rootsBar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:51:01.029978+00:00
 -- url     : https://prove2.me/theorems/faab6f4f-a862-5a0d-ab1f-1467d7d8ef12

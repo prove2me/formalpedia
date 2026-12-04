@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ad.Thm_PI_AprimeInfW_FU_fib_eq
 -- name    : PI.AprimeInfW.FU.fib_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:09.37876+00:00
 -- url     : https://prove2.me/theorems/c7ad8f7b-630e-5b91-8e50-93b56a1b09ac

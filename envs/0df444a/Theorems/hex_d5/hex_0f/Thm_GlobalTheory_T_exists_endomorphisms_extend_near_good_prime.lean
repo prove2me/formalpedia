@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0f.Thm_GlobalTheory_T_exists_endomorphisms_extend_near_good_prime
 -- name    : GlobalTheory.T.exists_endomorphisms_extend_near_good_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:33.163862+00:00
 -- url     : https://prove2.me/theorems/d50f81c3-8d60-5c44-aed5-1efbc12372d9

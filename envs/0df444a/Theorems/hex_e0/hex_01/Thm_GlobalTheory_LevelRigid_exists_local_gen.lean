@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_01.Thm_GlobalTheory_LevelRigid_exists_local_gen
 -- name    : GlobalTheory.LevelRigid.exists_local_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:36.543385+00:00
 -- url     : https://prove2.me/theorems/e0019e94-904c-5a63-a2fe-955c60d3a243

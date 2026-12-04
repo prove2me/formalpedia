@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_GlobalTheory_IsotropicPartner_hf_symm
 -- name    : GlobalTheory.IsotropicPartner.hf_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:55:55.951909+00:00
 -- url     : https://prove2.me/theorems/598d26f0-10ce-58ef-b538-3b2fcc9060dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9f.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Ex_h_xs_nF
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Ex.h_xs_nF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:18.715475+00:00
 -- url     : https://prove2.me/theorems/be9fe7e9-3c9f-55d0-b1ec-8b0212dee280

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0a.Thm_GlobalTheory_PMon_unr_of_iterate_fixed
 -- name    : GlobalTheory.PMon.unr_of_iterate_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:42.57348+00:00
 -- url     : https://prove2.me/theorems/fb0a2eba-cd35-545d-8adb-79eb82cf5c6d

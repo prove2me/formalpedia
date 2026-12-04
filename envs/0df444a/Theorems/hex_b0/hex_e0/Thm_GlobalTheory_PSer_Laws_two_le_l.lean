@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e0.Thm_GlobalTheory_PSer_Laws_two_le_l
 -- name    : GlobalTheory.PSer.Laws.two_le_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:27:06.303918+00:00
 -- url     : https://prove2.me/theorems/b0e059cd-e11b-53a4-ba60-d1318e6f3708

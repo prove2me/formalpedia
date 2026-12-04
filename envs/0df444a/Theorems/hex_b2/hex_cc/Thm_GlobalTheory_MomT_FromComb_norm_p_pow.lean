@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cc.Thm_GlobalTheory_MomT_FromComb_norm_p_pow
 -- name    : GlobalTheory.MomT.FromComb.norm_p_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:38.953174+00:00
 -- url     : https://prove2.me/theorems/b2cc994c-2e36-5dad-a8ea-53274b3fb28b

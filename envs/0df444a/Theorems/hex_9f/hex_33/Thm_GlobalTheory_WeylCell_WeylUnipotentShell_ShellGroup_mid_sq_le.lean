@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_33.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_ShellGroup_mid_sq_le
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.ShellGroup.mid_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:25.870941+00:00
 -- url     : https://prove2.me/theorems/9f336dc5-32bf-586e-a7e3-695dce40b9c2

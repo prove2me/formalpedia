@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_PositivityTheory_UnitarySelfGeneration_ht_exists
 -- name    : PositivityTheory.UnitarySelfGeneration.ht_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:05:46.009825+00:00
 -- url     : https://prove2.me/theorems/30d62bb4-1063-50cc-bee3-e857776d29a3

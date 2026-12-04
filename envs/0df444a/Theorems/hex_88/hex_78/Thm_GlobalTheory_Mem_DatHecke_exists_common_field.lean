@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_78.Thm_GlobalTheory_Mem_DatHecke_exists_common_field
 -- name    : GlobalTheory.Mem.DatHecke.exists_common_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:43.143027+00:00
 -- url     : https://prove2.me/theorems/8878c4ec-4a0d-5851-a2cc-e5290a09da45

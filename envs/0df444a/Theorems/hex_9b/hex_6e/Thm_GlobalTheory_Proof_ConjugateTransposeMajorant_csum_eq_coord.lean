@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6e.Thm_GlobalTheory_Proof_ConjugateTransposeMajorant_csum_eq_coord
 -- name    : GlobalTheory.Proof.ConjugateTransposeMajorant.csum_eq_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:02.89702+00:00
 -- url     : https://prove2.me/theorems/9b6e86fc-4e5b-54f7-aacd-1062e6d7b6b3

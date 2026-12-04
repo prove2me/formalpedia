@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e4.Thm_GlobalTheory_LatClassFin_frame_mem_Xplus
 -- name    : GlobalTheory.LatClassFin.frame_mem_Xplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:45.928267+00:00
 -- url     : https://prove2.me/theorems/19e4c841-9896-5c13-a142-fab30ecdb949

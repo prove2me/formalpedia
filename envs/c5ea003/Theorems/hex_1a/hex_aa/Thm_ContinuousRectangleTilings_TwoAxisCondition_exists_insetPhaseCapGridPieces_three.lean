@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_aa.Thm_ContinuousRectangleTilings_TwoAxisCondition_exists_insetPhaseCapGridPieces_three
 -- name    : ContinuousRectangleTilings.TwoAxisCondition.exists_insetPhaseCapGridPieces_three
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:41:18.281265+00:00
 -- url     : https://prove2.me/theorems/1aaa8e2c-bed5-5912-a7dd-2665b0bf251f

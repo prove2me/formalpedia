@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4c.Thm_GlobalTheory_LocOver_UnipLevi_cjO
 -- name    : GlobalTheory.LocOver.UnipLevi.cjO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:50.335054+00:00
 -- url     : https://prove2.me/theorems/764c8ba9-87d1-53b6-98a0-4367b531b763

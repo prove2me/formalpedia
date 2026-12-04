@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_13.Thm_GlobalTheory_AdjScalar_adjA_half_smul
 -- name    : GlobalTheory.AdjScalar.adjA_half_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:58:15.19172+00:00
 -- url     : https://prove2.me/theorems/0713140a-21c5-587e-99ee-5782d12529f2

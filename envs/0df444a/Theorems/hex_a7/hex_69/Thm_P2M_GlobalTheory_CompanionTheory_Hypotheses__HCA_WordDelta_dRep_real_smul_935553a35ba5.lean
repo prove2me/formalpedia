@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_69.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_dRep_real_smul_935553a35ba5
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_dRep_real_smul_935553a35ba5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:05:45.641837+00:00
 -- url     : https://prove2.me/theorems/a7693266-a27f-5821-a747-6330dbafcc49

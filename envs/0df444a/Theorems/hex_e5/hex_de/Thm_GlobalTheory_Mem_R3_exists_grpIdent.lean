@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_de.Thm_GlobalTheory_Mem_R3_exists_grpIdent
 -- name    : GlobalTheory.Mem.R3.exists_grpIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:19.016483+00:00
 -- url     : https://prove2.me/theorems/e5de0007-87ea-5c37-9369-09f03876533d

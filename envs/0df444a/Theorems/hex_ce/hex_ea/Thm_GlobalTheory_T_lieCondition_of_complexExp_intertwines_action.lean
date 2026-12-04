@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ea.Thm_GlobalTheory_T_lieCondition_of_complexExp_intertwines_action
 -- name    : GlobalTheory.T.lieCondition_of_complexExp_intertwines_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:11.854103+00:00
 -- url     : https://prove2.me/theorems/ceea622f-0762-535e-a511-c843660e1114

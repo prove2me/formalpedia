@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_64.Thm_GlobalTheory_QLog_StepGen_ql_smul
 -- name    : GlobalTheory.QLog.StepGen.ql_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:44.435196+00:00
 -- url     : https://prove2.me/theorems/2c64ca4c-0200-58ae-b921-e17a17dbdcb6

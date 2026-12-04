@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4c.Thm_GlobalTheory_T_reducedChernCocycle_deg_two_sub_eq_defects
 -- name    : GlobalTheory.T.reducedChernCocycle_deg_two_sub_eq_defects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T01:53:04.130724+00:00
 -- url     : https://prove2.me/theorems/434cf74f-b18e-4bb2-938c-52a8d6d2eaa2

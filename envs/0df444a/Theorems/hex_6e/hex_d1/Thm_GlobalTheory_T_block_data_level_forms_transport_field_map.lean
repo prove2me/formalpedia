@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d1.Thm_GlobalTheory_T_block_data_level_forms_transport_field_map
 -- name    : GlobalTheory.T.block_data_level_forms_transport_field_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:26.172272+00:00
 -- url     : https://prove2.me/theorems/6ed11ed8-0d74-5abf-b4dc-8d21752da675

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8e.Thm_GlobalTheory_LzExist_lzE_ser
 -- name    : GlobalTheory.LzExist.lzE_ser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:10.641719+00:00
 -- url     : https://prove2.me/theorems/b28e409f-3dd4-52a6-9260-4377a3f20d87

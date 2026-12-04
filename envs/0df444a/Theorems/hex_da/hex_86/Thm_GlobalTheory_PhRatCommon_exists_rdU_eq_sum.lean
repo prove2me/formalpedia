@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_86.Thm_GlobalTheory_PhRatCommon_exists_rdU_eq_sum
 -- name    : GlobalTheory.PhRatCommon.exists_rdU_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:13:44.842759+00:00
 -- url     : https://prove2.me/theorems/da864565-2ecc-5e96-8136-875bd13c3910

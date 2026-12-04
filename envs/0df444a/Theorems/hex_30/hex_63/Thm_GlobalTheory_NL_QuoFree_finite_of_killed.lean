@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_63.Thm_GlobalTheory_NL_QuoFree_finite_of_killed
 -- name    : GlobalTheory.NL.QuoFree.finite_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:18.70331+00:00
 -- url     : https://prove2.me/theorems/3063d771-2dc7-57ab-9fd5-a47efa7e1957

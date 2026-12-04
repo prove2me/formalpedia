@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e2.Thm_Formalism_L2_KerInert_WAP_locInt_zero
 -- name    : Formalism.L2.KerInert.WAP.locInt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:19.275111+00:00
 -- url     : https://prove2.me/theorems/e1e20f99-cecf-5ac4-b7e3-0bc2ed5f2ad1

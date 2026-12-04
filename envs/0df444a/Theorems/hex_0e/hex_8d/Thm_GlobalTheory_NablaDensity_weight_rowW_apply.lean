@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8d.Thm_GlobalTheory_NablaDensity_weight_rowW_apply
 -- name    : GlobalTheory.NablaDensity.weight_rowW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:56.655916+00:00
 -- url     : https://prove2.me/theorems/0e8d9e06-66f3-5da1-aac8-fa806f595f6c

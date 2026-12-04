@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5e.Thm_Formalism_L2_G_levFinIdx_stepQ
 -- name    : Formalism.L2.G.levFinIdx_stepQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:14:55.34664+00:00
 -- url     : https://prove2.me/theorems/305e002a-a9a5-5f72-a35b-ec8a6298a697

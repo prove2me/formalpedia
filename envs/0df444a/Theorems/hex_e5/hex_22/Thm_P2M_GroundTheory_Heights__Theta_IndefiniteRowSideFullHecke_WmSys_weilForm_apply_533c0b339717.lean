@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_22.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_weilForm_apply_533c0b339717
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_weilForm_apply_533c0b339717
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:37.90248+00:00
 -- url     : https://prove2.me/theorems/e522ff14-afbc-5058-95dd-6de578f10fcd

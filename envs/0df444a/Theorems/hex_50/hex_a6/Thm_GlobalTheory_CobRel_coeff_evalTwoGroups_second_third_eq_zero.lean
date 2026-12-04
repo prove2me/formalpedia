@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a6.Thm_GlobalTheory_CobRel_coeff_evalTwoGroups_second_third_eq_zero
 -- name    : GlobalTheory.CobRel.coeff_evalTwoGroups_second_third_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:29.655644+00:00
 -- url     : https://prove2.me/theorems/50a6b47a-0ec1-5cac-bf48-b638671806a4

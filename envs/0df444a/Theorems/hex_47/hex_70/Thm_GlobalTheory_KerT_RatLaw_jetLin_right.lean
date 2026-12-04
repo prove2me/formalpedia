@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_70.Thm_GlobalTheory_KerT_RatLaw_jetLin_right
 -- name    : GlobalTheory.KerT.RatLaw.jetLin_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:08.854897+00:00
 -- url     : https://prove2.me/theorems/477003e5-f2ab-587a-9c73-3e5ff7339148

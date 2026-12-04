@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8b.Thm_GlobalTheory_LeviCut_GridScalarProof_isWt_pow
 -- name    : GlobalTheory.LeviCut.GridScalarProof.isWt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:21.428491+00:00
 -- url     : https://prove2.me/theorems/208b076d-c5b5-5cfc-b7c5-dfa41d995b08

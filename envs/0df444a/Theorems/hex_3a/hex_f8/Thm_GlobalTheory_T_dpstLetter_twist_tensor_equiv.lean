@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f8.Thm_GlobalTheory_T_dpstLetter_twist_tensor_equiv
 -- name    : GlobalTheory.T.dpstLetter_twist_tensor_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:10:00.878257+00:00
 -- url     : https://prove2.me/theorems/3af87b32-902a-5c75-bf6e-cfa941ec6f11

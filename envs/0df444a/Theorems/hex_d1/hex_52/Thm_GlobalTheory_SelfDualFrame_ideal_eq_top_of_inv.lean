@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_52.Thm_GlobalTheory_SelfDualFrame_ideal_eq_top_of_inv
 -- name    : GlobalTheory.SelfDualFrame.ideal_eq_top_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:39:53.897476+00:00
 -- url     : https://prove2.me/theorems/d15285ae-7a94-581f-9e19-254264f34d9d

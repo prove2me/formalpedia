@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1f.Thm_GlobalTheory_LowRowFock_embBot_injective
 -- name    : GlobalTheory.LowRowFock.embBot_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:21.486596+00:00
 -- url     : https://prove2.me/theorems/921f402a-29c7-59bb-9a64-5dce4007ef34

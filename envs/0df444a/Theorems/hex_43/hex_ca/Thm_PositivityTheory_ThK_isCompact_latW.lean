@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ca.Thm_PositivityTheory_ThK_isCompact_latW
 -- name    : PositivityTheory.ThK.isCompact_latW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:36:51.418148+00:00
 -- url     : https://prove2.me/theorems/43ca4665-37be-52d4-ac40-7cdd5dd79f85

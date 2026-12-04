@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_12.Thm_GlobalTheory_Mem_Col2_DiaCl_dia_inj
 -- name    : GlobalTheory.Mem.Col2.DiaCl.dia_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:58.810811+00:00
 -- url     : https://prove2.me/theorems/c612b050-17bc-5245-bfc7-5379d9f704ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_04.Thm_GroundTheory_Automorphic_GJGlobal_infNorm_le_height
 -- name    : GroundTheory.Automorphic.GJGlobal.infNorm_le_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:19:17.306621+00:00
 -- url     : https://prove2.me/theorems/f4049dd3-d964-5fa2-bcc4-06deeb4d7f72

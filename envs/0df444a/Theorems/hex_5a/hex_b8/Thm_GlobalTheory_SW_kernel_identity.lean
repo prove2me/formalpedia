@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b8.Thm_GlobalTheory_SW_kernel_identity
 -- name    : GlobalTheory.SW.kernel_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:21:42.412048+00:00
 -- url     : https://prove2.me/theorems/5ab82a63-5e3d-5bd4-a317-72ef1640d88a

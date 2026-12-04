@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5b.Thm_GlobalTheory_OneMapRefCompare_covPin_unitCov
 -- name    : GlobalTheory.OneMapRefCompare.covPin_unitCov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:44:13.639489+00:00
 -- url     : https://prove2.me/theorems/135b2211-b7f4-5af3-a9a1-9d13dc07f795

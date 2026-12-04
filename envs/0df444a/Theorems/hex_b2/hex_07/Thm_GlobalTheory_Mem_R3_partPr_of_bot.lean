@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_07.Thm_GlobalTheory_Mem_R3_partPr_of_bot
 -- name    : GlobalTheory.Mem.R3.partPr_of_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:17:44.624514+00:00
 -- url     : https://prove2.me/theorems/b20733c4-a521-5f69-8f3a-01faaa2808c7

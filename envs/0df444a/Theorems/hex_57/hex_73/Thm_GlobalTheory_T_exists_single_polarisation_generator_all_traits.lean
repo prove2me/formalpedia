@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_73.Thm_GlobalTheory_T_exists_single_polarisation_generator_all_traits
 -- name    : GlobalTheory.T.exists_single_polarisation_generator_all_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:57.599249+00:00
 -- url     : https://prove2.me/theorems/57736a68-4868-5e84-9d16-7c9631f8d18c

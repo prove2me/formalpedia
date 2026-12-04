@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a3.Thm_GlobalTheory_PowGerm_frameNSt_holds
 -- name    : GlobalTheory.PowGerm.frameNSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:11:44.703077+00:00
 -- url     : https://prove2.me/theorems/35a3104f-bd7c-5ded-9b14-a9e0c210843c

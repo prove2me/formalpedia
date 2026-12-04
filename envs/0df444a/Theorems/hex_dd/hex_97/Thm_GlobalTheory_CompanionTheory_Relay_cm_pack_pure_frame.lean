@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_97.Thm_GlobalTheory_CompanionTheory_Relay_cm_pack_pure_frame
 -- name    : GlobalTheory.CompanionTheory.Relay.cm_pack_pure_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:14:51.87033+00:00
 -- url     : https://prove2.me/theorems/dd9786e3-e096-5026-9743-6c1d14222edb

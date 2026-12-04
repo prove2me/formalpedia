@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_63.Thm_GlobalTheory_RealLift_SpLie_mem_sp_of_sympl
 -- name    : GlobalTheory.RealLift.SpLie.mem_sp_of_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:11:21.108152+00:00
 -- url     : https://prove2.me/theorems/b363ec04-6888-50cd-a51f-0644a3107361

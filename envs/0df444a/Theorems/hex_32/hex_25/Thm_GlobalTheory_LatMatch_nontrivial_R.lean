@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_25.Thm_GlobalTheory_LatMatch_nontrivial_R
 -- name    : GlobalTheory.LatMatch.nontrivial_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:22.22823+00:00
 -- url     : https://prove2.me/theorems/32252351-d147-5dd3-9abe-3936188025d6

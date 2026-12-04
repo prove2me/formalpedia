@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ba.Thm_GlobalTheory_LowRow_integrableOn_isLift_lowC
 -- name    : GlobalTheory.LowRow.integrableOn_isLift_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:38.295969+00:00
 -- url     : https://prove2.me/theorems/61ba4180-b239-5912-accb-698616f4b1d3

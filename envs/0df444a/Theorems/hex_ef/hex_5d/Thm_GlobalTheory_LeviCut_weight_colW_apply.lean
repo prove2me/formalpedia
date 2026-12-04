@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5d.Thm_GlobalTheory_LeviCut_weight_colW_apply
 -- name    : GlobalTheory.LeviCut.weight_colW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:39:53.968617+00:00
 -- url     : https://prove2.me/theorems/ef5d2cfc-2347-5b5a-95b2-93ad11b416f1

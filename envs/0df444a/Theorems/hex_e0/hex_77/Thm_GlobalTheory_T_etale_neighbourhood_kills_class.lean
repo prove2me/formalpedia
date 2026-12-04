@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_GlobalTheory_T_etale_neighbourhood_kills_class
 -- name    : GlobalTheory.T.etale_neighbourhood_kills_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:01.779103+00:00
 -- url     : https://prove2.me/theorems/e07739c4-cf29-553e-89ea-b4c21f7df6c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_29.Thm_PositivityTheory_HtPt_Ce_chart_bc
 -- name    : PositivityTheory.HtPt.Ce.chart_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:16.508971+00:00
 -- url     : https://prove2.me/theorems/852961d7-d74d-5a35-87a0-758d8714f8a2

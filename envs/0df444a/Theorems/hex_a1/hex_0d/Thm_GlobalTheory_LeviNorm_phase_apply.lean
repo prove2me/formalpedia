@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_GlobalTheory_LeviNorm_phase_apply
 -- name    : GlobalTheory.LeviNorm.phase_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:05.249427+00:00
 -- url     : https://prove2.me/theorems/a10d9801-0121-5c5d-b723-0d918c34c98a

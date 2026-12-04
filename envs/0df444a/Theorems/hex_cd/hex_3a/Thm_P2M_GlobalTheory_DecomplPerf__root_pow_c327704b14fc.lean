@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3a.Thm_P2M_GlobalTheory_DecomplPerf__root_pow_c327704b14fc
 -- name    : P2M_GlobalTheory_DecomplPerf__root_pow_c327704b14fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:22.387514+00:00
 -- url     : https://prove2.me/theorems/cd3afc9c-b486-5ecc-a3fc-7fbbac3a8891

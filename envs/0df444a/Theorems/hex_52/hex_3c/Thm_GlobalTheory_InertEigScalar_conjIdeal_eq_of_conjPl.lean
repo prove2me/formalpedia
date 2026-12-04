@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3c.Thm_GlobalTheory_InertEigScalar_conjIdeal_eq_of_conjPl
 -- name    : GlobalTheory.InertEigScalar.conjIdeal_eq_of_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:55:21.797721+00:00
 -- url     : https://prove2.me/theorems/523c5504-df41-5c0d-be4e-610ad3ae3dd0

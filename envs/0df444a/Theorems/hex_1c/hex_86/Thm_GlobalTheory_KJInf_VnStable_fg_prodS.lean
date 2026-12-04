@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_86.Thm_GlobalTheory_KJInf_VnStable_fg_prodS
 -- name    : GlobalTheory.KJInf.VnStable.fg_prodS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:47.862058+00:00
 -- url     : https://prove2.me/theorems/1c863e35-63e1-5a8a-ab03-877ff0cebd48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_98.Thm_PI_AprimeInfW_ainfReal_add
 -- name    : PI.AprimeInfW.ainfReal_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:13:30.358267+00:00
 -- url     : https://prove2.me/theorems/79988e55-74d7-5819-b5da-02ad0a3cec43

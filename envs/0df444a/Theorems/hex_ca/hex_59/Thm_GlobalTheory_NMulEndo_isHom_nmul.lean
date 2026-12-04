@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_59.Thm_GlobalTheory_NMulEndo_isHom_nmul
 -- name    : GlobalTheory.NMulEndo.isHom_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:49.791679+00:00
 -- url     : https://prove2.me/theorems/ca5936a2-baf0-5662-9ad9-03840b99e2e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3a.Thm_GlobalTheory_Models_EllipticModel_not_isIso_tensorTriple
 -- name    : GlobalTheory.Models.EllipticModel.not_isIso_tensorTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:53.648801+00:00
 -- url     : https://prove2.me/theorems/363a4b8a-8f2f-545b-bfb3-4b1ef69148c6

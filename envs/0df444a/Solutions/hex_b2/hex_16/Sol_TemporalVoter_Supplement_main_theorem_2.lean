@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TemporalVoter.Supplement.main_theorem_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @holgerdell
 -- created : 2026-12-04T10:14:58.34366+00:00
 -- url     : https://prove2.me/submissions/357a5f7b-ba35-4074-9b61-316ac52e1fce
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

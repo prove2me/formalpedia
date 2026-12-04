@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_83.Thm_PositivityTheory_Mirab_Restr_sdSum_mul
 -- name    : PositivityTheory.Mirab.Restr.sdSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:12:28.073423+00:00
 -- url     : https://prove2.me/theorems/a6834c17-e783-54c6-9d5c-c65c51e89a68

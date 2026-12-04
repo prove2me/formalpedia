@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a5.Thm_GlobalTheory_Mem_Col2_TC_inv_map_mul_map_mul_cancel_complex_embedding
 -- name    : GlobalTheory.Mem.Col2.TC.inv_map_mul_map_mul_cancel_complex_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:25:50.33063+00:00
 -- url     : https://prove2.me/theorems/eea50d1d-d740-5df3-a365-0c52b64f84b9

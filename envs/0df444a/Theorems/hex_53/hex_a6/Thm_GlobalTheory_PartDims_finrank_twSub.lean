@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a6.Thm_GlobalTheory_PartDims_finrank_twSub
 -- name    : GlobalTheory.PartDims.finrank_twSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:22.24736+00:00
 -- url     : https://prove2.me/theorems/53a63935-d842-5eef-845d-65acebb2a62b

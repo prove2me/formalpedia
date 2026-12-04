@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c5.Thm_GlobalTheory_CuspGeo_nearInst
 -- name    : GlobalTheory.CuspGeo.nearInst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:42.621836+00:00
 -- url     : https://prove2.me/theorems/06c54ac6-adc0-56f5-9e3a-51ceacdea745

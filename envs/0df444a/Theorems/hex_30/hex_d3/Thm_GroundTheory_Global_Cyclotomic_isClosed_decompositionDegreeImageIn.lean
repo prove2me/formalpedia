@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d3.Thm_GroundTheory_Global_Cyclotomic_isClosed_decompositionDegreeImageIn
 -- name    : GroundTheory.Global.Cyclotomic.isClosed_decompositionDegreeImageIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:30.207489+00:00
 -- url     : https://prove2.me/theorems/30d35dbe-5734-5306-b78b-8e29545ccc94

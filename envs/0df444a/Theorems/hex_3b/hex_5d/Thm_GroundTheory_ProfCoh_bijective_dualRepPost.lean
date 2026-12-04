@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5d.Thm_GroundTheory_ProfCoh_bijective_dualRepPost
 -- name    : GroundTheory.ProfCoh.bijective_dualRepPost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:19.353623+00:00
 -- url     : https://prove2.me/theorems/3b5d4769-f63f-513f-b60d-ce7db7371246

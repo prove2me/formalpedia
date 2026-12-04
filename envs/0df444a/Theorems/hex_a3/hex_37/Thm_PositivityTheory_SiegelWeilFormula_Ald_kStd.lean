@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_37.Thm_PositivityTheory_SiegelWeilFormula_Ald_kStd
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.kStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:21:20.163958+00:00
 -- url     : https://prove2.me/theorems/a33787ed-70dd-57f5-862d-475f8cb75215

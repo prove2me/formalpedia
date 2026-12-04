@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9d.Thm_GlobalTheory_Mass_MaxGenus_restrict
 -- name    : GlobalTheory.Mass.MaxGenus.restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:56.681579+00:00
 -- url     : https://prove2.me/theorems/9c9d131d-0f52-52cc-b467-c9cfc8d10383

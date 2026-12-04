@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_88.Thm_GlobalTheory_CoverTrace_norm_comm_pow_le
 -- name    : GlobalTheory.CoverTrace.norm_comm_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:24.89673+00:00
 -- url     : https://prove2.me/theorems/5f88c249-2295-5972-9af0-0843005a9732

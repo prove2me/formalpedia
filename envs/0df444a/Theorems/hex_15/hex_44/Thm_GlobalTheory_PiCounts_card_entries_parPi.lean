@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_44.Thm_GlobalTheory_PiCounts_card_entries_parPi
 -- name    : GlobalTheory.PiCounts.card_entries_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:19:06.613126+00:00
 -- url     : https://prove2.me/theorems/1544d49e-05ea-52aa-95e2-72fad98e8795

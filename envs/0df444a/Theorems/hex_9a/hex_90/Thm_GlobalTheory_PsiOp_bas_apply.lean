@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_90.Thm_GlobalTheory_PsiOp_bas_apply
 -- name    : GlobalTheory.PsiOp.bas_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:09.690972+00:00
 -- url     : https://prove2.me/theorems/9a90b841-23c6-5b51-9bc3-d99f2520b3b7

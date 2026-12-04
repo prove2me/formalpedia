@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_GlobalTheory_FunObj_eq_one_of_conj_mem
 -- name    : GlobalTheory.FunObj.eq_one_of_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:56:01.233007+00:00
 -- url     : https://prove2.me/theorems/889084b6-c369-5864-ad88-08d96bc00bcb

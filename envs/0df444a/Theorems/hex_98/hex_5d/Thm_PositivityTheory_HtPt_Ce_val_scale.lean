@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5d.Thm_PositivityTheory_HtPt_Ce_val_scale
 -- name    : PositivityTheory.HtPt.Ce.val_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:44.580519+00:00
 -- url     : https://prove2.me/theorems/985d06f1-118c-58c8-a22a-070efc2312c5

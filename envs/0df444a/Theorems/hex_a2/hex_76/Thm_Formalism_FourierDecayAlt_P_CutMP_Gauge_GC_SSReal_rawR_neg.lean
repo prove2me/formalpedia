@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_76.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSReal_rawR_neg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSReal.rawR_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:33:49.155152+00:00
 -- url     : https://prove2.me/theorems/a2765f55-14d4-5c53-a1a2-7a241862a84f

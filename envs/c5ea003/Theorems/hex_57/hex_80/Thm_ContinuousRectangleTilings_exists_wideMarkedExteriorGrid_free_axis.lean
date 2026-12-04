@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_80.Thm_ContinuousRectangleTilings_exists_wideMarkedExteriorGrid_free_axis
 -- name    : ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:25:30.875169+00:00
 -- url     : https://prove2.me/theorems/5780e2e5-b9b4-5712-b23a-4dc966ff1e62

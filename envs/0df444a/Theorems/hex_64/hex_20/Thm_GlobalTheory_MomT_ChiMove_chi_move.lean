@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_20.Thm_GlobalTheory_MomT_ChiMove_chi_move
 -- name    : GlobalTheory.MomT.ChiMove.chi_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:01.946626+00:00
 -- url     : https://prove2.me/theorems/6420fe56-418e-56cb-8532-e0c09ba84567

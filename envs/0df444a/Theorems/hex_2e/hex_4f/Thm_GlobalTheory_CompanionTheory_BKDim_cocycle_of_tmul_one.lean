@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_GlobalTheory_CompanionTheory_BKDim_cocycle_of_tmul_one
 -- name    : GlobalTheory.CompanionTheory.BKDim.cocycle_of_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:50:25.93617+00:00
 -- url     : https://prove2.me/theorems/2e4fa715-2f1e-5e9e-9ad8-307ac903ef30

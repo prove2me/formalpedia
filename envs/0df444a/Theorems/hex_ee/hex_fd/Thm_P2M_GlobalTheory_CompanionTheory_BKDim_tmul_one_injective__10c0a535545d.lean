@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fd.Thm_P2M_GlobalTheory_CompanionTheory_BKDim_tmul_one_injective__10c0a535545d
 -- name    : P2M_GlobalTheory_CompanionTheory_BKDim_tmul_one_injective__10c0a535545d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:37:12.892349+00:00
 -- url     : https://prove2.me/theorems/eefd685d-9d68-5742-8042-cde03bb48819

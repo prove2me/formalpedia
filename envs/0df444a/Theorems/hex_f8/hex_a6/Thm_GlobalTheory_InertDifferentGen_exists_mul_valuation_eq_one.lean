@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a6.Thm_GlobalTheory_InertDifferentGen_exists_mul_valuation_eq_one
 -- name    : GlobalTheory.InertDifferentGen.exists_mul_valuation_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:55.172495+00:00
 -- url     : https://prove2.me/theorems/f8a63dd6-0177-5155-84c9-b483632383bd

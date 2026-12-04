@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5c.Thm_GlobalTheory_OrbitCount_relIndex_prod_prod
 -- name    : GlobalTheory.OrbitCount.relIndex_prod_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:18.831489+00:00
 -- url     : https://prove2.me/theorems/e35c39c3-4977-5e5f-8828-3f34a3252216

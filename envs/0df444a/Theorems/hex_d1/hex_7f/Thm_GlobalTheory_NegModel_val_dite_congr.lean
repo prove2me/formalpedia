@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7f.Thm_GlobalTheory_NegModel_val_dite_congr
 -- name    : GlobalTheory.NegModel.val_dite_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:20.554756+00:00
 -- url     : https://prove2.me/theorems/d17fd345-65aa-591a-a7ec-f4d2b47a3ae4

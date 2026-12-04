@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9e.Thm_GroundTheory_ProfCoh_placeProj_comp_finiteShapiroIso
 -- name    : GroundTheory.ProfCoh.placeProj_comp_finiteShapiroIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:39.241488+00:00
 -- url     : https://prove2.me/theorems/589e4634-8d93-5e32-924e-06b5c33b636c

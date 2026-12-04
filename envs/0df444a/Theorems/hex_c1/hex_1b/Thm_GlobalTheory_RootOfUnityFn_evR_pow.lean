@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1b.Thm_GlobalTheory_RootOfUnityFn_evR_pow
 -- name    : GlobalTheory.RootOfUnityFn.evR_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:40.297743+00:00
 -- url     : https://prove2.me/theorems/c11bd82c-cde2-5883-b194-89c65b957739

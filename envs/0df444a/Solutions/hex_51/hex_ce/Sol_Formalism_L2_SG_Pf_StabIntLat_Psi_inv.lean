@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.StabIntLat.Psi_inv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T10:18:53.370403+00:00
+-- url     : https://prove2.me/submissions/6be1f062-645a-48cd-8065-6e0d99fa9bf1
+
+import Mathlib
+import Definitions.hex_37.hex_60.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MemDdPowMulQd
+import Definitions.hex_bc.hex_91.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfLocGlob
+import Definitions.hex_67.hex_16.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_GlobalConditionOfLocalAgreement
+import Definitions.hex_55.hex_65.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_NegOnePowMulSelf
+import Theorems.hex_cb.hex_15.Thm_Formalism_L2_SG_Pf_StabIntLat_Psi_mul
+import Theorems.hex_1a.hex_bc.Thm_Formalism_L2_SG_Pf_StabIntLat_Psi_one
+import Theorems.hex_5f.hex_33.Thm_Formalism_HermitianLattices_Ext_L3_HU_Ent_det
+import Theorems.hex_ac.hex_e8.Thm_Formalism_L2_Col_SameAt_symm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.L2.SG.PairVal Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.PtCell Formalism.L2.SG.RealObj
+  Formalism.L2.SG.Pf.BlockPermutation Formalism.L2.SG.Pf.StabIntSh
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.StabIntLat
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+variable (w : Point D.host.E (D.R.rS + 1))
+namespace Formalism.L2.SG.Pf.StabIntLat
+theorem _root_.solution {A : MatR D} (hA : IsUnit A.det) : Psi w A⁻¹ = (Psi w A)⁻¹ := by
+  have : Psi w A⁻¹ * Psi w A = 1 := by rw [← Psi_mul, Matrix.mul_nonsing_inv _ hA, Psi_one]
+  exact (Matrix.inv_eq_left_inv this).symm
+end Formalism.L2.SG.Pf.StabIntLat

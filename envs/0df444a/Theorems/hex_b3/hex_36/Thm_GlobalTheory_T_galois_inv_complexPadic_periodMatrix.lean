@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_36.Thm_GlobalTheory_T_galois_inv_complexPadic_periodMatrix
 -- name    : GlobalTheory.T.galois_inv_complexPadic_periodMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:09.111506+00:00
 -- url     : https://prove2.me/theorems/b336934d-ea2d-5dc2-b761-adb3c69e1eb9

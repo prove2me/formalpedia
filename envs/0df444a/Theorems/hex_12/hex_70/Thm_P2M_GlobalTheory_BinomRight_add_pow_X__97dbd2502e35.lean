@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_70.Thm_P2M_GlobalTheory_BinomRight_add_pow_X__97dbd2502e35
 -- name    : P2M_GlobalTheory_BinomRight_add_pow_X__97dbd2502e35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:25.188002+00:00
 -- url     : https://prove2.me/theorems/12707b1c-f73b-53fa-8f5a-17dcbc2606bf

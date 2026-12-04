@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c0.Thm_GroundTheory_Automorphic_GJGlobal_isCuspidal_conj
 -- name    : GroundTheory.Automorphic.GJGlobal.isCuspidal_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:34.659025+00:00
 -- url     : https://prove2.me/theorems/47c0d5ae-40de-5612-abc6-e73ec278c026

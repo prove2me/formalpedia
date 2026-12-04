@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_67.Thm_GroundTheory_Global_Elliptic_ell_isPretransitive
 -- name    : GroundTheory.Global.Elliptic.ell_isPretransitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:29.698917+00:00
 -- url     : https://prove2.me/theorems/96674d3a-46f8-5e8e-8b5c-047b90200af9

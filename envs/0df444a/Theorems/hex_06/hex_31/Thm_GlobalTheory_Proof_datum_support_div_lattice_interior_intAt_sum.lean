@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_31.Thm_GlobalTheory_Proof_datum_support_div_lattice_interior_intAt_sum
 -- name    : GlobalTheory.Proof.datum_support_div_lattice_interior.intAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:53.57818+00:00
 -- url     : https://prove2.me/theorems/0631a8fb-8728-53ea-854b-e9b6a946c127

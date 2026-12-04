@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e8.Thm_GlobalTheory_Published_CharWDModel_hypotheses_met
 -- name    : GlobalTheory.Published.CharWDModel.hypotheses_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:37.952149+00:00
 -- url     : https://prove2.me/theorems/96e83fce-27f8-5740-9e0e-47714914731b

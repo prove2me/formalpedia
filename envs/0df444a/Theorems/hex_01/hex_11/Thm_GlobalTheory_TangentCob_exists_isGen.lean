@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_11.Thm_GlobalTheory_TangentCob_exists_isGen
 -- name    : GlobalTheory.TangentCob.exists_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:37.356967+00:00
 -- url     : https://prove2.me/theorems/01113e85-f63b-5f38-934c-dd708fb5c40c

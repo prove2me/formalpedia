@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_eq_bot_of_isEmpty_c86166c7a777
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_eq_bot_of_isEmpty_c86166c7a777
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:25.509498+00:00
 -- url     : https://prove2.me/theorems/64f925fe-f7d1-5b67-9996-afa679065e12

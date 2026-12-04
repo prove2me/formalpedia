@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_57.Thm_GlobalTheory_RepCompare_mul_adj
 -- name    : GlobalTheory.RepCompare.mul_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:20.434122+00:00
 -- url     : https://prove2.me/theorems/e757c68b-0b81-54ef-a48a-54ef8f4b9c2c

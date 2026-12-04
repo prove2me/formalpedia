@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_0f.Thm_GlobalTheory_ThetaSquare_symplOH_neg_self
 -- name    : GlobalTheory.ThetaSquare.symplOH_neg_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:34.815815+00:00
 -- url     : https://prove2.me/theorems/2e0f220f-7249-5c41-950f-c6ab8b35f88c

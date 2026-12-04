@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c4.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_T_compactCupRes_localToCompact_one
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.T_compactCupRes_localToCompact_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:29.858688+00:00
 -- url     : https://prove2.me/theorems/3dc40de1-a0ef-5a25-beca-9e13768aa270

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_30.Thm_GlobalTheory_QPosCompare_isRatSub_span
 -- name    : GlobalTheory.QPosCompare.isRatSub_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:27.444489+00:00
 -- url     : https://prove2.me/theorems/5b303b40-5ab4-5bf9-b8ab-7c5086f02eec

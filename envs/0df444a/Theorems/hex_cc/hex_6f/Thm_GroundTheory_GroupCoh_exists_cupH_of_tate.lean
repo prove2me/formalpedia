@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6f.Thm_GroundTheory_GroupCoh_exists_cupH_of_tate
 -- name    : GroundTheory.GroupCoh.exists_cupH_of_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:18.199309+00:00
 -- url     : https://prove2.me/theorems/cc6f7b27-5052-5707-8561-db57237871af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d9.Thm_GlobalTheory_LeafCompare_exists_tau
 -- name    : GlobalTheory.LeafCompare.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:24.941886+00:00
 -- url     : https://prove2.me/theorems/99d97efd-44f1-5d09-a0fa-ed937e3d981d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1b.Thm_P2M_GlobalTheory_ExpImage_EpsSolve___not_unit_210a47efa35a
 -- name    : P2M_GlobalTheory_ExpImage_EpsSolve___not_unit_210a47efa35a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:42.904709+00:00
 -- url     : https://prove2.me/theorems/3a1b93bc-3c46-5e56-adf4-f438ad9d5a7b

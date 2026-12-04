@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6c.Thm_GroundTheory_ProfCoh_subsingleton_cohomology_of_three_le
 -- name    : GroundTheory.ProfCoh.subsingleton_cohomology_of_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:49:05.838026+00:00
 -- url     : https://prove2.me/theorems/0a6c24ad-c01e-5703-a7ae-410ac95e119d

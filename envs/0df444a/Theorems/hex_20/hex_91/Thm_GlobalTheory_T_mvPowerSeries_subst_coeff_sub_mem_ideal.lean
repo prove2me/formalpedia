@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_91.Thm_GlobalTheory_T_mvPowerSeries_subst_coeff_sub_mem_ideal
 -- name    : GlobalTheory.T.mvPowerSeries_subst_coeff_sub_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:06.041569+00:00
 -- url     : https://prove2.me/theorems/20912870-438f-5a7b-a812-bf5938e6214b

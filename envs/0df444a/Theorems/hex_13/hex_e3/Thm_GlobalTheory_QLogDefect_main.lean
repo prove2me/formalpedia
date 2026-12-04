@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e3.Thm_GlobalTheory_QLogDefect_main
 -- name    : GlobalTheory.QLogDefect.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:34.802411+00:00
 -- url     : https://prove2.me/theorems/13e32f4b-297e-50c5-a543-23bb8c03048b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_RecDict_genus_translate
 -- name    : GlobalTheory.RecDict.genus_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:33.764472+00:00
 -- url     : https://prove2.me/theorems/5ffe7068-889b-59f5-a601-679ebdcbe2a5

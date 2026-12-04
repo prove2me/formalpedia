@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_14.Thm_GlobalTheory_T_exists_multilinearMap_of_commuting_endAlgHom
 -- name    : GlobalTheory.T.exists_multilinearMap_of_commuting_endAlgHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:58.39048+00:00
 -- url     : https://prove2.me/theorems/a714fbc2-301b-5630-a9dc-e1444d6a0c81

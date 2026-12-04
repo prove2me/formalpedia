@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_02.Thm_GlobalTheory_KerWt_pow_inj_of_infinite
 -- name    : GlobalTheory.KerWt.pow_inj_of_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:07.049297+00:00
 -- url     : https://prove2.me/theorems/ac024c66-749f-5431-a0e7-2722946f7e4e

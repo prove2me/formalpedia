@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c7.Thm_GlobalTheory_PMon_linIndep_of_eigen_weights
 -- name    : GlobalTheory.PMon.linIndep_of_eigen_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:36.311625+00:00
 -- url     : https://prove2.me/theorems/a4c7b594-11d3-5d78-a5af-c7b901c350d0

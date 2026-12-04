@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e7.Thm_GlobalTheory_OEndDegree_pull_pow
 -- name    : GlobalTheory.OEndDegree.pull_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:19.061566+00:00
 -- url     : https://prove2.me/theorems/69e7af09-b2ec-5346-9aef-9172322c19e2

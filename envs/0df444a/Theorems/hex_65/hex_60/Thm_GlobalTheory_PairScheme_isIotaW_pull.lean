@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_60.Thm_GlobalTheory_PairScheme_isIotaW_pull
 -- name    : GlobalTheory.PairScheme.isIotaW_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:43.738572+00:00
 -- url     : https://prove2.me/theorems/656026a8-702a-59ac-ae5a-36291173a370

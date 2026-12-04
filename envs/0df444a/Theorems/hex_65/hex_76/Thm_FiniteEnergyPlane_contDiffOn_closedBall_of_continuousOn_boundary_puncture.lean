@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_76.Thm_FiniteEnergyPlane_contDiffOn_closedBall_of_continuousOn_boundary_puncture
 -- name    : FiniteEnergyPlane.contDiffOn_closedBall_of_continuousOn_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T11:41:44.273012+00:00
 -- url     : https://prove2.me/theorems/65762369-cd38-5b7b-97ae-850330e9270d

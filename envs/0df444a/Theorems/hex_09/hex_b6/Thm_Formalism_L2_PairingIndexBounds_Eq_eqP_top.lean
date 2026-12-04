@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b6.Thm_Formalism_L2_PairingIndexBounds_Eq_eqP_top
 -- name    : Formalism.L2.PairingIndexBounds.Eq.eqP_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:51.389233+00:00
 -- url     : https://prove2.me/theorems/09b6ef23-f633-5c3b-8898-e9726ce5ceb0

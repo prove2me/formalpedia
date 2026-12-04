@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_97.Thm_GlobalTheory_NonDomVanish_weylTwoBlockMatrix_map_ringHom
 -- name    : GlobalTheory.NonDomVanish.weylTwoBlockMatrix_map_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:35:13.88331+00:00
 -- url     : https://prove2.me/theorems/64973d7c-af15-5ff8-9fbf-e83ed428908e

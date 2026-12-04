@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3d.Thm_PositivityTheory_ThKRed_HK_euler_eq
 -- name    : PositivityTheory.ThKRed.HK.euler_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:33.876608+00:00
 -- url     : https://prove2.me/theorems/343d19a8-dd31-5efe-8674-9f0234ffe024

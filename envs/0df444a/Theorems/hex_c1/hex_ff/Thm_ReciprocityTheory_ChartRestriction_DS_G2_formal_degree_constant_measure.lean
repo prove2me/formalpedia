@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ff.Thm_ReciprocityTheory_ChartRestriction_DS_G2_formal_degree_constant_measure
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.formal_degree_constant_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:25:26.20134+00:00
 -- url     : https://prove2.me/theorems/c1ff6ebc-dbe7-587a-9aaf-064300f80803

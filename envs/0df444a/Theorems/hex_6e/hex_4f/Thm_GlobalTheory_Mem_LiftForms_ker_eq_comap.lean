@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4f.Thm_GlobalTheory_Mem_LiftForms_ker_eq_comap
 -- name    : GlobalTheory.Mem.LiftForms.ker_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:05.100272+00:00
 -- url     : https://prove2.me/theorems/6e4f0734-2546-5b7e-8d40-07c436102f3d

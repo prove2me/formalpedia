@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_PositivityTheory_ThKRed_HK_exists_weights
 -- name    : PositivityTheory.ThKRed.HK.exists_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:35.621548+00:00
 -- url     : https://prove2.me/theorems/88efd7b6-9025-56c2-8d65-8bc6634b646f

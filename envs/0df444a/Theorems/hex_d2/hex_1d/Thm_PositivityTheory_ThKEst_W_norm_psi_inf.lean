@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1d.Thm_PositivityTheory_ThKEst_W_norm_psi_inf
 -- name    : PositivityTheory.ThKEst.W.norm_psi_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:33.707507+00:00
 -- url     : https://prove2.me/theorems/d21dfe65-9c71-5321-9cd4-849ced669885

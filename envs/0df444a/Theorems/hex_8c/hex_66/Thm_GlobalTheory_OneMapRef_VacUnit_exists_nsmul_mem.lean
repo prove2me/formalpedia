@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_66.Thm_GlobalTheory_OneMapRef_VacUnit_exists_nsmul_mem
 -- name    : GlobalTheory.OneMapRef.VacUnit.exists_nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:37.965346+00:00
 -- url     : https://prove2.me/theorems/8c66e853-41f2-5096-9981-d3f1ee02ba5e

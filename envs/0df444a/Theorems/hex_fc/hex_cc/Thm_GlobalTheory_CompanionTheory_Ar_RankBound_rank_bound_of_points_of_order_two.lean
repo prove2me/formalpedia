@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cc.Thm_GlobalTheory_CompanionTheory_Ar_RankBound_rank_bound_of_points_of_order_two
 -- name    : GlobalTheory.CompanionTheory.Ar.RankBound.rank_bound_of_points_of_order_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:20:02.728487+00:00
 -- url     : https://prove2.me/theorems/fccc565b-989e-5b4e-9610-73a157836128

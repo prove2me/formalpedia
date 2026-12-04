@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d1.Thm_GlobalTheory_PcrisTwist_actVB_resH
 -- name    : GlobalTheory.PcrisTwist.actVB_resH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:50.342573+00:00
 -- url     : https://prove2.me/theorems/7fd13eaa-0308-5747-9d77-a93a0779fa81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_72.Thm_GlobalTheory_PlaceTensor_AdjCoord_mt_mul_mt_inv
 -- name    : GlobalTheory.PlaceTensor.AdjCoord.mt_mul_mt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:38.514645+00:00
 -- url     : https://prove2.me/theorems/3e721929-3ff1-51dd-87cb-441e8bacd9f1

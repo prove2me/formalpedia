@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fc.Thm_GlobalTheory_RepCompare_unimod_act
 -- name    : GlobalTheory.RepCompare.unimod_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:01.68982+00:00
 -- url     : https://prove2.me/theorems/e2fce3e6-5034-510a-9105-fa7a351296a9

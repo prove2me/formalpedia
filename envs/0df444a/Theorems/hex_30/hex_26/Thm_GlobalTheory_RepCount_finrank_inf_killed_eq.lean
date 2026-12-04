@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_26.Thm_GlobalTheory_RepCount_finrank_inf_killed_eq
 -- name    : GlobalTheory.RepCount.finrank_inf_killed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:19.669635+00:00
 -- url     : https://prove2.me/theorems/30261978-066b-5633-ad00-4b088a5ccc3e

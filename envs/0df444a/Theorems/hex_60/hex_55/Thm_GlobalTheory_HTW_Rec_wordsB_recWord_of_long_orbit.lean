@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_55.Thm_GlobalTheory_HTW_Rec_wordsB_recWord_of_long_orbit
 -- name    : GlobalTheory.HTW.Rec.wordsB_recWord_of_long_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:02:33.035872+00:00
 -- url     : https://prove2.me/theorems/60559599-81e1-558e-8adc-db64cc9ed5e3

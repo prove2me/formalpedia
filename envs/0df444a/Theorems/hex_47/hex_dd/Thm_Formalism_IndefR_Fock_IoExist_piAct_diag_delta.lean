@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_dd.Thm_Formalism_IndefR_Fock_IoExist_piAct_diag_delta
 -- name    : Formalism.IndefR.Fock.IoExist.piAct_diag_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:14:17.272422+00:00
 -- url     : https://prove2.me/theorems/47dd338e-85cf-5137-b0af-dc51253e5a5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7e.Thm_GlobalTheory_PsCo_Pc1_eq_of_const_of_tendsto
 -- name    : GlobalTheory.PsCo.Pc1.eq_of_const_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:01:12.085812+00:00
 -- url     : https://prove2.me/theorems/3d7e060f-5a96-562d-a570-4cc94c50183c

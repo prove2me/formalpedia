@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bd.Thm_GlobalTheory_PsiOp_repr_gam
 -- name    : GlobalTheory.PsiOp.repr_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:09.789691+00:00
 -- url     : https://prove2.me/theorems/ebbd010e-4631-5b0f-a17d-098f2a0d3163

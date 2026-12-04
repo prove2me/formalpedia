@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_98.Thm_GlobalTheory_PlaceWeights_sum_ind_placeUnder
 -- name    : GlobalTheory.PlaceWeights.sum_ind_placeUnder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:09.099338+00:00
 -- url     : https://prove2.me/theorems/a598040e-4139-576c-9ae4-f57e88780999

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3d.Thm_GlobalTheory_LatFull_CMInt_exists_det_ne_zero_evalFr_ne_zero
 -- name    : GlobalTheory.LatFull.CMInt.exists_det_ne_zero_evalFr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:18.922787+00:00
 -- url     : https://prove2.me/theorems/443d0e49-c270-50ad-9a12-59e5cee23850

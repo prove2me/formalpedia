@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1d.Thm_GlobalTheory_PlaceTensor_CompDecomp_one_sub_sum_idem
 -- name    : GlobalTheory.PlaceTensor.CompDecomp.one_sub_sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:55.429576+00:00
 -- url     : https://prove2.me/theorems/2e1d7fdc-080d-5e12-9c39-a9c8724250b0

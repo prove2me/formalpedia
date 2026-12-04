@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_41.Thm_P2M_GlobalTheory_NSideDecomp_part_le_off__b1472bc9e57a
 -- name    : P2M_GlobalTheory_NSideDecomp_part_le_off__b1472bc9e57a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:14.695578+00:00
 -- url     : https://prove2.me/theorems/1541e662-abd1-5408-b529-2222d720e4e0

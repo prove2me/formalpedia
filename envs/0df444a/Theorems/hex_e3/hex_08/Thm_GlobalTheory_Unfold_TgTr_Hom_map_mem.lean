@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_08.Thm_GlobalTheory_Unfold_TgTr_Hom_map_mem
 -- name    : GlobalTheory.Unfold.TgTr.Hom.map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:33:00.880079+00:00
 -- url     : https://prove2.me/theorems/e3088b29-f9c4-5449-8bfa-869d1b271756

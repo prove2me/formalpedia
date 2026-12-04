@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_38.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_exists_lower_iff
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.exists_lower_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:18.552153+00:00
 -- url     : https://prove2.me/theorems/0c3803f0-c5b0-5a55-baf7-75ea08607a31

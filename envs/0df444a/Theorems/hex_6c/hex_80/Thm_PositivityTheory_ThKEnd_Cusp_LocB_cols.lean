@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_80.Thm_PositivityTheory_ThKEnd_Cusp_LocB_cols
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:41:15.13091+00:00
 -- url     : https://prove2.me/theorems/6c801816-6f36-57a4-a223-1508259ef57a

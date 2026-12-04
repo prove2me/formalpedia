@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_42.Thm_PositivityTheory_Pf1_LocalLanglands_KernelCondition_G7_main
 -- name    : PositivityTheory.Pf1.LocalLanglands.KernelCondition.G7.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:32:33.55225+00:00
 -- url     : https://prove2.me/theorems/5642b29d-8a80-5c89-9284-283110764a74

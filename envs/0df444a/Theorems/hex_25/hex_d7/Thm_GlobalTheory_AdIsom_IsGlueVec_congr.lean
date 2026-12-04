@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d7.Thm_GlobalTheory_AdIsom_IsGlueVec_congr
 -- name    : GlobalTheory.AdIsom.IsGlueVec.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:32.484905+00:00
 -- url     : https://prove2.me/theorems/25d754ba-fc63-5b96-9a60-1751aa9a8d9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_GlobalTheory_RatLift_exists_rat_lift_mem_part
 -- name    : GlobalTheory.RatLift.exists_rat_lift_mem_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:05:15.188919+00:00
 -- url     : https://prove2.me/theorems/3f245477-6274-5b8a-a58d-90a81c494074

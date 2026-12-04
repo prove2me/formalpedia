@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f8.Thm_GlobalTheory_T_exists_cartanInvolution_hyperbolicSwap_extension
 -- name    : GlobalTheory.T.exists_cartanInvolution_hyperbolicSwap_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:10:49.778346+00:00
 -- url     : https://prove2.me/theorems/98f8189c-ec84-5b84-aa36-315b73190087

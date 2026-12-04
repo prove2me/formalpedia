@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_63.Thm_GlobalTheory_NormOneHilbert90Units_exists_ne_zero_mul_conj_eq_of_unitary
 -- name    : GlobalTheory.NormOneHilbert90Units.exists_ne_zero_mul_conj_eq_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:18.73861+00:00
 -- url     : https://prove2.me/theorems/9b637eb2-1f82-5dcc-afa7-9e4abfe7c414

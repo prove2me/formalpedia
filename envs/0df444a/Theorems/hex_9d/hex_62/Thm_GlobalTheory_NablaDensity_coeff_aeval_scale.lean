@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_62.Thm_GlobalTheory_NablaDensity_coeff_aeval_scale
 -- name    : GlobalTheory.NablaDensity.coeff_aeval_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:35:11.567527+00:00
 -- url     : https://prove2.me/theorems/9d62c9f2-9e16-55fa-89c5-3a684513a49b

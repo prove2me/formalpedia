@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e7.Thm_GlobalTheory_LeviCut_toQ_resT
 -- name    : GlobalTheory.LeviCut.toQ_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:10.290478+00:00
 -- url     : https://prove2.me/theorems/d6e73a89-ac46-5275-82ec-292b4fb00dc2

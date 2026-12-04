@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_94.Thm_GlobalTheory_Mem_ErrTies_tauOfDef
 -- name    : GlobalTheory.Mem.ErrTies.tauOfDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:34.93856+00:00
 -- url     : https://prove2.me/theorems/a194745a-5796-5cb5-a68d-0ababa82863f

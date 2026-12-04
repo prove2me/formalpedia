@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_01.Thm_GlobalTheory_T_cube_trivial_and_finite_flat_surjective_mul_abelianScheme
 -- name    : GlobalTheory.T.cube_trivial_and_finite_flat_surjective_mul_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:30:20.26467+00:00
 -- url     : https://prove2.me/theorems/4c012516-ae52-5639-957e-144d1852194b

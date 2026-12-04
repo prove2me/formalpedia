@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_af.Thm_GlobalTheory_LiftCentral_heis_map
 -- name    : GlobalTheory.LiftCentral.heis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:28.195365+00:00
 -- url     : https://prove2.me/theorems/51af7b99-e190-5f1d-85fd-8fd94d7b1f32

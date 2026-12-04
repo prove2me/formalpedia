@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_94.Thm_GlobalTheory_MomT_HalfIncl_loc_self
 -- name    : GlobalTheory.MomT.HalfIncl.loc_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:04.924009+00:00
 -- url     : https://prove2.me/theorems/60946689-d02c-5e63-bba3-f3b2647798e9

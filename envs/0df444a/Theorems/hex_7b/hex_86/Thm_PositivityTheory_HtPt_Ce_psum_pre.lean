@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_86.Thm_PositivityTheory_HtPt_Ce_psum_pre
 -- name    : PositivityTheory.HtPt.Ce.psum_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:44.55121+00:00
 -- url     : https://prove2.me/theorems/7b861249-b9ee-5444-9e0c-b97af61dbce3

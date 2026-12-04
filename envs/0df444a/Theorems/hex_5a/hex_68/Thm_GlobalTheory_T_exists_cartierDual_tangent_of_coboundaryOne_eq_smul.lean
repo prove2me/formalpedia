@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_68.Thm_GlobalTheory_T_exists_cartierDual_tangent_of_coboundaryOne_eq_smul
 -- name    : GlobalTheory.T.exists_cartierDual_tangent_of_coboundaryOne_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:16.269266+00:00
 -- url     : https://prove2.me/theorems/5a685c0f-3b6e-576f-884b-5300b8552ac6

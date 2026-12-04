@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_PositivityTheory_ThKF_Unit_omAct_eq
 -- name    : PositivityTheory.ThKF.Unit.omAct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:23:12.326073+00:00
 -- url     : https://prove2.me/theorems/9a22ad9c-b157-5e9e-9676-be272fba40db

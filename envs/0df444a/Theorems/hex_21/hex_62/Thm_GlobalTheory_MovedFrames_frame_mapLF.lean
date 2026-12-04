@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_62.Thm_GlobalTheory_MovedFrames_frame_mapLF
 -- name    : GlobalTheory.MovedFrames.frame_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:05.248494+00:00
 -- url     : https://prove2.me/theorems/216284be-f887-5589-b8c9-5e70f71e152f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_84.Thm_GlobalTheory_RedFun_exists_pres_tensor
 -- name    : GlobalTheory.RedFun.exists_pres_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:34:29.658134+00:00
 -- url     : https://prove2.me/theorems/078407ba-5096-5a81-abdf-1068fc2c98e5

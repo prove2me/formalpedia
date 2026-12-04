@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ca.Thm_GlobalTheory_IntTerm_eps_mul_eps
 -- name    : GlobalTheory.IntTerm.eps_mul_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:55.811237+00:00
 -- url     : https://prove2.me/theorems/f0caaa1d-39d6-5165-a133-df6255ebec52

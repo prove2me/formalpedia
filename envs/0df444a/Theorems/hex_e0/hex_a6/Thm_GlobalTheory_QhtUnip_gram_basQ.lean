@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a6.Thm_GlobalTheory_QhtUnip_gram_basQ
 -- name    : GlobalTheory.QhtUnip.gram_basQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:16.093333+00:00
 -- url     : https://prove2.me/theorems/e0a6682b-bf1d-531c-898f-d61a88bfca0e

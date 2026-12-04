@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7a.Thm_GlobalTheory_Published_TemperedSub_conclusion_of_steps_one
 -- name    : GlobalTheory.Published.TemperedSub.conclusion_of_steps_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:30.383865+00:00
 -- url     : https://prove2.me/theorems/267a6aa3-9331-568e-b145-17d0f23fcb05

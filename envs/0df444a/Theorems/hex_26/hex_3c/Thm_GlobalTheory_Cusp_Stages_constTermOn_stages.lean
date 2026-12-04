@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3c.Thm_GlobalTheory_Cusp_Stages_constTermOn_stages
 -- name    : GlobalTheory.Cusp.Stages.constTermOn_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:23:00.894564+00:00
 -- url     : https://prove2.me/theorems/263cd935-78df-5210-90d0-3c310d9a022d

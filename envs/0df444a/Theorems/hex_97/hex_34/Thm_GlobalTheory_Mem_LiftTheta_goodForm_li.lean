@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_34.Thm_GlobalTheory_Mem_LiftTheta_goodForm_li
 -- name    : GlobalTheory.Mem.LiftTheta.goodForm_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:20:52.587566+00:00
 -- url     : https://prove2.me/theorems/9734a204-6c2d-5ea2-80fe-3110490d25f6

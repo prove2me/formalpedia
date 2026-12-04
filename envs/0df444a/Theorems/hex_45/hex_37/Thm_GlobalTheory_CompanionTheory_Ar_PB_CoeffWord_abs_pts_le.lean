@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_PB_CoeffWord_abs_pts_le
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.CoeffWord.abs_pts_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:23:08.322936+00:00
 -- url     : https://prove2.me/theorems/4537b0f5-5767-5684-ab8b-2bad66673f86

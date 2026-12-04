@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ac.Thm_PI_AprimeInfW_psiInv_of
 -- name    : PI.AprimeInfW.psiInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:42:35.520251+00:00
 -- url     : https://prove2.me/theorems/d0acf090-a96f-5de6-8f26-60327466aeff

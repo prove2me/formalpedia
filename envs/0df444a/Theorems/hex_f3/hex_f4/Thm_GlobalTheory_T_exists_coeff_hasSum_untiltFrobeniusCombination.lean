@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f4.Thm_GlobalTheory_T_exists_coeff_hasSum_untiltFrobeniusCombination
 -- name    : GlobalTheory.T.exists_coeff_hasSum_untiltFrobeniusCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:35.518022+00:00
 -- url     : https://prove2.me/theorems/f3f4deef-0267-57b9-a7ba-ca41653865da

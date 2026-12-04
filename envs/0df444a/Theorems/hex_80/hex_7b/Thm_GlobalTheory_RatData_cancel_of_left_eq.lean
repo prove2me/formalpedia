@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7b.Thm_GlobalTheory_RatData_cancel_of_left_eq
 -- name    : GlobalTheory.RatData.cancel_of_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:12:13.421807+00:00
 -- url     : https://prove2.me/theorems/807b5b41-c00d-51fc-a74b-a813ebeb0c67

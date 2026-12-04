@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c6.Thm_GlobalTheory_UnipFrame_preserves_form_symm
 -- name    : GlobalTheory.UnipFrame.preserves_form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:24.810761+00:00
 -- url     : https://prove2.me/theorems/fdc620e2-aab0-5879-a9bb-1964c3ed5411

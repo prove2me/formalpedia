@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0d.Thm_GlobalTheory_PsCo_Pc3_two_re_le
 -- name    : GlobalTheory.PsCo.Pc3.two_re_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:53.150606+00:00
 -- url     : https://prove2.me/theorems/040d7a85-4e27-576e-97c8-054a5267d8fe

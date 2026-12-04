@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_64.Thm_GlobalTheory_LowRowFock_embTop_ne_embBot
 -- name    : GlobalTheory.LowRowFock.embTop_ne_embBot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:44.16148+00:00
 -- url     : https://prove2.me/theorems/1f64f4f5-b110-58e9-9a75-0ac447463b44

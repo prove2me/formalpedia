@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_28.Thm_GroundTheory_Global_analyticOnNhd_artinL
 -- name    : GroundTheory.Global.analyticOnNhd_artinL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:52:41.227674+00:00
 -- url     : https://prove2.me/theorems/e2289b36-3bfe-5eb3-b517-930cb6f2b573

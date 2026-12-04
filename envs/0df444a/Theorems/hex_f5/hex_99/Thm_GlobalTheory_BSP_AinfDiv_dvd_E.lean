@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_99.Thm_GlobalTheory_BSP_AinfDiv_dvd_E
 -- name    : GlobalTheory.BSP.AinfDiv.dvd_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:03.747789+00:00
 -- url     : https://prove2.me/theorems/f5991130-459f-5daf-a253-dd9fb923e096

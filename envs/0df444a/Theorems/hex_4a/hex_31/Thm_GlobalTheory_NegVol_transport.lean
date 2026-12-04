@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_31.Thm_GlobalTheory_NegVol_transport
 -- name    : GlobalTheory.NegVol.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:29.820342+00:00
 -- url     : https://prove2.me/theorems/4a31f9c5-6b82-5504-8c29-88ff9aa4892d

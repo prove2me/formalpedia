@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_37.Thm_GlobalTheory_PowBalanceProbe_adjCls_iff
 -- name    : GlobalTheory.PowBalanceProbe.adjCls_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:47.294859+00:00
 -- url     : https://prove2.me/theorems/a6378692-1cf5-5324-a094-c37bedb98cae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_82.Thm_GlobalTheory_LargeCover_exists_pow_root_eq_one
 -- name    : GlobalTheory.LargeCover.exists_pow_root_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:42.918839+00:00
 -- url     : https://prove2.me/theorems/26822c99-6d84-527b-beb6-341c55430d43

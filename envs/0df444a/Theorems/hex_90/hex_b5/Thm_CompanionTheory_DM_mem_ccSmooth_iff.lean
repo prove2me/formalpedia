@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b5.Thm_CompanionTheory_DM_mem_ccSmooth_iff
 -- name    : CompanionTheory.DM.mem_ccSmooth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:44.396482+00:00
 -- url     : https://prove2.me/theorems/90b5bdf3-2422-5329-8380-09bedc9419d5

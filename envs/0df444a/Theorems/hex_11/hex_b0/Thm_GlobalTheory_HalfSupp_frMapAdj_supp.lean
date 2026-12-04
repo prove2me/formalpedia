@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b0.Thm_GlobalTheory_HalfSupp_frMapAdj_supp
 -- name    : GlobalTheory.HalfSupp.frMapAdj_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:48:36.54402+00:00
 -- url     : https://prove2.me/theorems/11b0b460-da96-53ba-a796-b1ade4951c75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a5.Thm_P2M_GlobalTheory_FunObj_Comparison__iterPhi_eq_4113bf2fb341
 -- name    : P2M_GlobalTheory_FunObj_Comparison__iterPhi_eq_4113bf2fb341
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:48.194918+00:00
 -- url     : https://prove2.me/theorems/f4a5c55c-f440-59d7-b6a6-ee5ae04f0287

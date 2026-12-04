@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5b.Thm_GlobalTheory_Vanishing_vanishing_baseChange
 -- name    : GlobalTheory.Vanishing.vanishing_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:54.807485+00:00
 -- url     : https://prove2.me/theorems/945b89e0-3ca4-5a12-b848-87ffd2dea6ce

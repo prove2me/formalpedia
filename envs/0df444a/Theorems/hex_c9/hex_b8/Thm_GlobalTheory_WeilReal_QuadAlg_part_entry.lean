@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b8.Thm_GlobalTheory_WeilReal_QuadAlg_part_entry
 -- name    : GlobalTheory.WeilReal.QuadAlg.part_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:30.997323+00:00
 -- url     : https://prove2.me/theorems/c9b88737-bb96-53c6-b2d1-b09f5b835bcf

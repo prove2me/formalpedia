@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e9.Thm_GlobalTheory_OneMapRef_Flip_herm_col
 -- name    : GlobalTheory.OneMapRef.Flip.herm_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:30.874922+00:00
 -- url     : https://prove2.me/theorems/00e97f3c-6ed3-52fb-b094-c3654cc88cef

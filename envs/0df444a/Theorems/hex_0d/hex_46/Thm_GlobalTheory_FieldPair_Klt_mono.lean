@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_46.Thm_GlobalTheory_FieldPair_Klt_mono
 -- name    : GlobalTheory.FieldPair.Klt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:11:36.161654+00:00
 -- url     : https://prove2.me/theorems/0d46b87d-9890-54fb-a0de-2200e1affed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_51.Thm_GlobalTheory_Mem_Col2_TC_LevJRed_mat_int
 -- name    : GlobalTheory.Mem.Col2.TC.LevJRed.mat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:46.150061+00:00
 -- url     : https://prove2.me/theorems/0851bbc2-2fe4-5ffe-8c22-b9a9782e1fce

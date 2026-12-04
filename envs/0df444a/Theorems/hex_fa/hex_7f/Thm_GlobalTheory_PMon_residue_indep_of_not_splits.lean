@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7f.Thm_GlobalTheory_PMon_residue_indep_of_not_splits
 -- name    : GlobalTheory.PMon.residue_indep_of_not_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:40.306482+00:00
 -- url     : https://prove2.me/theorems/fa7f1b97-cbfe-572a-8a86-5f643604e368

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7d.Thm_GroundTheory_Global_Elliptic_derivWeierstrassP_scale
 -- name    : GroundTheory.Global.Elliptic.derivWeierstrassP_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:45.365859+00:00
 -- url     : https://prove2.me/theorems/ed7d7d57-ebd4-594a-af2c-f1e339feffe8

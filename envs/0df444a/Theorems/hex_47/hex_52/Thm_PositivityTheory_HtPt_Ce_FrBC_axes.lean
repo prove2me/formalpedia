@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_52.Thm_PositivityTheory_HtPt_Ce_FrBC_axes
 -- name    : PositivityTheory.HtPt.Ce.FrBC.axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:35.915538+00:00
 -- url     : https://prove2.me/theorems/4752c50b-f595-50c4-a33b-7388ca341e6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e4.Thm_PositivityTheory_HtPt_Ce_basis_bc
 -- name    : PositivityTheory.HtPt.Ce.basis_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:59.792955+00:00
 -- url     : https://prove2.me/theorems/21e46415-96f2-5f79-8863-081bd8bbbcbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b6.Thm_GlobalTheory_PSer_theta_fil_acris
 -- name    : GlobalTheory.PSer.theta_fil_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:16.205597+00:00
 -- url     : https://prove2.me/theorems/b4b64434-962c-5fa9-9f27-813a11474ab2

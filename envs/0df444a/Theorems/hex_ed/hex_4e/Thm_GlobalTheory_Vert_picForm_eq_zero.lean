@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4e.Thm_GlobalTheory_Vert_picForm_eq_zero
 -- name    : GlobalTheory.Vert.picForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:17.343426+00:00
 -- url     : https://prove2.me/theorems/ed4eecde-7cc5-5725-ab8a-41b807beb392

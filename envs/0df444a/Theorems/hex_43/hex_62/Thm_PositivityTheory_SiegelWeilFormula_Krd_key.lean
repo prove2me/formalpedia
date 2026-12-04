@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_62.Thm_PositivityTheory_SiegelWeilFormula_Krd_key
 -- name    : PositivityTheory.SiegelWeilFormula.Krd.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:10:57.171485+00:00
 -- url     : https://prove2.me/theorems/436280f0-2752-503d-bf7d-20890d059d4b

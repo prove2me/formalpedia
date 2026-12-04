@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d8.Thm_Formalism_L2_PairingIndexBounds_Eq_J_eqP_of_neg
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.eqP_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:26:02.919096+00:00
 -- url     : https://prove2.me/theorems/2ad840d0-6d6c-5d5a-8399-09e58fb675a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_16.Thm_GlobalTheory_ResDeg_linear_natDegree
 -- name    : GlobalTheory.ResDeg.linear_natDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:59.669309+00:00
 -- url     : https://prove2.me/theorems/9916871a-b319-585c-aba1-de2f490ffe35

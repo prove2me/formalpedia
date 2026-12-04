@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_97.Thm_GlobalTheory_LFCompare_vacChar_mem
 -- name    : GlobalTheory.LFCompare.vacChar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:28.725771+00:00
 -- url     : https://prove2.me/theorems/2f97ff95-11bd-565b-8871-0bcb3b08bb12

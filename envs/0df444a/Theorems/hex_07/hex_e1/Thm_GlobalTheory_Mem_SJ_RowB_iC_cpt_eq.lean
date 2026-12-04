@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e1.Thm_GlobalTheory_Mem_SJ_RowB_iC_cpt_eq
 -- name    : GlobalTheory.Mem.SJ.RowB.iC_cpt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:13.103037+00:00
 -- url     : https://prove2.me/theorems/07e175b3-6908-5fdd-b971-7b70285dd263

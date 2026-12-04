@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c6.Thm_GlobalTheory_PMon_Ram_axIn_padic
 -- name    : GlobalTheory.PMon.Ram.axIn_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:48.765785+00:00
 -- url     : https://prove2.me/theorems/9ac67f49-dda0-5c4b-ac6e-85dcdf1eea83

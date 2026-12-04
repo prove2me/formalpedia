@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4a.Thm_GlobalTheory_CoverFrameMod_exists_isometry_of_cover
 -- name    : GlobalTheory.CoverFrameMod.exists_isometry_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:25:00.510515+00:00
 -- url     : https://prove2.me/theorems/de4aeb7c-b41c-5e61-b4c2-a84fa4c1100d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4a.Thm_GlobalTheory_QhtUnip_crd_mul_one_mat
 -- name    : GlobalTheory.QhtUnip.crd_mul_one_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:06.863197+00:00
 -- url     : https://prove2.me/theorems/bd4aaace-c6fe-55a8-bfe2-fea1a5aff85c

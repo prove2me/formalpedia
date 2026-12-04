@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f3.Thm_GlobalTheory_QuotRational_gram_of_quotMet
 -- name    : GlobalTheory.QuotRational.gram_of_quotMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:08.902921+00:00
 -- url     : https://prove2.me/theorems/eff3d1db-3047-581a-820a-8b3232ae3d67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_18.Thm_GlobalTheory_LevelUnique_exists_matrix
 -- name    : GlobalTheory.LevelUnique.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:36.216593+00:00
 -- url     : https://prove2.me/theorems/7618b95e-ea5f-5d3f-9f79-9eb9e873d577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4a.Thm_GlobalTheory_T_smoothVec_head_of_derivative_family
 -- name    : GlobalTheory.T.smoothVec_head_of_derivative_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:03:51.577489+00:00
 -- url     : https://prove2.me/theorems/564a5f4c-0961-5aed-9561-039f3ee36d03

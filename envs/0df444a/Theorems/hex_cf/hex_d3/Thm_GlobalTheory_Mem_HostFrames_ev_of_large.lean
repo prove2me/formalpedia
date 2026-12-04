@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d3.Thm_GlobalTheory_Mem_HostFrames_ev_of_large
 -- name    : GlobalTheory.Mem.HostFrames.ev_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:02.237086+00:00
 -- url     : https://prove2.me/theorems/cfd31f9f-dd2b-5076-a078-fd63b2a7c878

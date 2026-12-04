@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_15.Thm_Formalism_MainNotions_N_KTate_finX_rec
 -- name    : Formalism.MainNotions.N.KTate.finX_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:47:37.316987+00:00
 -- url     : https://prove2.me/theorems/75157f19-8620-517f-837b-d5f9ba1a6533

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_41.Thm_Formalism_FourierDecayAlt_P_CutSE_expansion_L2_of_decay_pairs
 -- name    : Formalism.FourierDecayAlt.P.CutSE.expansion_L2_of_decay_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:37.145159+00:00
 -- url     : https://prove2.me/theorems/92412462-689c-5f22-84b4-7a752c0d306b

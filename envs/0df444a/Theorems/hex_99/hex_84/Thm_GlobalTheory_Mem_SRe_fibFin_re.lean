@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_84.Thm_GlobalTheory_Mem_SRe_fibFin_re
 -- name    : GlobalTheory.Mem.SRe.fibFin_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:13:30.678175+00:00
 -- url     : https://prove2.me/theorems/9984e186-6611-59c0-a8f0-5c5b209b6b97

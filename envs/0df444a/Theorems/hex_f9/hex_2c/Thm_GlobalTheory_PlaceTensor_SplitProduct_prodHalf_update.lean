@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2c.Thm_GlobalTheory_PlaceTensor_SplitProduct_prodHalf_update
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.prodHalf_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:46.929494+00:00
 -- url     : https://prove2.me/theorems/f92c1ca5-a9fa-5700-9614-2ada89117465

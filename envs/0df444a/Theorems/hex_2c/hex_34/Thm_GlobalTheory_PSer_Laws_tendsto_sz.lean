@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_34.Thm_GlobalTheory_PSer_Laws_tendsto_sz
 -- name    : GlobalTheory.PSer.Laws.tendsto_sz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:44:07.269224+00:00
 -- url     : https://prove2.me/theorems/2c3447eb-8313-533d-8732-f72254bb98c0

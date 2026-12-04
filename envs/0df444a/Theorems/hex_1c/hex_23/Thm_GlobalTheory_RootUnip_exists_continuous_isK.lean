@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_23.Thm_GlobalTheory_RootUnip_exists_continuous_isK
 -- name    : GlobalTheory.RootUnip.exists_continuous_isK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:15:10.41262+00:00
 -- url     : https://prove2.me/theorems/1c23b0ee-d8fe-523c-90ba-8f767925cbf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fa.Thm_GlobalTheory_KapLat_clRel_equiv
 -- name    : GlobalTheory.KapLat.clRel_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:21.800823+00:00
 -- url     : https://prove2.me/theorems/3ffa8211-8501-5481-8b95-ce49d762f854

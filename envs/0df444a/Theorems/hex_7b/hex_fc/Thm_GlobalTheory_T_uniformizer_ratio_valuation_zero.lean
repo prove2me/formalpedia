@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fc.Thm_GlobalTheory_T_uniformizer_ratio_valuation_zero
 -- name    : GlobalTheory.T.uniformizer_ratio_valuation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:04.148303+00:00
 -- url     : https://prove2.me/theorems/7bfc1dea-dcd9-5078-a023-6ad2a8eef9f4

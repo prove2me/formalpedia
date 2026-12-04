@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4d.Thm_GlobalTheory_Mem_Df_toCx_linearIndependent
 -- name    : GlobalTheory.Mem.Df.toCx_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:39.543733+00:00
 -- url     : https://prove2.me/theorems/db4d3f0e-cbfd-5294-b19b-82c6d1711cbc

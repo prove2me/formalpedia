@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_cf.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_bijective_compactZmodDualityMap
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.bijective_compactZmodDualityMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:13.113312+00:00
 -- url     : https://prove2.me/theorems/03cf2e90-fd27-5608-89b7-40a1a394b862

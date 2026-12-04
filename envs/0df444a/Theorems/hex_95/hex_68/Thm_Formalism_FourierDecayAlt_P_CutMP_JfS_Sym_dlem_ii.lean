@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_68.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_dlem_ii
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.dlem_ii
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:38:39.873913+00:00
 -- url     : https://prove2.me/theorems/95689733-d735-5f87-8d9c-e98a100ef043

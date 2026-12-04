@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_93.Thm_GlobalTheory_PsCo_PcdConjLow_mem_K_of_rM
 -- name    : GlobalTheory.PsCo.PcdConjLow.mem_K_of_rM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:12.726143+00:00
 -- url     : https://prove2.me/theorems/01931926-9516-5c39-ac77-44b212451875

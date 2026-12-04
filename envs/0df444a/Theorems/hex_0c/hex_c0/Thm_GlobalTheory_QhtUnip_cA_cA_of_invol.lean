@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c0.Thm_GlobalTheory_QhtUnip_cA_cA_of_invol
 -- name    : GlobalTheory.QhtUnip.cA_cA_of_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:21.705042+00:00
 -- url     : https://prove2.me/theorems/0cc04791-21f9-5d75-a399-ba4a37ddc901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_28.Thm_GlobalTheory_Ker_AtRecord_isRelTraceOneIdempotentModTwo_hostElement
 -- name    : GlobalTheory.Ker.AtRecord.isRelTraceOneIdempotentModTwo_hostElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:35:07.405614+00:00
 -- url     : https://prove2.me/theorems/962806be-6f51-56f9-a466-5fcae701cfd0

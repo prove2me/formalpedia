@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f0.Thm_GlobalTheory_RealInd_Stages_unip_conj_refine
 -- name    : GlobalTheory.RealInd.Stages.unip_conj_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:54.710397+00:00
 -- url     : https://prove2.me/theorems/edf07aad-836b-5695-9787-e9a16bc3245f

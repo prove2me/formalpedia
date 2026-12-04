@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ae.Thm_GlobalTheory_T_integral_density_independent_projection
 -- name    : GlobalTheory.T.integral_density_independent_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:28:07.333464+00:00
 -- url     : https://prove2.me/theorems/36aeae0b-53b0-5c34-a32b-5a13199fe634

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_nelson_word_growth_estimate_5550a39dc0dd
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_nelson_word_growth_estimate_5550a39dc0dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:02:48.735718+00:00
 -- url     : https://prove2.me/theorems/318dc745-4188-5a93-a8ce-ff8c54a260ad

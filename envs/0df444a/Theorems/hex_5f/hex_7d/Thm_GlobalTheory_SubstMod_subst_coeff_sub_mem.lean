@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7d.Thm_GlobalTheory_SubstMod_subst_coeff_sub_mem
 -- name    : GlobalTheory.SubstMod.subst_coeff_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:11.818703+00:00
 -- url     : https://prove2.me/theorems/5f7d46d0-3911-5fa5-9bff-691558bd5980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9c.Thm_GlobalTheory_LoopC_rowsLift_fixX
 -- name    : GlobalTheory.LoopC.rowsLift_fixX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:48:26.349985+00:00
 -- url     : https://prove2.me/theorems/b99c6281-ac67-54e9-ad2d-83d25b97765c

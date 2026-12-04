@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_GlobalTheory_T_exists_adapted_similitude_data_at_prime
 -- name    : GlobalTheory.T.exists_adapted_similitude_data_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:29:13.058507+00:00
 -- url     : https://prove2.me/theorems/e971cce3-1c8a-5aa3-88b4-80efa284a5e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_90.Thm_GlobalTheory_ParRead_isParVec_of_isBlockVec
 -- name    : GlobalTheory.ParRead.isParVec_of_isBlockVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:33.798152+00:00
 -- url     : https://prove2.me/theorems/bf9050da-775e-5326-830c-c6fbd79249d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1a.Thm_GlobalTheory_Dict_ShortPoint_norm_mean_le
 -- name    : GlobalTheory.Dict.ShortPoint.norm_mean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:24:51.406551+00:00
 -- url     : https://prove2.me/theorems/f61a29d1-912c-5e72-9f5a-3cca9f89e70c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_52.Thm_GlobalTheory_RawLift_Eu_rightTranslatePairingOperator_hecke_relation
 -- name    : GlobalTheory.RawLift.Eu.rightTranslatePairingOperator_hecke_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:52.595323+00:00
 -- url     : https://prove2.me/theorems/2f52805c-5b54-5f0e-ad04-a8b408c28c19

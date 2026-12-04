@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_21.Thm_GlobalTheory_LiftCong_mem_idS_of_resS
 -- name    : GlobalTheory.LiftCong.mem_idS_of_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:58.450487+00:00
 -- url     : https://prove2.me/theorems/45212775-2656-56dc-b24a-eaf284ebb648

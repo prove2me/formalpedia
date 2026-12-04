@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e3.Thm_GlobalTheory_Mass_Transp_discModule_transport
 -- name    : GlobalTheory.Mass.Transp.discModule_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:35.425803+00:00
 -- url     : https://prove2.me/theorems/55e30819-e739-589a-b175-89deff57cc35

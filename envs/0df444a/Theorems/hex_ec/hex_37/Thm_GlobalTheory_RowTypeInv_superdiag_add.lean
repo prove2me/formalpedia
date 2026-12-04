@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_37.Thm_GlobalTheory_RowTypeInv_superdiag_add
 -- name    : GlobalTheory.RowTypeInv.superdiag_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:37.682941+00:00
 -- url     : https://prove2.me/theorems/ec3719af-4ce4-5ec0-8fc7-2f37a0a202d4

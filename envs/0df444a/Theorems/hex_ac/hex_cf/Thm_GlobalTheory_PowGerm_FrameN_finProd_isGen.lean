@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_PowGerm_FrameN_finProd_isGen
 -- name    : GlobalTheory.PowGerm.FrameN.finProd_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:28.453732+00:00
 -- url     : https://prove2.me/theorems/accf3a96-feb2-5bd9-b78e-4a3c056ec5c0

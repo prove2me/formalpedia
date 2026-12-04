@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_GlobalTheory_hInv_of_integral_killed_of_lower
 -- name    : GlobalTheory.hInv_of_integral_killed_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:05:29.833312+00:00
 -- url     : https://prove2.me/theorems/4955acc1-f776-5fe7-b0c4-14fb34fa3900

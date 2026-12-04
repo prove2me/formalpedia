@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6c.Thm_GlobalTheory_exists_multilinear_of_commuting_endAlgHom
 -- name    : GlobalTheory.exists_multilinear_of_commuting_endAlgHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:36:21.997577+00:00
 -- url     : https://prove2.me/theorems/ca6c0990-1c89-59a1-8b6c-901c2b207b0e

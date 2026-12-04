@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c4.Thm_GlobalTheory_PowGerm_boxGermSt_holds
 -- name    : GlobalTheory.PowGerm.boxGermSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:08:55.713494+00:00
 -- url     : https://prove2.me/theorems/b0c4bcc1-8538-56e2-9d9f-1c59f8e73586

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4f.Thm_GlobalTheory_PlaceValues_exists_ratMat
 -- name    : GlobalTheory.PlaceValues.exists_ratMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:49.891102+00:00
 -- url     : https://prove2.me/theorems/674fb59a-c79b-5766-bcb8-552b6901db04

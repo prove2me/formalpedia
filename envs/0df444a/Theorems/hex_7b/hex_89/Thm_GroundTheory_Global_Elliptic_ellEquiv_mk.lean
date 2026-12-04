@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_89.Thm_GroundTheory_Global_Elliptic_ellEquiv_mk
 -- name    : GroundTheory.Global.Elliptic.ellEquiv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:05.097631+00:00
 -- url     : https://prove2.me/theorems/7b89b6b8-0dea-514a-9c6f-0a37e191ea66

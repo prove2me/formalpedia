@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a9.Thm_GlobalTheory_PsCo_PcEF_HarishChandraWeightIntegral_card_split
 -- name    : GlobalTheory.PsCo.PcEF.HarishChandraWeightIntegral.card_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:23.521487+00:00
 -- url     : https://prove2.me/theorems/6ea97d1a-70f3-5f8f-bf6f-f66eee4cac56

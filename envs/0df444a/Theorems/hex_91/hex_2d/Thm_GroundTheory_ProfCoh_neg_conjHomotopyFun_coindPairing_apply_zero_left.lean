@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2d.Thm_GroundTheory_ProfCoh_neg_conjHomotopyFun_coindPairing_apply_zero_left
 -- name    : GroundTheory.ProfCoh.neg_conjHomotopyFun_coindPairing_apply_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:14.139214+00:00
 -- url     : https://prove2.me/theorems/912d9542-56f2-5c29-b779-cc1beb931beb

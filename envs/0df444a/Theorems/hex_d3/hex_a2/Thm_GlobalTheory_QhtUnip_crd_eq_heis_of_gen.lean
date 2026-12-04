@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a2.Thm_GlobalTheory_QhtUnip_crd_eq_heis_of_gen
 -- name    : GlobalTheory.QhtUnip.crd_eq_heis_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:00.504635+00:00
 -- url     : https://prove2.me/theorems/d3a2261d-913c-5042-992f-0cd3aa4809b6

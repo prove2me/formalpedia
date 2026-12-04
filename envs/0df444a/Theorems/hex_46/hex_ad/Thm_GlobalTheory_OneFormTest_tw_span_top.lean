@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ad.Thm_GlobalTheory_OneFormTest_tw_span_top
 -- name    : GlobalTheory.OneFormTest.tw_span_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:08.881782+00:00
 -- url     : https://prove2.me/theorems/46ade1e1-2381-5e46-bf9c-5096ebe05a19

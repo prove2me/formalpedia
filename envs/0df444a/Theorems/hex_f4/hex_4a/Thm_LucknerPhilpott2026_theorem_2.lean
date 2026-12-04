@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:04:23.802625+00:00
 -- url     : https://prove2.me/theorems/f44a7846-94aa-5e7e-9c3e-8333923e7d85
 -- title:
---   Luckner–Philpott Theorem 2: infinitely many translated unit sensitive Brier primes
+--   Luckner and Philpott Theorem 2: infinitely many translated unit sensitive Brier primes
 -- statement:
 --   Let $A$ and $B$ be the explicit $140$-digit numbers of Theorem 2 (they appear in the Lean statement). There are infinitely many primes $p$ of the form $p=Am+B$ with $m\ge0$ such that $p$ is $[0,\infty)$-translated unit sensitive and $p$ is a Brier number.
 --

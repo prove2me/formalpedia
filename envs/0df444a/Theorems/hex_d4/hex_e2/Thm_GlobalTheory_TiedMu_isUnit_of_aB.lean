@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e2.Thm_GlobalTheory_TiedMu_isUnit_of_aB
 -- name    : GlobalTheory.TiedMu.isUnit_of_aB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:11.56588+00:00
 -- url     : https://prove2.me/theorems/d4e2a402-64d6-5d64-8e64-297ef8127115

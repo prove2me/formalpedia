@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_GlobalTheory_T_pullAl_extension_field_of_fraction
 -- name    : GlobalTheory.T.pullAl_extension_field_of_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:39.148865+00:00
 -- url     : https://prove2.me/theorems/cba808bc-9a39-5c77-9473-37712c501dde

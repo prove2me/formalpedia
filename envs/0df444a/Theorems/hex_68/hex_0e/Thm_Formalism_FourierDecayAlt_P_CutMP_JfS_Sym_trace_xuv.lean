@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0e.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_trace_xuv
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.trace_xuv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:21:03.205813+00:00
 -- url     : https://prove2.me/theorems/680ed325-74ab-5e68-987f-866583f966f0

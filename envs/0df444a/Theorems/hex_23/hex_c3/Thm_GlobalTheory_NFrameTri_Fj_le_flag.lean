@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c3.Thm_GlobalTheory_NFrameTri_Fj_le_flag
 -- name    : GlobalTheory.NFrameTri.Fj_le_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:49.736511+00:00
 -- url     : https://prove2.me/theorems/23c3208f-b0a8-567a-861f-757bc8338027

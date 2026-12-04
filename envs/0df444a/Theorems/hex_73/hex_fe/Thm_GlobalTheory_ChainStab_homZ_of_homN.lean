@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fe.Thm_GlobalTheory_ChainStab_homZ_of_homN
 -- name    : GlobalTheory.ChainStab.homZ_of_homN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:05.280369+00:00
 -- url     : https://prove2.me/theorems/73fe2bf8-a74b-5714-9909-1a983ecac5b8

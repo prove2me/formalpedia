@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f1.Thm_GlobalTheory_ParHeckeSupp_numE_lt
 -- name    : GlobalTheory.ParHeckeSupp.numE_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:56.02499+00:00
 -- url     : https://prove2.me/theorems/34f1ed75-5c14-55ee-9ec8-22bef3ac1132

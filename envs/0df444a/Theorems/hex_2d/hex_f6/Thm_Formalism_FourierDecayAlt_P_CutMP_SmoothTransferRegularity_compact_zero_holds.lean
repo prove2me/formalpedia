@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f6.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_compact_zero_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.compact_zero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:13:07.63748+00:00
 -- url     : https://prove2.me/theorems/2df6bd76-9186-5f70-9ca0-2900b039d1a2

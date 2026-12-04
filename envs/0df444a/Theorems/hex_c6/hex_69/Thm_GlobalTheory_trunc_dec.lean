@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_69.Thm_GlobalTheory_trunc_dec
 -- name    : GlobalTheory.trunc_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:58.747529+00:00
 -- url     : https://prove2.me/theorems/c66924ae-1ef5-56b1-8ed5-dc1ba45bb823

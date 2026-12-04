@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_GlobalTheory_Reg_GenericFlagInj_emb_eq
 -- name    : GlobalTheory.Reg.GenericFlagInj.emb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:38.89473+00:00
 -- url     : https://prove2.me/theorems/39ce0c5a-8628-529a-8da3-ab2b6bae6c6e

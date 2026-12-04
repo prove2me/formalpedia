@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5b.Thm_GlobalTheory_PlaceFinHt_exists_pow_le_of_isMapOf
 -- name    : GlobalTheory.PlaceFinHt.exists_pow_le_of_isMapOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:41.952087+00:00
 -- url     : https://prove2.me/theorems/075b3ae5-d4cc-5bce-a11a-97e4252b9fa1

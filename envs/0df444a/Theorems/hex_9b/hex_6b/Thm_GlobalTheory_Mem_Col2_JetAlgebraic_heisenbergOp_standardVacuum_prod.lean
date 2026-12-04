@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6b.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_heisenbergOp_standardVacuum_prod
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.heisenbergOp_standardVacuum_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:59.201017+00:00
 -- url     : https://prove2.me/theorems/9b6b0fed-3d54-55d7-97d9-5ebec589a529

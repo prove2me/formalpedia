@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0a.Thm_GlobalTheory_Mem_R3_DTheta_hLevX_of
 -- name    : GlobalTheory.Mem.R3.DTheta.hLevX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:18.950484+00:00
 -- url     : https://prove2.me/theorems/960a00ca-3799-577f-acc7-19f1c9bc6a82

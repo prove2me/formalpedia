@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c0.Thm_GlobalTheory_JetScale_blockAct_diag
 -- name    : GlobalTheory.JetScale.blockAct_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:52.556491+00:00
 -- url     : https://prove2.me/theorems/afc0f8e5-ab13-5ede-b4ca-dda01d84778d

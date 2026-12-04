@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_63.hex_bb.Thm_GlobalTheory_SteepMult_CasDom_formT_herm
+-- name    : GlobalTheory.SteepMult.CasDom.formT_herm
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T11:21:02.572485+00:00
+-- url     : https://prove2.me/theorems/63bb258f-3f10-5f88-82d3-1e358e0be9e1
+-- title:
+--   Cas Dom: form T herm
+-- statement:
+--   The Cas Dom construction uses the form T herm property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CasimirSectionSumIdentity.lean#L108-L113
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CasimirSectionSumIdentity.lean#L108-L113
+
+import Mathlib
+import Definitions.hex_0d.hex_57.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrActApply
+import Definitions.hex_c1.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitaryTAct
+import Definitions.hex_4e.hex_61.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjointBlockOrthogonalityStatement
+import Definitions.hex_27.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CasimirSectionSumIdentity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions.TH Formalism.MainNotions.SchurIrreducible GlobalTheory.FockAlg GlobalTheory.SteepMult
+noncomputable section
+open GlobalTheory GlobalTheory.SteepMult GlobalTheory.SteepMult.CasDom
+variable {R S : ℕ} {W : Type} [AddCommGroup W] [Module ℂ W]
+
+theorem GlobalTheory.SteepMult.CasDom.formT_herm (k : ℕ) {actW : Mat R S →ₗ[ℂ] Module.End ℂ W} {B : W →ₗ⋆[ℂ] W →ₗ[ℂ] ℂ}
+    (hU : IsUnitary actW B) (Ψ Φ : (Fin k → NC R S) → W) : (formT k B Φ Ψ).re = (formT k B Ψ Φ).re := by sorry

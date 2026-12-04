@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4c.Thm_Formalism_FourierDecayAlt_P_polynomial_top
 -- name    : Formalism.FourierDecayAlt.P.polynomial_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:59.419615+00:00
 -- url     : https://prove2.me/theorems/154c3b44-0c1c-5793-acaf-3a066ddd9498

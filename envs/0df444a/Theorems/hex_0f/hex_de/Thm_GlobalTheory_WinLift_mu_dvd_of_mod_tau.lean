@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_de.Thm_GlobalTheory_WinLift_mu_dvd_of_mod_tau
 -- name    : GlobalTheory.WinLift.mu_dvd_of_mod_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:54.729596+00:00
 -- url     : https://prove2.me/theorems/0fde6b67-442c-5a83-978c-d0e9a9cd02c7

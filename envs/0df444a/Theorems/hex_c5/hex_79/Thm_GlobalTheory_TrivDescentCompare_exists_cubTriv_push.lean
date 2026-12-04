@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_79.Thm_GlobalTheory_TrivDescentCompare_exists_cubTriv_push
 -- name    : GlobalTheory.TrivDescentCompare.exists_cubTriv_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:48.56331+00:00
 -- url     : https://prove2.me/theorems/c579e991-a303-5e41-b81e-c1dbb33775bc

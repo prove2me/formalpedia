@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2e.Thm_GlobalTheory_T_tiltUntiltToComplexPAdic_basic_laws
 -- name    : GlobalTheory.T.tiltUntiltToComplexPAdic_basic_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:23:23.559078+00:00
 -- url     : https://prove2.me/theorems/092ef143-85bc-589b-afa6-8dd3c8b081e9

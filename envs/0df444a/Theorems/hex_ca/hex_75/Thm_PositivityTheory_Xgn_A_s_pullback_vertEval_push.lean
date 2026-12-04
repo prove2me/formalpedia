@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_75.Thm_PositivityTheory_Xgn_A_s_pullback_vertEval_push
 -- name    : PositivityTheory.Xgn.A_s_pullback.vertEval_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:42:38.825826+00:00
 -- url     : https://prove2.me/theorems/ca75bf3c-f79b-54fe-8b2c-6076e01c892d

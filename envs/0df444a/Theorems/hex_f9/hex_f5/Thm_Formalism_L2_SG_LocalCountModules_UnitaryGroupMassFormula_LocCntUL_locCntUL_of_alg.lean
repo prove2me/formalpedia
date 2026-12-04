@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f5.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_locCntUL_of_alg
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUL.locCntUL_of_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:42:20.153787+00:00
 -- url     : https://prove2.me/theorems/f9f59e29-0fe9-556a-99c0-92c4ab76f19a

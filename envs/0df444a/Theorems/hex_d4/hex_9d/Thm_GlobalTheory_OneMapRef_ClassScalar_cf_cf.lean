@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9d.Thm_GlobalTheory_OneMapRef_ClassScalar_cf_cf
 -- name    : GlobalTheory.OneMapRef.ClassScalar.cf_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:39.343478+00:00
 -- url     : https://prove2.me/theorems/d49d6fc5-7516-5994-8272-ee8d11726b63

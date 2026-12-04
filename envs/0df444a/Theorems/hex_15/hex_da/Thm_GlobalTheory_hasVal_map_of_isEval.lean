@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_da.Thm_GlobalTheory_hasVal_map_of_isEval
 -- name    : GlobalTheory.hasVal_map_of_isEval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:40:42.988043+00:00
 -- url     : https://prove2.me/theorems/15da4d0c-a952-5730-8931-f988dc0667d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_LiftDatComb_sum_mem_of_coeff
 -- name    : GlobalTheory.LiftDatComb.sum_mem_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:22.378434+00:00
 -- url     : https://prove2.me/theorems/e90fa933-7a87-5256-ad8d-abb3515e3dce

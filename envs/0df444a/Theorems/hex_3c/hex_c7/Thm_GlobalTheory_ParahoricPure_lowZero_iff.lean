@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c7.Thm_GlobalTheory_ParahoricPure_lowZero_iff
 -- name    : GlobalTheory.ParahoricPure.lowZero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:09.837532+00:00
 -- url     : https://prove2.me/theorems/3cc7a3a0-af64-52dc-9729-7b8cfcd3a808

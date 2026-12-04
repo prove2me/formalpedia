@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e4.Thm_GlobalTheory_UnramSpan_exists_teich
 -- name    : GlobalTheory.UnramSpan.exists_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:00:04.375399+00:00
 -- url     : https://prove2.me/theorems/81e4a3f8-2078-524d-8800-44c56752c186

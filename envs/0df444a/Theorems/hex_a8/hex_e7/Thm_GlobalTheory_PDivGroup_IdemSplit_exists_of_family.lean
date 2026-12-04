@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_GlobalTheory_PDivGroup_IdemSplit_exists_of_family
 -- name    : GlobalTheory.PDivGroup.IdemSplit.exists_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:30.255585+00:00
 -- url     : https://prove2.me/theorems/a8e737de-d4b0-52ee-a32d-e298daaee801

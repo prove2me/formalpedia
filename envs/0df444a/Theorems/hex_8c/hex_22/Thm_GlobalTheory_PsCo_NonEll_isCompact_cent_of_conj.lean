@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_22.Thm_GlobalTheory_PsCo_NonEll_isCompact_cent_of_conj
 -- name    : GlobalTheory.PsCo.NonEll.isCompact_cent_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:20.384542+00:00
 -- url     : https://prove2.me/theorems/8c2285f7-984d-57a9-a16a-9600da5193e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c4.Thm_GlobalTheory_Mem_SymChar_hA_mem_wInt
 -- name    : GlobalTheory.Mem.SymChar.hA_mem_wInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:28.933025+00:00
 -- url     : https://prove2.me/theorems/d4c49bf5-df79-51ee-ba3b-9fc8ca1050d0

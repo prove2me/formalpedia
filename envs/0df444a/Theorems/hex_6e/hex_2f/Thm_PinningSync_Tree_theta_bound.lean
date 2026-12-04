@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2f.Thm_PinningSync_Tree_theta_bound
 -- name    : PinningSync.Tree.theta_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:19:58.231244+00:00
 -- url     : https://prove2.me/theorems/6e2f84b5-075d-4693-85de-23bfa5b53fe7

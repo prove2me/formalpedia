@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d2.Thm_GlobalTheory_PlaceOrbit_exists_hom_of_dense
 -- name    : GlobalTheory.PlaceOrbit.exists_hom_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:06.190106+00:00
 -- url     : https://prove2.me/theorems/41d25e65-fda5-53de-8057-c41e545b036c

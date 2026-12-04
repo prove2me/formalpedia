@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2a.Thm_SiegelEisensteinSeries_Grp_mem_parS_siegelS
 -- name    : SiegelEisensteinSeries.Grp.mem_parS_siegelS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:26.989956+00:00
 -- url     : https://prove2.me/theorems/bd2ac519-20d0-524c-80f9-36878cc01ccf

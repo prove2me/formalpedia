@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0c.Thm_GlobalTheory_FlatLine_ConstSec_deg_eq
 -- name    : GlobalTheory.FlatLine.ConstSec.deg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:23:54.554048+00:00
 -- url     : https://prove2.me/theorems/600c27be-4ddb-5eca-80bb-ef657095937e

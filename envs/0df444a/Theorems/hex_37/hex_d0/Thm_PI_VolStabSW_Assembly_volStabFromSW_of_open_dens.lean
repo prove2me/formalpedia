@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d0.Thm_PI_VolStabSW_Assembly_volStabFromSW_of_open_dens
 -- name    : PI.VolStabSW.Assembly.volStabFromSW_of_open_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:40:12.269067+00:00
 -- url     : https://prove2.me/theorems/37d0614c-fc25-4c57-ab4a-de816f5b0025

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b9.Thm_ExtraConsensus_Sublinear_proposition_2_1
 -- name    : ExtraConsensus.Sublinear.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:17:42.325228+00:00
 -- url     : https://prove2.me/theorems/8eb91065-503f-42ee-9866-15ad909c20a8

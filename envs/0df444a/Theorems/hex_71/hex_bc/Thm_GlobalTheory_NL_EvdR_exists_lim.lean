@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bc.Thm_GlobalTheory_NL_EvdR_exists_lim
 -- name    : GlobalTheory.NL.EvdR.exists_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:19.434243+00:00
 -- url     : https://prove2.me/theorems/71bc69e9-5905-5758-bc2d-c5b8042d1ff9

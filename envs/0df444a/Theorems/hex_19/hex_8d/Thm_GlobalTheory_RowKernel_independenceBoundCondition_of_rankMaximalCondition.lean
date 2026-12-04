@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8d.Thm_GlobalTheory_RowKernel_independenceBoundCondition_of_rankMaximalCondition
 -- name    : GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T06:16:36.544491+00:00
 -- url     : https://prove2.me/theorems/198dedcc-da45-5222-b0ae-52ad9c384a19

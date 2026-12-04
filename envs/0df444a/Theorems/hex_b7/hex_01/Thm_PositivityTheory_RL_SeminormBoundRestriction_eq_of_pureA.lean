@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_01.Thm_PositivityTheory_RL_SeminormBoundRestriction_eq_of_pureA
 -- name    : PositivityTheory.RL.SeminormBoundRestriction.eq_of_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:34:45.740143+00:00
 -- url     : https://prove2.me/theorems/b701983e-0ccc-594f-bc98-141613684c20

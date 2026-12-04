@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.cutSH_sliceStepHer_of_sfg
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T13:33:07.960331+00:00
+-- url     : https://prove2.me/submissions/3ce4c150-c0b8-4c95-a7cb-2662f05615f2
+
+import Definitions.hex_dd.hex_ca.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHAsm
+import Definitions.hex_d2.hex_2c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHFamJFOK
+import Definitions.hex_d3.hex_d5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHFamAlg
+import Definitions.hex_9b.hex_e6.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHRepLin
+import Definitions.hex_4f.hex_6b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHCellTie
+import Definitions.hex_7d.hex_03.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHSliceFamJF
+import Definitions.hex_e5.hex_8f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHOpClosed
+import Definitions.hex_06.hex_97.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHBTl
+import Definitions.hex_61.hex_b4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHUUiw
+import Definitions.hex_d0.hex_ac.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PTieAll
+import Definitions.hex_8a.hex_5c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHSliceFamGood
+import Definitions.hex_bd.hex_2d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSHChk
+import Theorems.hex_a6.hex_c8.Thm_Formalism_FourierDecayAlt_P_CutSH_family_algebraic
+import Theorems.hex_88.hex_83.Thm_Formalism_FourierDecayAlt_P_CutSH_family_orbital_valid
+import Theorems.hex_f3.hex_c0.Thm_Formalism_FourierDecayAlt_P_CutSH_representation_linear
+import Theorems.hex_71.hex_b8.Thm_Formalism_FourierDecayAlt_P_CutSH_sliceStepHer_of
+import Theorems.hex_b0.hex_3e.Thm_Formalism_FourierDecayAlt_P_CutSH_slice_family_orbital
+import Theorems.hex_9d.hex_d7.Thm_Formalism_FourierDecayAlt_P_boundary_torus_adjoin
+import Theorems.hex_06.hex_96.Thm_Formalism_FourierDecayAlt_P_cell_compatibility_identity
+import Theorems.hex_6f.hex_09.Thm_Formalism_FourierDecayAlt_P_operator_class_closed
+import Theorems.hex_6d.hex_b8.Thm_Formalism_FourierDecayAlt_P_unipotent_scalar_identity
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution (h7 : CutSH.SliceFamGood) : PTie.SliceStepHer :=
+  CutSH.sliceStepHer_of CutSH.family_orbital_valid CutSH.family_algebraic CutSH.representation_linear
+    cell_compatibility_identity h7 CutSH.slice_family_orbital operator_class_closed boundary_torus_adjoin
+    unipotent_scalar_identity
+end Formalism.FourierDecayAlt.P

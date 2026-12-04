@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_35.Thm_GlobalTheory_T_exists_compatible_pDivGroup_level_coordinates
 -- name    : GlobalTheory.T.exists_compatible_pDivGroup_level_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:17.169956+00:00
 -- url     : https://prove2.me/theorems/3e35928c-db8a-5c8e-a545-c846a76172c9

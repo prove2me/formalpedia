@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cc.Thm_GlobalTheory_LevGeo_level_mul_two_div
 -- name    : GlobalTheory.LevGeo.level_mul_two_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:03:06.648011+00:00
 -- url     : https://prove2.me/theorems/35ccf52f-8010-5e98-8842-614c92965442

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_59.Thm_PositivityTheory_SiegelWeilFormula_Holtb_negConj_mem
 -- name    : PositivityTheory.SiegelWeilFormula.Holtb.negConj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:17.893815+00:00
 -- url     : https://prove2.me/theorems/91595ea4-3ce4-5659-a93d-6a15a04f4c04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_af.Thm_GlobalTheory_MovedFrames_z_mem_orth
 -- name    : GlobalTheory.MovedFrames.z_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:23.398924+00:00
 -- url     : https://prove2.me/theorems/4cafd340-36ae-522f-aa2a-59dfcc0baa40

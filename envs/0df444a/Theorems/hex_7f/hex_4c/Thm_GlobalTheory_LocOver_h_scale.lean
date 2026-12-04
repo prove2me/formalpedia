@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4c.Thm_GlobalTheory_LocOver_h_scale
 -- name    : GlobalTheory.LocOver.h_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:49.576129+00:00
 -- url     : https://prove2.me/theorems/7f4cb1d8-3572-5a3c-baf9-2e20e6105d08

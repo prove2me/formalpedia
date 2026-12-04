@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_GlobalTheory_contCone_bc_of_qcqs
 -- name    : GlobalTheory.contCone_bc_of_qcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:37.345814+00:00
 -- url     : https://prove2.me/theorems/391577bc-398c-5634-a8fc-2b58707a1d0c

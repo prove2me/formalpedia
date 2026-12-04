@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_de.Thm_GlobalTheory_LevelDatum_exists_datum
 -- name    : GlobalTheory.LevelDatum.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:30.241416+00:00
 -- url     : https://prove2.me/theorems/f9dee073-7501-5295-885b-c9d9b1cb1c09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_66.Thm_Formalism_FourierDecayAlt_P5_HerD_compact_kernel_le_good_domain
 -- name    : Formalism.FourierDecayAlt.P5.HerD.compact_kernel_le_good_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:07:07.880186+00:00
 -- url     : https://prove2.me/theorems/60668747-5873-5649-8233-9865e468071c

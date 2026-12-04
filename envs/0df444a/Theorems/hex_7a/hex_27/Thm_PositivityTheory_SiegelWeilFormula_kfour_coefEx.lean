@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_27.Thm_PositivityTheory_SiegelWeilFormula_kfour_coefEx
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.coefEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:14:01.323402+00:00
 -- url     : https://prove2.me/theorems/7a276128-aa3f-583a-8dc0-e43dfb3ef4b7

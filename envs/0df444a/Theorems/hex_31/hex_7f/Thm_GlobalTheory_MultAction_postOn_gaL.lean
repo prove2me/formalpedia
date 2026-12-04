@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7f.Thm_GlobalTheory_MultAction_postOn_gaL
 -- name    : GlobalTheory.MultAction.postOn_gaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:22.471187+00:00
 -- url     : https://prove2.me/theorems/317f2983-0de2-55b1-b355-e9dbcce923c7

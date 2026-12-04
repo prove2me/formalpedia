@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6f.Thm_PositivityTheory_ThKEst_W_pf_eq_prod
 -- name    : PositivityTheory.ThKEst.W.pf_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:35.384833+00:00
 -- url     : https://prove2.me/theorems/726faaa3-3d5a-50f3-a83b-116e45c7bc29

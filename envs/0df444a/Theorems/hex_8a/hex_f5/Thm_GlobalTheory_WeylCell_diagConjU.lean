@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f5.Thm_GlobalTheory_WeylCell_diagConjU
 -- name    : GlobalTheory.WeylCell.diagConjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:37.122888+00:00
 -- url     : https://prove2.me/theorems/8af56713-4240-5c95-9f34-d4b974d01a87

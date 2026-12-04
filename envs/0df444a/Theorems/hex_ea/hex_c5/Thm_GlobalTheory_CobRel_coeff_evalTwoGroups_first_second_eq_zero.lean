@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c5.Thm_GlobalTheory_CobRel_coeff_evalTwoGroups_first_second_eq_zero
 -- name    : GlobalTheory.CobRel.coeff_evalTwoGroups_first_second_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:23.044666+00:00
 -- url     : https://prove2.me/theorems/eac5ff73-e007-5953-9d8f-b33c5b7e1c3e

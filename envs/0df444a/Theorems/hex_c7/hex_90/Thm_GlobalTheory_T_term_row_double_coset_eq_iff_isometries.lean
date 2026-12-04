@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_90.Thm_GlobalTheory_T_term_row_double_coset_eq_iff_isometries
 -- name    : GlobalTheory.T.term_row_double_coset_eq_iff_isometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:06:07.826747+00:00
 -- url     : https://prove2.me/theorems/c790c00c-fb7c-5902-b7cf-3008764443bc

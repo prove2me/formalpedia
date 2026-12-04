@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9e.Thm_GlobalTheory_CompHt_isCompHeight_compHeight
 -- name    : GlobalTheory.CompHt.isCompHeight_compHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:26:32.038026+00:00
 -- url     : https://prove2.me/theorems/559e7fcd-3530-5cff-89e4-169d6ead091c

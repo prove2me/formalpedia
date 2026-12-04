@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_12.Thm_PositivityTheory_Rg_Sw_LC_nullStable
 -- name    : PositivityTheory.Rg.Sw.LC.nullStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:07.197571+00:00
 -- url     : https://prove2.me/theorems/c8128365-f5a4-5763-9944-f7b91d73a402

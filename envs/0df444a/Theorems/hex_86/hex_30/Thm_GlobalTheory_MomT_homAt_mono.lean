@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_30.Thm_GlobalTheory_MomT_homAt_mono
 -- name    : GlobalTheory.MomT.homAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:41.809481+00:00
 -- url     : https://prove2.me/theorems/8630e54c-b184-5d90-aa06-687002a9c7f6

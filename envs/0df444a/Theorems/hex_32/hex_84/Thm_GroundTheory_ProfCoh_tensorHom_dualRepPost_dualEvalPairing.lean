@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_84.Thm_GroundTheory_ProfCoh_tensorHom_dualRepPost_dualEvalPairing
 -- name    : GroundTheory.ProfCoh.tensorHom_dualRepPost_dualEvalPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:16.173764+00:00
 -- url     : https://prove2.me/theorems/328479cb-2233-5501-bb25-eaf273295ac9

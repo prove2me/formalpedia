@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fa.Thm_GlobalTheory_UnrChar_main
 -- name    : GlobalTheory.UnrChar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:21:53.913152+00:00
 -- url     : https://prove2.me/theorems/f2fa4107-e3d9-56d4-89d1-52cbf1e7cbf8

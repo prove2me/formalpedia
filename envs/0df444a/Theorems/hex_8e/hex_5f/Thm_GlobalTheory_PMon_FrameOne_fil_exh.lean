@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5f.Thm_GlobalTheory_PMon_FrameOne_fil_exh
 -- name    : GlobalTheory.PMon.FrameOne.fil_exh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:19:53.63348+00:00
 -- url     : https://prove2.me/theorems/8e5f2571-3faf-5133-9ac5-f1227b1c29ee

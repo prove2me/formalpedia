@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f9.Thm_GlobalTheory_PrescribedPoints_zeroLattice_subsingleton
 -- name    : GlobalTheory.PrescribedPoints.zeroLattice_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:39:03.100682+00:00
 -- url     : https://prove2.me/theorems/65f94f97-54bd-530c-bd7c-1b6e0729b27f

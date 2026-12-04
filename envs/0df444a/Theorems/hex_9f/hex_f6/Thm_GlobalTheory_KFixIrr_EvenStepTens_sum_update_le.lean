@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f6.Thm_GlobalTheory_KFixIrr_EvenStepTens_sum_update_le
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.sum_update_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:02.103428+00:00
 -- url     : https://prove2.me/theorems/9ff66131-d58b-54d5-b697-405a6261e69c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_AbB_vanish
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:45.651233+00:00
 -- url     : https://prove2.me/theorems/8c447f82-3a06-5559-ad9b-ce1ed9a96e7a

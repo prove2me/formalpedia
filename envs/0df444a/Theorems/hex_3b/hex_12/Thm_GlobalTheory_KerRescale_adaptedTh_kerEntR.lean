@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_12.Thm_GlobalTheory_KerRescale_adaptedTh_kerEntR
 -- name    : GlobalTheory.KerRescale.adaptedTh_kerEntR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:44.171806+00:00
 -- url     : https://prove2.me/theorems/3b124f92-293c-5a53-8573-f2efd4e0a71b

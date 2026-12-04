@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c6.Thm_GlobalTheory_CompanionTheory_EisDict_finPart_finOne_smul
 -- name    : GlobalTheory.CompanionTheory.EisDict.finPart_finOne_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:54.394994+00:00
 -- url     : https://prove2.me/theorems/4fc64dbb-7399-5f72-9d44-f2c72aecb750

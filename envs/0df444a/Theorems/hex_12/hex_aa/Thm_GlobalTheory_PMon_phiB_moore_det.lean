@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_aa.Thm_GlobalTheory_PMon_phiB_moore_det
 -- name    : GlobalTheory.PMon.phiB_moore_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:57.27448+00:00
 -- url     : https://prove2.me/theorems/12aa79a3-e104-582d-af46-d62850c1adac

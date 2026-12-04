@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_PositivityTheory_HtPt_Ce_evA_spec
 -- name    : PositivityTheory.HtPt.Ce.evA_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:37.62569+00:00
 -- url     : https://prove2.me/theorems/054ba3ee-76a4-58fa-b1a2-9782203f9b0e

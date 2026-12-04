@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_43.Thm_GlobalTheory_RepCompare_gcd_smul_mem
 -- name    : GlobalTheory.RepCompare.gcd_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:54.115952+00:00
 -- url     : https://prove2.me/theorems/a4432f63-713e-5aa2-a164-0efdc4599f0b

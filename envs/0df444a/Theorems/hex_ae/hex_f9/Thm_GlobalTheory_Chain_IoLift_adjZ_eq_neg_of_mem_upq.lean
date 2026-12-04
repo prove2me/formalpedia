@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f9.Thm_GlobalTheory_Chain_IoLift_adjZ_eq_neg_of_mem_upq
 -- name    : GlobalTheory.Chain.IoLift.adjZ_eq_neg_of_mem_upq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:16:35.326482+00:00
 -- url     : https://prove2.me/theorems/aef9adc3-d959-513e-912d-bd5c52636fcd

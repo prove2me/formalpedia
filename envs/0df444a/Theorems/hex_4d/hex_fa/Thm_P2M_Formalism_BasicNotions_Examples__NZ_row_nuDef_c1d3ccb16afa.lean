@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fa.Thm_P2M_Formalism_BasicNotions_Examples__NZ_row_nuDef_c1d3ccb16afa
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_row_nuDef_c1d3ccb16afa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:54.135535+00:00
 -- url     : https://prove2.me/theorems/4dfa8600-e7f5-5371-a136-8fb5f1849cf9

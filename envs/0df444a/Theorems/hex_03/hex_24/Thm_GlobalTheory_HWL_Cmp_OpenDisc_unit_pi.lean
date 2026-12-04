@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_24.Thm_GlobalTheory_HWL_Cmp_OpenDisc_unit_pi
 -- name    : GlobalTheory.HWL.Cmp.OpenDisc.unit_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:08:27.513684+00:00
 -- url     : https://prove2.me/theorems/03245fc6-8d55-5cf5-9f50-eea00f4fb16d

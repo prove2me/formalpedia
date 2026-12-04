@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2e.Thm_GlobalTheory_QhtUnip_ApproxBdd_sum_tmul_mem_bddA
 -- name    : GlobalTheory.QhtUnip.ApproxBdd.sum_tmul_mem_bddA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:08.151767+00:00
 -- url     : https://prove2.me/theorems/412e49f0-b2a9-5ca4-8cdf-e36220e833da

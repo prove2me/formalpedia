@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e5.Thm_GlobalTheory_Mem_SymFrameRed_g_Wq
 -- name    : GlobalTheory.Mem.SymFrameRed.g_Wq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:23.722667+00:00
 -- url     : https://prove2.me/theorems/7fe5e790-506e-5f52-9a38-3a7f9285eede

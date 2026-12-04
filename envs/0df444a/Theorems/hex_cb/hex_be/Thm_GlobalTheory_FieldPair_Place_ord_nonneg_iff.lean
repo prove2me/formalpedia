@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_be.Thm_GlobalTheory_FieldPair_Place_ord_nonneg_iff
 -- name    : GlobalTheory.FieldPair.Place.ord_nonneg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:41.975563+00:00
 -- url     : https://prove2.me/theorems/cbbe095f-619a-5fd5-b95e-2f9156935348

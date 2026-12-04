@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_conj_mem_wildSub
 -- name    : GlobalTheory.CompanionTheory.ExSubLeaf.conj_mem_wildSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:06.807594+00:00
 -- url     : https://prove2.me/theorems/fe9ac9e7-1089-51c5-8493-da14da2bc8ef

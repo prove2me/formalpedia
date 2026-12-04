@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_bb.Thm_GlobalTheory_PosOneIntegral_bilPos_iff_isPos
 -- name    : GlobalTheory.PosOneIntegral.bilPos_iff_isPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:28.844703+00:00
 -- url     : https://prove2.me/theorems/34bb308e-2317-54be-b2b7-673e6f249b23

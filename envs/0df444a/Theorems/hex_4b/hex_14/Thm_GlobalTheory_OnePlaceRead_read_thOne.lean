@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_14.Thm_GlobalTheory_OnePlaceRead_read_thOne
 -- name    : GlobalTheory.OnePlaceRead.read_thOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:48:02.605234+00:00
 -- url     : https://prove2.me/theorems/4b148f3e-cc65-5ab7-a92e-524bc8ab5323

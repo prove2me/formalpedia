@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_98.Thm_GlobalTheory_CovDom_norm_cjR_restrict
 -- name    : GlobalTheory.CovDom.norm_cjR_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:27:39.437622+00:00
 -- url     : https://prove2.me/theorems/d0989d41-1d3d-5832-9641-122c52d11720

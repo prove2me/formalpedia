@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_55.Thm_GlobalTheory_VacuumChar_actO_fin
 -- name    : GlobalTheory.VacuumChar.actO_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:45.162656+00:00
 -- url     : https://prove2.me/theorems/7355cdb8-f1e2-5217-826f-85d2a93bc29e

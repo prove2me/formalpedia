@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f2.Thm_GlobalTheory_ConjCrys_mapRep_conj
 -- name    : GlobalTheory.ConjCrys.mapRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:17.620094+00:00
 -- url     : https://prove2.me/theorems/b3f21dcb-21cf-5917-9cad-388107e0ce03

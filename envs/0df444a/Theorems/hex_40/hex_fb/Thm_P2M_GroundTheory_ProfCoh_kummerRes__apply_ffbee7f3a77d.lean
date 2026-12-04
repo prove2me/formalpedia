@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fb.Thm_P2M_GroundTheory_ProfCoh_kummerRes__apply_ffbee7f3a77d
 -- name    : P2M_GroundTheory_ProfCoh_kummerRes__apply_ffbee7f3a77d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:17.812176+00:00
 -- url     : https://prove2.me/theorems/40fbefab-37ec-548b-b83a-887816ac7072

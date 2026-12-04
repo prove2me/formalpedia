@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_72.Thm_GroundTheory_ProfCoh_dualRepPost_hom_apply
 -- name    : GroundTheory.ProfCoh.dualRepPost_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:13.839307+00:00
 -- url     : https://prove2.me/theorems/be72cb7f-ecbd-57fe-8546-ca690fe8e2f3

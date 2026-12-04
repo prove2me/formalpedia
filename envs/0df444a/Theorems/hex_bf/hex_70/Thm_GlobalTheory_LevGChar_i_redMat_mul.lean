@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_70.Thm_GlobalTheory_LevGChar_i_redMat_mul
 -- name    : GlobalTheory.LevGChar.i_redMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:57.727123+00:00
 -- url     : https://prove2.me/theorems/bf701abc-7a00-5ffc-9e90-60744be51dd7

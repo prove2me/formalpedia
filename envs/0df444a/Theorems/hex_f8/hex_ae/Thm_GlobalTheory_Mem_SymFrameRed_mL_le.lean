@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ae.Thm_GlobalTheory_Mem_SymFrameRed_mL_le
 -- name    : GlobalTheory.Mem.SymFrameRed.mL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:57:03.387699+00:00
 -- url     : https://prove2.me/theorems/f8aefcd2-865b-5e01-8f38-1f522fee49a3

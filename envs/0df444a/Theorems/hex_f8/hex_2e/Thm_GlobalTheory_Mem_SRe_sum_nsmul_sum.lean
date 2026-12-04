@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_GlobalTheory_Mem_SRe_sum_nsmul_sum
 -- name    : GlobalTheory.Mem.SRe.sum_nsmul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:17.714482+00:00
 -- url     : https://prove2.me/theorems/f82e7ed8-a7f9-5776-98b1-993fcda4117e

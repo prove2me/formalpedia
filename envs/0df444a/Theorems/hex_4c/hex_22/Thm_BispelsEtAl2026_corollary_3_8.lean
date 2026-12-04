@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:35.366772+00:00
 -- url     : https://prove2.me/theorems/4c22a195-8b99-5d59-8680-64a651354de3
 -- title:
---   Infinitely many $b$-repdigit Riesel numbers for $b>509203$
+--   Infinitely many b-repdigit Riesel numbers for b > 509203
 -- statement:
 --   For every integer $b>509203$, the set of numbers $N$ that are $b$-repdigits ($N=d_b^{(t)}$, $0<d<b$, $t\ge1$) and Riesel numbers is infinite.
 --

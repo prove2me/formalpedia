@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d5.Thm_GlobalTheory_RawLift_CoefLeft_ip_eq_of_sq
 -- name    : GlobalTheory.RawLift.CoefLeft.ip_eq_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:06:20.150564+00:00
 -- url     : https://prove2.me/theorems/3cd5fdc3-4ed2-5f36-80cb-91535728b8f2

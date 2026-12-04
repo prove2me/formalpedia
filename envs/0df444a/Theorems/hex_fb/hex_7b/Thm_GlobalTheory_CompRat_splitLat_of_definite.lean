@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7b.Thm_GlobalTheory_CompRat_splitLat_of_definite
 -- name    : GlobalTheory.CompRat.splitLat_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:37.195616+00:00
 -- url     : https://prove2.me/theorems/fb7bb52d-7c56-582b-a579-9df79266f416

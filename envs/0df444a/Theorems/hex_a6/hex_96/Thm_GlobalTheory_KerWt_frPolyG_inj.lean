@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_96.Thm_GlobalTheory_KerWt_frPolyG_inj
 -- name    : GlobalTheory.KerWt.frPolyG_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:28.676666+00:00
 -- url     : https://prove2.me/theorems/a6962725-2840-59d8-837e-982be1f56f02

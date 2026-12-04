@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ae.Thm_GlobalTheory_PerRed_petersson_eq_sum_restrict
 -- name    : GlobalTheory.PerRed.petersson_eq_sum_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:59.566667+00:00
 -- url     : https://prove2.me/theorems/b1ae927e-18ac-53da-89f3-54136a29f750

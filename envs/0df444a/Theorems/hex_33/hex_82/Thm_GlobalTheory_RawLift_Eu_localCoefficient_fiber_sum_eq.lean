@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_82.Thm_GlobalTheory_RawLift_Eu_localCoefficient_fiber_sum_eq
 -- name    : GlobalTheory.RawLift.Eu.localCoefficient_fiber_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:26.497706+00:00
 -- url     : https://prove2.me/theorems/3382248d-a9db-5dda-ac00-b9d8e2f0e1f6

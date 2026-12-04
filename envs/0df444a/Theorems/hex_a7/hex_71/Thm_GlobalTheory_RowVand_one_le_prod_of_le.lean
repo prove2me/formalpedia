@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_71.Thm_GlobalTheory_RowVand_one_le_prod_of_le
 -- name    : GlobalTheory.RowVand.one_le_prod_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:57.209622+00:00
 -- url     : https://prove2.me/theorems/a771f18b-470c-5aae-a563-8bfbf5d3bd9f

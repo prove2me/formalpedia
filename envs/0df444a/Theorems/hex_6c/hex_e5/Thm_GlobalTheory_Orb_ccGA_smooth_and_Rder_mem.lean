@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e5.Thm_GlobalTheory_Orb_ccGA_smooth_and_Rder_mem
 -- name    : GlobalTheory.Orb.ccGA_smooth_and_Rder_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:09.073482+00:00
 -- url     : https://prove2.me/theorems/6ce52f2b-d845-5307-93d8-1f71d459f7de

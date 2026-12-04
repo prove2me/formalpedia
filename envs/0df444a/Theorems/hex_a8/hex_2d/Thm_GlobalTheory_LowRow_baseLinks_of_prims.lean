@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2d.Thm_GlobalTheory_LowRow_baseLinks_of_prims
 -- name    : GlobalTheory.LowRow.baseLinks_of_prims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:15.730543+00:00
 -- url     : https://prove2.me/theorems/a82d7e0d-fb13-58eb-ad56-60dc41eca5c4

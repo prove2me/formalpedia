@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5c.Thm_GlobalTheory_ExpImage_EpsSolve_main
 -- name    : GlobalTheory.ExpImage.EpsSolve.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:22.93534+00:00
 -- url     : https://prove2.me/theorems/6b5c7342-fa8e-5c5b-8277-14782990a5b4

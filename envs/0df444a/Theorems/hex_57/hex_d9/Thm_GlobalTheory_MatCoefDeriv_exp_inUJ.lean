@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d9.Thm_GlobalTheory_MatCoefDeriv_exp_inUJ
 -- name    : GlobalTheory.MatCoefDeriv.exp_inUJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:02.536834+00:00
 -- url     : https://prove2.me/theorems/57d992dc-2de2-5a24-bdfe-483ae0d21e88

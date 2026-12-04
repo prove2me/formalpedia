@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8e.Thm_P2M_GlobalTheory_trunc__eval_dvd_of_order_0eeb397a09d2
 -- name    : P2M_GlobalTheory_trunc__eval_dvd_of_order_0eeb397a09d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:15.606487+00:00
 -- url     : https://prove2.me/theorems/fd8e64e9-3426-5e6f-bb34-e0ce36e6ac69

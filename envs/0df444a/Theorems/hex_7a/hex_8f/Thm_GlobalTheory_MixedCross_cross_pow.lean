@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8f.Thm_GlobalTheory_MixedCross_cross_pow
 -- name    : GlobalTheory.MixedCross.cross_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:50:54.908488+00:00
 -- url     : https://prove2.me/theorems/7a8f15f1-5dda-5f4e-8031-81723ced13dc

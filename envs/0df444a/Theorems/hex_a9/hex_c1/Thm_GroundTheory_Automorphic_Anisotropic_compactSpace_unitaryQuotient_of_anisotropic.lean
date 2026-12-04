@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c1.Thm_GroundTheory_Automorphic_Anisotropic_compactSpace_unitaryQuotient_of_anisotropic
 -- name    : GroundTheory.Automorphic.Anisotropic.compactSpace_unitaryQuotient_of_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:42:24.946382+00:00
 -- url     : https://prove2.me/theorems/a9c185c6-e375-578a-82f8-ce8073223eed

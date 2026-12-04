@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ed.Thm_Formalism_FourierDecayAlt_P5_HerD_good_domain_plane_wave
 -- name    : Formalism.FourierDecayAlt.P5.HerD.good_domain_plane_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:06:41.656247+00:00
 -- url     : https://prove2.me/theorems/8deddda4-9655-5cd5-897f-79f10e294681

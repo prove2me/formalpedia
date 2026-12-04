@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b4.Thm_Formalism_IndefR_Eqv_KerDiag_comm_pureTensorO
 -- name    : Formalism.IndefR.Eqv.KerDiag.comm_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:44:42.708663+00:00
 -- url     : https://prove2.me/theorems/5cb4f65b-a571-5efd-a0d0-8ce45766469e

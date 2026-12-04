@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ca.Thm_GlobalTheory_NL_GradedLat_graded_Lat
 -- name    : GlobalTheory.NL.GradedLat.graded_Lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:42:43.230882+00:00
 -- url     : https://prove2.me/theorems/62ca596c-5cfc-55d0-90e0-e7fc795a94db

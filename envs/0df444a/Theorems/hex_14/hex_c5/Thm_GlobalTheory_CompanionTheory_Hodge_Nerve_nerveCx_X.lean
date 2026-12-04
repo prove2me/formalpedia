@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_nerveCx_X
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.nerveCx_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:10.159709+00:00
 -- url     : https://prove2.me/theorems/14c51190-3c2d-5f51-9260-d9150e6db2dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ea.Thm_GlobalTheory_MomT_Heis_alpha_opU_mul
 -- name    : GlobalTheory.MomT.Heis.alpha_opU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:50.725566+00:00
 -- url     : https://prove2.me/theorems/4feac2ff-0dd7-5cda-9863-337bcee9415f

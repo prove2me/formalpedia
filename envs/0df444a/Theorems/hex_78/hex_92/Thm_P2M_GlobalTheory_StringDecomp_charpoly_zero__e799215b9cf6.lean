@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_92.Thm_P2M_GlobalTheory_StringDecomp_charpoly_zero__e799215b9cf6
 -- name    : P2M_GlobalTheory_StringDecomp_charpoly_zero__e799215b9cf6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:28.443665+00:00
 -- url     : https://prove2.me/theorems/78925fc3-e62d-5bf2-8e44-9e8dded82dfd

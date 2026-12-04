@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6f.Thm_GlobalTheory_teichmuller_distinguished_span_isPrime
 -- name    : GlobalTheory.teichmuller_distinguished_span_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:10.94639+00:00
 -- url     : https://prove2.me/theorems/946fc903-dbc9-5239-9bf5-f2da4b058af7

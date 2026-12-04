@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a6.Thm_GlobalTheory_MoveTyped_isSubrep_sup
 -- name    : GlobalTheory.MoveTyped.isSubrep_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:56.811494+00:00
 -- url     : https://prove2.me/theorems/6da6a247-305a-5a66-8638-83be43495586

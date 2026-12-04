@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f8.Thm_GlobalTheory_JointHarm_Sph_real_torus
 -- name    : GlobalTheory.JointHarm.Sph.real_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:31.913678+00:00
 -- url     : https://prove2.me/theorems/38f802c1-4bc5-5c8f-86ce-3702be11283c

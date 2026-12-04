@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_Orb_FubiniQuot_quotInt_prod_eq_zero
 -- name    : GlobalTheory.Orb.FubiniQuot.quotInt_prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:43.291885+00:00
 -- url     : https://prove2.me/theorems/3b2e4ca4-3b2a-5762-8ecd-2aa27c53348e

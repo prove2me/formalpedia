@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_67.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_isPeriodic_omegaFun
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.isPeriodic_omegaFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:16.969668+00:00
 -- url     : https://prove2.me/theorems/b167ddd3-79fa-5f71-9e6d-5339724924c1

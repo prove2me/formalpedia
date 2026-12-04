@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7a.Thm_GlobalTheory_ConjCrys_exists_conj_model
 -- name    : GlobalTheory.ConjCrys.exists_conj_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:18.046231+00:00
 -- url     : https://prove2.me/theorems/347a942e-2af7-5078-a4b9-7412f565dd03

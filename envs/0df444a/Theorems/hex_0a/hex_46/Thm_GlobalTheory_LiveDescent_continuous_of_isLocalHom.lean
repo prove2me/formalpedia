@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_46.Thm_GlobalTheory_LiveDescent_continuous_of_isLocalHom
 -- name    : GlobalTheory.LiveDescent.continuous_of_isLocalHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:57.890435+00:00
 -- url     : https://prove2.me/theorems/0a46a88d-2888-58ce-9293-693dfafce09f

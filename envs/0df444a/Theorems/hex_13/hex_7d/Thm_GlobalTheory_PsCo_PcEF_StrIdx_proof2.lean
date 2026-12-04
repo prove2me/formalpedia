@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7d.Thm_GlobalTheory_PsCo_PcEF_StrIdx_proof2
 -- name    : GlobalTheory.PsCo.PcEF.StrIdx_proof2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:53.672729+00:00
 -- url     : https://prove2.me/theorems/137d75fc-f66c-5ab0-9abe-1502369a54ca

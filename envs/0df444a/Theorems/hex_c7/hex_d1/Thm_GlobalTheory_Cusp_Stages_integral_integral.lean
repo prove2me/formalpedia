@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d1.Thm_GlobalTheory_Cusp_Stages_integral_integral
 -- name    : GlobalTheory.Cusp.Stages.integral_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:23:53.688422+00:00
 -- url     : https://prove2.me/theorems/c7d19cc2-b034-5d16-9d93-39d5ab03991a

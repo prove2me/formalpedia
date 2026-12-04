@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_04.Thm_GlobalTheory_OntoExponentsLat_tensor_mem
 -- name    : GlobalTheory.OntoExponentsLat.tensor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:34.659495+00:00
 -- url     : https://prove2.me/theorems/4404ed56-1e16-5383-a52e-f5f2c05ec443

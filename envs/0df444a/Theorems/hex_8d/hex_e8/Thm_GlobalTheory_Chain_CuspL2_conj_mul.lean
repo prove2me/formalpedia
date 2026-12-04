@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e8.Thm_GlobalTheory_Chain_CuspL2_conj_mul
 -- name    : GlobalTheory.Chain.CuspL2.conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:21:52.045749+00:00
 -- url     : https://prove2.me/theorems/8de8cdd2-c9dd-55e4-80b8-5bb22eaa05f4

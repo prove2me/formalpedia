@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_38.Thm_GlobalTheory_Chain_RealIt_GlueProof_fockS_ins
 -- name    : GlobalTheory.Chain.RealIt.GlueProof.fockS_ins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:20:20.813292+00:00
 -- url     : https://prove2.me/theorems/3438e865-3d2c-5f0d-b9a5-ba45fe440db7

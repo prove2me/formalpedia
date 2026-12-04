@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_78.Thm_GlobalTheory_Formalism_L2_Col_exists_fields_ok
 -- name    : GlobalTheory.Formalism.L2.Col.exists_fields_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:21.817672+00:00
 -- url     : https://prove2.me/theorems/a478ece6-5528-5441-9f57-bc1e6210fe1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0a.Thm_GlobalTheory_SwapRule_tr_eq_zero
 -- name    : GlobalTheory.SwapRule.tr_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:04.468736+00:00
 -- url     : https://prove2.me/theorems/1b0a429d-bd7c-571e-a610-dc4d68698f83

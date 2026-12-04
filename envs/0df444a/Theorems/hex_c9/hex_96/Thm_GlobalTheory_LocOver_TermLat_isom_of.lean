@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_96.Thm_GlobalTheory_LocOver_TermLat_isom_of
 -- name    : GlobalTheory.LocOver.TermLat.isom_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:17.253635+00:00
 -- url     : https://prove2.me/theorems/c996e13e-abcd-5771-896a-4415d91a83cc

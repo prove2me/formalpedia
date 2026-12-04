@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_20.Thm_GlobalTheory_ParabolicDatum_det_topL_move
 -- name    : GlobalTheory.ParabolicDatum.det_topL_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:07.471563+00:00
 -- url     : https://prove2.me/theorems/95202226-064f-5d33-bbd1-e75ba95957ef

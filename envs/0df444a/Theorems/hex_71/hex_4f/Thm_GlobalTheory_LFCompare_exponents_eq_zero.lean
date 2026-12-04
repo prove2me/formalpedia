@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4f.Thm_GlobalTheory_LFCompare_exponents_eq_zero
 -- name    : GlobalTheory.LFCompare.exponents_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:27.93757+00:00
 -- url     : https://prove2.me/theorems/714fe2e0-bfe9-5317-ae67-2d997b1a617b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f5.Thm_GlobalTheory_OrbitSum_finite_mult
 -- name    : GlobalTheory.OrbitSum.finite_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:36.533937+00:00
 -- url     : https://prove2.me/theorems/63f5ddda-837c-5256-93bc-121fe26d32b4

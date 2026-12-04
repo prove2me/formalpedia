@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ae.Thm_GlobalTheory_Mem_LiftTheta_map_eq_map_proj
 -- name    : GlobalTheory.Mem.LiftTheta.map_eq_map_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:40.705346+00:00
 -- url     : https://prove2.me/theorems/43aed7eb-29c9-56a4-8b8d-7360bc32eca8

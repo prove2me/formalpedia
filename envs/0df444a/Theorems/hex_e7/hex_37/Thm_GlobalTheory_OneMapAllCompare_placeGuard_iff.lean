@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_37.Thm_GlobalTheory_OneMapAllCompare_placeGuard_iff
 -- name    : GlobalTheory.OneMapAllCompare.placeGuard_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:23:21.731851+00:00
 -- url     : https://prove2.me/theorems/e737149d-80c4-50dc-b9ff-dae83adfc537

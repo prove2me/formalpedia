@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f2.Thm_PositivityTheory_SiegelWeilFormula_Place_exists_sec
 -- name    : PositivityTheory.SiegelWeilFormula.Place.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:10:35.812454+00:00
 -- url     : https://prove2.me/theorems/3df2efd1-a7bb-5047-99e9-abdd881b071e

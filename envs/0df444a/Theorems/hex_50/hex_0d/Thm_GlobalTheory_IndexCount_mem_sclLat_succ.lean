@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0d.Thm_GlobalTheory_IndexCount_mem_sclLat_succ
 -- name    : GlobalTheory.IndexCount.mem_sclLat_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:37.784896+00:00
 -- url     : https://prove2.me/theorems/500daca7-3f8e-5075-9831-6888c81d668a

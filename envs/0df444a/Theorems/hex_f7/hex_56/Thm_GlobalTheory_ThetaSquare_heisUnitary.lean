@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_56.Thm_GlobalTheory_ThetaSquare_heisUnitary
 -- name    : GlobalTheory.ThetaSquare.heisUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:21.747418+00:00
 -- url     : https://prove2.me/theorems/f756d05e-a860-5f61-9705-5838cfd9d83f

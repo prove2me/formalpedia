@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_82.Thm_GlobalTheory_Mass_MaxGenus_mem_iff_of_gmap
 -- name    : GlobalTheory.Mass.MaxGenus.mem_iff_of_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:50.271346+00:00
 -- url     : https://prove2.me/theorems/3d82e8e1-b891-5fce-983f-58eb6c4731e6

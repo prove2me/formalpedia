@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_23.Thm_GlobalTheory_WachUse_HeightsProof_heights_of_caseA
 -- name    : GlobalTheory.WachUse.HeightsProof.heights_of_caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:55.282607+00:00
 -- url     : https://prove2.me/theorems/1423847d-9753-5c34-8d7d-91325261b106

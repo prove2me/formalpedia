@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7a.Thm_GlobalTheory_QhtUnip_form_adaptedBasis_eq_gram
 -- name    : GlobalTheory.QhtUnip.form_adaptedBasis_eq_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:25.814644+00:00
 -- url     : https://prove2.me/theorems/257aae5c-6aae-5722-b36b-53b4ca7d67be

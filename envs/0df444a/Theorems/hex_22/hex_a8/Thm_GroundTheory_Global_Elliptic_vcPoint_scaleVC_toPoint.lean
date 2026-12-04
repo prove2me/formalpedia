@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a8.Thm_GroundTheory_Global_Elliptic_vcPoint_scaleVC_toPoint
 -- name    : GroundTheory.Global.Elliptic.vcPoint_scaleVC_toPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:32.803552+00:00
 -- url     : https://prove2.me/theorems/22a876b2-a3e9-54d5-96dc-f92b145fa5cf

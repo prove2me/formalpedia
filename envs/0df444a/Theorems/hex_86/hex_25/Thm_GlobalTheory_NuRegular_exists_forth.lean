@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_25.Thm_GlobalTheory_NuRegular_exists_forth
 -- name    : GlobalTheory.NuRegular.exists_forth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:58.951566+00:00
 -- url     : https://prove2.me/theorems/8625efc7-4623-5419-b290-7e22cd5e1cd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c7.Thm_GlobalTheory_T_exists_continuous_unitaryRootExchangeMap
 -- name    : GlobalTheory.T.exists_continuous_unitaryRootExchangeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:25:00.801084+00:00
 -- url     : https://prove2.me/theorems/e5c7a020-d2a5-5536-a5c7-9860894e3949

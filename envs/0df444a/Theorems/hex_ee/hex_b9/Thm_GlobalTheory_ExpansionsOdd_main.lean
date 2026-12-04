@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b9.Thm_GlobalTheory_ExpansionsOdd_main
 -- name    : GlobalTheory.ExpansionsOdd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:33.538622+00:00
 -- url     : https://prove2.me/theorems/eeb941b4-e89a-504b-a7d3-f6c51ae9b588

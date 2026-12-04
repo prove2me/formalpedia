@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7e.Thm_GlobalTheory_Proof_LastStepChar_lam_loc
 -- name    : GlobalTheory.Proof.LastStepChar.lam_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:46.9486+00:00
 -- url     : https://prove2.me/theorems/f87e4b6a-7ae9-5f77-a5dc-45191d73f9e8

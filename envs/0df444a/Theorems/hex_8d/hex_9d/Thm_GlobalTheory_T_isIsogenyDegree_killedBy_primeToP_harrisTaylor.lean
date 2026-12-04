@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9d.Thm_GlobalTheory_T_isIsogenyDegree_killedBy_primeToP_harrisTaylor
 -- name    : GlobalTheory.T.isIsogenyDegree_killedBy_primeToP_harrisTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:48.958474+00:00
 -- url     : https://prove2.me/theorems/8d9d9330-f1e4-5059-905a-1102e507d7f8

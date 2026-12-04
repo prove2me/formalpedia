@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9d.Thm_GlobalTheory_T_level_weight_sum_bound
 -- name    : GlobalTheory.T.level_weight_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:28.512914+00:00
 -- url     : https://prove2.me/theorems/1d9dfe29-e03e-5031-a8ae-990afb431fbe

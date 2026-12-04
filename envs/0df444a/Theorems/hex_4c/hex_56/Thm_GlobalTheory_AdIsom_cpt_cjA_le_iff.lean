@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_56.Thm_GlobalTheory_AdIsom_cpt_cjA_le_iff
 -- name    : GlobalTheory.AdIsom.cpt_cjA_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:23.907486+00:00
 -- url     : https://prove2.me/theorems/4c56b33e-d5c8-531a-97ec-6e4e5f855da6

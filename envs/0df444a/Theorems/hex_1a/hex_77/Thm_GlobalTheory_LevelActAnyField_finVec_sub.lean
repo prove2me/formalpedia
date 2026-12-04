@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_77.Thm_GlobalTheory_LevelActAnyField_finVec_sub
 -- name    : GlobalTheory.LevelActAnyField.finVec_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:09.270226+00:00
 -- url     : https://prove2.me/theorems/1a77f781-0398-5778-8ef1-381b6954a06b

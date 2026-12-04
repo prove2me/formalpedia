@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b2.Thm_GlobalTheory_LFCompare_isPartFam_of_tie
 -- name    : GlobalTheory.LFCompare.isPartFam_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:51.485491+00:00
 -- url     : https://prove2.me/theorems/6cb22abf-2c71-57e2-a057-7f6027722311

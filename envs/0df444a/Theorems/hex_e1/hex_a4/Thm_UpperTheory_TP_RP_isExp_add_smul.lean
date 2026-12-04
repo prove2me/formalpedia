@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a4.Thm_UpperTheory_TP_RP_isExp_add_smul
 -- name    : UpperTheory.TP.RP.isExp_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:11.383953+00:00
 -- url     : https://prove2.me/theorems/e1a422fd-7d62-5283-93b9-8d153ec34ffe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8b.Thm_GlobalTheory_VolBridge_mem_stabL_stdAt_iff_locHom_mem_KO
 -- name    : GlobalTheory.VolBridge.mem_stabL_stdAt_iff_locHom_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:12:51.985601+00:00
 -- url     : https://prove2.me/theorems/508bbe35-88cf-5950-aac9-1edd6bc8bea0

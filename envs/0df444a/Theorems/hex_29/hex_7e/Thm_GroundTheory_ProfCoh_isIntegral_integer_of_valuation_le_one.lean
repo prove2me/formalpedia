@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7e.Thm_GroundTheory_ProfCoh_isIntegral_integer_of_valuation_le_one
 -- name    : GroundTheory.ProfCoh.isIntegral_integer_of_valuation_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:37:41.5723+00:00
 -- url     : https://prove2.me/theorems/297efb44-c525-5d21-b3a5-03ca522216c1

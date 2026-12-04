@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_57.Thm_GlobalTheory_SymCocycleMV_atom_cross
 -- name    : GlobalTheory.SymCocycleMV.atom_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:28.943484+00:00
 -- url     : https://prove2.me/theorems/5257c89c-df3f-5910-a1b3-fa700b495aaa

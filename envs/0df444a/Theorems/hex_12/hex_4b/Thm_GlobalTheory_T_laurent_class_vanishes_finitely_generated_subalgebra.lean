@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4b.Thm_GlobalTheory_T_laurent_class_vanishes_finitely_generated_subalgebra
 -- name    : GlobalTheory.T.laurent_class_vanishes_finitely_generated_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:56:31.129587+00:00
 -- url     : https://prove2.me/theorems/124bb4e8-20ec-5d59-9105-35c869d4f372

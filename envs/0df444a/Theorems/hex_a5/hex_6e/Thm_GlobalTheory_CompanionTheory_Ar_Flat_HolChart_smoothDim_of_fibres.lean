@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HolChart_smoothDim_of_fibres
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HolChart.smoothDim_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:23:38.898925+00:00
 -- url     : https://prove2.me/theorems/a56ea27d-185c-5b75-a19b-f3e96a84eac9

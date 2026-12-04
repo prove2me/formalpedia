@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_15.Thm_GlobalTheory_NFrameTri_lowers_of_gen
 -- name    : GlobalTheory.NFrameTri.lowers_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:12.708537+00:00
 -- url     : https://prove2.me/theorems/fd15ee2a-b844-56ae-9e0e-a67e73bd060e

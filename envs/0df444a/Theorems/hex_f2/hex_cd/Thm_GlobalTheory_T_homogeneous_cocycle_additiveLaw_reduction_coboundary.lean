@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cd.Thm_GlobalTheory_T_homogeneous_cocycle_additiveLaw_reduction_coboundary
 -- name    : GlobalTheory.T.homogeneous_cocycle_additiveLaw_reduction_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:39.25009+00:00
 -- url     : https://prove2.me/theorems/f2cd3ea8-015f-5d4d-b209-9375764a6b05

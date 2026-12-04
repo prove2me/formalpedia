@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_34.Thm_GlobalTheory_teichmuller_distinguished_normal_form_iter
 -- name    : GlobalTheory.teichmuller_distinguished_normal_form_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:38.218871+00:00
 -- url     : https://prove2.me/theorems/cb34c730-d80b-5e33-a90d-0965e4c64fa2

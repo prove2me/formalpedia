@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_43.Thm_GlobalTheory_PMon_mooreDeterminant_eq_unramified_mul_period_alt
 -- name    : GlobalTheory.PMon.mooreDeterminant_eq_unramified_mul_period_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:51.828485+00:00
 -- url     : https://prove2.me/theorems/ac432bf1-4961-5dab-aa90-41a2c66cca0b

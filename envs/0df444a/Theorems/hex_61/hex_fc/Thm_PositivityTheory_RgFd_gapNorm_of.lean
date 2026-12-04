@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fc.Thm_PositivityTheory_RgFd_gapNorm_of
 -- name    : PositivityTheory.RgFd.gapNorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:25:38.082206+00:00
 -- url     : https://prove2.me/theorems/61fc0e2c-d7e9-50c4-8557-e3d26eecf05b

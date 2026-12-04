@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_34.Thm_GlobalTheory_NonDominant_poly_eq_zero
 -- name    : GlobalTheory.NonDominant.poly_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:11.75148+00:00
 -- url     : https://prove2.me/theorems/e5343d70-50ce-5123-86a5-226c9096640d

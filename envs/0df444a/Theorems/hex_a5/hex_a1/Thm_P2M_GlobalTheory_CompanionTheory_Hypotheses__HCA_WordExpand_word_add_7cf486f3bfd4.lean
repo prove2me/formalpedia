@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a1.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_add_7cf486f3bfd4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_add_7cf486f3bfd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:03:49.703171+00:00
 -- url     : https://prove2.me/theorems/a5a19664-d3d5-5c66-acb2-3d60dde65f47

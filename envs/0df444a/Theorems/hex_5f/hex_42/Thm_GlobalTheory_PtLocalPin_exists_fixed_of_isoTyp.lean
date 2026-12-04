@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_42.Thm_GlobalTheory_PtLocalPin_exists_fixed_of_isoTyp
 -- name    : GlobalTheory.PtLocalPin.exists_fixed_of_isoTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:08.412251+00:00
 -- url     : https://prove2.me/theorems/5f42d1ad-6889-5d74-b95e-9ce221cee5a5

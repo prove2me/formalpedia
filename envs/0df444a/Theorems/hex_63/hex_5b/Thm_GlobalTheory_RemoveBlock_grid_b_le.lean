@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5b.Thm_GlobalTheory_RemoveBlock_grid_b_le
 -- name    : GlobalTheory.RemoveBlock.grid_b_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:47.635767+00:00
 -- url     : https://prove2.me/theorems/635bf2d1-f566-57de-b357-be38c39df646

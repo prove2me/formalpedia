@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_bb.Thm_GlobalTheory_PsCo_Pcd_stLim_of
 -- name    : GlobalTheory.PsCo.Pcd.stLim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:32.962524+00:00
 -- url     : https://prove2.me/theorems/0dbbdf1b-9253-5b6c-a4a7-9636792814a1

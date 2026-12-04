@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bd.Thm_GlobalTheory_Mass_MaxGenus_smul_mem_loc
 -- name    : GlobalTheory.Mass.MaxGenus.smul_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:51.052124+00:00
 -- url     : https://prove2.me/theorems/89bd7a58-2882-5257-9ffb-fc8e293e0c1f

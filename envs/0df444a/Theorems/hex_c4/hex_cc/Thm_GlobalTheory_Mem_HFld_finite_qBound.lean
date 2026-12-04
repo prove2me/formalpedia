@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cc.Thm_GlobalTheory_Mem_HFld_finite_qBound
 -- name    : GlobalTheory.Mem.HFld.finite_qBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:31.188156+00:00
 -- url     : https://prove2.me/theorems/c4cc6dba-65eb-57b2-92e9-362dfd7b84a4

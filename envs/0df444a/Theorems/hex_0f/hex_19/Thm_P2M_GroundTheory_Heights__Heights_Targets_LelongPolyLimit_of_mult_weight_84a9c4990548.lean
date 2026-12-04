@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_19.Thm_P2M_GroundTheory_Heights__Heights_Targets_LelongPolyLimit_of_mult_weight_84a9c4990548
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_LelongPolyLimit_of_mult_weight_84a9c4990548
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:31:54.811067+00:00
 -- url     : https://prove2.me/theorems/0f194125-547c-592d-a8d2-b81791559d38

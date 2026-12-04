@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e9.Thm_GlobalTheory_LvT_BuiltChain_mem_dualFr_tauLat
 -- name    : GlobalTheory.LvT.BuiltChain.mem_dualFr_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:16:42.369311+00:00
 -- url     : https://prove2.me/theorems/1ce9224c-61c3-50a7-92b5-920aef3cd1c2

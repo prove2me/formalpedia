@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1b.Thm_GlobalTheory_OneMapAllCompare_levR_congr
 -- name    : GlobalTheory.OneMapAllCompare.levR_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:44.307832+00:00
 -- url     : https://prove2.me/theorems/8b1bc5a6-7e26-55e9-a14c-2d54216d6a45

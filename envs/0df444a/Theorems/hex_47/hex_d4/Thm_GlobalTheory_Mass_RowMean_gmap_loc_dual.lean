@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d4.Thm_GlobalTheory_Mass_RowMean_gmap_loc_dual
 -- name    : GlobalTheory.Mass.RowMean.gmap_loc_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:00.633383+00:00
 -- url     : https://prove2.me/theorems/47d4541d-5050-51db-8a78-7ff4bd5bcc15

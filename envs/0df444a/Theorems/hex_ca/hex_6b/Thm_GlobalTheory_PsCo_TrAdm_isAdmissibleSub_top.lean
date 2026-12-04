@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6b.Thm_GlobalTheory_PsCo_TrAdm_isAdmissibleSub_top
 -- name    : GlobalTheory.PsCo.TrAdm.isAdmissibleSub_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:51.173846+00:00
 -- url     : https://prove2.me/theorems/ca6b8ce8-a5fb-5d24-a53f-bf11255addec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_44.Thm_ContinuousRectangleTilings_exists_partitionFatChart
 -- name    : ContinuousRectangleTilings.exists_partitionFatChart
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:41:30.281675+00:00
 -- url     : https://prove2.me/theorems/b04464ee-88d2-5a50-b35d-acb301516b7b

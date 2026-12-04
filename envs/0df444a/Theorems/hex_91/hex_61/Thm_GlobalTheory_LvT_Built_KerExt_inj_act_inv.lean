@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_61.Thm_GlobalTheory_LvT_Built_KerExt_inj_act_inv
 -- name    : GlobalTheory.LvT.Built.KerExt.inj_act_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:41.732676+00:00
 -- url     : https://prove2.me/theorems/9161fde1-2123-5b48-8415-6a12d07c58af

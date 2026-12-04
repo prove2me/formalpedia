@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4f.Thm_GlobalTheory_PeriodMean_exists_family
 -- name    : GlobalTheory.PeriodMean.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:00.085585+00:00
 -- url     : https://prove2.me/theorems/0c4f43d7-7a2e-58ca-a911-6e679edd6cc5

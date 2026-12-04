@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5b.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_surjective_two
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.surjective_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:23.553099+00:00
 -- url     : https://prove2.me/theorems/685b2b45-aab9-5e31-b357-0c3dbcb12cfb

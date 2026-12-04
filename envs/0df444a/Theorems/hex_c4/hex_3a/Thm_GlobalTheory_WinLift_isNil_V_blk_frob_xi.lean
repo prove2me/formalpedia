@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3a.Thm_GlobalTheory_WinLift_isNil_V_blk_frob_xi
 -- name    : GlobalTheory.WinLift.isNil_V_blk_frob_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:51.668703+00:00
 -- url     : https://prove2.me/theorems/c43a89a2-3379-5e41-b364-956e16f43434

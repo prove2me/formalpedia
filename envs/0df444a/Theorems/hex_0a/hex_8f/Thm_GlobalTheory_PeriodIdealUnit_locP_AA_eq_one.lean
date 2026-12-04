@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8f.Thm_GlobalTheory_PeriodIdealUnit_locP_AA_eq_one
 -- name    : GlobalTheory.PeriodIdealUnit.locP_AA_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:34.89734+00:00
 -- url     : https://prove2.me/theorems/0a8fef4d-4433-55db-be9f-93de7391900e

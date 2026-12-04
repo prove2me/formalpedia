@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dc.Thm_GlobalTheory_OrbitRel_framePairFixator_unitary_and_fixes_frame
 -- name    : GlobalTheory.OrbitRel.framePairFixator_unitary_and_fixes_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:01.834479+00:00
 -- url     : https://prove2.me/theorems/a6dca81f-0da3-5e9b-8d04-3f9acfe09083

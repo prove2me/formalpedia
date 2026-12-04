@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c5.Thm_GroundTheory_PAdicHodge_nonempty_absoluteGaloisGroup_tilt
 -- name    : GroundTheory.PAdicHodge.nonempty_absoluteGaloisGroup_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:41.201478+00:00
 -- url     : https://prove2.me/theorems/bcc50d3b-2112-5ac0-932e-39ae782788d2

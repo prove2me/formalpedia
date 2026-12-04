@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4d.Thm_GlobalTheory_LvT_LocUnr_valuation_eq_exp_neg_one
 -- name    : GlobalTheory.LvT.LocUnr.valuation_eq_exp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:48.730649+00:00
 -- url     : https://prove2.me/theorems/ed4d8810-8cb9-566a-b92a-af3254a66efe

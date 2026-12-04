@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3e.Thm_GlobalTheory_PlaceRed_rdO_dense
 -- name    : GlobalTheory.PlaceRed.rdO_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:04.987272+00:00
 -- url     : https://prove2.me/theorems/393ed45e-4588-5931-abce-195ff3e39b57

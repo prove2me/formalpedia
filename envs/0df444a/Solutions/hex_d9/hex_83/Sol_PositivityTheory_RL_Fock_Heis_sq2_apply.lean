@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for PositivityTheory.RL.Fock.Heis.sq2_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T12:07:03.031732+00:00
+-- url     : https://prove2.me/submissions/65f3982c-cf07-4668-9b38-ffa7ebb09b2b
+
+import Mathlib
+import Definitions.hex_8a.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFockMap
+import Definitions.hex_b3.hex_81.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLActs
+import Definitions.hex_ed.hex_23.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ExistsBoundPolyMulExp
+import Definitions.hex_94.hex_1e.Def_Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLFock
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped SchwartzMap LineDeriv
+open MeasureTheory Complex
+open PositivityTheory PositivityTheory.RL PositivityTheory.RL.Fock
+open PositivityTheory.RL.Fock.Heis
+variable {V : Type} [NormedAddCommGroup V] [NormedSpace ℝ V] {L : Type} [Fintype L] (H : Heis V L)
+variable [FiniteDimensional ℝ V] [MeasurableSpace V] [BorelSpace V] (μ : Measure V) [μ.IsAddHaarMeasure]
+namespace PositivityTheory.RL.Fock.Heis
+theorem _root_.solution (a b : ℂ) : sq2 a b = star a * b := rfl
+end PositivityTheory.RL.Fock.Heis

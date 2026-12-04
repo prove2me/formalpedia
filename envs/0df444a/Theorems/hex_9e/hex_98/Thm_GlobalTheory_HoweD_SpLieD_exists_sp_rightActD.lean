@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_98.Thm_GlobalTheory_HoweD_SpLieD_exists_sp_rightActD
 -- name    : GlobalTheory.HoweD.SpLieD.exists_sp_rightActD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:32.52748+00:00
 -- url     : https://prove2.me/theorems/9e98bb42-6c0d-506b-b7b4-3b3fe8c88ba0

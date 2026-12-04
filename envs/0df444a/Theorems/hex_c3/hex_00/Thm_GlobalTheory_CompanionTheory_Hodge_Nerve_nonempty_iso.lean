@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_00.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_nonempty_iso
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.nonempty_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:57.947862+00:00
 -- url     : https://prove2.me/theorems/c300907e-0800-5cbb-8c78-53d51dd8e327

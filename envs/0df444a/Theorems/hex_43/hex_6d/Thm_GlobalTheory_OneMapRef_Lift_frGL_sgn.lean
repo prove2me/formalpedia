@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6d.Thm_GlobalTheory_OneMapRef_Lift_frGL_sgn
 -- name    : GlobalTheory.OneMapRef.Lift.frGL_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:00.393489+00:00
 -- url     : https://prove2.me/theorems/436de554-b26a-5f2a-84d2-bc982e7eb180

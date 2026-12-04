@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ba.Thm_Formalism_FourierDecayAlt_P_CutSE_four_le_seven
 -- name    : Formalism.FourierDecayAlt.P.CutSE.four_le_seven
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:35.267484+00:00
 -- url     : https://prove2.me/theorems/40baf293-f6e0-57c8-a5ff-155fc8a6b56e

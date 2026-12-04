@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_GlobalTheory_Mem_SingleQ_one_mem_typeSp
 -- name    : GlobalTheory.Mem.SingleQ.one_mem_typeSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:45.964598+00:00
 -- url     : https://prove2.me/theorems/6990b33e-025c-5753-a8eb-501ede9fc3f2

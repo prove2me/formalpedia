@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_09.Thm_Formalism_IndefR_Fock_Der_quadCommPol
 -- name    : Formalism.IndefR.Fock.Der.quadCommPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:30:43.353344+00:00
 -- url     : https://prove2.me/theorems/1d09e3a5-0133-5ddf-b824-a32c85e42c2c

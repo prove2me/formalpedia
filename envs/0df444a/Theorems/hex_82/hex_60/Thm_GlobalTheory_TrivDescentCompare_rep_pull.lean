@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_60.Thm_GlobalTheory_TrivDescentCompare_rep_pull
 -- name    : GlobalTheory.TrivDescentCompare.rep_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:55.877417+00:00
 -- url     : https://prove2.me/theorems/82609c74-b8e3-5902-b682-9bcc6eb43933

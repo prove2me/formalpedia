@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d2.Thm_GlobalTheory_FinWeilForm_exists_character
 -- name    : GlobalTheory.FinWeilForm.exists_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:28:48.729313+00:00
 -- url     : https://prove2.me/theorems/47d2370f-9a5f-51a1-8da1-75d6a9b66c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_87.Thm_GlobalTheory_UPel_HT_PrimTors_exists_finite_flat_wPow
 -- name    : GlobalTheory.UPel.HT.PrimTors.exists_finite_flat_wPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:41:33.400484+00:00
 -- url     : https://prove2.me/theorems/f1870ebb-c5af-5a4e-9270-1b22cd6d8852

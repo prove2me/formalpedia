@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_59.Thm_GlobalTheory_PairingOpNorm_pairing_eq
 -- name    : GlobalTheory.PairingOpNorm.pairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:48.126944+00:00
 -- url     : https://prove2.me/theorems/b5599090-36f1-5a85-a729-50bc97e12241

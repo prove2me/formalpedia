@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_62.Thm_GlobalTheory_LFCompare_exists_diag_det
 -- name    : GlobalTheory.LFCompare.exists_diag_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:40.064665+00:00
 -- url     : https://prove2.me/theorems/0b62ecf6-add6-5d8b-b45f-7df7d1ec54f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_39.Thm_GlobalTheory_PrimFrameMove_exists_glLatCong_move
 -- name    : GlobalTheory.PrimFrameMove.exists_glLatCong_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:37.498628+00:00
 -- url     : https://prove2.me/theorems/0839ffa2-a6cc-5afd-8b28-ad1328371e72

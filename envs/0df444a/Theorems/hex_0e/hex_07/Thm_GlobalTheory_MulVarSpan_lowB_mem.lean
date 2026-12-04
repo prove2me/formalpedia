@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_07.Thm_GlobalTheory_MulVarSpan_lowB_mem
 -- name    : GlobalTheory.MulVarSpan.lowB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:38.007126+00:00
 -- url     : https://prove2.me/theorems/0e078e40-2afe-570b-a4d8-c421241b4997

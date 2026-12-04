@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7b.Thm_GlobalTheory_PullCalcTest_sabMap_ext
 -- name    : GlobalTheory.PullCalcTest.sabMap_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:02.6156+00:00
 -- url     : https://prove2.me/theorems/b47b9217-cfe1-52de-90ee-b5df7ef58d70

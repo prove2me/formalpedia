@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2d.Thm_GlobalTheory_Mem_PsiTie_baseLevel_character_preserved_placewiseIdentity
 -- name    : GlobalTheory.Mem.PsiTie.baseLevel_character_preserved_placewiseIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:51:44.291896+00:00
 -- url     : https://prove2.me/theorems/d22db8a3-2b82-58b1-b222-6e0d413a9110

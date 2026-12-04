@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cd.Thm_GlobalTheory_SurjTens_pushVars_coe
 -- name    : GlobalTheory.SurjTens.pushVars_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:16.342896+00:00
 -- url     : https://prove2.me/theorems/b1cd6859-1b21-5bfe-b8f6-8634bc7b5a43

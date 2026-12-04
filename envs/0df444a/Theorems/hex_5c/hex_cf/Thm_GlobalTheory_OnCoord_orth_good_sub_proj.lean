@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cf.Thm_GlobalTheory_OnCoord_orth_good_sub_proj
 -- name    : GlobalTheory.OnCoord.orth_good_sub_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:39.526602+00:00
 -- url     : https://prove2.me/theorems/5ccfdbde-c02e-5342-9b6e-1a4864cc6284

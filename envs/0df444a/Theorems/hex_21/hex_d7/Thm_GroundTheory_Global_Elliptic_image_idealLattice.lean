@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d7.Thm_GroundTheory_Global_Elliptic_image_idealLattice
 -- name    : GroundTheory.Global.Elliptic.image_idealLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:20.752126+00:00
 -- url     : https://prove2.me/theorems/21d739a9-4707-5bce-bd40-4d9fe921d5f8

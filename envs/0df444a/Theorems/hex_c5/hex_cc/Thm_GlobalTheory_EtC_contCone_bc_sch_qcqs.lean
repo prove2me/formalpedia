@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cc.Thm_GlobalTheory_EtC_contCone_bc_sch_qcqs
 -- name    : GlobalTheory.EtC.contCone_bc_sch_qcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:10.70666+00:00
 -- url     : https://prove2.me/theorems/c5cc3c6d-20a3-5bf2-acbc-b85413a5d8e0

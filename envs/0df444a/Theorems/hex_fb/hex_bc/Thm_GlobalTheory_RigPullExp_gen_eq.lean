@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_bc.Thm_GlobalTheory_RigPullExp_gen_eq
 -- name    : GlobalTheory.RigPullExp.gen_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:31.351651+00:00
 -- url     : https://prove2.me/theorems/fbbca31b-946c-5fee-ad58-4be681a39970

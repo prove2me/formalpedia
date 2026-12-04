@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e4.Thm_GlobalTheory_PowJets_exists_basis_bounds
 -- name    : GlobalTheory.PowJets.exists_basis_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:11.966554+00:00
 -- url     : https://prove2.me/theorems/bfe4d4c3-2d32-526f-8717-f36120ba601e

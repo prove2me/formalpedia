@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_80.Thm_GlobalTheory_LieZero_subst_eq_add_of_cob1_eq_zero
 -- name    : GlobalTheory.LieZero.subst_eq_add_of_cob1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:53.924247+00:00
 -- url     : https://prove2.me/theorems/4780f021-c458-5447-869b-c8f568ecfd4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bd.Thm_GlobalTheory_T_adelicTheta_of_testFunction_exists_laws_fockVectors
 -- name    : GlobalTheory.T.adelicTheta_of_testFunction_exists_laws_fockVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:21:39.733848+00:00
 -- url     : https://prove2.me/theorems/67bd41a8-120a-5837-9151-3ebbda6747b3

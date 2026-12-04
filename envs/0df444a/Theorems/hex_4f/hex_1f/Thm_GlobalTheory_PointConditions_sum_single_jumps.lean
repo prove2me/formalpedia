@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1f.Thm_GlobalTheory_PointConditions_sum_single_jumps
 -- name    : GlobalTheory.PointConditions.sum_single_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:03.541034+00:00
 -- url     : https://prove2.me/theorems/4f1fddcc-9d31-555f-a987-641c1175700c

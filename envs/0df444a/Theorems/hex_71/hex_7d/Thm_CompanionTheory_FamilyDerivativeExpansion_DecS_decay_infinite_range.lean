@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7d.Thm_CompanionTheory_FamilyDerivativeExpansion_DecS_decay_infinite_range
 -- name    : CompanionTheory.FamilyDerivativeExpansion.DecS.decay_infinite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:14:36.520876+00:00
 -- url     : https://prove2.me/theorems/717d6478-065d-5009-8185-89a497f6fd04

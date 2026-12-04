@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cb.Thm_GlobalTheory_NonDomVanish_poly_eq_zero_of_toLaurent_eq
 -- name    : GlobalTheory.NonDomVanish.poly_eq_zero_of_toLaurent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:56.736643+00:00
 -- url     : https://prove2.me/theorems/f0cbc305-3e9c-5728-a8a8-c21e55613cb7

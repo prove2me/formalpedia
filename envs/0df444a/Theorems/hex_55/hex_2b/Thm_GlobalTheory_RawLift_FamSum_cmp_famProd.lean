@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2b.Thm_GlobalTheory_RawLift_FamSum_cmp_famProd
 -- name    : GlobalTheory.RawLift.FamSum.cmp_famProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:54.049284+00:00
 -- url     : https://prove2.me/theorems/552bdb85-b8f1-5a79-9ab9-e0ab1138ed56

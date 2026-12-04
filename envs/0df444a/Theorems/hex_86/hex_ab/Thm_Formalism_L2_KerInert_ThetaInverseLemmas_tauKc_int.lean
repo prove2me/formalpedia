@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ab.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_tauKc_int
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.tauKc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:19.032814+00:00
 -- url     : https://prove2.me/theorems/86aba367-f02b-59f9-a82f-de6531e6bf67

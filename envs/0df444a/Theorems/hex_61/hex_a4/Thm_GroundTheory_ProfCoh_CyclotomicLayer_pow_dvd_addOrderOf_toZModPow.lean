@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a4.Thm_GroundTheory_ProfCoh_CyclotomicLayer_pow_dvd_addOrderOf_toZModPow
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.pow_dvd_addOrderOf_toZModPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:16.906369+00:00
 -- url     : https://prove2.me/theorems/61a46647-f666-5921-a731-b28ca05d1cb9

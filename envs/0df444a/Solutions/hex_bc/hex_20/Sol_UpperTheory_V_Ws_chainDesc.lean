@@ -1,0 +1,529 @@
+-- Prove2me | solution 1 for UpperTheory.V.Ws.chainDesc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T12:36:31.351495+00:00
+-- url     : https://prove2.me/submissions/2a809d54-f837-4e2d-9822-526970c02c0b
+
+import Definitions.hex_6b.hex_85.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_NearSplit
+import Definitions.hex_78.hex_1e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_EntryMem
+import Definitions.hex_6b.hex_9c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_FerreroWashington
+import Definitions.hex_be.hex_15.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_HeightAndVanishing_CoefSup
+import Definitions.hex_08.hex_be.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_CompactIntegralFields_ChainDesc
+import Theorems.hex_d9.hex_f1.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_key
+import Theorems.hex_ec.hex_14.Thm_Formalism_DivisionValues_LocalCovolumeBasis_key
+import Theorems.hex_47.hex_47.Thm_Formalism_FrobeniusOrbits_Group_key
+import Theorems.hex_1d.hex_2a.Thm_Formalism_FrobeniusOrbits_ThickOrbit_key
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_ac.hex_5c.Thm_Formalism_HC_HostRaw_jOf_coe
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_aa.hex_72.Thm_Formalism_HermitianLattices_FiltrationBoundaryCriterion_PfN_key
+import Theorems.hex_c2.hex_30.Thm_Formalism_L2_Host_Frame_iso_coe
+import Theorems.hex_bc.hex_8a.Thm_Formalism_L2_Host_Frame_range
+import Theorems.hex_a1.hex_e4.Thm_Formalism_L2_Host_algC_coe
+import Theorems.hex_27.hex_00.Thm_Formalism_L2_Host_jOf_coe
+import Theorems.hex_33.hex_e0.Thm_Formalism_L2_Host_restr_apply
+import Theorems.hex_a0.hex_73.Thm_Formalism_L2_Pj_FJ_FnVia_smul_apply
+import Theorems.hex_88.hex_09.Thm_Formalism_MainNotions_Closed_imp
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_42.hex_1e.Thm_GlobalTheory_AdeleBaseChange_map_injective
+import Theorems.hex_38.hex_69.Thm_GlobalTheory_AdelicU_IsModerate_comp
+import Theorems.hex_de.hex_5c.Thm_GlobalTheory_AdelicU_heightGL_one
+import Theorems.hex_f1.hex_3d.Thm_GlobalTheory_AdelicU_height_one
+import Theorems.hex_6d.hex_40.Thm_GlobalTheory_AdelicU_infEmb_tmul
+import Theorems.hex_a3.hex_33.Thm_GlobalTheory_AutFunCompare_adj_apply
+import Theorems.hex_52.hex_c9.Thm_GlobalTheory_CMVal_coe_latticeSub
+import Theorems.hex_4a.hex_59.Thm_GlobalTheory_CoeffExt_funCoord_apply
+import Theorems.hex_86.hex_a1.Thm_GlobalTheory_CuspRep_CG_hasCentChar_mk
+import Theorems.hex_ee.hex_27.Thm_GlobalTheory_CuspRep_CG_hasSat_mk
+import Theorems.hex_e2.hex_c2.Thm_GlobalTheory_CuspRep_lie_apply
+import Theorems.hex_5f.hex_2f.Thm_GlobalTheory_Doubling_flatSec_self
+import Theorems.hex_c7.hex_f3.Thm_GlobalTheory_Doubling_unitFin_ideleAtInf
+import Theorems.hex_b6.hex_ae.Thm_GlobalTheory_Doubling_unitFin_ideleAt_self
+import Theorems.hex_34.hex_4b.Thm_GlobalTheory_Doubling_unitInf_ideleAt
+import Theorems.hex_f3.hex_2d.Thm_GlobalTheory_Doubling_unitInf_ideleAtInf_self
+import Theorems.hex_2e.hex_f6.Thm_GlobalTheory_Doubling_val_aOf
+import Theorems.hex_a2.hex_23.Thm_GlobalTheory_Doubling_val_leviOf
+import Theorems.hex_b6.hex_9e.Thm_GlobalTheory_FiniteGL_genericLine_apply
+import Theorems.hex_ac.hex_dd.Thm_GlobalTheory_FiniteGL_mirabInduced_apply
+import Theorems.hex_c5.hex_16.Thm_GlobalTheory_FiniteGL_restrictMirab_apply
+import Theorems.hex_f9.hex_ca.Thm_GlobalTheory_GalOfCusp_compNorm_apply
+import Theorems.hex_6f.hex_47.Thm_GlobalTheory_Idele_adelicMulEquiv_mk
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_29.hex_89.Thm_GlobalTheory_LGrp_checkFun_apply
+import Theorems.hex_c8.hex_ac.Thm_GlobalTheory_LGrp_checkFun_checkFun
+import Theorems.hex_d1.hex_ea.Thm_GlobalTheory_LGrp_lFactor_singleton
+import Theorems.hex_66.hex_1f.Thm_GlobalTheory_LGrp_lFactor_zero
+import Theorems.hex_c1.hex_36.Thm_GlobalTheory_LocGL_msupp_add
+import Theorems.hex_26.hex_bd.Thm_GlobalTheory_LocGL_msupp_singleton
+import Theorems.hex_93.hex_37.Thm_GlobalTheory_LocalLattice_hermPairing_apply
+import Theorems.hex_0a.hex_00.Thm_GlobalTheory_MemLoc_InvCris_mem_range
+import Theorems.hex_13.hex_16.Thm_GlobalTheory_Mem_Th_RecFun_RowIsom_injective
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_6d.hex_f5.Thm_GlobalTheory_Pst_monSt_apply
+import Theorems.hex_de.hex_d6.Thm_GlobalTheory_Pst_phiSt_C
+import Theorems.hex_b7.hex_e2.Thm_GlobalTheory_Pst_phiSt_X
+import Theorems.hex_70.hex_2c.Thm_GlobalTheory_QuadSymbol_NormBaseChange_NormsEscape_trans
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_97.hex_17.Thm_GlobalTheory_SmGL_IsSmoothChar_comp
+import Theorems.hex_51.hex_79.Thm_GlobalTheory_SmGL_IsSubquotient_refl
+import Theorems.hex_cb.hex_c2.Thm_GlobalTheory_SmGL_IsSubquotient_trans
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_d0.hex_64.Thm_GlobalTheory_WeilDeligne_IsSmooth_finite_range
+import Theorems.hex_e8.hex_aa.Thm_GlobalTheory_WeilDeligne_WD_lpChar_mk
+import Theorems.hex_39.hex_25.Thm_GlobalTheory_WeilDeligne_WD_lpDim_lpSp
+import Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilDeligne_WD_lpDim_mk
+import Theorems.hex_3c.hex_d9.Thm_GlobalTheory_WeilDeligne_WD_lpDual_mk
+import Theorems.hex_e5.hex_23.Thm_GlobalTheory_WeilDeligne_WD_lpSum_mk
+import Theorems.hex_4e.hex_e9.Thm_GlobalTheory_WeilDeligne_WD_unr_mk
+import Theorems.hex_d3.hex_52.Thm_GlobalTheory_WeilDeligne_coe_qPow
+import Theorems.hex_35.hex_23.Thm_GlobalTheory_WeilDeligne_deg_ineIncl
+import Theorems.hex_d8.hex_27.Thm_GlobalTheory_WeilDeligne_qPow_zero
+import Theorems.hex_c7.hex_c3.Thm_GlobalTheory_WeilDeligne_unrChar_apply
+import Theorems.hex_4a.hex_de.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+import Theorems.hex_23.hex_10.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+import Theorems.hex_5e.hex_7e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+import Theorems.hex_cd.hex_a5.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+import Theorems.hex_b6.hex_ed.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+import Theorems.hex_69.hex_0e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+import Theorems.hex_71.hex_6c.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+import Theorems.hex_b7.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+import Theorems.hex_e9.hex_ef.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+import Theorems.hex_3c.hex_4d.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+import Theorems.hex_a7.hex_79.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+import Theorems.hex_1f.hex_89.Thm_P2M_Formalism_L2_DIV_map_one__d0eedca16a10
+import Theorems.hex_fe.hex_52.Thm_P2M_UpperTheory_V_abelian__ev_C_7eb6eca78d51
+import Theorems.hex_e0.hex_15.Thm_P2M_UpperTheory_V_abelian__ev_X_94e100ce861c
+import Theorems.hex_9e.hex_bb.Thm_P2M_UpperTheory_V_abelian__pt_ofPt_5f314b0a873d
+import Theorems.hex_50.hex_30.Thm_PI_PrimeLogOverPWork_l3
+import Theorems.hex_e4.hex_dd.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_add
+import Theorems.hex_42.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_cc
+import Theorems.hex_fd.hex_07.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_eq_zero
+import Theorems.hex_6f.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_intCast
+import Theorems.hex_cb.hex_3e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_inv
+import Theorems.hex_6c.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_mul
+import Theorems.hex_88.hex_d7.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_natCast
+import Theorems.hex_b2.hex_3f.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_neg
+import Theorems.hex_dd.hex_5b.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_one
+import Theorems.hex_c7.hex_78.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_sub
+import Theorems.hex_1d.hex_5e.Thm_ReciprocityTheory_ChartRestriction_G_FD_HermitianTraceFormVanishing_cc_zero
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_30.hex_e8.Thm_Reformulated_AutPerF_BcrisPlus_liftFracWitt_algebraMap
+import Theorems.hex_aa.hex_eb.Thm_Reformulated_AutPerF_BcrisPlus_theta_algebraMap
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_cc.hex_11.Thm_Reformulated_AutPerF_Bcris_toBdR_algebraMap_padic
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_ab.hex_6d.Thm_Reformulated_AutPerF_Bst_induction_on
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_81.hex_a5.Thm_Reformulated_AutPerF_Bst_monodromy_u
+import Theorems.hex_a7.hex_f0.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_C
+import Theorems.hex_93.hex_32.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_X
+import Theorems.hex_1c.hex_d6.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap
+import Theorems.hex_9e.hex_63.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap_padic
+import Theorems.hex_1b.hex_8b.Thm_Reformulated_AutPerF_Bst_toBdR_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_b4.hex_18.Thm_Reformulated_AutPerF_PFlat_div_self
+import Theorems.hex_e4.hex_d8.Thm_Reformulated_AutPerF_PFlat_twist_div
+import Theorems.hex_e5.hex_ba.Thm_Reformulated_AutPerF_PFlat_twist_div_self
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_0e.hex_48.Thm_Reformulated_AutPerF_thetaC_algClToBdRPlus
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+import Theorems.hex_a1.hex_9b.Thm_Reformulated_TransposeInverseTheory_coe_transposeInv
+import Theorems.hex_69.hex_6f.Thm_Reformulated_TransposeInverseTheory_transposeInv_symm
+import Theorems.hex_3a.hex_fb.Thm_Reformulated_TransposeInverseTheory_transposeInv_transposeInv
+import Theorems.hex_24.hex_6c.Thm_UpperTheory_V_Alg_Lift_map_hom
+import Theorems.hex_d2.hex_e6.Thm_UpperTheory_V_HV_coefSup
+import Theorems.hex_e5.hex_32.Thm_UpperTheory_V_ThmBab_a
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.HC.HostRaw.jOf_coe
+attribute [local simp] Formalism.L2.Host.Frame.iso_coe
+attribute [local simp] Formalism.L2.Host.algC_coe
+attribute [local simp] Formalism.L2.Host.jOf_coe
+attribute [local simp] Formalism.L2.Host.restr_apply
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] GlobalTheory.AdelicU.heightGL_one
+attribute [local simp] GlobalTheory.AdelicU.height_one
+attribute [local simp] GlobalTheory.AdelicU.infEmb_tmul
+attribute [local simp] GlobalTheory.CMVal.coe_latticeSub
+attribute [local simp] GlobalTheory.CoeffExt.funCoord_apply
+attribute [local simp] GlobalTheory.CuspRep.CG.hasCentChar_mk
+attribute [local simp] GlobalTheory.CuspRep.CG.hasSat_mk
+attribute [local simp] GlobalTheory.CuspRep.lie_apply
+attribute [local simp] GlobalTheory.Doubling.flatSec_self
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAtInf
+attribute [local simp] GlobalTheory.Doubling.unitFin_ideleAt_self
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAt
+attribute [local simp] GlobalTheory.Doubling.unitInf_ideleAtInf_self
+attribute [local simp] GlobalTheory.Doubling.val_aOf
+attribute [local simp] GlobalTheory.Doubling.val_leviOf
+attribute [local simp] GlobalTheory.FiniteGL.genericLine_apply
+attribute [local simp] GlobalTheory.FiniteGL.mirabInduced_apply
+attribute [local simp] GlobalTheory.FiniteGL.restrictMirab_apply
+attribute [local simp] GlobalTheory.GalOfCusp.compNorm_apply
+attribute [local simp] GlobalTheory.Idele.adelicMulEquiv_mk
+attribute [local simp] GlobalTheory.LGrp.checkFun_apply
+attribute [local simp] GlobalTheory.LGrp.checkFun_checkFun
+attribute [local simp] GlobalTheory.LGrp.lFactor_singleton
+attribute [local simp] GlobalTheory.LGrp.lFactor_zero
+attribute [local simp] GlobalTheory.LocGL.msupp_add
+attribute [local simp] GlobalTheory.LocGL.msupp_singleton
+attribute [local simp] GlobalTheory.LocalLattice.hermPairing_apply
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+attribute [local simp] GlobalTheory.Pst.monSt_apply
+attribute [local simp] GlobalTheory.Pst.phiSt_C
+attribute [local simp] GlobalTheory.Pst.phiSt_X
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpChar_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_lpSp
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDual_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpSum_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.unr_mk
+attribute [local simp] GlobalTheory.WeilDeligne.coe_qPow
+attribute [local simp] GlobalTheory.WeilDeligne.deg_ineIncl
+attribute [local simp] GlobalTheory.WeilDeligne.qPow_zero
+attribute [local simp] GlobalTheory.WeilDeligne.unrChar_apply
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+attribute [local simp] P2M_UpperTheory_V_abelian__ev_C_7eb6eca78d51
+attribute [local simp] P2M_UpperTheory_V_abelian__ev_X_94e100ce861c
+attribute [local simp] P2M_UpperTheory_V_abelian__pt_ofPt_5f314b0a873d
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub
+attribute [local simp] ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.Bcris.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.theta_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_u
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_C
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_X
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.PFlat.div_self
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div_self
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_algClToBdRPlus
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+attribute [local simp] Reformulated.TransposeInverseTheory.coe_transposeInv
+attribute [local simp] Reformulated.TransposeInverseTheory.transposeInv_symm
+attribute [local simp] Reformulated.TransposeInverseTheory.transposeInv_transposeInv
+attribute [local simp] UpperTheory.V.Alg.Lift.map_hom
+
+
+section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual Formalism.HC ReciprocityTheory.Gal IsLocalRing Polynomial UpperTheory.V.Base UpperTheory.V.Alg UpperTheory.V.HV UpperTheory.V.GradeZeroInterpolatingElement UpperTheory.V.Ws
+section Inj
+variable {R R' R'' : Type} [CommRing R] [CommRing R'] [CommRing R'']
+private theorem adj_mp (f : R →+* R') (X : M4 R) : (adj X).map f = adj (X.map f) := by
+  ext i j; simp [adj_apply]
+private theorem conj_mp (f : R →+* R') (n m : M4 R) (i j : Fin 4) :
+    (adj (n.map f) * m.map f * n.map f) i j = f ((adj n * m * n) i j) := by
+  rw [← adj_mp, ← Matrix.map_mul, ← Matrix.map_mul, Matrix.map_apply]
+private theorem gsp_of (f : R →+* R') (hf : Function.Injective f) (ν : R) (X : M4 R) (h : IsGSp (f ν) (X.map f)) :
+    IsGSp ν X := by
+  unfold IsGSp at h ⊢
+  rw [← adj_mp, ← Matrix.map_mul] at h
+  ext i j
+  apply hf
+  have hij := congrFun (congrFun h i) j
+  rw [Matrix.map_apply] at hij
+  rw [hij, Matrix.smul_apply, Matrix.smul_apply, smul_eq_mul, smul_eq_mul, map_mul, Matrix.one_apply, Matrix.one_apply]
+  split_ifs <;> simp
+private theorem supp_of (f : R →+* R') (hf : Function.Injective f) (S : Finset (ℤ × ℤ)) (X : M4 R)
+    (h : SuppM S (X.map f)) : SuppM S X := by
+  intro i j hij hw
+  apply hf
+  rw [map_zero]
+  exact h i j hij hw
+private theorem cont_iff {Γ : Type} [TopologicalSpace Γ] (z : Γ → R) : AdicCont ⊥ z ↔ IsLocallyConstant z := by
+  constructor
+  · intro h
+    refine IsLocallyConstant.desc z (Ideal.Quotient.mk ((⊥ : Ideal R) ^ 1)) (h 1) ?_
+    intro x y hxy
+    rw [Ideal.Quotient.eq, pow_one, Ideal.mem_bot, sub_eq_zero] at hxy
+    exact hxy
+  · intro h N
+    exact h.comp _
+variable {ι Γ : Type} [Group Γ]
+private theorem ent_of (f : R →+* R') (r : Γ →* M4 R) (w : ℤ × ℤ) (h : Ent (mapRep f r) w) : Ent r w := by
+  obtain ⟨g, i, j, h1, h2⟩ := h
+  exact ⟨g, i, j, h1, fun h0 => h2 (by rw [mapRep_apply, h0, map_zero])⟩
+private theorem map_map' (P : PD ι Γ R) (f : R →+* R') (g : R' →+* R'') : (P.map f).map g = P.map (g.comp f) := rfl
+private theorem map_inj' (f : R →+* R') (hf : Function.Injective f) {P Q : PD ι Γ R} (h : P.map f = Q.map f) : P = Q := by
+  have hr := congrArg PD.r h
+  have hn := congrArg PD.n h
+  apply PD.ext
+  · ext g i j
+    apply hf
+    have := congrArg (fun r => r g i j) hr
+    simpa [PD.map, mapRep_apply] using this
+  · funext v
+    ext i j
+    apply hf
+    have := congrArg (fun n => n v i j) hn
+    simpa [PD.map] using this
+private theorem psi_mp (f : R →+* R') (P : PD ι Γ R) (v : ι) (i : Fin 4) (s : Γ) : (P.map f).ψ v i s = f (P.ψ v i s) :=
+  conj_mp f (P.n v) (P.r s) i i
+private theorem desc_ex (f : R →+* R') (hf : Function.Injective f) (P : PD ι Γ R')
+    (h1 : ∀ g i j, P.r g i j ∈ f.range) (h2 : ∀ v i j, P.n v i j ∈ f.range) : ∃ Q : PD ι Γ R, Q.map f = P := by
+  have h1' : ∀ g i j, ∃ x, f x = P.r g i j := fun g i j => RingHom.mem_range.1 (h1 g i j)
+  have h2' : ∀ v i j, ∃ x, f x = P.n v i j := fun v i j => RingHom.mem_range.1 (h2 v i j)
+  choose r hr using h1'
+  choose n hn using h2'
+  let q : Γ →* M4 R :=
+    { toFun := fun g => Matrix.of (r g)
+      map_one' := by
+        ext i j
+        apply hf
+        rw [Matrix.of_apply, hr, map_one, Matrix.one_apply, Matrix.one_apply]
+        split_ifs <;> simp
+      map_mul' := by
+        intro x y
+        ext i j
+        apply hf
+        rw [Matrix.of_apply, hr, map_mul, Matrix.mul_apply, Matrix.mul_apply, map_sum]
+        simp only [map_mul, Matrix.of_apply, hr] }
+  refine ⟨⟨q, fun v => Matrix.of (n v)⟩, ?_⟩
+  apply PD.ext
+  · ext g i j
+    exact hr g i j
+  · funext v
+    ext i j
+    exact hn v i j
+variable {O : Type} [CommRing O] (Φ : Fr O Γ) (a : O →+* R)
+private theorem inV_of (f : R →+* R') (hf : Function.Injective f) (P : PD Φ.ι Γ R) (h : Fr.InV (P.map f)) : Fr.InV P := by
+  obtain ⟨h1, h2⟩ := h
+  refine ⟨fun g => supp_of f hf _ (P.r g) (h1 g), fun v => ⟨supp_of f hf _ _ (h2 v).1, fun h0 => (h2 v).2 ?_⟩⟩
+  show f (P.n v 2 0) = 0
+  rw [h0, map_zero]
+private theorem good_of (f : R →+* R') (hf : Function.Injective f) (P : PD Φ.ι Γ R) (h : Φ.Good (f.comp a) (P.map f)) :
+    Φ.Good a P := by
+  have e := fun w => ent_of f P.r w
+  rcases h with ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2⟩ | ⟨h1, h2, h3, h4⟩
+  · exact Or.inl ⟨e _ h1, h2.imp (e _) (e _)⟩
+  · exact Or.inr (Or.inl ⟨e _ h1, e _ h2⟩)
+  · exact Or.inr (Or.inr (Or.inl ⟨inV_of Φ f hf P h1, e _ h2⟩))
+  · refine Or.inr (Or.inr (Or.inr ⟨inV_of Φ f hf P h1, e _ h2, e _ h3, fun v => ?_⟩))
+    obtain ⟨s, hs, hne⟩ := h4 v
+    exact ⟨s, hs, fun h0 => hne (by rw [RingHom.comp_apply, h0, map_one])⟩
+private theorem isRes_of [TopologicalSpace Γ] (f : R →+* R') (hf : Function.Injective f) (P : PD Φ.ι Γ R)
+    (h : Φ.IsRes (f.comp a) (P.map f)) : Φ.IsRes a P := by
+  obtain ⟨⟨m1, m2, m3, m4, m5, m6⟩, ⟨r1, r2, r3⟩, c⟩ := h
+  refine ⟨⟨fun g => gsp_of f hf _ _ (m1 g), fun g hg => ?_, fun i j hij => hf ?_, fun v => ?_,
+    fun v s hs i j hij => hf ?_, fun v s hs i => hf ?_⟩, ⟨fun g i => hf ?_, fun v s hs i => hf ?_, ?_⟩, ?_⟩
+  · ext i j
+    apply hf
+    have := congrFun (congrFun (m2 g hg) i) j
+    change f (P.r g i j) = _ at this
+    rw [this, Matrix.one_apply, Matrix.one_apply]
+    split_ifs <;> simp
+  · rw [map_zero]
+    exact m3 hij
+  · obtain ⟨l1, l2, l3⟩ := m4 v
+    refine ⟨gsp_of f hf 1 _ (by rw [map_one]; exact l1), fun i => hf (by rw [map_one]; exact l2 i),
+      fun i j hij => hf (by rw [map_zero]; exact l3 i j hij)⟩
+  · rw [map_zero, ← conj_mp]
+    exact m5 v s hs i j hij
+  · rw [map_one, ← psi_mp]
+    exact m6 v s hs i
+  · exact r1 g i
+  · rw [← psi_mp]
+    exact r2 v s hs i
+  · exact r3.imp (fun ha => ⟨fun g => supp_of f hf _ _ (ha.1 g), fun v => supp_of f hf _ _ (ha.2 v)⟩)
+      (fun ha g => supp_of f hf _ _ (ha g))
+  · intro i j
+    exact (cont_iff _).2 (IsLocallyConstant.desc _ f (by exact (cont_iff _).1 (c i j)) hf)
+end Inj
+section Ev
+variable {l : ℕ} [Fact l.Prime]
+private theorem ev_and {p q : Coef l → Prop} (hp : Ev p) (hq : Ev q) : Ev fun c => p c ∧ q c := by
+  obtain ⟨c₁, h₁⟩ := hp
+  obtain ⟨c₂, h₂⟩ := hq
+  obtain ⟨c₃, k₁, k₂⟩ := (coefSup l).1 c₁ c₂
+  exact ⟨c₃, fun c' h => ⟨h₁ c' (k₁.trans h), h₂ c' (k₂.trans h)⟩⟩
+private theorem ev_mono {p q : Coef l → Prop} (hp : Ev p) (h : ∀ c, p c → q c) : Ev q := by
+  obtain ⟨c₁, h₁⟩ := hp
+  exact ⟨c₁, fun c' h' => h _ (h₁ c' h')⟩
+private theorem ev_fin (c : Coef l) {α : Type} {p : α → Coef l → Prop} (hp : ∀ x, Ev (p x)) (S : Set α) (hS : S.Finite) :
+    Ev fun c => ∀ x ∈ S, p x c := by
+  refine Set.Finite.induction_on (motive := fun S _ => Ev fun c => ∀ x ∈ S, p x c) S hS ?_ ?_
+  · exact ⟨c, fun c' _ x hx => by simp at hx⟩
+  · intro x s _ _ ih
+    refine ev_mono (ev_and (hp x) ih) ?_
+    intro c' hc y hy
+    rcases hy with rfl | hy
+    · exact hc.1
+    · exact hc.2 y hy
+private theorem ev_pd (c : Coef l) {R : Coef l → Type} [∀ c, CommRing (R c)] {R' : Type} [CommRing R'] (f : ∀ c, R c →+* R')
+    (hf : ∀ c, Function.Injective (f c)) (hs : ∀ x, Ev fun c => x ∈ (f c).range) {ι Γ : Type} [Finite ι] [Group Γ]
+    [TopologicalSpace Γ] [CompactSpace Γ] (P : PD ι Γ R') (hP : P.Cont ⊥) : Ev fun c => ∃ Q : PD ι Γ (R c), Q.map (f c) = P := by
+  classical
+  have hfin : ∀ i j, (Set.range fun g => P.r g i j).Finite :=
+    fun i j => ((cont_iff _).1 (hP i j)).range_finite
+  let S : Set R' := (⋃ i, ⋃ j, Set.range fun g => P.r g i j) ∪
+    Set.range (fun x : ι × Fin 4 × Fin 4 => P.n x.1 x.2.1 x.2.2)
+  have hS : S.Finite := (Set.finite_iUnion fun i => Set.finite_iUnion fun j => hfin i j).union (Set.finite_range _)
+  refine ev_mono (ev_fin c (p := fun x c => x ∈ (f c).range) (fun x => hs x) S hS) ?_
+  intro c' hc
+  exact desc_ex (f c') (hf c') P
+    (fun g i j => hc _ (Or.inl (Set.mem_iUnion.2 ⟨i, Set.mem_iUnion.2 ⟨j, ⟨g, rfl⟩⟩⟩)))
+    (fun v i j => hc _ (Or.inr ⟨(v, i, j), rfl⟩))
+variable (𝔞 : Amb l)
+private theorem j_comp {c c' : Coef l} (h : c.O ≤ c'.O) : (𝔞.j c').comp ((residue c'.O).comp (inc h)) = 𝔞.red c := by
+  ext x
+  simp only [RingHom.comp_apply, Amb.j, Amb.red, ResidueField.map_residue]
+  rw [← 𝔞.compat c c' h x]
+  rfl
+private theorem ev_k (x : 𝔞.k) : Ev fun c => x ∈ (𝔞.j c).range := by
+  obtain ⟨y, rfl⟩ := IsLocalRing.residue_surjective x
+  obtain ⟨c0, z, hz⟩ := 𝔞.alg y
+  refine ⟨c0, fun c' h => ⟨IsLocalRing.residue _ (inc h z), ?_⟩⟩
+  have e := congrArg (fun φ => φ z) (j_comp 𝔞 h)
+  simp only [RingHom.comp_apply] at e
+  rw [e]
+  exact (Ideal.Quotient.eq.2 hz).symm
+private theorem ev_poly (c : Coef l) (x : 𝔞.k[X]) : Ev fun c => x ∈ (mapRingHom (𝔞.j c)).range := by
+  classical
+  have hS : (x.coeff '' (x.support : Set ℕ)).Finite := (x.support.finite_toSet).image _
+  refine ev_mono (ev_fin c (p := fun y c => y ∈ (𝔞.j c).range) (fun y => ev_k 𝔞 y) _ hS) ?_
+  intro c' hc
+  rw [Polynomial.mem_map_range]
+  intro n
+  by_cases hn : n ∈ x.support
+  · exact hc _ ⟨n, hn, rfl⟩
+  · have h0 : x.coeff n = 0 := by simpa using hn
+    rw [h0]
+    exact zero_mem _
+end Ev
+end
+
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual Formalism.HC ReciprocityTheory.Gal IsLocalRing Polynomial UpperTheory.V.Base UpperTheory.V.Alg UpperTheory.V.HV UpperTheory.V.GradeZeroInterpolatingElement UpperTheory.V.Ws
+namespace UpperTheory.V.Ws
+theorem _root_.solution :
+    ∀ {l : ℕ} [Fact l.Prime] (𝔞 : Amb l) (c : Coef l) {Γ : Type} [Group Γ] [TopologicalSpace Γ] [CompactSpace Γ] (Φ : Fr c.O Γ) (s t : PD Φ.ι Γ 𝔞.k),
+      Φ.IsRes (𝔞.red c) s → Φ.Chain (𝔞.red c) s t → ∃ c₁ : Coef l, ∀ (c' : Coef l) (h : c.O ≤ c'.O), c₁.O ≤ c'.O →
+        ∃ s' t' : PD Φ.ι Γ (ResidueField c'.O), s'.map (𝔞.j c') = s ∧ t'.map (𝔞.j c') = t ∧ Φ.IsRes ((residue c'.O).comp (inc h)) s' ∧ Φ.Chain ((residue c'.O).comp (inc h)) s' t' := by
+  intro l _ 𝔞 c Γ _ _ _ Φ s t hs hst
+  haveI := Φ.fin
+  obtain ⟨hg, hrt⟩ := hst
+  suffices key : ∀ t, Relation.ReflTransGen (fun x y => Φ.Good (𝔞.red c) y ∧ Φ.Linked (𝔞.red c) x y) s t →
+      Ev (fun c' : Coef l => ∀ h : c.O ≤ c'.O, ∃ s' t' : PD Φ.ι Γ (ResidueField c'.O), s'.map (𝔞.j c') = s ∧
+        t'.map (𝔞.j c') = t ∧ Φ.IsRes ((residue c'.O).comp (inc h)) s' ∧
+        Φ.Chain ((residue c'.O).comp (inc h)) s' t') by
+    obtain ⟨c1, hc1⟩ := key t hrt
+    exact ⟨c1, fun c' h h1 => hc1 c' h1 h⟩
+  intro t ht
+  induction ht with
+  | refl =>
+    have lk := ev_pd c (R := fun c' => ResidueField c'.O) (fun c' => 𝔞.j c') (fun c' => (𝔞.j c').injective)
+      (fun x => ev_k 𝔞 x) s hs.cont
+    refine ev_mono lk ?_
+    rintro c' ⟨Q, hQ⟩ h
+    have hb := j_comp 𝔞 h
+    refine ⟨Q, Q, hQ, hQ, ?_, ?_, Relation.ReflTransGen.refl⟩
+    · apply isRes_of Φ _ (𝔞.j c') (𝔞.j c').injective
+      rw [hb, hQ]
+      exact hs
+    · apply good_of Φ _ (𝔞.j c') (𝔞.j c').injective
+      rw [hb, hQ]
+      exact hg
+  | tail _ hxy ih =>
+    obtain ⟨hgy, P, hP, h0, h1⟩ := hxy
+    have lp := ev_pd c (R := fun c' => (ResidueField c'.O)[X]) (fun c' => mapRingHom (𝔞.j c'))
+      (fun c' => Polynomial.map_injective _ (𝔞.j c').injective) (fun x => ev_poly 𝔞 c x) P hP.cont
+    refine ev_mono (ev_and ih lp) ?_
+    rintro c' ⟨hc, Q, hQ⟩ h
+    obtain ⟨s', x', hs', hx', hr', hch⟩ := hc h
+    have hb := j_comp 𝔞 h
+    have e0 : (𝔞.j c').comp (evalRingHom 0) = (evalRingHom 0).comp (mapRingHom (𝔞.j c')) :=
+      RingHom.ext fun p => (Polynomial.eval_zero_map (𝔞.j c') p).symm
+    have e1 : (𝔞.j c').comp (evalRingHom 1) = (evalRingHom 1).comp (mapRingHom (𝔞.j c')) :=
+      RingHom.ext fun p => (Polynomial.eval_one_map (𝔞.j c') p).symm
+    have hC : (mapRingHom (𝔞.j c')).comp (C.comp ((residue c'.O).comp (inc h))) = C.comp (𝔞.red c) := by
+      rw [← hb]
+      refine RingHom.ext fun z => ?_
+      simp
+    have hQ0 : Q.map (evalRingHom 0) = x' := by
+      apply map_inj' (𝔞.j c') (𝔞.j c').injective
+      rw [hx', map_map', e0, ← map_map', hQ, h0]
+    refine ⟨s', Q.map (evalRingHom 1), hs', ?_, hr', hch.1, Relation.ReflTransGen.tail hch.2 ⟨?_, Q, ?_, hQ0, rfl⟩⟩
+    · rw [map_map', e1, ← map_map', hQ, h1]
+    · apply good_of Φ _ (𝔞.j c') (𝔞.j c').injective
+      rw [hb, map_map', e1, ← map_map', hQ, h1]
+      exact hgy
+    · apply isRes_of Φ _ (mapRingHom (𝔞.j c')) (Polynomial.map_injective _ (𝔞.j c').injective)
+      rw [hC, hQ]
+      exact hP
+end UpperTheory.V.Ws

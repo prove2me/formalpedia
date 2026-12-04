@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_11.Thm_P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_proof_aaedfad5fb14
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PtsAbsMeasurable_proof_aaedfad5fb14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:05.821601+00:00
 -- url     : https://prove2.me/theorems/3c11f87b-ab80-5284-8a23-c9ed4242d461

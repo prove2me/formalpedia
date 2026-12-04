@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_GlobalTheory_TauUniq_frob_teich
 -- name    : GlobalTheory.TauUniq.frob_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:22.426573+00:00
 -- url     : https://prove2.me/theorems/6acbb080-0eab-521f-b851-771f936a00f4

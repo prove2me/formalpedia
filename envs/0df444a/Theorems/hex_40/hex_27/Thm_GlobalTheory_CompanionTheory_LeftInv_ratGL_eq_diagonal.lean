@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_27.Thm_GlobalTheory_CompanionTheory_LeftInv_ratGL_eq_diagonal
 -- name    : GlobalTheory.CompanionTheory.LeftInv.ratGL_eq_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:06.642315+00:00
 -- url     : https://prove2.me/theorems/4027fc75-0574-51dd-b904-4d2b266537e4

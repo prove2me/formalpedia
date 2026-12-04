@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_73.Thm_PositivityTheory_Lord_one_le_places
 -- name    : PositivityTheory.Lord.one_le_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:50.470709+00:00
 -- url     : https://prove2.me/theorems/78733189-73b4-5557-9b4c-c45cbc0898f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6e.Thm_GlobalTheory_Mem_Col2_TC_GLev0_supSum_inv
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.supSum_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:17:02.59272+00:00
 -- url     : https://prove2.me/theorems/b76ef023-e10d-513e-898c-3465bddb1778

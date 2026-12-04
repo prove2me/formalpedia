@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_61.Thm_GlobalTheory_OneMapRefCompare_secondRowField_of
 -- name    : GlobalTheory.OneMapRefCompare.secondRowField_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:44:12.54972+00:00
 -- url     : https://prove2.me/theorems/61612d38-67d6-50a1-a473-38a1eaf78f1c

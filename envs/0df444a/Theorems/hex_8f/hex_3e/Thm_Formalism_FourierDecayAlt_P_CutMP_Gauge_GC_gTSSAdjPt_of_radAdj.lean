@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTSSAdjPt_of_radAdj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTSSAdjPt_of_radAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:05.397823+00:00
 -- url     : https://prove2.me/theorems/8f3edb8b-bc1d-51b2-97d0-e0b4ee1fec5a

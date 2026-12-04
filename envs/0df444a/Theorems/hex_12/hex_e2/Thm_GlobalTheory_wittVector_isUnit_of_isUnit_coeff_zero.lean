@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e2.Thm_GlobalTheory_wittVector_isUnit_of_isUnit_coeff_zero
 -- name    : GlobalTheory.wittVector_isUnit_of_isUnit_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:10.288001+00:00
 -- url     : https://prove2.me/theorems/12e2c816-ef97-525d-82b3-098099788e20

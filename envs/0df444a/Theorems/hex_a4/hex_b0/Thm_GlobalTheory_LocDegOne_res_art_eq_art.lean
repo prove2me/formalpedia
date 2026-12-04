@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b0.Thm_GlobalTheory_LocDegOne_res_art_eq_art
 -- name    : GlobalTheory.LocDegOne.res_art_eq_art
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:51:54.851784+00:00
 -- url     : https://prove2.me/theorems/a4b073b2-8c8e-5369-8998-30046b7252ac

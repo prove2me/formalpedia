@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6f.Thm_GlobalTheory_TiltInvariants_invariant_approx
 -- name    : GlobalTheory.TiltInvariants.invariant_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:18:58.805174+00:00
 -- url     : https://prove2.me/theorems/956f8453-75d2-515c-975a-e11057ed3045

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bf.Thm_P2M_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_locCntUL_of__d4a3fc837e8b
 -- name    : P2M_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_locCntUL_of__d4a3fc837e8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:57:20.617766+00:00
 -- url     : https://prove2.me/theorems/9fbf6c42-0b43-52f1-a4c2-bd6d01ec3189

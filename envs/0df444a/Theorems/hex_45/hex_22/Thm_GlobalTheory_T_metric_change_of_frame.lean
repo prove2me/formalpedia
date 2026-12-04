@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_22.Thm_GlobalTheory_T_metric_change_of_frame
 -- name    : GlobalTheory.T.metric_change_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:29:31.609209+00:00
 -- url     : https://prove2.me/theorems/45227eaf-d9e0-52dd-bd69-9b08ce6a7d0d

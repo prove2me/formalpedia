@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e0.Thm_PI_AprimeInfW_sdTestI_holds
 -- name    : PI.AprimeInfW.sdTestI_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:24:17.115118+00:00
 -- url     : https://prove2.me/theorems/16e0481c-f90b-5725-8dd2-e630bff49b72

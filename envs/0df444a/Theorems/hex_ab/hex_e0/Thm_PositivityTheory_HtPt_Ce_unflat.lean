@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e0.Thm_PositivityTheory_HtPt_Ce_unflat
 -- name    : PositivityTheory.HtPt.Ce.unflat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:14.3962+00:00
 -- url     : https://prove2.me/theorems/abe0132f-6c6d-54ed-88b2-f7e083d6857f

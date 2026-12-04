@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_51.Thm_GlobalTheory_Mem_Num_Chosen_iota_inv
 -- name    : GlobalTheory.Mem.Num.Chosen.iota_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:12.436481+00:00
 -- url     : https://prove2.me/theorems/9c517842-2bf1-579b-a746-06dcc8fda417

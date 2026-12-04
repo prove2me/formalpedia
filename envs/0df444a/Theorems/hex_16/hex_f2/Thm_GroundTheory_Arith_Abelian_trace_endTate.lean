@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f2.Thm_GroundTheory_Arith_Abelian_trace_endTate
 -- name    : GroundTheory.Arith.Abelian.trace_endTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:04:39.019503+00:00
 -- url     : https://prove2.me/theorems/16f204d1-8fcf-5d57-b023-2424df0a9e2c

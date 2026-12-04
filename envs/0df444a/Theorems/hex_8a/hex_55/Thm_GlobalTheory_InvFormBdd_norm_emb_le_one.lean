@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_55.Thm_GlobalTheory_InvFormBdd_norm_emb_le_one
 -- name    : GlobalTheory.InvFormBdd.norm_emb_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:12.85152+00:00
 -- url     : https://prove2.me/theorems/8a5598db-0a0b-502e-8b78-aa985a31f39f

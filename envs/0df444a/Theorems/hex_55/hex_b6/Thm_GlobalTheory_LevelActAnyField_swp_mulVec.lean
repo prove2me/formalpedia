@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b6.Thm_GlobalTheory_LevelActAnyField_swp_mulVec
 -- name    : GlobalTheory.LevelActAnyField.swp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:41.939497+00:00
 -- url     : https://prove2.me/theorems/55b6e771-4c14-5172-958f-8322996c1d54

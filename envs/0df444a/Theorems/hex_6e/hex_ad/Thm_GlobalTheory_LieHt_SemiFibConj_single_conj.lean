@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ad.Thm_GlobalTheory_LieHt_SemiFibConj_single_conj
 -- name    : GlobalTheory.LieHt.SemiFibConj.single_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:41.80161+00:00
 -- url     : https://prove2.me/theorems/6ead5b5d-2d29-5b41-92a5-ed449d4a01f7

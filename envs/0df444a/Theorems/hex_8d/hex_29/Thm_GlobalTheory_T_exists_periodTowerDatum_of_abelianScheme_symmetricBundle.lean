@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_29.Thm_GlobalTheory_T_exists_periodTowerDatum_of_abelianScheme_symmetricBundle
 -- name    : GlobalTheory.T.exists_periodTowerDatum_of_abelianScheme_symmetricBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:50.272955+00:00
 -- url     : https://prove2.me/theorems/8d29d719-11b8-5778-b85c-ce8cd2ee211a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4e.Thm_GlobalTheory_LocOver_SameDC_cong_img
 -- name    : GlobalTheory.LocOver.SameDC.cong_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:33.357141+00:00
 -- url     : https://prove2.me/theorems/2a4e7fee-30f5-55e4-8e49-bbad94f2863f

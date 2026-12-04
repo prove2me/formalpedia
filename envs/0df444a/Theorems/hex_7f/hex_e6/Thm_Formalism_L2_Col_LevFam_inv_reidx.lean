@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e6.Thm_Formalism_L2_Col_LevFam_inv_reidx
 -- name    : Formalism.L2.Col.LevFam.inv_reidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:31.672085+00:00
 -- url     : https://prove2.me/theorems/7fe6e5f5-7312-5b50-abf9-85e928b5fef0

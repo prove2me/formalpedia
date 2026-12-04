@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e2.Thm_GlobalTheory_MuLevel_exists_root_of_level
 -- name    : GlobalTheory.MuLevel.exists_root_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:38:57.357371+00:00
 -- url     : https://prove2.me/theorems/fae2dd79-f568-5be5-a663-7001ca8edb34

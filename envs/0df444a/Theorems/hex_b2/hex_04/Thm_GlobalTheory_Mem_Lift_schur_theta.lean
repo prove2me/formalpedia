@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_04.Thm_GlobalTheory_Mem_Lift_schur_theta
 -- name    : GlobalTheory.Mem.Lift.schur_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:21.820913+00:00
 -- url     : https://prove2.me/theorems/b204a239-9925-5ae6-9252-0c3f71ea681a

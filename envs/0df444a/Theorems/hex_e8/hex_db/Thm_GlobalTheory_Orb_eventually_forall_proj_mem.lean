@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_db.Thm_GlobalTheory_Orb_eventually_forall_proj_mem
 -- name    : GlobalTheory.Orb.eventually_forall_proj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:44.569488+00:00
 -- url     : https://prove2.me/theorems/e8dbe61e-6da3-577f-9026-039cdcae767b

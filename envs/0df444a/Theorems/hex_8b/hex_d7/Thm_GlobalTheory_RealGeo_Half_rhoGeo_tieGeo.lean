@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d7.Thm_GlobalTheory_RealGeo_Half_rhoGeo_tieGeo
 -- name    : GlobalTheory.RealGeo.Half.rhoGeo_tieGeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:24.292484+00:00
 -- url     : https://prove2.me/theorems/8bd73e08-6d41-558e-8e9b-b77a449e19c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_02.Thm_GlobalTheory_LevelIndex_not_mem_both
 -- name    : GlobalTheory.LevelIndex.not_mem_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:32:38.953866+00:00
 -- url     : https://prove2.me/theorems/1f02a16d-f094-567b-ad44-dbda191b146f

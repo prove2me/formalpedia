@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4b.Thm_GlobalTheory_Mem_CoordForms_exists_formsTie_oLatTie
 -- name    : GlobalTheory.Mem.CoordForms.exists_formsTie_oLatTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:35.060587+00:00
 -- url     : https://prove2.me/theorems/6c4b8138-ffc1-591e-9f2d-d090d16222c0

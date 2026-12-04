@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_31.Thm_GlobalTheory_LiftScalarTest_scal_of_one
 -- name    : GlobalTheory.LiftScalarTest.scal_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:04.774764+00:00
 -- url     : https://prove2.me/theorems/33318627-ae9f-57cd-a014-9b8fb74a8b8c

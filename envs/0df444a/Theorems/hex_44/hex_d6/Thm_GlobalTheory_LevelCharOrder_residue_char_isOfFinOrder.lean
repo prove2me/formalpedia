@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d6.Thm_GlobalTheory_LevelCharOrder_residue_char_isOfFinOrder
 -- name    : GlobalTheory.LevelCharOrder.residue_char_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:11.67924+00:00
 -- url     : https://prove2.me/theorems/44d60397-1d0e-5144-97d5-58e7a6c040f9

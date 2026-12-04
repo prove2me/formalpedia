@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_39.Thm_GlobalTheory_ParHeckeCard_dcos_eq_iUnion
 -- name    : GlobalTheory.ParHeckeCard.dcos_eq_iUnion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:33.676193+00:00
 -- url     : https://prove2.me/theorems/a83952ff-c8f2-5d18-8181-4459d3ae8fce

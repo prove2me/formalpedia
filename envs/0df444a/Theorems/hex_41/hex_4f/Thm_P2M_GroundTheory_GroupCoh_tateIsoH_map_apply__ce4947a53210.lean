@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4f.Thm_P2M_GroundTheory_GroupCoh_tateIsoH_map_apply__ce4947a53210
 -- name    : P2M_GroundTheory_GroupCoh_tateIsoH_map_apply__ce4947a53210
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:30.339138+00:00
 -- url     : https://prove2.me/theorems/414f89b1-5dc4-5217-aac7-a8bd7baf087c

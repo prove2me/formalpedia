@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a9.Thm_PositivityTheory_Xgf_cm_image_unique_lattice
 -- name    : PositivityTheory.Xgf.cm_image_unique_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:53.61295+00:00
 -- url     : https://prove2.me/theorems/5da9db90-7c2c-5e26-bb82-2b5d0bdf7507

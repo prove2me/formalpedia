@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_89.Thm_GlobalTheory_StandardGramVectors_exists_std
 -- name    : GlobalTheory.StandardGramVectors.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:23:41.315763+00:00
 -- url     : https://prove2.me/theorems/76890b70-d06c-58f5-8fe4-6b8d6855d934

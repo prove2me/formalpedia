@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b2.Thm_GlobalTheory_LastPeriod_sum_pair_le
 -- name    : GlobalTheory.LastPeriod.sum_pair_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:59.125479+00:00
 -- url     : https://prove2.me/theorems/64b27b9c-133e-58f1-b47e-b16e951d5303

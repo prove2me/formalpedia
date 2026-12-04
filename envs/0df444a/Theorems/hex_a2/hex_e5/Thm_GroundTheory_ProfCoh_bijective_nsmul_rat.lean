@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e5.Thm_GroundTheory_ProfCoh_bijective_nsmul_rat
 -- name    : GroundTheory.ProfCoh.bijective_nsmul_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:02.440986+00:00
 -- url     : https://prove2.me/theorems/a2e5124b-07ed-5c72-918b-9ebcc94b58c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fc.Thm_GlobalTheory_Hk3_IntWitt_exists_dual_of_indepMod
 -- name    : GlobalTheory.Hk3.IntWitt.exists_dual_of_indepMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:44.388945+00:00
 -- url     : https://prove2.me/theorems/b8fcd58f-0ee9-5c33-adf2-af6f2864fcce

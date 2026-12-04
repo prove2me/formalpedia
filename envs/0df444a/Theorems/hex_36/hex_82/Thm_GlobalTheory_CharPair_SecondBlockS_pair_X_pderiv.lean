@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_82.Thm_GlobalTheory_CharPair_SecondBlockS_pair_X_pderiv
 -- name    : GlobalTheory.CharPair.SecondBlockS.pair_X_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:08:44.813306+00:00
 -- url     : https://prove2.me/theorems/3682575f-b77c-558f-8b80-2a5077c13779

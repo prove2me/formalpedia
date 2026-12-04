@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_GlobalTheory_NablaDensity_spanAlg_toSubmodule
 -- name    : GlobalTheory.NablaDensity.spanAlg_toSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:35:15.079667+00:00
 -- url     : https://prove2.me/theorems/03d72832-ce16-5540-9721-8a42ef19fd7c

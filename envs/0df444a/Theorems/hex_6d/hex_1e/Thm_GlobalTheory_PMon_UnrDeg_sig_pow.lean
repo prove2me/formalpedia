@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1e.Thm_GlobalTheory_PMon_UnrDeg_sig_pow
 -- name    : GlobalTheory.PMon.UnrDeg.sig_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:42.443521+00:00
 -- url     : https://prove2.me/theorems/6d1ee381-0377-5ce3-b24d-21db9a6a266f

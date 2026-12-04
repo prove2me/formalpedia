@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b9.Thm_GlobalTheory_LetterLen_map_proj
 -- name    : GlobalTheory.LetterLen.map_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:44.11829+00:00
 -- url     : https://prove2.me/theorems/34b9970c-6382-5f66-9a10-96ee738aca32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_72.Thm_GlobalTheory_CompanionTheory_HCForm_nelson_form
 -- name    : GlobalTheory.CompanionTheory.HCForm.nelson_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:56:04.993592+00:00
 -- url     : https://prove2.me/theorems/6b72f343-7319-5daa-9305-d98b8ec1bbfd

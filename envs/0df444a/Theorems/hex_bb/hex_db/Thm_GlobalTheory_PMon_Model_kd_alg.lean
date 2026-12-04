@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_db.Thm_GlobalTheory_PMon_Model_kd_alg
 -- name    : GlobalTheory.PMon.Model.kd_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:43.988768+00:00
 -- url     : https://prove2.me/theorems/bbdb2ce2-f675-52a6-9e80-72e2c368a03b

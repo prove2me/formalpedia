@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_96.Thm_GlobalTheory_ConjCrys_ddR_map
 -- name    : GlobalTheory.ConjCrys.ddR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:42.322666+00:00
 -- url     : https://prove2.me/theorems/1296f7b4-25fe-50e2-89ee-3fb075935ba9

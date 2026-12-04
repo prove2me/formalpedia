@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_22.Thm_GlobalTheory_SmVec_GelfScalar_linAdjOn_sum
 -- name    : GlobalTheory.SmVec.GelfScalar.linAdjOn_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:36:37.90899+00:00
 -- url     : https://prove2.me/theorems/41222ba5-fda6-5470-9380-9e6b1944fcce

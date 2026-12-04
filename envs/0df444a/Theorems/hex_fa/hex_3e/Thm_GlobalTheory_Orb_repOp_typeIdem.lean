@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_GlobalTheory_Orb_repOp_typeIdem
 -- name    : GlobalTheory.Orb.repOp_typeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:47.609875+00:00
 -- url     : https://prove2.me/theorems/fa3e06d1-fd93-5f59-9b3b-8e54c1ad62b5

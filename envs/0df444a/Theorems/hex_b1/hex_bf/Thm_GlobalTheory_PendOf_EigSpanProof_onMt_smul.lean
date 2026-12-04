@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bf.Thm_GlobalTheory_PendOf_EigSpanProof_onMt_smul
 -- name    : GlobalTheory.PendOf.EigSpanProof.onMt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:54.635949+00:00
 -- url     : https://prove2.me/theorems/b1bf0800-33aa-5fd6-b4ca-61cab33127a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ba.Thm_GlobalTheory_PullExpField_sum_f
 -- name    : GlobalTheory.PullExpField.sum_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:09.796483+00:00
 -- url     : https://prove2.me/theorems/f1baf612-35a6-5c09-a2bb-cfe7358bc877

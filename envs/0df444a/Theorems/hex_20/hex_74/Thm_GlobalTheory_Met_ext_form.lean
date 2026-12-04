@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_74.Thm_GlobalTheory_Met_ext_form
 -- name    : GlobalTheory.Met.ext_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:12:10.767491+00:00
 -- url     : https://prove2.me/theorems/20749fc9-0729-503e-b044-0811b33da138

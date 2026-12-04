@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_29.Thm_GlobalTheory_NL_LevInj_indep_of_span
 -- name    : GlobalTheory.NL.LevInj.indep_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:53.618178+00:00
 -- url     : https://prove2.me/theorems/58290c41-8141-58e9-8dcb-806880b780de

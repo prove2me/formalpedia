@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2e.Thm_GlobalTheory_CompanionTheory_ExtCharU_ord_zpow
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.ord_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:28.796179+00:00
 -- url     : https://prove2.me/theorems/2f2e6631-07fe-59a4-8ba0-78a152f0daec

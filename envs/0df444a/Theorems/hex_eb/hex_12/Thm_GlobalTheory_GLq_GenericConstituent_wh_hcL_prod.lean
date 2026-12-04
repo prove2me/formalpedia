@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_12.Thm_GlobalTheory_GLq_GenericConstituent_wh_hcL_prod
 -- name    : GlobalTheory.GLq.GenericConstituent.wh_hcL_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:24.709585+00:00
 -- url     : https://prove2.me/theorems/eb12172a-f6f0-5657-8b7b-25cf6e11d357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_46.Thm_PositivityTheory_ThK_SplitAsm_core
 -- name    : PositivityTheory.ThK.SplitAsm.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:14:33.850116+00:00
 -- url     : https://prove2.me/theorems/d946e963-5e42-55ee-af0d-64a7af0edae5

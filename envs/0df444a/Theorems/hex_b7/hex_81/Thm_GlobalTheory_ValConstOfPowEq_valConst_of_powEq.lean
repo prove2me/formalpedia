@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_81.Thm_GlobalTheory_ValConstOfPowEq_valConst_of_powEq
 -- name    : GlobalTheory.ValConstOfPowEq.valConst_of_powEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:21:39.851124+00:00
 -- url     : https://prove2.me/theorems/b7812fe2-03dd-55ce-84d3-260b5cdf1fe7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2d.Thm_GlobalTheory_Orb_FubiniQuot_quotInt_eq_zero_of_fiber
 -- name    : GlobalTheory.Orb.FubiniQuot.quotInt_eq_zero_of_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:10.743509+00:00
 -- url     : https://prove2.me/theorems/842da708-19f7-5238-84be-89e7daf39c47

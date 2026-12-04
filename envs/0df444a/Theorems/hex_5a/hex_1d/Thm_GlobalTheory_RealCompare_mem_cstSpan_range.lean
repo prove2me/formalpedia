@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1d.Thm_GlobalTheory_RealCompare_mem_cstSpan_range
 -- name    : GlobalTheory.RealCompare.mem_cstSpan_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:01.281499+00:00
 -- url     : https://prove2.me/theorems/5a1d0b90-f9fa-5182-89b2-546eb2894bbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_24.Thm_ChachaPolyBoringssl_internalOkAll_ChaCha20_ctr32_nohw
 -- name    : ChachaPolyBoringssl.internalOkAll_ChaCha20_ctr32_nohw
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T01:23:15.467581+00:00
 -- url     : https://prove2.me/theorems/ce24c58c-774c-5411-b546-0a81df05d5d4

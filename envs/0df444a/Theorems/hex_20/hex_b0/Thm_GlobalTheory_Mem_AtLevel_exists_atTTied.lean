@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b0.Thm_GlobalTheory_Mem_AtLevel_exists_atTTied
 -- name    : GlobalTheory.Mem.AtLevel.exists_atTTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:38.843806+00:00
 -- url     : https://prove2.me/theorems/20b08c54-f750-5cfa-9ceb-1ebfd6bfb025

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_19.Thm_GlobalTheory_ThK_Dbl_Split_exists_dual
 -- name    : GlobalTheory.ThK.Dbl.Split.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:55.583482+00:00
 -- url     : https://prove2.me/theorems/fb1947f9-9b3b-5704-b2a5-c88924298210

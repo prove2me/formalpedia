@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d5.Thm_GlobalTheory_MovedVacuum_isVacuum_thetaIntertwiner_selfDual
 -- name    : GlobalTheory.MovedVacuum.isVacuum_thetaIntertwiner_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:20:54.695981+00:00
 -- url     : https://prove2.me/theorems/bed541a5-9444-54ae-93af-1165bbc6cd70

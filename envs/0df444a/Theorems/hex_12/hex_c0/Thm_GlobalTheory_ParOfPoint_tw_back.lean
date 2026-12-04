@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c0.Thm_GlobalTheory_ParOfPoint_tw_back
 -- name    : GlobalTheory.ParOfPoint.tw_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:51.879603+00:00
 -- url     : https://prove2.me/theorems/12c00703-0c12-510b-9435-02ec5356f5a3

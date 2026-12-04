@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ef.Thm_GlobalTheory_NormOneUnit_valued_lt_of_mem
 -- name    : GlobalTheory.NormOneUnit.valued_lt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:01.489495+00:00
 -- url     : https://prove2.me/theorems/87ef2157-9447-58e2-b33e-b574785b5d71

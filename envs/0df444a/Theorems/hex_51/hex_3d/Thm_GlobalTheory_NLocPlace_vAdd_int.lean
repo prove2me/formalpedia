@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3d.Thm_GlobalTheory_NLocPlace_vAdd_int
 -- name    : GlobalTheory.NLocPlace.vAdd_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:29.481958+00:00
 -- url     : https://prove2.me/theorems/513dbee7-18ad-5089-b798-82fcc874707c

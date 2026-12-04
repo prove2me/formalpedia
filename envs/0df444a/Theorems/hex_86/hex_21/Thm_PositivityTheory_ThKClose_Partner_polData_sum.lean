@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_21.Thm_PositivityTheory_ThKClose_Partner_polData_sum
 -- name    : PositivityTheory.ThKClose.Partner.polData_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:25.610928+00:00
 -- url     : https://prove2.me/theorems/86214d83-7465-57be-acb0-ca70dd92f243

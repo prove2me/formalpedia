@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7d.Thm_GlobalTheory_PsCo_PcdSFB_blow_bound
 -- name    : GlobalTheory.PsCo.PcdSFB.blow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:48:00.599578+00:00
 -- url     : https://prove2.me/theorems/8f7defd1-0729-50d2-bc08-2af5640ba074

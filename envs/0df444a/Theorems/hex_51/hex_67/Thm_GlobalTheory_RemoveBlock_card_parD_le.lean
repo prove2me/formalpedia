@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_GlobalTheory_RemoveBlock_card_parD_le
 -- name    : GlobalTheory.RemoveBlock.card_parD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:42.597751+00:00
 -- url     : https://prove2.me/theorems/51676e48-2a3a-5368-8b12-06a2215aff5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d6.Thm_GlobalTheory_KJInf_mvZ_one
 -- name    : GlobalTheory.KJInf.mvZ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:51.663966+00:00
 -- url     : https://prove2.me/theorems/e6d6a581-cc31-5f23-8f12-2b1246a4222f

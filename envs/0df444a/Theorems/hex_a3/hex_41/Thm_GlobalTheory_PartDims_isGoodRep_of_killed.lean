@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_41.Thm_GlobalTheory_PartDims_isGoodRep_of_killed
 -- name    : GlobalTheory.PartDims.isGoodRep_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:42.299662+00:00
 -- url     : https://prove2.me/theorems/a3418eb1-e08d-562f-a98e-19abe06f63e3

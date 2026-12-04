@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8d.Thm_GlobalTheory_ChainSmul_chainTo_update_smul
 -- name    : GlobalTheory.ChainSmul.chainTo_update_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:55:20.231327+00:00
 -- url     : https://prove2.me/theorems/f38d4f64-5d72-59df-ac77-acd1ecaeff80

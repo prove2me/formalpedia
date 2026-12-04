@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_dc.Thm_GlobalTheory_LKDef_Regroup_regroup
 -- name    : GlobalTheory.LKDef.Regroup.regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:41.720005+00:00
 -- url     : https://prove2.me/theorems/1fdc8c8e-b675-5732-bfef-891344400ce2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3b.Thm_GlobalTheory_Mem_LevelSmooth_level_open_compact_smooth
 -- name    : GlobalTheory.Mem.LevelSmooth.level_open_compact_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:54.684512+00:00
 -- url     : https://prove2.me/theorems/c23bbc0b-16f5-599c-b650-c08b93b364e1

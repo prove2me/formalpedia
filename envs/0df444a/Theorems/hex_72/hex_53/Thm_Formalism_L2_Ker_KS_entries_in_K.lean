@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_Formalism_L2_Ker_KS_entries_in_K
 -- name    : Formalism.L2.Ker.KS.entries_in_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:18:01.382713+00:00
 -- url     : https://prove2.me/theorems/7253f5eb-cf64-5248-93dc-f91c8528affc

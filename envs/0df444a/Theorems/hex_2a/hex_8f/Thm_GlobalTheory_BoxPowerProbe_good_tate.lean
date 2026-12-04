@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8f.Thm_GlobalTheory_BoxPowerProbe_good_tate
 -- name    : GlobalTheory.BoxPowerProbe.good_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:03.077052+00:00
 -- url     : https://prove2.me/theorems/2a8f9226-5521-5d81-98f4-7c81b5c07d22

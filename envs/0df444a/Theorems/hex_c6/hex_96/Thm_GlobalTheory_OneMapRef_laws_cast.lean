@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_96.Thm_GlobalTheory_OneMapRef_laws_cast
 -- name    : GlobalTheory.OneMapRef.laws_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:17.548546+00:00
 -- url     : https://prove2.me/theorems/c69632a4-6bc7-54f8-b1dc-d72ea3e7152d

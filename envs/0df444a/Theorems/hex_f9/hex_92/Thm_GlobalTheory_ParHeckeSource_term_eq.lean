@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_92.Thm_GlobalTheory_ParHeckeSource_term_eq
 -- name    : GlobalTheory.ParHeckeSource.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:58.640031+00:00
 -- url     : https://prove2.me/theorems/f9926c3c-3f52-5d3a-a31a-5556b6988eff

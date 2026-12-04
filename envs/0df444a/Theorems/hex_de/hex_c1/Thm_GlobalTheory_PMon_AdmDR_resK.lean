@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_GlobalTheory_PMon_AdmDR_resK
 -- name    : GlobalTheory.PMon.AdmDR.resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:16.544361+00:00
 -- url     : https://prove2.me/theorems/dec1c7cb-0e33-515d-8541-38ecac574be0

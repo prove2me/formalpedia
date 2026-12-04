@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cc.Thm_GlobalTheory_ContraPair_Model_not_polarizedPair_one
 -- name    : GlobalTheory.ContraPair.Model.not_polarizedPair_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:14.225126+00:00
 -- url     : https://prove2.me/theorems/37cc5bdc-a6b5-5624-afc2-997eff149458

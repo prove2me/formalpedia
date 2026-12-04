@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_97.Thm_GlobalTheory_NL_FreeEE_torsionFree
 -- name    : GlobalTheory.NL.FreeEE.torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:22.971574+00:00
 -- url     : https://prove2.me/theorems/7e970f6b-0b7a-5e3e-ba50-3256568b0b46

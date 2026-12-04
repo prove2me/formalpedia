@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_05.Thm_GlobalTheory_PSer_Uniq_exists_unique_max_term
 -- name    : GlobalTheory.PSer.Uniq.exists_unique_max_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:17.702893+00:00
 -- url     : https://prove2.me/theorems/6205ff10-af55-5037-a30e-ee4db3c85515

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_52.Thm_GlobalTheory_LeviCut_resT_monomial_eq_zero
 -- name    : GlobalTheory.LeviCut.resT_monomial_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:46.938358+00:00
 -- url     : https://prove2.me/theorems/b452a238-bd11-5755-a21a-c9bc7b919acf

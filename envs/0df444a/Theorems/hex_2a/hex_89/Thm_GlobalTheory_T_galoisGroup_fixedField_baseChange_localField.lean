@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_89.Thm_GlobalTheory_T_galoisGroup_fixedField_baseChange_localField
 -- name    : GlobalTheory.T.galoisGroup_fixedField_baseChange_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:13:32.137823+00:00
 -- url     : https://prove2.me/theorems/2a895306-3c25-5612-8927-7f80a5acab48

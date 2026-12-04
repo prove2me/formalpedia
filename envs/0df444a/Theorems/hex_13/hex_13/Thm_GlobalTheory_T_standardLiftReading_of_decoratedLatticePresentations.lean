@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_13.Thm_GlobalTheory_T_standardLiftReading_of_decoratedLatticePresentations
 -- name    : GlobalTheory.T.standardLiftReading_of_decoratedLatticePresentations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:13:12.137658+00:00
 -- url     : https://prove2.me/theorems/1313f63f-c52c-58a9-923e-6c06aba6e3ef

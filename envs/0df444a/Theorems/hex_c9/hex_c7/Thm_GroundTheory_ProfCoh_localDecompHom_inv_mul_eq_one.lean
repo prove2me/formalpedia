@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c7.Thm_GroundTheory_ProfCoh_localDecompHom_inv_mul_eq_one
 -- name    : GroundTheory.ProfCoh.localDecompHom_inv_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:23.578529+00:00
 -- url     : https://prove2.me/theorems/c9c74bbd-6565-5775-bf20-3019e59aa208

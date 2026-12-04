@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ce.Thm_Formalism_L2_KerInert_FrLocB_cK_nat
 -- name    : Formalism.L2.KerInert.FrLocB.cK_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:25.636777+00:00
 -- url     : https://prove2.me/theorems/b7ce7649-2ef7-56c2-b99c-fa25dc071a89

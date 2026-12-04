@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0d.Thm_GlobalTheory_LvT_Built_ValLat_map_ten_int
 -- name    : GlobalTheory.LvT.Built.ValLat.map_ten_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:23.598588+00:00
 -- url     : https://prove2.me/theorems/890d0b1e-1c85-57ce-93de-9d611c55d30a

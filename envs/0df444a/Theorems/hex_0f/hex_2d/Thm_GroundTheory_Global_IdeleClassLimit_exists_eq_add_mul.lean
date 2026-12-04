@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2d.Thm_GroundTheory_Global_IdeleClassLimit_exists_eq_add_mul
 -- name    : GroundTheory.Global.IdeleClassLimit.exists_eq_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:04.587915+00:00
 -- url     : https://prove2.me/theorems/0f2d3780-f7c0-5153-9c03-04a8288beb2c

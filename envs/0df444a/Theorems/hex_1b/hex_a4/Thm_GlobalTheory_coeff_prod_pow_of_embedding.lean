@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a4.Thm_GlobalTheory_coeff_prod_pow_of_embedding
 -- name    : GlobalTheory.coeff_prod_pow_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:10.059742+00:00
 -- url     : https://prove2.me/theorems/1ba49e2b-8285-5a0e-945a-477bfa183467

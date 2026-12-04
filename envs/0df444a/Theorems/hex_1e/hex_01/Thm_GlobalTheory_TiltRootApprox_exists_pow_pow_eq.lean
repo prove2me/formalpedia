@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_01.Thm_GlobalTheory_TiltRootApprox_exists_pow_pow_eq
 -- name    : GlobalTheory.TiltRootApprox.exists_pow_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:48.928778+00:00
 -- url     : https://prove2.me/theorems/1e01a217-1692-5121-9941-77bd8d42530f

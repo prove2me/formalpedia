@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_66.Thm_GlobalTheory_PMon_Gauss_gC_eq_zpow_mul_of_vr
 -- name    : GlobalTheory.PMon.Gauss.gC_eq_zpow_mul_of_vr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:50:09.392581+00:00
 -- url     : https://prove2.me/theorems/23661392-0df4-5e8f-8b8b-414088d01296

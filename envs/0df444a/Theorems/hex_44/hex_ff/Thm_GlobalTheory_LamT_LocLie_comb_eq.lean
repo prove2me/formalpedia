@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ff.Thm_GlobalTheory_LamT_LocLie_comb_eq
 -- name    : GlobalTheory.LamT.LocLie.comb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:05.584497+00:00
 -- url     : https://prove2.me/theorems/44ff9591-8451-5d24-b3c1-594ec13d10c8

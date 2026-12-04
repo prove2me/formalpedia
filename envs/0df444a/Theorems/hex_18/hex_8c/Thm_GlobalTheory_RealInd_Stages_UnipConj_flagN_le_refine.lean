@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8c.Thm_GlobalTheory_RealInd_Stages_UnipConj_flagN_le_refine
 -- name    : GlobalTheory.RealInd.Stages.UnipConj.flagN_le_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:31.29827+00:00
 -- url     : https://prove2.me/theorems/188c2ec5-da01-578f-8c8e-fb83e222c4d5

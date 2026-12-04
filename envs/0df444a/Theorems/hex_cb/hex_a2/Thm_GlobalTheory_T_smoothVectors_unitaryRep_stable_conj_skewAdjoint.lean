@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a2.Thm_GlobalTheory_T_smoothVectors_unitaryRep_stable_conj_skewAdjoint
 -- name    : GlobalTheory.T.smoothVectors_unitaryRep_stable_conj_skewAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:24:55.073208+00:00
 -- url     : https://prove2.me/theorems/cba24a79-0abc-567b-b3d2-c11d8097046e

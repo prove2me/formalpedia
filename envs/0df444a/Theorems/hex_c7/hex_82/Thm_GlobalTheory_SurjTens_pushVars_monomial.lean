@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_82.Thm_GlobalTheory_SurjTens_pushVars_monomial
 -- name    : GlobalTheory.SurjTens.pushVars_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:21.813489+00:00
 -- url     : https://prove2.me/theorems/c78240ae-a504-5056-b9c3-1d04311255b5

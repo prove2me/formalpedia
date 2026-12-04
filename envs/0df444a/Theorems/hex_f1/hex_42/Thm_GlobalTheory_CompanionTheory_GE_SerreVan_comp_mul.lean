@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_42.Thm_GlobalTheory_CompanionTheory_GE_SerreVan_comp_mul
 -- name    : GlobalTheory.CompanionTheory.GE.SerreVan.comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:20.442582+00:00
 -- url     : https://prove2.me/theorems/f142e3e4-0760-5cf0-8275-f5c4e238e85c

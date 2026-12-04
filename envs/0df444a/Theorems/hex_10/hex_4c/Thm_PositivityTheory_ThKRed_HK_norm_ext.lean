@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4c.Thm_PositivityTheory_ThKRed_HK_norm_ext
 -- name    : PositivityTheory.ThKRed.HK.norm_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:19.021637+00:00
 -- url     : https://prove2.me/theorems/104cf76c-02c2-5199-93f1-550a04813702

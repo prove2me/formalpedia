@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d9.Thm_GlobalTheory_JointHarm_DeltaEig_telescope
 -- name    : GlobalTheory.JointHarm.DeltaEig.telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:56.103438+00:00
 -- url     : https://prove2.me/theorems/ead92c7c-58df-535c-9dd7-bacf84c95f8b

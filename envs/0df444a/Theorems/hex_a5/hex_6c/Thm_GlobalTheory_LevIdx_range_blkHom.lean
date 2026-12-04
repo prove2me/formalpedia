@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_LevIdx_range_blkHom
 -- name    : GlobalTheory.LevIdx.range_blkHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:54.354016+00:00
 -- url     : https://prove2.me/theorems/a56c7b1e-2ea3-534f-8274-9b102acd4cec

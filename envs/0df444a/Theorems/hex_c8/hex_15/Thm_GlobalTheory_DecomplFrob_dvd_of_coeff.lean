@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_GlobalTheory_DecomplFrob_dvd_of_coeff
 -- name    : GlobalTheory.DecomplFrob.dvd_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:57.68098+00:00
 -- url     : https://prove2.me/theorems/c815a258-187b-5333-aad3-12dd32c9a49b

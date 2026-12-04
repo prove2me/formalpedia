@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_06.Thm_SiegelEisensteinSeries_Grp_isPar_of_mem_siegelS
 -- name    : SiegelEisensteinSeries.Grp.isPar_of_mem_siegelS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:09.483171+00:00
 -- url     : https://prove2.me/theorems/0406dede-72f2-5e88-8762-476f71b85320

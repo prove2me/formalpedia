@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_af.Thm_GlobalTheory_SubstMod_order_monoProd_sub
 -- name    : GlobalTheory.SubstMod.order_monoProd_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:00.814656+00:00
 -- url     : https://prove2.me/theorems/2faf9f64-2c9f-5d02-8e10-e482081b6024

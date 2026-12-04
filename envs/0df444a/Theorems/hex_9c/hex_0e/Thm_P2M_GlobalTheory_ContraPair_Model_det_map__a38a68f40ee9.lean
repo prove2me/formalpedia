@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0e.Thm_P2M_GlobalTheory_ContraPair_Model_det_map__a38a68f40ee9
 -- name    : P2M_GlobalTheory_ContraPair_Model_det_map__a38a68f40ee9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:09.222608+00:00
 -- url     : https://prove2.me/theorems/9c0eacef-1b3e-550d-b880-e244a76fc2b7

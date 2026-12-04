@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_73.Thm_GlobalTheory_PullCalcTest_existsUnique_cancel
 -- name    : GlobalTheory.PullCalcTest.existsUnique_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:18.42819+00:00
 -- url     : https://prove2.me/theorems/b7737fc9-2387-590a-b7d3-d4bdf57f373b

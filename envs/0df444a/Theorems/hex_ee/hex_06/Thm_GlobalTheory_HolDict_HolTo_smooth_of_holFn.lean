@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_06.Thm_GlobalTheory_HolDict_HolTo_smooth_of_holFn
 -- name    : GlobalTheory.HolDict.HolTo.smooth_of_holFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:29.124483+00:00
 -- url     : https://prove2.me/theorems/ee06f692-1a4d-5b4c-b5af-39d530be8e50

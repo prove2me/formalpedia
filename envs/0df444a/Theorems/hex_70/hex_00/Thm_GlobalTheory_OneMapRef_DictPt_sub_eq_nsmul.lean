@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_00.Thm_GlobalTheory_OneMapRef_DictPt_sub_eq_nsmul
 -- name    : GlobalTheory.OneMapRef.DictPt.sub_eq_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:36.679492+00:00
 -- url     : https://prove2.me/theorems/700078cf-0118-515d-8260-b5b4a0af6a61

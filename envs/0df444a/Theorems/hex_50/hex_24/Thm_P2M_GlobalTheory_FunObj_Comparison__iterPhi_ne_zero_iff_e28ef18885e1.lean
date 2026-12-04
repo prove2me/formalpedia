@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_24.Thm_P2M_GlobalTheory_FunObj_Comparison__iterPhi_ne_zero_iff_e28ef18885e1
 -- name    : P2M_GlobalTheory_FunObj_Comparison__iterPhi_ne_zero_iff_e28ef18885e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:57.945482+00:00
 -- url     : https://prove2.me/theorems/50248206-d831-515f-9460-071ff66a6feb

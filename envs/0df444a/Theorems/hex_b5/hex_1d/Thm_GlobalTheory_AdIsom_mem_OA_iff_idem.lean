@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1d.Thm_GlobalTheory_AdIsom_mem_OA_iff_idem
 -- name    : GlobalTheory.AdIsom.mem_OA_iff_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:27.444846+00:00
 -- url     : https://prove2.me/theorems/b51d15cb-f638-5f00-a5f7-1944bc7d4497

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e7.Thm_GlobalTheory_InertPlaces_inert_places_iff
 -- name    : GlobalTheory.InertPlaces.inert_places_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:43.526361+00:00
 -- url     : https://prove2.me/theorems/b0e73927-e611-57e1-a099-381d5842c523

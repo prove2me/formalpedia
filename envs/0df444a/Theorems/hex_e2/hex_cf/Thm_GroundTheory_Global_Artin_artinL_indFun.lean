@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cf.Thm_GroundTheory_Global_Artin_artinL_indFun
 -- name    : GroundTheory.Global.Artin.artinL_indFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:46.943903+00:00
 -- url     : https://prove2.me/theorems/e2cf5b34-ec45-53e0-bf54-cba190f7243a

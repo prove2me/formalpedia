@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1f.Thm_GlobalTheory_OneMapRefCompare_isThClsD_const
 -- name    : GlobalTheory.OneMapRefCompare.isThClsD_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:44:17.209996+00:00
 -- url     : https://prove2.me/theorems/271f8543-cc22-55d8-9209-e98e22f1c9be

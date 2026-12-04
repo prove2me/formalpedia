@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ef.Thm_GroundTheory_ProfCoh_tateCompactCupRes_tateCompactCohomologyResMap
 -- name    : GroundTheory.ProfCoh.tateCompactCupRes_tateCompactCohomologyResMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:05.129467+00:00
 -- url     : https://prove2.me/theorems/d7efd376-4841-5656-ada1-a3058a2547c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f5.Thm_PositivityTheory_ThK_SplitLoc_exists_compact_avg
 -- name    : PositivityTheory.ThK.SplitLoc.exists_compact_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:08:33.609459+00:00
 -- url     : https://prove2.me/theorems/eef55cc9-d258-5f08-900e-b507b8000e48

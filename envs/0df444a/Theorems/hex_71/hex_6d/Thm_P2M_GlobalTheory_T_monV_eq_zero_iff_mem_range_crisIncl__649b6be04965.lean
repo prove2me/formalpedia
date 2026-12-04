@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6d.Thm_P2M_GlobalTheory_T_monV_eq_zero_iff_mem_range_crisIncl__649b6be04965
 -- name    : P2M_GlobalTheory_T_monV_eq_zero_iff_mem_range_crisIncl__649b6be04965
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:50:27.341884+00:00
 -- url     : https://prove2.me/theorems/716da62d-461f-5a16-be38-1ed1575ffd08

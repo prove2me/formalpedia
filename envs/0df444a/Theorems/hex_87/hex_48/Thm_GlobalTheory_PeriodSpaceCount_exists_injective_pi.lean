@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_48.Thm_GlobalTheory_PeriodSpaceCount_exists_injective_pi
 -- name    : GlobalTheory.PeriodSpaceCount.exists_injective_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:34:21.850976+00:00
 -- url     : https://prove2.me/theorems/874874a3-27f7-51df-accd-f3890e7a833d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_64.Thm_GlobalTheory_Poinc_Renorm_exists_renorm
 -- name    : GlobalTheory.Poinc.Renorm.exists_renorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:35.416481+00:00
 -- url     : https://prove2.me/theorems/a26484ac-6323-57d3-a213-ba7480d0adad

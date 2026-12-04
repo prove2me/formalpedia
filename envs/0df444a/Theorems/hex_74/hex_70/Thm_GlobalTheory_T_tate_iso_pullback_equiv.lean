@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_GlobalTheory_T_tate_iso_pullback_equiv
 -- name    : GlobalTheory.T.tate_iso_pullback_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:15.14358+00:00
 -- url     : https://prove2.me/theorems/7470ba56-5e90-5090-84af-7417576005f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_40.Thm_GroundTheory_Automorphic_GL2Classical_cuspOp_eq_combo
 -- name    : GroundTheory.Automorphic.GL2Classical.cuspOp_eq_combo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:03.566506+00:00
 -- url     : https://prove2.me/theorems/0d40acff-f6d2-5c83-a3f3-a4ddea01c34d

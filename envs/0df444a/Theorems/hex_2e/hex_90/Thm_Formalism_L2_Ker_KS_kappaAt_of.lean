@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_90.Thm_Formalism_L2_Ker_KS_kappaAt_of
 -- name    : Formalism.L2.Ker.KS.kappaAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:26:47.412483+00:00
 -- url     : https://prove2.me/theorems/2e906d58-d151-5928-8d09-549669f472e3

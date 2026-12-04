@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a0.Thm_GlobalTheory_FunObj_GivenAdm_column_law
 -- name    : GlobalTheory.FunObj.GivenAdm.column_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:43.995837+00:00
 -- url     : https://prove2.me/theorems/f2a06695-fa1d-5d66-9c22-228c27bd3e3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c9.Thm_PositivityTheory_HtPt_Ce_uBC_inv
 -- name    : PositivityTheory.HtPt.Ce.uBC_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:07.596734+00:00
 -- url     : https://prove2.me/theorems/e8c90c88-4b3f-5aac-8587-f7e05054f9b8

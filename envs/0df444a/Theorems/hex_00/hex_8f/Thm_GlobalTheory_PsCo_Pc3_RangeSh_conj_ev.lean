@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8f.Thm_GlobalTheory_PsCo_Pc3_RangeSh_conj_ev
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.conj_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:14.794753+00:00
 -- url     : https://prove2.me/theorems/008fea50-efc2-59a2-8821-54b150f650b2

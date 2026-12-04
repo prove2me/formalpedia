@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c0.Thm_GlobalTheory_LevelVecNorm_NormFac_locH_of_mem
 -- name    : GlobalTheory.LevelVecNorm.NormFac.locH_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:52.849485+00:00
 -- url     : https://prove2.me/theorems/a7c0c056-da93-5dcd-a7aa-7066eebc42a6

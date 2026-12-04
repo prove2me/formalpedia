@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a8.Thm_GlobalTheory_OneMapRef_mem_latGHat_mul
 -- name    : GlobalTheory.OneMapRef.mem_latGHat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:04.160781+00:00
 -- url     : https://prove2.me/theorems/efa8edcc-c426-5c27-83a2-5dc1a87b2030

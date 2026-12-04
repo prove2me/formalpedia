@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_GlobalTheory_KJInf_CSpan_unit
 -- name    : GlobalTheory.KJInf.CSpan_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:57.886062+00:00
 -- url     : https://prove2.me/theorems/9a8f267f-5b0d-56d8-b922-0c2c1a830e50

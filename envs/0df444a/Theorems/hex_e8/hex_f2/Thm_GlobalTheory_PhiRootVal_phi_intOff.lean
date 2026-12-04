@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f2.Thm_GlobalTheory_PhiRootVal_phi_intOff
 -- name    : GlobalTheory.PhiRootVal.phi_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:15.299369+00:00
 -- url     : https://prove2.me/theorems/e8f253e1-a2ce-5714-a700-cf3ebdeaa631

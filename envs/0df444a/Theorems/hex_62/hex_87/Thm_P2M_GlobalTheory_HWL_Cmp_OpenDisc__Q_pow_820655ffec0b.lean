@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_87.Thm_P2M_GlobalTheory_HWL_Cmp_OpenDisc__Q_pow_820655ffec0b
 -- name    : P2M_GlobalTheory_HWL_Cmp_OpenDisc__Q_pow_820655ffec0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:15.799169+00:00
 -- url     : https://prove2.me/theorems/62871fa0-34ef-5f54-8c78-8761e4774f4a

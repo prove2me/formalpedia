@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7b.Thm_GlobalTheory_Mem_Col2_ChartLevel_redHom_coe
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.redHom_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:23.549753+00:00
 -- url     : https://prove2.me/theorems/a27b76a1-3dff-57e2-986f-652416e02fe6

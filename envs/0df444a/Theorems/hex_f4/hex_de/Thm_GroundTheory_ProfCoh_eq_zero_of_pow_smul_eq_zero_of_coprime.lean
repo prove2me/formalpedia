@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_de.Thm_GroundTheory_ProfCoh_eq_zero_of_pow_smul_eq_zero_of_coprime
 -- name    : GroundTheory.ProfCoh.eq_zero_of_pow_smul_eq_zero_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:49:26.374551+00:00
 -- url     : https://prove2.me/theorems/f4dec8ce-40bf-5563-8316-49294efd4e45

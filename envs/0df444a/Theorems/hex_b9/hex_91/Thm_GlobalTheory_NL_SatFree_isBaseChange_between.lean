@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_91.Thm_GlobalTheory_NL_SatFree_isBaseChange_between
 -- name    : GlobalTheory.NL.SatFree.isBaseChange_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:11.517415+00:00
 -- url     : https://prove2.me/theorems/b9912dff-46d9-56c3-9a85-d9f711c4b1c8

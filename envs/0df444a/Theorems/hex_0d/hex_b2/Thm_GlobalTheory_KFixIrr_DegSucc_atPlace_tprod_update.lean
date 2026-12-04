@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b2.Thm_GlobalTheory_KFixIrr_DegSucc_atPlace_tprod_update
 -- name    : GlobalTheory.KFixIrr.DegSucc.atPlace_tprod_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:11.211481+00:00
 -- url     : https://prove2.me/theorems/0db2c3e8-e8ca-59a0-9049-752f82d58b46

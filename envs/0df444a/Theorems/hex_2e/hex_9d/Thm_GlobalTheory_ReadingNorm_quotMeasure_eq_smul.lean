@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9d.Thm_GlobalTheory_ReadingNorm_quotMeasure_eq_smul
 -- name    : GlobalTheory.ReadingNorm.quotMeasure_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:28.686585+00:00
 -- url     : https://prove2.me/theorems/2e9de994-bcf5-5aa7-8a97-184d0f875067

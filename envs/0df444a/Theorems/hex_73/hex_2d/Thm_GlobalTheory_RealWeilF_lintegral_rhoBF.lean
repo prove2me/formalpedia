@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2d.Thm_GlobalTheory_RealWeilF_lintegral_rhoBF
 -- name    : GlobalTheory.RealWeilF.lintegral_rhoBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:14.831859+00:00
 -- url     : https://prove2.me/theorems/732dcd6c-c818-5bfd-b5a0-678ca7b8fee4

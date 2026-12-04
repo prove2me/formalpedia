@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f9.Thm_Tw_VacCocycle_symp_swap
 -- name    : Tw.VacCocycle.symp_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:42:50.402897+00:00
 -- url     : https://prove2.me/theorems/53f9b449-c585-59fa-922c-1f79e52d9891

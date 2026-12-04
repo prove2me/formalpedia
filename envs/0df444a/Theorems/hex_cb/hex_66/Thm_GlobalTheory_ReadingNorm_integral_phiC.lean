@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_GlobalTheory_ReadingNorm_integral_phiC
 -- name    : GlobalTheory.ReadingNorm.integral_phiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:03.33222+00:00
 -- url     : https://prove2.me/theorems/cb6627d2-aeff-5fa0-b553-084df9eeb28e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_GlobalTheory_OnTies_exists_toForms_eq_id
 -- name    : GlobalTheory.OnTies.exists_toForms_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:35.441513+00:00
 -- url     : https://prove2.me/theorems/f722c9aa-09e4-528b-bc8f-712f1211c537

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9b.Thm_GlobalTheory_OrbQuotProd_hs_tens
 -- name    : GlobalTheory.OrbQuotProd.hs_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:33.940729+00:00
 -- url     : https://prove2.me/theorems/969b9a6c-5031-53ca-bb31-b8321d244dbb

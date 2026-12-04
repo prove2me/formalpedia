@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2e.Thm_GlobalTheory_PlaneSU_det_emb
 -- name    : GlobalTheory.PlaneSU.det_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:18.900633+00:00
 -- url     : https://prove2.me/theorems/122e2cbe-5b70-5ac4-add8-f0030d991ad1

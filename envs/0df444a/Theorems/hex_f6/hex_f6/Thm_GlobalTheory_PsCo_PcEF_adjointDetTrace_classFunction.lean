@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f6.Thm_GlobalTheory_PsCo_PcEF_adjointDetTrace_classFunction
 -- name    : GlobalTheory.PsCo.PcEF.adjointDetTrace_classFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:52:49.733038+00:00
 -- url     : https://prove2.me/theorems/f6f67c73-b24d-5a91-a551-ac2d15256bc5

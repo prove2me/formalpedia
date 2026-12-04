@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0e.Thm_GroundTheory_ProfCoh_infLocalDecompHom_injective
 -- name    : GroundTheory.ProfCoh.infLocalDecompHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:36.702183+00:00
 -- url     : https://prove2.me/theorems/b00ee1f8-b054-5be1-afbb-970a83b81327

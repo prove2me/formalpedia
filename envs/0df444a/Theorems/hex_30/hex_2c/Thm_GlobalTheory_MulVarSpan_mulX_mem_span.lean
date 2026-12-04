@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2c.Thm_GlobalTheory_MulVarSpan_mulX_mem_span
 -- name    : GlobalTheory.MulVarSpan.mulX_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:24:10.11889+00:00
 -- url     : https://prove2.me/theorems/302cf48f-139d-5c80-8e78-f1d1745699db

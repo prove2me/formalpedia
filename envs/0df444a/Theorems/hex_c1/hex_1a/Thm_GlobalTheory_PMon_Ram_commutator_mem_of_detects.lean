@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1a.Thm_GlobalTheory_PMon_Ram_commutator_mem_of_detects
 -- name    : GlobalTheory.PMon.Ram.commutator_mem_of_detects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:31.595489+00:00
 -- url     : https://prove2.me/theorems/c11a9e46-a5ea-552c-bdd5-25aab186069e

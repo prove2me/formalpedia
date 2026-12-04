@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a4.Thm_GlobalTheory_Mem_HFld_norm_piG_le
 -- name    : GlobalTheory.Mem.HFld.norm_piG_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:44.960914+00:00
 -- url     : https://prove2.me/theorems/7aa42162-d975-5cf3-a1b1-f8d78cce4497

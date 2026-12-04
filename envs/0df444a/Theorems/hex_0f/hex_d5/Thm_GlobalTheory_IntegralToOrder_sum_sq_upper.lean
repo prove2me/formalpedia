@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d5.Thm_GlobalTheory_IntegralToOrder_sum_sq_upper
 -- name    : GlobalTheory.IntegralToOrder.sum_sq_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:52.321995+00:00
 -- url     : https://prove2.me/theorems/0fd570a8-3d2c-5508-bfc1-6fae3029e149

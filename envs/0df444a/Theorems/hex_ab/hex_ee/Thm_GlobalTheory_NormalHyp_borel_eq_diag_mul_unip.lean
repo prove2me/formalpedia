@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ee.Thm_GlobalTheory_NormalHyp_borel_eq_diag_mul_unip
 -- name    : GlobalTheory.NormalHyp.borel_eq_diag_mul_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:37.024664+00:00
 -- url     : https://prove2.me/theorems/abee752c-389f-57fb-a24d-5070b0522d1a

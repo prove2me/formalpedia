@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a4.Thm_GlobalTheory_MomN_latInt_th0_of_split_prime
 -- name    : GlobalTheory.MomN.latInt_th0_of_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:44.668767+00:00
 -- url     : https://prove2.me/theorems/3ba4bbdc-d9e0-586c-ac5c-5fea2b2ffc01

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T12:42:52.885957+00:00
 -- url     : https://prove2.me/theorems/d7ede2b6-be2e-563d-a536-61a56750fd30
 -- title:
---   The example $113921 = p - 2^{141}$
+--   The example 113921 = p − 2^141
 -- statement:
 --   1. $113921+2^{141}$ is prime, so $113921=p-2^{141}$ with $p$ prime.
 --   2. For every $n<141$, neither $113921+2^n$ nor $|113921-2^n|$ is prime.

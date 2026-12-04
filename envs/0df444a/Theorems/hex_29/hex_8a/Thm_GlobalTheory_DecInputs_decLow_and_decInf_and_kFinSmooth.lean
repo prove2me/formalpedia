@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8a.Thm_GlobalTheory_DecInputs_decLow_and_decInf_and_kFinSmooth
 -- name    : GlobalTheory.DecInputs.decLow_and_decInf_and_kFinSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:45:48.549655+00:00
 -- url     : https://prove2.me/theorems/298a6b5f-3349-5b1f-aa9a-3e5d710d7418

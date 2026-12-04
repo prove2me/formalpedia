@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ec.Thm_UpperTheory_exists_crystalline_triangular_lift_of_mem_finiteCocycles
 -- name    : UpperTheory.exists_crystalline_triangular_lift_of_mem_finiteCocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:44:07.240483+00:00
 -- url     : https://prove2.me/theorems/c0ecff51-65f0-503e-960c-e0cb51164c55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5c.Thm_GlobalTheory_Mem_Col2_TC_ChiOffQ_reGL_mem_levelVL
 -- name    : GlobalTheory.Mem.Col2.TC.ChiOffQ.reGL_mem_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:06.946954+00:00
 -- url     : https://prove2.me/theorems/395cd080-a12b-5c7d-a42d-e41002391642

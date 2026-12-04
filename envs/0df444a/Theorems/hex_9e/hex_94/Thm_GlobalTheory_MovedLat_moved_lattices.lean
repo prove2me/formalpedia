@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_94.Thm_GlobalTheory_MovedLat_moved_lattices
 -- name    : GlobalTheory.MovedLat.moved_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:34:36.680276+00:00
 -- url     : https://prove2.me/theorems/9e949929-51d1-5c1c-b8e9-27ab0d6230cb

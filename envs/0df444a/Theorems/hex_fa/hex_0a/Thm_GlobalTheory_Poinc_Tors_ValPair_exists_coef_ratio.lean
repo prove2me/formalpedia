@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0a.Thm_GlobalTheory_Poinc_Tors_ValPair_exists_coef_ratio
 -- name    : GlobalTheory.Poinc.Tors.ValPair.exists_coef_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:31.90315+00:00
 -- url     : https://prove2.me/theorems/fa0a812a-2bd5-5d80-939c-bdf5dc8a95f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a9.Thm_GlobalTheory_PlaneSU_cT_mul_eq_mul_adjugate
 -- name    : GlobalTheory.PlaneSU.cT_mul_eq_mul_adjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:28.934478+00:00
 -- url     : https://prove2.me/theorems/daa98ade-7f93-50de-8095-e89c844fdee2

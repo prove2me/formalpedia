@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4a.Thm_GlobalTheory_CompanionTheory_CMMirror_htGL_val
 -- name    : GlobalTheory.CompanionTheory.CMMirror.htGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:59.683489+00:00
 -- url     : https://prove2.me/theorems/d04a1994-7c39-5a74-8c2a-22921d4375cb

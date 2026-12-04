@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_44.Thm_GlobalTheory_HolDict_HolTo_der_eq
 -- name    : GlobalTheory.HolDict.HolTo.der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:29:44.96409+00:00
 -- url     : https://prove2.me/theorems/584476f8-da4b-53a1-aff2-6ccd7b984b90

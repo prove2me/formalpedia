@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_26.Thm_GlobalTheory_PeriodOnStep_polOf_evV
 -- name    : GlobalTheory.PeriodOnStep.polOf_evV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:47.971041+00:00
 -- url     : https://prove2.me/theorems/4526412f-d3c6-55c1-8357-0e34b5f670de

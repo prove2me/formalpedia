@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f3.Thm_GlobalTheory_PlaceDichotomy_split_or_inert_idem
 -- name    : GlobalTheory.PlaceDichotomy.split_or_inert_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:19.816687+00:00
 -- url     : https://prove2.me/theorems/d2f36c0a-f67b-58e6-bac0-102ff46d7ec0

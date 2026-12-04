@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3d.Thm_GlobalTheory_RowTest_psiK_eq
 -- name    : GlobalTheory.RowTest.psiK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:26:43.480091+00:00
 -- url     : https://prove2.me/theorems/613df5a3-7cb4-5f95-bede-18aa3bb7bc33

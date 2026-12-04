@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9b.Thm_Formalism_IndefR_TopMult_adForms_of_lift
 -- name    : Formalism.IndefR.TopMult.adForms_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:15:09.708309+00:00
 -- url     : https://prove2.me/theorems/bb9b7bdc-b672-5ff0-8e00-115df4c770cc

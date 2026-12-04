@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_Formalism_L2_S_Pv_Mom_moment_bound_schur
 -- name    : Formalism.L2.S.Pv.Mom.moment_bound_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:10:08.78657+00:00
 -- url     : https://prove2.me/theorems/e63c37c9-d113-5565-aa27-57164abc836a

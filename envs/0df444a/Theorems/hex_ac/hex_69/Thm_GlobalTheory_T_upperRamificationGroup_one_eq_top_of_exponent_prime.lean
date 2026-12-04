@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_69.Thm_GlobalTheory_T_upperRamificationGroup_one_eq_top_of_exponent_prime
 -- name    : GlobalTheory.T.upperRamificationGroup_one_eq_top_of_exponent_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:31.958636+00:00
 -- url     : https://prove2.me/theorems/ac69a336-79ca-59a8-850c-b381dfd9f491

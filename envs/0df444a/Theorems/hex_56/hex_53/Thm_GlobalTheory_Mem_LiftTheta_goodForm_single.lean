@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_53.Thm_GlobalTheory_Mem_LiftTheta_goodForm_single
 -- name    : GlobalTheory.Mem.LiftTheta.goodForm_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:33:28.35389+00:00
 -- url     : https://prove2.me/theorems/565308a2-e448-5e6e-9ecd-9369b2b9f7db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_90.Thm_GlobalTheory_Mem_R3_DTheta_dnFrom_val
 -- name    : GlobalTheory.Mem.R3.DTheta.dnFrom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:48.063505+00:00
 -- url     : https://prove2.me/theorems/ed9050ac-669a-5d50-a727-3274da4ca106

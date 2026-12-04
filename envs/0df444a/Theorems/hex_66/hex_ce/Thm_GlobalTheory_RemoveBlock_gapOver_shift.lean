@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ce.Thm_GlobalTheory_RemoveBlock_gapOver_shift
 -- name    : GlobalTheory.RemoveBlock.gapOver_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:25.873496+00:00
 -- url     : https://prove2.me/theorems/66ce289c-aceb-5965-8f69-03188fd2817f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2d.Thm_GlobalTheory_KerRescale_tieR_un
 -- name    : GlobalTheory.KerRescale.tieR_un
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:54.428477+00:00
 -- url     : https://prove2.me/theorems/ab2d3ea5-ee48-57fa-ba08-9132c30292aa

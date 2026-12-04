@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_93.Thm_GlobalTheory_T_rationalForm_eq_sum_localisation_projections
 -- name    : GlobalTheory.T.rationalForm_eq_sum_localisation_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:21.672859+00:00
 -- url     : https://prove2.me/theorems/9993b518-9ee2-5f77-9c29-8c695703a478

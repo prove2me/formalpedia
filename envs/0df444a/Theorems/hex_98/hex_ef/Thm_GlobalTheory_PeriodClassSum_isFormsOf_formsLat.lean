@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ef.Thm_GlobalTheory_PeriodClassSum_isFormsOf_formsLat
 -- name    : GlobalTheory.PeriodClassSum.isFormsOf_formsLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:02.597623+00:00
 -- url     : https://prove2.me/theorems/98ef035c-8e7e-5a11-942c-1783dbf40d1b

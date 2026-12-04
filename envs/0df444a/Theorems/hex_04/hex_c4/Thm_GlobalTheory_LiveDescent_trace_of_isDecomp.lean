@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c4.Thm_GlobalTheory_LiveDescent_trace_of_isDecomp
 -- name    : GlobalTheory.LiveDescent.trace_of_isDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:40:29.297344+00:00
 -- url     : https://prove2.me/theorems/04c4d16c-e5e3-569e-b7b2-927532e0be54

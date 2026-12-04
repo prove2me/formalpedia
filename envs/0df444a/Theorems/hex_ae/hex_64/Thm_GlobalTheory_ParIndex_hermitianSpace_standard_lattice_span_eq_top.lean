@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_64.Thm_GlobalTheory_ParIndex_hermitianSpace_standard_lattice_span_eq_top
 -- name    : GlobalTheory.ParIndex.hermitianSpace_standard_lattice_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:37.292792+00:00
 -- url     : https://prove2.me/theorems/ae647749-3dff-59ee-8c76-c6c79fc30393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f5.Thm_GlobalTheory_PendOf_EigSpanProof_class_step
 -- name    : GlobalTheory.PendOf.EigSpanProof.class_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:47.968827+00:00
 -- url     : https://prove2.me/theorems/84f5e921-cb0e-5d04-96b9-f9c0acbd116b

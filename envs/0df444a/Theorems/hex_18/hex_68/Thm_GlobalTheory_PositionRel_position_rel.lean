@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_68.Thm_GlobalTheory_PositionRel_position_rel
 -- name    : GlobalTheory.PositionRel.position_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:22.625481+00:00
 -- url     : https://prove2.me/theorems/1868e55c-7053-5776-8ad0-5bed9e415112

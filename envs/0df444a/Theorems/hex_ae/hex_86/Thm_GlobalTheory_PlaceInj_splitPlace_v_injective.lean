@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_86.Thm_GlobalTheory_PlaceInj_splitPlace_v_injective
 -- name    : GlobalTheory.PlaceInj.splitPlace_v_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:06:59.825994+00:00
 -- url     : https://prove2.me/theorems/ae86b2e5-9bfa-5d42-bcce-b1afab6b24e6

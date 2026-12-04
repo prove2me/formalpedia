@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a2.Thm_GlobalTheory_SmallSecond_ToO_formalGroupLawCoboundaryOne_sub
 -- name    : GlobalTheory.SmallSecond.ToO.formalGroupLawCoboundaryOne_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:32.832104+00:00
 -- url     : https://prove2.me/theorems/9fa2b110-0fe5-53c7-a226-21213a789c08

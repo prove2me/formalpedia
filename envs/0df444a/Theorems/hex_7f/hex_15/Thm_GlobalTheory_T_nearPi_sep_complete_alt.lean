@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_15.Thm_GlobalTheory_T_nearPi_sep_complete_alt
 -- name    : GlobalTheory.T.nearPi_sep_complete_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:22:39.438181+00:00
 -- url     : https://prove2.me/theorems/7f15dcb1-31a8-5369-867c-8821e7d6e68a

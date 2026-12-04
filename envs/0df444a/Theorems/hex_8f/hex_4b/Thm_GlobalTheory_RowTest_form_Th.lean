@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4b.Thm_GlobalTheory_RowTest_form_Th
 -- name    : GlobalTheory.RowTest.form_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:26:43.846718+00:00
 -- url     : https://prove2.me/theorems/8f4b431f-f458-5419-958c-34311c8ec323

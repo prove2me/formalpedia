@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cc.Thm_GlobalTheory_PinnedData_rowPairing_zero
 -- name    : GlobalTheory.PinnedData.rowPairing_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:58.05308+00:00
 -- url     : https://prove2.me/theorems/86cc5f45-daf3-5615-985f-c7b4113bfa63

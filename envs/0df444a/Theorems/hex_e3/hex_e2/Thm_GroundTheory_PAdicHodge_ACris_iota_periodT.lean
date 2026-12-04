@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e2.Thm_GroundTheory_PAdicHodge_ACris_iota_periodT
 -- name    : GroundTheory.PAdicHodge.ACris.iota_periodT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:50:24.901637+00:00
 -- url     : https://prove2.me/theorems/e3e2b557-6057-5a36-a55f-5ad3a7baae99

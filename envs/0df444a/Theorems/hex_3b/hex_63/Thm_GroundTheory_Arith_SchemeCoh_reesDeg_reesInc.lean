@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_63.Thm_GroundTheory_Arith_SchemeCoh_reesDeg_reesInc
 -- name    : GroundTheory.Arith.SchemeCoh.reesDeg_reesInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:07.796798+00:00
 -- url     : https://prove2.me/theorems/3b63e078-ec62-53b3-816b-07e96c0ac303

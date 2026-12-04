@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_80.Thm_GlobalTheory_LocNoDef_frame_mem_lamStd
 -- name    : GlobalTheory.LocNoDef.frame_mem_lamStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:38.158321+00:00
 -- url     : https://prove2.me/theorems/4b8009fa-959f-54ca-8427-68101ba782a1

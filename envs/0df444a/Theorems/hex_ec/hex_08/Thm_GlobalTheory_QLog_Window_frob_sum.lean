@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_08.Thm_GlobalTheory_QLog_Window_frob_sum
 -- name    : GlobalTheory.QLog.Window.frob_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:05.553759+00:00
 -- url     : https://prove2.me/theorems/ec082f83-f08e-50c6-83b8-545bf05a8dc6

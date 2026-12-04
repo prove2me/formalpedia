@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5c.Thm_GlobalTheory_Poinc_Tors_OneOver_sumF_scale
 -- name    : GlobalTheory.Poinc.Tors.OneOver.sumF_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:00.394692+00:00
 -- url     : https://prove2.me/theorems/a05c739d-b9e1-5db2-8ab5-affb942eb5f4

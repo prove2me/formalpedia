@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c3.Thm_GlobalTheory_KerT_RatLaw_inf_eq
 -- name    : GlobalTheory.KerT.RatLaw.inf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:22.62577+00:00
 -- url     : https://prove2.me/theorems/b5c3ba2c-86fe-5ad4-8ce8-0fe23da1e474

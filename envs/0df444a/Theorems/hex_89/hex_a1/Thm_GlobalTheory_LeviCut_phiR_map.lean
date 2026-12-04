@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a1.Thm_GlobalTheory_LeviCut_phiR_map
 -- name    : GlobalTheory.LeviCut.phiR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:53.317665+00:00
 -- url     : https://prove2.me/theorems/89a1178a-9c07-5064-b704-d5d11d3aa1b2

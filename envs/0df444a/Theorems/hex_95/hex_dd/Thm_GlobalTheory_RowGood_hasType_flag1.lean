@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_dd.Thm_GlobalTheory_RowGood_hasType_flag1
 -- name    : GlobalTheory.RowGood.hasType_flag1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:28.472483+00:00
 -- url     : https://prove2.me/theorems/95dd4a4b-3b3a-52ca-8b89-00d7ead7b0aa

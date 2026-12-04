@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_88.Thm_GlobalTheory_PullExpField_secLin_iff_comb
 -- name    : GlobalTheory.PullExpField.secLin_iff_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:46:28.176255+00:00
 -- url     : https://prove2.me/theorems/3f888c9d-3467-5e13-be0f-45102dfc3b4b

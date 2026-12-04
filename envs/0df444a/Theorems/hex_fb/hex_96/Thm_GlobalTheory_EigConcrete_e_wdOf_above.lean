@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_96.Thm_GlobalTheory_EigConcrete_e_wdOf_above
 -- name    : GlobalTheory.EigConcrete.e_wdOf_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:23:28.853551+00:00
 -- url     : https://prove2.me/theorems/fb9684b7-72ac-511c-a592-4d207f12eb3a

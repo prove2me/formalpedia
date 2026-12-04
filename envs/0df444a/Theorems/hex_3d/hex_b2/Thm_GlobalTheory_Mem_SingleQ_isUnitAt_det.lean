@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b2.Thm_GlobalTheory_Mem_SingleQ_isUnitAt_det
 -- name    : GlobalTheory.Mem.SingleQ.isUnitAt_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:01.382186+00:00
 -- url     : https://prove2.me/theorems/3db24153-f323-583a-8545-30c1ef52cffd

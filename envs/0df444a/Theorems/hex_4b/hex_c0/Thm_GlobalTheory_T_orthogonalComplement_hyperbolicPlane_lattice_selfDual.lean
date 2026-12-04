@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c0.Thm_GlobalTheory_T_orthogonalComplement_hyperbolicPlane_lattice_selfDual
 -- name    : GlobalTheory.T.orthogonalComplement_hyperbolicPlane_lattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:42:55.734154+00:00
 -- url     : https://prove2.me/theorems/4bc04850-996b-56c4-a22f-3412a8e15eb9

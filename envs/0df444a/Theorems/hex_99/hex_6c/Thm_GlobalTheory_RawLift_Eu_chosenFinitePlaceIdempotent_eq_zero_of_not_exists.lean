@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6c.Thm_GlobalTheory_RawLift_Eu_chosenFinitePlaceIdempotent_eq_zero_of_not_exists
 -- name    : GlobalTheory.RawLift.Eu.chosenFinitePlaceIdempotent_eq_zero_of_not_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:31.634488+00:00
 -- url     : https://prove2.me/theorems/996c1477-9c6a-5d91-9892-d000026a2d30

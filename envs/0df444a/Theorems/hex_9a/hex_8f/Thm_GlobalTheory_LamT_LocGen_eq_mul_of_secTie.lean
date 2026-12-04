@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_GlobalTheory_LamT_LocGen_eq_mul_of_secTie
 -- name    : GlobalTheory.LamT.LocGen.eq_mul_of_secTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:02.898391+00:00
 -- url     : https://prove2.me/theorems/9a8fe1e3-da36-5d98-a84d-cc46a5f6725c

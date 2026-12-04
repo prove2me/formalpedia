@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_19.Thm_GlobalTheory_Mem_Col2_ChartLevel_exists_gLevH
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.exists_gLevH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:01.663996+00:00
 -- url     : https://prove2.me/theorems/ca197fd2-402d-5d6a-ac55-fc9ec980fb53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e9.Thm_LevelTowerAlt_exists_lift_blk
 -- name    : LevelTowerAlt.exists_lift_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:52:01.518146+00:00
 -- url     : https://prove2.me/theorems/cee98f9e-3577-5733-a558-88ec50606f04

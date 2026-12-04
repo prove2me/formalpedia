@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_da.Thm_GlobalTheory_PlaneSkewScale_exists_valuation_eq
 -- name    : GlobalTheory.PlaneSkewScale.exists_valuation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:13.372823+00:00
 -- url     : https://prove2.me/theorems/90daa13e-0b08-5643-9c15-131ee81dc9d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c5.Thm_GlobalTheory_T_exists_perCoord
 -- name    : GlobalTheory.T.exists_perCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:38:21.046417+00:00
 -- url     : https://prove2.me/theorems/d0c5c993-946b-5d2a-ae3e-5fa1fef2fb85

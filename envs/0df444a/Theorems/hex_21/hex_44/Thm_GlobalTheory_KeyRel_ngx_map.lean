@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_44.Thm_GlobalTheory_KeyRel_ngx_map
 -- name    : GlobalTheory.KeyRel.ngx_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:08.67451+00:00
 -- url     : https://prove2.me/theorems/2144b327-80d7-5c44-97fe-b59d2902d9f9

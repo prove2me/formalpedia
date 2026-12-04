@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:35:16.360046+00:00
 -- url     : https://prove2.me/theorems/b676bcb0-355a-57c3-a66e-f7ef5dacf865
 -- title:
---   Erdős: bounded moments of $f(n)$
+--   Erdős: bounded moments of f(n)
 -- statement:
 --   Let $f(n)$ be the number of pairs $(k,p)$ with $k\ge0$, $p$ prime and $2^k+p=n$. For every natural number $k$ there is a constant $C$ such that for every natural number $x$,
 --   $$\sum_{n=1}^{x} f(n)^k \ \le\ C\,x .$$

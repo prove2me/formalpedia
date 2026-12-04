@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b8.Thm_GroundTheory_Arith_SchemeCoh_not_mem_basicOpen_of_mem_closedFibre
 -- name    : GroundTheory.Arith.SchemeCoh.not_mem_basicOpen_of_mem_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:41.761483+00:00
 -- url     : https://prove2.me/theorems/90b89b42-5afc-5df8-b98d-04982bae9ce2

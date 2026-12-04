@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_72.Thm_GlobalTheory_final_pointwise_le
 -- name    : GlobalTheory.final_pointwise_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:35:06.122485+00:00
 -- url     : https://prove2.me/theorems/b272a821-d6de-5fab-a29e-b0bd09e6f664

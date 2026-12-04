@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5a.Thm_GroundTheory_ProfCoh_tateCompactCohomologyResMap_finsetSum
 -- name    : GroundTheory.ProfCoh.tateCompactCohomologyResMap_finsetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:42.628344+00:00
 -- url     : https://prove2.me/theorems/935a7877-6682-5756-83cf-ed69ed12c79c

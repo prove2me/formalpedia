@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4d.Thm_GlobalTheory_HL_exists_symm_invariant_kernel
 -- name    : GlobalTheory.HL.exists_symm_invariant_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T09:35:37.162799+00:00
 -- url     : https://prove2.me/theorems/bd4d4131-2093-5688-b396-a2e03655cf5f

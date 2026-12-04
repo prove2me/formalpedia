@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c3.Thm_Formalism_L2_PairingIndexBounds_Eq_J_first_constant_of_pullback
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.first_constant_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:25:49.079688+00:00
 -- url     : https://prove2.me/theorems/3ec39249-e489-5c8d-8e73-139433868bae

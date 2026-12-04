@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7e.Thm_GroundTheory_PAdicHodge_ACris_iota_gal_smul
 -- name    : GroundTheory.PAdicHodge.ACris.iota_gal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:51:06.961672+00:00
 -- url     : https://prove2.me/theorems/b47ef3b6-f6f7-5e70-8174-2794985c5b85

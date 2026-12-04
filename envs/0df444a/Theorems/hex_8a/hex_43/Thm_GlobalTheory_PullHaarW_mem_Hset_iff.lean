@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_43.Thm_GlobalTheory_PullHaarW_mem_Hset_iff
 -- name    : GlobalTheory.PullHaarW.mem_Hset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:11.270185+00:00
 -- url     : https://prove2.me/theorems/8a4386c7-63b9-56e7-8bf7-8211f3e83b97

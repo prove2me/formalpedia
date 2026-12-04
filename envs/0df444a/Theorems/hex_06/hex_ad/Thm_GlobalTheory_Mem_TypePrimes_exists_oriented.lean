@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ad.Thm_GlobalTheory_Mem_TypePrimes_exists_oriented
 -- name    : GlobalTheory.Mem.TypePrimes.exists_oriented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:07.796654+00:00
 -- url     : https://prove2.me/theorems/06ad873f-565a-577a-ba88-d5a917de32b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c2.Thm_GlobalTheory_OnTies_onTie_tiedObj
 -- name    : GlobalTheory.OnTies.onTie_tiedObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:53.983572+00:00
 -- url     : https://prove2.me/theorems/9cc2a937-1e92-5b40-a7e5-570ed6c29f03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d7.Thm_PositivityTheory_HtPt_Famproj_exists_label
 -- name    : PositivityTheory.HtPt.Famproj.exists_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:33.963942+00:00
 -- url     : https://prove2.me/theorems/ccd748d7-328d-53d6-807d-9098cc4dc2e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c3.Thm_GlobalTheory_Mem_Col2_JetFin_finAlg_range
 -- name    : GlobalTheory.Mem.Col2.JetFin.finAlg_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:13.215782+00:00
 -- url     : https://prove2.me/theorems/fec3c17b-92ef-5329-9d1a-4b4cf860e78c

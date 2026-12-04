@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0b.Thm_GlobalTheory_PlaneSU_qm_one
 -- name    : GlobalTheory.PlaneSU.qm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:20.948591+00:00
 -- url     : https://prove2.me/theorems/fc0b210d-cfc9-5d8e-830a-0ec557c1e6cc

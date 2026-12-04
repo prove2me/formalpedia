@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_fc.Thm_GlobalTheory_HeckeInfExp_hasInfExp_iff_hasInfQ
 -- name    : GlobalTheory.HeckeInfExp.hasInfExp_iff_hasInfQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:11.41222+00:00
 -- url     : https://prove2.me/theorems/80fc84f5-ec2e-5912-9d8a-8879cf8c1cb9

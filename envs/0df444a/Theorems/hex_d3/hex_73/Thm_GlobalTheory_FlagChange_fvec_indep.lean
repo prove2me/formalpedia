@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_73.Thm_GlobalTheory_FlagChange_fvec_indep
 -- name    : GlobalTheory.FlagChange.fvec_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:57:04.352131+00:00
 -- url     : https://prove2.me/theorems/d37335de-ab94-5945-a8a0-1b0825acb58c

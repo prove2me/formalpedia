@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5b.Thm_GlobalTheory_SymCocycleMV_sub_isSym
 -- name    : GlobalTheory.SymCocycleMV.sub_isSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:20.653914+00:00
 -- url     : https://prove2.me/theorems/ed5b6f50-78d2-5a5b-ae4a-36479cfbb751

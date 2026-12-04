@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cc.Thm_GlobalTheory_ReadingNorm_dimK_eq
 -- name    : GlobalTheory.ReadingNorm.dimK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:01.86369+00:00
 -- url     : https://prove2.me/theorems/31cc7eae-492d-58c1-895d-7693e219b44e

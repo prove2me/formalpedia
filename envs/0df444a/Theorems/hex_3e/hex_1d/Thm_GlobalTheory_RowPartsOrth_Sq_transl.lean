@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1d.Thm_GlobalTheory_RowPartsOrth_Sq_transl
 -- name    : GlobalTheory.RowPartsOrth.Sq.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:11.157835+00:00
 -- url     : https://prove2.me/theorems/3e1d5ca5-5501-58a2-8de1-73df085eb0bf

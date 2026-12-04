@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_23.Thm_QH_pair_exists
 -- name    : QH.pair_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:59.360712+00:00
 -- url     : https://prove2.me/theorems/ac2307fd-c7fe-57b2-8e33-2a56127a8d73

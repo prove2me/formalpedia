@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2b.Thm_GlobalTheory_NL_PhiD_iSup_letter
 -- name    : GlobalTheory.NL.PhiD.iSup_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:33:52.600483+00:00
 -- url     : https://prove2.me/theorems/0b2bfb3a-30da-50ca-9620-2bcf2e4ad223

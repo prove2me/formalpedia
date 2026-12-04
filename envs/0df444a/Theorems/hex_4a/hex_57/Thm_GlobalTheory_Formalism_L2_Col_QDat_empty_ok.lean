@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_57.Thm_GlobalTheory_Formalism_L2_Col_QDat_empty_ok
 -- name    : GlobalTheory.Formalism.L2.Col.QDat.empty_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:05.784741+00:00
 -- url     : https://prove2.me/theorems/4a5779d4-9a09-5070-8341-e1a0bee48e14

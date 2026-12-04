@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c2.Thm_GroundTheory_Automorphic_GL2Classical_cuspOp_zero
 -- name    : GroundTheory.Automorphic.GL2Classical.cuspOp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:23.963302+00:00
 -- url     : https://prove2.me/theorems/2ec212fe-5f15-5c84-ad78-d2b7bf7f4abe

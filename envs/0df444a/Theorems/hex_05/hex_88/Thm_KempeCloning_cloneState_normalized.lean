@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_88.Thm_KempeCloning_cloneState_normalized
 -- name    : KempeCloning.cloneState_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:24:35.553633+00:00
 -- url     : https://prove2.me/theorems/058881c8-e1fb-41e1-8156-48ba73e72e87

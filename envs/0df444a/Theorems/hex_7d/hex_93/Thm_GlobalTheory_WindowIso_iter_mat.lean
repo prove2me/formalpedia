@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_93.Thm_GlobalTheory_WindowIso_iter_mat
 -- name    : GlobalTheory.WindowIso.iter_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:35.763831+00:00
 -- url     : https://prove2.me/theorems/7d93d693-5a1c-5dc1-86a7-9bbb2f07c4bd

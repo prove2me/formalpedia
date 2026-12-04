@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_GlobalTheory_BignessCompare_nonZeroComp_iff_genNeZero
 -- name    : GlobalTheory.BignessCompare.nonZeroComp_iff_genNeZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:40:49.238347+00:00
 -- url     : https://prove2.me/theorems/d11d3216-6b84-5dfe-84dd-222bbf4fef22

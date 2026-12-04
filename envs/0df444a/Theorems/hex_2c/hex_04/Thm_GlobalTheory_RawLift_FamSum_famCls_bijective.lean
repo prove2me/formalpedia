@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_04.Thm_GlobalTheory_RawLift_FamSum_famCls_bijective
 -- name    : GlobalTheory.RawLift.FamSum.famCls_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:28.286388+00:00
 -- url     : https://prove2.me/theorems/2c040804-9ee7-5f8d-bbbe-35bd861906da

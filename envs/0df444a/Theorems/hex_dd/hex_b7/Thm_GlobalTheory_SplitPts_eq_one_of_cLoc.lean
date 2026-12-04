@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b7.Thm_GlobalTheory_SplitPts_eq_one_of_cLoc
 -- name    : GlobalTheory.SplitPts.eq_one_of_cLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:12:37.86753+00:00
 -- url     : https://prove2.me/theorems/ddb7abe0-b6a5-51a1-ba7c-552cb2c472da

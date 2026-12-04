@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_20.Thm_GlobalTheory_LinearPartIteration_coeff_X_mul_part
 -- name    : GlobalTheory.LinearPartIteration.coeff_X_mul_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:33:54.445439+00:00
 -- url     : https://prove2.me/theorems/5420040f-de1a-565b-875e-e5acb8606096

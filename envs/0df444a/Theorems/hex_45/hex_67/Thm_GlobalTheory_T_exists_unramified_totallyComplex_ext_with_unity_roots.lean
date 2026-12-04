@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_67.Thm_GlobalTheory_T_exists_unramified_totallyComplex_ext_with_unity_roots
 -- name    : GlobalTheory.T.exists_unramified_totallyComplex_ext_with_unity_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:31.564584+00:00
 -- url     : https://prove2.me/theorems/456771db-a0a0-52ad-8bec-d053bb25e660

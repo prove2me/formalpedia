@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_aa.Thm_GlobalTheory_LiftScalarTest_apply_eq_smul_of_unique_eigenvalue
 -- name    : GlobalTheory.LiftScalarTest.apply_eq_smul_of_unique_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:58.336461+00:00
 -- url     : https://prove2.me/theorems/d4aa4598-e56a-5ca6-bb52-245b214e4409

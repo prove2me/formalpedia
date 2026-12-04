@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_OrdDetConj_finite_pos
 -- name    : GlobalTheory.OrdDetConj.finite_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:42.485247+00:00
 -- url     : https://prove2.me/theorems/10bb562f-e669-5252-bf58-b51c4464ee37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b0.Thm_GlobalTheory_RealEquiv_list_equiv
 -- name    : GlobalTheory.RealEquiv.list_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:30.720525+00:00
 -- url     : https://prove2.me/theorems/32b01dcb-7a84-57fd-93ab-a09aeaf128fd

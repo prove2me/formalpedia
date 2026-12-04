@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_af.Thm_Formalism_L2_SG_Pf_StabIntLat_sg_dd
 -- name    : Formalism.L2.SG.Pf.StabIntLat.sg_dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:00:44.555182+00:00
 -- url     : https://prove2.me/theorems/72af1fab-68dc-525a-8c22-d29110cd4535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_39.Thm_GlobalTheory_RatData_exists_thetaVal_data
 -- name    : GlobalTheory.RatData.exists_thetaVal_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:55.535899+00:00
 -- url     : https://prove2.me/theorems/f0394297-2543-5d66-89b9-94b7b643425c

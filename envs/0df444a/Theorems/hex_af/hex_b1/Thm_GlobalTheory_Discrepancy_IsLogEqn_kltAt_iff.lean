@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b1.Thm_GlobalTheory_Discrepancy_IsLogEqn_kltAt_iff
 -- name    : GlobalTheory.Discrepancy.IsLogEqn.kltAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:22:28.243848+00:00
 -- url     : https://prove2.me/theorems/afb1c50c-2ae0-57cc-8528-b85cedc35c57

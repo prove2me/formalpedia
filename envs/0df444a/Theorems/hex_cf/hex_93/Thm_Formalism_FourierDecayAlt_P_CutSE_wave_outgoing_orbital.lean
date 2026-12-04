@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_93.Thm_Formalism_FourierDecayAlt_P_CutSE_wave_outgoing_orbital
 -- name    : Formalism.FourierDecayAlt.P.CutSE.wave_outgoing_orbital
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:46.626219+00:00
 -- url     : https://prove2.me/theorems/cf936ca1-f199-5d90-9490-5dad5e73ba1c

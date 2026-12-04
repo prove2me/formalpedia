@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_GlobalTheory_PolUnif_hermForm_self_im
 -- name    : GlobalTheory.PolUnif.hermForm_self_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:36.83567+00:00
 -- url     : https://prove2.me/theorems/386ad985-4a97-5cdc-b46e-832926dec940

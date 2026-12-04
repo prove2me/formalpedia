@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8a.Thm_Formalism_L2_Ker_KS_kappaSplit
 -- name    : Formalism.L2.Ker.KS.kappaSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:16:28.224613+00:00
 -- url     : https://prove2.me/theorems/e98af65c-3398-508a-8a78-d8dc40aaf5de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_59.Thm_GlobalTheory_PlaneSkewDual_lowLat_selfDual
 -- name    : GlobalTheory.PlaneSkewDual.lowLat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:24.531192+00:00
 -- url     : https://prove2.me/theorems/3559d1f1-97ea-531c-91af-af504dc68c4c

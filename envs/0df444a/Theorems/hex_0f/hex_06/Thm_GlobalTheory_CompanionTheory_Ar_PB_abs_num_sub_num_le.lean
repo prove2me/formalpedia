@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_PB_abs_num_sub_num_le
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.abs_num_sub_num_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:10.358482+00:00
 -- url     : https://prove2.me/theorems/0f061a54-b719-5911-a3fe-d0dfdb0d77d8

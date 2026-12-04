@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_73.Thm_GlobalTheory_RealInd_Stages_stageFun_normSq_integral
 -- name    : GlobalTheory.RealInd.Stages.stageFun_normSq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:38.656654+00:00
 -- url     : https://prove2.me/theorems/73732f76-17fe-5cbf-b2cb-b79b2cd730cb

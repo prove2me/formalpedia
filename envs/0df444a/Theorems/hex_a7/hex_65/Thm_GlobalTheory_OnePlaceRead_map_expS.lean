@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_65.Thm_GlobalTheory_OnePlaceRead_map_expS
 -- name    : GlobalTheory.OnePlaceRead.map_expS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:48:04.282788+00:00
 -- url     : https://prove2.me/theorems/a7656f53-8234-5953-833a-b6ebd2d1e5f1

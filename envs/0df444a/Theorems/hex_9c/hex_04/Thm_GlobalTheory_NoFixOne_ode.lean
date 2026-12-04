@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_04.Thm_GlobalTheory_NoFixOne_ode
 -- name    : GlobalTheory.NoFixOne.ode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:59.245652+00:00
 -- url     : https://prove2.me/theorems/9c044396-de76-5650-8785-f3b600094c41

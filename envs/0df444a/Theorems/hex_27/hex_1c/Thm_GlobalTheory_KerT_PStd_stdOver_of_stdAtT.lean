@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1c.Thm_GlobalTheory_KerT_PStd_stdOver_of_stdAtT
 -- name    : GlobalTheory.KerT.PStd.stdOver_of_stdAtT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:57.891494+00:00
 -- url     : https://prove2.me/theorems/271cd837-e7d6-5367-8081-2d4cce47d2e8

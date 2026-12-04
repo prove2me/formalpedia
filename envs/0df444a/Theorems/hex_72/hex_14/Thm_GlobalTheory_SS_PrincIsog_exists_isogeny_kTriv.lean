@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_14.Thm_GlobalTheory_SS_PrincIsog_exists_isogeny_kTriv
 -- name    : GlobalTheory.SS.PrincIsog.exists_isogeny_kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:51.569322+00:00
 -- url     : https://prove2.me/theorems/7214aa77-9b04-5559-b6b7-7b9d12196f56

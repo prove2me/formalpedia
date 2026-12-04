@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5d.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_lattice_b_le_w
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.lattice_b_le_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:14:16.40267+00:00
 -- url     : https://prove2.me/theorems/cd5d9d8e-8d95-595c-af5e-6acef587067f

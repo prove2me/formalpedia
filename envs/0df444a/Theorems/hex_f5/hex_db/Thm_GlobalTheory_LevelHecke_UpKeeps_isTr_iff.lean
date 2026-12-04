@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_db.Thm_GlobalTheory_LevelHecke_UpKeeps_isTr_iff
 -- name    : GlobalTheory.LevelHecke.UpKeeps.isTr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:34.178086+00:00
 -- url     : https://prove2.me/theorems/f5db5437-1097-5ebb-a67b-f080c610ea8c

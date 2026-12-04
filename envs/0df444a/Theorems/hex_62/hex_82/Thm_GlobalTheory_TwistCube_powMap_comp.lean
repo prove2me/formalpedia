@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_82.Thm_GlobalTheory_TwistCube_powMap_comp
 -- name    : GlobalTheory.TwistCube.powMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:18.371821+00:00
 -- url     : https://prove2.me/theorems/6282e1c2-72fd-59ab-99f0-1021573d6547

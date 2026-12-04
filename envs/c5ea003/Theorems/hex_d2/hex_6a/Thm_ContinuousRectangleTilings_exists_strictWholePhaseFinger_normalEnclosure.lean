@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_ContinuousRectangleTilings_exists_strictWholePhaseFinger_normalEnclosure
 -- name    : ContinuousRectangleTilings.exists_strictWholePhaseFinger_normalEnclosure
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:41:06.716484+00:00
 -- url     : https://prove2.me/theorems/d26aaa4a-efba-5112-9159-776086b96007

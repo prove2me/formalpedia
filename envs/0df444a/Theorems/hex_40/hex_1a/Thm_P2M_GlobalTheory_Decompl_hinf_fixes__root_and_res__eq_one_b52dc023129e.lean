@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1a.Thm_P2M_GlobalTheory_Decompl_hinf_fixes__root_and_res__eq_one_b52dc023129e
 -- name    : P2M_GlobalTheory_Decompl_hinf_fixes__root_and_res__eq_one_b52dc023129e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:54.467489+00:00
 -- url     : https://prove2.me/theorems/401aadb7-4262-5eb1-98c6-d67d4cf0262d

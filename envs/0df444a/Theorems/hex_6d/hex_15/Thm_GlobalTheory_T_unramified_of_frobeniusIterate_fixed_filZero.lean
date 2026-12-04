@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_15.Thm_GlobalTheory_T_unramified_of_frobeniusIterate_fixed_filZero
 -- name    : GlobalTheory.T.unramified_of_frobeniusIterate_fixed_filZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:56:43.138188+00:00
 -- url     : https://prove2.me/theorems/6d15f038-d14d-5122-8721-1d27a9438ee2

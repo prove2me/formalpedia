@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_12.Thm_GlobalTheory_PsCo_Pc3_le_of_le_sqrt_mul
 -- name    : GlobalTheory.PsCo.Pc3.le_of_le_sqrt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:46.395514+00:00
 -- url     : https://prove2.me/theorems/ab12c968-00fd-5112-a363-10cf481191b8

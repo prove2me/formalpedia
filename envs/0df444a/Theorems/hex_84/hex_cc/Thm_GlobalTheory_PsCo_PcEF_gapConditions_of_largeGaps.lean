@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cc.Thm_GlobalTheory_PsCo_PcEF_gapConditions_of_largeGaps
 -- name    : GlobalTheory.PsCo.PcEF.gapConditions_of_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:29.423579+00:00
 -- url     : https://prove2.me/theorems/84cc7a8c-630f-50dd-881c-4ddcaf43918b

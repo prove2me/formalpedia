@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_06.Thm_GlobalTheory_TraceLevel_apply_out_mk
 -- name    : GlobalTheory.TraceLevel.apply_out_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:21.781501+00:00
 -- url     : https://prove2.me/theorems/b2067562-d321-5b61-887f-de4bfc756bb3

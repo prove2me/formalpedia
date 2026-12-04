@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_40.Thm_GlobalTheory_JointHarm_DeltaEig_regroup
 -- name    : GlobalTheory.JointHarm.DeltaEig.regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:50.525766+00:00
 -- url     : https://prove2.me/theorems/23400261-a10b-5cc3-ac99-33285d662405

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_72.Thm_PositivityTheory_ThKG_Leaves_keyB
 -- name    : PositivityTheory.ThKG.Leaves.keyB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:30:22.063154+00:00
 -- url     : https://prove2.me/theorems/c672f1bd-c387-587c-935d-55eadca5438b

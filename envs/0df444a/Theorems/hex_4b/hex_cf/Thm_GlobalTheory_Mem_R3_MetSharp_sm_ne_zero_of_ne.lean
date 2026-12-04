@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_cf.Thm_GlobalTheory_Mem_R3_MetSharp_sm_ne_zero_of_ne
 -- name    : GlobalTheory.Mem.R3.MetSharp.sm_ne_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:10.386142+00:00
 -- url     : https://prove2.me/theorems/4bcf961e-c28a-5e8e-b3ec-e4299d393726

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_86.Thm_GlobalTheory_RatGen_preconnected_unitary
 -- name    : GlobalTheory.RatGen.preconnected_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:31.969575+00:00
 -- url     : https://prove2.me/theorems/1486fac3-e21d-57ab-84db-40136e3675ae

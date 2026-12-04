@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_GlobalTheory_T_line_bundle_trivial_on_fibre
 -- name    : GlobalTheory.T.line_bundle_trivial_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:51:14.115851+00:00
 -- url     : https://prove2.me/theorems/5b2f9d77-c911-5b61-9b18-1ad16f254b7d

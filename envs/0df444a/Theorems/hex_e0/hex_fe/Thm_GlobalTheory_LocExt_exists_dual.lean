@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fe.Thm_GlobalTheory_LocExt_exists_dual
 -- name    : GlobalTheory.LocExt.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:35.955481+00:00
 -- url     : https://prove2.me/theorems/e0fe0360-6ef7-5616-83db-37647aa72bef

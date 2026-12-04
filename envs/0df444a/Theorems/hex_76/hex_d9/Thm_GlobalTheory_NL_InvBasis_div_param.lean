@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d9.Thm_GlobalTheory_NL_InvBasis_div_param
 -- name    : GlobalTheory.NL.InvBasis.div_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:19.23137+00:00
 -- url     : https://prove2.me/theorems/76d9aa4a-b83f-5fee-bbb9-3b9ab5660dd9

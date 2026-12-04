@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_43.Thm_GlobalTheory_HeckeUnrExt_kap_of_fst
 -- name    : GlobalTheory.HeckeUnrExt.kap_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:29.110857+00:00
 -- url     : https://prove2.me/theorems/a94394da-19bc-5a48-83f2-9c69a9e5524d

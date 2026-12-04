@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2e.Thm_GlobalTheory_PMon_Trans_map_ne_zero_pt
 -- name    : GlobalTheory.PMon.Trans.map_ne_zero_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:46.501513+00:00
 -- url     : https://prove2.me/theorems/a62e40bf-7207-5aff-a16f-c97b5b8472f6

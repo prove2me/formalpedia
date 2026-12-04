@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2b.Thm_GlobalTheory_WeilInner_om_inner
 -- name    : GlobalTheory.WeilInner.om_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:58.667282+00:00
 -- url     : https://prove2.me/theorems/512b546d-99f4-5b2d-9e84-cbd33ad390a7

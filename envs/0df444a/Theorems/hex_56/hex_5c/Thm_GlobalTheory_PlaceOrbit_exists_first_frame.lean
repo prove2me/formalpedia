@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5c.Thm_GlobalTheory_PlaceOrbit_exists_first_frame
 -- name    : GlobalTheory.PlaceOrbit.exists_first_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:07.373017+00:00
 -- url     : https://prove2.me/theorems/565c5843-fcc5-5979-8d44-afcde63f4b27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ab.Thm_GroundTheory_PAdicHodge_IsStrictlyAPF_nonempty_apfData
 -- name    : GroundTheory.PAdicHodge.IsStrictlyAPF.nonempty_apfData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:44:00.914772+00:00
 -- url     : https://prove2.me/theorems/f4ab7094-40d8-5a13-94f5-2e11dcfef3d6

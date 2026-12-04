@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4c.Thm_GlobalTheory_PinsOverField_prod_image_congr
 -- name    : GlobalTheory.PinsOverField.prod_image_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:03.90194+00:00
 -- url     : https://prove2.me/theorems/734cafde-5519-55a8-a70e-fb8c7540e740

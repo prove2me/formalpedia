@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4c.Thm_GlobalTheory_LocLanglands_EpsUnique_induces_of_charPol
 -- name    : GlobalTheory.LocLanglands.EpsUnique.induces_of_charPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:37.883696+00:00
 -- url     : https://prove2.me/theorems/0a4cadc9-1c1d-57a5-a1a5-6bfb2595c068

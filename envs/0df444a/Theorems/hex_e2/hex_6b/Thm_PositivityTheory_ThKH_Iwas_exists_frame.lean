@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6b.Thm_PositivityTheory_ThKH_Iwas_exists_frame
 -- name    : PositivityTheory.ThKH.Iwas.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:46:20.515927+00:00
 -- url     : https://prove2.me/theorems/e26b2b03-4d29-560e-a1b0-8fa28e1568b9

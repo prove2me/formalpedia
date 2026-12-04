@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f9.Thm_GlobalTheory_RealCompare_exists_heis_linear
 -- name    : GlobalTheory.RealCompare.exists_heis_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:36.228786+00:00
 -- url     : https://prove2.me/theorems/36f91ee4-d821-5728-bb54-f2dce3b1d3a8

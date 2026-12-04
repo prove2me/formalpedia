@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6d.Thm_GroundTheory_ProfCoh_neg_neg_one_pow_zsmul_zsmul
 -- name    : GroundTheory.ProfCoh.neg_neg_one_pow_zsmul_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:23.142968+00:00
 -- url     : https://prove2.me/theorems/6b6df647-0173-528a-985a-04acde61ddfb

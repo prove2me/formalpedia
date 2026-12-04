@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_de.Thm_CompanionTheory_ThKEst_Sieg_rId_inf
 -- name    : CompanionTheory.ThKEst.Sieg.rId_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:03.047165+00:00
 -- url     : https://prove2.me/theorems/51dec94e-eb5c-5983-9aa6-2908a43e5dd6

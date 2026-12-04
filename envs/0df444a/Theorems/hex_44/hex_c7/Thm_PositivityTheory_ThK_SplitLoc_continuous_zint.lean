@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c7.Thm_PositivityTheory_ThK_SplitLoc_continuous_zint
 -- name    : PositivityTheory.ThK.SplitLoc.continuous_zint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:12:16.859762+00:00
 -- url     : https://prove2.me/theorems/44c72411-0a7e-54e3-ad44-d47ceebe09bb

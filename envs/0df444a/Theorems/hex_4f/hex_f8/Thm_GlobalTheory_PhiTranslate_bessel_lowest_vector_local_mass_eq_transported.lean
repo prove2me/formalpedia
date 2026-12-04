@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f8.Thm_GlobalTheory_PhiTranslate_bessel_lowest_vector_local_mass_eq_transported
 -- name    : GlobalTheory.PhiTranslate.bessel_lowest_vector_local_mass_eq_transported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:29:58.282153+00:00
 -- url     : https://prove2.me/theorems/4ff8cc22-f7ea-5ec2-a013-cdce04bda867

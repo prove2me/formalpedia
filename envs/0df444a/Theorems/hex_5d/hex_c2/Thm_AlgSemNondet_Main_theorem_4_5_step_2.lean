@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c2.Thm_AlgSemNondet_Main_theorem_4_5_step_2
 -- name    : AlgSemNondet.Main.theorem_4_5_step_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:46:08.442989+00:00
 -- url     : https://prove2.me/theorems/5dc2a444-f218-4d8f-a93c-a723482c2ee2

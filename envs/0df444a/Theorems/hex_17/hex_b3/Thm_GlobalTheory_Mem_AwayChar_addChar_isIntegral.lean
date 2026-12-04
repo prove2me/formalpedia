@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b3.Thm_GlobalTheory_Mem_AwayChar_addChar_isIntegral
 -- name    : GlobalTheory.Mem.AwayChar.addChar_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:15.135752+00:00
 -- url     : https://prove2.me/theorems/17b30459-9e13-55a4-b55b-2963e82ca1c0

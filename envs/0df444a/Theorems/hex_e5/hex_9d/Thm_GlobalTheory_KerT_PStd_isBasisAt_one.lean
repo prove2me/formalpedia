@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9d.Thm_GlobalTheory_KerT_PStd_isBasisAt_one
 -- name    : GlobalTheory.KerT.PStd.isBasisAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:52.883397+00:00
 -- url     : https://prove2.me/theorems/e59da538-6a9b-57dd-8d02-787ce1e838cb

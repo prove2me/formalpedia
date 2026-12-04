@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_75.Thm_PositivityTheory_ThKEst_Sieg_two_mul_le_of_wittFrame
 -- name    : PositivityTheory.ThKEst.Sieg.two_mul_le_of_wittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:16.183152+00:00
 -- url     : https://prove2.me/theorems/4f7579ef-b14e-57ce-b721-80051ea25817

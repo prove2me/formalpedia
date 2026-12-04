@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4e.Thm_GroundTheory_ProfCoh_IdeleLimit_mem_range_of_of_forall_smul_eq
 -- name    : GroundTheory.ProfCoh.IdeleLimit.mem_range_of_of_forall_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:20.597077+00:00
 -- url     : https://prove2.me/theorems/8f4e2044-cf89-50bc-be04-08c15fd5c583

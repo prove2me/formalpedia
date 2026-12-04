@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b8.Thm_GlobalTheory_Mem_SingleQ_rowsH_surj
 -- name    : GlobalTheory.Mem.SingleQ.rowsH_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:25.372618+00:00
 -- url     : https://prove2.me/theorems/adb804e4-99c2-5a87-b6bb-3c44da89f85c

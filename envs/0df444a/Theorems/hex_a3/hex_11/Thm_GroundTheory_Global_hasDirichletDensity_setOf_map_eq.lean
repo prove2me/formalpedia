@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_11.Thm_GroundTheory_Global_hasDirichletDensity_setOf_map_eq
 -- name    : GroundTheory.Global.hasDirichletDensity_setOf_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:29:55.154522+00:00
 -- url     : https://prove2.me/theorems/a311e208-13d2-5300-9abd-2dc2b132c8f6

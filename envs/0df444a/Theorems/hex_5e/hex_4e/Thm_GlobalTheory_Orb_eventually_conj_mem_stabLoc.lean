@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_Orb_eventually_conj_mem_stabLoc
 -- name    : GlobalTheory.Orb.eventually_conj_mem_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:01:27.97315+00:00
 -- url     : https://prove2.me/theorems/5e4e510a-1d1a-5496-a8ef-5f56dd7da0f4

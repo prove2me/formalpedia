@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6a.Thm_GlobalTheory_Proof_AbsNormSplitPlace_absNorm_of_split
 -- name    : GlobalTheory.Proof.AbsNormSplitPlace.absNorm_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:13.693694+00:00
 -- url     : https://prove2.me/theorems/016a8150-6356-5439-aa12-8048426b03ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_bd.Thm_GlobalTheory_LevelRigid_exists_weil
 -- name    : GlobalTheory.LevelRigid.exists_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:36.361002+00:00
 -- url     : https://prove2.me/theorems/29bdbecf-afea-5726-91c5-73bcb92c3599

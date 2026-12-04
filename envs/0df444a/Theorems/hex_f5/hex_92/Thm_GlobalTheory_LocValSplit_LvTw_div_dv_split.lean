@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_92.Thm_GlobalTheory_LocValSplit_LvTw_div_dv_split
 -- name    : GlobalTheory.LocValSplit.LvTw_div_dv_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:57.711496+00:00
 -- url     : https://prove2.me/theorems/f592d76b-d632-5a93-bc9d-5c7611a5ffa3

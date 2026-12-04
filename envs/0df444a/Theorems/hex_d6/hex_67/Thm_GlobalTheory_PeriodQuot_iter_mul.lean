@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_67.Thm_GlobalTheory_PeriodQuot_iter_mul
 -- name    : GlobalTheory.PeriodQuot.iter_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:58.885911+00:00
 -- url     : https://prove2.me/theorems/d667ce38-88b3-58c8-9395-b71dd8d64e33

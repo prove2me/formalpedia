@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9c.Thm_GlobalTheory_ReframeCompare_commute_of_scalars
 -- name    : GlobalTheory.ReframeCompare.commute_of_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:52.755481+00:00
 -- url     : https://prove2.me/theorems/2d9c83b1-def2-59a7-9181-e8711ec5a2fd

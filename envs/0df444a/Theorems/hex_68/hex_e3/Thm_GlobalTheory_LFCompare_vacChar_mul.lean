@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e3.Thm_GlobalTheory_LFCompare_vacChar_mul
 -- name    : GlobalTheory.LFCompare.vacChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:21.477067+00:00
 -- url     : https://prove2.me/theorems/68e30e21-f7cc-5638-b1ce-44ca38fb7a3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2e.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmX_omV_of_dd
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmX.omV_of_dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:58:44.019139+00:00
 -- url     : https://prove2.me/theorems/632e121f-b54b-5686-963d-049ef68e63ea

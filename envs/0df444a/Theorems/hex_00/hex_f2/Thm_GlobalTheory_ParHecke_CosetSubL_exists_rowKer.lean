@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f2.Thm_GlobalTheory_ParHecke_CosetSubL_exists_rowKer
 -- name    : GlobalTheory.ParHecke.CosetSubL.exists_rowKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:38.129564+00:00
 -- url     : https://prove2.me/theorems/00f262fc-bedb-5e71-b871-225c1ecfc421

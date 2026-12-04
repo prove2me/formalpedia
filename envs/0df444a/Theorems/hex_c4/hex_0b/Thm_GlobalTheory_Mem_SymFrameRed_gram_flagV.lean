@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0b.Thm_GlobalTheory_Mem_SymFrameRed_gram_flagV
 -- name    : GlobalTheory.Mem.SymFrameRed.gram_flagV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:36.706651+00:00
 -- url     : https://prove2.me/theorems/c40bd20f-c7cc-5696-ac46-8f1306394f5c

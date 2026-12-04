@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_be.Thm_GroundTheory_ProfCoh_mackeyLocalMap_pi_cup
 -- name    : GroundTheory.ProfCoh.mackeyLocalMap_pi_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:25.29248+00:00
 -- url     : https://prove2.me/theorems/a6be37ae-2b0e-51e0-9c00-292fc69540a9

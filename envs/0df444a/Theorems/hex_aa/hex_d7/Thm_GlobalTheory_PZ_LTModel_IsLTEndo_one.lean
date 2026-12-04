@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d7.Thm_GlobalTheory_PZ_LTModel_IsLTEndo_one
 -- name    : GlobalTheory.PZ.LTModel.IsLTEndo_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:12.57048+00:00
 -- url     : https://prove2.me/theorems/aad7f6bb-414a-5050-8eef-4b355becc42a

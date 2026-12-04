@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_LateralTheory_CohomologicalPurity_LeafAWCut_tensAcyc
 -- name    : LateralTheory.CohomologicalPurity.LeafAWCut.tensAcyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:00:48.258884+00:00
 -- url     : https://prove2.me/theorems/10134c03-2c78-58de-904c-780aa4c34d92

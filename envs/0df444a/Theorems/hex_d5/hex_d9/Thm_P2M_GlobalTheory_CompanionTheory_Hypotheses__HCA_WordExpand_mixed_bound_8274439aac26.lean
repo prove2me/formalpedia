@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d9.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_mixed_bound_8274439aac26
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_mixed_bound_8274439aac26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:06:12.934326+00:00
 -- url     : https://prove2.me/theorems/d5d9788b-1181-5242-b293-6011117d8f07

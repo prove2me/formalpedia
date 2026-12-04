@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_70.Thm_GlobalTheory_RawLift_Eig_zop_eigen
 -- name    : GlobalTheory.RawLift.Eig.zop_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:07.752808+00:00
 -- url     : https://prove2.me/theorems/b170face-8ffc-57a5-bd1d-05b4678826b2

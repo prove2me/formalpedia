@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5a.Thm_GlobalTheory_Mem_LiftForms_exists_lvl_proj
 -- name    : GlobalTheory.Mem.LiftForms.exists_lvl_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:36.275655+00:00
 -- url     : https://prove2.me/theorems/a05a1181-9db9-5acd-9de2-9cd6ace8759b

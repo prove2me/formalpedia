@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_10.Thm_GlobalTheory_FunObj_AaCoef_invVol_diag_zpow
 -- name    : GlobalTheory.FunObj.AaCoef.invVol_diag_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:59.421604+00:00
 -- url     : https://prove2.me/theorems/e3100ebb-1e2c-5eff-88fd-aed7c8a98839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8a.Thm_GlobalTheory_Mem_Col2_PerConj_jM_injective
 -- name    : GlobalTheory.Mem.Col2.PerConj.jM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:03.027543+00:00
 -- url     : https://prove2.me/theorems/028a72e3-7385-5c5b-9ef3-8511b7ece67e

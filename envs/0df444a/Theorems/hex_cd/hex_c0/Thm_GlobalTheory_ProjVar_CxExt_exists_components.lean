@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c0.Thm_GlobalTheory_ProjVar_CxExt_exists_components
 -- name    : GlobalTheory.ProjVar.CxExt.exists_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:54:14.872798+00:00
 -- url     : https://prove2.me/theorems/cdc02263-2d7d-5567-bef7-609d3b0227e9

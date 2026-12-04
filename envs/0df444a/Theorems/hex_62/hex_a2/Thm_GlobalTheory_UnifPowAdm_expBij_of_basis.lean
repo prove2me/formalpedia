@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a2.Thm_GlobalTheory_UnifPowAdm_expBij_of_basis
 -- name    : GlobalTheory.UnifPowAdm.expBij_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:17.012715+00:00
 -- url     : https://prove2.me/theorems/62a2eabb-c3c2-5da6-b406-5f1c0a3bb1f6

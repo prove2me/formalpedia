@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_af.Thm_UpperTheory_V_Z_Sym_Glob_sg_scale
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:55.029468+00:00
 -- url     : https://prove2.me/theorems/f0af3b4d-1ddb-55eb-a206-78ce952c35da

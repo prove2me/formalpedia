@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d9.Thm_GlobalTheory_Mem_Col2_BwLat_ite_atInf
 -- name    : GlobalTheory.Mem.Col2.BwLat.ite_atInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:09.149755+00:00
 -- url     : https://prove2.me/theorems/76d9466f-ed99-5b92-8db2-0bb1bf6914a5

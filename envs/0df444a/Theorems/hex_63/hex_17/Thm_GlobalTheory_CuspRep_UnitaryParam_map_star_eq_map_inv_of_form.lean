@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_17.Thm_GlobalTheory_CuspRep_UnitaryParam_map_star_eq_map_inv_of_form
 -- name    : GlobalTheory.CuspRep.UnitaryParam.map_star_eq_map_inv_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:25:14.627841+00:00
 -- url     : https://prove2.me/theorems/6317caa6-55a3-52a9-b279-23bc2fe2a8ba

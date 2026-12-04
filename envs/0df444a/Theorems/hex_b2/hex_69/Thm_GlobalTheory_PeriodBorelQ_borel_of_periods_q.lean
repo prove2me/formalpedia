@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_69.Thm_GlobalTheory_PeriodBorelQ_borel_of_periods_q
 -- name    : GlobalTheory.PeriodBorelQ.borel_of_periods_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:09.056118+00:00
 -- url     : https://prove2.me/theorems/b2695c83-e1e9-5978-9a4c-af9106847e84

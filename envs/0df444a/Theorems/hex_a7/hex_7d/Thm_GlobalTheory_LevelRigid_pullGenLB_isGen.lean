@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7d.Thm_GlobalTheory_LevelRigid_pullGenLB_isGen
 -- name    : GlobalTheory.LevelRigid.pullGenLB_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:58.297518+00:00
 -- url     : https://prove2.me/theorems/a77dc4c3-24a4-5373-a0fc-e5c64325bd9d

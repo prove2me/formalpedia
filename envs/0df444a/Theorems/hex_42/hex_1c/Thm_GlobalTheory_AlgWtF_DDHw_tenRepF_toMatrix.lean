@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1c.Thm_GlobalTheory_AlgWtF_DDHw_tenRepF_toMatrix
 -- name    : GlobalTheory.AlgWtF.DDHw.tenRepF_toMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:47:29.264759+00:00
 -- url     : https://prove2.me/theorems/421ceef2-974e-547c-ad59-4c23163421e6

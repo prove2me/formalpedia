@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_60.Thm_GlobalTheory_Chain_IoLift_FockOrbit_CoefCont_add
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.CoefCont.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:39.430375+00:00
 -- url     : https://prove2.me/theorems/6e601c54-4d23-5baf-bd19-e3f08cfa29f1

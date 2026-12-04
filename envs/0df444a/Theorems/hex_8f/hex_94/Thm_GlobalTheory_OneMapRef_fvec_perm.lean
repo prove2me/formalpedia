@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_94.Thm_GlobalTheory_OneMapRef_fvec_perm
 -- name    : GlobalTheory.OneMapRef.fvec_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:38.05764+00:00
 -- url     : https://prove2.me/theorems/8f9497e6-5570-52bb-9e6a-8d45fa6b7072

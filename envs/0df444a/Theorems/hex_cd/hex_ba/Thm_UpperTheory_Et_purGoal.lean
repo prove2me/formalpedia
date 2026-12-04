@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ba.Thm_UpperTheory_Et_purGoal
 -- name    : UpperTheory.Et.purGoal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:47:05.006564+00:00
 -- url     : https://prove2.me/theorems/cdbadeb0-2280-5d33-8b97-3388d8847e3f

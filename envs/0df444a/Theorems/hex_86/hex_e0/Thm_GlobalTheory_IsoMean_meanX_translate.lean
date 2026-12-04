@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e0.Thm_GlobalTheory_IsoMean_meanX_translate
 -- name    : GlobalTheory.IsoMean.meanX_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:10.757595+00:00
 -- url     : https://prove2.me/theorems/86e0eef2-35bf-51ad-b7af-c43f49b4d28a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_08.Thm_GlobalTheory_ZM_NearBuild_exists_add_near
 -- name    : GlobalTheory.ZM.NearBuild.exists_add_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:36.596251+00:00
 -- url     : https://prove2.me/theorems/8d08713f-f3a5-5a27-ac03-5a5f6a9cdf4f

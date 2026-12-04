@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_de.Thm_GlobalTheory_LocHat_prV_idem_smul
 -- name    : GlobalTheory.LocHat.prV_idem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:57.369875+00:00
 -- url     : https://prove2.me/theorems/34dedf15-7501-5eeb-80f4-36e6012a83b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_30.Thm_GlobalTheory_ParahoricLiftDet_exists_detOne_lift
 -- name    : GlobalTheory.ParahoricLiftDet.exists_detOne_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:13.969598+00:00
 -- url     : https://prove2.me/theorems/6030304e-c5cb-51f6-a2b1-ba3b0002f8fd

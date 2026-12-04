@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f2.Thm_GlobalTheory_HL_BadPlaces_bad_places
 -- name    : GlobalTheory.HL.BadPlaces.bad_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T08:37:42.925038+00:00
 -- url     : https://prove2.me/theorems/a5f274cf-f0a9-5664-8f22-832a1db3f7d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_84.Thm_GlobalTheory_Mem_R3_LamPos_lambdaPrime_basis_row_type_pos_at_reference
 -- name    : GlobalTheory.Mem.R3.LamPos.lambdaPrime_basis_row_type_pos_at_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:40:11.29225+00:00
 -- url     : https://prove2.me/theorems/7d84d1e6-4854-5d77-8e42-096a33818000

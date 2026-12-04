@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_03.Thm_GlobalTheory_OneMapRefCompare_jFn_eq
 -- name    : GlobalTheory.OneMapRefCompare.jFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:56.159408+00:00
 -- url     : https://prove2.me/theorems/5603cbe9-3b9f-5abf-8b9a-454c743b85e1

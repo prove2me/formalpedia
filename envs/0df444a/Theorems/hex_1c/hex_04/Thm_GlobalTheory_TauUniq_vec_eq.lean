@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_04.Thm_GlobalTheory_TauUniq_vec_eq
 -- name    : GlobalTheory.TauUniq.vec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:34.395862+00:00
 -- url     : https://prove2.me/theorems/1c040fd4-0335-56fc-b7a7-4f8c9b5a17fd

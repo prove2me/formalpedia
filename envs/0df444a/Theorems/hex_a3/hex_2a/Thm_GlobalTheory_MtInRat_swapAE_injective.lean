@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2a.Thm_GlobalTheory_MtInRat_swapAE_injective
 -- name    : GlobalTheory.MtInRat.swapAE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:19.482402+00:00
 -- url     : https://prove2.me/theorems/a32ac809-5b78-5a09-abff-f46659ffb253

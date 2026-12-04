@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3c.Thm_GlobalTheory_PMon_FrameOne_adapted_basis_fin
 -- name    : GlobalTheory.PMon.FrameOne.adapted_basis_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:21:02.818533+00:00
 -- url     : https://prove2.me/theorems/183c390f-42ef-5860-b1f5-2331e2fd1ad1

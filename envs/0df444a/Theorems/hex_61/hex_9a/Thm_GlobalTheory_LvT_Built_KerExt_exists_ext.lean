@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9a.Thm_GlobalTheory_LvT_Built_KerExt_exists_ext
 -- name    : GlobalTheory.LvT.Built.KerExt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:58.865491+00:00
 -- url     : https://prove2.me/theorems/619a9400-162f-5a0a-8561-0b808b5fb832

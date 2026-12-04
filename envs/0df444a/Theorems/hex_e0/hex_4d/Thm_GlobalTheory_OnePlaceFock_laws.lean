@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4d.Thm_GlobalTheory_OnePlaceFock_laws
 -- name    : GlobalTheory.OnePlaceFock.laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:11:14.252439+00:00
 -- url     : https://prove2.me/theorems/e04d66ba-ee68-5a04-b0f5-6656ead8293a

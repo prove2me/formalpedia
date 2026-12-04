@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8f.Thm_GlobalTheory_T_exists_cdvr_extension_qkPoints_rational
 -- name    : GlobalTheory.T.exists_cdvr_extension_qkPoints_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:25.700321+00:00
 -- url     : https://prove2.me/theorems/3c8fc619-5bee-5721-9d14-cada0c2f7922

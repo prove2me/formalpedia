@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_54.Thm_GlobalTheory_LamTie_TrueList_exists_unit_conj
 -- name    : GlobalTheory.LamTie.TrueList.exists_unit_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:20:53.097475+00:00
 -- url     : https://prove2.me/theorems/2654e98a-7a78-5787-a451-e53bd9e712f6

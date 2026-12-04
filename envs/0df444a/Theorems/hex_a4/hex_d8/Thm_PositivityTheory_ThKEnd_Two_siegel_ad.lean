@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d8.Thm_PositivityTheory_ThKEnd_Two_siegel_ad
 -- name    : PositivityTheory.ThKEnd.Two.siegel_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:25:34.383504+00:00
 -- url     : https://prove2.me/theorems/a4d8b63a-e4f7-5093-ac8a-9dfafd4249b4

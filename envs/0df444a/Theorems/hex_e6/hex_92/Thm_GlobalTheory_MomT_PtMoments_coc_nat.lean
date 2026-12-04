@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_92.Thm_GlobalTheory_MomT_PtMoments_coc_nat
 -- name    : GlobalTheory.MomT.PtMoments.coc_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:45.847643+00:00
 -- url     : https://prove2.me/theorems/e692c63a-330e-5a36-a8d4-834e2501cd57

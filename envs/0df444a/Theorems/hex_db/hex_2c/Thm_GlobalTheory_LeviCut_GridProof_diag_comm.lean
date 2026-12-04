@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2c.Thm_GlobalTheory_LeviCut_GridProof_diag_comm
 -- name    : GlobalTheory.LeviCut.GridProof.diag_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:21.629522+00:00
 -- url     : https://prove2.me/theorems/db2cc821-68a0-56e3-bef4-03ffe1f94313

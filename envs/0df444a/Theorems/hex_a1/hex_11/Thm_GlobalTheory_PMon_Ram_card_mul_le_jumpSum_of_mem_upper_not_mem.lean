@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_GlobalTheory_PMon_Ram_card_mul_le_jumpSum_of_mem_upper_not_mem
 -- name    : GlobalTheory.PMon.Ram.card_mul_le_jumpSum_of_mem_upper_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:30.81767+00:00
 -- url     : https://prove2.me/theorems/a1115a00-4f5d-5274-bc7d-460979505c1e

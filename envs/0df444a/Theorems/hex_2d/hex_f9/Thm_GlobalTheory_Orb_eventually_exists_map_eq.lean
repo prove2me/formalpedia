@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_GlobalTheory_Orb_eventually_exists_map_eq
 -- name    : GlobalTheory.Orb.eventually_exists_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:52.856747+00:00
 -- url     : https://prove2.me/theorems/2df9a1cc-488c-5bd8-9337-7b701a67c69a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_69.Thm_P2M_GlobalTheory_PMon_Gauss__c_tc_8cfe5e8aae9b
 -- name    : P2M_GlobalTheory_PMon_Gauss__c_tc_8cfe5e8aae9b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:02.824489+00:00
 -- url     : https://prove2.me/theorems/3a69e01c-456c-55bc-be73-ffda15cc4054

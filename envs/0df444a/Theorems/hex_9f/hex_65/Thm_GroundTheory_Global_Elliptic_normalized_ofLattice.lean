@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_65.Thm_GroundTheory_Global_Elliptic_normalized_ofLattice
 -- name    : GroundTheory.Global.Elliptic.normalized_ofLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:51.86581+00:00
 -- url     : https://prove2.me/theorems/9f656648-eaae-524b-b7f8-628ddd9638ee

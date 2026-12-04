@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a5.Thm_GlobalTheory_PMon_Gauss_iSup_monomial_logConvex
 -- name    : GlobalTheory.PMon.Gauss.iSup_monomial_logConvex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:09.112092+00:00
 -- url     : https://prove2.me/theorems/3ea50c02-9db8-576e-9ed2-1fec1c2c5730

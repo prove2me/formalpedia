@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4b.Thm_GlobalTheory_HoweD_Osc_coordOf_mulVec
 -- name    : GlobalTheory.HoweD.Osc.coordOf_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:12.824929+00:00
 -- url     : https://prove2.me/theorems/a74b1eca-4662-5dfb-8d4e-90612b42fb52

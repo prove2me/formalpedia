@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_18.Thm_GlobalTheory_Member_adel_leftInv_and_continuous
 -- name    : GlobalTheory.Member.adel_leftInv_and_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:44:52.183605+00:00
 -- url     : https://prove2.me/theorems/0a183e04-2907-5392-af88-898045dac8dc

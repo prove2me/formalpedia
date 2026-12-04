@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5e.Thm_GlobalTheory_PinsOverField_exists_half_tupPrime
 -- name    : GlobalTheory.PinsOverField.exists_half_tupPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:17:50.590115+00:00
 -- url     : https://prove2.me/theorems/745edba5-9d0c-5246-9787-b3bb60c3bef7

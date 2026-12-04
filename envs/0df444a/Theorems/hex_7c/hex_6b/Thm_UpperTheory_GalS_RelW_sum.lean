@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6b.Thm_UpperTheory_GalS_RelW_sum
 -- name    : UpperTheory.GalS.RelW.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:34:49.677071+00:00
 -- url     : https://prove2.me/theorems/7c6b4b13-ef1e-5a9a-9fc7-8125725e3b30

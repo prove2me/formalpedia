@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_eb.Thm_GlobalTheory_GridChars_exists_one
 -- name    : GlobalTheory.GridChars.exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:27.577361+00:00
 -- url     : https://prove2.me/theorems/14ebd70e-d421-5b4c-a029-46d73a529dca

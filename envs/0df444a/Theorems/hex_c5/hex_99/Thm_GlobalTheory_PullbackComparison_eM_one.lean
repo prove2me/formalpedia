@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_99.Thm_GlobalTheory_PullbackComparison_eM_one
 -- name    : GlobalTheory.PullbackComparison.eM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:28.976768+00:00
 -- url     : https://prove2.me/theorems/c599102f-f7fc-552b-9826-857a431a4760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_21.Thm_P2M_GlobalTheory_CompanionTheory_InertOpen_continuous_localIdele__97798ad7e185
 -- name    : P2M_GlobalTheory_CompanionTheory_InertOpen_continuous_localIdele__97798ad7e185
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:49.269698+00:00
 -- url     : https://prove2.me/theorems/9921305c-c15d-5c03-9b0d-aa2b54035c19

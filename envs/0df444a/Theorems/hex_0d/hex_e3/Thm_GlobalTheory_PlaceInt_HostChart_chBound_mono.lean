@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e3.Thm_GlobalTheory_PlaceInt_HostChart_chBound_mono
 -- name    : GlobalTheory.PlaceInt.HostChart.chBound_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:03.779424+00:00
 -- url     : https://prove2.me/theorems/0de35f73-3124-5ce8-a48c-67975e7ee757

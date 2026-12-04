@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_31.Thm_GlobalTheory_Mem_wts_ok_and_sizes
 -- name    : GlobalTheory.Mem.wts_ok_and_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:40.041069+00:00
 -- url     : https://prove2.me/theorems/a831b14d-5cc3-5a18-88b4-c6e8ae1f49dd

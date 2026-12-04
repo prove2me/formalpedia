@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5a.Thm_GlobalTheory_NFrameTri_Lowers_inv
 -- name    : GlobalTheory.NFrameTri.Lowers.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:06.322173+00:00
 -- url     : https://prove2.me/theorems/125a3797-b11d-5052-b3e4-72139d416ba5

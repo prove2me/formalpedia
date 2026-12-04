@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_29.Thm_GlobalTheory_AdjLawPf_adj_invol
 -- name    : GlobalTheory.AdjLawPf.adj_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:51:58.186598+00:00
 -- url     : https://prove2.me/theorems/1c29f515-2852-582e-8a90-79c5412da561

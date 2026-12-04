@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c9.Thm_GlobalTheory_T_exists_ne_zero_fixed_by_commuting_rankOne_images
 -- name    : GlobalTheory.T.exists_ne_zero_fixed_by_commuting_rankOne_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:56.366578+00:00
 -- url     : https://prove2.me/theorems/65c9c3a9-b1f4-5131-9a4a-6616e48abb11

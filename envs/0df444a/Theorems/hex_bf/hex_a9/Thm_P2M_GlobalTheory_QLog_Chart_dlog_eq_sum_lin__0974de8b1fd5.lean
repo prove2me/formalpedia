@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a9.Thm_P2M_GlobalTheory_QLog_Chart_dlog_eq_sum_lin__0974de8b1fd5
 -- name    : P2M_GlobalTheory_QLog_Chart_dlog_eq_sum_lin__0974de8b1fd5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:41.565365+00:00
 -- url     : https://prove2.me/theorems/bfa94329-87e4-5565-8905-380badd636d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_68.Thm_GlobalTheory_WeakTop_coords_one_tmul_smul
 -- name    : GlobalTheory.WeakTop.coords_one_tmul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:22.701299+00:00
 -- url     : https://prove2.me/theorems/ba68efc2-0d34-5c00-a2f1-a29a5eec7aa9

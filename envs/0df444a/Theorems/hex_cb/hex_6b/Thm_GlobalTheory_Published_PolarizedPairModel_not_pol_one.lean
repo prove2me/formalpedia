@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6b.Thm_GlobalTheory_Published_PolarizedPairModel_not_pol_one
 -- name    : GlobalTheory.Published.PolarizedPairModel.not_pol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:11.1795+00:00
 -- url     : https://prove2.me/theorems/cb6b1418-b154-59cc-a1e7-3971c6b6af76

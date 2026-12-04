@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_29.Thm_GlobalTheory_Mem_Col2_cosetIn_smul_unitary
 -- name    : GlobalTheory.Mem.Col2.cosetIn_smul_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:24:46.038669+00:00
 -- url     : https://prove2.me/theorems/e7299fcc-ab8c-5722-87c1-f3ddf067445f

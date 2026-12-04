@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e0.Thm_GlobalTheory_ProjSelf_hasProj_self
 -- name    : GlobalTheory.ProjSelf.hasProj_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:19:12.424523+00:00
 -- url     : https://prove2.me/theorems/b7e007e1-c238-5500-843d-8947bb3f4783

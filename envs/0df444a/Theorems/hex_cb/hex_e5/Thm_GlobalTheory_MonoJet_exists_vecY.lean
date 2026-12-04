@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e5.Thm_GlobalTheory_MonoJet_exists_vecY
 -- name    : GlobalTheory.MonoJet.exists_vecY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:20.587477+00:00
 -- url     : https://prove2.me/theorems/cbe511a1-0e83-5e8a-a2fe-b0abc625e214

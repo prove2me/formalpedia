@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a2.Thm_GlobalTheory_VolBr_IntExample_not_good
 -- name    : GlobalTheory.VolBr.IntExample.not_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:18:38.936848+00:00
 -- url     : https://prove2.me/theorems/5ca2a1f5-7f65-50ee-92e2-27797d852ed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d5.Thm_GlobalTheory_PMon_ResR_fil_kd_entries
 -- name    : GlobalTheory.PMon.ResR.fil_kd_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:28.852856+00:00
 -- url     : https://prove2.me/theorems/16d56b5e-bf76-56eb-a786-2b4407b2d55f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_80.Thm_GlobalTheory_SS_PrincIsog_exists_isogeny_of_ncard
 -- name    : GlobalTheory.SS.PrincIsog.exists_isogeny_of_ncard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:29.312108+00:00
 -- url     : https://prove2.me/theorems/1f807be7-0d19-526d-a9c7-d8e703f9aee2

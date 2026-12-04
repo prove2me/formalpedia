@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8d.Thm_GlobalTheory_Per_ThetaAut_heis_at_zero
 -- name    : GlobalTheory.Per.ThetaAut.heis_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:20.850718+00:00
 -- url     : https://prove2.me/theorems/ed8d5b97-1228-5166-be3d-572d270eb60b

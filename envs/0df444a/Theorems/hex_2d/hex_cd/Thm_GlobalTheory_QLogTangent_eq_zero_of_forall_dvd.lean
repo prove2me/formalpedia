@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cd.Thm_GlobalTheory_QLogTangent_eq_zero_of_forall_dvd
 -- name    : GlobalTheory.QLogTangent.eq_zero_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:25.526469+00:00
 -- url     : https://prove2.me/theorems/2dcd1974-3228-5a00-bbc6-eec77207843f

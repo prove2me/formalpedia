@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_11.Thm_GlobalTheory_PMon_Gauss_Lead_mono_lt
 -- name    : GlobalTheory.PMon.Gauss.Lead.mono_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:07.717611+00:00
 -- url     : https://prove2.me/theorems/fd114d17-bd4c-546c-b6d0-9693d2b91a0b

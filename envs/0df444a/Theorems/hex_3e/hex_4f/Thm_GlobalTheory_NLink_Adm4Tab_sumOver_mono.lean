@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4f.Thm_GlobalTheory_NLink_Adm4Tab_sumOver_mono
 -- name    : GlobalTheory.NLink.Adm4Tab.sumOver_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:36.426579+00:00
 -- url     : https://prove2.me/theorems/3e4f6fc2-974a-5403-9970-9c8a01709d92

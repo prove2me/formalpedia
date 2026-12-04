@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_af.Thm_GlobalTheory_MirAvg_bc_ringEquiv_mulVec
 -- name    : GlobalTheory.MirAvg.bc_ringEquiv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:21.881482+00:00
 -- url     : https://prove2.me/theorems/3eaf0905-9507-5147-b2ce-466989ae47be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a2.Thm_GlobalTheory_HalfUnit_exists_int_inv_half
 -- name    : GlobalTheory.HalfUnit.exists_int_inv_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:10:36.067754+00:00
 -- url     : https://prove2.me/theorems/82a2516f-77fa-52ee-b26d-5f8ff24d6d93

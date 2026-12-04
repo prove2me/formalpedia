@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_78.Thm_GlobalTheory_Mem_JIota_heq_iota_iff_eq_trans_castAdelicGroup
 -- name    : GlobalTheory.Mem.JIota.heq_iota_iff_eq_trans_castAdelicGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:10:14.000862+00:00
 -- url     : https://prove2.me/theorems/9c78aae8-6a3f-5b78-9f2f-bde216c69dbe

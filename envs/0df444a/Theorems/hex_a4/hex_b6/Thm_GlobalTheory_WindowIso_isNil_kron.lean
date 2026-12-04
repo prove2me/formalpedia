@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b6.Thm_GlobalTheory_WindowIso_isNil_kron
 -- name    : GlobalTheory.WindowIso.isNil_kron
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:24.414486+00:00
 -- url     : https://prove2.me/theorems/a4b6ff9e-62cb-53a8-8702-e6cd73ff04f3

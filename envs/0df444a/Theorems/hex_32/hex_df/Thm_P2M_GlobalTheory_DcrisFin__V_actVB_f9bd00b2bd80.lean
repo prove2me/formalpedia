@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_df.Thm_P2M_GlobalTheory_DcrisFin__V_actVB_f9bd00b2bd80
 -- name    : P2M_GlobalTheory_DcrisFin__V_actVB_f9bd00b2bd80
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:09.109776+00:00
 -- url     : https://prove2.me/theorems/32dff5bb-e379-5290-a7f0-df8362c2df4a

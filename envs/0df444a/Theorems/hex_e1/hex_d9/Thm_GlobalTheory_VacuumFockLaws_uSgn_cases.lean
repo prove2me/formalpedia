@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d9.Thm_GlobalTheory_VacuumFockLaws_uSgn_cases
 -- name    : GlobalTheory.VacuumFockLaws.uSgn_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:36.881486+00:00
 -- url     : https://prove2.me/theorems/e1d9f6f3-2245-5a1a-8a90-2f8a5ea9dac4

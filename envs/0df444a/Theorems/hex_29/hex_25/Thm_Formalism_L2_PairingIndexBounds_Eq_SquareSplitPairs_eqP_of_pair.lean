@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_25.Thm_Formalism_L2_PairingIndexBounds_Eq_SquareSplitPairs_eqP_of_pair
 -- name    : Formalism.L2.PairingIndexBounds.Eq.SquareSplitPairs.eqP_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:23.18948+00:00
 -- url     : https://prove2.me/theorems/29259de6-1820-58c4-858b-bc8a8372171f

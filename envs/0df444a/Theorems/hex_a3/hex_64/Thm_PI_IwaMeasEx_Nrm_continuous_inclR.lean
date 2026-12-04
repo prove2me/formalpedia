@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_64.Thm_PI_IwaMeasEx_Nrm_continuous_inclR
 -- name    : PI.IwaMeasEx.Nrm.continuous_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:58:54.838941+00:00
 -- url     : https://prove2.me/theorems/a3645781-f7f3-5b52-a7df-4622ba4a00c1

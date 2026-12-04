@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_96.Thm_GlobalTheory_RealInd_BlockSum_blockSum_eq_zero
 -- name    : GlobalTheory.RealInd.BlockSum.blockSum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:14.941677+00:00
 -- url     : https://prove2.me/theorems/f496a7e5-6382-5fd6-867a-96ccb3068d0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cd.Thm_GlobalTheory_Mass_RowMean_exists_eq_glue
 -- name    : GlobalTheory.Mass.RowMean.exists_eq_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:38.670762+00:00
 -- url     : https://prove2.me/theorems/a0cdde9d-558e-5484-b570-97cd1a65967f

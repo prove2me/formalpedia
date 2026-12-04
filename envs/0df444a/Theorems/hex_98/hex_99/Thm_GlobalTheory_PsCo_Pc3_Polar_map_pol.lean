@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_99.Thm_GlobalTheory_PsCo_Pc3_Polar_map_pol
 -- name    : GlobalTheory.PsCo.Pc3.Polar.map_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:56.177088+00:00
 -- url     : https://prove2.me/theorems/9899452c-609f-5ccf-8ae7-f38b7806dda3

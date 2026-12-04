@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a8.Thm_UpperTheory_finrank_local_cocycles_adjoint_unitaryThree_eq_twelve
 -- name    : UpperTheory.finrank_local_cocycles_adjoint_unitaryThree_eq_twelve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:34.774691+00:00
 -- url     : https://prove2.me/theorems/36a80737-83a0-571d-bf4f-c0b9a6374f82

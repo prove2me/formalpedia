@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b4.Thm_GlobalTheory_PhiTie_phiCy_nonneg
 -- name    : GlobalTheory.PhiTie.phiCy_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:14.665856+00:00
 -- url     : https://prove2.me/theorems/2cb4b652-6a77-58a8-9962-338250bd0d67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6f.Thm_Formalism_L2_Ker_KS_kappaAt_nonsplit_of
 -- name    : Formalism.L2.Ker.KS.kappaAt_nonsplit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:27:53.642791+00:00
 -- url     : https://prove2.me/theorems/d36f5004-a548-523f-b8e2-504ee947eee7

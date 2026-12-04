@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d8.Thm_GlobalTheory_KeyVal_unit_iff
 -- name    : GlobalTheory.KeyVal.unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:20.078889+00:00
 -- url     : https://prove2.me/theorems/8dd822d6-651c-5af6-8769-e193aa180435

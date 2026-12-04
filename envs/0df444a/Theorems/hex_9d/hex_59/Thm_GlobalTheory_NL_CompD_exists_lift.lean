@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_59.Thm_GlobalTheory_NL_CompD_exists_lift
 -- name    : GlobalTheory.NL.CompD.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:00.140563+00:00
 -- url     : https://prove2.me/theorems/9d59be49-be21-5d4a-8212-eec07fc018f9

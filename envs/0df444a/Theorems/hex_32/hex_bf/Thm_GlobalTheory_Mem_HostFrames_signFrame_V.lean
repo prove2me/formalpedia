@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_Mem_HostFrames_signFrame_V
 -- name    : GlobalTheory.Mem.HostFrames.signFrame_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:25.204035+00:00
 -- url     : https://prove2.me/theorems/32bf15c0-a737-582e-a8e3-506a8014d2af

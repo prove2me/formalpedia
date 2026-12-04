@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_34.Thm_GlobalTheory_ParOfPoint_inePol_twistIso
 -- name    : GlobalTheory.ParOfPoint.inePol_twistIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:14.376821+00:00
 -- url     : https://prove2.me/theorems/033437fc-5acc-5a71-864d-affe8c9538ec

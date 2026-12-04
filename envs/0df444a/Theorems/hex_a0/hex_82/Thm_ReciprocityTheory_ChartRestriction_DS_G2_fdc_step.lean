@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_ReciprocityTheory_ChartRestriction_DS_G2_fdc_step
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.fdc_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:23:07.545214+00:00
 -- url     : https://prove2.me/theorems/a082fba7-bdec-5493-9aeb-238a3e0b662d

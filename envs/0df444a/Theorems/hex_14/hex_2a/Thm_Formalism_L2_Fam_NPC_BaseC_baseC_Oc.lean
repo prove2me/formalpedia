@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2a.Thm_Formalism_L2_Fam_NPC_BaseC_baseC_Oc
 -- name    : Formalism.L2.Fam.NPC.BaseC.baseC_Oc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:20.132712+00:00
 -- url     : https://prove2.me/theorems/142a4a1c-8193-55cb-9dbd-e339e15bf73f

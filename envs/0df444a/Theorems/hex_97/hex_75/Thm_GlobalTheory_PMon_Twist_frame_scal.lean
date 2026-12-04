@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_75.Thm_GlobalTheory_PMon_Twist_frame_scal
 -- name    : GlobalTheory.PMon.Twist.frame_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:07.265145+00:00
 -- url     : https://prove2.me/theorems/977527a6-a00d-5661-8d4e-3c92d21335d0

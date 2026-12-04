@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_29.Thm_GlobalTheory_RowRep_chg_mem
 -- name    : GlobalTheory.RowRep.chg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:28.03546+00:00
 -- url     : https://prove2.me/theorems/92294f2a-4c49-56d5-b5f9-ab5ca8e6500f

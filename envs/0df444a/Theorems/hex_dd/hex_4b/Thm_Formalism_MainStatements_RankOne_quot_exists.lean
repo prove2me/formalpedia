@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4b.Thm_Formalism_MainStatements_RankOne_quot_exists
 -- name    : Formalism.MainStatements.RankOne.quot_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:29:08.900743+00:00
 -- url     : https://prove2.me/theorems/dd4b77b1-024b-5c61-af94-2f818197a024

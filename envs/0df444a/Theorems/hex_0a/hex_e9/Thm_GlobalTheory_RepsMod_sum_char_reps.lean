@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e9.Thm_GlobalTheory_RepsMod_sum_char_reps
 -- name    : GlobalTheory.RepsMod.sum_char_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:39.278611+00:00
 -- url     : https://prove2.me/theorems/0ae9ca7d-2728-51c2-ab57-528a87dc0036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2c.Thm_P2M_GlobalTheory_Decompl_res__eq_one_of_chi_873125a0eff8
 -- name    : P2M_GlobalTheory_Decompl_res__eq_one_of_chi_873125a0eff8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:31.904473+00:00
 -- url     : https://prove2.me/theorems/f72c7ef5-c9a6-53ae-bb11-4b9a2863ee59

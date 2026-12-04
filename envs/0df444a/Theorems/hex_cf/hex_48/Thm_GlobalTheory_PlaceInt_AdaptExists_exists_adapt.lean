@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_GlobalTheory_PlaceInt_AdaptExists_exists_adapt
 -- name    : GlobalTheory.PlaceInt.AdaptExists.exists_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:01.178751+00:00
 -- url     : https://prove2.me/theorems/cf4855b2-9931-5f29-8cbb-b7ccc338d8f6

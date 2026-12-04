@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9b.Thm_GlobalTheory_RowTie_prod_roots_of_monic
 -- name    : GlobalTheory.RowTie.prod_roots_of_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:36.986985+00:00
 -- url     : https://prove2.me/theorems/979b07e3-8f26-564f-b084-4d9c5b7eff75

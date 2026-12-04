@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1e.Thm_GlobalTheory_T_exists_unique_max_term_untiltFrobeniusSeries
 -- name    : GlobalTheory.T.exists_unique_max_term_untiltFrobeniusSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:36.818495+00:00
 -- url     : https://prove2.me/theorems/cd1e0101-cdd6-5b5b-8359-21d28a4d5670

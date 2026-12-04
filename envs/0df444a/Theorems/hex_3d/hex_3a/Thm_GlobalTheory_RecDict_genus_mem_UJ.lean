@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3a.Thm_GlobalTheory_RecDict_genus_mem_UJ
 -- name    : GlobalTheory.RecDict.genus_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:22.604485+00:00
 -- url     : https://prove2.me/theorems/3d3abda3-dbbe-591f-96bf-dd2b93af2f0a

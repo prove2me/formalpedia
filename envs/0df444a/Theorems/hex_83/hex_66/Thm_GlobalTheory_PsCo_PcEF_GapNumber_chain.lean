@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_66.Thm_GlobalTheory_PsCo_PcEF_GapNumber_chain
 -- name    : GlobalTheory.PsCo.PcEF.GapNumber.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:25.573407+00:00
 -- url     : https://prove2.me/theorems/83669c59-cc31-5ca7-a8a8-e2730ec4f686

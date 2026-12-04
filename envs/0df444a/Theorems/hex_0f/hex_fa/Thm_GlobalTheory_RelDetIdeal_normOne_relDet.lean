@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fa.Thm_GlobalTheory_RelDetIdeal_normOne_relDet
 -- name    : GlobalTheory.RelDetIdeal.normOne_relDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:34.8688+00:00
 -- url     : https://prove2.me/theorems/0ffafc3d-c18d-5cec-b9e6-5007725cd3a3

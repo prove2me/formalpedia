@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_Chain_FockTDec_quadAll_hom
 -- name    : GlobalTheory.Chain.FockTDec.quadAll_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:19:31.632305+00:00
 -- url     : https://prove2.me/theorems/dcae3854-f300-55dc-896d-9d2612571945

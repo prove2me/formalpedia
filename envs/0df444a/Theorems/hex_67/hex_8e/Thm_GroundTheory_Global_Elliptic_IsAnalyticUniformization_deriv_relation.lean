@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8e.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_deriv_relation
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.deriv_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:16.899365+00:00
 -- url     : https://prove2.me/theorems/678e3aeb-1ad8-5ecd-ae36-fa67b55c1ea5

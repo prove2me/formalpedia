@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_08.Thm_GlobalTheory_LocMinor_leadMinor_atBase
 -- name    : GlobalTheory.LocMinor.leadMinor_atBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:32.000755+00:00
 -- url     : https://prove2.me/theorems/a1088ffe-243e-5eff-8835-c92cda4e1296

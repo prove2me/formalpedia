@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRho_GL_gauge_left_line_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRho.GL.gauge_left_line_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:16.955488+00:00
 -- url     : https://prove2.me/theorems/89dc114a-ffe7-5635-b7c8-08baa0e45b83

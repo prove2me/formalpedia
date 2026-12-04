@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1f.Thm_PositivityTheory_HtPt_Ce_val_pull_eq
 -- name    : PositivityTheory.HtPt.Ce.val_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:35.777477+00:00
 -- url     : https://prove2.me/theorems/c91f90be-0b07-59c9-aac8-a6774a35d4e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_04.Thm_GlobalTheory_OneMapRef_ClassScalar_fmt_mul_inv
 -- name    : GlobalTheory.OneMapRef.ClassScalar.fmt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:05.96516+00:00
 -- url     : https://prove2.me/theorems/d904d6fc-f222-56fa-bb27-1dccfdbb716c

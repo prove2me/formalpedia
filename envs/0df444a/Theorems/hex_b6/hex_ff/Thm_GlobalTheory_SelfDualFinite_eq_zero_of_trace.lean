@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ff.Thm_GlobalTheory_SelfDualFinite_eq_zero_of_trace
 -- name    : GlobalTheory.SelfDualFinite.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:27:33.836752+00:00
 -- url     : https://prove2.me/theorems/b6ffe4f0-136c-5ca1-8aa9-f4f253fc58c3

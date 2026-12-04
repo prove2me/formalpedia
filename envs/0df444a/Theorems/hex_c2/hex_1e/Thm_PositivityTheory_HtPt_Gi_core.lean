@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1e.Thm_PositivityTheory_HtPt_Gi_core
 -- name    : PositivityTheory.HtPt.Gi.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:04:21.66615+00:00
 -- url     : https://prove2.me/theorems/c21e3f07-07ae-5cf5-96e2-c944a8aa76ef

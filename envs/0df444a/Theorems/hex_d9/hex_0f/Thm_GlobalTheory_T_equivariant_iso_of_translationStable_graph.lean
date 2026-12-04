@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0f.Thm_GlobalTheory_T_equivariant_iso_of_translationStable_graph
 -- name    : GlobalTheory.T.equivariant_iso_of_translationStable_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:25.193675+00:00
 -- url     : https://prove2.me/theorems/d90f4453-ce05-5ee1-ac94-b11d66a46029

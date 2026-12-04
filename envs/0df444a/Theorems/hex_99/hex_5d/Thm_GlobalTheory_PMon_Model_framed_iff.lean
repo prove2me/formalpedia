@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5d.Thm_GlobalTheory_PMon_Model_framed_iff
 -- name    : GlobalTheory.PMon.Model.framed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:06.435484+00:00
 -- url     : https://prove2.me/theorems/995d99d9-33bd-505e-b684-fe7d3ef9960c

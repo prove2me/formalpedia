@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b1.Thm_GlobalTheory_LevelHecke_MovePair_ld_lattice
 -- name    : GlobalTheory.LevelHecke.MovePair.ld_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:37.114149+00:00
 -- url     : https://prove2.me/theorems/85b1c3a9-6744-5ae7-b021-7e2e758e1c81

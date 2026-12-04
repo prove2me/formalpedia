@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b7.Thm_GlobalTheory_HolRead_PrincLevelSub_mem_levS_and_levChi
 -- name    : GlobalTheory.HolRead.PrincLevelSub.mem_levS_and_levChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:52:48.821599+00:00
 -- url     : https://prove2.me/theorems/04b747c4-7c96-519f-bdca-979b6d514d08

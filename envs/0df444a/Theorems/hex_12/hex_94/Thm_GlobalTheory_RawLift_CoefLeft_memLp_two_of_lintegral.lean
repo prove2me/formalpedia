@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_94.Thm_GlobalTheory_RawLift_CoefLeft_memLp_two_of_lintegral
 -- name    : GlobalTheory.RawLift.CoefLeft.memLp_two_of_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:06:20.601696+00:00
 -- url     : https://prove2.me/theorems/1294551e-9206-5002-85c6-4411a7c274ef

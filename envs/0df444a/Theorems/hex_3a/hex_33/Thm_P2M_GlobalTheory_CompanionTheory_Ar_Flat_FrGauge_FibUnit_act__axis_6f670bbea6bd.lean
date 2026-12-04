@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_33.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__axis_6f670bbea6bd
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__axis_6f670bbea6bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:48.903478+00:00
 -- url     : https://prove2.me/theorems/3a33c5e0-f12e-5ed2-83f7-1eb60fd0daea

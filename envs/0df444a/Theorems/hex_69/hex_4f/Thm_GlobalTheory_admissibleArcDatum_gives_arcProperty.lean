@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4f.Thm_GlobalTheory_admissibleArcDatum_gives_arcProperty
 -- name    : GlobalTheory.admissibleArcDatum_gives_arcProperty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:46:34.504194+00:00
 -- url     : https://prove2.me/theorems/694ffdd9-70ca-53e6-b090-299bbdd2a8a4

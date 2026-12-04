@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_76.Thm_GroundTheory_PAdicHodge_cyclGaloisTiltEquiv_fixes_iff
 -- name    : GroundTheory.PAdicHodge.cyclGaloisTiltEquiv_fixes_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:43.160723+00:00
 -- url     : https://prove2.me/theorems/0d766f1f-7f9d-57c9-8b34-7e3112a38100

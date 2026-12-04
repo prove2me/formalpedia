@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b1.Thm_GlobalTheory_Chain_CuspL2_exists_embedding_skew
 -- name    : GlobalTheory.Chain.CuspL2.exists_embedding_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:45.025582+00:00
 -- url     : https://prove2.me/theorems/3cb12509-d16c-5896-a2b6-fda7cf481ea8

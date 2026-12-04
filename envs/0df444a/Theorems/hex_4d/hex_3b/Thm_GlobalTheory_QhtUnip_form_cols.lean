@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3b.Thm_GlobalTheory_QhtUnip_form_cols
 -- name    : GlobalTheory.QhtUnip.form_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:33.639671+00:00
 -- url     : https://prove2.me/theorems/4d3bb85d-4cbf-53b0-83a6-e2248834c09b

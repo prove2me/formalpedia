@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5f.Thm_GlobalTheory_T_twistedPlacesBoundChain_twoRunChain
 -- name    : GlobalTheory.T.twistedPlacesBoundChain_twoRunChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:42:01.891407+00:00
 -- url     : https://prove2.me/theorems/955f00eb-978a-5126-a20f-ad8c374fc34a

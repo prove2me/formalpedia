@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6d.Thm_GlobalTheory_Mem_LiftForms_oLatTie_of_span
 -- name    : GlobalTheory.Mem.LiftForms.oLatTie_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:54.849809+00:00
 -- url     : https://prove2.me/theorems/316d401d-12a7-5b82-944b-52d8ffea5a49

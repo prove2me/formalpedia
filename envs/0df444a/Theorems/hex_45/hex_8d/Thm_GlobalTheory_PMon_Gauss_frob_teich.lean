@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8d.Thm_GlobalTheory_PMon_Gauss_frob_teich
 -- name    : GlobalTheory.PMon.Gauss.frob_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:51.455418+00:00
 -- url     : https://prove2.me/theorems/458de539-a9e6-5049-956c-e9547d85ac35

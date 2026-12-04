@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e2.Thm_GlobalTheory_PeriodSol_period_solution
 -- name    : GlobalTheory.PeriodSol.period_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:32:53.604257+00:00
 -- url     : https://prove2.me/theorems/f8e231d5-e49d-54ff-8ae9-8f2752962c62

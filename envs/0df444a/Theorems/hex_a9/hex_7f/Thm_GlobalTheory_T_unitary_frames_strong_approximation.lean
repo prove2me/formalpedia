@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7f.Thm_GlobalTheory_T_unitary_frames_strong_approximation
 -- name    : GlobalTheory.T.unitary_frames_strong_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:40:05.248693+00:00
 -- url     : https://prove2.me/theorems/a97feb3b-2d0a-5088-8cff-f72c527e00be

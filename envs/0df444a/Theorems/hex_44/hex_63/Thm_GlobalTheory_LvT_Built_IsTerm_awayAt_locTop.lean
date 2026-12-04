@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_63.Thm_GlobalTheory_LvT_Built_IsTerm_awayAt_locTop
 -- name    : GlobalTheory.LvT.Built.IsTerm.awayAt_locTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:15.275223+00:00
 -- url     : https://prove2.me/theorems/4463fc5f-db6e-598c-8f6d-db530ffad01e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_PositivityTheory_ThKEnd_Cusp_LocB_piv_eq
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.piv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:19.564317+00:00
 -- url     : https://prove2.me/theorems/4b4fe19c-e679-52ee-b4af-c64b8b6bb730

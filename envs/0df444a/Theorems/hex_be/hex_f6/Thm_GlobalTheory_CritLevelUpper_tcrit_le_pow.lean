@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f6.Thm_GlobalTheory_CritLevelUpper_tcrit_le_pow
 -- name    : GlobalTheory.CritLevelUpper.tcrit_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:25:34.391483+00:00
 -- url     : https://prove2.me/theorems/bef68d5f-4fa7-53bd-b5df-5eb6f4994c6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f7.Thm_GroundTheory_ProfCoh_IdeleLimit_of_eq_of_iff
 -- name    : GroundTheory.ProfCoh.IdeleLimit.of_eq_of_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:34.971102+00:00
 -- url     : https://prove2.me/theorems/56f71948-7ac6-580d-ab2a-85b642fa7eca

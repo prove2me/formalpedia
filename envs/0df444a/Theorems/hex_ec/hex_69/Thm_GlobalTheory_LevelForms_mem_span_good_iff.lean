@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_69.Thm_GlobalTheory_LevelForms_mem_span_good_iff
 -- name    : GlobalTheory.LevelForms.mem_span_good_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:24.430957+00:00
 -- url     : https://prove2.me/theorems/ec69e3fb-ebc2-5b22-8f89-1a8be783870d

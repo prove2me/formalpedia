@@ -552,7 +552,7 @@
 {"parent": "UncoupledDyn.Continuum.Gamma0_unique_nash", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.U0_not_nashConvergent", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.U0_unique_nash", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
-{"parent": "UncoupledDyn.Continuum.jacobian_block_form", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
+{"parent": "UncoupledDyn.Continuum.jacobian_block_form", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
 {"parent": "UncoupledDyn.Continuum.lemma_2", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
 {"parent": "UncoupledDyn.Continuum.lemma_2_near", "child": "UncoupledDyn_Continuum_Setting", "via": ["statement"]}
 {"parent": "UncoupledDyn.Continuum.lemma_3", "child": "UncoupledDyn_Continuum_Setting", "via": ["solution", "statement"]}
@@ -1078,7 +1078,7 @@
 {"parent": "UnifiedFBSDE.Main.theorem_7_4", "child": "UnifiedFBSDE_Main_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.eq_5_8", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
 {"parent": "UnifiedFBSDE.Rational.lemma_5_1", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
-{"parent": "UnifiedFBSDE.Rational.necessity_i_alpha_pos", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
+{"parent": "UnifiedFBSDE.Rational.necessity_i_alpha_pos", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_i_bound", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_iii_alpha0_neg", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_iii_alpha0_zero", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}

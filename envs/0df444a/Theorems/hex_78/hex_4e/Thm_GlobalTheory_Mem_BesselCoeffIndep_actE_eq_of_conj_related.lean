@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4e.Thm_GlobalTheory_Mem_BesselCoeffIndep_actE_eq_of_conj_related
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.actE_eq_of_conj_related
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:02.107478+00:00
 -- url     : https://prove2.me/theorems/784e9dbc-ec50-5086-af82-a013ad145019

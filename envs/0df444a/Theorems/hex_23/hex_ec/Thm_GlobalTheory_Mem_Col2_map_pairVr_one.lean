@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ec.Thm_GlobalTheory_Mem_Col2_map_pairVr_one
 -- name    : GlobalTheory.Mem.Col2.map_pairVr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:53.277484+00:00
 -- url     : https://prove2.me/theorems/23ecbee8-b693-5c3b-ae8e-6309d334c174

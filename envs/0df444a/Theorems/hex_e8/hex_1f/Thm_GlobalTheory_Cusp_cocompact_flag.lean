@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1f.Thm_GlobalTheory_Cusp_cocompact_flag
 -- name    : GlobalTheory.Cusp.cocompact_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:22:50.71732+00:00
 -- url     : https://prove2.me/theorems/e81fa4c3-9e40-5c8a-a8e6-0f4e83dae37c

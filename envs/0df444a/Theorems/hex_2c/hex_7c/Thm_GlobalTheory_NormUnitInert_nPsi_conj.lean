@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7c.Thm_GlobalTheory_NormUnitInert_nPsi_conj
 -- name    : GlobalTheory.NormUnitInert.nPsi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:58.989485+00:00
 -- url     : https://prove2.me/theorems/2c7c53c7-12ef-5e99-b456-1e02c4ae3b8b

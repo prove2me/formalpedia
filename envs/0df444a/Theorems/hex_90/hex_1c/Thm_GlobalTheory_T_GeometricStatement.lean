@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1c.Thm_GlobalTheory_T_GeometricStatement
 -- name    : GlobalTheory.T.GeometricStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:32:23.851489+00:00
 -- url     : https://prove2.me/theorems/901cca07-7593-5be2-8876-1ed408c54fce

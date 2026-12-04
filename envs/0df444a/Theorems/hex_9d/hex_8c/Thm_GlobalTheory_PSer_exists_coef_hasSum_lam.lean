@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8c.Thm_GlobalTheory_PSer_exists_coef_hasSum_lam
 -- name    : GlobalTheory.PSer.exists_coef_hasSum_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:49.648468+00:00
 -- url     : https://prove2.me/theorems/9d8cf642-f6d8-5d17-95c8-a0413daa86c4

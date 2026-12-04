@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1b.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_mem_stabilizer_toZModPow_degreeComponent_ne_zero
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_mem_stabilizer_toZModPow_degreeComponent_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:46.320465+00:00
 -- url     : https://prove2.me/theorems/801bb552-ec70-5d7f-9ef0-b751972c804c

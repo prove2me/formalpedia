@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9a.Thm_GlobalTheory_RadicalOrb_mul_idem_eq
 -- name    : GlobalTheory.RadicalOrb.mul_idem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:29.626867+00:00
 -- url     : https://prove2.me/theorems/439a6842-89c8-569d-9fe3-ddea533f4046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2f.Thm_GlobalTheory_BCT_KapMul_mem_map_prod
 -- name    : GlobalTheory.BCT.KapMul.mem_map_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:06.103637+00:00
 -- url     : https://prove2.me/theorems/dc2f954c-3d29-5d7a-a1ff-d151ff84259b

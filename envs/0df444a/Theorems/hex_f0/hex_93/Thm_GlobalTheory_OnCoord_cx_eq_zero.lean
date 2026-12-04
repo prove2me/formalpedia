@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_93.Thm_GlobalTheory_OnCoord_cx_eq_zero
 -- name    : GlobalTheory.OnCoord.cx_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:02.473333+00:00
 -- url     : https://prove2.me/theorems/f093e262-95c7-5c54-96f9-1d5218c809c5

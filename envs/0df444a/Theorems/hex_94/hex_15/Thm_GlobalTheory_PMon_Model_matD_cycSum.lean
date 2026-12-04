@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_15.Thm_GlobalTheory_PMon_Model_matD_cycSum
 -- name    : GlobalTheory.PMon.Model.matD_cycSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:20.392001+00:00
 -- url     : https://prove2.me/theorems/94156e5d-8728-5fb8-91e8-804a6449bc48

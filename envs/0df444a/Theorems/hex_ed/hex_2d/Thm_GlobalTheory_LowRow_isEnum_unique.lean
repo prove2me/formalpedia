@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2d.Thm_GlobalTheory_LowRow_isEnum_unique
 -- name    : GlobalTheory.LowRow.isEnum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:27.000907+00:00
 -- url     : https://prove2.me/theorems/ed2dd2f4-91a6-5105-9ac9-7dfe6319c776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_38.Thm_GlobalTheory_LevelRigid_exists_theta
 -- name    : GlobalTheory.LevelRigid.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:26.161335+00:00
 -- url     : https://prove2.me/theorems/b2384b25-1ed9-5f30-beac-bbb8a71c50d9

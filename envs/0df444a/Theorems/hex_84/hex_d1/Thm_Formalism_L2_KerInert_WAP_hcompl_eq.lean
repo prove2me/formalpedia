@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_Formalism_L2_KerInert_WAP_hcompl_eq
 -- name    : Formalism.L2.KerInert.WAP.hcompl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:48.133485+00:00
 -- url     : https://prove2.me/theorems/84d19730-dc30-586d-8259-ba8dfb377617

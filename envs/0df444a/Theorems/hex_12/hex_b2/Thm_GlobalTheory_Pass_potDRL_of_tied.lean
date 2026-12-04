@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b2.Thm_GlobalTheory_Pass_potDRL_of_tied
 -- name    : GlobalTheory.Pass.potDRL_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:54.58058+00:00
 -- url     : https://prove2.me/theorems/12b273cf-e8b3-53d6-ab97-7240ee435b15

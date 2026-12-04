@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7b.Thm_GlobalTheory_QLog_lift_topNil
 -- name    : GlobalTheory.QLog.lift_topNil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:22.024612+00:00
 -- url     : https://prove2.me/theorems/777b3862-8de9-5876-8ca0-3b89defeea87

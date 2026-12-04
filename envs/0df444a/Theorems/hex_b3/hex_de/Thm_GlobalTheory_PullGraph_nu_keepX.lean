@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_de.Thm_GlobalTheory_PullGraph_nu_keepX
 -- name    : GlobalTheory.PullGraph.nu_keepX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:00.354846+00:00
 -- url     : https://prove2.me/theorems/b3de3a19-f7fd-55b6-adeb-1917ef387ce3

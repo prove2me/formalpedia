@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e7.Thm_GlobalTheory_Ker_ThInv_fvec_val_inv
 -- name    : GlobalTheory.Ker.ThInv.fvec_val_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:48.135757+00:00
 -- url     : https://prove2.me/theorems/67e71f82-8e67-5b79-bb9f-12c1ec694f4f

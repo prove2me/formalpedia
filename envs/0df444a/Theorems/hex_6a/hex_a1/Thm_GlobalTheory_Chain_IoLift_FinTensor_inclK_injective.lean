@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a1.Thm_GlobalTheory_Chain_IoLift_FinTensor_inclK_injective
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.inclK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:18:09.667096+00:00
 -- url     : https://prove2.me/theorems/6aa10702-b590-5e4c-9275-b7eaa2037a08

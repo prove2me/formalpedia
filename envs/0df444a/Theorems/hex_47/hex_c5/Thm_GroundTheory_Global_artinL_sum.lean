@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c5.Thm_GroundTheory_Global_artinL_sum
 -- name    : GroundTheory.Global.artinL_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:32.559221+00:00
 -- url     : https://prove2.me/theorems/47c560b9-2708-5554-beb4-99906dce1544

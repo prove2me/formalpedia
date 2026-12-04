@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_50.Thm_GlobalTheory_PushCob_push_coboundary
 -- name    : GlobalTheory.PushCob.push_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:32.227897+00:00
 -- url     : https://prove2.me/theorems/af508576-2c81-5632-806a-020caf1c81ec

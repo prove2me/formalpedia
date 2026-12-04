@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f2.Thm_GlobalTheory_LiftCentral_basQ_isUnit
 -- name    : GlobalTheory.LiftCentral.basQ_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:38.00649+00:00
 -- url     : https://prove2.me/theorems/5bf2fa30-8fab-5ebd-ad28-1f74c147b763

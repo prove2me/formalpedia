@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f1.Thm_PositivityTheory_HtPt_Ce_first_eq_zero
 -- name    : PositivityTheory.HtPt.Ce.first_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:50.6059+00:00
 -- url     : https://prove2.me/theorems/15f10a71-e693-5b35-853c-36838e064c30

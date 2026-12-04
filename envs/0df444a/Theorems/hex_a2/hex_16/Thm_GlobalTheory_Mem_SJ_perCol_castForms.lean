@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_16.Thm_GlobalTheory_Mem_SJ_perCol_castForms
 -- name    : GlobalTheory.Mem.SJ.perCol_castForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:16:53.883686+00:00
 -- url     : https://prove2.me/theorems/a216e210-43aa-59fd-961e-be9901419f1d

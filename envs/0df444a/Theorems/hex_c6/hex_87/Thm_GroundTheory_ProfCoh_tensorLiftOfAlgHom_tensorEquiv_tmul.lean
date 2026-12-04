@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_87.Thm_GroundTheory_ProfCoh_tensorLiftOfAlgHom_tensorEquiv_tmul
 -- name    : GroundTheory.ProfCoh.tensorLiftOfAlgHom_tensorEquiv_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:30.768485+00:00
 -- url     : https://prove2.me/theorems/c6877469-be65-5d72-a589-8e53a5e78a8e

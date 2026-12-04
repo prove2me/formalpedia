@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_T_etaleHomotopyInvariant_integral_killed_of_lowerDim
 -- name    : GlobalTheory.T.etaleHomotopyInvariant_integral_killed_of_lowerDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:05:31.158095+00:00
 -- url     : https://prove2.me/theorems/7a08ff37-bce2-5721-a992-53edaf91e579

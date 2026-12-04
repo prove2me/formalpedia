@@ -39407,7 +39407,7 @@
 {"parent": "PinningSync.Tree.display_4_10", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Tree.lemma_4_4", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
 {"parent": "PinningSync.Tree.theorem_4_5", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
-{"parent": "PinningSync.Tree.theta_bound", "child": "PinningSync_Tree_Setting", "via": ["statement"]}
+{"parent": "PinningSync.Tree.theta_bound", "child": "PinningSync_Tree_Setting", "via": ["solution", "statement"]}
 {"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "PinningSync_Strong_Setting", "via": ["statement"]}
 {"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_i_ii", "via": ["statement"]}
 {"parent": "PinningSyncAudit.GeneralCoupling.lemma_2_8", "child": "SaturatedNet.Uniqueness.proposition_2_iii_v", "via": ["statement"]}
@@ -41228,7 +41228,7 @@
 {"parent": "PolyEulerFlow.lemma_16", "child": "PolyEulerFlow_IsForcedSolution", "via": ["statement"]}
 {"parent": "PolyEulerFlow.lemma_25", "child": "PolyEulerFlow_DyadicProgram", "via": ["statement"]}
 {"parent": "PolyEulerFlow.lemma_25", "child": "PolyEulerFlow_SeparatedAffineProgram", "via": ["statement"]}
-{"parent": "PolyEulerFlow.lemma_27", "child": "PolyEulerFlow_eulerOrbit", "via": ["statement"]}
+{"parent": "PolyEulerFlow.lemma_27", "child": "PolyEulerFlow_eulerOrbit", "via": ["solution", "statement"]}
 {"parent": "PolyEulerFlow.lemma_28", "child": "PolyEulerFlow_IsUniformClock", "via": ["statement"]}
 {"parent": "PolyEulerFlow.lemma_31", "child": "PolyEulerFlow_IsUniformClock", "via": ["statement"]}
 {"parent": "PolyEulerFlow.lemma_32", "child": "PolyEulerFlow_IsUniformClock", "via": ["statement"]}
@@ -43585,7 +43585,7 @@
 {"parent": "PolymatroidCover_chiCirc", "child": "PolymatroidCover_marg", "via": ["statement"]}
 {"parent": "PolymatroidCover_coverInput", "child": "LSWNewArcAudit_NewArc_OracleRAM", "via": ["statement"]}
 {"parent": "PolymerEndpoint.Atomic.corollary_4_3", "child": "PolymerEndpoint_Atomic_Update", "via": ["statement"]}
-{"parent": "PolymerEndpoint.Atomic.lemma_2_3", "child": "PolymerEndpoint_Atomic_Partitioned", "via": ["statement"]}
+{"parent": "PolymerEndpoint.Atomic.lemma_2_3", "child": "PolymerEndpoint_Atomic_Partitioned", "via": ["solution", "statement"]}
 {"parent": "PolymerEndpoint.Atomic.lemma_4_8", "child": "PolymerEndpoint_Atomic_Update", "via": ["statement"]}
 {"parent": "PolymerEndpoint.Atomic.lemma_5_1", "child": "PolymerEndpoint_Atomic_Update", "via": ["statement"]}
 {"parent": "PolymerEndpoint.Atomic.lemma_6_1", "child": "PolymerEndpoint_Atomic_Functionals", "via": ["statement"]}
@@ -47253,8 +47253,8 @@
 {"parent": "PositivityTheory.KReal.Delta.dl_XL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_XR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_XR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_act", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_act", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_act", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_act", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_iA", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_iA", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_iB", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
@@ -47828,12 +47828,12 @@
 {"parent": "PositivityTheory.KReal.nm_facts", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreShape", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.nm_facts", "child": "PositivityTheory.KReal.nat_facts", "via": ["solution"]}
 {"parent": "PositivityTheory.KReal.nm_facts", "child": "PositivityTheory.KReal.rat_facts", "via": ["solution"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_form", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_form", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreGraph", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreNonv", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreProj", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_form", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_form", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreGraph", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreNonv", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.nontrivial_of_pair", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreProj", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.norm_low", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreCyc", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.norm_low", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.norm_low", "child": "PositivityTheory.KReal.hw_comm", "via": ["solution"]}
@@ -54629,8 +54629,8 @@
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.deg_add", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_EquivLift", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.deg_add", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.deg_add", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_ZeroRight", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.mem_S_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_EquivLift", "via": ["solution", "statement"]}
@@ -54641,8 +54641,8 @@
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.monomial_mem_S", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_ZeroRight", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.op_sum_sym", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_BoxLeFirstFamily", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.op_sum_sym", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.pow_kill", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.pow_kill", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.pow_kill", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.pow_kill", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.psi_Om", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.psi_Om", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.psi_Om_diag", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
@@ -57041,8 +57041,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.an_fQ", "child": "PositivityTheory.Rg.Sw.WR.Z.entAn_X", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.an_fQ", "child": "PositivityTheory.Rg.Sw.WR.Z.entAn_Y", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.an_fQ", "child": "PositivityTheory.Rg.Sw.WR.Z.entAn_inv", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.bridge", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.bridge", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.bridge", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.bridge", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.c_sq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeH", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.c_sq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DetSqSplit", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.cayDiv_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDiv", "via": ["solution", "statement"]}
@@ -57059,8 +57059,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.cayDiv_of", "child": "PositivityTheory.Rg.Sw.SP.minorOp_true_AT", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.cayDiv_of", "child": "PositivityTheory.Rg.Sw.SP.pderiv_false_AT", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.cayDiv_of", "child": "PositivityTheory.Rg.Sw.SP.rcp_adjoin", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.cay_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.cay_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.cay_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.cay_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.comm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.comm", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DerivationConstantVanishes", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.comm", "child": "PositivityTheory.Rg.Sw.SP.CommPf.key1", "via": ["solution"]}
@@ -57152,8 +57152,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.factor", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DifferentiableClassFunctionParam", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.factor", "child": "PositivityTheory.Rg.Sw.SP.differentiable_class_function_param", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.fderiv_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.fderiv_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.fderiv_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.fderiv_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.foldr_AT", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.foldr_AT", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.foldr_phi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
@@ -57186,8 +57186,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.inv_line", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeSt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.inv_line", "child": "PositivityTheory.Rg.Sw.SP.det_affine_eventually", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.inv_line", "child": "PositivityTheory.Rg.Sw.WR.Z.ext", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.iter_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.iter_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.iter_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_Bridge", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.iter_fQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.iter_phi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_CayDivOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.iter_phi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_MinorFormula", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.iter_phi", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_MinorIter", "via": ["solution", "statement"]}
@@ -69757,8 +69757,8 @@
 {"parent": "PriceDelegation.uninformed_price", "child": "PriceDelegation_Valuation", "via": ["statement"]}
 {"parent": "PriceDelegation_Model", "child": "PriceDelegation_Valuation", "via": ["statement"]}
 {"parent": "PriceIgnorance.Pairwise.fact_2_3", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "PriceIgnorance.Pairwise.fact_2_4", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "PriceIgnorance.Pairwise.fact_2_4", "child": "PriceIgnorance_Pairwise_Instance", "via": ["statement"]}
+{"parent": "PriceIgnorance.Pairwise.fact_2_4", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "PriceIgnorance.Pairwise.fact_2_4", "child": "PriceIgnorance_Pairwise_Instance", "via": ["solution", "statement"]}
 {"parent": "PriceIgnorance.Pairwise.lemma_2_6", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
 {"parent": "PriceIgnorance.Pairwise.lemma_2_6", "child": "PriceIgnorance_Pairwise_ModMask", "via": ["statement"]}
 {"parent": "PriceIgnorance.Pairwise.lemma_2_7", "child": "PriceIgnorance_Pairwise_Empirical", "via": ["solution", "statement"]}
@@ -79413,7 +79413,7 @@
 {"parent": "PrivOptTest.remark_3_6_blocks", "child": "PrivLearn_Generic_Privacy", "via": ["statement"]}
 {"parent": "PrivOptTest.remark_3_6_blocks", "child": "PrivOptTest_Trie", "via": ["statement"]}
 {"parent": "PrivOptTest.search_bad_event", "child": "PrivOptTest_searchRun", "via": ["statement"]}
-{"parent": "PrivOptTest.stat_sensitivity", "child": "PrivOptTest_Trie", "via": ["statement"]}
+{"parent": "PrivOptTest.stat_sensitivity", "child": "PrivOptTest_Trie", "via": ["solution", "statement"]}
 {"parent": "PrivOptTest.theorem_1_3", "child": "PrivOptTest_IsTester", "via": ["statement"]}
 {"parent": "PrivOptTest.theorem_1_3", "child": "PrivOptTest_algo2", "via": ["statement"]}
 {"parent": "PrivOptTest.theorem_1_3", "child": "PrivOptTest_avalThrProg", "via": ["statement"]}
@@ -96570,7 +96570,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P19.symmetric_canonical_pgm_optimal", "child": "QAlgorithms_Papers_Independent_Extend50_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P19.young_projector_partial_trace", "child": "QAlgorithms_Papers_Independent_Extend50_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P20.both_variants_strong_duality", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P20.cycles_coset_transposition", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P20.cycles_coset_transposition", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P20.deterministic_optimal_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P20.multiplicities_character_cycle_formula", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P20.multiplicity_ratio", "child": "QAlgorithms_Papers_Independent_Extend50_P20", "via": ["statement"]}
@@ -96962,7 +96962,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.fact5", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma10", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma11", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma24", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma24", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma26", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma4", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P33.lemma6", "child": "QAlgorithms_Papers_Independent_Extend50_P33", "via": ["statement"]}

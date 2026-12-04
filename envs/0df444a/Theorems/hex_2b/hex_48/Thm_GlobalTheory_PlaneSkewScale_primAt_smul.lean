@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_48.Thm_GlobalTheory_PlaneSkewScale_primAt_smul
 -- name    : GlobalTheory.PlaneSkewScale.primAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:01.545566+00:00
 -- url     : https://prove2.me/theorems/2b48fa91-c278-5341-8c50-a17edc2de0bb

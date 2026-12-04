@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0c.Thm_GlobalTheory_Mem_R3_addChar_pow_natCard_eq_one
 -- name    : GlobalTheory.Mem.R3.addChar_pow_natCard_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:30.522736+00:00
 -- url     : https://prove2.me/theorems/280c45b3-a588-5dc4-85a2-c985c12011ab

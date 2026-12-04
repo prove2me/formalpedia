@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8f.Thm_GlobalTheory_RawLift_FamSum_hasSum_families
 -- name    : GlobalTheory.RawLift.FamSum.hasSum_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:44.100846+00:00
 -- url     : https://prove2.me/theorems/618f3f27-fc8b-5f20-85a0-4899e579a37f

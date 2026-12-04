@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c6.Thm_GlobalTheory_InertTypeIso_iso_of_perm
 -- name    : GlobalTheory.InertTypeIso.iso_of_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:51.253175+00:00
 -- url     : https://prove2.me/theorems/7bc63802-ea25-56d2-877f-666d15b35e46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_GlobalTheory_AboveL_actsAs_restrictScalars
 -- name    : GlobalTheory.AboveL.actsAs_restrictScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:17.507478+00:00
 -- url     : https://prove2.me/theorems/31476d32-85b2-5826-b6a6-cbdc2d30e1b5

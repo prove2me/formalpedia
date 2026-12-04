@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_71.Thm_GroundTheory_Global_Elliptic_image_ringEquiv_image_mul
 -- name    : GroundTheory.Global.Elliptic.image_ringEquiv_image_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:33.984286+00:00
 -- url     : https://prove2.me/theorems/6a7167e1-f00a-5b8d-aee6-82e237e0762a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_GlobalTheory_PlaneSkewSplit_split_global
 -- name    : GlobalTheory.PlaneSkewSplit.split_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:06.420544+00:00
 -- url     : https://prove2.me/theorems/8075007a-7b6a-5e30-b6a3-421dddd1962a

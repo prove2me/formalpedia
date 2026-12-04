@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ad.Thm_GlobalTheory_Published_DepthZeroModel_data_exist
 -- name    : GlobalTheory.Published.DepthZeroModel.data_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:05:59.404745+00:00
 -- url     : https://prove2.me/theorems/ccadd8f5-c3da-5173-a2b3-15c953645959

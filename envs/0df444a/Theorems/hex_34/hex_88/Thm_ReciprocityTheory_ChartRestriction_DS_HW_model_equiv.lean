@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_88.Thm_ReciprocityTheory_ChartRestriction_DS_HW_model_equiv
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.model_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:03:41.849227+00:00
 -- url     : https://prove2.me/theorems/348811fe-0a51-5aee-9f59-8bb04ea75003

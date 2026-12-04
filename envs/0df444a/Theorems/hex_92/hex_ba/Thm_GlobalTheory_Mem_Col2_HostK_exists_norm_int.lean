@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ba.Thm_GlobalTheory_Mem_Col2_HostK_exists_norm_int
 -- name    : GlobalTheory.Mem.Col2.HostK.exists_norm_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:05.317093+00:00
 -- url     : https://prove2.me/theorems/92ba1b0b-c753-5a83-b524-570b6d95d401

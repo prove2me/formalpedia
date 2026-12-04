@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_64.Thm_GlobalTheory_UnramSpan_exists_sum_rootsOfUnity
 -- name    : GlobalTheory.UnramSpan.exists_sum_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:00:04.471147+00:00
 -- url     : https://prove2.me/theorems/27644f83-adbd-54c9-855f-e0fe283eb338

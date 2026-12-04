@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a3.Thm_GlobalTheory_PolRangeInf_piInf_adAt_same
 -- name    : GlobalTheory.PolRangeInf.piInf_adAt_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:50.607352+00:00
 -- url     : https://prove2.me/theorems/f2a3df36-6b12-57f4-baba-cc87b64c208c

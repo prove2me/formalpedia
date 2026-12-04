@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_GlobalTheory_JSW_CutProd_cut_prod_mirS
 -- name    : GlobalTheory.JSW.CutProd.cut_prod_mirS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:44.945525+00:00
 -- url     : https://prove2.me/theorems/a8e73db4-ca8b-57f9-bc52-17b9efb6e40b

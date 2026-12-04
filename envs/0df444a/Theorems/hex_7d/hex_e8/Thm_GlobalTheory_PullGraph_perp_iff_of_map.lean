@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e8.Thm_GlobalTheory_PullGraph_perp_iff_of_map
 -- name    : GlobalTheory.PullGraph.perp_iff_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:29.335891+00:00
 -- url     : https://prove2.me/theorems/7de86eb5-15b4-563b-96ca-c57c04e457a5

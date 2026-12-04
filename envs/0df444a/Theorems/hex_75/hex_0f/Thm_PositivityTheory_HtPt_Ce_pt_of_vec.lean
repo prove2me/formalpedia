@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0f.Thm_PositivityTheory_HtPt_Ce_pt_of_vec
 -- name    : PositivityTheory.HtPt.Ce.pt_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:00.508918+00:00
 -- url     : https://prove2.me/theorems/750fe417-37e5-5b57-a657-2c7ea16d0677

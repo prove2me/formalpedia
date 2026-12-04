@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_31.Thm_PositivityTheory_SiegelWeilFormula_KFock_intFact
 -- name    : PositivityTheory.SiegelWeilFormula.KFock.intFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:25:07.902063+00:00
 -- url     : https://prove2.me/theorems/3031f05a-743e-51d5-8e78-4aceb4da0f12

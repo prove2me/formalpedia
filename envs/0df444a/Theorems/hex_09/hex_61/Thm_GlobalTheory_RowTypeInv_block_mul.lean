@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_61.Thm_GlobalTheory_RowTypeInv_block_mul
 -- name    : GlobalTheory.RowTypeInv.block_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:31.39508+00:00
 -- url     : https://prove2.me/theorems/09619fed-d722-5358-a2a0-8bf368408e28

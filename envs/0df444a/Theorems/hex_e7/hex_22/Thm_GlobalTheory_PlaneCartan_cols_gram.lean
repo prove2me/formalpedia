@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_PlaneCartan_cols_gram
 -- name    : GlobalTheory.PlaneCartan.cols_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:08.228296+00:00
 -- url     : https://prove2.me/theorems/e72294a4-8d03-5c21-88fb-349885b8d91f

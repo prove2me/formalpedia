@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_73.Thm_GlobalTheory_Mem_SRe_colDictIsom_reTr
 -- name    : GlobalTheory.Mem.SRe.colDictIsom_reTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:36.47672+00:00
 -- url     : https://prove2.me/theorems/ae73f61d-808f-5dcb-b188-04fda83f45f4

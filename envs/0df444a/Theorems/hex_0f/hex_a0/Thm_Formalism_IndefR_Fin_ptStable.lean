@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_Formalism_IndefR_Fin_ptStable
 -- name    : Formalism.IndefR.Fin.ptStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:23:15.08748+00:00
 -- url     : https://prove2.me/theorems/0fa0e5cc-172c-5f35-a1f5-980f66d7fe33

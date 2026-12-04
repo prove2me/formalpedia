@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_de.Thm_PositivityTheory_Lord_zeta_pole
 -- name    : PositivityTheory.Lord.zeta_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:00.926701+00:00
 -- url     : https://prove2.me/theorems/9bdeb693-51f7-5543-adb3-3b7a84cb9f64

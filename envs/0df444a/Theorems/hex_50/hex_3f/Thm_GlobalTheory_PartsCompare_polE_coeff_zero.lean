@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3f.Thm_GlobalTheory_PartsCompare_polE_coeff_zero
 -- name    : GlobalTheory.PartsCompare.polE_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:18.546847+00:00
 -- url     : https://prove2.me/theorems/503fb41d-8edc-5f96-bb9d-6c6255a6f750

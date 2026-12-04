@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3a.Thm_GlobalTheory_T_encard_complexPointFibre_eq_encard_ringHom_extensions
 -- name    : GlobalTheory.T.encard_complexPointFibre_eq_encard_ringHom_extensions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:02.419774+00:00
 -- url     : https://prove2.me/theorems/f93a93d7-6f4a-5880-ba3e-dff9cdea6ef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e3.Thm_GlobalTheory_PullbackComparison_eM_smap
 -- name    : GlobalTheory.PullbackComparison.eM_smap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:55.226984+00:00
 -- url     : https://prove2.me/theorems/0be3b51e-ea6e-5b3b-93fe-06e93f1cf345

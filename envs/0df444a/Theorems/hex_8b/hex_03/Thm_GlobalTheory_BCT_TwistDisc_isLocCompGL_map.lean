@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_03.Thm_GlobalTheory_BCT_TwistDisc_isLocCompGL_map
 -- name    : GlobalTheory.BCT.TwistDisc.isLocCompGL_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:07:30.318779+00:00
 -- url     : https://prove2.me/theorems/8b035dc2-c975-4ac0-963d-de7ac74e7c20

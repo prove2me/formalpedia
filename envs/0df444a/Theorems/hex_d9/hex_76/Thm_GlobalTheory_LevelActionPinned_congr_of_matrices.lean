@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_GlobalTheory_LevelActionPinned_congr_of_matrices
 -- name    : GlobalTheory.LevelActionPinned.congr_of_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:24.201987+00:00
 -- url     : https://prove2.me/theorems/d976f804-99d8-5e2f-8662-2acea5cd9a38

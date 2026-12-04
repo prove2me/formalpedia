@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_47.Thm_GlobalTheory_T_adelicPoint_nearCusp_scale
 -- name    : GlobalTheory.T.adelicPoint_nearCusp_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:32:12.69447+00:00
 -- url     : https://prove2.me/theorems/984724e4-7842-510a-9976-2d560060d9d2

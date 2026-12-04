@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_83.Thm_GroundTheory_ProfCoh_kummerModNHom_injective
 -- name    : GroundTheory.ProfCoh.kummerModNHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:24.279502+00:00
 -- url     : https://prove2.me/theorems/89830b8e-2a0f-5c96-bd8d-31e4f7989bb7

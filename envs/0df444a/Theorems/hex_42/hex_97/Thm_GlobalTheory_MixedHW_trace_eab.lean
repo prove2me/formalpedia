@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_97.Thm_GlobalTheory_MixedHW_trace_eab
 -- name    : GlobalTheory.MixedHW.trace_eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:33.932519+00:00
 -- url     : https://prove2.me/theorems/4297162c-57b1-5f5f-831f-95a0681130f5

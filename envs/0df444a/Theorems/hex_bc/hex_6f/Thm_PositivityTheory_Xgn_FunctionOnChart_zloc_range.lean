@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6f.Thm_PositivityTheory_Xgn_FunctionOnChart_zloc_range
 -- name    : PositivityTheory.Xgn.FunctionOnChart.zloc_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:49.877489+00:00
 -- url     : https://prove2.me/theorems/bc6f76f2-09b2-5f3f-b108-3fe9c1eb0c54

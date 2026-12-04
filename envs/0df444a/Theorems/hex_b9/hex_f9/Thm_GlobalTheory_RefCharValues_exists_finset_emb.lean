@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f9.Thm_GlobalTheory_RefCharValues_exists_finset_emb
 -- name    : GlobalTheory.RefCharValues.exists_finset_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:37.40849+00:00
 -- url     : https://prove2.me/theorems/b9f9cae3-a7e2-53ed-ac72-cc15174a3d82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_57.Thm_ReciprocityTheory_ChartRestriction_TR_Weyl_uChar_of
 -- name    : ReciprocityTheory.ChartRestriction.TR.Weyl.uChar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:27:56.000209+00:00
 -- url     : https://prove2.me/theorems/43575551-2112-58c4-aa7a-c91c0282cad7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_42.Thm_GlobalTheory_Mem_R3_RowsLvl_ipM_smul
 -- name    : GlobalTheory.Mem.R3.RowsLvl.ipM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:57.867788+00:00
 -- url     : https://prove2.me/theorems/5042c1c8-e454-5386-9005-3ee16b50fdb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_14.Thm_GlobalTheory_Mem_Col2_TDat_exists_f_eq_one
 -- name    : GlobalTheory.Mem.Col2.TDat.exists_f_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:46.085726+00:00
 -- url     : https://prove2.me/theorems/8814c2e8-d4a7-582b-ae11-9423eb6d297a

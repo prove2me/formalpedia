@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2d.Thm_GlobalTheory_Mem_Col2_AdPlace_bc_prV_eq_one_of_adAt
 -- name    : GlobalTheory.Mem.Col2.AdPlace.bc_prV_eq_one_of_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:52.169481+00:00
 -- url     : https://prove2.me/theorems/092daad5-ae83-5896-9b81-5b280c6fdf46

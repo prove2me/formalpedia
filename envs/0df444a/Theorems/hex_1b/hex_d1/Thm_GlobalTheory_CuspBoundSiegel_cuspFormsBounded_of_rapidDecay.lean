@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_GlobalTheory_CuspBoundSiegel_cuspFormsBounded_of_rapidDecay
 -- name    : GlobalTheory.CuspBoundSiegel.cuspFormsBounded_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:41.867583+00:00
 -- url     : https://prove2.me/theorems/1bd18f13-ae30-539b-8080-997efcf781a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_00.Thm_GlobalTheory_UnfoldLaw_movedHom_bdd
 -- name    : GlobalTheory.UnfoldLaw.movedHom_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:45:11.221157+00:00
 -- url     : https://prove2.me/theorems/96005f8e-b266-5e37-b663-6d53e35168f9

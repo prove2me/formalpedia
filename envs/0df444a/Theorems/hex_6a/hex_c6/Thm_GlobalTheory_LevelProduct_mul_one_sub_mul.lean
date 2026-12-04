@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c6.Thm_GlobalTheory_LevelProduct_mul_one_sub_mul
 -- name    : GlobalTheory.LevelProduct.mul_one_sub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:10.641102+00:00
 -- url     : https://prove2.me/theorems/6ac6d96a-76f9-5d35-90d9-3971fec35104

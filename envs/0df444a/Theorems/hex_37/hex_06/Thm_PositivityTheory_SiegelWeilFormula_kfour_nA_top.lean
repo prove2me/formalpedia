@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_06.Thm_PositivityTheory_SiegelWeilFormula_kfour_nA_top
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.nA_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:14:10.120735+00:00
 -- url     : https://prove2.me/theorems/3706b382-6744-5286-a843-b2d9255fd518

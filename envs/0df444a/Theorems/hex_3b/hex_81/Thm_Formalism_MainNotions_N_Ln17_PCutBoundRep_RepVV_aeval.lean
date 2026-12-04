@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_Formalism_MainNotions_N_Ln17_PCutBoundRep_RepVV_aeval
 -- name    : Formalism.MainNotions.N.Ln17.PCutBoundRep.RepVV_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:32:20.639311+00:00
 -- url     : https://prove2.me/theorems/3b814e17-3c2e-5a43-b55b-88990500dabb

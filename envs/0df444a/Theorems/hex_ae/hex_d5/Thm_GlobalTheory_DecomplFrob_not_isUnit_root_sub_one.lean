@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d5.Thm_GlobalTheory_DecomplFrob_not_isUnit_root_sub_one
 -- name    : GlobalTheory.DecomplFrob.not_isUnit_root_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:40:33.704976+00:00
 -- url     : https://prove2.me/theorems/aed58f29-390c-51b3-a747-1201e1666703

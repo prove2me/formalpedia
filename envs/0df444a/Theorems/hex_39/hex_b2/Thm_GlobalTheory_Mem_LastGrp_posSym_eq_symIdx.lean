@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b2.Thm_GlobalTheory_Mem_LastGrp_posSym_eq_symIdx
 -- name    : GlobalTheory.Mem.LastGrp.posSym_eq_symIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:38.338675+00:00
 -- url     : https://prove2.me/theorems/39b2888c-8f9b-5f21-bf65-66727f509298

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ff.Thm_GroundTheory_Automorphic_GJGlobal_exists_decay_siegel
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_decay_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:19:28.846485+00:00
 -- url     : https://prove2.me/theorems/ceff383d-adf7-5276-8e9b-f06ae015bbcf

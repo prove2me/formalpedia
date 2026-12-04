@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_54.Thm_PI_UnitaryGroupMassFormula_HCFdegRGap_dimension_bound_of_scale_equalities
 -- name    : PI.UnitaryGroupMassFormula.HCFdegRGap.dimension_bound_of_scale_equalities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:12.404478+00:00
 -- url     : https://prove2.me/theorems/9f546232-7f88-5295-ba4a-45fbc02de954

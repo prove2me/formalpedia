@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_40.Thm_GlobalTheory_Mem_AwayChar_exists_inv_char
 -- name    : GlobalTheory.Mem.AwayChar.exists_inv_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:16.399479+00:00
 -- url     : https://prove2.me/theorems/fd405ceb-b120-58c8-8058-2bbe50869ccd

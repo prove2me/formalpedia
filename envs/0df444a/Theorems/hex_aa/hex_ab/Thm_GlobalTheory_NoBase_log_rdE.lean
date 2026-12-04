@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ab.Thm_GlobalTheory_NoBase_log_rdE
 -- name    : GlobalTheory.NoBase.log_rdE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:44.63847+00:00
 -- url     : https://prove2.me/theorems/aaab833f-e52c-5e97-919b-3e7899b16cfe

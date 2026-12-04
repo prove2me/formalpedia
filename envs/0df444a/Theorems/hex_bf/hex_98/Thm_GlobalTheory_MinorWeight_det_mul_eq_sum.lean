@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_MinorWeight_det_mul_eq_sum
 -- name    : GlobalTheory.MinorWeight.det_mul_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:50.869655+00:00
 -- url     : https://prove2.me/theorems/bf98b228-c806-5fff-850f-e4c595a310ae

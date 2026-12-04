@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7b.Thm_GlobalTheory_PhiRootVal_phiG_root
 -- name    : GlobalTheory.PhiRootVal.phiG_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:03:37.720628+00:00
 -- url     : https://prove2.me/theorems/187b0c94-f4f5-5d34-b822-addc6b0c847e

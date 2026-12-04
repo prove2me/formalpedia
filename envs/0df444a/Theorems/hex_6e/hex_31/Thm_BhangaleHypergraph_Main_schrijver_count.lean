@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_31.Thm_BhangaleHypergraph_Main_schrijver_count
 -- name    : BhangaleHypergraph.Main.schrijver_count
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:06:08.779867+00:00
 -- url     : https://prove2.me/theorems/6e318eb2-5734-4291-b444-91116aafb4b6

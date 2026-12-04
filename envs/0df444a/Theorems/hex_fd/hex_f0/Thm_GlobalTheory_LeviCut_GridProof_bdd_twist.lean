@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f0.Thm_GlobalTheory_LeviCut_GridProof_bdd_twist
 -- name    : GlobalTheory.LeviCut.GridProof.bdd_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:19.802019+00:00
 -- url     : https://prove2.me/theorems/fdf07839-d5bc-5d25-91d2-505ac3557534

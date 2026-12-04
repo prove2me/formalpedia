@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_83.Thm_Formalism_L2_KerInert_MMOnb_PZ_zmul
 -- name    : Formalism.L2.KerInert.MMOnb.PZ_zmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:26:02.606488+00:00
 -- url     : https://prove2.me/theorems/cb837701-30ba-54fa-9edc-a27c4b8ff233

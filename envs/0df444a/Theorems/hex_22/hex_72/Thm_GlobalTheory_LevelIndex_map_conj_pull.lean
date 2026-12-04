@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_72.Thm_GlobalTheory_LevelIndex_map_conj_pull
 -- name    : GlobalTheory.LevelIndex.map_conj_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:07.621572+00:00
 -- url     : https://prove2.me/theorems/227238ac-ab72-5791-9236-aa89c18b9090

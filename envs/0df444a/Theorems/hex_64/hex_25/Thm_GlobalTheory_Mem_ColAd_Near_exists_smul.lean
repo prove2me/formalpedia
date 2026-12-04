@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_25.Thm_GlobalTheory_Mem_ColAd_Near_exists_smul
 -- name    : GlobalTheory.Mem.ColAd.Near.exists_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:24.226484+00:00
 -- url     : https://prove2.me/theorems/64256fc2-6504-5c20-82c7-ffba38f400de

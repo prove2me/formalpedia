@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_63.Thm_GlobalTheory_T_standardAdelicCharacter_localComponent_ne_one
 -- name    : GlobalTheory.T.standardAdelicCharacter_localComponent_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:12:35.151395+00:00
 -- url     : https://prove2.me/theorems/9f6321f1-1d49-5779-b496-0f8404b726f9

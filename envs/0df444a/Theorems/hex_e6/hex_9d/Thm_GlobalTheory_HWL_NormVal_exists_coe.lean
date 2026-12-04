@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_HWL_NormVal_exists_coe
 -- name    : GlobalTheory.HWL.NormVal.exists_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:32.364648+00:00
 -- url     : https://prove2.me/theorems/e69d6daa-d61b-5587-9921-5334c3fc52c0

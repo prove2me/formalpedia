@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f1.Thm_GlobalTheory_WtPos_finrank_loc
 -- name    : GlobalTheory.WtPos.finrank_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:53.466277+00:00
 -- url     : https://prove2.me/theorems/91f14cee-5072-5964-98c1-1ae3ef9fd4e5

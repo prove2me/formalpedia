@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a8.Thm_GlobalTheory_TwistDual_adj_eq
 -- name    : GlobalTheory.TwistDual.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:07.648607+00:00
 -- url     : https://prove2.me/theorems/9ea8399a-390a-5dd5-b175-f7bf2d9c3202

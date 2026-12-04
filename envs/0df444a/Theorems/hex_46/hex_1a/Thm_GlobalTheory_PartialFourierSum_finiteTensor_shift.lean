@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1a.Thm_GlobalTheory_PartialFourierSum_finiteTensor_shift
 -- name    : GlobalTheory.PartialFourierSum.finiteTensor_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:26.231505+00:00
 -- url     : https://prove2.me/theorems/461a08ee-a9e3-59ad-aaee-2d6d077a17bf

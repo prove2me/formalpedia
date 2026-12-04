@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_GlobalTheory_PMon_BdRTied_fil_step
 -- name    : GlobalTheory.PMon.BdRTied.fil_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:19.501634+00:00
 -- url     : https://prove2.me/theorems/03372386-b914-5110-84e0-9666ebc65c2e

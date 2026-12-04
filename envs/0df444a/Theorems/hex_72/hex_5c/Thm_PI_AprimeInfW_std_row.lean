@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_72.hex_5c.Thm_PI_AprimeInfW_std_row
+-- name    : PI.AprimeInfW.std_row
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T11:59:34.95156+00:00
+-- url     : https://prove2.me/theorems/725ce405-1979-5978-991e-9b384cf0ba55
+-- title:
+--   Aprime Inf W: std row
+-- statement:
+--   The Aprime Inf W construction uses the std row property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ArchimedeanOrbitMeasures/BlockGrp.lean#L116-L135
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ArchimedeanOrbitMeasures/BlockGrp.lean#L116-L135
+
+import Mathlib
+import Definitions.hex_57.hex_da.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_BlockEmb
+import Definitions.hex_78.hex_ed.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_GrpHaarW
+import Definitions.hex_8d.hex_6c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_GaugeVolU
+import Definitions.hex_5e.hex_2e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_PlaceV
+import Definitions.hex_1e.hex_ba.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_GrpTop
+import Definitions.hex_79.hex_30.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_BlockGrp
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.AprimeInfW
+open MeasureTheory Topology Filter Metric Set PI.AprimeInfG
+open scoped Matrix
+variable {n k : ℕ} {S : Finset (Fin n)}
+
+theorem PI.AprimeInfW.std_row (ε : Fin n → Bool) (u : UstdSub ε S) (i : Fin n) (hi : i ∉ S) (j : Fin n) (hji : j ≠ i) :
+    (((u : Formalism.REAL.UJ ε) : (Matrix (Fin n) (Fin n) ℂ)ˣ) : Matrix (Fin n) (Fin n) ℂ) i j = 0 := by sorry

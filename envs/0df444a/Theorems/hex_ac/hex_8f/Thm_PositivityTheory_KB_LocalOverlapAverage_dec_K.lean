@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8f.Thm_PositivityTheory_KB_LocalOverlapAverage_dec_K
 -- name    : PositivityTheory.KB.LocalOverlapAverage.dec_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:20:36.965053+00:00
 -- url     : https://prove2.me/theorems/ac8fe3d2-9242-5ffd-b028-66f4300bf37d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_54.Thm_GroundTheory_ProfCoh_IdeleLimit_diag_injective
 -- name    : GroundTheory.ProfCoh.IdeleLimit.diag_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:20.666508+00:00
 -- url     : https://prove2.me/theorems/9854fa03-4614-50f7-97a0-582832774b37

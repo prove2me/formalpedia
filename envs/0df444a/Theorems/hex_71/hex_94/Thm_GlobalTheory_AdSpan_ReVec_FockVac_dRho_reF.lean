@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_94.Thm_GlobalTheory_AdSpan_ReVec_FockVac_dRho_reF
 -- name    : GlobalTheory.AdSpan.ReVec.FockVac.dRho_reF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:46:17.747483+00:00
 -- url     : https://prove2.me/theorems/7194d55e-790c-5acb-ad3f-f7e9bb1f5db7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_83.Thm_PositivityTheory_Xgn_FunctionOnChart_exists_den
 -- name    : PositivityTheory.Xgn.FunctionOnChart.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:26.861537+00:00
 -- url     : https://prove2.me/theorems/ab83ecbf-9bbc-5749-85a1-bf648270b2a4

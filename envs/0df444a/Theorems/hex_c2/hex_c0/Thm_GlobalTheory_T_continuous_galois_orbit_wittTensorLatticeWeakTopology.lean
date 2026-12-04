@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c0.Thm_GlobalTheory_T_continuous_galois_orbit_wittTensorLatticeWeakTopology
 -- name    : GlobalTheory.T.continuous_galois_orbit_wittTensorLatticeWeakTopology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:40:50.124377+00:00
 -- url     : https://prove2.me/theorems/c2c0efee-9f14-5f91-9730-a9c2b70a5cee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_55.Thm_GlobalTheory_OrbitSum_norm_lminor_inv
 -- name    : GlobalTheory.OrbitSum.norm_lminor_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:09.404485+00:00
 -- url     : https://prove2.me/theorems/a25588b0-9c70-595d-8842-ad65a0650b51

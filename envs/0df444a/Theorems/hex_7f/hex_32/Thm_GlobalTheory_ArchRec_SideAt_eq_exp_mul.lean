@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_ArchRec_SideAt_eq_exp_mul
 -- name    : GlobalTheory.ArchRec.SideAt.eq_exp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:58.24998+00:00
 -- url     : https://prove2.me/theorems/7f32a285-d24d-577a-a0e8-b5904a739ff3

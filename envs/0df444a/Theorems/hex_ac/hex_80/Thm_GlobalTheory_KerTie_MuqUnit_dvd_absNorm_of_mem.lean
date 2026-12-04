@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_80.Thm_GlobalTheory_KerTie_MuqUnit_dvd_absNorm_of_mem
 -- name    : GlobalTheory.KerTie.MuqUnit.dvd_absNorm_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:34.846988+00:00
 -- url     : https://prove2.me/theorems/ac8072b9-1de6-5f00-b5c4-5188b019baa3

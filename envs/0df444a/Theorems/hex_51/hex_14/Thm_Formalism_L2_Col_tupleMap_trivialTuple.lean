@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_14.Thm_Formalism_L2_Col_tupleMap_trivialTuple
 -- name    : Formalism.L2.Col.tupleMap_trivialTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:29.049708+00:00
 -- url     : https://prove2.me/theorems/51142d8c-a7b8-5d62-9f8d-db54f13812d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_63.Thm_GlobalTheory_PullGraph_scaled_iso
 -- name    : GlobalTheory.PullGraph.scaled_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:59.877253+00:00
 -- url     : https://prove2.me/theorems/f6637ab5-ecf8-5e3f-8d15-440296062bac

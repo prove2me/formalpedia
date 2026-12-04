@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_76.Thm_GlobalTheory_CompanionTheory_Ar_Flat_finrank_kernel_pow_degree_eq_norm_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.finrank_kernel_pow_degree_eq_norm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:09:32.984802+00:00
 -- url     : https://prove2.me/theorems/3c7616e6-bbf5-54cd-9c2d-723faad60e23

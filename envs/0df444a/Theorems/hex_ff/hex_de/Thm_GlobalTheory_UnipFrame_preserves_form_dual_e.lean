@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_de.Thm_GlobalTheory_UnipFrame_preserves_form_dual_e
 -- name    : GlobalTheory.UnipFrame.preserves_form_dual_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:16.071865+00:00
 -- url     : https://prove2.me/theorems/ffde1b77-2624-5bb4-8841-b4a0c7186b4e

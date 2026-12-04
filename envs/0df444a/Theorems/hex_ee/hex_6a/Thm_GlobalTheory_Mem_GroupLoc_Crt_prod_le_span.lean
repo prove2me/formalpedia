@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6a.Thm_GlobalTheory_Mem_GroupLoc_Crt_prod_le_span
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.prod_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:58.500486+00:00
 -- url     : https://prove2.me/theorems/ee6a22d2-cb88-5e9b-b162-01fc2c331386

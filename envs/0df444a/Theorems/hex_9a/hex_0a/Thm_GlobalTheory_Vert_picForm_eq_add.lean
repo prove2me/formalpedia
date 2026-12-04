@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0a.Thm_GlobalTheory_Vert_picForm_eq_add
 -- name    : GlobalTheory.Vert.picForm_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:21.701147+00:00
 -- url     : https://prove2.me/theorems/9a0a67a5-ff8d-5c9e-97aa-37fbc647397a

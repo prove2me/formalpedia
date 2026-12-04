@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f3.Thm_GlobalTheory_PMon_Gauss_gC_phi
 -- name    : GlobalTheory.PMon.Gauss.gC_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:03.05502+00:00
 -- url     : https://prove2.me/theorems/faf36d13-ecef-5cf8-a560-a7a135fce0d9

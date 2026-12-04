@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a6.Thm_GlobalTheory_VolInvariant_hasSignature_all
 -- name    : GlobalTheory.VolInvariant.hasSignature_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:36.528852+00:00
 -- url     : https://prove2.me/theorems/18a6e94d-62f4-5be4-82e7-696d1957d5fe

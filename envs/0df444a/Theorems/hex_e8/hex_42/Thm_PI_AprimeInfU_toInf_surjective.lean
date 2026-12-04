@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_42.Thm_PI_AprimeInfU_toInf_surjective
 -- name    : PI.AprimeInfU.toInf_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:15:35.681294+00:00
 -- url     : https://prove2.me/theorems/e842f8ea-a4da-5a6c-94ff-7a80c51d4f5a

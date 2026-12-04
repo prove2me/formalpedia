@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a9.Thm_PositivityTheory_Xgn_GermSystem_IsBC_cancel
 -- name    : PositivityTheory.Xgn.GermSystem.IsBC.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:40.268779+00:00
 -- url     : https://prove2.me/theorems/8ea98be8-3c49-56bd-a01a-dc7d040ac726

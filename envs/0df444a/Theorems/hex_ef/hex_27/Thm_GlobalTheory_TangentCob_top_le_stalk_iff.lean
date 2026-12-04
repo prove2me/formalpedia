@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_27.Thm_GlobalTheory_TangentCob_top_le_stalk_iff
 -- name    : GlobalTheory.TangentCob.top_le_stalk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:12.884836+00:00
 -- url     : https://prove2.me/theorems/ef27739c-c6c4-5b0e-9d21-d2536204bf25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_41.Thm_GlobalTheory_LamF_lamEq_of_weilIs_all_points
 -- name    : GlobalTheory.LamF.lamEq_of_weilIs_all_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:57.54159+00:00
 -- url     : https://prove2.me/theorems/5741c9ef-3393-570b-981a-9481be2a3094

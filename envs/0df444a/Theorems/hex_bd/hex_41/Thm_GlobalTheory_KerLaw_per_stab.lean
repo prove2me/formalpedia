@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_41.Thm_GlobalTheory_KerLaw_per_stab
 -- name    : GlobalTheory.KerLaw.per_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:32.522194+00:00
 -- url     : https://prove2.me/theorems/bd41a2ca-ebc2-560f-94a9-0387c0d475d6

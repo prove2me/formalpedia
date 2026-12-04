@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_eb.Thm_GlobalTheory_PrismS_IoDescent_main
 -- name    : GlobalTheory.PrismS.IoDescent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:50:55.90885+00:00
 -- url     : https://prove2.me/theorems/f9eb7154-6c4d-5dfe-955d-528b090aeb4c

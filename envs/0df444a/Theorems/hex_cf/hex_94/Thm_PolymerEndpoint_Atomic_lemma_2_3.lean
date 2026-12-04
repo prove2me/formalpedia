@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_94.Thm_PolymerEndpoint_Atomic_lemma_2_3
 -- name    : PolymerEndpoint.Atomic.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:36:06.372912+00:00
 -- url     : https://prove2.me/theorems/cf944d05-7f14-4593-bf1b-96f9981bc655

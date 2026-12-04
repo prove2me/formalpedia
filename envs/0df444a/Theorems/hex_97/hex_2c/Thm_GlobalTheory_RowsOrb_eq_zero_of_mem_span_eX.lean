@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2c.Thm_GlobalTheory_RowsOrb_eq_zero_of_mem_span_eX
 -- name    : GlobalTheory.RowsOrb.eq_zero_of_mem_span_eX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:13.754564+00:00
 -- url     : https://prove2.me/theorems/972cd2b9-ed14-5976-a0b9-c7b416917547

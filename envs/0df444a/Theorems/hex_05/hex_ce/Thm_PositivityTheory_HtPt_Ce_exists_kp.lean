@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ce.Thm_PositivityTheory_HtPt_Ce_exists_kp
 -- name    : PositivityTheory.HtPt.Ce.exists_kp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:51.265899+00:00
 -- url     : https://prove2.me/theorems/05ce864c-c649-5dc7-a392-c330ae2e5f85

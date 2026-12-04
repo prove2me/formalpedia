@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_be.Thm_GlobalTheory_PsCo_PcEF_adjointDet_onCompactTorus
 -- name    : GlobalTheory.PsCo.PcEF.adjointDet_onCompactTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:29:17.773376+00:00
 -- url     : https://prove2.me/theorems/f8bef2da-8986-54c5-8cc2-fd903972fbd3

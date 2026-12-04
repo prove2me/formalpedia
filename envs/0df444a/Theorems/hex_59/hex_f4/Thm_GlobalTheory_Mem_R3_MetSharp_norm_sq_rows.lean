@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f4.Thm_GlobalTheory_Mem_R3_MetSharp_norm_sq_rows
 -- name    : GlobalTheory.Mem.R3.MetSharp.norm_sq_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:18.049798+00:00
 -- url     : https://prove2.me/theorems/59f47610-793b-560b-80d5-6c35e15704ac

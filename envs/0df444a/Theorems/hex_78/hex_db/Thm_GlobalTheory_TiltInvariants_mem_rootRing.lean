@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_db.Thm_GlobalTheory_TiltInvariants_mem_rootRing
 -- name    : GlobalTheory.TiltInvariants.mem_rootRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:48.511847+00:00
 -- url     : https://prove2.me/theorems/78db81c6-bc67-59cb-a739-f9661ae2eec8

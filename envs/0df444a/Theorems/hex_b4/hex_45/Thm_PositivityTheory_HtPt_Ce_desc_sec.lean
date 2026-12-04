@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_45.Thm_PositivityTheory_HtPt_Ce_desc_sec
 -- name    : PositivityTheory.HtPt.Ce.desc_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:44:38.108073+00:00
 -- url     : https://prove2.me/theorems/b44518fe-ae5b-5f90-9d10-9cb7a8075838

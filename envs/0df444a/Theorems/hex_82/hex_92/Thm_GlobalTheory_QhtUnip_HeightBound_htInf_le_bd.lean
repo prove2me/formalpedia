@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_92.Thm_GlobalTheory_QhtUnip_HeightBound_htInf_le_bd
 -- name    : GlobalTheory.QhtUnip.HeightBound.htInf_le_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:03.763256+00:00
 -- url     : https://prove2.me/theorems/82920341-cd63-5e2f-a27b-05317356164d

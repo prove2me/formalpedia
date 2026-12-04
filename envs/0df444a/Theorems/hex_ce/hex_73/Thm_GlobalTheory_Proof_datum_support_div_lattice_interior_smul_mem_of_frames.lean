@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_73.Thm_GlobalTheory_Proof_datum_support_div_lattice_interior_smul_mem_of_frames
 -- name    : GlobalTheory.Proof.datum_support_div_lattice_interior.smul_mem_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:47.944565+00:00
 -- url     : https://prove2.me/theorems/ce73e983-46ba-503e-ae15-5f4148b8c816

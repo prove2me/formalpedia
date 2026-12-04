@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ea.Thm_GlobalTheory_Mem_Col2_extUH_injective
 -- name    : GlobalTheory.Mem.Col2.extUH_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:22.894876+00:00
 -- url     : https://prove2.me/theorems/10ea9f30-4053-53c5-bc3a-cc117741ebde

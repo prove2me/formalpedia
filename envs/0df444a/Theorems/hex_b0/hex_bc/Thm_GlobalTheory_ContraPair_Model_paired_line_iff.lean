@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bc.Thm_GlobalTheory_ContraPair_Model_paired_line_iff
 -- name    : GlobalTheory.ContraPair.Model.paired_line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:35.402803+00:00
 -- url     : https://prove2.me/theorems/b0bcc991-4bc0-5f1f-8f00-9b6215b01c46

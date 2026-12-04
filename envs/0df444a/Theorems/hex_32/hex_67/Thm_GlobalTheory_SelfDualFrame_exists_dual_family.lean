@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_67.Thm_GlobalTheory_SelfDualFrame_exists_dual_family
 -- name    : GlobalTheory.SelfDualFrame.exists_dual_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:39:56.509578+00:00
 -- url     : https://prove2.me/theorems/3267c05e-4a07-55f3-a413-2687beb1969b

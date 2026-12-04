@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5c.Thm_GlobalTheory_Mem_Col2_DilPt_adAt_pullV_triv
 -- name    : GlobalTheory.Mem.Col2.DilPt.adAt_pullV_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:40.057876+00:00
 -- url     : https://prove2.me/theorems/c25cc3cc-c933-5c0f-9e88-d5bd3f849397

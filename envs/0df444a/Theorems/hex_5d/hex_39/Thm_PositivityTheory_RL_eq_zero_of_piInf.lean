@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_39.Thm_PositivityTheory_RL_eq_zero_of_piInf
 -- name    : PositivityTheory.RL.eq_zero_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:34:52.235299+00:00
 -- url     : https://prove2.me/theorems/5d392a69-962c-58eb-8b80-e51b46e7019d

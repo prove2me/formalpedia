@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_45.Thm_GlobalTheory_quasiLog_reduces
 -- name    : GlobalTheory.quasiLog_reduces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:49.229669+00:00
 -- url     : https://prove2.me/theorems/48451493-f6e8-5d2d-9056-e8274efa958c

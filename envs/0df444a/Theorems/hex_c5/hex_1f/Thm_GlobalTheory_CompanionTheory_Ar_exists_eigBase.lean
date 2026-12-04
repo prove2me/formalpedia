@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_exists_eigBase
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_eigBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:48.040461+00:00
 -- url     : https://prove2.me/theorems/c51f86d6-f709-5e2a-a72f-6d61fdd51cf7

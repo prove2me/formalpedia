@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6e.Thm_GlobalTheory_InertNbr_exists_approx
 -- name    : GlobalTheory.InertNbr.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:04.498567+00:00
 -- url     : https://prove2.me/theorems/ac6e67bd-5a7f-5151-b5fd-c7ad2932305b

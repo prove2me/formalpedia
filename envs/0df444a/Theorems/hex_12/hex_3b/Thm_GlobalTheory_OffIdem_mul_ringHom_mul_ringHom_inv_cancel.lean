@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3b.Thm_GlobalTheory_OffIdem_mul_ringHom_mul_ringHom_inv_cancel
 -- name    : GlobalTheory.OffIdem.mul_ringHom_mul_ringHom_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:21.888948+00:00
 -- url     : https://prove2.me/theorems/123b11c4-5891-56f7-a03c-e9a02f7eedee

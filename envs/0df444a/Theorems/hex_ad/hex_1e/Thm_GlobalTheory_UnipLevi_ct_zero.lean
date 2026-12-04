@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1e.Thm_GlobalTheory_UnipLevi_ct_zero
 -- name    : GlobalTheory.UnipLevi.ct_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:35.740134+00:00
 -- url     : https://prove2.me/theorems/ad1e5963-223c-564d-be27-231aea8d032e

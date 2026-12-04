@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2e.Thm_GlobalTheory_LabFix_rt_mul
 -- name    : GlobalTheory.LabFix.rt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:18.49248+00:00
 -- url     : https://prove2.me/theorems/462e0f55-c826-52de-bbdc-965176f631ce

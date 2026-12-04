@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_RankSplit_ncard_primesOver_of_norm
 -- name    : GlobalTheory.RankSplit.ncard_primesOver_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:26.718113+00:00
 -- url     : https://prove2.me/theorems/28606587-7737-5ad7-9c99-cc88a47a7e99

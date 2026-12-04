@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7f.Thm_GlobalTheory_RadCov_covol_mono_left
 -- name    : GlobalTheory.RadCov.covol_mono_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:45.958227+00:00
 -- url     : https://prove2.me/theorems/a07f13f1-03dc-544e-8b07-5e4479cf113d

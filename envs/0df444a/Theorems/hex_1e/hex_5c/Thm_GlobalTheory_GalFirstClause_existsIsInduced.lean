@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5c.Thm_GlobalTheory_GalFirstClause_existsIsInduced
 -- name    : GlobalTheory.GalFirstClause.existsIsInduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:20:20.578619+00:00
 -- url     : https://prove2.me/theorems/1e5c96f2-93f0-57d4-ab9a-cdf4a131f1d2

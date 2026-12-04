@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_algebraic_shift_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.algebraic_shift_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:32.426391+00:00
 -- url     : https://prove2.me/theorems/613bd243-d87b-5bb2-a936-e13e6960f01b

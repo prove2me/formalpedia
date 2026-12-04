@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_06.Thm_GlobalTheory_Cyc_Graded_graded_of_theta
 -- name    : GlobalTheory.Cyc.Graded.graded_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:33:48.359941+00:00
 -- url     : https://prove2.me/theorems/5e069f1c-a58b-51b5-bb95-e2a870ed6fcc

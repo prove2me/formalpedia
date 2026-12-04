@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7a.Thm_PI_family_constants_low_k_type
 -- name    : PI.family_constants_low_k_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:52:44.474477+00:00
 -- url     : https://prove2.me/theorems/577aeebf-8f94-5d57-b735-227e9a235a6c

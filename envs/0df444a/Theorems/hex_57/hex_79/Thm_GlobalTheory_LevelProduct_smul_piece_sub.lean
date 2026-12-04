@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_79.Thm_GlobalTheory_LevelProduct_smul_piece_sub
 -- name    : GlobalTheory.LevelProduct.smul_piece_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:12.211853+00:00
 -- url     : https://prove2.me/theorems/5779c59f-4e45-5ef8-823b-02f224361eaa

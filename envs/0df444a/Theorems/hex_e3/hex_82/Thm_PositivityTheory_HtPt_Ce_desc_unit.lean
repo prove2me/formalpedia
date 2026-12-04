@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_82.Thm_PositivityTheory_HtPt_Ce_desc_unit
 -- name    : PositivityTheory.HtPt.Ce.desc_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:36.439144+00:00
 -- url     : https://prove2.me/theorems/e38219cd-71a1-5a8e-b1f2-64ffb7e6a9b2

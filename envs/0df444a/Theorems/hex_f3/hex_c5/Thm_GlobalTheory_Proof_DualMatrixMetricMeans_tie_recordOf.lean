@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c5.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_tie_recordOf
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.tie_recordOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:37.498118+00:00
 -- url     : https://prove2.me/theorems/f3c5092d-e1c2-5601-9dd8-245653fa9220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_78.Thm_P2M_GroundTheory_ProfCoh_infLocalTransition_homology__eq_zero_32d4ef67f3ba
 -- name    : P2M_GroundTheory_ProfCoh_infLocalTransition_homology__eq_zero_32d4ef67f3ba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:11.377191+00:00
 -- url     : https://prove2.me/theorems/6578f681-b2ad-5d7c-87ad-fa2a0db48733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1d.Thm_SkutellaCQP_RelDates_schedOf_feasible
 -- name    : SkutellaCQP.RelDates.schedOf_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:12:07.883988+00:00
 -- url     : https://prove2.me/theorems/9f1d3026-376a-4bec-b771-e6541e0a4185

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3b.Thm_GlobalTheory_T_nonGeneric_family_classes_determine_rows
 -- name    : GlobalTheory.T.nonGeneric_family_classes_determine_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:46:57.866797+00:00
 -- url     : https://prove2.me/theorems/3f3b5343-ed52-5321-9803-cb261c95d929

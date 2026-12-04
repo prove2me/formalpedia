@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_10.Thm_GlobalTheory_LatMatch_exists_nat_smul_intAE
 -- name    : GlobalTheory.LatMatch.exists_nat_smul_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:27.229091+00:00
 -- url     : https://prove2.me/theorems/a4102962-b655-5afd-a94a-9e9f9073ded8

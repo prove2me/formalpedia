@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a8.Thm_GlobalTheory_T_localTerm_defect_eq_of_lattice_eq
 -- name    : GlobalTheory.T.localTerm_defect_eq_of_lattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:21:03.06466+00:00
 -- url     : https://prove2.me/theorems/54a87ce8-50db-4aad-bcdb-c894db2de286

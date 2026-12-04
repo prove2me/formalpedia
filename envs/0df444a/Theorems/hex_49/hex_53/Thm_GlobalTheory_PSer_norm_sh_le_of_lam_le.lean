@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_53.Thm_GlobalTheory_PSer_norm_sh_le_of_lam_le
 -- name    : GlobalTheory.PSer.norm_sh_le_of_lam_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:55.491486+00:00
 -- url     : https://prove2.me/theorems/49535fe7-ca6a-5d31-8510-12f8e9660ff3

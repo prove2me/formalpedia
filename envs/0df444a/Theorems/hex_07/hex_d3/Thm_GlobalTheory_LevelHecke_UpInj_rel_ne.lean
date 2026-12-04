@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d3.Thm_GlobalTheory_LevelHecke_UpInj_rel_ne
 -- name    : GlobalTheory.LevelHecke.UpInj.rel_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:27.803966+00:00
 -- url     : https://prove2.me/theorems/07d3c82d-c548-537d-89a7-e1a1a9bc208a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_GlobalTheory_MomT_FromComb_mulSub_le
 -- name    : GlobalTheory.MomT.FromComb.mulSub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:26.415759+00:00
 -- url     : https://prove2.me/theorems/bdbfcedc-31a1-5646-b555-635105517d94

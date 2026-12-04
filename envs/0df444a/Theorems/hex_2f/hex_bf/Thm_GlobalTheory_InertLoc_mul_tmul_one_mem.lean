@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bf.Thm_GlobalTheory_InertLoc_mul_tmul_one_mem
 -- name    : GlobalTheory.InertLoc.mul_tmul_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:33.54184+00:00
 -- url     : https://prove2.me/theorems/2fbf45a9-59e3-501e-a069-a63722a96390

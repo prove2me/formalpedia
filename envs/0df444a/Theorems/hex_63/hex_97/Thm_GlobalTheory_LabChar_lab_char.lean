@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_97.Thm_GlobalTheory_LabChar_lab_char
 -- name    : GlobalTheory.LabChar.lab_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:53.689021+00:00
 -- url     : https://prove2.me/theorems/639753e8-aacc-5ef1-818e-2f16bd835d8b

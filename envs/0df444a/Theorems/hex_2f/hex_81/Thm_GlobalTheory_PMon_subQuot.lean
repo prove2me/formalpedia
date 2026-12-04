@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_81.Thm_GlobalTheory_PMon_subQuot
 -- name    : GlobalTheory.PMon.subQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:34.184774+00:00
 -- url     : https://prove2.me/theorems/2f81f367-6385-50c6-be92-42b50b60cb78

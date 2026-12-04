@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_88.Thm_GlobalTheory_RootEx_FourierJacobi_fourierJacobiBessel
 -- name    : GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:23:54.26291+00:00
 -- url     : https://prove2.me/theorems/418884d2-47b7-4903-be2c-06ea478b827a

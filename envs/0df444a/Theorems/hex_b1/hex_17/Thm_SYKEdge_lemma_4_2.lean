@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_17.Thm_SYKEdge_lemma_4_2
 -- name    : SYKEdge.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T13:07:12.412871+00:00
 -- url     : https://prove2.me/theorems/b117882d-3975-45e7-b9f6-5d43b5ad9cdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_stabilizer_form
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_stabilizer_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:05:42.738224+00:00
 -- url     : https://prove2.me/theorems/ef13b558-3d10-5afa-b2a8-50c96c726920

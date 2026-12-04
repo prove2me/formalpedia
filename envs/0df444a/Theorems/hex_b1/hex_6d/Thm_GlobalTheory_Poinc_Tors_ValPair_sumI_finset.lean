@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6d.Thm_GlobalTheory_Poinc_Tors_ValPair_sumI_finset
 -- name    : GlobalTheory.Poinc.Tors.ValPair.sumI_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:26.136391+00:00
 -- url     : https://prove2.me/theorems/b16d33aa-97b6-5c4d-89c5-779abea9f35d

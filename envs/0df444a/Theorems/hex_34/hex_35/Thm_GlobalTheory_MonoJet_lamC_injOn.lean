@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_35.Thm_GlobalTheory_MonoJet_lamC_injOn
 -- name    : GlobalTheory.MonoJet.lamC_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:16.598651+00:00
 -- url     : https://prove2.me/theorems/3435be19-89b3-54e5-8bc9-dbc1b0cf0109

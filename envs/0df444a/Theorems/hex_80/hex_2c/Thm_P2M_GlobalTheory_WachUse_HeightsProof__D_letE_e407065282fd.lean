@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2c.Thm_P2M_GlobalTheory_WachUse_HeightsProof__D_letE_e407065282fd
 -- name    : P2M_GlobalTheory_WachUse_HeightsProof__D_letE_e407065282fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:29.334556+00:00
 -- url     : https://prove2.me/theorems/802c731b-d3e6-576f-bc84-5974ceaec996

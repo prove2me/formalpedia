@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bc.Thm_GlobalTheory_IntegralPullback_valued_le_one_of_map
 -- name    : GlobalTheory.IntegralPullback.valued_le_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:52.706633+00:00
 -- url     : https://prove2.me/theorems/26bc792d-9731-5b30-a7c5-b5c372ae1d2a

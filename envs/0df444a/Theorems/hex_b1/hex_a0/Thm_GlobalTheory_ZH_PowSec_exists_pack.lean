@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a0.Thm_GlobalTheory_ZH_PowSec_exists_pack
 -- name    : GlobalTheory.ZH.PowSec.exists_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:41.330923+00:00
 -- url     : https://prove2.me/theorems/b1a0eaff-30b2-5131-bf65-f171638b2f72

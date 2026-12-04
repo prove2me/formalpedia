@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a4.Thm_PositivityTheory_ThKEnd_Two_stage_sub
 -- name    : PositivityTheory.ThKEnd.Two.stage_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:38:05.604244+00:00
 -- url     : https://prove2.me/theorems/9da4d548-9887-55ea-8cf8-f3127ed2b61a

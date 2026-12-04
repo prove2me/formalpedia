@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_11.Thm_UpperTheory_V_UnitaryThreeInertia_Abs_coord_count
 -- name    : UpperTheory.V.UnitaryThreeInertia.Abs.coord_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:50:02.42621+00:00
 -- url     : https://prove2.me/theorems/bb116da9-17c6-5cdf-88c3-82c52a292810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_NL_CompD_act_FilV
 -- name    : GlobalTheory.NL.CompD.act_FilV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:15.296426+00:00
 -- url     : https://prove2.me/theorems/8c594499-b79d-517c-a15f-a2b891d9e9a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_23.Thm_GlobalTheory_ArchRec_ParPair_num_bound
 -- name    : GlobalTheory.ArchRec.ParPair.num_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:59.70773+00:00
 -- url     : https://prove2.me/theorems/6b23bf0f-590f-513c-9f25-282573308537

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_92.Thm_GlobalTheory_Per_AmbFil_main
 -- name    : GlobalTheory.Per.AmbFil.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:28:40.776961+00:00
 -- url     : https://prove2.me/theorems/d692d5fb-1022-5809-97a4-f65ea33c37f7

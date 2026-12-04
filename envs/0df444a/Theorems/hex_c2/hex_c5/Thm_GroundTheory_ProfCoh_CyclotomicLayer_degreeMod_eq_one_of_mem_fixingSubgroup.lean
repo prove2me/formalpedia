@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c5.Thm_GroundTheory_ProfCoh_CyclotomicLayer_degreeMod_eq_one_of_mem_fixingSubgroup
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.degreeMod_eq_one_of_mem_fixingSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:02.398481+00:00
 -- url     : https://prove2.me/theorems/c2c583c7-9789-5fb7-bdae-ff19db8563e7

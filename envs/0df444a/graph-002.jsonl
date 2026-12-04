@@ -888,7 +888,7 @@
 {"parent": "BhangaleHypergraph.Main.schrijver_chromatic", "child": "BhangaleHypergraph_Main_Restricted", "via": ["statement"]}
 {"parent": "BhangaleHypergraph.Main.schrijver_chromatic_lower", "child": "BhangaleHypergraph_Main_Restricted", "via": ["statement"]}
 {"parent": "BhangaleHypergraph.Main.schrijver_colorable_upper", "child": "BhangaleHypergraph_Main_Restricted", "via": ["solution", "statement"]}
-{"parent": "BhangaleHypergraph.Main.schrijver_count", "child": "BhangaleHypergraph_Main_Restricted", "via": ["statement"]}
+{"parent": "BhangaleHypergraph.Main.schrijver_count", "child": "BhangaleHypergraph_Main_Restricted", "via": ["solution", "statement"]}
 {"parent": "BhangaleHypergraph.Main.simple_conversion", "child": "BhangaleHypergraph_Main_Relational", "via": ["solution", "statement"]}
 {"parent": "BhangaleHypergraph.Main.simultaneous_selectors", "child": "BhangaleHypergraph.Main.avoiding_amplification", "via": ["solution"]}
 {"parent": "BhangaleHypergraph.Main.simultaneous_selectors", "child": "BhangaleHypergraph.Main.avoiding_minor", "via": ["solution"]}

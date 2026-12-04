@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0e.Thm_GlobalTheory_T_exists_symplecticLie_of_indefiniteUnitaryLie_rightAction
 -- name    : GlobalTheory.T.exists_symplecticLie_of_indefiniteUnitaryLie_rightAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:19.911558+00:00
 -- url     : https://prove2.me/theorems/1b0e866d-2e45-55ed-a62d-25c62a517e5a

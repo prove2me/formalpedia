@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9d.Thm_GlobalTheory_DualCompletion_mem_latS_dualL
 -- name    : GlobalTheory.DualCompletion.mem_latS_dualL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:53:57.341486+00:00
 -- url     : https://prove2.me/theorems/db9d0875-8adf-5467-8f1d-3410b7f5da62

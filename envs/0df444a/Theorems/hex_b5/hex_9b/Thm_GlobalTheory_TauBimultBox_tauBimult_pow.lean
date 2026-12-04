@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9b.Thm_GlobalTheory_TauBimultBox_tauBimult_pow
 -- name    : GlobalTheory.TauBimultBox.tauBimult_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:14.62719+00:00
 -- url     : https://prove2.me/theorems/b59b5535-b553-5733-9958-ab63bd092fbf

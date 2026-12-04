@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_34.Thm_GlobalTheory_WeakTop_exists_weakTop
 -- name    : GlobalTheory.WeakTop.exists_weakTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:20:02.543127+00:00
 -- url     : https://prove2.me/theorems/b334d598-1c0a-5aa8-90ec-724f5bde03b8

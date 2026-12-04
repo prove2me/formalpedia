@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_GlobalTheory_Per_DcrisExact_map_mem_FilV
 -- name    : GlobalTheory.Per.DcrisExact.map_mem_FilV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:03.940032+00:00
 -- url     : https://prove2.me/theorems/bf68f4c2-4749-5c77-84eb-32e79003658b

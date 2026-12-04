@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f1.Thm_GlobalTheory_CjInv_le_exp_neg_one
 -- name    : GlobalTheory.CjInv.le_exp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:32.329531+00:00
 -- url     : https://prove2.me/theorems/40f1565f-1533-5710-baa0-1c5b37a02e6e

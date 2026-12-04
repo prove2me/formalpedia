@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c8.Thm_GlobalTheory_RigIsoDescent_isPointed_of_isMonHom
 -- name    : GlobalTheory.RigIsoDescent.isPointed_of_isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:46.334131+00:00
 -- url     : https://prove2.me/theorems/1bc8fd46-c740-54a6-a5d9-760483ffdcfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6d.Thm_Formalism_L2_KerInert_FrLocB_Sp_le
 -- name    : Formalism.L2.KerInert.FrLocB.Sp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:22.292572+00:00
 -- url     : https://prove2.me/theorems/ce6db318-b2cb-5e33-befa-4cc0f4615662

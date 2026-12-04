@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_04.Thm_GlobalTheory_CompRatModel_map_wE
 -- name    : GlobalTheory.CompRatModel.map_wE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:53:27.681383+00:00
 -- url     : https://prove2.me/theorems/97041d3a-8cb9-5381-938e-fa2c60911bc1

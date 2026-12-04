@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_47.Thm_GlobalTheory_ThetaMean_symplOH_lagr
 -- name    : GlobalTheory.ThetaMean.symplOH_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:27.852917+00:00
 -- url     : https://prove2.me/theorems/68478a7f-8bb4-548f-8d63-6c985ebf20a9

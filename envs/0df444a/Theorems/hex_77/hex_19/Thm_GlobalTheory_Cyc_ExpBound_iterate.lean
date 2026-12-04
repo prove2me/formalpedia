@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_19.Thm_GlobalTheory_Cyc_ExpBound_iterate
 -- name    : GlobalTheory.Cyc.ExpBound.iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:30:37.912523+00:00
 -- url     : https://prove2.me/theorems/7719903e-dee6-5fae-aac7-ca13e5e32ffa

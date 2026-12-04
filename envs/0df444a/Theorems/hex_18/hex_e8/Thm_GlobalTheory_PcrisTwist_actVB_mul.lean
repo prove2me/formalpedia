@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e8.Thm_GlobalTheory_PcrisTwist_actVB_mul
 -- name    : GlobalTheory.PcrisTwist.actVB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:12.643979+00:00
 -- url     : https://prove2.me/theorems/18e8a86c-ac95-59c2-9af3-de199f1b54cf

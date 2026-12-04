@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2f.Thm_GlobalTheory_Cyc_GradedTorsion_of_basis
 -- name    : GlobalTheory.Cyc.GradedTorsion.of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:12:06.486669+00:00
 -- url     : https://prove2.me/theorems/8e2f6d42-97cf-5bc8-91a6-ebfeba00f69c

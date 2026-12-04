@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c7.Thm_GlobalTheory_Mem_ReadEx_finAf_mem_congN
 -- name    : GlobalTheory.Mem.ReadEx.finAf_mem_congN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:26.209564+00:00
 -- url     : https://prove2.me/theorems/c2c7d7b1-fa4a-592b-a2b7-f1813d4ff128

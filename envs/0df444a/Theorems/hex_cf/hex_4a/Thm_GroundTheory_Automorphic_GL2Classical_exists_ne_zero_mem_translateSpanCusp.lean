@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4a.Thm_GroundTheory_Automorphic_GL2Classical_exists_ne_zero_mem_translateSpanCusp
 -- name    : GroundTheory.Automorphic.GL2Classical.exists_ne_zero_mem_translateSpanCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:55.073489+00:00
 -- url     : https://prove2.me/theorems/cf4a2aad-f55f-5664-8be0-864b4769b075

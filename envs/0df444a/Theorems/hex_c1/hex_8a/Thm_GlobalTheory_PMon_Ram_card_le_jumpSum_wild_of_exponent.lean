@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8a.Thm_GlobalTheory_PMon_Ram_card_le_jumpSum_wild_of_exponent
 -- name    : GlobalTheory.PMon.Ram.card_le_jumpSum_wild_of_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:26.771008+00:00
 -- url     : https://prove2.me/theorems/c18a74aa-f6f6-592c-b42b-73dd34e08439

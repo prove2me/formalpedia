@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_okp_range
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.okp_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:34.826121+00:00
 -- url     : https://prove2.me/theorems/f352b47f-7ff8-5ce7-aa90-345412acbd19

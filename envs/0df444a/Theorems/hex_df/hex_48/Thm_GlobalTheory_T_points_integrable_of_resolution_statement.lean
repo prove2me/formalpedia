@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_48.Thm_GlobalTheory_T_points_integrable_of_resolution_statement
 -- name    : GlobalTheory.T.points_integrable_of_resolution_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:36:51.818211+00:00
 -- url     : https://prove2.me/theorems/df48af43-86cc-59e0-9ef6-d32e7080dc9a

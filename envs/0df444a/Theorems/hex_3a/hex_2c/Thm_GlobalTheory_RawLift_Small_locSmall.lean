@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2c.Thm_GlobalTheory_RawLift_Small_locSmall
 -- name    : GlobalTheory.RawLift.Small.locSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:02.775487+00:00
 -- url     : https://prove2.me/theorems/3a2c10f1-c533-55e2-94fd-4544fde62209

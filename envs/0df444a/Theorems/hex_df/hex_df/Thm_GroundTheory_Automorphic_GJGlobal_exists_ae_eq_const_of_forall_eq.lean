@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_df.Thm_GroundTheory_Automorphic_GJGlobal_exists_ae_eq_const_of_forall_eq
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_ae_eq_const_of_forall_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:23:28.262403+00:00
 -- url     : https://prove2.me/theorems/dfdf4091-3e53-58ce-9754-237f11083569

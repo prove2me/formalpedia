@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_dc.Thm_GlobalTheory_UnramIdem_emb_ext
 -- name    : GlobalTheory.UnramIdem.emb_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:17.963314+00:00
 -- url     : https://prove2.me/theorems/d9dcfd04-085e-5ee1-9954-37cc716d034c

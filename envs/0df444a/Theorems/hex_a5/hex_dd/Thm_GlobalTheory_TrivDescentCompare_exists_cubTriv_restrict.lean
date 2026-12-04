@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dd.Thm_GlobalTheory_TrivDescentCompare_exists_cubTriv_restrict
 -- name    : GlobalTheory.TrivDescentCompare.exists_cubTriv_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:47.329076+00:00
 -- url     : https://prove2.me/theorems/a5dd5e0e-13e6-5611-99bd-a7e5f0fb6c6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a6.Thm_GlobalTheory_IsotConjFix_inf_bot_or_le
 -- name    : GlobalTheory.IsotConjFix.inf_bot_or_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:05.667823+00:00
 -- url     : https://prove2.me/theorems/2ba669d5-8af0-573e-a164-9c1a2062224b

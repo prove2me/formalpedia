@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4b.Thm_GlobalTheory_T_nonempty_tensor_lineBundle_globalSections_equiv
 -- name    : GlobalTheory.T.nonempty_tensor_lineBundle_globalSections_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:53.312484+00:00
 -- url     : https://prove2.me/theorems/214bb43b-ddf9-5385-b087-f8b34060f133

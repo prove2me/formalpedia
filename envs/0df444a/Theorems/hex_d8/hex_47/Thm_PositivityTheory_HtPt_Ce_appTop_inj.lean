@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_47.Thm_PositivityTheory_HtPt_Ce_appTop_inj
 -- name    : PositivityTheory.HtPt.Ce.appTop_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:03.056523+00:00
 -- url     : https://prove2.me/theorems/d84706a8-004f-5d31-96e8-31074aecc028

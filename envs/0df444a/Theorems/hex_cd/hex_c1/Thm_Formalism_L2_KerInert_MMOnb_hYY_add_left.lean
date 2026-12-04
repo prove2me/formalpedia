@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c1.Thm_Formalism_L2_KerInert_MMOnb_hYY_add_left
 -- name    : Formalism.L2.KerInert.MMOnb.hYY_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:10.42016+00:00
 -- url     : https://prove2.me/theorems/cdc15967-e060-5ee6-9aa8-7153962dd458

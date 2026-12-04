@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_10.Thm_GlobalTheory_OnCoord_thG_good
 -- name    : GlobalTheory.OnCoord.thG_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:00.202037+00:00
 -- url     : https://prove2.me/theorems/7810569b-2a5c-56a4-91c8-e1c4183ec8aa

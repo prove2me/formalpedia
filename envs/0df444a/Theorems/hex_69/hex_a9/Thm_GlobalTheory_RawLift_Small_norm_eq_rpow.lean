@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a9.Thm_GlobalTheory_RawLift_Small_norm_eq_rpow
 -- name    : GlobalTheory.RawLift.Small.norm_eq_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:41.093135+00:00
 -- url     : https://prove2.me/theorems/69a9ad3f-7bf0-5ffa-bfe2-a7aa6fb5b215

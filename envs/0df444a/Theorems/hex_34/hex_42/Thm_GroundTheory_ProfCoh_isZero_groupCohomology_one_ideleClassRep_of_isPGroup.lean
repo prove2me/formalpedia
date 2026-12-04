@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_42.Thm_GroundTheory_ProfCoh_isZero_groupCohomology_one_ideleClassRep_of_isPGroup
 -- name    : GroundTheory.ProfCoh.isZero_groupCohomology_one_ideleClassRep_of_isPGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:58.416307+00:00
 -- url     : https://prove2.me/theorems/3442ed48-c350-53a8-a5fd-e79914a7fcaf

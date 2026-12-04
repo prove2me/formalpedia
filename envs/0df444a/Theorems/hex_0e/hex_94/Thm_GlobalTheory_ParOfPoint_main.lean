@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_94.Thm_GlobalTheory_ParOfPoint_main
 -- name    : GlobalTheory.ParOfPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:01:46.727779+00:00
 -- url     : https://prove2.me/theorems/0e947df5-3f74-5593-9e9b-aa8f3e207ab0

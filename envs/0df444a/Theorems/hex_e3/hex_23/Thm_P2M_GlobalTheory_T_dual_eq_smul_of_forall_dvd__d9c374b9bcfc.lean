@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_23.Thm_P2M_GlobalTheory_T_dual_eq_smul_of_forall_dvd__d9c374b9bcfc
 -- name    : P2M_GlobalTheory_T_dual_eq_smul_of_forall_dvd__d9c374b9bcfc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:26.948326+00:00
 -- url     : https://prove2.me/theorems/e32388a8-8f4e-5e4c-9870-69c4777f2426

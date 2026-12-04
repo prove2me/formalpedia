@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e1.Thm_GlobalTheory_Mem_ColAd_Near_left
 -- name    : GlobalTheory.Mem.ColAd.Near.left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:11:05.038708+00:00
 -- url     : https://prove2.me/theorems/71e17e77-9429-56e2-b035-31a99507741c

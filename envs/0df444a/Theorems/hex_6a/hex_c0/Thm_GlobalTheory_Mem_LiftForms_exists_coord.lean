@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c0.Thm_GlobalTheory_Mem_LiftForms_exists_coord
 -- name    : GlobalTheory.Mem.LiftForms.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:10.654479+00:00
 -- url     : https://prove2.me/theorems/6ac06f88-88d1-53d3-93a9-949cb2772b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_42.Thm_GlobalTheory_T_cyclotomicPowerSeriesData_lev_isExpansionAtZeta
 -- name    : GlobalTheory.T.cyclotomicPowerSeriesData_lev_isExpansionAtZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:51.113566+00:00
 -- url     : https://prove2.me/theorems/e642792b-43cb-51f3-b832-244597bd7885

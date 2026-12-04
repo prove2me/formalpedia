@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_85.Thm_GlobalTheory_LowerHecke_exists_finset_reps_maxLat_mod_mul
 -- name    : GlobalTheory.LowerHecke.exists_finset_reps_maxLat_mod_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:14.548581+00:00
 -- url     : https://prove2.me/theorems/be850081-da85-53b0-bfb3-6f9bfbe123e8

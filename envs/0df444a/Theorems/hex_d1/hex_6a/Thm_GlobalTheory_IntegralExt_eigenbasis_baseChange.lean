@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6a.Thm_GlobalTheory_IntegralExt_eigenbasis_baseChange
 -- name    : GlobalTheory.IntegralExt.eigenbasis_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:18.759683+00:00
 -- url     : https://prove2.me/theorems/d16a5653-ec22-53d6-b705-575bf6f08fb2

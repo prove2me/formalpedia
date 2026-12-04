@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_48.Thm_GlobalTheory_KerJ_FiCore_lawAt_sum
 -- name    : GlobalTheory.KerJ.FiCore.lawAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:51.144882+00:00
 -- url     : https://prove2.me/theorems/7848dcac-5a22-53ea-b65f-24709bc02f99

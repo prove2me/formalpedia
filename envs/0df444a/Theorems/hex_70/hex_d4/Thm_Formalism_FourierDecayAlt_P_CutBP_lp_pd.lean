@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutBP_lp_pd
 -- name    : Formalism.FourierDecayAlt.P.CutBP.lp_pd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:40.76619+00:00
 -- url     : https://prove2.me/theorems/70d477fd-f6f9-5cb9-ace6-aaedf499aa31

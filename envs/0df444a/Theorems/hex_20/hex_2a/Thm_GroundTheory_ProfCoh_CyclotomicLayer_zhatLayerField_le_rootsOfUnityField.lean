@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2a.Thm_GroundTheory_ProfCoh_CyclotomicLayer_zhatLayerField_le_rootsOfUnityField
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.zhatLayerField_le_rootsOfUnityField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:38.001174+00:00
 -- url     : https://prove2.me/theorems/202a2d5e-2af3-5675-94b7-9f45b1f6b45d

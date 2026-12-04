@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.RealD.hc_decomposition_levi_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T12:47:02.729161+00:00
+-- url     : https://prove2.me/submissions/399a51d7-4bcb-428a-9a20-9d6107665c42
+
+import Definitions.hex_b9.hex_7e.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_InjectiveDecompositionAction
+import Definitions.hex_1c.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BoundarySquareLeviRealStatement
+import Definitions.hex_9c.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VanishingKernelLeviRealStatement
+import Definitions.hex_fc.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InjectiveRestrictionOfBdsqVanishStatement
+import Definitions.hex_e1.hex_14.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InjectiveUnipotentOfRestrictionStatement
+import Definitions.hex_f4.hex_e2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HarishChandraDecompositionLeviStatement
+import Definitions.hex_4e.hex_58.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ActionUnipotentRadicalRealStatement
+import Definitions.hex_ca.hex_42.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_InjectiveDecompositionActionHolds
+import Theorems.hex_b9.hex_e6.Thm_GlobalTheory_T_harish_chandra_decomposition_levi
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC PositivityTheory.RgBcC.RealD
+namespace PositivityTheory.RgBcC.RealD
+theorem _root_.solution : HCdecLv := GlobalTheory.T.harish_chandra_decomposition_levi
+end PositivityTheory.RgBcC.RealD

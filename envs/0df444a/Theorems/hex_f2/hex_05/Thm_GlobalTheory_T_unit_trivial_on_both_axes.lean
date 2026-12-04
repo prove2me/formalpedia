@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_05.Thm_GlobalTheory_T_unit_trivial_on_both_axes
 -- name    : GlobalTheory.T.unit_trivial_on_both_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:40.589878+00:00
 -- url     : https://prove2.me/theorems/f2051753-5887-555f-8fc2-a1225f0dc75a

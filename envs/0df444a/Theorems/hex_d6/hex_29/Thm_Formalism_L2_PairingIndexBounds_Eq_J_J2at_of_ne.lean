@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_29.Thm_Formalism_L2_PairingIndexBounds_Eq_J_J2at_of_ne
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.J2at_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:25:55.324462+00:00
 -- url     : https://prove2.me/theorems/d629050d-072b-56d8-96d5-595a1ff489db

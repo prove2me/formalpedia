@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a0.Thm_GlobalTheory_RealInd_integral_norm_sq_pos_of_ne_zero
 -- name    : GlobalTheory.RealInd.integral_norm_sq_pos_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:06.085789+00:00
 -- url     : https://prove2.me/theorems/b7a08d98-2478-5835-9e98-89378c0b233e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a1.Thm_GlobalTheory_WachUse_HeightsProof_of_heightBounds
 -- name    : GlobalTheory.WachUse.HeightsProof.of_heightBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:56.936159+00:00
 -- url     : https://prove2.me/theorems/caa1f197-6d47-5d18-b21c-94cec9c0c80c

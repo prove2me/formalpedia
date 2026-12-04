@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_45.Thm_GlobalTheory_Per_CharJumps_jumps_of_exact_degree
 -- name    : GlobalTheory.Per.CharJumps.jumps_of_exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:50.424591+00:00
 -- url     : https://prove2.me/theorems/f0452e2f-6249-5147-bdd4-20a8014ae756

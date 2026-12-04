@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_58.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_apply_eq_zero_inner_eq_rel
 -- name    : GroundTheory.Automorphic.AutomorphicForm.exists_apply_eq_zero_inner_eq_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:46.816489+00:00
 -- url     : https://prove2.me/theorems/42584d1b-b085-5e1e-b535-2e7beb03424c

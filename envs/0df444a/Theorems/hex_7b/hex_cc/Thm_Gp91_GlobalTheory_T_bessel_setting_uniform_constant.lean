@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cc.Thm_Gp91_GlobalTheory_T_bessel_setting_uniform_constant
 -- name    : Gp91.GlobalTheory.T.bessel_setting_uniform_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:41:41.561767+00:00
 -- url     : https://prove2.me/theorems/7bcca3c4-e26e-5923-a943-54ea45dc4a5e

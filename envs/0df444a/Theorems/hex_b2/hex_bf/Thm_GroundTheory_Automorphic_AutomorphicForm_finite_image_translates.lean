@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bf.Thm_GroundTheory_Automorphic_AutomorphicForm_finite_image_translates
 -- name    : GroundTheory.Automorphic.AutomorphicForm.finite_image_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:39.832573+00:00
 -- url     : https://prove2.me/theorems/b2bfada0-72a8-54dc-9fe9-7b794d2b35e7

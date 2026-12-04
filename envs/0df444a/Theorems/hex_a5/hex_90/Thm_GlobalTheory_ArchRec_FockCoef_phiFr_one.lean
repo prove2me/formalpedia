@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_90.Thm_GlobalTheory_ArchRec_FockCoef_phiFr_one
 -- name    : GlobalTheory.ArchRec.FockCoef.phiFr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:54.366345+00:00
 -- url     : https://prove2.me/theorems/a590b896-9b08-5c67-919f-58b43a359377

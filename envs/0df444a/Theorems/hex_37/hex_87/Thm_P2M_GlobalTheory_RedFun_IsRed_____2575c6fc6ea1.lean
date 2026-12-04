@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_87.Thm_P2M_GlobalTheory_RedFun_IsRed_____2575c6fc6ea1
 -- name    : P2M_GlobalTheory_RedFun_IsRed_____2575c6fc6ea1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:19:54.872701+00:00
 -- url     : https://prove2.me/theorems/37876be8-e703-4dbe-b35c-d22f174c8eda

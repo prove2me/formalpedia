@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d5.Thm_GlobalTheory_PcrisTwist_pairB_mB
 -- name    : GlobalTheory.PcrisTwist.pairB_mB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:33.706103+00:00
 -- url     : https://prove2.me/theorems/5fd50763-ead2-5b90-a0a7-b6207093c7b0

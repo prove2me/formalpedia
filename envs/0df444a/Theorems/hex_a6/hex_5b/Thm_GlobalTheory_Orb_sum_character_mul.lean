@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5b.Thm_GlobalTheory_Orb_sum_character_mul
 -- name    : GlobalTheory.Orb.sum_character_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:45:33.07078+00:00
 -- url     : https://prove2.me/theorems/a65b8a90-4470-5c28-950c-8fb75670a5be

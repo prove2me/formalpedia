@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_46.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_evaluation_zero_antisymmetric
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.evaluation_zero_antisymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:43:11.141239+00:00
 -- url     : https://prove2.me/theorems/ee466977-0cdd-5204-8e7a-160f6032630c

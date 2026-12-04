@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_21.Thm_GlobalTheory_nonempty_tateIso_of_mulEquiv_pi
 -- name    : GlobalTheory.nonempty_tateIso_of_mulEquiv_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:07.670074+00:00
 -- url     : https://prove2.me/theorems/6c21db5a-be6f-5a98-bd66-5125f9e1b796

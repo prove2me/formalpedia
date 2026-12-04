@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c1.Thm_P2M_GroundTheory_ProfCoh_localTransition_homology__eq_zero_4905243a4893
 -- name    : P2M_GroundTheory_ProfCoh_localTransition_homology__eq_zero_4905243a4893
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:21.036278+00:00
 -- url     : https://prove2.me/theorems/b7c186e5-2c1a-5549-9454-d966c78a5db6

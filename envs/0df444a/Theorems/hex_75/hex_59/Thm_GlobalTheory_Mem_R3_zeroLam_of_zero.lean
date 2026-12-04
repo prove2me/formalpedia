@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_59.Thm_GlobalTheory_Mem_R3_zeroLam_of_zero
 -- name    : GlobalTheory.Mem.R3.zeroLam_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:56.278481+00:00
 -- url     : https://prove2.me/theorems/7559be74-bb49-573f-a21a-7f349c77b630

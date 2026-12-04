@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_GlobalTheory_JacGL1_jac_mulSingle_scalar
 -- name    : GlobalTheory.JacGL1.jac_mulSingle_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:49.014021+00:00
 -- url     : https://prove2.me/theorems/5b2f30fe-6da1-53c3-8c43-01aec394f710

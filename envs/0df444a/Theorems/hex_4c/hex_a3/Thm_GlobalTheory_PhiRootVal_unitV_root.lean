@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a3.Thm_GlobalTheory_PhiRootVal_unitV_root
 -- name    : GlobalTheory.PhiRootVal.unitV_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:04:24.17044+00:00
 -- url     : https://prove2.me/theorems/4ca3ae64-4d89-5a39-96df-e53050c199be

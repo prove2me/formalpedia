@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d3.Thm_GlobalTheory_LvT_Built_UpLaw_bijOn_up
 -- name    : GlobalTheory.LvT.Built.UpLaw.bijOn_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:19.348501+00:00
 -- url     : https://prove2.me/theorems/99d35017-c6db-5df8-8389-c569d37d1977

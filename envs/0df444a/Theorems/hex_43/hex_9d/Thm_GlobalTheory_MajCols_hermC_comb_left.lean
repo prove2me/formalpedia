@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9d.Thm_GlobalTheory_MajCols_hermC_comb_left
 -- name    : GlobalTheory.MajCols.hermC_comb_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:44.898477+00:00
 -- url     : https://prove2.me/theorems/439dfdc1-c722-546d-9b78-97c5504c8531

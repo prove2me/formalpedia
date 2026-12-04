@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_80.Thm_GlobalTheory_Mem_R3_mem_Ks_of_pow_g
 -- name    : GlobalTheory.Mem.R3.mem_Ks_of_pow_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:18:49.091094+00:00
 -- url     : https://prove2.me/theorems/a980080f-6375-5237-8749-fc233bb56ee2

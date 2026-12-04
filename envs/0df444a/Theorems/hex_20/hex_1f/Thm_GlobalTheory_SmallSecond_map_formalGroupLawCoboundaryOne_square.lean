@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1f.Thm_GlobalTheory_SmallSecond_map_formalGroupLawCoboundaryOne_square
 -- name    : GlobalTheory.SmallSecond.map_formalGroupLawCoboundaryOne_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:09.127875+00:00
 -- url     : https://prove2.me/theorems/201fd4fc-0ddf-57ee-b2ff-ac73b78db00b

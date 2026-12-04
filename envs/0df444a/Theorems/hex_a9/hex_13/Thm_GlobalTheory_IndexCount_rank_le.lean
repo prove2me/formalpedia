@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_13.Thm_GlobalTheory_IndexCount_rank_le
 -- name    : GlobalTheory.IndexCount.rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:56:07.516896+00:00
 -- url     : https://prove2.me/theorems/a913ebbb-6c1a-589c-b035-717bbed34445

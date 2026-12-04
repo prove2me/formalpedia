@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_GlobalTheory_PeakWeight_weight_levi
 -- name    : GlobalTheory.PeakWeight.weight_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:30.589255+00:00
 -- url     : https://prove2.me/theorems/264c4bd5-6f32-5e11-b83b-d3735285b24c

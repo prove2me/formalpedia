@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e9.Thm_GlobalTheory_LamTie_TrueList_valuesIn_of_unitary
 -- name    : GlobalTheory.LamTie.TrueList.valuesIn_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:16.409811+00:00
 -- url     : https://prove2.me/theorems/d6e9b965-7588-55aa-a570-ff2a31bf2987

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0a.Thm_GivenDegreeSeq_MeanPolytope_fy_nonpos
 -- name    : GivenDegreeSeq.MeanPolytope.fy_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:28.869852+00:00
 -- url     : https://prove2.me/theorems/5c0a8a1b-6041-4982-a24a-8437c1aef251

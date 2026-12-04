@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5e.Thm_GlobalTheory_ParHeckeSupp_support_levi
 -- name    : GlobalTheory.ParHeckeSupp.support_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:38.467154+00:00
 -- url     : https://prove2.me/theorems/de5eff1d-8ebc-5752-98f4-37f9c83983ac

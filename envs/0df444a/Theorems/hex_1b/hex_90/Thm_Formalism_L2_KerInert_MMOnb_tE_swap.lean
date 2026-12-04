@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_Formalism_L2_KerInert_MMOnb_tE_swap
 -- name    : Formalism.L2.KerInert.MMOnb.tE_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:15.632579+00:00
 -- url     : https://prove2.me/theorems/1b90dc3a-1813-57af-b50c-2dd8e6512973

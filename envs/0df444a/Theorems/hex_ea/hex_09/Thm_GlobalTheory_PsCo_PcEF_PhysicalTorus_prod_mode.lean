@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_09.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_prod_mode
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.prod_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:35.896321+00:00
 -- url     : https://prove2.me/theorems/ea095876-87b8-5edc-8b97-59109146c1c0

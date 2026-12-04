@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ec.Thm_GlobalTheory_QLog_SmallFirst_coeff_single_frob
 -- name    : GlobalTheory.QLog.SmallFirst.coeff_single_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:26.474612+00:00
 -- url     : https://prove2.me/theorems/3cecdc83-bf64-52aa-aae9-a25e50be2523

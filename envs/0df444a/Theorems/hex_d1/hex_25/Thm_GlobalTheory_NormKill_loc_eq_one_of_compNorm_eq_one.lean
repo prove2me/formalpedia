@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_25.Thm_GlobalTheory_NormKill_loc_eq_one_of_compNorm_eq_one
 -- name    : GlobalTheory.NormKill.loc_eq_one_of_compNorm_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:34:37.263309+00:00
 -- url     : https://prove2.me/theorems/d12551a1-3ab9-5eed-93b7-43f6d5452ef8

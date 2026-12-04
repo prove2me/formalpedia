@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_26.Thm_GroundTheory_ProfCoh_cohomologyConj_two_galRootsOfUnity_eq_id
 -- name    : GroundTheory.ProfCoh.cohomologyConj_two_galRootsOfUnity_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:39:55.36072+00:00
 -- url     : https://prove2.me/theorems/cd265aa1-619c-5637-b375-1e9a5bcdd5f6

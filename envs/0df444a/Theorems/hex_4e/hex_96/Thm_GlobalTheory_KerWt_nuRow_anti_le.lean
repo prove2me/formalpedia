@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_GlobalTheory_KerWt_nuRow_anti_le
 -- name    : GlobalTheory.KerWt.nuRow_anti_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:52.353839+00:00
 -- url     : https://prove2.me/theorems/4e969df5-dbed-5691-a25c-e456e7123db7

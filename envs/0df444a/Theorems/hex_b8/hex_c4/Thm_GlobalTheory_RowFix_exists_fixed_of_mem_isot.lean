@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_RowFix_exists_fixed_of_mem_isot
 -- name    : GlobalTheory.RowFix.exists_fixed_of_mem_isot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:06.157509+00:00
 -- url     : https://prove2.me/theorems/b8c41ee2-9ef6-53c5-bdc0-2d50136d98cc

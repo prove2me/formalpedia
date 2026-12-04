@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e2.Thm_GlobalTheory_Mem_R3_cx_tC_face
 -- name    : GlobalTheory.Mem.R3.cx_tC_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:09.984936+00:00
 -- url     : https://prove2.me/theorems/14e22431-6fa4-5716-add1-aeebbcfdf3bf

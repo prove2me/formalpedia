@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_29.Thm_GlobalTheory_HolDict_BaseFrame_conj_eq_of_path
 -- name    : GlobalTheory.HolDict.BaseFrame.conj_eq_of_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:51.825202+00:00
 -- url     : https://prove2.me/theorems/8e2903cd-6543-5de6-a14f-418cf1f3b42a

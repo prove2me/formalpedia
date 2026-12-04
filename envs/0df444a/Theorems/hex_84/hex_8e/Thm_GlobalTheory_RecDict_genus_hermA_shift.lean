@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8e.Thm_GlobalTheory_RecDict_genus_hermA_shift
 -- name    : GlobalTheory.RecDict.genus_hermA_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:16.0003+00:00
 -- url     : https://prove2.me/theorems/848ef6a9-33c2-50d8-aa38-5400a26a2a3f

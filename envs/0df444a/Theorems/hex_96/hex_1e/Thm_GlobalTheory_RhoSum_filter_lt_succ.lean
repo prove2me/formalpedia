@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1e.Thm_GlobalTheory_RhoSum_filter_lt_succ
 -- name    : GlobalTheory.RhoSum.filter_lt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:04.382476+00:00
 -- url     : https://prove2.me/theorems/961e5e5f-1b1e-59b3-a140-02748a20ab74

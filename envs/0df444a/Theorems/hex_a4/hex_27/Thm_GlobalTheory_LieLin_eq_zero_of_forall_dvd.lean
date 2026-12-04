@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_27.Thm_GlobalTheory_LieLin_eq_zero_of_forall_dvd
 -- name    : GlobalTheory.LieLin.eq_zero_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:56.195485+00:00
 -- url     : https://prove2.me/theorems/a427ce6b-bfb3-5fc6-afd2-1c9aee8f3bd0

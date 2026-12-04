@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a8.Thm_GlobalTheory_T_exists_isogenous_retract_polarised_finiteExt
 -- name    : GlobalTheory.T.exists_isogenous_retract_polarised_finiteExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:57.545503+00:00
 -- url     : https://prove2.me/theorems/4da84b14-4604-575d-8bc4-f870b80c2ec8

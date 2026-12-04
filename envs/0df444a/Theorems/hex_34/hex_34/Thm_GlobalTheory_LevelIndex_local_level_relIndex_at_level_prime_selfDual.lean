@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_34.Thm_GlobalTheory_LevelIndex_local_level_relIndex_at_level_prime_selfDual
 -- name    : GlobalTheory.LevelIndex.local_level_relIndex_at_level_prime_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:08.573849+00:00
 -- url     : https://prove2.me/theorems/3434421c-c99b-5ad0-afef-8788b597aadb

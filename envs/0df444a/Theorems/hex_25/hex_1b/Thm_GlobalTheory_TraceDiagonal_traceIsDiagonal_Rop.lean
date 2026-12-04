@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1b.Thm_GlobalTheory_TraceDiagonal_traceIsDiagonal_Rop
 -- name    : GlobalTheory.TraceDiagonal.traceIsDiagonal_Rop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:07.556137+00:00
 -- url     : https://prove2.me/theorems/251b7b3c-2d4f-57e5-80b4-becce0668a5b

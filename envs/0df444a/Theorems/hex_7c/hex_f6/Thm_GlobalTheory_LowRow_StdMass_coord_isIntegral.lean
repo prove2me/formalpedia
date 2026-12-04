@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f6.Thm_GlobalTheory_LowRow_StdMass_coord_isIntegral
 -- name    : GlobalTheory.LowRow.StdMass.coord_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:46.888807+00:00
 -- url     : https://prove2.me/theorems/7cf68110-e434-5e96-83ed-d2abdecb0107

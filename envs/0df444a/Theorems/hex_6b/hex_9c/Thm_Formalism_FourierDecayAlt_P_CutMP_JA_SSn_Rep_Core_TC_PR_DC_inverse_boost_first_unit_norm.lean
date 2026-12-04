@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_DC_inverse_boost_first_unit_norm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.DC.inverse_boost_first_unit_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:39.444203+00:00
 -- url     : https://prove2.me/theorems/6b9cabf2-ad33-50d9-b892-2bb7443c535c

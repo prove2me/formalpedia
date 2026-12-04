@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ca.Thm_GlobalTheory_TowerSplit_exists_isoSplit
 -- name    : GlobalTheory.TowerSplit.exists_isoSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:30.208725+00:00
 -- url     : https://prove2.me/theorems/49cad2be-91f2-5538-8e2b-0c0f92e962d7

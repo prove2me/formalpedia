@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c0.Thm_GlobalTheory_ConjCharUnique_conjChar_unique
 -- name    : GlobalTheory.ConjCharUnique.conjChar_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:19:42.053981+00:00
 -- url     : https://prove2.me/theorems/10c0b543-ebd9-5790-9368-8095b6731788

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d2.Thm_GlobalTheory_T_pdDivGroupChart_forms_basis_and_differential
 -- name    : GlobalTheory.T.pdDivGroupChart_forms_basis_and_differential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:03.725552+00:00
 -- url     : https://prove2.me/theorems/0cd24437-a2c9-53aa-a287-bf2d1a3e3f12

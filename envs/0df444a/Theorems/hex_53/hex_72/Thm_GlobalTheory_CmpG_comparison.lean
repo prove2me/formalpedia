@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_72.Thm_GlobalTheory_CmpG_comparison
 -- name    : GlobalTheory.CmpG.comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:08:32.814501+00:00
 -- url     : https://prove2.me/theorems/53722b25-a808-5c2e-87ac-5a55d4ebb52c

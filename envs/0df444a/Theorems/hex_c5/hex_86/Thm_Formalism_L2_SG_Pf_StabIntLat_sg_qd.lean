@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_86.Thm_Formalism_L2_SG_Pf_StabIntLat_sg_qd
 -- name    : Formalism.L2.SG.Pf.StabIntLat.sg_qd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:00:33.769324+00:00
 -- url     : https://prove2.me/theorems/c586d3ca-e4b9-5e71-87df-b1bc8fb40465

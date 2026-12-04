@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b6.Thm_Formalism_L2_Forms_val_rep
 -- name    : Formalism.L2.Forms.val_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:12:10.361155+00:00
 -- url     : https://prove2.me/theorems/64b6e369-0782-5ec5-9905-c80ba6f3c290

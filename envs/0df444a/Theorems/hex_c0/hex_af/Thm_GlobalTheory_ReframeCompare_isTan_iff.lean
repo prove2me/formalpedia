@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_af.Thm_GlobalTheory_ReframeCompare_isTan_iff
 -- name    : GlobalTheory.ReframeCompare.isTan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:52.119485+00:00
 -- url     : https://prove2.me/theorems/c0afb030-78ca-5cd6-b4ef-937be5798ce6

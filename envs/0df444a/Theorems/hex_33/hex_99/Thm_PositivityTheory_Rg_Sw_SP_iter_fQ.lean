@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_99.Thm_PositivityTheory_Rg_Sw_SP_iter_fQ
 -- name    : PositivityTheory.Rg.Sw.SP.iter_fQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:01:33.300144+00:00
 -- url     : https://prove2.me/theorems/33990b9f-9716-5171-8b3d-e3a2f8c028c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_nfp_mul
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.nfp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:18.196037+00:00
 -- url     : https://prove2.me/theorems/f7cb07bd-c970-5248-9932-6899e6387319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1b.Thm_GlobalTheory_T_continuousOn_gaussNormAcrisRadius_Ico
 -- name    : GlobalTheory.T.continuousOn_gaussNormAcrisRadius_Ico
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:46.601764+00:00
 -- url     : https://prove2.me/theorems/db1b9ebe-7b57-5dd1-95a4-1507aeb1344c

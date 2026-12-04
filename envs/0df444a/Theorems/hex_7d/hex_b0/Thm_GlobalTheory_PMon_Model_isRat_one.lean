@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b0.Thm_GlobalTheory_PMon_Model_isRat_one
 -- name    : GlobalTheory.PMon.Model.isRat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:35.850982+00:00
 -- url     : https://prove2.me/theorems/7db0561e-ca36-5659-98b3-816fddd851f7

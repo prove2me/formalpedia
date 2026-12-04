@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c7.Thm_P2M_GlobalTheory_Models_EllipticModel_isUnit_curve___0992a64fd32f
 -- name    : P2M_GlobalTheory_Models_EllipticModel_isUnit_curve___0992a64fd32f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:50.130767+00:00
 -- url     : https://prove2.me/theorems/b0c7d390-3dc2-5412-966c-0f3d96ab9811

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_45.Thm_GlobalTheory_OrbitSum_muF_ball_ne_zero
 -- name    : GlobalTheory.OrbitSum.muF_ball_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:53.29218+00:00
 -- url     : https://prove2.me/theorems/2845087a-81f8-5597-987f-e1447766ac7e

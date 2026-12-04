@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f5.Thm_UpperTheory_GalS_RelW_ofN
 -- name    : UpperTheory.GalS.RelW.ofN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:35.623733+00:00
 -- url     : https://prove2.me/theorems/c0f5e442-1a49-525e-a006-b1f60983bef6

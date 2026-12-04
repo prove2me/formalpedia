@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_71.Thm_GlobalTheory_Reg_genValInj_record
 -- name    : GlobalTheory.Reg.genValInj_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:22:55.956771+00:00
 -- url     : https://prove2.me/theorems/1d716d63-bad7-5065-8c88-897c1b162ff5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_07.Thm_GlobalTheory_SecFieldCompare_secBC_iff_secBCTest
 -- name    : GlobalTheory.SecFieldCompare.secBC_iff_secBCTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:31:03.469401+00:00
 -- url     : https://prove2.me/theorems/9107f2b4-08d3-5912-97fe-26636fb405e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_GlobalTheory_Grid_card_weightX_grid
 -- name    : GlobalTheory.Grid.card_weightX_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:06:59.278721+00:00
 -- url     : https://prove2.me/theorems/75ff170e-770b-566e-ab45-acf1f436d658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_Mem_PlaceVal_exists_ext_pol
 -- name    : GlobalTheory.Mem.PlaceVal.exists_ext_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:33.42208+00:00
 -- url     : https://prove2.me/theorems/76acd9ba-8f2f-51b1-b607-1dacebe42099

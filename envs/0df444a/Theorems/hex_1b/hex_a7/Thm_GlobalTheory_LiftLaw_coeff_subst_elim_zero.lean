@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a7.Thm_GlobalTheory_LiftLaw_coeff_subst_elim_zero
 -- name    : GlobalTheory.LiftLaw.coeff_subst_elim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:48.921359+00:00
 -- url     : https://prove2.me/theorems/1ba75a2a-fd81-5d22-8c13-97fcbc92dd2e

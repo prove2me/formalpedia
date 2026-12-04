@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d6.Thm_Formalism_L2_KerInert_ISd_embV_smul
 -- name    : Formalism.L2.KerInert.ISd.embV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:47.012045+00:00
 -- url     : https://prove2.me/theorems/59d6e945-9e77-5726-8dfe-a256e1b5def7

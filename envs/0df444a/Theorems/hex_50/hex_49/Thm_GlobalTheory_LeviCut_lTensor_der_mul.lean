@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_49.Thm_GlobalTheory_LeviCut_lTensor_der_mul
 -- name    : GlobalTheory.LeviCut.lTensor_der_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:36:41.691681+00:00
 -- url     : https://prove2.me/theorems/5049e7de-cd9b-55bd-a7f8-9860e17bdfc1

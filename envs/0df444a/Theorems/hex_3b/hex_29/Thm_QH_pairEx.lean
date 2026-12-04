@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_29.Thm_QH_pairEx
 -- name    : QH.pairEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:38:29.326671+00:00
 -- url     : https://prove2.me/theorems/3b298260-c682-59e4-923f-cdce84836021

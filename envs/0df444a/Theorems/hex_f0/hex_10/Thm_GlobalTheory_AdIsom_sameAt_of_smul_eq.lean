@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_10.Thm_GlobalTheory_AdIsom_sameAt_of_smul_eq
 -- name    : GlobalTheory.AdIsom.sameAt_of_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:50.19849+00:00
 -- url     : https://prove2.me/theorems/f0106f65-515e-5e1d-9505-ca5b876343fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d6.Thm_Formalism_L2_KerInert_FrLocB_isInt_nat
 -- name    : Formalism.L2.KerInert.FrLocB.isInt_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:23.25611+00:00
 -- url     : https://prove2.me/theorems/dcd65915-ab19-5696-97bd-0ca8d93bac66

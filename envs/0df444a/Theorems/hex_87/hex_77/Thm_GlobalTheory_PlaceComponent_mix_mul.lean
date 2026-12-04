@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_77.Thm_GlobalTheory_PlaceComponent_mix_mul
 -- name    : GlobalTheory.PlaceComponent.mix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:45.08249+00:00
 -- url     : https://prove2.me/theorems/8777057b-d55e-5c9b-84e0-46757183f401

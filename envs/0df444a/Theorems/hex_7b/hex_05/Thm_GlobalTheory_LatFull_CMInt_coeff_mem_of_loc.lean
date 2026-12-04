@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_05.Thm_GlobalTheory_LatFull_CMInt_coeff_mem_of_loc
 -- name    : GlobalTheory.LatFull.CMInt.coeff_mem_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:05.594502+00:00
 -- url     : https://prove2.me/theorems/7b055a9f-0e59-5527-b59c-afbb8cece10d

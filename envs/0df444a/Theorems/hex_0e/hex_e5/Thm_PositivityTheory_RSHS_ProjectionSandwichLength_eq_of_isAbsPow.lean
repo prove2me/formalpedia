@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e5.Thm_PositivityTheory_RSHS_ProjectionSandwichLength_eq_of_isAbsPow
 -- name    : PositivityTheory.RSHS.ProjectionSandwichLength.eq_of_isAbsPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:28.282589+00:00
 -- url     : https://prove2.me/theorems/0ee5635b-c213-5d52-9616-a21545c33bed

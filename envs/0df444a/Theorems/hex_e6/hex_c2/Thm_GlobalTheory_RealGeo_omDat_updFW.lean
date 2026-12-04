@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c2.Thm_GlobalTheory_RealGeo_omDat_updFW
 -- name    : GlobalTheory.RealGeo.omDat_updFW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:48.485574+00:00
 -- url     : https://prove2.me/theorems/e6c2da32-0ec0-5e57-a087-a604ef908dc6

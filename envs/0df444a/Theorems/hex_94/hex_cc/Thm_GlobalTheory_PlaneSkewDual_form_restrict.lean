@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cc.Thm_GlobalTheory_PlaneSkewDual_form_restrict
 -- name    : GlobalTheory.PlaneSkewDual.form_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:05.081554+00:00
 -- url     : https://prove2.me/theorems/94cc4599-2301-5026-99cf-e35044c937c3

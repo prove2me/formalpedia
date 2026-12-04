@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5d.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_kappa_mem
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.kappa_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:13.371657+00:00
 -- url     : https://prove2.me/theorems/675d0fc5-7e29-5555-b721-4da92ae5d8b4

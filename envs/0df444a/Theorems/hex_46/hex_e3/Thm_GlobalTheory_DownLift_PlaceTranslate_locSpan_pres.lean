@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e3.Thm_GlobalTheory_DownLift_PlaceTranslate_locSpan_pres
 -- name    : GlobalTheory.DownLift.PlaceTranslate.locSpan_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:38.742033+00:00
 -- url     : https://prove2.me/theorems/46e33f8e-6c23-5bbe-8095-256cc03ab74c

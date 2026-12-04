@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_SabModel_datum_tate
 -- name    : GlobalTheory.CompanionTheory.Ar.SabModel.datum_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:12:08.847594+00:00
 -- url     : https://prove2.me/theorems/ba37c18e-94f9-5c9f-8e2a-48115423f2e5

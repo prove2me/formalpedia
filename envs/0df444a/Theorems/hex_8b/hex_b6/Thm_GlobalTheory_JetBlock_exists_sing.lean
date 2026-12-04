@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b6.Thm_GlobalTheory_JetBlock_exists_sing
 -- name    : GlobalTheory.JetBlock.exists_sing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:50.786567+00:00
 -- url     : https://prove2.me/theorems/8bb62c9f-37c7-570b-8267-05d79e8f51e8

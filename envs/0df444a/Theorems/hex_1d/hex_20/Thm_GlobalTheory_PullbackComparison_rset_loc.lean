@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_20.Thm_GlobalTheory_PullbackComparison_rset_loc
 -- name    : GlobalTheory.PullbackComparison.rset_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:37.793179+00:00
 -- url     : https://prove2.me/theorems/1d20ac85-4c4c-54d6-8c2c-87a187c031db

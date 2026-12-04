@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_PB_num_sub_num
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.num_sub_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:38:13.177293+00:00
 -- url     : https://prove2.me/theorems/b9ad9765-5e32-529d-8cfe-ec7edf9c43ee

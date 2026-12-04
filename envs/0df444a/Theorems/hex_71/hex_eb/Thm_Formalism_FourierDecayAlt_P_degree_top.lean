@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_eb.Thm_Formalism_FourierDecayAlt_P_degree_top
 -- name    : Formalism.FourierDecayAlt.P.degree_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:25:09.537203+00:00
 -- url     : https://prove2.me/theorems/71eb08e2-3cd3-58cb-9630-3f5f6a4f5786

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1c.Thm_GlobalTheory_WigSh_exists_wigMap_chain_lowering
 -- name    : GlobalTheory.WigSh.exists_wigMap_chain_lowering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:30:14.73371+00:00
 -- url     : https://prove2.me/theorems/881ce7df-39dc-4829-b249-70b63951dae5

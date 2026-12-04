@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2b.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho___Lam_efe15a8938a6
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho___Lam_efe15a8938a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:39.802857+00:00
 -- url     : https://prove2.me/theorems/9e2b6318-5252-5307-8b7f-e95d32c1b14b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6b.Thm_GlobalTheory_LeviCut_nablaBdd_rename_eq_rowAct
 -- name    : GlobalTheory.LeviCut.nablaBdd_rename_eq_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:39.698739+00:00
 -- url     : https://prove2.me/theorems/5c6b91bc-3acd-5b79-9218-bf26504731d0

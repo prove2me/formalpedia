@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d1.Thm_GlobalTheory_LvT_Built_Model_KerInh_mv_act
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.mv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:00.851501+00:00
 -- url     : https://prove2.me/theorems/23d16115-7a78-5698-b20a-500603eb90d3

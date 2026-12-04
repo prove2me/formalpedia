@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f8.Thm_GlobalTheory_PlaceDecomp_decomp
 -- name    : GlobalTheory.PlaceDecomp.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:08.798061+00:00
 -- url     : https://prove2.me/theorems/f5f8d168-64eb-5de2-8651-b62c6b6b1b82

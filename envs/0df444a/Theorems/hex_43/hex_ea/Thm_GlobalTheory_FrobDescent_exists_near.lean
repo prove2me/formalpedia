@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ea.Thm_GlobalTheory_FrobDescent_exists_near
 -- name    : GlobalTheory.FrobDescent.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:11.371137+00:00
 -- url     : https://prove2.me/theorems/43ea9b7f-500e-5d77-bdda-62f0e535521e

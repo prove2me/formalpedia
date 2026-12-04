@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2c.Thm_GlobalTheory_ArtinSchreierTilt_mem_OC
 -- name    : GlobalTheory.ArtinSchreierTilt.mem_OC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:31.133814+00:00
 -- url     : https://prove2.me/theorems/132c2e32-1193-5660-a3c9-04370e33ad33

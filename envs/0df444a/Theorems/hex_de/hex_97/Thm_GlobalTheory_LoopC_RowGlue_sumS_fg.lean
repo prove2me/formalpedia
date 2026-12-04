@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_97.Thm_GlobalTheory_LoopC_RowGlue_sumS_fg
 -- name    : GlobalTheory.LoopC.RowGlue.sumS_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:50.464484+00:00
 -- url     : https://prove2.me/theorems/de97454f-bb4e-5cac-9215-392fa87ccc8a

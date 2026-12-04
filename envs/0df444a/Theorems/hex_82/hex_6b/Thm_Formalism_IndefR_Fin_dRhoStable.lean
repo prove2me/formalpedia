@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6b.Thm_Formalism_IndefR_Fin_dRhoStable
 -- name    : Formalism.IndefR.Fin.dRhoStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:23:13.99106+00:00
 -- url     : https://prove2.me/theorems/826b1422-83ee-5269-b3e0-a2c679f391d7

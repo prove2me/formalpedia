@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_83.Thm_GlobalTheory_PsCo_PcEF_UF_irrepAveragesFinDimSmooth_of_kTypes_and_polyAverages
 -- name    : GlobalTheory.PsCo.PcEF.UF.irrepAveragesFinDimSmooth_of_kTypes_and_polyAverages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:54:24.722368+00:00
 -- url     : https://prove2.me/theorems/a08326c0-fd6c-5a1b-a08f-851e6031c628

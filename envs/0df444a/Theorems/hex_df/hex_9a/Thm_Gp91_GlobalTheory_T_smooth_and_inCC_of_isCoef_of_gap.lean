@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9a.Thm_Gp91_GlobalTheory_T_smooth_and_inCC_of_isCoef_of_gap
 -- name    : Gp91.GlobalTheory.T.smooth_and_inCC_of_isCoef_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:45:09.11071+00:00
 -- url     : https://prove2.me/theorems/df9a5476-9b84-5377-af7a-222c2421135b

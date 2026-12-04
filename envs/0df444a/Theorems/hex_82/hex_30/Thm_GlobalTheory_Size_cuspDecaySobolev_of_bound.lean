@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_30.Thm_GlobalTheory_Size_cuspDecaySobolev_of_bound
 -- name    : GlobalTheory.Size.cuspDecaySobolev_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:07:28.546221+00:00
 -- url     : https://prove2.me/theorems/823012be-9bb1-56e3-adde-f157fd9f2031

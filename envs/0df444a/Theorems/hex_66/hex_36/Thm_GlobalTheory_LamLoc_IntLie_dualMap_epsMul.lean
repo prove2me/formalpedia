@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_36.Thm_GlobalTheory_LamLoc_IntLie_dualMap_epsMul
 -- name    : GlobalTheory.LamLoc.IntLie.dualMap_epsMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:41.808798+00:00
 -- url     : https://prove2.me/theorems/66362a4c-5f78-549b-b669-84a009d8d3e4

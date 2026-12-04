@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bc.Thm_GlobalTheory_LevelRigid_schDom_spec_map
 -- name    : GlobalTheory.LevelRigid.schDom_spec_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:46.477383+00:00
 -- url     : https://prove2.me/theorems/97bc688f-5597-5b5c-8dd2-98215d696eb6

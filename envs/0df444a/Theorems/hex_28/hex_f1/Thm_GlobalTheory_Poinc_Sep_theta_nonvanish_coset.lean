@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f1.Thm_GlobalTheory_Poinc_Sep_theta_nonvanish_coset
 -- name    : GlobalTheory.Poinc.Sep.theta_nonvanish_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:25.485848+00:00
 -- url     : https://prove2.me/theorems/28f13c43-3baf-5070-b9ae-4dcd4448bf4c

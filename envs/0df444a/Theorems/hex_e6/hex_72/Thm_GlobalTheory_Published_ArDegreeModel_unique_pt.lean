@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_72.Thm_GlobalTheory_Published_ArDegreeModel_unique_pt
 -- name    : GlobalTheory.Published.ArDegreeModel.unique_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:42.718659+00:00
 -- url     : https://prove2.me/theorems/e6720d76-cad7-5365-bba7-5e481d20f739

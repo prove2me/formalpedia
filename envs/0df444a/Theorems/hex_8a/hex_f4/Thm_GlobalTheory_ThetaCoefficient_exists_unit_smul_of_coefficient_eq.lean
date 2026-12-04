@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f4.Thm_GlobalTheory_ThetaCoefficient_exists_unit_smul_of_coefficient_eq
 -- name    : GlobalTheory.ThetaCoefficient.exists_unit_smul_of_coefficient_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:33:02.285509+00:00
 -- url     : https://prove2.me/theorems/8af48d92-cfa8-5551-addd-fb821dfd94ac

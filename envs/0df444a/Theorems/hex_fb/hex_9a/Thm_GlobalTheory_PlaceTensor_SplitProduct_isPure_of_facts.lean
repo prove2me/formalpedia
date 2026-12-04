@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9a.Thm_GlobalTheory_PlaceTensor_SplitProduct_isPure_of_facts
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.isPure_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:06.648484+00:00
 -- url     : https://prove2.me/theorems/fb9aaea5-8b6f-56e7-b42c-44d7aefa473a

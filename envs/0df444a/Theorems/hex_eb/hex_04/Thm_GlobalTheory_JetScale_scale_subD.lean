@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_04.Thm_GlobalTheory_JetScale_scale_subD
 -- name    : GlobalTheory.JetScale.scale_subD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:45.334568+00:00
 -- url     : https://prove2.me/theorems/eb046eac-1353-5447-b29f-612a4a1062e8

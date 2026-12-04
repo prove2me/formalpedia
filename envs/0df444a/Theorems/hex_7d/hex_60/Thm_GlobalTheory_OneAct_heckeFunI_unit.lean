@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_60.Thm_GlobalTheory_OneAct_heckeFunI_unit
 -- name    : GlobalTheory.OneAct.heckeFunI_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:11.580887+00:00
 -- url     : https://prove2.me/theorems/7d608677-137b-5ec3-b0b1-8879c6ebba80

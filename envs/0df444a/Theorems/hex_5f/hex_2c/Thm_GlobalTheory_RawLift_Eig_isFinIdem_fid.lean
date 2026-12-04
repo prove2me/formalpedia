@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_RawLift_Eig_isFinIdem_fid
 -- name    : GlobalTheory.RawLift.Eig.isFinIdem_fid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:28.123569+00:00
 -- url     : https://prove2.me/theorems/5f2c14d3-801b-5143-b7fb-a70b7a724bb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0e.Thm_GlobalTheory_RealInhabitant_isUnit_three_subalgebra
 -- name    : GlobalTheory.RealInhabitant.isUnit_three_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:01:01.869975+00:00
 -- url     : https://prove2.me/theorems/a40e2ada-14d9-5edb-93ab-8320ea65cb33

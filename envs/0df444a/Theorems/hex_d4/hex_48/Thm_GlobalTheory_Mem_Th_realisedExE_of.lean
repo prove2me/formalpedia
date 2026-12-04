@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_48.Thm_GlobalTheory_Mem_Th_realisedExE_of
 -- name    : GlobalTheory.Mem.Th.realisedExE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:20:41.431889+00:00
 -- url     : https://prove2.me/theorems/d44864b7-d599-5cf5-a036-1115e5bc1465

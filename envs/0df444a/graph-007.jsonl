@@ -50963,7 +50963,7 @@
 {"parent": "ExtraConsensus.Sublinear.lemma_3_1", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "ExtraConsensus.Sublinear.lemma_3_2", "child": "ExtraConsensus_Linear_Model", "via": ["solution"]}
 {"parent": "ExtraConsensus.Sublinear.lemma_3_2", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
-{"parent": "ExtraConsensus.Sublinear.proposition_2_1", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
+{"parent": "ExtraConsensus.Sublinear.proposition_2_1", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.proposition_2_2", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.proposition_3_4", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.theorem_3_3", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}

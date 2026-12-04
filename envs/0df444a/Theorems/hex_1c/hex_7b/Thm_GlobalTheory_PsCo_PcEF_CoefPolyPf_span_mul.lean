@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7b.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_span_mul
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.span_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:40:58.775129+00:00
 -- url     : https://prove2.me/theorems/1c7b0bd3-dc2c-5ebd-a2e9-8ca642737ca3

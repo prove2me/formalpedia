@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_26.Thm_GlobalTheory_PeakWeight_pole
 -- name    : GlobalTheory.PeakWeight.pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:00.372493+00:00
 -- url     : https://prove2.me/theorems/f326e80c-4ff2-5e69-acc4-e456b21d334f

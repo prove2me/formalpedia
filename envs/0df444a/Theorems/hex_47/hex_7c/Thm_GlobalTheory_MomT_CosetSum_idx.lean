@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7c.Thm_GlobalTheory_MomT_CosetSum_idx
 -- name    : GlobalTheory.MomT.CosetSum.idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:39:42.193122+00:00
 -- url     : https://prove2.me/theorems/477cc1cc-dd14-5115-953d-4772d3a67499

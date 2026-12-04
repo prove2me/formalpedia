@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_56.Thm_GlobalTheory_Mem_R3_DefLatBC_defLat_of_blockBC
 -- name    : GlobalTheory.Mem.R3.DefLatBC.defLat_of_blockBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:52.272701+00:00
 -- url     : https://prove2.me/theorems/1d56f393-9b1b-58fd-ae68-cf2bcfb6b0da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_51.Thm_GlobalTheory_IsotConjFix_range_equivariantMap_stable
 -- name    : GlobalTheory.IsotConjFix.range_equivariantMap_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:08.892481+00:00
 -- url     : https://prove2.me/theorems/0651ca63-e72d-5e18-ae13-7b52ac81fde8

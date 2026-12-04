@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_df.Thm_GlobalTheory_KapRed_upperLeftBlock_eq_one_iff_of_mem_blockTri
 -- name    : GlobalTheory.KapRed.upperLeftBlock_eq_one_iff_of_mem_blockTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:44.822568+00:00
 -- url     : https://prove2.me/theorems/00dfbf45-f980-5352-b81d-8cca52efae9e

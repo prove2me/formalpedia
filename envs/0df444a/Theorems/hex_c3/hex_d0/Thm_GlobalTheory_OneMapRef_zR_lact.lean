@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d0.Thm_GlobalTheory_OneMapRef_zR_lact
 -- name    : GlobalTheory.OneMapRef.zR_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:11.008816+00:00
 -- url     : https://prove2.me/theorems/c3d01b97-9f78-500a-94c2-15a47996089a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_91.Thm_GlobalTheory_QhtUnip_heis_rel
 -- name    : GlobalTheory.QhtUnip.heis_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:03.917573+00:00
 -- url     : https://prove2.me/theorems/d99180ac-b4ac-537e-ba49-6b5852f3ad28

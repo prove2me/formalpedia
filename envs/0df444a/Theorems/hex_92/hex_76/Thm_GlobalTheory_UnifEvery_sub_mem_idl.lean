@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_GlobalTheory_UnifEvery_sub_mem_idl
 -- name    : GlobalTheory.UnifEvery.sub_mem_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:11:05.327247+00:00
 -- url     : https://prove2.me/theorems/9276254e-a3b6-5e4f-a90d-b2f157675b63

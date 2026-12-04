@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_35.Thm_GlobalTheory_QhtUnip_isUnit_det_incM_basQ
 -- name    : GlobalTheory.QhtUnip.isUnit_det_incM_basQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:37.749824+00:00
 -- url     : https://prove2.me/theorems/1c353cce-6937-5101-94e2-674ab32f4236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_tensOp_sum
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.tensOp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:47.939852+00:00
 -- url     : https://prove2.me/theorems/ce0893be-3000-5f18-9ac5-a0b77ee4312f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1a.Thm_GlobalTheory_Proof_WeightSequenceEntries_blockBound_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.blockBound_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:52.578551+00:00
 -- url     : https://prove2.me/theorems/0b1a2d97-4bbe-52a8-9aa2-6221bcc40767

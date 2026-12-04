@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_32.Thm_GlobalTheory_LamLoc_univFrame_borelPairs
 -- name    : GlobalTheory.LamLoc.univFrame_borelPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:33.033797+00:00
 -- url     : https://prove2.me/theorems/ce3270d8-96f7-5ed9-a939-a5387def9017

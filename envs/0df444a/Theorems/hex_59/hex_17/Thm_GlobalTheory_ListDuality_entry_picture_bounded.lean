@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_17.Thm_GlobalTheory_ListDuality_entry_picture_bounded
 -- name    : GlobalTheory.ListDuality.entry_picture_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:35:12.354509+00:00
 -- url     : https://prove2.me/theorems/59175168-5768-5ac0-a501-b9fa2de7f34d

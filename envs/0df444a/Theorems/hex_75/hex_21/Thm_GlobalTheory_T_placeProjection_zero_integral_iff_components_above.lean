@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_21.Thm_GlobalTheory_T_placeProjection_zero_integral_iff_components_above
 -- name    : GlobalTheory.T.placeProjection_zero_integral_iff_components_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:06.379836+00:00
 -- url     : https://prove2.me/theorems/752134de-85c3-5104-9c6e-dfb7c56f4ebc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_72.Thm_GlobalTheory_InertLocSurj_compAt_conjAL
 -- name    : GlobalTheory.InertLocSurj.compAt_conjAL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:01.015785+00:00
 -- url     : https://prove2.me/theorems/a472def0-9d7c-5655-b71b-5b102b254743

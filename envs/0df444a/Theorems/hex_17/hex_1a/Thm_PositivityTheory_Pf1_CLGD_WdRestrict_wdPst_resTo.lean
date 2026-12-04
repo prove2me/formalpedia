@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1a.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdPst_resTo
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdPst_resTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:41:59.457658+00:00
 -- url     : https://prove2.me/theorems/171a6354-c466-507e-904a-69fd3fd9e61a

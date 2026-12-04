@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cb.Thm_GlobalTheory_St_mExists_holds
 -- name    : GlobalTheory.St.mExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:30:11.393875+00:00
 -- url     : https://prove2.me/theorems/46cb7a1e-eef5-568e-87de-bf22964a7499

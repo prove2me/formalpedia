@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_49.Thm_Formalism_FourierDecayAlt_P_HaarMassHermitianCurvature_towerAt
 -- name    : Formalism.FourierDecayAlt.P.HaarMassHermitianCurvature.towerAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:15:38.474851+00:00
 -- url     : https://prove2.me/theorems/09496f20-8c1e-5f5c-a393-3a0abef0468c

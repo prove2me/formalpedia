@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4f.Thm_GlobalTheory_PSer_tilt_isAlgClosed_and_unitBall
 -- name    : GlobalTheory.PSer.tilt_isAlgClosed_and_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:26.839512+00:00
 -- url     : https://prove2.me/theorems/964f2dec-696f-54b6-a81d-cd17562c5762

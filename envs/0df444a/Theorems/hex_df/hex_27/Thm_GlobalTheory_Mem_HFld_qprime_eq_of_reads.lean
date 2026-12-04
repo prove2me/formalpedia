@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_Mem_HFld_qprime_eq_of_reads
 -- name    : GlobalTheory.Mem.HFld.qprime_eq_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:52.563798+00:00
 -- url     : https://prove2.me/theorems/df27b1e5-e990-5a86-9b98-6128677ca744

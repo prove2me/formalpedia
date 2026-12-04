@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6b.Thm_GlobalTheory_PdvKm_frameWeightPolyDivByDet_proof
 -- name    : GlobalTheory.PdvKm.frameWeightPolyDivByDet_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:09:03.940771+00:00
 -- url     : https://prove2.me/theorems/e46b5e53-5d8c-5144-a40d-8cd93b1ba83c

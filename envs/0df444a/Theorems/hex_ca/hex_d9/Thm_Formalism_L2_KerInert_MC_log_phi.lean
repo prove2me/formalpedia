@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d9.Thm_Formalism_L2_KerInert_MC_log_phi
 -- name    : Formalism.L2.KerInert.MC.log_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:04:11.680794+00:00
 -- url     : https://prove2.me/theorems/cad94b27-2dfb-50ee-8bc9-f1927ca1421e

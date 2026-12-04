@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_68.Thm_GlobalTheory_Proof_ConjugateTransposeMajorant_HZ_eq
 -- name    : GlobalTheory.Proof.ConjugateTransposeMajorant.HZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:00.985321+00:00
 -- url     : https://prove2.me/theorems/7d68ed78-413f-57ac-b691-253f592ddb37

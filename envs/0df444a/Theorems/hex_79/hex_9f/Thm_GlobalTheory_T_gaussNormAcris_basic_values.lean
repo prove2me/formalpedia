@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9f.Thm_GlobalTheory_T_gaussNormAcris_basic_values
 -- name    : GlobalTheory.T.gaussNormAcris_basic_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:31:58.111043+00:00
 -- url     : https://prove2.me/theorems/799fe9b1-c37e-5a07-93fd-e046f44a4b69

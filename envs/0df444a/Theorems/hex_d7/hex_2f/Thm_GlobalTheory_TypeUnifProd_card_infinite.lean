@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2f.Thm_GlobalTheory_TypeUnifProd_card_infinite
 -- name    : GlobalTheory.TypeUnifProd.card_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:36.562989+00:00
 -- url     : https://prove2.me/theorems/d72f6510-65b9-59e3-8986-145727f54ae8

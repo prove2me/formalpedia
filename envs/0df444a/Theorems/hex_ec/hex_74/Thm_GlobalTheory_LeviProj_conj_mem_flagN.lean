@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_74.Thm_GlobalTheory_LeviProj_conj_mem_flagN
 -- name    : GlobalTheory.LeviProj.conj_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:50.33412+00:00
 -- url     : https://prove2.me/theorems/ec74a482-b9fa-56a8-8078-bb58321cd123

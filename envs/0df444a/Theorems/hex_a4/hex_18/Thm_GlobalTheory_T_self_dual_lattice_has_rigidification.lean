@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_18.Thm_GlobalTheory_T_self_dual_lattice_has_rigidification
 -- name    : GlobalTheory.T.self_dual_lattice_has_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:28.31518+00:00
 -- url     : https://prove2.me/theorems/a4187117-f289-5e04-bb4b-a88313fc42f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e4.Thm_GlobalTheory_TypeUnifProd_main
 -- name    : GlobalTheory.TypeUnifProd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:22.159147+00:00
 -- url     : https://prove2.me/theorems/61e4d26c-6c93-583d-96ca-dd5f8bf79088

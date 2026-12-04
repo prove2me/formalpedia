@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_GlobalTheory_PMon_Extract_abstract
 -- name    : GlobalTheory.PMon.Extract.abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:41:42.732904+00:00
 -- url     : https://prove2.me/theorems/7b44a4cb-26be-5ba4-bc7c-17602bed2f63

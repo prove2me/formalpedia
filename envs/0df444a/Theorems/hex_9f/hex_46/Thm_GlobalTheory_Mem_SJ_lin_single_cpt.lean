@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_46.Thm_GlobalTheory_Mem_SJ_lin_single_cpt
 -- name    : GlobalTheory.Mem.SJ.lin_single_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:05.929552+00:00
 -- url     : https://prove2.me/theorems/9f465f34-514c-51a1-87cf-33d3a5ca8182

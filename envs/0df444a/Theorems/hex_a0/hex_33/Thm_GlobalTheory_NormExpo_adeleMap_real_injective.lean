@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_33.Thm_GlobalTheory_NormExpo_adeleMap_real_injective
 -- name    : GlobalTheory.NormExpo.adeleMap_real_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:54:02.102772+00:00
 -- url     : https://prove2.me/theorems/a03377b7-8c0e-5047-ba21-47081abc3124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7e.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_GaussEsym_esymm_add
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.GaussEsym.esymm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:52.373915+00:00
 -- url     : https://prove2.me/theorems/6c7e07eb-6a2d-5ebd-b9c9-5f20428c436b

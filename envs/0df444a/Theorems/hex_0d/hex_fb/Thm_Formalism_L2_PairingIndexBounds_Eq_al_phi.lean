@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fb.Thm_Formalism_L2_PairingIndexBounds_Eq_al_phi
 -- name    : Formalism.L2.PairingIndexBounds.Eq.al_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:40.747748+00:00
 -- url     : https://prove2.me/theorems/0dfb8e73-933f-59d2-8a98-ab9038c19aba

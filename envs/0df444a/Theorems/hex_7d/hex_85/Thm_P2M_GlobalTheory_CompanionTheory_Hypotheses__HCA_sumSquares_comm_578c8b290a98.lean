@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_85.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_sumSquares_comm_578c8b290a98
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_sumSquares_comm_578c8b290a98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:04:53.496786+00:00
 -- url     : https://prove2.me/theorems/7d85e0a1-92a1-577c-b24e-98943ed1d60a

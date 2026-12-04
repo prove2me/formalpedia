@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2b.Thm_GlobalTheory_NL_QuoFree_QQ_pow_map_ne
 -- name    : GlobalTheory.NL.QuoFree.QQ_pow_map_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:28.209554+00:00
 -- url     : https://prove2.me/theorems/cf2b6990-baa3-5094-b350-a9c3a972bc4b

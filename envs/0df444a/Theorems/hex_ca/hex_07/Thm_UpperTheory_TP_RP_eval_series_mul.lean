@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_07.Thm_UpperTheory_TP_RP_eval_series_mul
 -- name    : UpperTheory.TP.RP.eval_series_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:57.434269+00:00
 -- url     : https://prove2.me/theorems/ca070755-4f34-5c0c-8ba7-dbe04a6ce158

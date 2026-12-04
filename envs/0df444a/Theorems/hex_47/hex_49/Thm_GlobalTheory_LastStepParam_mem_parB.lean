@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_49.Thm_GlobalTheory_LastStepParam_mem_parB
 -- name    : GlobalTheory.LastStepParam.mem_parB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:30.484097+00:00
 -- url     : https://prove2.me/theorems/474969d7-3e9e-5fcf-9784-7f6ae079de47

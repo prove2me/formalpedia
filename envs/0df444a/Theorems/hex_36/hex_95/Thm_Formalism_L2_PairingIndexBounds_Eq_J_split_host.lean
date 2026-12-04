@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_95.Thm_Formalism_L2_PairingIndexBounds_Eq_J_split_host
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.split_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:18:01.596532+00:00
 -- url     : https://prove2.me/theorems/369515d8-cd78-581d-9812-3173c4ea7198

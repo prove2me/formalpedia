@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_25.Thm_Gp91_GlobalTheory_T_isIsoB_sqrt_fdeg_smul_of_gap
 -- name    : Gp91.GlobalTheory.T.isIsoB_sqrt_fdeg_smul_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:09:24.019229+00:00
 -- url     : https://prove2.me/theorems/5a255f13-35f9-5e12-870e-d9379443fcaf

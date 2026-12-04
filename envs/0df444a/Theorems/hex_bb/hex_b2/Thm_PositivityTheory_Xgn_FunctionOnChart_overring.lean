@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b2.Thm_PositivityTheory_Xgn_FunctionOnChart_overring
 -- name    : PositivityTheory.Xgn.FunctionOnChart.overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:46.233485+00:00
 -- url     : https://prove2.me/theorems/bbb2d1ff-23d1-58e4-ac15-e37f2bb9c2bf

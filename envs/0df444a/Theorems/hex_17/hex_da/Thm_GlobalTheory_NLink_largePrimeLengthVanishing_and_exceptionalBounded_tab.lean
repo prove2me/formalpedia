@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_da.Thm_GlobalTheory_NLink_largePrimeLengthVanishing_and_exceptionalBounded_tab
 -- name    : GlobalTheory.NLink.largePrimeLengthVanishing_and_exceptionalBounded_tab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:27.592872+00:00
 -- url     : https://prove2.me/theorems/17da9cd2-cee5-521f-b5a5-542761f781d5

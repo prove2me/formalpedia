@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6a.Thm_GlobalTheory_Mem_HostFrames_unitFrame_V
 -- name    : GlobalTheory.Mem.HostFrames.unitFrame_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:42.496802+00:00
 -- url     : https://prove2.me/theorems/796a6d67-ee4f-51ce-9684-2b93a82b4a1f

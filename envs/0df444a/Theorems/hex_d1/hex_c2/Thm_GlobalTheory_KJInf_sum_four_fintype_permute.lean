@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c2.Thm_GlobalTheory_KJInf_sum_four_fintype_permute
 -- name    : GlobalTheory.KJInf.sum_four_fintype_permute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:24.738771+00:00
 -- url     : https://prove2.me/theorems/d1c226c7-de94-5ae0-b9f2-b30e5c071ded

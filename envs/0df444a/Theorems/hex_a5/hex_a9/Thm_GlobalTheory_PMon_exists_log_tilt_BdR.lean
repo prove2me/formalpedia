@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a9.Thm_GlobalTheory_PMon_exists_log_tilt_BdR
 -- name    : GlobalTheory.PMon.exists_log_tilt_BdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:29.988812+00:00
 -- url     : https://prove2.me/theorems/a5a95c8b-8e3c-5c00-8a9a-d88ef1e9481d

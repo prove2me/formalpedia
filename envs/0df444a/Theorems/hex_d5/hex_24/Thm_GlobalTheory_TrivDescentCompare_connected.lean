@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_GlobalTheory_TrivDescentCompare_connected
 -- name    : GlobalTheory.TrivDescentCompare.connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:45.590907+00:00
 -- url     : https://prove2.me/theorems/d5248962-d3d3-506f-94c4-d969c294676b

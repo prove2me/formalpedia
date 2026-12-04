@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ee.Thm_P2M_GlobalTheory_HWL_IoComm_transfer___4566e600e325
 -- name    : P2M_GlobalTheory_HWL_IoComm_transfer___4566e600e325
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:41.741477+00:00
 -- url     : https://prove2.me/theorems/58ee133c-1b58-522b-a60c-cbb5c1c17626

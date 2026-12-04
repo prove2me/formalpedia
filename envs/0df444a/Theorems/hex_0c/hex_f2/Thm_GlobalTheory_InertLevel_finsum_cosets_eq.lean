@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f2.Thm_GlobalTheory_InertLevel_finsum_cosets_eq
 -- name    : GlobalTheory.InertLevel.finsum_cosets_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:55:36.577866+00:00
 -- url     : https://prove2.me/theorems/0cf287df-2e59-5a0d-967f-0bd27ea7f108

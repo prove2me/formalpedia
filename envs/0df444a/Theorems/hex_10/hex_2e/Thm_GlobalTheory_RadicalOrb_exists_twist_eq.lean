@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2e.Thm_GlobalTheory_RadicalOrb_exists_twist_eq
 -- name    : GlobalTheory.RadicalOrb.exists_twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:55.086074+00:00
 -- url     : https://prove2.me/theorems/102e8e77-3479-5dc6-9119-12b6b3e599be

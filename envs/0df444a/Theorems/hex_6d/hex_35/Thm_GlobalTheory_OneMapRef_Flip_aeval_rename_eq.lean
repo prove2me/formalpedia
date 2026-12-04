@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_35.Thm_GlobalTheory_OneMapRef_Flip_aeval_rename_eq
 -- name    : GlobalTheory.OneMapRef.Flip.aeval_rename_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:43.472624+00:00
 -- url     : https://prove2.me/theorems/6d35e11a-dffa-5c7e-8579-7fbd1c56b357

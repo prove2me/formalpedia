@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e5.Thm_GlobalTheory_PeriodTransport_seam_lattices
 -- name    : GlobalTheory.PeriodTransport.seam_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:36:23.686722+00:00
 -- url     : https://prove2.me/theorems/24e5d33c-bdab-561b-9d31-01f98ce8092e

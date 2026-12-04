@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_09.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_pullCubDescent
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.pullCubDescent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:58:20.388878+00:00
 -- url     : https://prove2.me/theorems/3d09108e-be76-5055-85bf-9f6f51b68df1

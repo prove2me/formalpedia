@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_72.Thm_GlobalTheory_T_existsUnique_hasPAdicPowerSeriesValue_of_diffCoeffs
 -- name    : GlobalTheory.T.existsUnique_hasPAdicPowerSeriesValue_of_diffCoeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:19:42.264494+00:00
 -- url     : https://prove2.me/theorems/81727688-4aa3-5a11-9b94-f2a9e99006c2

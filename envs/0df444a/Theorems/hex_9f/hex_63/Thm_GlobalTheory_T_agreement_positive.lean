@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_63.Thm_GlobalTheory_T_agreement_positive
 -- name    : GlobalTheory.T.agreement_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:23.901715+00:00
 -- url     : https://prove2.me/theorems/9f63fc81-2a33-5203-98e7-510335a68b12

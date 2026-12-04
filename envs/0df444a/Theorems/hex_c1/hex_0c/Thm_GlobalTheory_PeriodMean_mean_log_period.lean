@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0c.Thm_GlobalTheory_PeriodMean_mean_log_period
 -- name    : GlobalTheory.PeriodMean.mean_log_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:29:04.990737+00:00
 -- url     : https://prove2.me/theorems/c10c1953-baae-5b7a-8a69-22c6aab1d2ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7d.Thm_GlobalTheory_coeff_subst_restrict_sum
 -- name    : GlobalTheory.coeff_subst_restrict_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:34.671551+00:00
 -- url     : https://prove2.me/theorems/077d21c8-f441-571f-89c2-be9575861d69

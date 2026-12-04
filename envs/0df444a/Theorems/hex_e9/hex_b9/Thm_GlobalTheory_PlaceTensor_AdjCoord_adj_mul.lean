@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b9.Thm_GlobalTheory_PlaceTensor_AdjCoord_adj_mul
 -- name    : GlobalTheory.PlaceTensor.AdjCoord.adj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:45.889136+00:00
 -- url     : https://prove2.me/theorems/e9b9bcec-6fc0-55da-99c0-ac60a9e936f3

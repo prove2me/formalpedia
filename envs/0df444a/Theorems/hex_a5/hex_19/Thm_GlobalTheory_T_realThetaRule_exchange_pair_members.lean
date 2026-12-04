@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_19.Thm_GlobalTheory_T_realThetaRule_exchange_pair_members
 -- name    : GlobalTheory.T.realThetaRule_exchange_pair_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:20.956118+00:00
 -- url     : https://prove2.me/theorems/a5194618-0baf-5eb3-918a-d49d0e212233

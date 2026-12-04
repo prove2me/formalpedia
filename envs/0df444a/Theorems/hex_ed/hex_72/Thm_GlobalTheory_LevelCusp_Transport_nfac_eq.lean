@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_72.Thm_GlobalTheory_LevelCusp_Transport_nfac_eq
 -- name    : GlobalTheory.LevelCusp.Transport.nfac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:33.667803+00:00
 -- url     : https://prove2.me/theorems/ed72d789-bce3-56d6-9559-1840c39b0a90

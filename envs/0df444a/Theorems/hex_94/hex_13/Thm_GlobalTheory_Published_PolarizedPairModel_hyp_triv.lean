@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_13.Thm_GlobalTheory_Published_PolarizedPairModel_hyp_triv
 -- name    : GlobalTheory.Published.PolarizedPairModel.hyp_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:49:09.46286+00:00
 -- url     : https://prove2.me/theorems/941396ae-23fb-502e-b9d9-fd2626f2514d

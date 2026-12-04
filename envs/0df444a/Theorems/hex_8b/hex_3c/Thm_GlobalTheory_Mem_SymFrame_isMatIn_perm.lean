@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3c.Thm_GlobalTheory_Mem_SymFrame_isMatIn_perm
 -- name    : GlobalTheory.Mem.SymFrame.isMatIn_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:22:16.583481+00:00
 -- url     : https://prove2.me/theorems/8b3c5689-ef39-582a-9a17-66eb10ad0b17

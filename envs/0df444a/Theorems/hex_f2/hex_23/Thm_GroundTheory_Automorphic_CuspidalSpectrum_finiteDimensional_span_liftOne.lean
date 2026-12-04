@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_23.Thm_GroundTheory_Automorphic_CuspidalSpectrum_finiteDimensional_span_liftOne
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.finiteDimensional_span_liftOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:22.800482+00:00
 -- url     : https://prove2.me/theorems/f223d24a-44e7-5268-98d9-79378344bfc0

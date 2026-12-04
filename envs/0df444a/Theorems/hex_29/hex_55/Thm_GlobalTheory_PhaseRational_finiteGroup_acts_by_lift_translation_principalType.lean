@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_55.Thm_GlobalTheory_PhaseRational_finiteGroup_acts_by_lift_translation_principalType
 -- name    : GlobalTheory.PhaseRational.finiteGroup_acts_by_lift_translation_principalType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:28.890608+00:00
 -- url     : https://prove2.me/theorems/295564fb-521a-50d8-a6a4-c34d5cf4811a

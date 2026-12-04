@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0f.Thm_GlobalTheory_OneMapAllCompare_ties_of_pins
 -- name    : GlobalTheory.OneMapAllCompare.ties_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:45:36.484418+00:00
 -- url     : https://prove2.me/theorems/250f124b-b2d4-5dcd-bf53-4e66e94942fd

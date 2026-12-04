@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_43.Thm_GlobalTheory_PlaneSU_det_qm
 -- name    : GlobalTheory.PlaneSU.det_qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:36.24848+00:00
 -- url     : https://prove2.me/theorems/10432422-8ad8-56f5-a320-e47e3155796c

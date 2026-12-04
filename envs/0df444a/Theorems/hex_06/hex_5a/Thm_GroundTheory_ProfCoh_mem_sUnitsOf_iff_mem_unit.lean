@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_GroundTheory_ProfCoh_mem_sUnitsOf_iff_mem_unit
 -- name    : GroundTheory.ProfCoh.mem_sUnitsOf_iff_mem_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:37.873076+00:00
 -- url     : https://prove2.me/theorems/065ac467-03ce-5fe5-a27e-5c6379e1bba8

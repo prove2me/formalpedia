@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f2.Thm_GlobalTheory_Mem_SRe_levelMatch_reTr
 -- name    : GlobalTheory.Mem.SRe.levelMatch_reTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:33.706116+00:00
 -- url     : https://prove2.me/theorems/6df28150-cb7d-5252-b83d-d31f081b984e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_df.Thm_PositivityTheory_HtPt_Ce_geompf_tan
 -- name    : PositivityTheory.HtPt.Ce.geompf_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:20:09.280477+00:00
 -- url     : https://prove2.me/theorems/8ddfbb53-be19-5430-9460-e3cb5e6ee955

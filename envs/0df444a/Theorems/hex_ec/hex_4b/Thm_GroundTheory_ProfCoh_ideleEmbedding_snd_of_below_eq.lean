@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4b.Thm_GroundTheory_ProfCoh_ideleEmbedding_snd_of_below_eq
 -- name    : GroundTheory.ProfCoh.ideleEmbedding_snd_of_below_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:39.51376+00:00
 -- url     : https://prove2.me/theorems/ec4b21ca-b64d-5d7c-944b-bbfc3836150b

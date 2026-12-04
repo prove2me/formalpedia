@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d1.Thm_GlobalTheory_ExpandsBoxPre_secScal_boxSecG_pre
 -- name    : GlobalTheory.ExpandsBoxPre.secScal_boxSecG_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:20.455224+00:00
 -- url     : https://prove2.me/theorems/f2d156ca-7157-511b-898f-234ba8b87931

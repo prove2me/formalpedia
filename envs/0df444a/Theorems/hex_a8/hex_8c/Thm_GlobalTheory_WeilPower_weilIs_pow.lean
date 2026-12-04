@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_GlobalTheory_WeilPower_weilIs_pow
 -- name    : GlobalTheory.WeilPower.weilIs_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:30.06873+00:00
 -- url     : https://prove2.me/theorems/a88c2297-93fa-56f8-af83-7a159909b3c7

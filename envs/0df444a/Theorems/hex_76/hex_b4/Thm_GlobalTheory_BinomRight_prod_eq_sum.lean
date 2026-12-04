@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b4.Thm_GlobalTheory_BinomRight_prod_eq_sum
 -- name    : GlobalTheory.BinomRight.prod_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:00:54.461476+00:00
 -- url     : https://prove2.me/theorems/76b49553-262a-5452-a54c-9d976ff67bb9

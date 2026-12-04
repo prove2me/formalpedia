@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a6.Thm_GlobalTheory_RowIndex_mem_span_iff
 -- name    : GlobalTheory.RowIndex.mem_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:38.696304+00:00
 -- url     : https://prove2.me/theorems/9ba66fde-036e-5c63-b79f-1f7af3a61e00

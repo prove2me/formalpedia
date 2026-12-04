@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_07.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_redQ_surjective
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.redQ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:10:44.073463+00:00
 -- url     : https://prove2.me/theorems/1b071756-e985-5bc9-b7bc-7b9b0a98ce9c

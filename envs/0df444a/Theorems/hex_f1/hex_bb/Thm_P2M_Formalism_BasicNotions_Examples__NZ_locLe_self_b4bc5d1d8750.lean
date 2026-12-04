@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bb.Thm_P2M_Formalism_BasicNotions_Examples__NZ_locLe_self_b4bc5d1d8750
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_locLe_self_b4bc5d1d8750
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:57.139479+00:00
 -- url     : https://prove2.me/theorems/f1bbe412-fdf4-5de7-a4c7-a0f69e65220b

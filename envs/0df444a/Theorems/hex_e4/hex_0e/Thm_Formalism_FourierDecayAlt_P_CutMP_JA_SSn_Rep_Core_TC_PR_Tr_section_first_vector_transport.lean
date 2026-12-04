@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0e.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_Tr_section_first_vector_transport
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.Tr.section_first_vector_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:22:03.059658+00:00
 -- url     : https://prove2.me/theorems/e40e4b42-4174-5e0c-9a81-eba461086ba0

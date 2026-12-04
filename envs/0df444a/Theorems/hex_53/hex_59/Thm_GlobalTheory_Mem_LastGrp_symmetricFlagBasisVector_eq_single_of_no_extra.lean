@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_59.Thm_GlobalTheory_Mem_LastGrp_symmetricFlagBasisVector_eq_single_of_no_extra
 -- name    : GlobalTheory.Mem.LastGrp.symmetricFlagBasisVector_eq_single_of_no_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:09.653315+00:00
 -- url     : https://prove2.me/theorems/53597d03-123b-5c69-b4be-3ca0e66fb416

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7b.Thm_GlobalTheory_NL_IoXQ_io_Q_gen
 -- name    : GlobalTheory.NL.IoXQ.io_Q_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:37.351614+00:00
 -- url     : https://prove2.me/theorems/3c7bf5b3-dedd-5203-8bb2-59f1c71cf4c5

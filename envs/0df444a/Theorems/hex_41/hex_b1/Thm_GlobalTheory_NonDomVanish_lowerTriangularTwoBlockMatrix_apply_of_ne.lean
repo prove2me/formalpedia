@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b1.Thm_GlobalTheory_NonDomVanish_lowerTriangularTwoBlockMatrix_apply_of_ne
 -- name    : GlobalTheory.NonDomVanish.lowerTriangularTwoBlockMatrix_apply_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:46.917106+00:00
 -- url     : https://prove2.me/theorems/41b1a866-ab6e-50f2-aee4-765c96be5c8d

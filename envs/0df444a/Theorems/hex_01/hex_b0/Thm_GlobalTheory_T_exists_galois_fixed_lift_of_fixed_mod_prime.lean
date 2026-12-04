@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b0.Thm_GlobalTheory_T_exists_galois_fixed_lift_of_fixed_mod_prime
 -- name    : GlobalTheory.T.exists_galois_fixed_lift_of_fixed_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:39.563484+00:00
 -- url     : https://prove2.me/theorems/01b062be-e2c3-5e72-af30-314788ce8678

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_96.Thm_GlobalTheory_PerpInst_exists_drop
 -- name    : GlobalTheory.PerpInst.exists_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:28.784632+00:00
 -- url     : https://prove2.me/theorems/e496dafa-91d3-50b7-b9b0-3c2a999757b6

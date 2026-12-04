@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c7.Thm_GlobalTheory_KerWt_colSc_hom
 -- name    : GlobalTheory.KerWt.colSc_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:40.654485+00:00
 -- url     : https://prove2.me/theorems/cdc74fb4-0260-5d8b-accd-0d61cd51a4d1

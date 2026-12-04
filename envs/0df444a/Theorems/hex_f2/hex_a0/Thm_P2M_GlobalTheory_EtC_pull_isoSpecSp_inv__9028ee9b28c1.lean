@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a0.Thm_P2M_GlobalTheory_EtC_pull_isoSpecSp_inv__9028ee9b28c1
 -- name    : P2M_GlobalTheory_EtC_pull_isoSpecSp_inv__9028ee9b28c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:45.175351+00:00
 -- url     : https://prove2.me/theorems/f2a0f194-1f85-563d-8c3f-30ecb34f7a8c

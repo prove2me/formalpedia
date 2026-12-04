@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_69.Thm_GlobalTheory_T_additionGraph_thetaObject_cutOut_bounded_degree
 -- name    : GlobalTheory.T.additionGraph_thetaObject_cutOut_bounded_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:43.792159+00:00
 -- url     : https://prove2.me/theorems/a369f553-d816-5cbf-9c3b-d0dfdf03c7f0

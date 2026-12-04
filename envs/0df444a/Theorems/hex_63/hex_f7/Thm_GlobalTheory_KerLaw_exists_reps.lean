@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f7.Thm_GlobalTheory_KerLaw_exists_reps
 -- name    : GlobalTheory.KerLaw.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:21:43.253765+00:00
 -- url     : https://prove2.me/theorems/63f7202e-07c7-5fbe-b5e2-53262057b552

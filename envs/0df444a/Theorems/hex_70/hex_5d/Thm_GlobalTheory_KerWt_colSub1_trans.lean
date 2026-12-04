@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5d.Thm_GlobalTheory_KerWt_colSub1_trans
 -- name    : GlobalTheory.KerWt.colSub1_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:32:43.146438+00:00
 -- url     : https://prove2.me/theorems/705d99bf-4e37-53bc-90a7-82283e9a05c6

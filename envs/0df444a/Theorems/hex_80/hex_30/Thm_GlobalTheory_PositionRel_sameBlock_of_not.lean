@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_30.Thm_GlobalTheory_PositionRel_sameBlock_of_not
 -- name    : GlobalTheory.PositionRel.sameBlock_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:22.582583+00:00
 -- url     : https://prove2.me/theorems/8030098b-1624-549e-bca7-7876a8e45daa

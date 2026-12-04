@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_59.Thm_GlobalTheory_PMon_Model_exists_ext
 -- name    : GlobalTheory.PMon.Model.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:16.074078+00:00
 -- url     : https://prove2.me/theorems/0859ea82-65c0-57b0-9551-8dad7756acde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_43.Thm_GlobalTheory_JSW_MirCinf_whitInf_colGL_levSet
 -- name    : GlobalTheory.JSW.MirCinf.whitInf_colGL_levSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:34:25.453308+00:00
 -- url     : https://prove2.me/theorems/44431fd5-2ab3-584f-80b5-5fa7f09f83db

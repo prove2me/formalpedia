@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e3.Thm_GlobalTheory_LamT_CMMetric_form_eq_gram
 -- name    : GlobalTheory.LamT.CMMetric.form_eq_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:33.436539+00:00
 -- url     : https://prove2.me/theorems/bae3e1a6-ad4a-50c8-9264-cba5b6e8745d

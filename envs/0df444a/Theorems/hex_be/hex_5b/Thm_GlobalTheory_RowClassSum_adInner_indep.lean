@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5b.Thm_GlobalTheory_RowClassSum_adInner_indep
 -- name    : GlobalTheory.RowClassSum.adInner_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:03.597713+00:00
 -- url     : https://prove2.me/theorems/be5b6d0c-5e1e-5480-81a0-1a408aea9ff9

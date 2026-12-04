@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ea.Thm_GlobalTheory_Published_CuspFiniteVectorsGL_of_Rcusp
 -- name    : GlobalTheory.Published.CuspFiniteVectorsGL.of_Rcusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:31:09.37113+00:00
 -- url     : https://prove2.me/theorems/deea6324-210c-5ef6-a26f-76250a6797e6

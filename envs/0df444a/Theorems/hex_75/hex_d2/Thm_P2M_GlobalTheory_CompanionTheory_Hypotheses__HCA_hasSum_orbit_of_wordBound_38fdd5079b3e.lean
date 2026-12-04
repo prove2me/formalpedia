@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d2.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_hasSum_orbit_of_wordBound_38fdd5079b3e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_hasSum_orbit_of_wordBound_38fdd5079b3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:03:46.692001+00:00
 -- url     : https://prove2.me/theorems/75d26603-2273-5323-a2ca-9c4fdcf24025

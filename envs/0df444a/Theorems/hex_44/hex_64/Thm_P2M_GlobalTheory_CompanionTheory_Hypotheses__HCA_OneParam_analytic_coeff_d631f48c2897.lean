@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_64.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_analytic_coeff_d631f48c2897
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_analytic_coeff_d631f48c2897
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:03:53.979397+00:00
 -- url     : https://prove2.me/theorems/4464b8b8-cc25-5be5-be6d-559c9451fe07

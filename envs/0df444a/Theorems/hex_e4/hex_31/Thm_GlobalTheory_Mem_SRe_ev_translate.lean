@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_31.Thm_GlobalTheory_Mem_SRe_ev_translate
 -- name    : GlobalTheory.Mem.SRe.ev_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:38.016479+00:00
 -- url     : https://prove2.me/theorems/e43157ef-34d3-5070-a17e-fc9c979a9b0f

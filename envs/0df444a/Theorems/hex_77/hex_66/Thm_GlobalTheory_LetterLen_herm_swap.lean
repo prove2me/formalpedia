@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_66.Thm_GlobalTheory_LetterLen_herm_swap
 -- name    : GlobalTheory.LetterLen.herm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:12.629166+00:00
 -- url     : https://prove2.me/theorems/776644ee-47f1-5aaf-93b5-e4266424bc49

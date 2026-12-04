@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5d.Thm_GlobalTheory_PdvKm_shapeDeg_last
 -- name    : GlobalTheory.PdvKm.shapeDeg_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:07.256634+00:00
 -- url     : https://prove2.me/theorems/b25dcf8c-e4a1-5f31-8761-6da5bbbb713c

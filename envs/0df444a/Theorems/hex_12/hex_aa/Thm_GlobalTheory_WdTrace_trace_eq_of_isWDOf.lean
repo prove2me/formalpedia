@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_aa.Thm_GlobalTheory_WdTrace_trace_eq_of_isWDOf
 -- name    : GlobalTheory.WdTrace.trace_eq_of_isWDOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:20:24.232496+00:00
 -- url     : https://prove2.me/theorems/12aad0f5-e9c3-5f5d-a68c-367d3e896501

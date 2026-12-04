@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_15.Thm_Formalism_FourierDecayAlt_P_CutBP_big_cell_expansion_of_family
 -- name    : Formalism.FourierDecayAlt.P.CutBP.big_cell_expansion_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:33.153075+00:00
 -- url     : https://prove2.me/theorems/ed15e203-1aa3-53ef-9f91-74b9594d61c4

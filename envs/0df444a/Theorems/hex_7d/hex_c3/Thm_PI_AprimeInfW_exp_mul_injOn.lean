@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c3.Thm_PI_AprimeInfW_exp_mul_injOn
 -- name    : PI.AprimeInfW.exp_mul_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:49:27.628486+00:00
 -- url     : https://prove2.me/theorems/7dc36352-54d6-5e91-a1a0-601d46ba04c3

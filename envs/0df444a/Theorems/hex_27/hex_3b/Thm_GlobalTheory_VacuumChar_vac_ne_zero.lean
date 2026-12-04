@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3b.Thm_GlobalTheory_VacuumChar_vac_ne_zero
 -- name    : GlobalTheory.VacuumChar.vac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:16.483406+00:00
 -- url     : https://prove2.me/theorems/273b55fc-e1f0-5534-97eb-bceefbd0e44f

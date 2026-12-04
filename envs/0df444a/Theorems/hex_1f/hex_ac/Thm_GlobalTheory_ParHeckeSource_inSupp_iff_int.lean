@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ac.Thm_GlobalTheory_ParHeckeSource_inSupp_iff_int
 -- name    : GlobalTheory.ParHeckeSource.inSupp_iff_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:50.134454+00:00
 -- url     : https://prove2.me/theorems/1fac6f2c-c47d-5e23-bd6c-3c639b45a5d7

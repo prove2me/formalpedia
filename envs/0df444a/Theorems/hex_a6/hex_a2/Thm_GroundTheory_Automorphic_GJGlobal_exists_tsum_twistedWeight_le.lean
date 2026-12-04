@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a2.Thm_GroundTheory_Automorphic_GJGlobal_exists_tsum_twistedWeight_le
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_tsum_twistedWeight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:13:37.022482+00:00
 -- url     : https://prove2.me/theorems/a6a2919e-c4e3-546f-8623-04d982a8c74e

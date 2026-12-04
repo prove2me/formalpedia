@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_LvT_Built_ValLat_roundAct_eq
 -- name    : GlobalTheory.LvT.Built.ValLat.roundAct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:15.625799+00:00
 -- url     : https://prove2.me/theorems/44842fd8-e57c-5e9b-b657-5c9ede6145d8

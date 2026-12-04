@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a1.Thm_GlobalTheory_RatCount_count_matrices
 -- name    : GlobalTheory.RatCount.count_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:47.498864+00:00
 -- url     : https://prove2.me/theorems/64a18faa-98b9-588b-8e46-a46ecd5a1a67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a9.Thm_Gp91_GlobalTheory_T_tensor_weighted_bessel_gap
 -- name    : Gp91.GlobalTheory.T.tensor_weighted_bessel_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:56:40.660071+00:00
 -- url     : https://prove2.me/theorems/37a99251-8d96-5731-a495-ab21e0e10c14

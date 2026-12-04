@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6a.Thm_GlobalTheory_LowRow_term_eval_lowC
 -- name    : GlobalTheory.LowRow.term_eval_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:03.669486+00:00
 -- url     : https://prove2.me/theorems/b86a547c-5211-51c3-b6b3-26dc7dd3e3f0

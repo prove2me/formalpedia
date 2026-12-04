@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1e.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_exists_forms_span_6c89b855d1b5
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_exists_forms_span_6c89b855d1b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:31.258638+00:00
 -- url     : https://prove2.me/theorems/3b1e2ffb-f5dc-586c-b51b-b3fb6ede9a7a

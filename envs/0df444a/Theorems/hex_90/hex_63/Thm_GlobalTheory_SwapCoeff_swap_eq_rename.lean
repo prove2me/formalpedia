@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_63.Thm_GlobalTheory_SwapCoeff_swap_eq_rename
 -- name    : GlobalTheory.SwapCoeff.swap_eq_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:24.768247+00:00
 -- url     : https://prove2.me/theorems/9063fab3-57cb-59e3-940a-ff4d9c59432f

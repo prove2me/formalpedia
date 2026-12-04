@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_PI_SelfDualBridge_W_sdExists_of_sdEx
 -- name    : PI.SelfDualBridge.W.sdExists_of_sdEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:26:30.824247+00:00
 -- url     : https://prove2.me/theorems/fc245b50-0e92-5ab8-840e-871ea337d784

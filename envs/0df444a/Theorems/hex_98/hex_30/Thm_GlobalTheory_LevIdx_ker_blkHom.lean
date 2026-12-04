@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_30.Thm_GlobalTheory_LevIdx_ker_blkHom
 -- name    : GlobalTheory.LevIdx.ker_blkHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:50.392482+00:00
 -- url     : https://prove2.me/theorems/9830a105-fa9d-52d7-9266-81be2580df10

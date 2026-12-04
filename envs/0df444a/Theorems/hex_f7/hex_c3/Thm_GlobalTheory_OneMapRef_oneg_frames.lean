@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c3.Thm_GlobalTheory_OneMapRef_oneg_frames
 -- name    : GlobalTheory.OneMapRef.oneg_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:01:59.804183+00:00
 -- url     : https://prove2.me/theorems/f7c3e969-a08c-5695-a29f-114186bf78a5

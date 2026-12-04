@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cb.Thm_GlobalTheory_ArchRec_SideAt_conj_phiFr
 -- name    : GlobalTheory.ArchRec.SideAt.conj_phiFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:12.292903+00:00
 -- url     : https://prove2.me/theorems/cbcb0692-b33e-5288-99d6-3e58de677fe9

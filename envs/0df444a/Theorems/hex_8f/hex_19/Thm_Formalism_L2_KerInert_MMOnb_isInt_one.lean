@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_19.Thm_Formalism_L2_KerInert_MMOnb_isInt_one
 -- name    : Formalism.L2.KerInert.MMOnb.isInt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:41.25161+00:00
 -- url     : https://prove2.me/theorems/8f19fe78-98e5-58dc-b084-13d7805a7824

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cb.Thm_GlobalTheory_TameKummerInertia_index_one_root
 -- name    : GlobalTheory.TameKummerInertia.index_one_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:43:45.932691+00:00
 -- url     : https://prove2.me/theorems/5dcb1723-1ced-502e-9398-da6045790556

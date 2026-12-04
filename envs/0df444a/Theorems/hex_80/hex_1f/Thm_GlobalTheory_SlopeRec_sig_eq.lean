@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1f.Thm_GlobalTheory_SlopeRec_sig_eq
 -- name    : GlobalTheory.SlopeRec.sig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:21:45.862667+00:00
 -- url     : https://prove2.me/theorems/801ff92c-1c57-510c-aa23-c32540c96ee3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2f.Thm_GlobalTheory_WeakTop_coords_algebraMap_smul
 -- name    : GlobalTheory.WeakTop.coords_algebraMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:21.668055+00:00
 -- url     : https://prove2.me/theorems/4e2f5fe8-656b-543e-a591-a02311b67455

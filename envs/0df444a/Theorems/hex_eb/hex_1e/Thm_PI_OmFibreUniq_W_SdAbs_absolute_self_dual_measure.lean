@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1e.Thm_PI_OmFibreUniq_W_SdAbs_absolute_self_dual_measure
 -- name    : PI.OmFibreUniq.W.SdAbs.absolute_self_dual_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:53:32.47195+00:00
 -- url     : https://prove2.me/theorems/eb1e3a83-ef1a-5e17-a52c-b0d81e02a63b

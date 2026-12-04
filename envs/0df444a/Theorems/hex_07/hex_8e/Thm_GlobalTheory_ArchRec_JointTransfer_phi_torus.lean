@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GlobalTheory_ArchRec_JointTransfer_phi_torus
 -- name    : GlobalTheory.ArchRec.JointTransfer.phi_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:47.247493+00:00
 -- url     : https://prove2.me/theorems/078e1ff3-5cbf-5ef5-8e84-e138cc6bad07

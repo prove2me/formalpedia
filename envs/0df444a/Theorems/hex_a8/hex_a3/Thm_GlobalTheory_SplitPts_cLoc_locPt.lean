@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a3.Thm_GlobalTheory_SplitPts_cLoc_locPt
 -- name    : GlobalTheory.SplitPts.cLoc_locPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:39.926197+00:00
 -- url     : https://prove2.me/theorems/a8a3136e-4803-5249-b221-a1c85b276006

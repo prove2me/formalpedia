@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b9.Thm_GlobalTheory_PsType_block_diag_mem_grp
 -- name    : GlobalTheory.PsType.block_diag_mem_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:18:23.759328+00:00
 -- url     : https://prove2.me/theorems/fbb91359-7005-469b-9e5f-23bf15c0bce2

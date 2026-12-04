@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_32.Thm_GlobalTheory_T_integralExpansion_unique_of_uniformization
 -- name    : GlobalTheory.T.integralExpansion_unique_of_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:39:36.822629+00:00
 -- url     : https://prove2.me/theorems/6c32e2a6-effe-5dbb-9fd5-770e6285fb6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7f.Thm_GlobalTheory_PMon_Ram_detects_restrictNormal_inf
 -- name    : GlobalTheory.PMon.Ram.detects_restrictNormal_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:22.868558+00:00
 -- url     : https://prove2.me/theorems/057f5c9b-3524-55ad-86c5-6340959bc3df

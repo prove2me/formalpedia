@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3c.Thm_GlobalTheory_DefTransfer_Glob_bc_eq_one_iff
 -- name    : GlobalTheory.DefTransfer.Glob.bc_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:24:01.348093+00:00
 -- url     : https://prove2.me/theorems/8b3c5284-fe3b-53b0-b1e4-4c975e3f6c1b

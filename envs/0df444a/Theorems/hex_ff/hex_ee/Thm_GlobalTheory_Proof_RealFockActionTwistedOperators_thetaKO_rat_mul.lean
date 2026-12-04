@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_GlobalTheory_Proof_RealFockActionTwistedOperators_thetaKO_rat_mul
 -- name    : GlobalTheory.Proof.RealFockActionTwistedOperators.thetaKO_rat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:39.539634+00:00
 -- url     : https://prove2.me/theorems/ffeed328-d979-5754-b74c-79f756e49e6c

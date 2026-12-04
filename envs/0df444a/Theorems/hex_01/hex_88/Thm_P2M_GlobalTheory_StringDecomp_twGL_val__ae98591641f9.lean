@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_88.Thm_P2M_GlobalTheory_StringDecomp_twGL_val__ae98591641f9
 -- name    : P2M_GlobalTheory_StringDecomp_twGL_val__ae98591641f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:25:16.763124+00:00
 -- url     : https://prove2.me/theorems/01885c7b-23a9-5e3e-8fff-bb6752c37877

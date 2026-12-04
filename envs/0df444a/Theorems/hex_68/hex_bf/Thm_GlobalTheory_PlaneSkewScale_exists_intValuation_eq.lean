@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bf.Thm_GlobalTheory_PlaneSkewScale_exists_intValuation_eq
 -- name    : GlobalTheory.PlaneSkewScale.exists_intValuation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:55.178883+00:00
 -- url     : https://prove2.me/theorems/68bf96de-7b07-5d72-9daf-f2323ce9079d

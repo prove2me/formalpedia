@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e6.Thm_GlobalTheory_CompanionTheory_JSBound_superDiag_eq_superdiagSum
 -- name    : GlobalTheory.CompanionTheory.JSBound.superDiag_eq_superdiagSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:05.596951+00:00
 -- url     : https://prove2.me/theorems/d5e63fa2-dbb0-552f-9b1a-122f48074911

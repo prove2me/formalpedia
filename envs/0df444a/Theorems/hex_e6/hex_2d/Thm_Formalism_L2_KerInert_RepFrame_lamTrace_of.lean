@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2d.Thm_Formalism_L2_KerInert_RepFrame_lamTrace_of
 -- name    : Formalism.L2.KerInert.RepFrame.lamTrace_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:51.695575+00:00
 -- url     : https://prove2.me/theorems/e62dd41f-03d3-58c7-9941-aae0cffb6dd8

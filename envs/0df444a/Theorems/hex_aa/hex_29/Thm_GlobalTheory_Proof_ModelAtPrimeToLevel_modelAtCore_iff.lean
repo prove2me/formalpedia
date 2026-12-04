@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_29.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAtCore_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAtCore_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:55:37.623573+00:00
 -- url     : https://prove2.me/theorems/aa299736-3e71-573f-a504-88844d087c53

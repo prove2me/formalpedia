@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4a.Thm_GroundTheory_ProfCoh_minpoly_algebraMap_mul
 -- name    : GroundTheory.ProfCoh.minpoly_algebraMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:45.512599+00:00
 -- url     : https://prove2.me/theorems/924a61ad-32e4-5596-bd84-669c9ba577ee

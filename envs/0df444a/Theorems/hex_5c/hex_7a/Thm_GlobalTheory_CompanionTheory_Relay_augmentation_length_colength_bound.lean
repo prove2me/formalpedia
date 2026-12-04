@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7a.Thm_GlobalTheory_CompanionTheory_Relay_augmentation_length_colength_bound
 -- name    : GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:29:13.282979+00:00
 -- url     : https://prove2.me/theorems/5c7adee8-0633-41ea-b9a1-f335ee1d77e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_87.Thm_GlobalTheory_LKCx_Regroup_fix_iff_mark
 -- name    : GlobalTheory.LKCx.Regroup.fix_iff_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:33.101403+00:00
 -- url     : https://prove2.me/theorems/3387dce7-6a32-5521-83a4-822303362c8c

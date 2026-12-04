@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_RadCov_exists_deg
 -- name    : GlobalTheory.RadCov.exists_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:06:16.701666+00:00
 -- url     : https://prove2.me/theorems/7bd70225-e86b-575c-bec5-e8a79648a328

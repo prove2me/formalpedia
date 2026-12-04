@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_bdryChart_of_hol
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_bdryChart_of_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:23:25.249491+00:00
 -- url     : https://prove2.me/theorems/31fd89db-be9e-5b4a-be17-e62bc0244317

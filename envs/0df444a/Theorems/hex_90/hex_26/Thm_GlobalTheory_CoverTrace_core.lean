@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_26.Thm_GlobalTheory_CoverTrace_core
 -- name    : GlobalTheory.CoverTrace.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:12.699759+00:00
 -- url     : https://prove2.me/theorems/902690c4-5b6e-5336-97eb-60b2052b2782

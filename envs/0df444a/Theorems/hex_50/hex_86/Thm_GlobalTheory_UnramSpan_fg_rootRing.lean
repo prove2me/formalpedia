@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_86.Thm_GlobalTheory_UnramSpan_fg_rootRing
 -- name    : GlobalTheory.UnramSpan.fg_rootRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:29.31048+00:00
 -- url     : https://prove2.me/theorems/5086a904-75f1-5a6b-a17a-7a70d03fc04c

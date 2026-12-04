@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ef.Thm_GlobalTheory_PMon_FrameEquiv_algebraMap_algebraicClosure_mem_deRhamFil_zero
 -- name    : GlobalTheory.PMon.FrameEquiv.algebraMap_algebraicClosure_mem_deRhamFil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:41.187061+00:00
 -- url     : https://prove2.me/theorems/31ef306d-5b24-582c-a382-1c0859020d49

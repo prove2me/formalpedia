@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_39.Thm_GlobalTheory_TameCoupledEx_ratio_indep
 -- name    : GlobalTheory.TameCoupledEx.ratio_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:01.870542+00:00
 -- url     : https://prove2.me/theorems/093921e6-100c-5694-9632-35cd9c2b1b8a

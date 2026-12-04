@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_45.Thm_GlobalTheory_MoverGlue_exists_mov
 -- name    : GlobalTheory.MoverGlue.exists_mov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:21:01.812834+00:00
 -- url     : https://prove2.me/theorems/cc4546dd-4047-538d-9a29-2e59813799ac

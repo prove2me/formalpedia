@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0b.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_Root4_val_mem
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.Root4.val_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:31.874799+00:00
 -- url     : https://prove2.me/theorems/130b6d0c-fe22-5a28-84bd-7bfee3f8a967

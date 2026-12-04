@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9b.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_isSchwartzBruhat_gaussian_dad501a95465
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_isSchwartzBruhat_gaussian_dad501a95465
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:42.30639+00:00
 -- url     : https://prove2.me/theorems/339b6934-f0fa-512a-8c07-66f7ccb901d6

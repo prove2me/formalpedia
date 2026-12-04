@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0a.Thm_GlobalTheory_T_detDepth_lower_bound_saturated_even_type
 -- name    : GlobalTheory.T.detDepth_lower_bound_saturated_even_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:30:11.13488+00:00
 -- url     : https://prove2.me/theorems/bd0a8cfe-347d-414d-bd16-d4dacb3ad368

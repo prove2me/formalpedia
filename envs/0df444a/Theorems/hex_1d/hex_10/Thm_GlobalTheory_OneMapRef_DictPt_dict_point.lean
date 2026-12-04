@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_10.Thm_GlobalTheory_OneMapRef_DictPt_dict_point
 -- name    : GlobalTheory.OneMapRef.DictPt.dict_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:05.678665+00:00
 -- url     : https://prove2.me/theorems/1d1018b6-0ecb-5be5-83f3-5273587e93de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_32.Thm_GlobalTheory_JetScale_jetLin_smul_table
 -- name    : GlobalTheory.JetScale.jetLin_smul_table
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:37.307902+00:00
 -- url     : https://prove2.me/theorems/b732fa1e-b9a1-5d6b-89fc-3afb68efe9f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_60.Thm_GlobalTheory_OneColTranslate_pow_eq_one_of_act
 -- name    : GlobalTheory.OneColTranslate.pow_eq_one_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:44.807924+00:00
 -- url     : https://prove2.me/theorems/3c600b8d-1382-5136-9373-0a76c14c14d1

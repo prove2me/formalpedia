@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a5.Thm_GlobalTheory_Core_Ht2_AAUnitS_aaUnit_bad_sharp
 -- name    : GlobalTheory.Core.Ht2.AAUnitS.aaUnit_bad_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:35.565817+00:00
 -- url     : https://prove2.me/theorems/c8a5008f-3e2a-5e65-81a2-d1fe78bd8348

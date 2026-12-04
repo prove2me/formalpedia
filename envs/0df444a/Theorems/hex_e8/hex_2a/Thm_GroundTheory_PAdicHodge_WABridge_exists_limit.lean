@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2a.Thm_GroundTheory_PAdicHodge_WABridge_exists_limit
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:25.658257+00:00
 -- url     : https://prove2.me/theorems/e82ac852-9501-5188-994f-4f3abf31f13f

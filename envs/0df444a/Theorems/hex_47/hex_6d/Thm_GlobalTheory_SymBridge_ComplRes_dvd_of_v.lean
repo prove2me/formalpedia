@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6d.Thm_GlobalTheory_SymBridge_ComplRes_dvd_of_v
 -- name    : GlobalTheory.SymBridge.ComplRes.dvd_of_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:48.105822+00:00
 -- url     : https://prove2.me/theorems/476dda90-6650-57cc-9196-c3f408ba1915

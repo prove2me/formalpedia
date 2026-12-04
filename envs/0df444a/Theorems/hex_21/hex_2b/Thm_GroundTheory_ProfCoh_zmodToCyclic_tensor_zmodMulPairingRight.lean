@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2b.Thm_GroundTheory_ProfCoh_zmodToCyclic_tensor_zmodMulPairingRight
 -- name    : GroundTheory.ProfCoh.zmodToCyclic_tensor_zmodMulPairingRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:56.965539+00:00
 -- url     : https://prove2.me/theorems/212bea63-98ba-598f-a90f-6bf8eabae371

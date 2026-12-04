@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_75.Thm_GlobalTheory_Mem_RowSides_mem_lvlForms_iff
 -- name    : GlobalTheory.Mem.RowSides.mem_lvlForms_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:58.706381+00:00
 -- url     : https://prove2.me/theorems/7375670b-7897-55b4-8b27-b86422078e66

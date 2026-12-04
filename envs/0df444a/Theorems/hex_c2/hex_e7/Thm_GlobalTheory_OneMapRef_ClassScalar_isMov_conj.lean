@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e7.Thm_GlobalTheory_OneMapRef_ClassScalar_isMov_conj
 -- name    : GlobalTheory.OneMapRef.ClassScalar.isMov_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:16:38.761066+00:00
 -- url     : https://prove2.me/theorems/c2e74164-1f46-5608-9f2a-28101bbd8d99

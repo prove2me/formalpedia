@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_14.Thm_GlobalTheory_T_linearIndependent_restrictionLattice_column
 -- name    : GlobalTheory.T.linearIndependent_restrictionLattice_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:52.095863+00:00
 -- url     : https://prove2.me/theorems/eb14e29b-e901-5268-aa9d-ba182650826d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_51.Thm_GlobalTheory_BSP_BK_hom_eq_of_X_C
 -- name    : GlobalTheory.BSP.BK.hom_eq_of_X_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:05.205143+00:00
 -- url     : https://prove2.me/theorems/3451e0e3-6a26-5dd5-8896-79fea0ce2215

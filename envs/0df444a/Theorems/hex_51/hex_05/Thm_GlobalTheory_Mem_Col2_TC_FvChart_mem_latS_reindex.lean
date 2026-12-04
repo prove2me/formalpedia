@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_05.Thm_GlobalTheory_Mem_Col2_TC_FvChart_mem_latS_reindex
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.mem_latS_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:27.172866+00:00
 -- url     : https://prove2.me/theorems/5105d7f6-7c98-53d7-8d00-3c9d47680786

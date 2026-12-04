@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c5.Thm_GlobalTheory_OneOrder_jet_of_val
 -- name    : GlobalTheory.OneOrder.jet_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:10.825789+00:00
 -- url     : https://prove2.me/theorems/79c5db00-82da-5fe8-90ca-0e18d0dcdc77

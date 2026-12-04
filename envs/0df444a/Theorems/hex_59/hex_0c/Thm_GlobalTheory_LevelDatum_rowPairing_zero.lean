@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_LevelDatum_rowPairing_zero
 -- name    : GlobalTheory.LevelDatum.rowPairing_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:39.892995+00:00
 -- url     : https://prove2.me/theorems/590c55ae-428a-574d-a0e1-cea90a2cd872

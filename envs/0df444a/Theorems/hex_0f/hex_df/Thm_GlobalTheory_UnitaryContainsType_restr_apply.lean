@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_df.Thm_GlobalTheory_UnitaryContainsType_restr_apply
 -- name    : GlobalTheory.UnitaryContainsType.restr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:22.568407+00:00
 -- url     : https://prove2.me/theorems/0fdf554d-3079-5180-94a3-07b3439c99e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_GlobalTheory_Mem_SJ_Pair_cpt_single
 -- name    : GlobalTheory.Mem.SJ.Pair.cpt_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:12.845467+00:00
 -- url     : https://prove2.me/theorems/f7a1ca32-2690-5685-8685-e94a744dfb96

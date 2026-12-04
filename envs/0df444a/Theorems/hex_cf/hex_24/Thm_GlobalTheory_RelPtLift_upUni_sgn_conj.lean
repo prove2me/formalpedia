@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_24.Thm_GlobalTheory_RelPtLift_upUni_sgn_conj
 -- name    : GlobalTheory.RelPtLift.upUni_sgn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:56.016626+00:00
 -- url     : https://prove2.me/theorems/cf24ad93-47d3-5ed0-b724-d5e747275592

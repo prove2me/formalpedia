@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_28.Thm_GlobalTheory_StabRef_mem_sclLat
 -- name    : GlobalTheory.StabRef.mem_sclLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:09.771146+00:00
 -- url     : https://prove2.me/theorems/ae28e0bb-cb3a-5963-93fa-c8c83b943144

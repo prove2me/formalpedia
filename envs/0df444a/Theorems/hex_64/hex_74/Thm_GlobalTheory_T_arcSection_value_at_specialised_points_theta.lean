@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_74.Thm_GlobalTheory_T_arcSection_value_at_specialised_points_theta
 -- name    : GlobalTheory.T.arcSection_value_at_specialised_points_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:41.04632+00:00
 -- url     : https://prove2.me/theorems/6474c144-8800-558f-84b6-fb945d5589e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_aa.Thm_PositivityTheory_ThKF_absUnit
 -- name    : PositivityTheory.ThKF.absUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:08.252275+00:00
 -- url     : https://prove2.me/theorems/c4aa267c-c13b-58e3-a07d-d19eed70a768

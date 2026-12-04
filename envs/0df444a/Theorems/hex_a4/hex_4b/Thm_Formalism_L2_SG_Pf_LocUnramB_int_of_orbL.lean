@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4b.Thm_Formalism_L2_SG_Pf_LocUnramB_int_of_orbL
 -- name    : Formalism.L2.SG.Pf.LocUnramB.int_of_orbL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:21.12936+00:00
 -- url     : https://prove2.me/theorems/a44b6eb9-0ce0-537e-8fc9-8de02f367f3e

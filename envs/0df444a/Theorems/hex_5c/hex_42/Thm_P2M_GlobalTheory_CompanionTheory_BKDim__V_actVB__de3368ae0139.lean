@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_42.Thm_P2M_GlobalTheory_CompanionTheory_BKDim__V_actVB__de3368ae0139
 -- name    : P2M_GlobalTheory_CompanionTheory_BKDim__V_actVB__de3368ae0139
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:37:29.216847+00:00
 -- url     : https://prove2.me/theorems/5c42e47e-6129-580f-ae24-873069dafe50

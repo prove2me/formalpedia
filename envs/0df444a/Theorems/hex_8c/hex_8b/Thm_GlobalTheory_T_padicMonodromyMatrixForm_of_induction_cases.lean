@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8b.Thm_GlobalTheory_T_padicMonodromyMatrixForm_of_induction_cases
 -- name    : GlobalTheory.T.padicMonodromyMatrixForm_of_induction_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:04.484487+00:00
 -- url     : https://prove2.me/theorems/8c8ba7e8-93dd-54c6-8cdf-5963afc74e89

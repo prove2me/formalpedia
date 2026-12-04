@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_87.Thm_GlobalTheory_Vanishing_sym_pullChart
 -- name    : GlobalTheory.Vanishing.sym_pullChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:53.678336+00:00
 -- url     : https://prove2.me/theorems/848786c4-4659-5f1c-a00c-f19c11110cf4

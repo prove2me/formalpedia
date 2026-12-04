@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_96.Thm_GlobalTheory_LatMatch_card_eq_of_inv
 -- name    : GlobalTheory.LatMatch.card_eq_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:22.313313+00:00
 -- url     : https://prove2.me/theorems/689698b5-90e8-5e39-b489-b2621c6b9832

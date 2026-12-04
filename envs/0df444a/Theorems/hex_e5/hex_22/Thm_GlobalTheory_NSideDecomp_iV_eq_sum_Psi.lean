@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_22.Thm_GlobalTheory_NSideDecomp_iV_eq_sum_Psi
 -- name    : GlobalTheory.NSideDecomp.iV_eq_sum_Psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:26.893781+00:00
 -- url     : https://prove2.me/theorems/e522b342-2ba1-58c5-9160-500dc5709233

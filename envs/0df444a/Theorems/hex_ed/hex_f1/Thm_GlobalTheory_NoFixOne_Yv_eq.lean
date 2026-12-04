@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f1.Thm_GlobalTheory_NoFixOne_Yv_eq
 -- name    : GlobalTheory.NoFixOne.Yv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:30.232632+00:00
 -- url     : https://prove2.me/theorems/edf19576-1e82-5191-aee3-9c1c9c61c52a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_75.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_mfs_dZ
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.mfs_dZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:29.66958+00:00
 -- url     : https://prove2.me/theorems/257514f6-d121-5bc9-930d-7df481be72fa

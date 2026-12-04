@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9c.Thm_GlobalTheory_PeriodQuot_iter_one
 -- name    : GlobalTheory.PeriodQuot.iter_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:51.859493+00:00
 -- url     : https://prove2.me/theorems/ea9cf627-3a46-59d9-8e8d-4a60331b109c

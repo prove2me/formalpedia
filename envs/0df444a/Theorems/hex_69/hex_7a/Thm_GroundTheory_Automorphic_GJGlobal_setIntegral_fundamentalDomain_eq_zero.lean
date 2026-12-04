@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7a.Thm_GroundTheory_Automorphic_GJGlobal_setIntegral_fundamentalDomain_eq_zero
 -- name    : GroundTheory.Automorphic.GJGlobal.setIntegral_fundamentalDomain_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:23:31.754478+00:00
 -- url     : https://prove2.me/theorems/697a84b0-8a38-5e52-979e-2d4ca36801ed

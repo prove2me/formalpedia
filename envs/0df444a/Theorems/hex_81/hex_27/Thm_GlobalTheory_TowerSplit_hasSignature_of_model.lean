@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_27.Thm_GlobalTheory_TowerSplit_hasSignature_of_model
 -- name    : GlobalTheory.TowerSplit.hasSignature_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:45:00.481544+00:00
 -- url     : https://prove2.me/theorems/8127dac0-7a39-5622-9b2d-1401fd78dcf2

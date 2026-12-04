@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b9.Thm_GlobalTheory_Hk3_HoweFix_rho_mem_span_of_mk_eq
 -- name    : GlobalTheory.Hk3.HoweFix.rho_mem_span_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:26.326873+00:00
 -- url     : https://prove2.me/theorems/9ab964e6-387f-524a-8b39-f0b5d8eda0dd

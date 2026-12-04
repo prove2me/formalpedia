@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a1.Thm_GlobalTheory_T_additive_formal_group_coboundary_homogeneous
 -- name    : GlobalTheory.T.additive_formal_group_coboundary_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:59:04.368541+00:00
 -- url     : https://prove2.me/theorems/f4a10fc5-6b7c-5c66-84c3-263ae1ac0924

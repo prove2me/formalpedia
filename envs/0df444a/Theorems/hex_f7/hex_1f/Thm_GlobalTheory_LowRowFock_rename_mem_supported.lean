@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1f.Thm_GlobalTheory_LowRowFock_rename_mem_supported
 -- name    : GlobalTheory.LowRowFock.rename_mem_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:01.983936+00:00
 -- url     : https://prove2.me/theorems/f71f630e-1dad-5600-9664-1c316145b752

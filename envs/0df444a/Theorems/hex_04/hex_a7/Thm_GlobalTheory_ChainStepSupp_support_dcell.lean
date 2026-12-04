@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a7.Thm_GlobalTheory_ChainStepSupp_support_dcell
 -- name    : GlobalTheory.ChainStepSupp.support_dcell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:01:04.324889+00:00
 -- url     : https://prove2.me/theorems/04a72b27-c4c1-5d3d-994e-d78c078d6325

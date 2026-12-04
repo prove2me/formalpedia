@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e5.Thm_GlobalTheory_Mem_ColAd_Near_right
 -- name    : GlobalTheory.Mem.ColAd.Near.right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:11:52.655536+00:00
 -- url     : https://prove2.me/theorems/f2e57a51-ec0e-55c5-bafd-0e441214479b

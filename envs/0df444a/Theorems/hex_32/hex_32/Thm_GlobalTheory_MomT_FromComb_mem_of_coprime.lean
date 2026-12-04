@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_32.Thm_GlobalTheory_MomT_FromComb_mem_of_coprime
 -- name    : GlobalTheory.MomT.FromComb.mem_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:58.073314+00:00
 -- url     : https://prove2.me/theorems/3232fc65-49dc-5a70-832c-89826fe3868b

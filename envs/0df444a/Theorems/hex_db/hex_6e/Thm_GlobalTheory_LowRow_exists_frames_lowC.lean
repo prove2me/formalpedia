@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6e.Thm_GlobalTheory_LowRow_exists_frames_lowC
 -- name    : GlobalTheory.LowRow.exists_frames_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:50.377352+00:00
 -- url     : https://prove2.me/theorems/db6e28ad-1051-5bd0-bdce-e27448d80f6f

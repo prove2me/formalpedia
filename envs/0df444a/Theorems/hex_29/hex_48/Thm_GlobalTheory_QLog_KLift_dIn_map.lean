@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_48.Thm_GlobalTheory_QLog_KLift_dIn_map
 -- name    : GlobalTheory.QLog.KLift.dIn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:16.221511+00:00
 -- url     : https://prove2.me/theorems/2948fcb7-7bc4-5483-8bbd-d54454bbab93

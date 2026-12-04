@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d4.Thm_GlobalTheory_PhiEmbed_exists_place
 -- name    : GlobalTheory.PhiEmbed.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:41.400813+00:00
 -- url     : https://prove2.me/theorems/d4d4e1ba-26ed-5e7c-b7b8-367503bd0a29

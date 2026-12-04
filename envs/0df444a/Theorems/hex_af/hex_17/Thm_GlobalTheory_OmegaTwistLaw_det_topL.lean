@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_17.Thm_GlobalTheory_OmegaTwistLaw_det_topL
 -- name    : GlobalTheory.OmegaTwistLaw.det_topL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:00.392682+00:00
 -- url     : https://prove2.me/theorems/af174ce6-6db4-5114-8aea-b3045d2c40d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_Giv_hilbert_samuel_G3Star_of_systems
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.hilbert_samuel_G3Star_of_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:31.033583+00:00
 -- url     : https://prove2.me/theorems/e39d9a34-e66d-5175-9319-c33c6a20105c

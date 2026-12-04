@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c0.Thm_GlobalTheory_T_harrisTaylor_heckeMap_comp_eq_forgetLevel
 -- name    : GlobalTheory.T.harrisTaylor_heckeMap_comp_eq_forgetLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:58.047195+00:00
 -- url     : https://prove2.me/theorems/abc072e1-e451-5128-b38c-12968cdb7c93

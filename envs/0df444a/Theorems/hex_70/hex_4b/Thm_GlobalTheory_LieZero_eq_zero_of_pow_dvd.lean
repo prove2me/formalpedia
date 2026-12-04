@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4b.Thm_GlobalTheory_LieZero_eq_zero_of_pow_dvd
 -- name    : GlobalTheory.LieZero.eq_zero_of_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:17.069489+00:00
 -- url     : https://prove2.me/theorems/704b1fe8-6c39-5f45-872a-9620f71df16a

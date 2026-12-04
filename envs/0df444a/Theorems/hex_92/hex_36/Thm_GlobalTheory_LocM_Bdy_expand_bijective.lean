@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_36.Thm_GlobalTheory_LocM_Bdy_expand_bijective
 -- name    : GlobalTheory.LocM.Bdy.expand_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:59:56.462602+00:00
 -- url     : https://prove2.me/theorems/92360877-c459-536f-9576-6c7826f5f3e0

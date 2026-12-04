@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_23.Thm_PositivityTheory_ThKEst_W_at_iff
 -- name    : PositivityTheory.ThKEst.W.at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:36.627145+00:00
 -- url     : https://prove2.me/theorems/c423914d-d041-5911-a570-a66654651526

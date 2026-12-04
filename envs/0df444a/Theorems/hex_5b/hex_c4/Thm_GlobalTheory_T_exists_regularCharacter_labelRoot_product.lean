@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c4.Thm_GlobalTheory_T_exists_regularCharacter_labelRoot_product
 -- name    : GlobalTheory.T.exists_regularCharacter_labelRoot_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:58.273612+00:00
 -- url     : https://prove2.me/theorems/5bc4b924-2fc6-52e7-8e96-a88180001988

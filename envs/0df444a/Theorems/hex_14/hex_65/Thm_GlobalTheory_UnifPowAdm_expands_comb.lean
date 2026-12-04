@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_65.Thm_GlobalTheory_UnifPowAdm_expands_comb
 -- name    : GlobalTheory.UnifPowAdm.expands_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:38:14.389416+00:00
 -- url     : https://prove2.me/theorems/14652ae3-65b8-5994-a093-5777cc1d2c53

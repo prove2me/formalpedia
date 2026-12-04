@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4e.Thm_GlobalTheory_T_lie_basis_coordinate_growth_bound
 -- name    : GlobalTheory.T.lie_basis_coordinate_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:06:37.058661+00:00
 -- url     : https://prove2.me/theorems/444e1af5-fe79-5bf5-afa7-a37b82d0c074

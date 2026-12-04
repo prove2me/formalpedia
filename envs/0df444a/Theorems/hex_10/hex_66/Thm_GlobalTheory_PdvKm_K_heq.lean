@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_66.Thm_GlobalTheory_PdvKm_K_heq
 -- name    : GlobalTheory.PdvKm.K_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:38.984806+00:00
 -- url     : https://prove2.me/theorems/1066ebf6-b4e4-5ef3-86d1-f405ccda4d62

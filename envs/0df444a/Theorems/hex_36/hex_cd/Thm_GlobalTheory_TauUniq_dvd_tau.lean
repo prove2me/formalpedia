@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cd.Thm_GlobalTheory_TauUniq_dvd_tau
 -- name    : GlobalTheory.TauUniq.dvd_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:19.632432+00:00
 -- url     : https://prove2.me/theorems/36cdfa06-1e90-5181-9873-b2f59f7a4471

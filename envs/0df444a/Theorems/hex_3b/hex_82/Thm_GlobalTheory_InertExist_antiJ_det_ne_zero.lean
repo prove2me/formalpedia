@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_82.Thm_GlobalTheory_InertExist_antiJ_det_ne_zero
 -- name    : GlobalTheory.InertExist.antiJ_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:53.336489+00:00
 -- url     : https://prove2.me/theorems/3b822c67-e28e-5e80-946e-d70666b31201

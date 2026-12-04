@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_83.Thm_GlobalTheory_PsCo_Pc3_stExpLow
 -- name    : GlobalTheory.PsCo.Pc3.stExpLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:31.50048+00:00
 -- url     : https://prove2.me/theorems/938346af-2dca-5967-b399-d18cd5f78c1a

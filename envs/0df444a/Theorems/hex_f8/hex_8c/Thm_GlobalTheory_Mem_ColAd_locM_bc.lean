@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_GlobalTheory_Mem_ColAd_locM_bc
 -- name    : GlobalTheory.Mem.ColAd.locM_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:50:30.408496+00:00
 -- url     : https://prove2.me/theorems/f88c8aa1-5520-55b4-84f3-e0ceab48ce63

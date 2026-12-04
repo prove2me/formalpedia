@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_62.Thm_MindUploadRounding_double_half_up_effective_shift
 -- name    : MindUploadRounding.double_half_up_effective_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T22:33:29.869622+00:00
 -- url     : https://prove2.me/theorems/ec62643e-d14c-5ed8-ae36-6ee1bafd0ed0

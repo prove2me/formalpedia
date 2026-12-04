@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cc.Thm_GlobalTheory_Proof_TwistedNormalForms_sum_ite_zero_eq_atN
 -- name    : GlobalTheory.Proof.TwistedNormalForms.sum_ite_zero_eq_atN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:10.797746+00:00
 -- url     : https://prove2.me/theorems/57ccd3d0-3956-57a4-8574-5d2b1b95c4e7

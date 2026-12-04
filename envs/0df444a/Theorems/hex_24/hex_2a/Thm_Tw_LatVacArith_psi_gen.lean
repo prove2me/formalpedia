@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2a.Thm_Tw_LatVacArith_psi_gen
 -- name    : Tw.LatVacArith.psi_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:32.960411+00:00
 -- url     : https://prove2.me/theorems/242adee9-5b64-529d-a3e7-af77ede803ec

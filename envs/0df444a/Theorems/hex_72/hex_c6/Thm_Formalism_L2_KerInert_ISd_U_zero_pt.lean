@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c6.Thm_Formalism_L2_KerInert_ISd_U_zero_pt
 -- name    : Formalism.L2.KerInert.ISd.U_zero_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:47.813491+00:00
 -- url     : https://prove2.me/theorems/72c62a3b-1312-5762-b332-c28f26b7f701

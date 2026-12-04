@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f8.Thm_GlobalTheory_CsdFromConj_op_thetaOp_phiEquiv
 -- name    : GlobalTheory.CsdFromConj.op_thetaOp_phiEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:36:19.919943+00:00
 -- url     : https://prove2.me/theorems/f6f8b5a3-cfac-5268-a5be-34c7c2fbef71

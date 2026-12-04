@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_GlobalTheory_T_deRhamPeriodRing_field_tPow_filtration_units
 -- name    : GlobalTheory.T.deRhamPeriodRing_field_tPow_filtration_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:57:41.493317+00:00
 -- url     : https://prove2.me/theorems/055028ca-83b7-5486-8f6a-e0dabceb7353

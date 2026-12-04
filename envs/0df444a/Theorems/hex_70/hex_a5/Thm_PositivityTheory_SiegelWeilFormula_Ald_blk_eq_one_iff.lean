@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_PositivityTheory_SiegelWeilFormula_Ald_blk_eq_one_iff
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.blk_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:03:35.822389+00:00
 -- url     : https://prove2.me/theorems/70a5087a-c5f1-585d-be6f-ac61bb40f128

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_73.Thm_GlobalTheory_rdIndep_of_lawsM
 -- name    : GlobalTheory.rdIndep_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:11:54.71108+00:00
 -- url     : https://prove2.me/theorems/6773baf3-89db-5a1f-81f0-96fe1c53ab5b

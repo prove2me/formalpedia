@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d0.Thm_GlobalTheory_MinorFrame_AvgCore_integrable_avg
 -- name    : GlobalTheory.MinorFrame.AvgCore.integrable_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:49.498563+00:00
 -- url     : https://prove2.me/theorems/7fd0842e-012b-5b56-8487-97ff7e7908e3

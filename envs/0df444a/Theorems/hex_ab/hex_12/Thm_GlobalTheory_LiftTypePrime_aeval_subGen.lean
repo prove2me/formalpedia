@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_12.Thm_GlobalTheory_LiftTypePrime_aeval_subGen
 -- name    : GlobalTheory.LiftTypePrime.aeval_subGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:35.235405+00:00
 -- url     : https://prove2.me/theorems/ab123073-4813-5f61-b2be-eb40638dbc79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_16.Thm_GlobalTheory_LeviFactor_Model_neg_mem_leviOne
 -- name    : GlobalTheory.LeviFactor.Model.neg_mem_leviOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:23.268107+00:00
 -- url     : https://prove2.me/theorems/cb16f5ee-84a7-5280-93dc-553e8d0bfa2c

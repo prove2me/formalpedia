@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_87.Thm_ContinuousRectangleTilings_HalfOpenLatticeBox_exists_nativeFullPhaseEnclosure
 -- name    : ContinuousRectangleTilings.HalfOpenLatticeBox.exists_nativeFullPhaseEnclosure
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:19:05.47419+00:00
 -- url     : https://prove2.me/theorems/0f8709f5-05d7-5f55-8065-19064b60ab51

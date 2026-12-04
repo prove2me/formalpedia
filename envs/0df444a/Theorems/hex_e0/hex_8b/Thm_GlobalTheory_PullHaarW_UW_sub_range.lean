@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8b.Thm_GlobalTheory_PullHaarW_UW_sub_range
 -- name    : GlobalTheory.PullHaarW.UW_sub_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:53.77438+00:00
 -- url     : https://prove2.me/theorems/e08b0f1c-6ffd-5dec-8b90-e451dba03eb0

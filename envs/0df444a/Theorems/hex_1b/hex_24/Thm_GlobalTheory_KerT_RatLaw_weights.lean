@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_24.Thm_GlobalTheory_KerT_RatLaw_weights
 -- name    : GlobalTheory.KerT.RatLaw.weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:33.106485+00:00
 -- url     : https://prove2.me/theorems/1b247a06-ca4d-533d-ad52-bd986c22323c

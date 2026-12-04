@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_41.Thm_GlobalTheory_Cusp_Model_constant_one_not_cuspidal_of_isotropic
 -- name    : GlobalTheory.Cusp.Model.constant_one_not_cuspidal_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:25.491117+00:00
 -- url     : https://prove2.me/theorems/d1417b32-cea2-5b77-a9ed-f3b63af0f781

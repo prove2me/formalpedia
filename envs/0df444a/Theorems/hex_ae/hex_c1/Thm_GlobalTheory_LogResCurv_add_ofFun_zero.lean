@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c1.Thm_GlobalTheory_LogResCurv_add_ofFun_zero
 -- name    : GlobalTheory.LogResCurv.add_ofFun_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:59:50.224529+00:00
 -- url     : https://prove2.me/theorems/aec13d28-8a37-5533-8543-82702aa24137

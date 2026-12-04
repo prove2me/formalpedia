@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7e.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_frame_gram
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:10.750152+00:00
 -- url     : https://prove2.me/theorems/a77e1bd9-2795-53c4-be29-cba1eb00acf1

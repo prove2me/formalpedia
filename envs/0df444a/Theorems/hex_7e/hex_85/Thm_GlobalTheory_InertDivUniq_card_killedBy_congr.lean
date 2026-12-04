@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_85.Thm_GlobalTheory_InertDivUniq_card_killedBy_congr
 -- name    : GlobalTheory.InertDivUniq.card_killedBy_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:25:04.547941+00:00
 -- url     : https://prove2.me/theorems/7e85fb1d-b7b2-55de-a914-901f30717c1b

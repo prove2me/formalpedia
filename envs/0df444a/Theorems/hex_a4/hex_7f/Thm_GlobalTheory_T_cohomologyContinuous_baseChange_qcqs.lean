@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7f.Thm_GlobalTheory_T_cohomologyContinuous_baseChange_qcqs
 -- name    : GlobalTheory.T.cohomologyContinuous_baseChange_qcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:14.168481+00:00
 -- url     : https://prove2.me/theorems/a47f2827-18c0-5096-b249-09536d051e7d

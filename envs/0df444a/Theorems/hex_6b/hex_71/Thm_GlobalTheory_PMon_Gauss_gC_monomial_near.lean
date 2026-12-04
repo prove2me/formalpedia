@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_71.Thm_GlobalTheory_PMon_Gauss_gC_monomial_near
 -- name    : GlobalTheory.PMon.Gauss.gC_monomial_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:42.689961+00:00
 -- url     : https://prove2.me/theorems/6b7174a4-90a1-5b9c-88b0-3a77feff18b0

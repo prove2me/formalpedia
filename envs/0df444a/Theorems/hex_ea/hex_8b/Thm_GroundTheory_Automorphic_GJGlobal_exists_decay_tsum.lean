@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8b.Thm_GroundTheory_Automorphic_GJGlobal_exists_decay_tsum
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_decay_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:19:29.001799+00:00
 -- url     : https://prove2.me/theorems/ea8b67b5-0959-537a-9d18-07a4fab36cde

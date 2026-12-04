@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_28.Thm_PositivityTheory_ThKEst_W_pf_mem
 -- name    : PositivityTheory.ThKEst.W.pf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:32.312006+00:00
 -- url     : https://prove2.me/theorems/8d28e426-6075-50de-ad85-47773f86e3a0

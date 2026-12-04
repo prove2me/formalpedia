@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e5.Thm_GlobalTheory_ProjVar_Var_regC_cx_iff
 -- name    : GlobalTheory.ProjVar.Var.regC_cx_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:53:46.401907+00:00
 -- url     : https://prove2.me/theorems/45e512e9-ef6a-57dc-901c-3b7c356ab75a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_15.Thm_GroundTheory_ProfCoh_cupPairing_pairingRes_zmodMulPairing_one
 -- name    : GroundTheory.ProfCoh.cupPairing_pairingRes_zmodMulPairing_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:16.514122+00:00
 -- url     : https://prove2.me/theorems/4a153294-899e-5f45-a18c-91cd8398d3ec

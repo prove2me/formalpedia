@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_54.Thm_GlobalTheory_OrbitRel_perp_stable
 -- name    : GlobalTheory.OrbitRel.perp_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:14.493567+00:00
 -- url     : https://prove2.me/theorems/645408bb-6832-56e2-a471-aef05f6d495c

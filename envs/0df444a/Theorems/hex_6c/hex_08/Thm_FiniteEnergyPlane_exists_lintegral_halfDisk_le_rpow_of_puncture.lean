@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_08.Thm_FiniteEnergyPlane_exists_lintegral_halfDisk_le_rpow_of_puncture
 -- name    : FiniteEnergyPlane.exists_lintegral_halfDisk_le_rpow_of_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T10:06:54.942562+00:00
 -- url     : https://prove2.me/theorems/6c081591-c0d0-5de4-98a1-305e270e631d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7e.Thm_GlobalTheory_PeriodUnipotent_inv_mul_apply
 -- name    : GlobalTheory.PeriodUnipotent.inv_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:44.81257+00:00
 -- url     : https://prove2.me/theorems/f87eb336-8ad4-55ea-b945-b39ef18a04b0

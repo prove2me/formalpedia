@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a6.Thm_GlobalTheory_PsCo_Pc1_localPC_of_steps
 -- name    : GlobalTheory.PsCo.Pc1.localPC_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:43.571093+00:00
 -- url     : https://prove2.me/theorems/15a671da-3c74-5b8e-8345-2a224ace8c7b

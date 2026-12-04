@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_de.Thm_GlobalTheory_GKPort_Closure_vAct_decomp
 -- name    : GlobalTheory.GKPort.Closure.vAct_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:17.483772+00:00
 -- url     : https://prove2.me/theorems/edde5eaf-204d-572d-8da1-afff48bc5d57

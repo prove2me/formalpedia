@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9d.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho__pow____prod_545b13122be3
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundRho__pow____prod_545b13122be3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:41.244126+00:00
 -- url     : https://prove2.me/theorems/d29df018-d4b5-51f0-88c6-15eceb24aa0c

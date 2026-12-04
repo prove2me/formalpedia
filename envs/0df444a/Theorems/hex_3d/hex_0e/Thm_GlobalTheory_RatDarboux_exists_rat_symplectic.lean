@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0e.Thm_GlobalTheory_RatDarboux_exists_rat_symplectic
 -- name    : GlobalTheory.RatDarboux.exists_rat_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:56:48.090428+00:00
 -- url     : https://prove2.me/theorems/3d0e0fc7-72a3-52dc-ae15-532587e92e63

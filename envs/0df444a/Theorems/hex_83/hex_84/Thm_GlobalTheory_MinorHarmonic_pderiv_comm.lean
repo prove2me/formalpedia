@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_84.Thm_GlobalTheory_MinorHarmonic_pderiv_comm
 -- name    : GlobalTheory.MinorHarmonic.pderiv_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:17.714628+00:00
 -- url     : https://prove2.me/theorems/8384d5ed-7fde-5e69-b919-dc0d9b6ef35f

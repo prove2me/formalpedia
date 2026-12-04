@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_62.Thm_GroundTheory_Global_DirichletHecke_hasProd_eulerFactor
 -- name    : GroundTheory.Global.DirichletHecke.hasProd_eulerFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:31.021243+00:00
 -- url     : https://prove2.me/theorems/6562a76e-4146-5c88-9994-991f8306455f

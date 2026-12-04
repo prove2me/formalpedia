@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4a.Thm_GlobalTheory_RealLocOp_wAt_iotaV
 -- name    : GlobalTheory.RealLocOp.wAt_iotaV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:19.374481+00:00
 -- url     : https://prove2.me/theorems/284a52f3-b40f-541a-bc6d-6425b018036c

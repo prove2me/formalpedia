@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a7.Thm_GlobalTheory_RealInd_BlockSum_detOn_prefix
 -- name    : GlobalTheory.RealInd.BlockSum.detOn_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:17.935708+00:00
 -- url     : https://prove2.me/theorems/a4a78bf6-7719-5e1e-a9e2-c6182c4cf964

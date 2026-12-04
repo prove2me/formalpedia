@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a6.Thm_GroundTheory_Arith_Abelian_trace_endTate_eq_degBilin
 -- name    : GroundTheory.Arith.Abelian.trace_endTate_eq_degBilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:04:39.558445+00:00
 -- url     : https://prove2.me/theorems/61a6e760-eacb-5caa-a3fd-14c22264924d

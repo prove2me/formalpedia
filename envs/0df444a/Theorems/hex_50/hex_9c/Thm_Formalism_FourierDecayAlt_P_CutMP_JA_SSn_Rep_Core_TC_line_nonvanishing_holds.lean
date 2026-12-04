@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_line_nonvanishing_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.line_nonvanishing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:12.61049+00:00
 -- url     : https://prove2.me/theorems/509cd720-ef0f-5867-9c13-48a7ea785e78

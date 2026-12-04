@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4a.Thm_GlobalTheory_Decompl_near_one_split
 -- name    : GlobalTheory.Decompl.near_one_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:43.52039+00:00
 -- url     : https://prove2.me/theorems/6f4a9f07-734f-57df-8847-9f7420cb64c1

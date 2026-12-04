@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3e.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_step_ii
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.step_ii
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:26.924222+00:00
 -- url     : https://prove2.me/theorems/d43e37e3-e805-55b1-aad8-a42cbaa62f4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_GlobalTheory_T_tilt_invariant_approx_by_epsilonRoots_closure
 -- name    : GlobalTheory.T.tilt_invariant_approx_by_epsilonRoots_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:31.695322+00:00
 -- url     : https://prove2.me/theorems/3f1ab659-cba6-5bbb-abef-629006dbdd6f

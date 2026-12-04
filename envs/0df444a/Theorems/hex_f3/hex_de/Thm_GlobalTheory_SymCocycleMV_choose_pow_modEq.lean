@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_de.Thm_GlobalTheory_SymCocycleMV_choose_pow_modEq
 -- name    : GlobalTheory.SymCocycleMV.choose_pow_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:48.194376+00:00
 -- url     : https://prove2.me/theorems/f3defb19-ad44-5626-b14b-c11245c401cb

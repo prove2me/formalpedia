@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ee.Thm_GlobalTheory_OneMapRef_FactsLat_cart_eq_cartZ
 -- name    : GlobalTheory.OneMapRef.FactsLat.cart_eq_cartZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:23:49.52331+00:00
 -- url     : https://prove2.me/theorems/64eef5d1-3b37-5544-8130-b29f1e4f783e

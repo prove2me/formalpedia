@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4a.Thm_GlobalTheory_ParHeckeCard_card_eq_of_unimodular
 -- name    : GlobalTheory.ParHeckeCard.card_eq_of_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:12.839641+00:00
 -- url     : https://prove2.me/theorems/3f4aed1e-c1ef-5223-a6f3-2b0765c3a9b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ab.Thm_GlobalTheory_Mem_LamMul_det_dd_map
 -- name    : GlobalTheory.Mem.LamMul.det_dd_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:14.765684+00:00
 -- url     : https://prove2.me/theorems/4dabeefc-742e-5f81-ab3f-e15ff8f6cbe8

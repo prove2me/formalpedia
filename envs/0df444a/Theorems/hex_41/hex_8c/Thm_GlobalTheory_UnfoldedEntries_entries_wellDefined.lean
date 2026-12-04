@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8c.Thm_GlobalTheory_UnfoldedEntries_entries_wellDefined
 -- name    : GlobalTheory.UnfoldedEntries.entries_wellDefined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T22:39:37.363343+00:00
 -- url     : https://prove2.me/theorems/418c27a8-6bef-4b9c-89d4-6810c1160197

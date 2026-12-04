@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_61.Thm_PositivityTheory_ThKCT_ctBigCone_of
 -- name    : PositivityTheory.ThKCT.ctBigCone_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:33:54.331358+00:00
 -- url     : https://prove2.me/theorems/4c616602-d0a2-594a-b5b8-2ef2f8150a6e

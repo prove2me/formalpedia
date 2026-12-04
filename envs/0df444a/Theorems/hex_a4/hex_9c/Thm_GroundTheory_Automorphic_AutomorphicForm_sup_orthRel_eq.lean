@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9c.Thm_GroundTheory_Automorphic_AutomorphicForm_sup_orthRel_eq
 -- name    : GroundTheory.Automorphic.AutomorphicForm.sup_orthRel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:45.473105+00:00
 -- url     : https://prove2.me/theorems/a49c311d-d449-58e1-b267-85f9f8a2a9a9

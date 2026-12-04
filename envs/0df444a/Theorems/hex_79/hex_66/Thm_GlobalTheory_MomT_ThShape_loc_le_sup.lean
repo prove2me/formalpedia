@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_66.Thm_GlobalTheory_MomT_ThShape_loc_le_sup
 -- name    : GlobalTheory.MomT.ThShape.loc_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:42.546481+00:00
 -- url     : https://prove2.me/theorems/7966fa39-20ea-5a48-a096-1d10fde72c99

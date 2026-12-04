@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_db.Thm_GlobalTheory_Proof_WeightSequenceEntries_stepWeights_family_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.stepWeights_family_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:35.506328+00:00
 -- url     : https://prove2.me/theorems/a3dbb8f1-eac6-5a9e-8ad0-5f8e8e6e90ef

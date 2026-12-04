@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_09.Thm_GlobalTheory_ParahoricLiftDet_exists_local_lift_det
 -- name    : GlobalTheory.ParahoricLiftDet.exists_local_lift_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:28.414538+00:00
 -- url     : https://prove2.me/theorems/fc094784-6c88-5906-a4b2-e29eda3845ed

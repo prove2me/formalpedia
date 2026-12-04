@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a7.Thm_GlobalTheory_LocGL_LExist_main
 -- name    : GlobalTheory.LocGL.LExist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:28.95149+00:00
 -- url     : https://prove2.me/theorems/fca7afb1-9787-55fa-9a62-7d803d64e9ca

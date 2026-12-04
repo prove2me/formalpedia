@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_86.Thm_GlobalTheory_ResDeg_blockPoly_ne_zero
 -- name    : GlobalTheory.ResDeg.blockPoly_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:49.743662+00:00
 -- url     : https://prove2.me/theorems/e886b362-2488-574e-9f95-48ec8533d154

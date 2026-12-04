@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_90.Thm_GlobalTheory_T_continuous_restrictScalarsHom_maximalRealSubfield
 -- name    : GlobalTheory.T.continuous_restrictScalarsHom_maximalRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:05.758409+00:00
 -- url     : https://prove2.me/theorems/5f90d653-b330-5579-be0f-7a3bfc6990a3

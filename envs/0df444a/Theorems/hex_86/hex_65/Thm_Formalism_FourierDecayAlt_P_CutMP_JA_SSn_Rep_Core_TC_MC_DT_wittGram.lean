@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_65.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_DT_wittGram
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.DT.wittGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:08.785524+00:00
 -- url     : https://prove2.me/theorems/86652166-3daf-59a3-beb6-64af4360a1d6

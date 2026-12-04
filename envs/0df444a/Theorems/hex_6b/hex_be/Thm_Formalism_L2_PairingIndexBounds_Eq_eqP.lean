@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_be.Thm_Formalism_L2_PairingIndexBounds_Eq_eqP
 -- name    : Formalism.L2.PairingIndexBounds.Eq.eqP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:57:50.282539+00:00
 -- url     : https://prove2.me/theorems/6bbec94c-2f6d-5d83-aba7-3143a2868ad8

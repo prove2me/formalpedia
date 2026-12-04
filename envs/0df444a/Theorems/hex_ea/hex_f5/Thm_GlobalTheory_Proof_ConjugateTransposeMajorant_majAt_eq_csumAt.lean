@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f5.Thm_GlobalTheory_Proof_ConjugateTransposeMajorant_majAt_eq_csumAt
 -- name    : GlobalTheory.Proof.ConjugateTransposeMajorant.majAt_eq_csumAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:15:44.019024+00:00
 -- url     : https://prove2.me/theorems/eaf5dccc-9d99-5652-8f13-b2857d1afe58

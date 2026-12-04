@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_55.Thm_GlobalTheory_PSer_pw_natCast_eq_pow
 -- name    : GlobalTheory.PSer.pw_natCast_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:17.354545+00:00
 -- url     : https://prove2.me/theorems/0755cb83-a1ef-58af-ab53-4e7bf38409f5

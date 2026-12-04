@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_22.Thm_ReciprocityTheory_ChartRestriction_L1_kerProd_prin
 -- name    : ReciprocityTheory.ChartRestriction.L1.kerProd_prin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:47:01.224074+00:00
 -- url     : https://prove2.me/theorems/3e2240a5-c4fd-5916-a5b8-45c6e4a2b218

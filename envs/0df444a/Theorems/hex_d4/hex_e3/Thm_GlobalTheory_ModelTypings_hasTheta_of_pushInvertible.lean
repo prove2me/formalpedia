@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e3.Thm_GlobalTheory_ModelTypings_hasTheta_of_pushInvertible
 -- name    : GlobalTheory.ModelTypings.hasTheta_of_pushInvertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:49.48848+00:00
 -- url     : https://prove2.me/theorems/d4e38821-3cda-55eb-a401-44ae67d19568

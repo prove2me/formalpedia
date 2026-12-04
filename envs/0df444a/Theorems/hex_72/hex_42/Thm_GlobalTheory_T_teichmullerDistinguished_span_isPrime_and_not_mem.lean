@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_42.Thm_GlobalTheory_T_teichmullerDistinguished_span_isPrime_and_not_mem
 -- name    : GlobalTheory.T.teichmullerDistinguished_span_isPrime_and_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:35.78889+00:00
 -- url     : https://prove2.me/theorems/72424e0e-5ecc-550a-9f7d-6f77dd112ef0

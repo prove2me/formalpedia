@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e3.Thm_GlobalTheory_PcrisTwist_isCrys_of_pair
 -- name    : GlobalTheory.PcrisTwist.isCrys_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:31.806381+00:00
 -- url     : https://prove2.me/theorems/dae38574-9df1-507a-bda7-7c951c678daa

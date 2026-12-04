@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_28.Thm_GlobalTheory_LFCompare_exists_rep
 -- name    : GlobalTheory.LFCompare.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:41.653695+00:00
 -- url     : https://prove2.me/theorems/3528cfbe-c004-5b50-8063-31927494d600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_86.Thm_GlobalTheory_LevelRowsObj_mem_mult_withP_iff
 -- name    : GlobalTheory.LevelRowsObj.mem_mult_withP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:38.737477+00:00
 -- url     : https://prove2.me/theorems/a08679ba-7762-50fc-b4a6-9a812ad5d9e2

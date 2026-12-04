@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_99.Thm_Formalism_L2_KerInert_JetIntegrality_log_derivative_integral
 -- name    : Formalism.L2.KerInert.JetIntegrality.log_derivative_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:33.07148+00:00
 -- url     : https://prove2.me/theorems/3b9996e4-2ec6-5059-a858-c40e519fe880

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e9.Thm_GlobalTheory_Mem_SRe_incl_nsmul
 -- name    : GlobalTheory.Mem.SRe.incl_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:43.73582+00:00
 -- url     : https://prove2.me/theorems/d7e9b252-0306-54e4-8926-eac1fc9e60ba

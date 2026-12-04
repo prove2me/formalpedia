@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_55.Thm_GlobalTheory_PlaneCartan_blk_cartan
 -- name    : GlobalTheory.PlaneCartan.blk_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:01.906325+00:00
 -- url     : https://prove2.me/theorems/ca55db2c-e744-533e-9d02-09d5640bcb38

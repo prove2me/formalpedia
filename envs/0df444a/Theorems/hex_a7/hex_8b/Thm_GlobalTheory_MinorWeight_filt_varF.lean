@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8b.Thm_GlobalTheory_MinorWeight_filt_varF
 -- name    : GlobalTheory.MinorWeight.filt_varF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:00.529574+00:00
 -- url     : https://prove2.me/theorems/a78be85c-02c8-5984-ba30-84100abd7068

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_da.Thm_GlobalTheory_Reg_birSt_of_ratios_trdeg
 -- name    : GlobalTheory.Reg.birSt_of_ratios_trdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:33.075297+00:00
 -- url     : https://prove2.me/theorems/3cdaa897-800d-5e6f-9935-42588baf257d

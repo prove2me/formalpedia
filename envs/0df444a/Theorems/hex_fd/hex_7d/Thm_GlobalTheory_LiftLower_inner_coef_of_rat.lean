@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7d.Thm_GlobalTheory_LiftLower_inner_coef_of_rat
 -- name    : GlobalTheory.LiftLower.inner_coef_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:49.239359+00:00
 -- url     : https://prove2.me/theorems/fd7d4ba9-9f39-5657-90e0-57172c87e0e8

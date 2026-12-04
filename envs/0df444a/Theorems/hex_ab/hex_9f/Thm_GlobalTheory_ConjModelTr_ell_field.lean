@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9f.Thm_GlobalTheory_ConjModelTr_ell_field
 -- name    : GlobalTheory.ConjModelTr.ell_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:29.262755+00:00
 -- url     : https://prove2.me/theorems/ab9f301d-d4a6-51e6-9046-8867d6af11a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_86.Thm_GlobalTheory_DownLift_SplitCoef_Decomp_mem_span_of_coef_mem_span
 -- name    : GlobalTheory.DownLift.SplitCoef.Decomp.mem_span_of_coef_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:36:34.21967+00:00
 -- url     : https://prove2.me/theorems/d986f2fc-9701-5b06-8b7f-61589c8fb035

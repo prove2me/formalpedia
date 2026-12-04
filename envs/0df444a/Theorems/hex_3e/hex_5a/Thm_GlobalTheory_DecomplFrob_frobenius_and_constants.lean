@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5a.Thm_GlobalTheory_DecomplFrob_frobenius_and_constants
 -- name    : GlobalTheory.DecomplFrob.frobenius_and_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:25.759638+00:00
 -- url     : https://prove2.me/theorems/3e5a044a-aae7-5796-abe1-93478e1e3a16

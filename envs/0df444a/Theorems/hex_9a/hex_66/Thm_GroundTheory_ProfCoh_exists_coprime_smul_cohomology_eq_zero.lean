@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_66.Thm_GroundTheory_ProfCoh_exists_coprime_smul_cohomology_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_coprime_smul_cohomology_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:47:49.212481+00:00
 -- url     : https://prove2.me/theorems/9a66acc7-8e3f-51a5-a315-fb23828485fe

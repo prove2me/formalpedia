@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ca.Thm_GlobalTheory_PsCo_Pc3_RangeSh_shape_left
 -- name    : GlobalTheory.PsCo.Pc3.RangeSh.shape_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:15.029591+00:00
 -- url     : https://prove2.me/theorems/d5cab994-4367-5919-907c-91a5d56b5a31

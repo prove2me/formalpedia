@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6b.Thm_GlobalTheory_PendOf_Model_exists_order
 -- name    : GlobalTheory.PendOf.Model.exists_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:48.181836+00:00
 -- url     : https://prove2.me/theorems/f66b0c47-a33a-575c-8bba-bc1b287553de

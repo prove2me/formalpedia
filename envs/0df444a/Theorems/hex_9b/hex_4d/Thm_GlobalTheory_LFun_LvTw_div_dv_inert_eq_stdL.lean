@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4d.Thm_GlobalTheory_LFun_LvTw_div_dv_inert_eq_stdL
 -- name    : GlobalTheory.LFun.LvTw_div_dv_inert_eq_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:25.81688+00:00
 -- url     : https://prove2.me/theorems/9b4dc2a4-46d9-5478-bd2c-a1a8dbd1c9d4

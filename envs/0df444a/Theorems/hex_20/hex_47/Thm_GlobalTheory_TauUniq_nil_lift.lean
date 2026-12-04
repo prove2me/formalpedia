@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_47.Thm_GlobalTheory_TauUniq_nil_lift
 -- name    : GlobalTheory.TauUniq.nil_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:33.284346+00:00
 -- url     : https://prove2.me/theorems/2047037b-558a-584f-87f9-5660440f0e01

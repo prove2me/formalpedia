@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_51.Thm_GlobalTheory_Mem_Col2_TC_GLev0_under_ne_of_vT
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.under_ne_of_vT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:17:20.5696+00:00
 -- url     : https://prove2.me/theorems/26514538-4c60-59a5-9b5c-2e5ff7c4383d

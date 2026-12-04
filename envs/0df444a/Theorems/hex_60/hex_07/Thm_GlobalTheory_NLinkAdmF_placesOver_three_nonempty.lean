@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_07.Thm_GlobalTheory_NLinkAdmF_placesOver_three_nonempty
 -- name    : GlobalTheory.NLinkAdmF.placesOver_three_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:10.609033+00:00
 -- url     : https://prove2.me/theorems/60078e52-946f-599b-9eac-02580dddd0bb

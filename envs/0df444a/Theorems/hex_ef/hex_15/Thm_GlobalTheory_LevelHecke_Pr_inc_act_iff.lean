@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_15.Thm_GlobalTheory_LevelHecke_Pr_inc_act_iff
 -- name    : GlobalTheory.LevelHecke.Pr.inc_act_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:39.339761+00:00
 -- url     : https://prove2.me/theorems/ef151b04-769d-5a8c-b204-bf2d47f7b898

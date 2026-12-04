@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0e.Thm_GlobalTheory_Mem_SymFrameRed_hhat_neg
 -- name    : GlobalTheory.Mem.SymFrameRed.hhat_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:22.13948+00:00
 -- url     : https://prove2.me/theorems/d00e5183-fefb-5fb4-bdaa-85e1bccd4da3

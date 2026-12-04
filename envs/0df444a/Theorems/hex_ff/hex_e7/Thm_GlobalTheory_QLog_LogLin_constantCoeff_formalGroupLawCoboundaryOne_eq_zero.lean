@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e7.Thm_GlobalTheory_QLog_LogLin_constantCoeff_formalGroupLawCoboundaryOne_eq_zero
 -- name    : GlobalTheory.QLog.LogLin.constantCoeff_formalGroupLawCoboundaryOne_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:07.952571+00:00
 -- url     : https://prove2.me/theorems/ffe747ec-b18b-5910-8094-ae222f051c26

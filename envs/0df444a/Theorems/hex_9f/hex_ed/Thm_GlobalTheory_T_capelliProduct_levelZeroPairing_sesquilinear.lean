@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ed.Thm_GlobalTheory_T_capelliProduct_levelZeroPairing_sesquilinear
 -- name    : GlobalTheory.T.capelliProduct_levelZeroPairing_sesquilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:11.45088+00:00
 -- url     : https://prove2.me/theorems/9fedae44-769a-527e-ac7f-02b0eb42915b

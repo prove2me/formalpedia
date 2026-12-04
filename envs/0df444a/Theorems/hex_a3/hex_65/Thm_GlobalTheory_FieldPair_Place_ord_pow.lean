@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_65.Thm_GlobalTheory_FieldPair_Place_ord_pow
 -- name    : GlobalTheory.FieldPair.Place.ord_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:06:41.643878+00:00
 -- url     : https://prove2.me/theorems/a3658e79-7df1-5d1c-8d4a-f8c7c516b793

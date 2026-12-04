@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8b.Thm_GlobalTheory_LeviCut_NablaStr_eV_pow_val
 -- name    : GlobalTheory.LeviCut.NablaStr.eV_pow_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:47.581486+00:00
 -- url     : https://prove2.me/theorems/cd8be57d-6370-5c00-9d04-f0ffd063d45e

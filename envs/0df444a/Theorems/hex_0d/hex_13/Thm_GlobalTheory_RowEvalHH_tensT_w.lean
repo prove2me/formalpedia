@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_13.Thm_GlobalTheory_RowEvalHH_tensT_w
 -- name    : GlobalTheory.RowEvalHH.tensT_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:03:13.928958+00:00
 -- url     : https://prove2.me/theorems/0d1376f2-8968-567c-be53-28d32da9bc47

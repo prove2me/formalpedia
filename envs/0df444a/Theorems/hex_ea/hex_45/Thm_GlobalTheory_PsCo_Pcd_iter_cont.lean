@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_45.Thm_GlobalTheory_PsCo_Pcd_iter_cont
 -- name    : GlobalTheory.PsCo.Pcd.iter_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:59.803859+00:00
 -- url     : https://prove2.me/theorems/ea45dfdd-8816-5d21-9512-ffb0e036ea00

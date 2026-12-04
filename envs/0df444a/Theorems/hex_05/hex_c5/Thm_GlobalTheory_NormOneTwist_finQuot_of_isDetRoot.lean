@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c5.Thm_GlobalTheory_NormOneTwist_finQuot_of_isDetRoot
 -- name    : GlobalTheory.NormOneTwist.finQuot_of_isDetRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:55.392269+00:00
 -- url     : https://prove2.me/theorems/05c5a858-f322-54bb-8999-5bbdcc2303c9

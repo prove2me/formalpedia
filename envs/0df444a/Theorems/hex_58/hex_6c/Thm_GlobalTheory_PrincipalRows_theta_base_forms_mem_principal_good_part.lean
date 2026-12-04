@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6c.Thm_GlobalTheory_PrincipalRows_theta_base_forms_mem_principal_good_part
 -- name    : GlobalTheory.PrincipalRows.theta_base_forms_mem_principal_good_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:07.655394+00:00
 -- url     : https://prove2.me/theorems/586c8765-72bc-5d4a-b684-bf009fc721b4

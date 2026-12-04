@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_82.Thm_GlobalTheory_LevelHecke_pairOf_act_of_agree
 -- name    : GlobalTheory.LevelHecke.pairOf_act_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:14.357245+00:00
 -- url     : https://prove2.me/theorems/0e820057-b3da-563b-b7c9-1434b171736a

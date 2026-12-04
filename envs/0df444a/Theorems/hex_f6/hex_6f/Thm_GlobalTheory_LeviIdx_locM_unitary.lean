@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6f.Thm_GlobalTheory_LeviIdx_locM_unitary
 -- name    : GlobalTheory.LeviIdx.locM_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:15.062483+00:00
 -- url     : https://prove2.me/theorems/f66f624e-3c78-5dbd-ad81-9423c7adf781

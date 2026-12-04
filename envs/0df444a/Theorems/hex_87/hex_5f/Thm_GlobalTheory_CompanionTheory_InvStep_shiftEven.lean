@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5f.Thm_GlobalTheory_CompanionTheory_InvStep_shiftEven
 -- name    : GlobalTheory.CompanionTheory.InvStep.shiftEven
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:08:53.217538+00:00
 -- url     : https://prove2.me/theorems/875fe467-195a-5975-8cae-b85449151d59

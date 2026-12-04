@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_RootGram_exists_gram
 -- name    : GlobalTheory.CompanionTheory.Ar.RootGram.exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:12:01.650783+00:00
 -- url     : https://prove2.me/theorems/9c421229-7bea-5689-84e6-5b159ad56400

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_33.Thm_GlobalTheory_ArchRec_SideAt_trace_phiFr
 -- name    : GlobalTheory.ArchRec.SideAt.trace_phiFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:03.740968+00:00
 -- url     : https://prove2.me/theorems/4f33d905-360c-5ff7-87aa-ec41a7223967

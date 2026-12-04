@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c8.Thm_GlobalTheory_BoxQk_exists_isBoxQk
 -- name    : GlobalTheory.BoxQk.exists_isBoxQk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:00:36.270067+00:00
 -- url     : https://prove2.me/theorems/c5c857f5-9df2-5b02-8bc6-759505bff9b5

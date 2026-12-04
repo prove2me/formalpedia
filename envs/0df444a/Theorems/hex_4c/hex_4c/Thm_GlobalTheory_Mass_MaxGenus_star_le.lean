@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4c.Thm_GlobalTheory_Mass_MaxGenus_star_le
 -- name    : GlobalTheory.Mass.MaxGenus.star_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:54.892487+00:00
 -- url     : https://prove2.me/theorems/4c4ccd0f-2f49-54ad-a3d7-297a7c5cc71d

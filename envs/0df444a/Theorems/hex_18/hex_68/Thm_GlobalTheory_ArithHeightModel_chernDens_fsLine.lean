@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_68.Thm_GlobalTheory_ArithHeightModel_chernDens_fsLine
 -- name    : GlobalTheory.ArithHeightModel.chernDens_fsLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:30:39.968557+00:00
 -- url     : https://prove2.me/theorems/18681897-8514-5dc8-a5ae-89a9e286d9de

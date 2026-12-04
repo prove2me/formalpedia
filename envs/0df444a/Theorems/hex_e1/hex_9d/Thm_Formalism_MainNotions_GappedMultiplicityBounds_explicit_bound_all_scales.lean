@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9d.Thm_Formalism_MainNotions_GappedMultiplicityBounds_explicit_bound_all_scales
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.explicit_bound_all_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:52:51.179491+00:00
 -- url     : https://prove2.me/theorems/e19dd972-c08d-5fa9-bd22-123a638898c8

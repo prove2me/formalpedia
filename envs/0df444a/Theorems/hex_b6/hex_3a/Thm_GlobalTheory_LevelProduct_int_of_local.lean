@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3a.Thm_GlobalTheory_LevelProduct_int_of_local
 -- name    : GlobalTheory.LevelProduct.int_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:07.116504+00:00
 -- url     : https://prove2.me/theorems/b63a1f10-cf6d-5079-855d-606dde2ef1c0

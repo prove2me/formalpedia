@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_65.Thm_GlobalTheory_KerT_PStd_exists_mul_eq_of_unif
 -- name    : GlobalTheory.KerT.PStd.exists_mul_eq_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:17.834579+00:00
 -- url     : https://prove2.me/theorems/6e65b437-672f-5a2e-9cd1-13aeb5a99014

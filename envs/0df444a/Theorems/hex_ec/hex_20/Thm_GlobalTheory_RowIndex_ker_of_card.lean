@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_20.Thm_GlobalTheory_RowIndex_ker_of_card
 -- name    : GlobalTheory.RowIndex.ker_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:25.322808+00:00
 -- url     : https://prove2.me/theorems/ec2019cd-2cfa-5591-8f18-41c0576a165a

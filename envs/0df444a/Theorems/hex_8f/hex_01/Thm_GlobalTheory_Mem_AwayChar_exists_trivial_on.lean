@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_01.Thm_GlobalTheory_Mem_AwayChar_exists_trivial_on
 -- name    : GlobalTheory.Mem.AwayChar.exists_trivial_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:41.032712+00:00
 -- url     : https://prove2.me/theorems/8f01b3a3-7c57-58d7-ba23-1a1c44fb7394

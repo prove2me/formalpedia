@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_87.Thm_GlobalTheory_Per_CharJumps_FilV_anti
 -- name    : GlobalTheory.Per.CharJumps.FilV_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:14.791485+00:00
 -- url     : https://prove2.me/theorems/ff87a3aa-c2a8-53e0-8f47-bb0cd2caad63

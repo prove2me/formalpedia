@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_64.Thm_GlobalTheory_RelPtLift_zhat_dcoset
 -- name    : GlobalTheory.RelPtLift.zhat_dcoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:43.175372+00:00
 -- url     : https://prove2.me/theorems/4464000e-964b-5b90-b5aa-dc9701d2a902

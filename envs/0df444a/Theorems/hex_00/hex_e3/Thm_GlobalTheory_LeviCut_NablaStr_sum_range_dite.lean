@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e3.Thm_GlobalTheory_LeviCut_NablaStr_sum_range_dite
 -- name    : GlobalTheory.LeviCut.NablaStr.sum_range_dite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:54.669496+00:00
 -- url     : https://prove2.me/theorems/00e344cc-b163-52e9-9d79-02f102c18ca5

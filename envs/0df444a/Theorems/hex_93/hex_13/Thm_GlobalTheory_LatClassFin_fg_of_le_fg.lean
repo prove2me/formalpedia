@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_13.Thm_GlobalTheory_LatClassFin_fg_of_le_fg
 -- name    : GlobalTheory.LatClassFin.fg_of_le_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:38.634484+00:00
 -- url     : https://prove2.me/theorems/9313d0f2-ab74-5704-b082-930c4486760a

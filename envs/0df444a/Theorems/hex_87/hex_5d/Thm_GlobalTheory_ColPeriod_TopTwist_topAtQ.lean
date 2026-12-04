@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5d.Thm_GlobalTheory_ColPeriod_TopTwist_topAtQ
 -- name    : GlobalTheory.ColPeriod.TopTwist.topAtQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:23:47.021688+00:00
 -- url     : https://prove2.me/theorems/875dfbd8-eaa2-5d96-a086-f00986f85b5a

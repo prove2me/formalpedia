@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f6.Thm_GlobalTheory_NL_JumpsSES_fil_anti
 -- name    : GlobalTheory.NL.JumpsSES.fil_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:46.803239+00:00
 -- url     : https://prove2.me/theorems/5af66e77-8c49-5ee2-b730-e05f1c417a63

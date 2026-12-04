@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_06.Thm_GlobalTheory_ReadingNorm_weylDimU_eq
 -- name    : GlobalTheory.ReadingNorm.weylDimU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:46.709282+00:00
 -- url     : https://prove2.me/theorems/61060113-d0d4-528e-8751-c2c197364bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b4.Thm_GlobalTheory_LevelActAnyField_mem_idS_of_resS
 -- name    : GlobalTheory.LevelActAnyField.mem_idS_of_resS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:41.299483+00:00
 -- url     : https://prove2.me/theorems/9eb4b258-7ff7-519d-a4c2-9996d3ecbd8c

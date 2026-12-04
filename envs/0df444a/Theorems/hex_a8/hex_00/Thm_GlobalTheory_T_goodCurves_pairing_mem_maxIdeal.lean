@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_00.Thm_GlobalTheory_T_goodCurves_pairing_mem_maxIdeal
 -- name    : GlobalTheory.T.goodCurves_pairing_mem_maxIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T06:04:28.14725+00:00
 -- url     : https://prove2.me/theorems/a800e463-6336-5f20-9c8f-47b76f77cc67

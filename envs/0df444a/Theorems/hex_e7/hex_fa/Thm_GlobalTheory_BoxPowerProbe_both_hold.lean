@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fa.Thm_GlobalTheory_BoxPowerProbe_both_hold
 -- name    : GlobalTheory.BoxPowerProbe.both_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:05.698199+00:00
 -- url     : https://prove2.me/theorems/e7fa31ff-32a0-54a5-9f9c-77def25895f7

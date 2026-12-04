@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c7.Thm_P2M_GlobalTheory_DivSub_eval_trunc__subst_eq_sum_78145c9a5ac0
 -- name    : P2M_GlobalTheory_DivSub_eval_trunc__subst_eq_sum_78145c9a5ac0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:34.385294+00:00
 -- url     : https://prove2.me/theorems/62c7877a-2e11-54d3-9694-bd7e6b63f022

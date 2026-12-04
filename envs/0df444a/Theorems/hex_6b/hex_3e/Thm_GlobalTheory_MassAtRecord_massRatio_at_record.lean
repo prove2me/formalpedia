@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3e.Thm_GlobalTheory_MassAtRecord_massRatio_at_record
 -- name    : GlobalTheory.MassAtRecord.massRatio_at_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:12:51.404511+00:00
 -- url     : https://prove2.me/theorems/6b3e3f3a-1513-57f3-a2ce-bebea225f52c

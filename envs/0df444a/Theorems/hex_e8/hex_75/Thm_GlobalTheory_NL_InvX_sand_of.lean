@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_75.Thm_GlobalTheory_NL_InvX_sand_of
 -- name    : GlobalTheory.NL.InvX.sand_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:11.107476+00:00
 -- url     : https://prove2.me/theorems/e875f6fe-6b70-5b5a-b07e-f6c7a62dd484

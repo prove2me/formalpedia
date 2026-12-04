@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fe.Thm_GlobalTheory_LocalIsometryEqualRank_exists_of_frames
 -- name    : GlobalTheory.LocalIsometryEqualRank.exists_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:55.074539+00:00
 -- url     : https://prove2.me/theorems/0bfeaf6b-b6e1-552c-a248-7bc3cc66c09d

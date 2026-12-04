@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e8.Thm_GlobalTheory_mem_span_singleton_pow_smul_top_iff_dvd
 -- name    : GlobalTheory.mem_span_singleton_pow_smul_top_iff_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:55.913283+00:00
 -- url     : https://prove2.me/theorems/4be868dc-fa34-5b11-af3c-c37d112ebc3d

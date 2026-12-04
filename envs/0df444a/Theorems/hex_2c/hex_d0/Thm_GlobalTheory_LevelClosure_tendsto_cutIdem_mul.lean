@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d0.Thm_GlobalTheory_LevelClosure_tendsto_cutIdem_mul
 -- name    : GlobalTheory.LevelClosure.tendsto_cutIdem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:14:54.870352+00:00
 -- url     : https://prove2.me/theorems/2cd05238-ca47-5a20-bb91-5ce0154141e8

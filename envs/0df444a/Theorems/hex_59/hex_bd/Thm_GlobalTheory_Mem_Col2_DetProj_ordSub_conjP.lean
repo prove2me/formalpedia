@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bd.Thm_GlobalTheory_Mem_Col2_DetProj_ordSub_conjP
 -- name    : GlobalTheory.Mem.Col2.DetProj.ordSub_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:03.584837+00:00
 -- url     : https://prove2.me/theorems/59bd485c-c764-5ac9-b7f9-5629c40fb553

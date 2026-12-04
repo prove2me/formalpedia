@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_GlobalTheory_PullExpansion_unitK_endK
 -- name    : GlobalTheory.PullExpansion.unitK_endK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:09.477575+00:00
 -- url     : https://prove2.me/theorems/10da8d21-a00a-5cf9-a317-ef7e92edefc0

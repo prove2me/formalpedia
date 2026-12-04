@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_39.Thm_UpperTheory_Et_purTube
 -- name    : UpperTheory.Et.purTube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:55.479343+00:00
 -- url     : https://prove2.me/theorems/cb397b58-4e7f-59d7-bb82-86448b6dd6d2

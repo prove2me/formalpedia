@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5f.Thm_GlobalTheory_KerLaw_tw_stab
 -- name    : GlobalTheory.KerLaw.tw_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:21:06.832542+00:00
 -- url     : https://prove2.me/theorems/6f5fcd22-4e34-58f9-868f-cf3a5d7ee292

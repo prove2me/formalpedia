@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_aa.Thm_GlobalTheory_Mem_Col2_ChartLevel_val_lt_of_redM
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.val_lt_of_redM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:55.140185+00:00
 -- url     : https://prove2.me/theorems/87aaaee3-1ab6-5310-a23f-4c32791cf67d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cb.Thm_GlobalTheory_PairLift_LowAllPf_kernel_zero
 -- name    : GlobalTheory.PairLift.LowAllPf.kernel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:02.894611+00:00
 -- url     : https://prove2.me/theorems/92cb3f1e-228e-5eba-82c0-18893d187831

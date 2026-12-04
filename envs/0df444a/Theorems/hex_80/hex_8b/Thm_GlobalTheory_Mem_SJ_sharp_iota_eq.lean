@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8b.Thm_GlobalTheory_Mem_SJ_sharp_iota_eq
 -- name    : GlobalTheory.Mem.SJ.sharp_iota_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:32.471901+00:00
 -- url     : https://prove2.me/theorems/808bb65b-a54f-5e30-aecb-9cd4dd5c2e9e

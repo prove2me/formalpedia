@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_84.Thm_GlobalTheory_LocDiffGen_dual_sub
 -- name    : GlobalTheory.LocDiffGen.dual_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:10.548482+00:00
 -- url     : https://prove2.me/theorems/b98439db-7370-527b-bad2-704a3eb355b9

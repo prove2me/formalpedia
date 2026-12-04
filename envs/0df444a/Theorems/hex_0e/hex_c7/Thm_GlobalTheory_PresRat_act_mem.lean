@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c7.Thm_GlobalTheory_PresRat_act_mem
 -- name    : GlobalTheory.PresRat.act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:24:38.697046+00:00
 -- url     : https://prove2.me/theorems/0ec79bea-1d6c-5ba2-a4e7-762e125b4ba7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_25.Thm_GlobalTheory_RowClassSum_mem_levEnv_Q
 -- name    : GlobalTheory.RowClassSum.mem_levEnv_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:08.268608+00:00
 -- url     : https://prove2.me/theorems/8b252a0e-d3f8-5427-99ab-85846a60d2ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d9.Thm_GlobalTheory_ConjModelTr_act_kap
 -- name    : GlobalTheory.ConjModelTr.act_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:41.834489+00:00
 -- url     : https://prove2.me/theorems/9ed96ca1-80fa-5a71-80ab-596dfafd37d9

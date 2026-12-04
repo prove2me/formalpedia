@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b3.Thm_UpperTheory_TP_RP_linDer_kron_left_isExp
 -- name    : UpperTheory.TP.RP.linDer_kron_left_isExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:14.28349+00:00
 -- url     : https://prove2.me/theorems/40b3f1f8-7086-5120-98ee-c5ed7678b95b

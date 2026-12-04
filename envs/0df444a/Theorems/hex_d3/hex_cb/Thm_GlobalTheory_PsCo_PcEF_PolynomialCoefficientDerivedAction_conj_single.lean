@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cb.Thm_GlobalTheory_PsCo_PcEF_PolynomialCoefficientDerivedAction_conj_single
 -- name    : GlobalTheory.PsCo.PcEF.PolynomialCoefficientDerivedAction.conj_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:30.310948+00:00
 -- url     : https://prove2.me/theorems/d3cb2476-5a10-5195-b753-e86e97b819a8

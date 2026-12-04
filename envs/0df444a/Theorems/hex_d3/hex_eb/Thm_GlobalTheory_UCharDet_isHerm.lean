@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_eb.Thm_GlobalTheory_UCharDet_isHerm
 -- name    : GlobalTheory.UCharDet.isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:25:08.205878+00:00
 -- url     : https://prove2.me/theorems/d3eba2fa-a5a6-59f7-b66c-dfb6f60b2a7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9d.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_exists_omegaFun_eq_const
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.exists_omegaFun_eq_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:27.201979+00:00
 -- url     : https://prove2.me/theorems/249d9956-894a-5ee4-8457-d1a172972a2f

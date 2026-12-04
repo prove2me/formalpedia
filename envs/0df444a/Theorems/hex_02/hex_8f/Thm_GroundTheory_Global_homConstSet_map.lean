@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_8f.Thm_GroundTheory_Global_homConstSet_map
 -- name    : GroundTheory.Global.homConstSet_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:43.90291+00:00
 -- url     : https://prove2.me/theorems/028ff11b-fa3e-52a0-b478-43016cb2f25e

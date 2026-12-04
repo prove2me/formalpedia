@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a0.Thm_GroundTheory_ProfCoh_isComplex_infPlaceOfEmbedding
 -- name    : GroundTheory.ProfCoh.isComplex_infPlaceOfEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:07.300825+00:00
 -- url     : https://prove2.me/theorems/36a0e0e2-0325-5046-b4ec-670579a51a89

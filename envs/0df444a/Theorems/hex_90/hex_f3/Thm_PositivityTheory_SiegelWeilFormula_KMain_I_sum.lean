@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f3.Thm_PositivityTheory_SiegelWeilFormula_KMain_I_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KMain.I_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:16:03.748852+00:00
 -- url     : https://prove2.me/theorems/90f329b5-8582-5225-8b4b-382743d6281a

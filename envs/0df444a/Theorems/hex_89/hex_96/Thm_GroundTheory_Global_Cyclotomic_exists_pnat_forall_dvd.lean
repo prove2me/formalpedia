@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_96.Thm_GroundTheory_Global_Cyclotomic_exists_pnat_forall_dvd
 -- name    : GroundTheory.Global.Cyclotomic.exists_pnat_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:50.003529+00:00
 -- url     : https://prove2.me/theorems/8996943e-a558-5d34-818c-2dc43d6b6816

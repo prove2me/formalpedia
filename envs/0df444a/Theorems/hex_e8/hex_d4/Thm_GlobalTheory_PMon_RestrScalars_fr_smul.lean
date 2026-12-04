@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d4.Thm_GlobalTheory_PMon_RestrScalars_fr_smul
 -- name    : GlobalTheory.PMon.RestrScalars.fr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:50.850196+00:00
 -- url     : https://prove2.me/theorems/e8d46e87-dc03-502a-bc48-6ce21c1d67ec

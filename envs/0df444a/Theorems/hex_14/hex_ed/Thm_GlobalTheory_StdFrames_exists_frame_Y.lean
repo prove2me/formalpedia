@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ed.Thm_GlobalTheory_StdFrames_exists_frame_Y
 -- name    : GlobalTheory.StdFrames.exists_frame_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:02:56.257485+00:00
 -- url     : https://prove2.me/theorems/14ed5002-a3e8-5e43-8941-2045019fd181

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_da.Thm_GlobalTheory_Cusp_FlagCocompact_unip_cocompact
 -- name    : GlobalTheory.Cusp.FlagCocompact.unip_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:22:52.531584+00:00
 -- url     : https://prove2.me/theorems/f5da5d4d-ada6-5b98-ac1e-d707485f1c8c

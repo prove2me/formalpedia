@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ab.Thm_GlobalTheory_Adelic_projTuple_isGoodSection_line
 -- name    : GlobalTheory.Adelic.projTuple.isGoodSection_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:10:27.858508+00:00
 -- url     : https://prove2.me/theorems/39abd413-cc92-5fa5-831f-7b833f74fc95

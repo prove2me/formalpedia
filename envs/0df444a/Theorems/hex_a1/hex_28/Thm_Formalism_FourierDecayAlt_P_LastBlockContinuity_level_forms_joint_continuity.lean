@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_28.Thm_Formalism_FourierDecayAlt_P_LastBlockContinuity_level_forms_joint_continuity
 -- name    : Formalism.FourierDecayAlt.P.LastBlockContinuity.level_forms_joint_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:54:49.441581+00:00
 -- url     : https://prove2.me/theorems/a128ac0c-0ff6-56c3-ba1f-d30c5ae79bb8

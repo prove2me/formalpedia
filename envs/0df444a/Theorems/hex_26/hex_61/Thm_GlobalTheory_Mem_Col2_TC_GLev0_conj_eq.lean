@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_61.Thm_GlobalTheory_Mem_Col2_TC_GLev0_conj_eq
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:32.402079+00:00
 -- url     : https://prove2.me/theorems/2661d7bc-e54d-5a8b-a20f-7b3c8a5a5be0

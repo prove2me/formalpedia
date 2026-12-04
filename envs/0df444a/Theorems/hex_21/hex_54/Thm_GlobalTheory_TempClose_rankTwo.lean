@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_54.Thm_GlobalTheory_TempClose_rankTwo
 -- name    : GlobalTheory.TempClose.rankTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:24:41.417054+00:00
 -- url     : https://prove2.me/theorems/2154085d-51b7-5f41-a126-238a53b47517

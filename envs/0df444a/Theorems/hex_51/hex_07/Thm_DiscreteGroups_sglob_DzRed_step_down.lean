@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_07.Thm_DiscreteGroups_sglob_DzRed_step_down
 -- name    : DiscreteGroups.sglob.DzRed.step_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:20:37.396623+00:00
 -- url     : https://prove2.me/theorems/51074706-ef29-5afb-a6d4-90edc7aa1289

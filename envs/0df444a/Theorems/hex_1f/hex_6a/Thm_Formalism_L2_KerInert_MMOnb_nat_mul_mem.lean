@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_Formalism_L2_KerInert_MMOnb_nat_mul_mem
 -- name    : Formalism.L2.KerInert.MMOnb.nat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:30.300104+00:00
 -- url     : https://prove2.me/theorems/1f6a542b-2131-570f-ace7-efc7885d25f8

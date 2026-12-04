@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a0.Thm_GlobalTheory_PMon_ResR_phi_fix_of_res
 -- name    : GlobalTheory.PMon.ResR.phi_fix_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:34.530822+00:00
 -- url     : https://prove2.me/theorems/c5a0087d-fc16-5f24-9c32-54efa456a2d2

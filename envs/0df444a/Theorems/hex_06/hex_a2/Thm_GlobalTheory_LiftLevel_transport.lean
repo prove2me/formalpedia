@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a2.Thm_GlobalTheory_LiftLevel_transport
 -- name    : GlobalTheory.LiftLevel.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:41.9977+00:00
 -- url     : https://prove2.me/theorems/06a2c6e2-bcc3-5f5a-8ab3-dcdc3a50c1d8

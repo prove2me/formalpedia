@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_82.Thm_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_det_cong_int
 -- name    : StandardFirstTheta.GlobalTheory.CompanionTheory.StdFstTheta.det_cong_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:47:56.360697+00:00
 -- url     : https://prove2.me/theorems/bf82fd68-d3f0-5d07-9706-eadac9328fc4

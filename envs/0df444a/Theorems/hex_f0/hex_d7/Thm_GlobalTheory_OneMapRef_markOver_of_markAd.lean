@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d7.Thm_GlobalTheory_OneMapRef_markOver_of_markAd
 -- name    : GlobalTheory.OneMapRef.markOver_of_markAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:03.871476+00:00
 -- url     : https://prove2.me/theorems/f0d72505-e516-5aab-9e8f-c34e27ac66e8

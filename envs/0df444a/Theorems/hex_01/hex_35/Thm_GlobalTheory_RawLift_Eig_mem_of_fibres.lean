@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_35.Thm_GlobalTheory_RawLift_Eig_mem_of_fibres
 -- name    : GlobalTheory.RawLift.Eig.mem_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:31.712664+00:00
 -- url     : https://prove2.me/theorems/0135ddb9-8863-59e0-b208-2667199e64a0

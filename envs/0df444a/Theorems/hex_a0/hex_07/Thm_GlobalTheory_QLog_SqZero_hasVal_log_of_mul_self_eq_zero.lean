@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_07.Thm_GlobalTheory_QLog_SqZero_hasVal_log_of_mul_self_eq_zero
 -- name    : GlobalTheory.QLog.SqZero.hasVal_log_of_mul_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:21.538325+00:00
 -- url     : https://prove2.me/theorems/a0070e95-d081-54bc-99f1-9a7fb4111963

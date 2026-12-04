@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e1.Thm_GlobalTheory_Mem_SRe_re_meanCount
 -- name    : GlobalTheory.Mem.SRe.re_meanCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:13.013918+00:00
 -- url     : https://prove2.me/theorems/7ce1238c-770c-5b93-9961-58bda4b00837

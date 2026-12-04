@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b3.Thm_GlobalTheory_PsCo_PcdSFB_profile_van
 -- name    : GlobalTheory.PsCo.PcdSFB.profile_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:48:09.536946+00:00
 -- url     : https://prove2.me/theorems/16b32c0b-6d8c-58d5-8c75-7f50cefae3bc

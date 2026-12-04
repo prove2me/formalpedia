@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_07.Thm_GlobalTheory_CuspAE_mem_of_forall_Rop_mem
 -- name    : GlobalTheory.CuspAE.mem_of_forall_Rop_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:23.86483+00:00
 -- url     : https://prove2.me/theorems/86076bc9-5e61-59b7-9ca2-61c516c45286

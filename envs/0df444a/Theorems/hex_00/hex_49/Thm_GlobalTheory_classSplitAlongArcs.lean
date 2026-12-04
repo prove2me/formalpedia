@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_49.Thm_GlobalTheory_classSplitAlongArcs
 -- name    : GlobalTheory.classSplitAlongArcs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:46:30.297157+00:00
 -- url     : https://prove2.me/theorems/00496672-e259-51b4-b625-df394e06d8e8

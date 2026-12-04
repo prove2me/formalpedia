@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutSE_radDecay_of_cut
 -- name    : Formalism.FourierDecayAlt.P.CutSE.radDecay_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:22:18.631593+00:00
 -- url     : https://prove2.me/theorems/68aa8cff-2532-5800-91f9-1b079ba25948

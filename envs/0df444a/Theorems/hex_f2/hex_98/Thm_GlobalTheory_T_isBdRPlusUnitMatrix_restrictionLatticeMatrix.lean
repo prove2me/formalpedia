@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_98.Thm_GlobalTheory_T_isBdRPlusUnitMatrix_restrictionLatticeMatrix
 -- name    : GlobalTheory.T.isBdRPlusUnitMatrix_restrictionLatticeMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:04.292484+00:00
 -- url     : https://prove2.me/theorems/f298395d-0a0b-56b9-b50d-44dda464bca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_98.Thm_GroundTheory_GroupCoh_tateCup_eqToHom_left
 -- name    : GroundTheory.GroupCoh.tateCup_eqToHom_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:08.276385+00:00
 -- url     : https://prove2.me/theorems/e2980aff-1feb-5db8-a254-06bfeb36dbfa

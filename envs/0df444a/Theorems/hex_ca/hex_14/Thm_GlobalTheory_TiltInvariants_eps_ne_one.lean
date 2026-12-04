@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_14.Thm_GlobalTheory_TiltInvariants_eps_ne_one
 -- name    : GlobalTheory.TiltInvariants.eps_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:40.177478+00:00
 -- url     : https://prove2.me/theorems/ca14ce05-c200-5f37-96da-51ea159598e6

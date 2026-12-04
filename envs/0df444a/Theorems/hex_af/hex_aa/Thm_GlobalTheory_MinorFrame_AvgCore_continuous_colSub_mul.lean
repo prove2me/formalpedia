@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_aa.Thm_GlobalTheory_MinorFrame_AvgCore_continuous_colSub_mul
 -- name    : GlobalTheory.MinorFrame.AvgCore.continuous_colSub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:02.430479+00:00
 -- url     : https://prove2.me/theorems/afaa4eec-acdd-57b0-a0d4-870744786abc

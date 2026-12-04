@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_07.Thm_GlobalTheory_Mem_Col2_frm_free_zero
 -- name    : GlobalTheory.Mem.Col2.frm_free_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:10.283403+00:00
 -- url     : https://prove2.me/theorems/ab07b86c-d721-5abe-b289-24957cc01690

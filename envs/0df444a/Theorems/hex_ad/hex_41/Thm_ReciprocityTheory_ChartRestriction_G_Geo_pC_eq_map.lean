@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_ReciprocityTheory_ChartRestriction_G_Geo_pC_eq_map
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.pC_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:52:54.149176+00:00
 -- url     : https://prove2.me/theorems/ad41e779-f170-5015-8213-cd13e4a6a762

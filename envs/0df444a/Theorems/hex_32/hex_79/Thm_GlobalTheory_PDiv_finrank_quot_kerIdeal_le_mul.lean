@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_79.Thm_GlobalTheory_PDiv_finrank_quot_kerIdeal_le_mul
 -- name    : GlobalTheory.PDiv.finrank_quot_kerIdeal_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:53.016585+00:00
 -- url     : https://prove2.me/theorems/32797a46-8943-586e-a503-800483619dff

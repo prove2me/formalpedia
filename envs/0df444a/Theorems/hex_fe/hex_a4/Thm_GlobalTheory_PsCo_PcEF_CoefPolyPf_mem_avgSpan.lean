@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a4.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_mem_avgSpan
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.mem_avgSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:23.268371+00:00
 -- url     : https://prove2.me/theorems/fea4eb80-9109-5638-98b0-13048177052d

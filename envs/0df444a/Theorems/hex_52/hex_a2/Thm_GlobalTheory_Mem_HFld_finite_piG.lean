@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a2.Thm_GlobalTheory_Mem_HFld_finite_piG
 -- name    : GlobalTheory.Mem.HFld.finite_piG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:14.28088+00:00
 -- url     : https://prove2.me/theorems/52a2b21f-995e-5484-80a7-8185946d8102

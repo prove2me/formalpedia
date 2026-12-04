@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_92.Thm_P2M_GlobalTheory_NL_IoXQ__root_pow_56dec73660ab
 -- name    : P2M_GlobalTheory_NL_IoXQ__root_pow_56dec73660ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:50.339728+00:00
 -- url     : https://prove2.me/theorems/c192d35e-835f-5f7c-bf07-9d46114800d3

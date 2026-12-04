@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_bb.Thm_GlobalTheory_LevelUnram_exists_mul_eq
 -- name    : GlobalTheory.LevelUnram.exists_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:57.314462+00:00
 -- url     : https://prove2.me/theorems/e6bbe215-0396-5371-85c5-c59553e9af26

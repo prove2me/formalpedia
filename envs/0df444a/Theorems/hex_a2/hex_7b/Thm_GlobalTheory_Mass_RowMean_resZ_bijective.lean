@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7b.Thm_GlobalTheory_Mass_RowMean_resZ_bijective
 -- name    : GlobalTheory.Mass.RowMean.resZ_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:18.275771+00:00
 -- url     : https://prove2.me/theorems/a27bcb21-efe9-5c57-8ffb-002751cbcbf0

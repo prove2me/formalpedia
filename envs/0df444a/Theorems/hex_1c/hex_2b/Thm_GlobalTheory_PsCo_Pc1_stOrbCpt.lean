@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2b.Thm_GlobalTheory_PsCo_Pc1_stOrbCpt
 -- name    : GlobalTheory.PsCo.Pc1.stOrbCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:02.271484+00:00
 -- url     : https://prove2.me/theorems/1c2bef45-34ea-599e-8e69-c70738afcd10

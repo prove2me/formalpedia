@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2b.Thm_GlobalTheory_RealLift_SpLie_upq_entry
 -- name    : GlobalTheory.RealLift.SpLie.upq_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:02.164997+00:00
 -- url     : https://prove2.me/theorems/5a2bcdd1-77fc-529e-a6f0-ad42e5c3ea88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_CmpZeroPf_cmp_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.CmpZeroPf.cmp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:41.36861+00:00
 -- url     : https://prove2.me/theorems/e03a62e5-7f87-5204-820c-7c97550aee7d

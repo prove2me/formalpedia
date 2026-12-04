@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_22.Thm_GlobalTheory_LevelEquivCompare_levR_iff
 -- name    : GlobalTheory.LevelEquivCompare.levR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:55.53678+00:00
 -- url     : https://prove2.me/theorems/fb22827f-fe53-5d43-837a-c2dc57574c96

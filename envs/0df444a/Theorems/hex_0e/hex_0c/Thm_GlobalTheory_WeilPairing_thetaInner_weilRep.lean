@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0c.Thm_GlobalTheory_WeilPairing_thetaInner_weilRep
 -- name    : GlobalTheory.WeilPairing.thetaInner_weilRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:26.224301+00:00
 -- url     : https://prove2.me/theorems/0e0cac06-b5c1-5b10-9725-419c6e70fe3d

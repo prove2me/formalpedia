@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4e.Thm_GlobalTheory_PrimCentIdem_eq_sum_single
 -- name    : GlobalTheory.PrimCentIdem.eq_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:59.596497+00:00
 -- url     : https://prove2.me/theorems/134e4390-001b-5fbf-8308-24dac5b3a46c

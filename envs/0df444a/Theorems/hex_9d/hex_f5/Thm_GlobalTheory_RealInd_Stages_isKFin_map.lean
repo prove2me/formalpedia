@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f5.Thm_GlobalTheory_RealInd_Stages_isKFin_map
 -- name    : GlobalTheory.RealInd.Stages.isKFin_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:08.552773+00:00
 -- url     : https://prove2.me/theorems/9df53bcd-b2cc-5e37-97f8-217367594923

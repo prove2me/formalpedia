@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_90.Thm_GlobalTheory_RatData_exists_root
 -- name    : GlobalTheory.RatData.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:01:25.557071+00:00
 -- url     : https://prove2.me/theorems/85909d58-33f2-512c-9617-11bf94d1f5e7

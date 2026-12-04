@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ab.Thm_Formalism_MainNotions_GappedMultiplicityBounds_explicit_bound_family
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.explicit_bound_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:39:27.649094+00:00
 -- url     : https://prove2.me/theorems/f5ab2c8a-2aa6-592d-85fc-178a53b061b6

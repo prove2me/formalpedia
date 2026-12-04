@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2a.Thm_CompanionTheory_RgFd_gapNorm_of
 -- name    : CompanionTheory.RgFd.gapNorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:25:22.704079+00:00
 -- url     : https://prove2.me/theorems/382a9597-655d-50f8-ba62-2039378ac7be

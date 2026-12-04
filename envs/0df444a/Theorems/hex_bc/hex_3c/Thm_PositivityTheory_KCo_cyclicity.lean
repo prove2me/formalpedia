@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3c.Thm_PositivityTheory_KCo_cyclicity
 -- name    : PositivityTheory.KCo.cyclicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:08.303292+00:00
 -- url     : https://prove2.me/theorems/bc3cb689-9d20-5d5c-ab6e-d126660bd9c9

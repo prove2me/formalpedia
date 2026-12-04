@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_82.Thm_GlobalTheory_Mem_Col2_DetSpec_val_compAt_detIdl
 -- name    : GlobalTheory.Mem.Col2.DetSpec.val_compAt_detIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:35.088341+00:00
 -- url     : https://prove2.me/theorems/b782b590-9d93-5c85-8df1-1c742c242085

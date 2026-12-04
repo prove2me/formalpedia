@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c9.Thm_GlobalTheory_RawLift_Eu_acoef_small
 -- name    : GlobalTheory.RawLift.Eu.acoef_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:51.502486+00:00
 -- url     : https://prove2.me/theorems/21c90c12-559b-51d5-b3d9-48ea8503f230

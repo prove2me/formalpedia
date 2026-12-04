@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_72.Thm_GlobalTheory_RegLabelChar_thetaOf_eq
 -- name    : GlobalTheory.RegLabelChar.thetaOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:39.628804+00:00
 -- url     : https://prove2.me/theorems/3b724490-18a9-5748-984d-7d290f5f6d48

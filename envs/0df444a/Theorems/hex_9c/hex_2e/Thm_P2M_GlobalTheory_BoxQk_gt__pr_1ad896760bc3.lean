@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2e.Thm_P2M_GlobalTheory_BoxQk_gt__pr_1ad896760bc3
 -- name    : P2M_GlobalTheory_BoxQk_gt__pr_1ad896760bc3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:26.857941+00:00
 -- url     : https://prove2.me/theorems/9c2e5141-21ac-5602-8b45-eee7a9e19bb0

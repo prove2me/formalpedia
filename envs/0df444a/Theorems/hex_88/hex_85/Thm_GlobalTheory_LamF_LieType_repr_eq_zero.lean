@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_85.Thm_GlobalTheory_LamF_LieType_repr_eq_zero
 -- name    : GlobalTheory.LamF.LieType.repr_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:26:56.0485+00:00
 -- url     : https://prove2.me/theorems/88859bb5-9ecb-5029-9487-44805ba8895f

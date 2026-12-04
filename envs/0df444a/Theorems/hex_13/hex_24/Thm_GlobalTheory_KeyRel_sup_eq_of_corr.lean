@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_24.Thm_GlobalTheory_KeyRel_sup_eq_of_corr
 -- name    : GlobalTheory.KeyRel.sup_eq_of_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:14.205646+00:00
 -- url     : https://prove2.me/theorems/13241b3a-c1f0-5011-8f8f-9837d951178e

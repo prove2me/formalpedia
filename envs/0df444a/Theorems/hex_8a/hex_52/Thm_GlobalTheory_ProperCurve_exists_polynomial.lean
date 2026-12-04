@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_52.Thm_GlobalTheory_ProperCurve_exists_polynomial
 -- name    : GlobalTheory.ProperCurve.exists_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:23.884257+00:00
 -- url     : https://prove2.me/theorems/8a52b049-037d-5353-bf26-38ea54349908

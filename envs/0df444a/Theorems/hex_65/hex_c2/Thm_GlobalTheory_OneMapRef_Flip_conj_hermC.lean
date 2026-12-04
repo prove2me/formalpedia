@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c2.Thm_GlobalTheory_OneMapRef_Flip_conj_hermC
 -- name    : GlobalTheory.OneMapRef.Flip.conj_hermC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:28.368562+00:00
 -- url     : https://prove2.me/theorems/65c24e01-90a7-5563-a7b2-870da9362b42

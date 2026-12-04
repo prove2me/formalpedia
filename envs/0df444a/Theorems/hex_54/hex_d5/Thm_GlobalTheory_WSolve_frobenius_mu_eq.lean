@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d5.Thm_GlobalTheory_WSolve_frobenius_mu_eq
 -- name    : GlobalTheory.WSolve.frobenius_mu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:52.764614+00:00
 -- url     : https://prove2.me/theorems/54d544f0-3e8e-529c-97be-ebf1cfe8750a

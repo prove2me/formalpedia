@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_27.Thm_GlobalTheory_PullGerm_sec_ext_of_inj
 -- name    : GlobalTheory.PullGerm.sec_ext_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:38.658784+00:00
 -- url     : https://prove2.me/theorems/4327745a-a3c4-5642-8b5a-32d98cebe12b

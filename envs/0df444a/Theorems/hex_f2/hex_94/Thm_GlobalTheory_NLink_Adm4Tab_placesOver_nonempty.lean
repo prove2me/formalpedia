@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_94.Thm_GlobalTheory_NLink_Adm4Tab_placesOver_nonempty
 -- name    : GlobalTheory.NLink.Adm4Tab.placesOver_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:30.089639+00:00
 -- url     : https://prove2.me/theorems/f29484c2-81cd-5eff-9eb0-2392ef165b7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9a.Thm_GlobalTheory_UnramSpan_part_le_span
 -- name    : GlobalTheory.UnramSpan.part_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:32.171106+00:00
 -- url     : https://prove2.me/theorems/259a3462-f82d-5323-b28e-d46525fe8bb4

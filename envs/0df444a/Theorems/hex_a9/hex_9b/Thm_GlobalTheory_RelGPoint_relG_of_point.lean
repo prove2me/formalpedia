@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9b.Thm_GlobalTheory_RelGPoint_relG_of_point
 -- name    : GlobalTheory.RelGPoint.relG_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:26.352349+00:00
 -- url     : https://prove2.me/theorems/a99bee3b-51b6-5b17-b452-ee263e83417a

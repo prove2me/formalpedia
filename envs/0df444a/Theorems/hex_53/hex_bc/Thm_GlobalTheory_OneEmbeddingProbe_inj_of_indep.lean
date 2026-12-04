@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bc.Thm_GlobalTheory_OneEmbeddingProbe_inj_of_indep
 -- name    : GlobalTheory.OneEmbeddingProbe.inj_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:21:25.46976+00:00
 -- url     : https://prove2.me/theorems/53bc4439-345b-531d-9f3b-57bf24ab39e9

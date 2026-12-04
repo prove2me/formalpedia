@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_GlobalTheory_Mem_GroupLoc_Crt_mem_sup_smul_mono
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.mem_sup_smul_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:48.584127+00:00
 -- url     : https://prove2.me/theorems/3b246410-1f92-571f-a055-8bf5ae4e951b

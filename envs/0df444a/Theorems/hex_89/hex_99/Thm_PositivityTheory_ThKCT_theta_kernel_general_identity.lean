@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_99.Thm_PositivityTheory_ThKCT_theta_kernel_general_identity
 -- name    : PositivityTheory.ThKCT.theta_kernel_general_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:14.632205+00:00
 -- url     : https://prove2.me/theorems/89994ac2-9494-56b5-a97d-791a16fcbeca

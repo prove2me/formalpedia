@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_sec_change
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.FrameFn.sec_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:20:32.65242+00:00
 -- url     : https://prove2.me/theorems/8b13f9d6-7d14-55be-8245-fd641de45c61

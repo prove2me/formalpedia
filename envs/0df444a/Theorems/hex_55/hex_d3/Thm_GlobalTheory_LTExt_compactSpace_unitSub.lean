@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d3.Thm_GlobalTheory_LTExt_compactSpace_unitSub
 -- name    : GlobalTheory.LTExt.compactSpace_unitSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:07.286556+00:00
 -- url     : https://prove2.me/theorems/55d3a0d1-8d2a-5590-9f6e-b49cd48d76b9

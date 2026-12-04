@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f7.Thm_PositivityTheory_KReal_nontrivial_of_pair
 -- name    : PositivityTheory.KReal.nontrivial_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:45:55.037203+00:00
 -- url     : https://prove2.me/theorems/e1f769b7-9fec-51ec-9891-8913e62b7b04

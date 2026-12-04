@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1f.Thm_GlobalTheory_PhaseRational_comb_fin
 -- name    : GlobalTheory.PhaseRational.comb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:16.098589+00:00
 -- url     : https://prove2.me/theorems/4d1f9554-059e-592b-a367-e1320eabc110

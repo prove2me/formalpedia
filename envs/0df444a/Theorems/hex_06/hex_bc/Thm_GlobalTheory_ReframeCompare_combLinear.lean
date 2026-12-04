@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bc.Thm_GlobalTheory_ReframeCompare_combLinear
 -- name    : GlobalTheory.ReframeCompare.combLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:36.009715+00:00
 -- url     : https://prove2.me/theorems/06bc4947-8771-5a85-ac69-ffc0e1ed2a11

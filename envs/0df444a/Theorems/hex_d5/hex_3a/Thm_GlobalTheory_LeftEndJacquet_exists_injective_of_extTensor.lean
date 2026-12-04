@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3a.Thm_GlobalTheory_LeftEndJacquet_exists_injective_of_extTensor
 -- name    : GlobalTheory.LeftEndJacquet.exists_injective_of_extTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:30.663617+00:00
 -- url     : https://prove2.me/theorems/d53a094d-3b24-50f4-98a5-68b8e1f4aa84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_bf.Thm_GlobalTheory_Mem_LiftForms_inner_jV
 -- name    : GlobalTheory.Mem.LiftForms.inner_jV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:44.044311+00:00
 -- url     : https://prove2.me/theorems/b3bf41ee-485b-5281-849d-5f72febde159

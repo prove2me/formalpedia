@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a1.Thm_P2M_GlobalTheory_CompanionTheory_Hodge_DimShift_h0__lift_ae7dd082de0b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hodge_DimShift_h0__lift_ae7dd082de0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:26.624847+00:00
 -- url     : https://prove2.me/theorems/4fa109f0-a06c-5de4-948b-efa1b9de7cf5

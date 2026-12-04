@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dc.Thm_GlobalTheory_T_hasGaugeAdjointLieProjectors_selfConjugatePlace
 -- name    : GlobalTheory.T.hasGaugeAdjointLieProjectors_selfConjugatePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:14:38.78579+00:00
 -- url     : https://prove2.me/theorems/a6dc92c2-173c-5529-86ac-b0c03a0828a2

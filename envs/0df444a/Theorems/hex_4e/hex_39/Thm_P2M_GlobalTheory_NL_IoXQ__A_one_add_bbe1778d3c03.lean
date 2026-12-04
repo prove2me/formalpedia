@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_39.Thm_P2M_GlobalTheory_NL_IoXQ__A_one_add_bbe1778d3c03
 -- name    : P2M_GlobalTheory_NL_IoXQ__A_one_add_bbe1778d3c03
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:43.723489+00:00
 -- url     : https://prove2.me/theorems/4e390165-cc81-5fed-a507-daecd10ae32e

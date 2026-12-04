@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c7.Thm_GlobalTheory_LocOver_SameDC_NU_conj
 -- name    : GlobalTheory.LocOver.SameDC.NU_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:17.82219+00:00
 -- url     : https://prove2.me/theorems/00c7a881-e389-53e7-a886-12e863cdc2cf

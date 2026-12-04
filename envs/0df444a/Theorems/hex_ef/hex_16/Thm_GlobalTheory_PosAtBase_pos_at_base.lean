@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_16.Thm_GlobalTheory_PosAtBase_pos_at_base
 -- name    : GlobalTheory.PosAtBase.pos_at_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:43:35.560153+00:00
 -- url     : https://prove2.me/theorems/ef169ba1-72bd-500c-af90-e009389beb51

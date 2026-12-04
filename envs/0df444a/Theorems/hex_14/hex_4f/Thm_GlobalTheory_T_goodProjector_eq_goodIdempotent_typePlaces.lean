@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4f.Thm_GlobalTheory_T_goodProjector_eq_goodIdempotent_typePlaces
 -- name    : GlobalTheory.T.goodProjector_eq_goodIdempotent_typePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:22.042273+00:00
 -- url     : https://prove2.me/theorems/144fb85f-2b7f-50e8-845d-c423fb55e76b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_XR_exists_full_level_over
 -- name    : GlobalTheory.CompanionTheory.Ar.XR.exists_full_level_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:26.534425+00:00
 -- url     : https://prove2.me/theorems/4c1ed5b2-d99a-592b-9567-2d516c8fb66a

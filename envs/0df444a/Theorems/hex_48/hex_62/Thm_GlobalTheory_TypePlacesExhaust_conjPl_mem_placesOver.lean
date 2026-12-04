@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_62.Thm_GlobalTheory_TypePlacesExhaust_conjPl_mem_placesOver
 -- name    : GlobalTheory.TypePlacesExhaust.conjPl_mem_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:41.567382+00:00
 -- url     : https://prove2.me/theorems/48620e24-0290-5531-ac92-1c9c0a75fdc0

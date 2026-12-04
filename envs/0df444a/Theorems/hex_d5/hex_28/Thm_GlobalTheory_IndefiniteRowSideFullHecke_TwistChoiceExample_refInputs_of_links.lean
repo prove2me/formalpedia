@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_28.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_refInputs_of_links
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.TwistChoiceExample.refInputs_of_links
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:06.731483+00:00
 -- url     : https://prove2.me/theorems/d528eafe-00e3-5fe1-aa85-df0cfa6dc48d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fd.Thm_GlobalTheory_VerticalUnit_exists_const_mul_eq_unit
 -- name    : GlobalTheory.VerticalUnit.exists_const_mul_eq_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:13:41.184965+00:00
 -- url     : https://prove2.me/theorems/8afd0d11-c421-5899-a3f6-378254977fa0

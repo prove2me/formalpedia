@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_91.Thm_GlobalTheory_SmallSecond_map_up
 -- name    : GlobalTheory.SmallSecond.map_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:39.402076+00:00
 -- url     : https://prove2.me/theorems/9291926a-1e88-558c-bb49-e55b0a6d2d8a

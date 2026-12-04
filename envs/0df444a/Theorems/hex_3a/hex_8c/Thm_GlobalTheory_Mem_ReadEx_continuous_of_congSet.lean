@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8c.Thm_GlobalTheory_Mem_ReadEx_continuous_of_congSet
 -- name    : GlobalTheory.Mem.ReadEx.continuous_of_congSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:38.166474+00:00
 -- url     : https://prove2.me/theorems/3a8ca5dd-e438-55eb-b342-adb0f23c4076

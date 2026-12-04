@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2f.Thm_P2M_GlobalTheory_CurveNbhdKill_spMap_comp__eb509e776dd6
 -- name    : P2M_GlobalTheory_CurveNbhdKill_spMap_comp__eb509e776dd6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:51.306722+00:00
 -- url     : https://prove2.me/theorems/2e2fd60c-29cb-5186-8cd2-c1a5fc38ef33

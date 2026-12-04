@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_df.Thm_GlobalTheory_ArchRec_JointTransfer_phi_symm
 -- name    : GlobalTheory.ArchRec.JointTransfer.phi_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:36.377569+00:00
 -- url     : https://prove2.me/theorems/a4df916e-33e1-5493-9cc2-69d929b97ab8

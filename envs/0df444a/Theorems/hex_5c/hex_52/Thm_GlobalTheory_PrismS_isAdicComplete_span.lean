@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_52.Thm_GlobalTheory_PrismS_isAdicComplete_span
 -- name    : GlobalTheory.PrismS.isAdicComplete_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:15.22749+00:00
 -- url     : https://prove2.me/theorems/5c5287ed-4db9-584a-b808-b324cee1c657

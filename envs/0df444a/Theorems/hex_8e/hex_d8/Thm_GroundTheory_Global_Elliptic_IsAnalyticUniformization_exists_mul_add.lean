@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d8.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_exists_mul_add
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.exists_mul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:21.380206+00:00
 -- url     : https://prove2.me/theorems/8ed8ed32-d8aa-5cf8-969e-b2bfb0f3df14

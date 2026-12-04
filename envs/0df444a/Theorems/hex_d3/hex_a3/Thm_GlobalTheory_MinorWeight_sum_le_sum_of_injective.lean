@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a3.Thm_GlobalTheory_MinorWeight_sum_le_sum_of_injective
 -- name    : GlobalTheory.MinorWeight.sum_le_sum_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:45.138482+00:00
 -- url     : https://prove2.me/theorems/d3a3c9c5-c2bd-5c13-805b-ac01a28d0850

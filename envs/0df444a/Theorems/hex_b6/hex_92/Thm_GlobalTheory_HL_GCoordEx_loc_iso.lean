@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_92.Thm_GlobalTheory_HL_GCoordEx_loc_iso
 -- name    : GlobalTheory.HL.GCoordEx.loc_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:34.066834+00:00
 -- url     : https://prove2.me/theorems/b692b4be-3fa6-5566-bcdf-1d5670e0381f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b8.Thm_GlobalTheory_LamF_splits_of_injective_label
 -- name    : GlobalTheory.LamF.splits_of_injective_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:28:18.550712+00:00
 -- url     : https://prove2.me/theorems/23b88acf-a1cb-50bc-9424-6a7229258544

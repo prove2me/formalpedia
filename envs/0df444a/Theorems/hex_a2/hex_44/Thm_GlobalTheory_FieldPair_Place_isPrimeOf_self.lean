@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_44.Thm_GlobalTheory_FieldPair_Place_isPrimeOf_self
 -- name    : GlobalTheory.FieldPair.Place.isPrimeOf_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:34.390843+00:00
 -- url     : https://prove2.me/theorems/a244ee32-f51d-5e19-800d-bcd104a8d1d0

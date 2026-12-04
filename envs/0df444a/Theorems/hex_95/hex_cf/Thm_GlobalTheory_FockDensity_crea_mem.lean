@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cf.Thm_GlobalTheory_FockDensity_crea_mem
 -- name    : GlobalTheory.FockDensity.crea_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:57.773486+00:00
 -- url     : https://prove2.me/theorems/95cf8410-17e6-5c99-b3b8-6ee401a83116

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_48.Thm_GlobalTheory_NL_RightExactKs_dvd_pow_of_not_isUnit
 -- name    : GlobalTheory.NL.RightExactKs.dvd_pow_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:08.366479+00:00
 -- url     : https://prove2.me/theorems/ab48bf36-4448-5bcb-8eab-782ad7e9ce39

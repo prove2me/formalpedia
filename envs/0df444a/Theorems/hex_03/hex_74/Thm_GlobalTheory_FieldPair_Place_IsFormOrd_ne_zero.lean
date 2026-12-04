@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_74.Thm_GlobalTheory_FieldPair_Place_IsFormOrd_ne_zero
 -- name    : GlobalTheory.FieldPair.Place.IsFormOrd.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:56.731705+00:00
 -- url     : https://prove2.me/theorems/0374da9f-5f39-53dc-89d6-4dc53ffc44c1

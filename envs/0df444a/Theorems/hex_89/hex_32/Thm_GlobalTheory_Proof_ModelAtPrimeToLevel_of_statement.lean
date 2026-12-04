@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_32.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_of_statement
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.of_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:09.803356+00:00
 -- url     : https://prove2.me/theorems/8932069c-c2d8-55af-a6e7-fccf5300870f

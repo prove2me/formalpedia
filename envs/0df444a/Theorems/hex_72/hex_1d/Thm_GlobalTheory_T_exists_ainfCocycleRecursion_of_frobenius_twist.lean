@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1d.Thm_GlobalTheory_T_exists_ainfCocycleRecursion_of_frobenius_twist
 -- name    : GlobalTheory.T.exists_ainfCocycleRecursion_of_frobenius_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:40:50.005317+00:00
 -- url     : https://prove2.me/theorems/721d5172-3995-58e9-b4f0-9f1de11c4d76

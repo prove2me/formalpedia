@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9c.Thm_GlobalTheory_PMon_Gauss_padicInt_ringHom_witt_ext_pt
 -- name    : GlobalTheory.PMon.Gauss.padicInt_ringHom_witt_ext_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:22.255796+00:00
 -- url     : https://prove2.me/theorems/599cd0da-1660-51e4-b2b9-8acdccc45f46

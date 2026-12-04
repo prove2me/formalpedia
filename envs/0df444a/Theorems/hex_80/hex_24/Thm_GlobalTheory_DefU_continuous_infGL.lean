@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_24.Thm_GlobalTheory_DefU_continuous_infGL
 -- name    : GlobalTheory.DefU.continuous_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:17.464837+00:00
 -- url     : https://prove2.me/theorems/802480e0-035a-5993-92d2-2f59197646f6

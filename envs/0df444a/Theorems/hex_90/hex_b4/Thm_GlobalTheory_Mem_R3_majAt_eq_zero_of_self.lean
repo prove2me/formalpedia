@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_Mem_R3_majAt_eq_zero_of_self
 -- name    : GlobalTheory.Mem.R3.majAt_eq_zero_of_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:14.865359+00:00
 -- url     : https://prove2.me/theorems/90b4cada-532a-52b1-88ca-fbc79462d16f

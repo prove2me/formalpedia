@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_frame_gauge
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.frame_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:51:25.659287+00:00
 -- url     : https://prove2.me/theorems/8582f402-0d25-58fd-b677-363964acfdb3

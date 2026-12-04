@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_50.Thm_GlobalTheory_LvT_Built_ValLat_basis_seen
 -- name    : GlobalTheory.LvT.Built.ValLat.basis_seen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:59.506496+00:00
 -- url     : https://prove2.me/theorems/b450f69e-cd52-5694-b590-36b9ab6c8d50

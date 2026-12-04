@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6a.Thm_PositivityTheory_RL_Fock_exists_section
 -- name    : PositivityTheory.RL.Fock.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:37.582154+00:00
 -- url     : https://prove2.me/theorems/2a6ad187-3c16-54d1-abd1-ffdbb9a86538

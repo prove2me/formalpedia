@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_89.Thm_GlobalTheory_expBijF_of_admissible_base
 -- name    : GlobalTheory.expBijF_of_admissible_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:53.645886+00:00
 -- url     : https://prove2.me/theorems/0389b058-c39c-5cbd-9de2-32ca3159ced4

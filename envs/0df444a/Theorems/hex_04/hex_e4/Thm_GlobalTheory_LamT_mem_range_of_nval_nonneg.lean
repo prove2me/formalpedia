@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e4.Thm_GlobalTheory_LamT_mem_range_of_nval_nonneg
 -- name    : GlobalTheory.LamT.mem_range_of_nval_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:35.036481+00:00
 -- url     : https://prove2.me/theorems/04e42a96-28e3-59c4-baa0-b84d7d78e316

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e7.Thm_GlobalTheory_PMon_Ram_exists_mem_upperRamificationGroup_jumpSum_not_mem
 -- name    : GlobalTheory.PMon.Ram.exists_mem_upperRamificationGroup_jumpSum_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:31.813073+00:00
 -- url     : https://prove2.me/theorems/1fe764ad-7fe6-59bf-905d-38a3922739bf

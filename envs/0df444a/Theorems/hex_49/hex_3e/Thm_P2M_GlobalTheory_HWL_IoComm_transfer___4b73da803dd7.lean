@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3e.Thm_P2M_GlobalTheory_HWL_IoComm_transfer___4b73da803dd7
 -- name    : P2M_GlobalTheory_HWL_IoComm_transfer___4b73da803dd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:54.659517+00:00
 -- url     : https://prove2.me/theorems/493ee826-0689-5b96-8d18-0b21c3457e06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ef.Thm_GlobalTheory_T_tensor_types_realPlaces_equiv_span_weylModules
 -- name    : GlobalTheory.T.tensor_types_realPlaces_equiv_span_weylModules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:51:08.338155+00:00
 -- url     : https://prove2.me/theorems/f1effc46-50a7-5f05-be85-d70023b6df50

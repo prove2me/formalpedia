@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_98.Thm_GroundTheory_Automorphic_GL2Classical_Zop_reflSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.Zop_reflSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:14:56.582629+00:00
 -- url     : https://prove2.me/theorems/1698fcae-23bd-5071-80b8-b3f3dc19bcd3

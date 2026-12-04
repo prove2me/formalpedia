@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_53.Thm_PositivityTheory_ThKRed_HK_dense_atInf
 -- name    : PositivityTheory.ThKRed.HK.dense_atInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:21.47047+00:00
 -- url     : https://prove2.me/theorems/3653f9db-8677-5f7c-9621-fc27fb9548f6

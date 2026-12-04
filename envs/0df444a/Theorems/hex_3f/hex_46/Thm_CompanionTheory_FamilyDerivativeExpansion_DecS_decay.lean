@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_46.Thm_CompanionTheory_FamilyDerivativeExpansion_DecS_decay
 -- name    : CompanionTheory.FamilyDerivativeExpansion.DecS.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:14:26.698072+00:00
 -- url     : https://prove2.me/theorems/3f469787-83a4-5b2c-8d5d-9049dfbfb768

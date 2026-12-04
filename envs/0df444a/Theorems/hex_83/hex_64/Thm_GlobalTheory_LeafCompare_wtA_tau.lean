@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_64.Thm_GlobalTheory_LeafCompare_wtA_tau
 -- name    : GlobalTheory.LeafCompare.wtA_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:29.655162+00:00
 -- url     : https://prove2.me/theorems/8364a5d2-5793-50b0-abd8-49a66ca7f594

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3f.Thm_GlobalTheory_RepConv_hat_cong_conj
 -- name    : GlobalTheory.RepConv.hat_cong_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:18:32.000357+00:00
 -- url     : https://prove2.me/theorems/0a3f1b2f-9dd1-5532-aca4-43b4fa040190

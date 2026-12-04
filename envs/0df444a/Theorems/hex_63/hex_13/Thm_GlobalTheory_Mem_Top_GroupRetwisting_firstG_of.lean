@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_13.Thm_GlobalTheory_Mem_Top_GroupRetwisting_firstG_of
 -- name    : GlobalTheory.Mem.Top.GroupRetwisting.firstG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:14:38.45648+00:00
 -- url     : https://prove2.me/theorems/6313bd71-b4dd-5af7-b67c-0fb2bb389739

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3c.Thm_GlobalTheory_T_coordinateLattice_unique_term_almost_all_places
 -- name    : GlobalTheory.T.coordinateLattice_unique_term_almost_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:28:44.241202+00:00
 -- url     : https://prove2.me/theorems/363cd5b4-32e5-4e83-9a27-23c8a8d1f964

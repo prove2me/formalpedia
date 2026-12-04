@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7a.Thm_GlobalTheory_PrismS_phiS_lift
 -- name    : GlobalTheory.PrismS.phiS_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:24.124132+00:00
 -- url     : https://prove2.me/theorems/387a9251-0231-5a09-9511-3cb3377bcdb6

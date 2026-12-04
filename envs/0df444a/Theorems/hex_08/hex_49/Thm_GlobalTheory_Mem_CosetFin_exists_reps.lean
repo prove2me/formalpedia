@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_49.Thm_GlobalTheory_Mem_CosetFin_exists_reps
 -- name    : GlobalTheory.Mem.CosetFin.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:03.563405+00:00
 -- url     : https://prove2.me/theorems/084926ee-408c-551a-bf5d-7e19f82c4103

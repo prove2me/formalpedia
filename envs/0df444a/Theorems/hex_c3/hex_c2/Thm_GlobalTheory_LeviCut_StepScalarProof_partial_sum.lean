@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c2.Thm_GlobalTheory_LeviCut_StepScalarProof_partial_sum
 -- name    : GlobalTheory.LeviCut.StepScalarProof.partial_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:33.120561+00:00
 -- url     : https://prove2.me/theorems/c3c2c728-c7bd-5423-b78c-39d38bc92c10

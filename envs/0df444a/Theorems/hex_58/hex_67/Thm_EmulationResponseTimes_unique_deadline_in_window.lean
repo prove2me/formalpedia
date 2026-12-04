@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_EmulationResponseTimes_unique_deadline_in_window
 -- name    : EmulationResponseTimes.unique_deadline_in_window
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T00:23:27.693741+00:00
 -- url     : https://prove2.me/theorems/5867d005-ee39-5711-9c4b-67b7e0adbe89

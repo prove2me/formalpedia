@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c3.Thm_GlobalTheory_MemLoc_RingsModel_qB_of_fits
 -- name    : GlobalTheory.MemLoc.RingsModel.qB_of_fits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:28.095616+00:00
 -- url     : https://prove2.me/theorems/2bc3fc31-abbf-514f-9d6b-9e3a8a1f7533

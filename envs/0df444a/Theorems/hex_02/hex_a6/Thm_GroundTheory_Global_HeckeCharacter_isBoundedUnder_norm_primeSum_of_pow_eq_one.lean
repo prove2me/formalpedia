@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a6.Thm_GroundTheory_Global_HeckeCharacter_isBoundedUnder_norm_primeSum_of_pow_eq_one
 -- name    : GroundTheory.Global.HeckeCharacter.isBoundedUnder_norm_primeSum_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:09:54.547554+00:00
 -- url     : https://prove2.me/theorems/02a677d9-c331-58f5-ba79-80d011540fc0

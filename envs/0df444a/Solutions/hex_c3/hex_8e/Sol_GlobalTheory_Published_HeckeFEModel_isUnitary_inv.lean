@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.HeckeFEModel.isUnitary_inv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T10:20:52.089676+00:00
+-- url     : https://prove2.me/submissions/8039336b-9481-4981-8c81-3587e1909474
+
+import Mathlib
+import Definitions.hex_aa.hex_3c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HeckeFunctionalEquationAbs_56207734e1ed91e8
+import Definitions.hex_a4.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DetCharEqOneOfHasWt
+import Definitions.hex_cc.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel
+import Definitions.hex_f5.hex_2d.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsCMTypeEmbedding_6f94135743cd969d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain GlobalTheory.CMVal GlobalTheory.IndefiniteRowSideFullHecke.CompletedLStripBounds
+open GlobalTheory GlobalTheory.Published GlobalTheory.Published.HeckeFEModel
+variable {E : Type} [Field E] [NumberField E]
+namespace GlobalTheory.Published.HeckeFEModel
+theorem _root_.solution {χ : HChar E} (h : IsUnitary χ) : IsUnitary χ⁻¹ := fun x => by
+  show ‖(((χ.1 x)⁻¹ : ℂˣ) : ℂ)‖ = 1
+  rw [Units.val_inv_eq_inv_val, norm_inv, h x, inv_one]
+end GlobalTheory.Published.HeckeFEModel

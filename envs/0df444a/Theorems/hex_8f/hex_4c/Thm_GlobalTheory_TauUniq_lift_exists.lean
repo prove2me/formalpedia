@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4c.Thm_GlobalTheory_TauUniq_lift_exists
 -- name    : GlobalTheory.TauUniq.lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:26.177535+00:00
 -- url     : https://prove2.me/theorems/8f4c370b-84ee-597b-9617-384df0010226

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_94.Thm_GlobalTheory_NL_InvX_basis_rank
 -- name    : GlobalTheory.NL.InvX.basis_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:41.204791+00:00
 -- url     : https://prove2.me/theorems/8794c4de-1638-524c-899e-0098d315219f

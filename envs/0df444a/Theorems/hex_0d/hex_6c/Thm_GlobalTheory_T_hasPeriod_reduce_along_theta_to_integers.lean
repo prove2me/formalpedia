@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6c.Thm_GlobalTheory_T_hasPeriod_reduce_along_theta_to_integers
 -- name    : GlobalTheory.T.hasPeriod_reduce_along_theta_to_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:04.914509+00:00
 -- url     : https://prove2.me/theorems/0d6c6857-2e4e-5020-91de-32d060b053b7

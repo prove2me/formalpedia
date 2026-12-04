@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8b.Thm_P2M_GlobalTheory_FunObj_Comparison__v_le_of_mem_idS_990879fc946a
 -- name    : P2M_GlobalTheory_FunObj_Comparison__v_le_of_mem_idS_990879fc946a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:56.756317+00:00
 -- url     : https://prove2.me/theorems/e98ba445-b618-5d10-80df-5b9afdf415a0

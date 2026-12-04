@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_75.Thm_GlobalTheory_GKPort_Closure_vK_coe
 -- name    : GlobalTheory.GKPort.Closure.vK_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:00.83806+00:00
 -- url     : https://prove2.me/theorems/4e757a48-04bf-5480-9d89-ca34f7395720

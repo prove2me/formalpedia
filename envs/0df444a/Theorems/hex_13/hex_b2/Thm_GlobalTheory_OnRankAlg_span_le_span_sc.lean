@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b2.Thm_GlobalTheory_OnRankAlg_span_le_span_sc
 -- name    : GlobalTheory.OnRankAlg.span_le_span_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:43.456798+00:00
 -- url     : https://prove2.me/theorems/13b2c07a-30db-5bae-bcfe-3584845dff43

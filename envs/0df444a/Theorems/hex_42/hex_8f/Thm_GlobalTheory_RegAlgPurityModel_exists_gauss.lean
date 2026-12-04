@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8f.Thm_GlobalTheory_RegAlgPurityModel_exists_gauss
 -- name    : GlobalTheory.RegAlgPurityModel.exists_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:26.065479+00:00
 -- url     : https://prove2.me/theorems/428f2258-254e-5bce-a856-a309dbb42c62

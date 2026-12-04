@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d9.Thm_GlobalTheory_T_xiGradedPiece_iso_twistedOC
 -- name    : GlobalTheory.T.xiGradedPiece_iso_twistedOC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:33.296555+00:00
 -- url     : https://prove2.me/theorems/7fd9444f-110b-57a1-a493-6e967a651e51

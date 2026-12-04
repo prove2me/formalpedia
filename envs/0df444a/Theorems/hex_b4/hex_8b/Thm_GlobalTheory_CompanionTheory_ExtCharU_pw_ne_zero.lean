@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8b.Thm_GlobalTheory_CompanionTheory_ExtCharU_pw_ne_zero
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.pw_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:57.250415+00:00
 -- url     : https://prove2.me/theorems/b48b4150-2800-5b41-9953-526b6d286c59

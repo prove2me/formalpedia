@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_GlobalTheory_LiftInjProof_hasString_of_lift
 -- name    : GlobalTheory.LiftInjProof.hasString_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:24.015589+00:00
 -- url     : https://prove2.me/theorems/5c8d8318-274b-53d2-a7f4-6efc53982c2d

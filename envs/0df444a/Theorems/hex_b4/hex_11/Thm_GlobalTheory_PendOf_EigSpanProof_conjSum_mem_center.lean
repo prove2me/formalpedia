@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_11.Thm_GlobalTheory_PendOf_EigSpanProof_conjSum_mem_center
 -- name    : GlobalTheory.PendOf.EigSpanProof.conjSum_mem_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:48.03618+00:00
 -- url     : https://prove2.me/theorems/b411cb99-2efb-5706-be04-339a1e875d04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_38.Thm_GlobalTheory_Ker_LevMove_Rat_map_mulVec_toAf
 -- name    : GlobalTheory.Ker.LevMove.Rat.map_mulVec_toAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:21.27879+00:00
 -- url     : https://prove2.me/theorems/cf382fb6-b127-5946-a09b-53e135d40dbd

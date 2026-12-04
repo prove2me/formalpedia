@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4f.Thm_GlobalTheory_OneEmbeddingProbe_conjEmb_inj
 -- name    : GlobalTheory.OneEmbeddingProbe.conjEmb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:15.513634+00:00
 -- url     : https://prove2.me/theorems/264f8164-20a7-5cd0-85fe-b6dcfed89b61

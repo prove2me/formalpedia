@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7c.Thm_MindUpload_Preservation_triplePass_exactCountBand
 -- name    : MindUpload.Preservation.triplePass_exactCountBand
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T06:47:54.183728+00:00
 -- url     : https://prove2.me/theorems/fe7cac7e-2fa2-5bad-ae0f-d09e5c6e1fdf

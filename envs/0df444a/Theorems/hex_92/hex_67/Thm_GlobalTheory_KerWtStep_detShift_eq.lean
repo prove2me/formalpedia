@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_67.Thm_GlobalTheory_KerWtStep_detShift_eq
 -- name    : GlobalTheory.KerWtStep.detShift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:28.572233+00:00
 -- url     : https://prove2.me/theorems/92674949-4203-5de4-9b13-b0346e5cacc2

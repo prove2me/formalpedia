@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c6.Thm_GroundTheory_Automorphic_GL2Classical_Zop_commute
 -- name    : GroundTheory.Automorphic.GL2Classical.Zop_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:14:48.007071+00:00
 -- url     : https://prove2.me/theorems/2ac67197-d38a-5c5a-b8f1-0a7121e688ed

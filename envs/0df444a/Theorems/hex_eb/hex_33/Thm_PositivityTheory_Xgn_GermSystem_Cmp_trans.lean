@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_33.Thm_PositivityTheory_Xgn_GermSystem_Cmp_trans
 -- name    : PositivityTheory.Xgn.GermSystem.Cmp.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:22:30.388587+00:00
 -- url     : https://prove2.me/theorems/eb33b423-35e7-5b73-a11e-2f2f504a4854

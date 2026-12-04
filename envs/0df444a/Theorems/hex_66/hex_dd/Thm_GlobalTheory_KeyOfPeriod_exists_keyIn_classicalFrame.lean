@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_dd.Thm_GlobalTheory_KeyOfPeriod_exists_keyIn_classicalFrame
 -- name    : GlobalTheory.KeyOfPeriod.exists_keyIn_classicalFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:00.454204+00:00
 -- url     : https://prove2.me/theorems/66ddaf64-2700-5cd6-8b25-cfbeafb55a34

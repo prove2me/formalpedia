@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8d.Thm_GlobalTheory_Mem_R3_liftForm_inner_eq_hform
 -- name    : GlobalTheory.Mem.R3.liftForm_inner_eq_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:20.734194+00:00
 -- url     : https://prove2.me/theorems/f88d4f6a-c609-5f66-9b49-a7b0fda874e1

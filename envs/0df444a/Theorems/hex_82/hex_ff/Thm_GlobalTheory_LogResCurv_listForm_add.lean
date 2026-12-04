@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ff.Thm_GlobalTheory_LogResCurv_listForm_add
 -- name    : GlobalTheory.LogResCurv.listForm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:06.218913+00:00
 -- url     : https://prove2.me/theorems/82ff2e48-338a-5245-93cc-b356ed113ced

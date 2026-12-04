@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bf.Thm_P2M_GlobalTheory_CompanionTheory_GE_mem_ker_thick__iff_a828b7d1e96b
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_mem_ker_thick__iff_a828b7d1e96b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:39.099183+00:00
 -- url     : https://prove2.me/theorems/82bfbd5d-4b65-5379-b134-4cd4eb292f91

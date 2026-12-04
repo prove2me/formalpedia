@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f6.Thm_GlobalTheory_MetricChange_metricAt_change
 -- name    : GlobalTheory.MetricChange.metricAt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:38:25.884035+00:00
 -- url     : https://prove2.me/theorems/22f6988c-fcf7-59fa-8a34-f8ae014befbf

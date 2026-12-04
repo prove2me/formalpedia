@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_de.Thm_GlobalTheory_Reg_FrameShift_vV_wchar
 -- name    : GlobalTheory.Reg.FrameShift.vV_wchar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:33.297911+00:00
 -- url     : https://prove2.me/theorems/55ded202-43fa-5369-af64-d322c3c842c2

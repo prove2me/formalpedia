@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3e.Thm_GlobalTheory_T_exists_wignerContraction_chain_lowering
 -- name    : GlobalTheory.T.exists_wignerContraction_chain_lowering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:32:06.221751+00:00
 -- url     : https://prove2.me/theorems/a43e075a-928a-56d9-98fe-b12696bc6308

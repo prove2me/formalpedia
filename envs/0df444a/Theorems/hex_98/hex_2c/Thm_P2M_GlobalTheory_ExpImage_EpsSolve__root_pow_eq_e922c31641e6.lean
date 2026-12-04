@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2c.Thm_P2M_GlobalTheory_ExpImage_EpsSolve__root_pow_eq_e922c31641e6
 -- name    : P2M_GlobalTheory_ExpImage_EpsSolve__root_pow_eq_e922c31641e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:55.653649+00:00
 -- url     : https://prove2.me/theorems/982c37d1-18ad-5200-b8d6-6ebda83ef082

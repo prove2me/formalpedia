@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_48.Thm_GlobalTheory_RowLev_FixedChoice_isChoice_wB_plGw
 -- name    : GlobalTheory.RowLev.FixedChoice.isChoice_wB_plGw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:00.257484+00:00
 -- url     : https://prove2.me/theorems/b84828a1-a967-5cae-94d3-80e07d7db353

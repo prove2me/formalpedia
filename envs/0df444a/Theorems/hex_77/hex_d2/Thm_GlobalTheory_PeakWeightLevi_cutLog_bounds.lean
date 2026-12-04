@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d2.Thm_GlobalTheory_PeakWeightLevi_cutLog_bounds
 -- name    : GlobalTheory.PeakWeightLevi.cutLog_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:06.295585+00:00
 -- url     : https://prove2.me/theorems/77d2b756-60ac-5b3d-919e-292040756017

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8d.Thm_GlobalTheory_CharPair_fockAct1_embR_inr_inl
 -- name    : GlobalTheory.CharPair.fockAct1_embR_inr_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:10:20.279123+00:00
 -- url     : https://prove2.me/theorems/7e8d47bb-f767-5d95-acbe-1ef175a0626a

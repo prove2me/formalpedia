@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1f.Thm_PositivityTheory_ThK_GaussNe_gS_mul_unit
 -- name    : PositivityTheory.ThK.GaussNe.gS_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:40:41.13843+00:00
 -- url     : https://prove2.me/theorems/941fe1a9-e754-535c-8001-4c94e48f5b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_GlobalTheory_PolUnitary_conj_eq_dual
 -- name    : GlobalTheory.PolUnitary.conj_eq_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:41.938474+00:00
 -- url     : https://prove2.me/theorems/4078de42-5239-55dc-bed3-2ad5c72fd71f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GroundTheory_ProfCoh_finiteDimensional_adicCompletion_of_placesOver
 -- name    : GroundTheory.ProfCoh.finiteDimensional_adicCompletion_of_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:22.508574+00:00
 -- url     : https://prove2.me/theorems/dd602d5b-46d3-500b-b1cd-5663b1eb2472

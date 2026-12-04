@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_GroundTheory_Global_isBoundedUnder_abs_sub_uniformizerClass
 -- name    : GroundTheory.Global.isBoundedUnder_abs_sub_uniformizerClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:42.563104+00:00
 -- url     : https://prove2.me/theorems/a7285245-9b49-5528-b4a5-0a34217c9dfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_04.Thm_GlobalTheory_KerProjGood_starProjection_comm
 -- name    : GlobalTheory.KerProjGood.starProjection_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:36.673617+00:00
 -- url     : https://prove2.me/theorems/2304a16c-82e3-5922-a4e5-8782158c955f

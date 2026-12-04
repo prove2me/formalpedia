@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5f.Thm_GroundTheory_Arith_SchemeCoh_ProjHom_comp_fromOfGlobalSections
 -- name    : GroundTheory.Arith.SchemeCoh.ProjHom.comp_fromOfGlobalSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T04:28:30.079232+00:00
 -- url     : https://prove2.me/theorems/8c5f77da-e044-5c08-b874-86f57f2a848c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_05.Thm_GlobalTheory_Mem_StdUnique_closed_eq_univ
 -- name    : GlobalTheory.Mem.StdUnique.closed_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:22.587954+00:00
 -- url     : https://prove2.me/theorems/20056bf9-5d7e-5242-bf97-255f2f3aa681

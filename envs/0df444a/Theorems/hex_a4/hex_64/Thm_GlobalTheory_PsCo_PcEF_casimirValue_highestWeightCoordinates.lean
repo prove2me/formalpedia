@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_64.Thm_GlobalTheory_PsCo_PcEF_casimirValue_highestWeightCoordinates
 -- name    : GlobalTheory.PsCo.PcEF.casimirValue_highestWeightCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:35.295383+00:00
 -- url     : https://prove2.me/theorems/a4644102-b66c-5e4a-ba76-5366fd4e0d55

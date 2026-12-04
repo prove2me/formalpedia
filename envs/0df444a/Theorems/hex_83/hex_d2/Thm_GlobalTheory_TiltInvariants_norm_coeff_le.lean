@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d2.Thm_GlobalTheory_TiltInvariants_norm_coeff_le
 -- name    : GlobalTheory.TiltInvariants.norm_coeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:50.01447+00:00
 -- url     : https://prove2.me/theorems/83d23a4b-9b2c-582d-bb28-c6ebe379944f

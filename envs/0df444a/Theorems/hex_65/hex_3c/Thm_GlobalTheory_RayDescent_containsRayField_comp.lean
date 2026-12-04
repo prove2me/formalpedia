@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3c.Thm_GlobalTheory_RayDescent_containsRayField_comp
 -- name    : GlobalTheory.RayDescent.containsRayField_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:09.057479+00:00
 -- url     : https://prove2.me/theorems/653c7688-84ca-5535-b640-fa7f8f1b9b2a

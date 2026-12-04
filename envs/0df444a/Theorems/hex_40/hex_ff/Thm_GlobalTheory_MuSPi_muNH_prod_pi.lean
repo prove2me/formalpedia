@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ff.Thm_GlobalTheory_MuSPi_muNH_prod_pi
 -- name    : GlobalTheory.MuSPi.muNH_prod_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:07.314343+00:00
 -- url     : https://prove2.me/theorems/40ff52db-6f34-556d-9333-8bb81fc17d51

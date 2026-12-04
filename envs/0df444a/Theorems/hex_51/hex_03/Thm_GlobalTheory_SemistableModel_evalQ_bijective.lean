@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_03.Thm_GlobalTheory_SemistableModel_evalQ_bijective
 -- name    : GlobalTheory.SemistableModel.evalQ_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:12.883476+00:00
 -- url     : https://prove2.me/theorems/51032b6c-f7c3-5a96-ad87-f078b927ab1f

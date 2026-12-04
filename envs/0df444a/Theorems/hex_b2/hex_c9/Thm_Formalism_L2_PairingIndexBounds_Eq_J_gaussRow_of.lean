@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c9.Thm_Formalism_L2_PairingIndexBounds_Eq_J_gaussRow_of
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.gaussRow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:17:16.652496+00:00
 -- url     : https://prove2.me/theorems/b2c9cdfe-4488-5e73-bbef-12c5c10c0c21

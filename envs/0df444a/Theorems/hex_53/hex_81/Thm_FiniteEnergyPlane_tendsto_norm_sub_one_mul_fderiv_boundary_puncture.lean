@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_81.Thm_FiniteEnergyPlane_tendsto_norm_sub_one_mul_fderiv_boundary_puncture
 -- name    : FiniteEnergyPlane.tendsto_norm_sub_one_mul_fderiv_boundary_puncture
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-03T15:08:12.241851+00:00
 -- url     : https://prove2.me/theorems/5381d1c4-883b-58f9-b228-a35834b34b72

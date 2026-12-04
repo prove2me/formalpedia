@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bd.Thm_GlobalTheory_Mem_SRe_KeepD_vol_keep
 -- name    : GlobalTheory.Mem.SRe.KeepD.vol_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:33.323558+00:00
 -- url     : https://prove2.me/theorems/c1bd1436-bea3-5946-ab1d-53c738d7ae9a

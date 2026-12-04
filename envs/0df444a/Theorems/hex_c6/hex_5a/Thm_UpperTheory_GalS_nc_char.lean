@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_UpperTheory_GalS_nc_char
 -- name    : UpperTheory.GalS.nc_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:30.153318+00:00
 -- url     : https://prove2.me/theorems/c65aa11d-8607-59bf-9f42-f138ebf6272b

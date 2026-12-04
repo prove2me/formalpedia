@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e9.Thm_GlobalTheory_PinnedData_exists_datum
 -- name    : GlobalTheory.PinnedData.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:15:33.941494+00:00
 -- url     : https://prove2.me/theorems/15e92c40-a08e-51e1-8993-742307812357

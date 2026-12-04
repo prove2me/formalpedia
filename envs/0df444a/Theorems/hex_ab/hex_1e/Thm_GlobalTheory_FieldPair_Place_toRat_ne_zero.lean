@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1e.Thm_GlobalTheory_FieldPair_Place_toRat_ne_zero
 -- name    : GlobalTheory.FieldPair.Place.toRat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:12:34.433652+00:00
 -- url     : https://prove2.me/theorems/ab1ef27d-24e5-5aa6-92a2-e90031d01c00

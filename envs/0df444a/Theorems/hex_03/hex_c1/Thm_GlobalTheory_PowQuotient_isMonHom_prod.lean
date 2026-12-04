@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c1.Thm_GlobalTheory_PowQuotient_isMonHom_prod
 -- name    : GlobalTheory.PowQuotient.isMonHom_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:39.265004+00:00
 -- url     : https://prove2.me/theorems/03c16cd9-3f6a-55d5-9d7e-5cc46fc2740d

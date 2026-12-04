@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_94.Thm_GlobalTheory_SwapRule_fock_inner_sum
 -- name    : GlobalTheory.SwapRule.fock_inner_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:42.090636+00:00
 -- url     : https://prove2.me/theorems/8a94e9fa-98e5-568b-bb25-b987a729498c

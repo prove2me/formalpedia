@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e8.Thm_GlobalTheory_Mem_R3_DefLatBC_forms_of_semilinear
 -- name    : GlobalTheory.Mem.R3.DefLatBC.forms_of_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:03.844329+00:00
 -- url     : https://prove2.me/theorems/34e8596a-ba0f-5db9-b8a8-7637679c4ec9

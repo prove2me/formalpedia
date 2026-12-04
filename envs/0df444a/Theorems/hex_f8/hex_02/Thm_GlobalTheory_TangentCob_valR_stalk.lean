@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_02.Thm_GlobalTheory_TangentCob_valR_stalk
 -- name    : GlobalTheory.TangentCob.valR_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:15.553677+00:00
 -- url     : https://prove2.me/theorems/f802d714-23ba-5907-b791-49d4682b8963

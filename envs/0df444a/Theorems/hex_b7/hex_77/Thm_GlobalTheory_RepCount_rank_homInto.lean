@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_GlobalTheory_RepCount_rank_homInto
 -- name    : GlobalTheory.RepCount.rank_homInto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:00:52.537424+00:00
 -- url     : https://prove2.me/theorems/b777eb99-e411-5f7f-87ba-2e0142165e71

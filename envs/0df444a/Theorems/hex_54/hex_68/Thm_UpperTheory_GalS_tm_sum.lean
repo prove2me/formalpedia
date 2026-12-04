@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_68.Thm_UpperTheory_GalS_tm_sum
 -- name    : UpperTheory.GalS.tm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:28.216394+00:00
 -- url     : https://prove2.me/theorems/5468feae-1522-5f15-b537-824f6994dcdd

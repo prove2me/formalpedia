@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_89.Thm_GlobalTheory_HWL_Letter_lin_ext
 -- name    : GlobalTheory.HWL.Letter.lin_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:12:29.384064+00:00
 -- url     : https://prove2.me/theorems/ba89f64f-9cd4-54d9-b204-64a748f9ea32

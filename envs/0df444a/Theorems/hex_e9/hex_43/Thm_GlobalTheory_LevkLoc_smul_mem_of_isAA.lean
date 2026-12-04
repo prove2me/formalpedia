@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_43.Thm_GlobalTheory_LevkLoc_smul_mem_of_isAA
 -- name    : GlobalTheory.LevkLoc.smul_mem_of_isAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:38.650572+00:00
 -- url     : https://prove2.me/theorems/e94325d1-cb95-5952-a25d-294da1f5ff73

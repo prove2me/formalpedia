@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7b.Thm_P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__axis_02ffb48b24b0
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_act__axis_02ffb48b24b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:32.353659+00:00
 -- url     : https://prove2.me/theorems/ac7b5bd1-6736-51db-9d5a-5fce5e13b368

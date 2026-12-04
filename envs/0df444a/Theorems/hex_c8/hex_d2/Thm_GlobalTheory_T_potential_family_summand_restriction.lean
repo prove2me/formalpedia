@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d2.Thm_GlobalTheory_T_potential_family_summand_restriction
 -- name    : GlobalTheory.T.potential_family_summand_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:37:48.372681+00:00
 -- url     : https://prove2.me/theorems/c8d2312f-ae39-5f1b-aa54-3e0161a5f7eb

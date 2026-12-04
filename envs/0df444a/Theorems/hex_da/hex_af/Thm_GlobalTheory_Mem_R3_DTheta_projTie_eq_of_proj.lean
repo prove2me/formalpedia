@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_af.Thm_GlobalTheory_Mem_R3_DTheta_projTie_eq_of_proj
 -- name    : GlobalTheory.Mem.R3.DTheta.projTie_eq_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:07.553314+00:00
 -- url     : https://prove2.me/theorems/daafcb85-5ca4-565b-b2de-0677de9410c8

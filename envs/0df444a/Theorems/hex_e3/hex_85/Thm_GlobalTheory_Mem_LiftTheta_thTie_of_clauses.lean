@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_85.Thm_GlobalTheory_Mem_LiftTheta_thTie_of_clauses
 -- name    : GlobalTheory.Mem.LiftTheta.thTie_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:44.943722+00:00
 -- url     : https://prove2.me/theorems/e3850e6c-b3c9-532a-a1a8-ee52dee17211

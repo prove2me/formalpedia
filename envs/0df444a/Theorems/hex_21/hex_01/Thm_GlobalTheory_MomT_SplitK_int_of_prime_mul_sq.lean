@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_01.Thm_GlobalTheory_MomT_SplitK_int_of_prime_mul_sq
 -- name    : GlobalTheory.MomT.SplitK.int_of_prime_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:22.092602+00:00
 -- url     : https://prove2.me/theorems/21010ec9-918e-5c0a-96e6-4093657e5890

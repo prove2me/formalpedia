@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_Mem_RowSides_majAt_expand
 -- name    : GlobalTheory.Mem.RowSides.majAt_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:34.452632+00:00
 -- url     : https://prove2.me/theorems/7bd78c1d-a889-53ae-8c3a-a747ce1c0f97

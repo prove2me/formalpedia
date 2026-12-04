@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b3.Thm_GlobalTheory_T_coinduced_cech_acyclic
 -- name    : GlobalTheory.T.coinduced_cech_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:12.258094+00:00
 -- url     : https://prove2.me/theorems/2bb3a55b-dd63-5d0e-9b38-795f33c5479d

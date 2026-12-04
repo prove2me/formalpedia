@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fb.Thm_Formalism_L2_KerInert_MMOnb_orth_symm
 -- name    : Formalism.L2.KerInert.MMOnb.orth_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:24:00.025986+00:00
 -- url     : https://prove2.me/theorems/51fbfd47-04f5-51fc-82eb-1a8e70dc0a2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_dc.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_conclusions_iff
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.conclusions_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:49.736498+00:00
 -- url     : https://prove2.me/theorems/a4dcac9f-b129-5045-9e71-e0038b98f184

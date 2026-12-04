@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f8.Thm_GlobalTheory_LamT_LocSec_exists_secTie
 -- name    : GlobalTheory.LamT.LocSec.exists_secTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:13.218677+00:00
 -- url     : https://prove2.me/theorems/04f8ae9f-a59c-51cc-affa-fb487ba667d0

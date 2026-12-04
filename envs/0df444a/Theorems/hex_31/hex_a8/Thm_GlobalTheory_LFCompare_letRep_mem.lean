@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a8.Thm_GlobalTheory_LFCompare_letRep_mem
 -- name    : GlobalTheory.LFCompare.letRep_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:48.866552+00:00
 -- url     : https://prove2.me/theorems/31a8e77c-9e8a-5a0d-94a5-358a1bd9a4bc

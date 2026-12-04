@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d7.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_evaluation_zero_unipotent_kill
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.evaluation_zero_unipotent_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:42:56.75458+00:00
 -- url     : https://prove2.me/theorems/5ad74e27-9520-5f70-a2fb-394337ede77e

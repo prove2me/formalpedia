@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_boundedness_at_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.geometry_boundedness_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:45:24.423544+00:00
 -- url     : https://prove2.me/theorems/fc5f09fd-0b40-5ca5-acde-f3be47b39474

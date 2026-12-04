@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_GlobalTheory_PsCo_PcdConjLow_isRegSS_of_diag
 -- name    : GlobalTheory.PsCo.PcdConjLow.isRegSS_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:17.538182+00:00
 -- url     : https://prove2.me/theorems/60a9fa2b-7405-5dfc-9a64-cf74b02cb944

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_44.Thm_GlobalTheory_LowRow_volU_ge_inv_pow_of_formalDeg
 -- name    : GlobalTheory.LowRow.volU_ge_inv_pow_of_formalDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:24.881561+00:00
 -- url     : https://prove2.me/theorems/9a4446ea-db0a-5918-b375-7ecf470f60b3

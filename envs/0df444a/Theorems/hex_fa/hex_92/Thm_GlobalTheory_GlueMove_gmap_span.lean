@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_92.Thm_GlobalTheory_GlueMove_gmap_span
 -- name    : GlobalTheory.GlueMove.gmap_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:27:55.638903+00:00
 -- url     : https://prove2.me/theorems/fa928280-d7e2-5985-a1ec-ff968d359e67

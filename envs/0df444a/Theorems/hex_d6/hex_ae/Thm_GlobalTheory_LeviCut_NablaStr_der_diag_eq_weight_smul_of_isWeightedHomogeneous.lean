@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ae.Thm_GlobalTheory_LeviCut_NablaStr_der_diag_eq_weight_smul_of_isWeightedHomogeneous
 -- name    : GlobalTheory.LeviCut.NablaStr.der_diag_eq_weight_smul_of_isWeightedHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:26.617927+00:00
 -- url     : https://prove2.me/theorems/d6ae1546-4508-5c59-a9c8-b5f839b0e99c

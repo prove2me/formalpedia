@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_27.Thm_PI_AprimeInfW_pre_box
 -- name    : PI.AprimeInfW.pre_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:39.426463+00:00
 -- url     : https://prove2.me/theorems/1a276237-dfa8-5f7a-bcdd-7593348f5c47

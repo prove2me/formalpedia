@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_ProjModel_isProjOver_of_coordTie
 -- name    : GlobalTheory.CompanionTheory.Ar.ProjModel.isProjOver_of_coordTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:47:35.571984+00:00
 -- url     : https://prove2.me/theorems/dc0c24c7-9cd2-5f12-b149-55a128edc394

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5e.Thm_GlobalTheory_T_exists_linearForm_semistable_extending_trace
 -- name    : GlobalTheory.T.exists_linearForm_semistable_extending_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:08.962735+00:00
 -- url     : https://prove2.me/theorems/715eaeaf-ed14-559f-b6b6-1e658f14507a

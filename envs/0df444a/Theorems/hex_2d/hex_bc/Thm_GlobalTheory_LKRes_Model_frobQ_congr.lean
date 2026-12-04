@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_bc.Thm_GlobalTheory_LKRes_Model_frobQ_congr
 -- name    : GlobalTheory.LKRes.Model.frobQ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:34:36.152143+00:00
 -- url     : https://prove2.me/theorems/2dbcf86e-7456-5bdb-a447-8747d7d40844

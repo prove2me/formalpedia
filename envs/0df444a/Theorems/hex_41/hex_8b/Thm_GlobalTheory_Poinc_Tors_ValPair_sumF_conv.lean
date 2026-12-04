@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8b.Thm_GlobalTheory_Poinc_Tors_ValPair_sumF_conv
 -- name    : GlobalTheory.Poinc.Tors.ValPair.sumF_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:35.469916+00:00
 -- url     : https://prove2.me/theorems/418bf6a0-12d6-5d7a-83be-1239cd1e97f1

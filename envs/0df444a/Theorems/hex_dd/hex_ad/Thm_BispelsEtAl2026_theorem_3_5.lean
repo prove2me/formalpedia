@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:09.297207+00:00
 -- url     : https://prove2.me/theorems/ddad2bc7-aff4-557a-99c1-f237d6928327
 -- title:
---   $18107_2^{(t)}$ is a Sierpiński number for $t\equiv25 \pmod{56}$
+--   The repdigit 18107 (base 2, t copies) is a Sierpiński number for t ≡ 25 mod 56
 -- statement:
 --   For every $t$ with $t\equiv25\pmod{56}$, the $2$-repinteger $18107_2^{(t)}=18107\,(2^{15t}-1)/(2^{15}-1)$ is a Sierpiński number.
 --

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_22.Thm_GlobalTheory_MuConj_mem_above_iff
 -- name    : GlobalTheory.MuConj.mem_above_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:09.383648+00:00
 -- url     : https://prove2.me/theorems/c522f992-95fe-5a0e-8c03-a71fb795351e

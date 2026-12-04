@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a4.Thm_GlobalTheory_RowIndex_exists_family
 -- name    : GlobalTheory.RowIndex.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:33.421185+00:00
 -- url     : https://prove2.me/theorems/4fa4e62b-eb4b-51b4-9503-bc75099ee40c

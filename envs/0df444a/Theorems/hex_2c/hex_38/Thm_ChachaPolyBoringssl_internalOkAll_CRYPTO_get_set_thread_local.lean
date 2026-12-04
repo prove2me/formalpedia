@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_38.Thm_ChachaPolyBoringssl_internalOkAll_CRYPTO_get_set_thread_local
 -- name    : ChachaPolyBoringssl.internalOkAll_CRYPTO_get_set_thread_local
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T02:19:14.206432+00:00
 -- url     : https://prove2.me/theorems/2c382515-c6dd-5ce7-8bc0-2197fdd4df87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_69.Thm_GlobalTheory_WinLift_isUnit_of_isUnit_theta
 -- name    : GlobalTheory.WinLift.isUnit_of_isUnit_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:43.604488+00:00
 -- url     : https://prove2.me/theorems/9a693f9a-e4b5-5a81-b9bf-ebc70f3f2897

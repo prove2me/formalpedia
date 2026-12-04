@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2b.Thm_GlobalTheory_SmVec_GelfScalar_linAdjOn_dRepC
 -- name    : GlobalTheory.SmVec.GelfScalar.linAdjOn_dRepC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:36:41.237005+00:00
 -- url     : https://prove2.me/theorems/b12b8537-a6ff-525e-895c-bc918d63a4ee

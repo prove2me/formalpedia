@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e2.Thm_GlobalTheory_RowTest_Choice_IsBase_is_withReal
 -- name    : GlobalTheory.RowTest.Choice.IsBase.is_withReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:42.535858+00:00
 -- url     : https://prove2.me/theorems/f7e29751-3564-57c7-a2c4-6e471cc29980

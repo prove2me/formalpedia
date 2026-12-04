@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_70.Thm_GlobalTheory_RawThetaSup_thLaValAt_evR
 -- name    : GlobalTheory.RawThetaSup.thLaValAt_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:35.835436+00:00
 -- url     : https://prove2.me/theorems/0170a06f-50ae-5dda-955c-224f50c69c9b

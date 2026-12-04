@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d4.Thm_GlobalTheory_Mem_SymFrameRed_congW_eq_mem
 -- name    : GlobalTheory.Mem.SymFrameRed.congW_eq_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:23.311488+00:00
 -- url     : https://prove2.me/theorems/3ad46730-42a2-53dd-b83b-583d7ce4e4f5

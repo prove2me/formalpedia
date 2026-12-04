@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_48.Thm_GlobalTheory_LocGlobAll_Model_isPstAt_one
 -- name    : GlobalTheory.LocGlobAll.Model.isPstAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:35:28.666086+00:00
 -- url     : https://prove2.me/theorems/0148ed1d-c664-50d7-a17f-43f5ada5a914

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7b.Thm_PositivityTheory_RgBcC_Tiso_f
 -- name    : PositivityTheory.RgBcC.Tiso_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:22:51.650158+00:00
 -- url     : https://prove2.me/theorems/8e7bd431-a004-53e0-a220-d9dd1c812d40

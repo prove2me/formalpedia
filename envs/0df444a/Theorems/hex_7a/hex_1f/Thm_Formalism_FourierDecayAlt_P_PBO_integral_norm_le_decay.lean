@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1f.Thm_Formalism_FourierDecayAlt_P_PBO_integral_norm_le_decay
 -- name    : Formalism.FourierDecayAlt.P.PBO.integral_norm_le_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:14:35.741372+00:00
 -- url     : https://prove2.me/theorems/7a1fbe9c-170c-526e-bb1f-73b87f132b92

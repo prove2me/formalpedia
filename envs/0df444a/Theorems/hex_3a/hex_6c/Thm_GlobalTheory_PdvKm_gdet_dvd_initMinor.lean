@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6c.Thm_GlobalTheory_PdvKm_gdet_dvd_initMinor
 -- name    : GlobalTheory.PdvKm.gdet_dvd_initMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:03.936715+00:00
 -- url     : https://prove2.me/theorems/3a6c3a44-9aa7-56fb-a9bc-e9b61a08392d

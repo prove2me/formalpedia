@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5f.Thm_GlobalTheory_T_eq_of_framedPoint_lies_over_torus_extension
 -- name    : GlobalTheory.T.eq_of_framedPoint_lies_over_torus_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:53.430329+00:00
 -- url     : https://prove2.me/theorems/4a5f17ab-12e8-55ad-8260-6cc3e9ea0325

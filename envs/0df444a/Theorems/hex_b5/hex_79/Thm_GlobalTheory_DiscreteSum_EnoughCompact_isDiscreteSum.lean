@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_79.Thm_GlobalTheory_DiscreteSum_EnoughCompact_isDiscreteSum
 -- name    : GlobalTheory.DiscreteSum.EnoughCompact.isDiscreteSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:22:47.012104+00:00
 -- url     : https://prove2.me/theorems/b5794164-e43b-55ca-b7c0-faf4f9a74fe5

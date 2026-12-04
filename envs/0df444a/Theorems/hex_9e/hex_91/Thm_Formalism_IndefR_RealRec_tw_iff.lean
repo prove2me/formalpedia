@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_91.Thm_Formalism_IndefR_RealRec_tw_iff
 -- name    : Formalism.IndefR.RealRec.tw_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:10:13.592773+00:00
 -- url     : https://prove2.me/theorems/9e9186dd-127b-5597-b1a2-6dfaaeb3916d

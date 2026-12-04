@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2a.Thm_GlobalTheory_RatDarboux_exists_rat_matrix
 -- name    : GlobalTheory.RatDarboux.exists_rat_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:05.091598+00:00
 -- url     : https://prove2.me/theorems/db2acede-b308-57b3-97fb-de88b4bbf5b8

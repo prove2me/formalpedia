@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_66.Thm_GlobalTheory_InvariantLift_exists_bases
 -- name    : GlobalTheory.InvariantLift.exists_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:46.53532+00:00
 -- url     : https://prove2.me/theorems/de66b83f-27ec-5b61-b458-fc1822de0f31

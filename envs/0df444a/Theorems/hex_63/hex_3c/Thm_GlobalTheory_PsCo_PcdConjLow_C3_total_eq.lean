@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_GlobalTheory_PsCo_PcdConjLow_C3_total_eq
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.total_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:40:54.085828+00:00
 -- url     : https://prove2.me/theorems/633cd43e-b87f-5a04-a4a9-35269bd0c520

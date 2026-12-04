@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8b.Thm_Formalism_L2_Forms_bZ_isUnit
 -- name    : Formalism.L2.Forms.bZ_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:42.636082+00:00
 -- url     : https://prove2.me/theorems/7a8bd77e-a899-545f-a99b-42326c67ac55

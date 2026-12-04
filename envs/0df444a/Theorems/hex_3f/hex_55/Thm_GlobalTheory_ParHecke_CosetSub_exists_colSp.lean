@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_55.Thm_GlobalTheory_ParHecke_CosetSub_exists_colSp
 -- name    : GlobalTheory.ParHecke.CosetSub.exists_colSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:08.029413+00:00
 -- url     : https://prove2.me/theorems/3f55c19d-c183-5138-8205-25df1e1d7ef6

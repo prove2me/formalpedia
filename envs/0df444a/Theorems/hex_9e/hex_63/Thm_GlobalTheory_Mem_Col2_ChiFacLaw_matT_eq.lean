@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_63.Thm_GlobalTheory_Mem_Col2_ChiFacLaw_matT_eq
 -- name    : GlobalTheory.Mem.Col2.ChiFacLaw.matT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:15.042033+00:00
 -- url     : https://prove2.me/theorems/9e63d262-de82-5ca5-9ef8-411c3ab886bc

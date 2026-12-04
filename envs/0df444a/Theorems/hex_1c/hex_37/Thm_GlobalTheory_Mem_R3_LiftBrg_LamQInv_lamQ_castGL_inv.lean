@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_37.Thm_GlobalTheory_Mem_R3_LiftBrg_LamQInv_lamQ_castGL_inv
 -- name    : GlobalTheory.Mem.R3.LiftBrg.LamQInv.lamQ_castGL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:05.845743+00:00
 -- url     : https://prove2.me/theorems/1c373fcf-a6d2-56f6-a9e7-df3fd56cb510

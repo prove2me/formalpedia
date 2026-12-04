@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_43.Thm_GlobalTheory_CovDomGrp_Transp_besselModelTransportMatrix_conj_realPoint
 -- name    : GlobalTheory.CovDomGrp.Transp.besselModelTransportMatrix_conj_realPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:19.377277+00:00
 -- url     : https://prove2.me/theorems/0343e3bb-72dc-5ad1-a5b9-ce001c37b19f

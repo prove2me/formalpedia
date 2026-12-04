@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0c.Thm_GlobalTheory_IrrSplitSub_commute_of_trivOutside
 -- name    : GlobalTheory.IrrSplitSub.commute_of_trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:27.67455+00:00
 -- url     : https://prove2.me/theorems/800cc86b-a5b0-5713-8b19-90e39dbfe118

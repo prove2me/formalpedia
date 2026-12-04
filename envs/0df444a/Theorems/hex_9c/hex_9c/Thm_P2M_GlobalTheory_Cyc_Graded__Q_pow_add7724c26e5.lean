@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9c.Thm_P2M_GlobalTheory_Cyc_Graded__Q_pow_add7724c26e5
 -- name    : P2M_GlobalTheory_Cyc_Graded__Q_pow_add7724c26e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:55.782021+00:00
 -- url     : https://prove2.me/theorems/9c9cf692-06ed-5aac-942b-d7541d96e8e1

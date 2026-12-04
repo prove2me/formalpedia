@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3a.Thm_GlobalTheory_T_realisation_height_independence
 -- name    : GlobalTheory.T.realisation_height_independence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:23.257793+00:00
 -- url     : https://prove2.me/theorems/073a3e9b-5831-5c61-a3e4-a9c716da3f2d

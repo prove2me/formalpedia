@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8f.Thm_GlobalTheory_RealLift_SpLie_sympl_eq_dot
 -- name    : GlobalTheory.RealLift.SpLie.sympl_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:22.40314+00:00
 -- url     : https://prove2.me/theorems/f98fb559-c70e-514f-8a3d-a068babef015

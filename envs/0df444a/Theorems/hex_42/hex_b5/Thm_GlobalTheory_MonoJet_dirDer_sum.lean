@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b5.Thm_GlobalTheory_MonoJet_dirDer_sum
 -- name    : GlobalTheory.MonoJet.dirDer_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:17:58.118785+00:00
 -- url     : https://prove2.me/theorems/42b59b04-2a9f-572b-8e22-99881f1c9bb8

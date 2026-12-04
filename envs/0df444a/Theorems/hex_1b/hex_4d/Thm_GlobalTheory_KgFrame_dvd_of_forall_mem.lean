@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4d.Thm_GlobalTheory_KgFrame_dvd_of_forall_mem
 -- name    : GlobalTheory.KgFrame.dvd_of_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:30.054994+00:00
 -- url     : https://prove2.me/theorems/1b4d1de0-a555-55e4-83d5-c9d29752a4ca

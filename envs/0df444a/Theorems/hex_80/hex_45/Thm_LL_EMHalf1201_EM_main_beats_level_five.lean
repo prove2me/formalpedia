@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_45.Thm_LL_EMHalf1201_EM_main_beats_level_five
 -- name    : LL_EMHalf1201.EM_main_beats_level_five
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:38:35.11816+00:00
 -- url     : https://prove2.me/theorems/80453061-689a-5fc4-a052-00c37e405182

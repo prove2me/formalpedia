@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4c.Thm_GlobalTheory_PtTie_addVal_prod_eq_zero
 -- name    : GlobalTheory.PtTie.addVal_prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:23.456817+00:00
 -- url     : https://prove2.me/theorems/824cfd06-6b1d-517c-a336-836298f3dde1

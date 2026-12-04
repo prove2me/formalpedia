@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a6.Thm_GlobalTheory_PeakWeightLevi_levi_cutLog_lower
 -- name    : GlobalTheory.PeakWeightLevi.levi_cutLog_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:44.940488+00:00
 -- url     : https://prove2.me/theorems/caa6b83f-bd5b-563c-bf29-9e2384c2c0f6

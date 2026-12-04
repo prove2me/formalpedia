@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_05.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_S3_lift_eq
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.S3.lift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:19.814694+00:00
 -- url     : https://prove2.me/theorems/3805a740-ea9b-5c49-9f5f-8fc1dbee6933

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_83.Thm_GlobalTheory_MomT_Riemann_dist_resid
 -- name    : GlobalTheory.MomT.Riemann.dist_resid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:35.967578+00:00
 -- url     : https://prove2.me/theorems/0f835114-7658-5f66-9e6b-c9c71f7b9ea1

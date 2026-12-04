@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_61.Thm_GlobalTheory_LamTie_TrueList_xv_mul_val
 -- name    : GlobalTheory.LamTie.TrueList.xv_mul_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:01.968576+00:00
 -- url     : https://prove2.me/theorems/7e61eb90-8b7b-57a2-8c89-8946103de6e7

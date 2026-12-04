@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_bf.Thm_GlobalTheory_Mem_SJ_rows_eq_rows_level
 -- name    : GlobalTheory.Mem.SJ.rows_eq_rows_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:25.608156+00:00
 -- url     : https://prove2.me/theorems/3abf5d13-6935-5642-a5d5-bc3b8c664e4f

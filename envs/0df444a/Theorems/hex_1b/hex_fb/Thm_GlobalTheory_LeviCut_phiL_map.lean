@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fb.Thm_GlobalTheory_LeviCut_phiL_map
 -- name    : GlobalTheory.LeviCut.phiL_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:46.618691+00:00
 -- url     : https://prove2.me/theorems/1bfb67b6-3eb0-50e9-88c1-6d600210a3f0

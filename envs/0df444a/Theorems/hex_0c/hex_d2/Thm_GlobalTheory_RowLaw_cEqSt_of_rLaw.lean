@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d2.Thm_GlobalTheory_RowLaw_cEqSt_of_rLaw
 -- name    : GlobalTheory.RowLaw.cEqSt_of_rLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:23:01.422536+00:00
 -- url     : https://prove2.me/theorems/0cd2f6a9-0341-5dca-9c19-c69268d2b183

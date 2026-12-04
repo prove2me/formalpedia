@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4c.Thm_GlobalTheory_RawLift_Eu_eq_trivialLevelCoset_iff_representative_mem
 -- name    : GlobalTheory.RawLift.Eu.eq_trivialLevelCoset_iff_representative_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:15.556846+00:00
 -- url     : https://prove2.me/theorems/cd4c6162-d94f-55dc-a417-fa7bd1e5145c

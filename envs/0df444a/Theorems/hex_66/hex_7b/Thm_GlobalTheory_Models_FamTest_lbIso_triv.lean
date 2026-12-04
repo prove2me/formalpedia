@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7b.Thm_GlobalTheory_Models_FamTest_lbIso_triv
 -- name    : GlobalTheory.Models.FamTest.lbIso_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:44.62495+00:00
 -- url     : https://prove2.me/theorems/667b96cf-6b12-5cee-b64d-83ab2f298c93

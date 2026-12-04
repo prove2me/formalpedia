@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_56.Thm_GlobalTheory_UnrCycExt_exists_unramified_ext
 -- name    : GlobalTheory.UnrCycExt.exists_unramified_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:41:44.090185+00:00
 -- url     : https://prove2.me/theorems/bf56c4a2-45f1-520f-a50d-11cbc8627f1f

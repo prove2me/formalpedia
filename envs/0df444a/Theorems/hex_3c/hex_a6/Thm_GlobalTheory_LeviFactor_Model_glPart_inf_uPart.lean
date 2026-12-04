@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a6.Thm_GlobalTheory_LeviFactor_Model_glPart_inf_uPart
 -- name    : GlobalTheory.LeviFactor.Model.glPart_inf_uPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:01.352475+00:00
 -- url     : https://prove2.me/theorems/3ca6a39e-3f17-53b7-95c5-af93ffb8927a

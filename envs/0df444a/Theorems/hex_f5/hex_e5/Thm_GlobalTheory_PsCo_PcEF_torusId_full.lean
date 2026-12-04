@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e5.Thm_GlobalTheory_PsCo_PcEF_torusId_full
 -- name    : GlobalTheory.PsCo.PcEF.torusId_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:30.824484+00:00
 -- url     : https://prove2.me/theorems/f5e5a404-cb88-5fc2-95c4-79106401afcd

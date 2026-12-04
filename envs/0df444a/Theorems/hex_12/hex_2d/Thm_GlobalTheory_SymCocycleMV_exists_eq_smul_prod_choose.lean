@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2d.Thm_GlobalTheory_SymCocycleMV_exists_eq_smul_prod_choose
 -- name    : GlobalTheory.SymCocycleMV.exists_eq_smul_prod_choose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:58.889457+00:00
 -- url     : https://prove2.me/theorems/122d6534-d4ae-5ec8-afd8-847139c8e553

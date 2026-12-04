@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_41.Thm_Formalism_L2_KerInert_MMOnb_lamC_zero
 -- name    : Formalism.L2.KerInert.MMOnb.lamC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:42.695486+00:00
 -- url     : https://prove2.me/theorems/b74140f1-2ec2-5ff0-9dc1-e196ac154700

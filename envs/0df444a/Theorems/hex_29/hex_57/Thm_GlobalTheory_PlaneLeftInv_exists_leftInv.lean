@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_57.Thm_GlobalTheory_PlaneLeftInv_exists_leftInv
 -- name    : GlobalTheory.PlaneLeftInv.exists_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:19.781103+00:00
 -- url     : https://prove2.me/theorems/29579f45-d08e-5fb9-a501-552f5546add3

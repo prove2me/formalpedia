@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f8.Thm_GlobalTheory_PsiOp_hom_ext
 -- name    : GlobalTheory.PsiOp.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:02.752046+00:00
 -- url     : https://prove2.me/theorems/f5f85944-5c6d-51de-8083-1cd3bb8da240

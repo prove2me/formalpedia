@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_96.Thm_GlobalTheory_SymCocycleMV_eq_zero_of_atoms
 -- name    : GlobalTheory.SymCocycleMV.eq_zero_of_atoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:52.711955+00:00
 -- url     : https://prove2.me/theorems/43969d49-a709-591e-ba8a-adfef9f37015

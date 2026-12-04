@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f5.Thm_GlobalTheory_PsCo_PcdSFB_blow_pt
 -- name    : GlobalTheory.PsCo.PcdSFB.blow_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:48:03.872554+00:00
 -- url     : https://prove2.me/theorems/71f5fb89-6cd0-5aee-acdf-39347554392b

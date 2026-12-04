@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_df.Thm_GlobalTheory_T_powerSeriesFrobeniusTwist_linearCombination_mod_integral
 -- name    : GlobalTheory.T.powerSeriesFrobeniusTwist_linearCombination_mod_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:44.881625+00:00
 -- url     : https://prove2.me/theorems/98df3c93-1912-5742-a3df-c2ec3c7bf572

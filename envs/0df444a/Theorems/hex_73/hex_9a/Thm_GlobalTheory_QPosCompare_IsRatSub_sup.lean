@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_GlobalTheory_QPosCompare_IsRatSub_sup
 -- name    : GlobalTheory.QPosCompare.IsRatSub.sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:33:26.184228+00:00
 -- url     : https://prove2.me/theorems/739a6173-11db-5b33-9a01-b6909f664964

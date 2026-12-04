@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6c.Thm_GlobalTheory_BCT_coeff_zero_ne_zero_of_mem_ell
 -- name    : GlobalTheory.BCT.coeff_zero_ne_zero_of_mem_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:39.927718+00:00
 -- url     : https://prove2.me/theorems/216c4c25-3ebc-58db-8068-64565ed5276c

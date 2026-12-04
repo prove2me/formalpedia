@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_50.Thm_PositivityTheory_RL_Up_lie_of_exp
 -- name    : PositivityTheory.RL.Up.lie_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:54:32.113884+00:00
 -- url     : https://prove2.me/theorems/25507131-d5a2-52dc-9ad1-9422326adda8

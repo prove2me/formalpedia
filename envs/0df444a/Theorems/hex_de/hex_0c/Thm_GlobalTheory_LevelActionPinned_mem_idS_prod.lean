@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0c.Thm_GlobalTheory_LevelActionPinned_mem_idS_prod
 -- name    : GlobalTheory.LevelActionPinned.mem_idS_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:39:26.493483+00:00
 -- url     : https://prove2.me/theorems/de0cb87c-72d3-5e7d-824b-ee956808c1a6

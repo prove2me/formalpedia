@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b7.Thm_GlobalTheory_NormOneProd_exists_val_eq
 -- name    : GlobalTheory.NormOneProd.exists_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:48:45.55348+00:00
 -- url     : https://prove2.me/theorems/9cb7871c-0479-5a78-b1e6-15188ae58a87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_06.Thm_GlobalTheory_CoefDuty_duties_of_large
 -- name    : GlobalTheory.CoefDuty.duties_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:18:54.460483+00:00
 -- url     : https://prove2.me/theorems/fd069445-849a-5d78-b798-60b10e378777

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_59.Thm_GlobalTheory_T_etaleCechAugmentation_sepClosure_isEquivalence
 -- name    : GlobalTheory.T.etaleCechAugmentation_sepClosure_isEquivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:26.006054+00:00
 -- url     : https://prove2.me/theorems/d9598168-ae91-575a-9fa6-45ba4954eb08

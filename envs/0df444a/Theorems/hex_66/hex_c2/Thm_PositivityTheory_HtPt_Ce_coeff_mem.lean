@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c2.Thm_PositivityTheory_HtPt_Ce_coeff_mem
 -- name    : PositivityTheory.HtPt.Ce.coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:27.236488+00:00
 -- url     : https://prove2.me/theorems/66c24f76-2256-518c-a600-f280c0860060

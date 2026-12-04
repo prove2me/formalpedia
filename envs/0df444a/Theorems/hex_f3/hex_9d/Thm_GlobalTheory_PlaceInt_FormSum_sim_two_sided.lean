@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9d.Thm_GlobalTheory_PlaceInt_FormSum_sim_two_sided
 -- name    : GlobalTheory.PlaceInt.FormSum.sim_two_sided
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:33.6303+00:00
 -- url     : https://prove2.me/theorems/f39d3a48-07c0-5097-9b14-a495593202b7

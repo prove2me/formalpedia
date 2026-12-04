@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d4.Thm_GroundTheory_Arith_SchemeCoh_ProjHom_fromOfGlobalSections_eq_of_twist
 -- name    : GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T04:34:48.370907+00:00
 -- url     : https://prove2.me/theorems/bfd415f4-bf06-5170-9e10-4f030722459a

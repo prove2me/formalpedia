@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_33.Thm_GlobalTheory_LowRowFock_minorMinus_eq
 -- name    : GlobalTheory.LowRowFock.minorMinus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:44.391297+00:00
 -- url     : https://prove2.me/theorems/4233fd0d-6eb5-5fc9-b4cc-eec2bcdef9ef

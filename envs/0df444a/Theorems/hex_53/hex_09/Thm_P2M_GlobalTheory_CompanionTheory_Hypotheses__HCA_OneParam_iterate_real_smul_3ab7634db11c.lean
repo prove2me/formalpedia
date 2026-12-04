@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_09.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_iterate_real_smul_3ab7634db11c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_OneParam_iterate_real_smul_3ab7634db11c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:04:28.321586+00:00
 -- url     : https://prove2.me/theorems/53092324-b34d-555b-a0c6-27819652a2af

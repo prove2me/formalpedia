@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ba.Thm_Formalism_L2_KerInert_MC_mulBy_eq
 -- name    : Formalism.L2.KerInert.MC.mulBy_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:25:41.510595+00:00
 -- url     : https://prove2.me/theorems/5cbac689-7d13-5196-8a40-0978eefc4da9

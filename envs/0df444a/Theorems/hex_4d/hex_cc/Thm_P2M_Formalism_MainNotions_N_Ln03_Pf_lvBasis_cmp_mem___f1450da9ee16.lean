@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_mem___f1450da9ee16
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_mem___f1450da9ee16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:04:35.986189+00:00
 -- url     : https://prove2.me/theorems/4dcc09d2-9550-5b1b-afa8-28e2bb40f868

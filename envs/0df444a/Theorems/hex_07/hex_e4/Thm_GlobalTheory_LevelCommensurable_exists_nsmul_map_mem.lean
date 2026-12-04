@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e4.Thm_GlobalTheory_LevelCommensurable_exists_nsmul_map_mem
 -- name    : GlobalTheory.LevelCommensurable.exists_nsmul_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:28.92912+00:00
 -- url     : https://prove2.me/theorems/07e4c4d5-61ec-5961-ab04-7b7811ed2f94

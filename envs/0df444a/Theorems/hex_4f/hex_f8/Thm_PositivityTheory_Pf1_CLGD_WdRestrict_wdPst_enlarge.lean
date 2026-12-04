@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f8.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdPst_enlarge
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdPst_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:17:02.179216+00:00
 -- url     : https://prove2.me/theorems/4ff86cc3-bee3-5a1d-8ceb-20f856c89ac0

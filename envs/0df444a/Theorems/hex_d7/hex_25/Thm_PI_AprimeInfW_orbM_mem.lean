@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_25.Thm_PI_AprimeInfW_orbM_mem
 -- name    : PI.AprimeInfW.orbM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:54.190212+00:00
 -- url     : https://prove2.me/theorems/d725933c-13c5-5361-b94c-26f0edb3b6bc

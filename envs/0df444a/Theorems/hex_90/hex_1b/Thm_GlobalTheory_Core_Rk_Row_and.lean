@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1b.Thm_GlobalTheory_Core_Rk_Row_and
 -- name    : GlobalTheory.Core.Rk.Row.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:42.424866+00:00
 -- url     : https://prove2.me/theorems/901bd258-555c-54b7-a399-cd1fb33c12c4

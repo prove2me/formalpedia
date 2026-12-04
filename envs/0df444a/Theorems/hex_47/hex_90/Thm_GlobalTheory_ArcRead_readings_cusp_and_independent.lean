@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_90.Thm_GlobalTheory_ArcRead_readings_cusp_and_independent
 -- name    : GlobalTheory.ArcRead.readings_cusp_and_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:57:13.297205+00:00
 -- url     : https://prove2.me/theorems/4790b7df-cb99-5c22-8e1c-d79026833972

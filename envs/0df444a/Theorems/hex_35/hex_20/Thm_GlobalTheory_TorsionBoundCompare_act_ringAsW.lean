@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_20.Thm_GlobalTheory_TorsionBoundCompare_act_ringAsW
 -- name    : GlobalTheory.TorsionBoundCompare.act_ringAsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:51:57.116827+00:00
 -- url     : https://prove2.me/theorems/3520146e-b3f8-4f2c-a69c-91a33038807e

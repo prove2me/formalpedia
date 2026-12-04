@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_dc.Thm_GlobalTheory_T_eq_of_isQuotIntFJ_of_isQuotIntFJ
 -- name    : GlobalTheory.T.eq_of_isQuotIntFJ_of_isQuotIntFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T20:33:19.1168+00:00
 -- url     : https://prove2.me/theorems/e0dc48f6-e66e-49ac-a164-296155a47af3

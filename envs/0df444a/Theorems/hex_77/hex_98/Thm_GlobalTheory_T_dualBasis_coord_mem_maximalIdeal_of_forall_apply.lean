@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_98.Thm_GlobalTheory_T_dualBasis_coord_mem_maximalIdeal_of_forall_apply
 -- name    : GlobalTheory.T.dualBasis_coord_mem_maximalIdeal_of_forall_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:09.106495+00:00
 -- url     : https://prove2.me/theorems/779830b1-de18-5a14-aaf3-a80625685393

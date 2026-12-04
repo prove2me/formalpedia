@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_35.Thm_GlobalTheory_ReframeCompare_epsScal_one
 -- name    : GlobalTheory.ReframeCompare.epsScal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:58.098596+00:00
 -- url     : https://prove2.me/theorems/fd3574b1-15fc-56ff-b146-b63fac54b34d

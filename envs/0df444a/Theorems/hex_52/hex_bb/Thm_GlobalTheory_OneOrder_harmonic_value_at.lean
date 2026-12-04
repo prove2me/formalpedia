@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bb.Thm_GlobalTheory_OneOrder_harmonic_value_at
 -- name    : GlobalTheory.OneOrder.harmonic_value_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:19.477256+00:00
 -- url     : https://prove2.me/theorems/52bb8457-a9f0-5ec3-975c-0e4f254f8176

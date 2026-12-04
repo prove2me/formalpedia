@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_GlobalTheory_LocM_Bdy_FERel_smul
 -- name    : GlobalTheory.LocM.Bdy.FERel.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:11.321758+00:00
 -- url     : https://prove2.me/theorems/e0c8a991-d63a-5218-8291-d1f5c200b49a

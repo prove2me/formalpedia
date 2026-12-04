@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_28.Thm_GroundTheory_ProfCoh_tensorHom_zmodDualIso_zmodMulPairingRight
 -- name    : GroundTheory.ProfCoh.tensorHom_zmodDualIso_zmodMulPairingRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:11.288528+00:00
 -- url     : https://prove2.me/theorems/ee28c131-7268-568c-99f7-142ae4afbb98

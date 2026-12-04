@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_37.Thm_GlobalTheory_PullExpField_constVal_mul
 -- name    : GlobalTheory.PullExpField.constVal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:04.051468+00:00
 -- url     : https://prove2.me/theorems/f5371eca-63aa-51c1-b1ac-0e460e822ee5

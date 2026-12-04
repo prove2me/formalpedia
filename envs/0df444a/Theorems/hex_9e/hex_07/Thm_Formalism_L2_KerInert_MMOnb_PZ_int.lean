@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_07.Thm_Formalism_L2_KerInert_MMOnb_PZ_int
 -- name    : Formalism.L2.KerInert.MMOnb.PZ_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:36.29967+00:00
 -- url     : https://prove2.me/theorems/9e078f18-6c43-5459-9304-773bc7d10b00

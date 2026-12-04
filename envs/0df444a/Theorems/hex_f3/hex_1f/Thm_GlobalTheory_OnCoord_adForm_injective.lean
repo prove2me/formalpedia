@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1f.Thm_GlobalTheory_OnCoord_adForm_injective
 -- name    : GlobalTheory.OnCoord.adForm_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:16.032481+00:00
 -- url     : https://prove2.me/theorems/f31f49cc-ca51-59f1-8a08-896c275bb605

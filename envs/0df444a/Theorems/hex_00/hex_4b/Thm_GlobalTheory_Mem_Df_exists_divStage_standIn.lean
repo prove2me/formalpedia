@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4b.Thm_GlobalTheory_Mem_Df_exists_divStage_standIn
 -- name    : GlobalTheory.Mem.Df.exists_divStage_standIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:11:09.805637+00:00
 -- url     : https://prove2.me/theorems/004b8f7f-415d-5886-b4d0-bb118f79d9e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7f.Thm_GlobalTheory_PrincData_herm_smul_right
 -- name    : GlobalTheory.PrincData.herm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:03.827537+00:00
 -- url     : https://prove2.me/theorems/8d7f513a-04f0-5bf1-8e2e-bccfda802579

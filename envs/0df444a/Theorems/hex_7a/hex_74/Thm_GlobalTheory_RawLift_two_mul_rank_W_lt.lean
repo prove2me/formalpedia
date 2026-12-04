@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_74.Thm_GlobalTheory_RawLift_two_mul_rank_W_lt
 -- name    : GlobalTheory.RawLift.two_mul_rank_W_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:00.267624+00:00
 -- url     : https://prove2.me/theorems/7a741f1b-ab29-5bc4-8702-a15198dc2ca9

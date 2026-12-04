@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2e.Thm_GlobalTheory_LevGChar_uniTri_red
 -- name    : GlobalTheory.LevGChar.uniTri_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:20.985201+00:00
 -- url     : https://prove2.me/theorems/352e92ae-e204-5def-b4b9-d74e79774c32

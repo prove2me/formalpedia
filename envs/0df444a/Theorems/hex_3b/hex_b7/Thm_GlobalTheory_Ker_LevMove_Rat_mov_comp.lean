@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b7.Thm_GlobalTheory_Ker_LevMove_Rat_mov_comp
 -- name    : GlobalTheory.Ker.LevMove.Rat.mov_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:36.239486+00:00
 -- url     : https://prove2.me/theorems/3bb7f4bf-7df7-5b3d-b2a3-56c5813e4ffa

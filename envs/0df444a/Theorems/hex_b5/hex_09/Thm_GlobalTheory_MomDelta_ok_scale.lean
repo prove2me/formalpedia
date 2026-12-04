@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_09.Thm_GlobalTheory_MomDelta_ok_scale
 -- name    : GlobalTheory.MomDelta.ok_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:08.83148+00:00
 -- url     : https://prove2.me/theorems/b509ffe1-5d17-5f6e-8494-5967d038e91b

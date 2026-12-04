@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f0.Thm_GlobalTheory_LeviWeightChart_nmat_hasDerivAt
 -- name    : GlobalTheory.LeviWeightChart.nmat_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:02.960496+00:00
 -- url     : https://prove2.me/theorems/bbf05f43-0b1c-5985-813d-5e5f83b7873d

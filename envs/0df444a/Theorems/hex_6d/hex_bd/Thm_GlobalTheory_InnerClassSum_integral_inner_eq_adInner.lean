@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bd.Thm_GlobalTheory_InnerClassSum_integral_inner_eq_adInner
 -- name    : GlobalTheory.InnerClassSum.integral_inner_eq_adInner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:06.714044+00:00
 -- url     : https://prove2.me/theorems/6dbd096c-18ca-5a40-bcde-6b7ad47931df

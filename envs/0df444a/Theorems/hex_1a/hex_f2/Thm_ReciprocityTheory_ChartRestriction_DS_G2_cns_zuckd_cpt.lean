@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f2.Thm_ReciprocityTheory_ChartRestriction_DS_G2_cns_zuckd_cpt
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.cns_zuckd_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T17:20:32.872129+00:00
 -- url     : https://prove2.me/theorems/1af2861c-a73d-5bcd-9ace-9c588739dd3b

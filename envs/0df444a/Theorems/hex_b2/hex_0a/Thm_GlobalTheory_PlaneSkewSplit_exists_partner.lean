@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0a.Thm_GlobalTheory_PlaneSkewSplit_exists_partner
 -- name    : GlobalTheory.PlaneSkewSplit.exists_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:06.41419+00:00
 -- url     : https://prove2.me/theorems/b20acc2f-14e4-551e-8d98-edaeeda94337

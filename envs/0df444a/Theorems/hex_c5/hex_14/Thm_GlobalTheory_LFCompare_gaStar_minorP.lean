@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_14.Thm_GlobalTheory_LFCompare_gaStar_minorP
 -- name    : GlobalTheory.LFCompare.gaStar_minorP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:49.212487+00:00
 -- url     : https://prove2.me/theorems/c5147275-2e5f-5355-b8dc-4e73cf72e2b7

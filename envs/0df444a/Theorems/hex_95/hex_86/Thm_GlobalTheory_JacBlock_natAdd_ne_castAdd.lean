@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_86.Thm_GlobalTheory_JacBlock_natAdd_ne_castAdd
 -- name    : GlobalTheory.JacBlock.natAdd_ne_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:22.818731+00:00
 -- url     : https://prove2.me/theorems/95867891-37ad-5156-9ada-a392a2027757

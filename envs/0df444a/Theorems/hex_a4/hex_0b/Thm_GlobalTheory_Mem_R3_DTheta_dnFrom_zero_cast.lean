@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0b.Thm_GlobalTheory_Mem_R3_DTheta_dnFrom_zero_cast
 -- name    : GlobalTheory.Mem.R3.DTheta.dnFrom_zero_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:01.226763+00:00
 -- url     : https://prove2.me/theorems/a40b4c48-2c2d-5bf1-919a-6f88a60146da

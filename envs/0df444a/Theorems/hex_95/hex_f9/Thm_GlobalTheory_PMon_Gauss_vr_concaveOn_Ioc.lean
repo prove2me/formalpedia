@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f9.Thm_GlobalTheory_PMon_Gauss_vr_concaveOn_Ioc
 -- name    : GlobalTheory.PMon.Gauss.vr_concaveOn_Ioc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:22.321913+00:00
 -- url     : https://prove2.me/theorems/95f945d0-0a29-5e06-b9e4-2d6420924bd6

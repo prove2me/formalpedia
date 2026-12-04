@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_79.Thm_GlobalTheory_HodgeAt_PhiS_sum
 -- name    : GlobalTheory.HodgeAt.PhiS_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:41.112149+00:00
 -- url     : https://prove2.me/theorems/e779d518-b4d9-56f1-a600-14a834b4d365

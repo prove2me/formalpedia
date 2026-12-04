@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_GlobalTheory_Mem_LamMul_val_eq_one_of_isUnit
 -- name    : GlobalTheory.Mem.LamMul.val_eq_one_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:46.495817+00:00
 -- url     : https://prove2.me/theorems/2dd2a82c-d62f-5e07-bc0c-348b5e66ecee

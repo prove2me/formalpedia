@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3c.Thm_GroundTheory_Automorphic_GJGlobal_continuous_thetaPairing
 -- name    : GroundTheory.Automorphic.GJGlobal.continuous_thetaPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:50.532347+00:00
 -- url     : https://prove2.me/theorems/d43cf52e-8c01-547b-97cb-f21b2c59b07b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_31.Thm_GlobalTheory_Mem_R3_isLamP_congr
 -- name    : GlobalTheory.Mem.R3.isLamP_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:39.332554+00:00
 -- url     : https://prove2.me/theorems/eb31edab-568d-511e-8a12-79893af117a2

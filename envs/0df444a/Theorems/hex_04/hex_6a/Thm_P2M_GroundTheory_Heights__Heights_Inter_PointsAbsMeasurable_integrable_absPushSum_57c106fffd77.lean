@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6a.Thm_P2M_GroundTheory_Heights__Heights_Inter_PointsAbsMeasurable_integrable_absPushSum_57c106fffd77
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PointsAbsMeasurable_integrable_absPushSum_57c106fffd77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:12.947643+00:00
 -- url     : https://prove2.me/theorems/046ae8b0-e750-51a6-b91a-8d4afbfda907

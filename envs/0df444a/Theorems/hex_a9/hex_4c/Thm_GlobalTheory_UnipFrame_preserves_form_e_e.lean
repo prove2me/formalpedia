@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4c.Thm_GlobalTheory_UnipFrame_preserves_form_e_e
 -- name    : GlobalTheory.UnipFrame.preserves_form_e_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:17.285145+00:00
 -- url     : https://prove2.me/theorems/a94c0863-63a0-59c7-93d7-0ebb2d5dc8ed

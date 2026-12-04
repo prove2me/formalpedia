@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ca.Thm_GlobalTheory_Proof_normLineDecompositionsOfBaseSpace_proof_recordDec
 -- name    : GlobalTheory.Proof.normLineDecompositionsOfBaseSpace_proof.recordDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:58.782495+00:00
 -- url     : https://prove2.me/theorems/42ca7504-0b7c-5ed4-bc3c-2477177bf816

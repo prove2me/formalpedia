@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c8.Thm_ToricMemory_eq_49
 -- name    : ToricMemory.eq_49
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T15:22:38.054986+00:00
 -- url     : https://prove2.me/theorems/b2c83813-43ba-4a87-a037-e7878b7c1e9c

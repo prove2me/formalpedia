@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_04.Thm_GlobalTheory_HeckeParts_comm_atTau
 -- name    : GlobalTheory.HeckeParts.comm_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:27:36.374497+00:00
 -- url     : https://prove2.me/theorems/cd049505-c9e2-52f6-93b5-48ef5ce5f28b

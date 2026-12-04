@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f9.Thm_AdditiveConvexity_equation_EC_7
 -- name    : AdditiveConvexity.equation_EC_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:51:37.195167+00:00
 -- url     : https://prove2.me/theorems/4ef9e8f0-46fc-4023-ad6e-882e9a34f4d9

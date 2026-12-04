@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d7.Thm_GlobalTheory_MomT_HalfIncl_nat_notMem
 -- name    : GlobalTheory.MomT.HalfIncl.nat_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:43.817537+00:00
 -- url     : https://prove2.me/theorems/c4d78775-7173-5891-a8f3-19320081d5d2

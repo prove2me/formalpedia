@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_P2M_GlobalTheory_PullBaseChange_bc_fam__93ecf383f5c8
 -- name    : P2M_GlobalTheory_PullBaseChange_bc_fam__93ecf383f5c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:32.828584+00:00
 -- url     : https://prove2.me/theorems/6b5eafa0-a902-5623-bde0-f17752001788

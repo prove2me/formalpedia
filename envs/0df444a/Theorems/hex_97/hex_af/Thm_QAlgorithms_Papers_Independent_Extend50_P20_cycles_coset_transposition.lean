@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_af.Thm_QAlgorithms_Papers_Independent_Extend50_P20_cycles_coset_transposition
 -- name    : QAlgorithms.Papers.Independent.Extend50.P20.cycles_coset_transposition
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T20:09:28.338731+00:00
 -- url     : https://prove2.me/theorems/97af80f2-29ef-4d7a-89cc-6ac1a1c3c03e

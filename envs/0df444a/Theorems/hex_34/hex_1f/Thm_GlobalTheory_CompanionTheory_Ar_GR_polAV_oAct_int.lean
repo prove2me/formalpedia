@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_GR_polAV_oAct_int
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.polAV_oAct_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:53.536607+00:00
 -- url     : https://prove2.me/theorems/341f6808-97cb-5209-a56a-db621d2bae82

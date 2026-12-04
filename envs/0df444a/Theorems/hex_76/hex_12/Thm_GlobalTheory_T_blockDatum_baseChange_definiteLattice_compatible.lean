@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_12.Thm_GlobalTheory_T_blockDatum_baseChange_definiteLattice_compatible
 -- name    : GlobalTheory.T.blockDatum_baseChange_definiteLattice_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:29.22667+00:00
 -- url     : https://prove2.me/theorems/7612becd-e260-55a5-9331-2c1360ce112a

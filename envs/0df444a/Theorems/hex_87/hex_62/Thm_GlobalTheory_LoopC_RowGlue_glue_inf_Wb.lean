@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_62.Thm_GlobalTheory_LoopC_RowGlue_glue_inf_Wb
 -- name    : GlobalTheory.LoopC.RowGlue.glue_inf_Wb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:06.068496+00:00
 -- url     : https://prove2.me/theorems/8762f9ac-725b-5024-82ad-6090e1afda6d

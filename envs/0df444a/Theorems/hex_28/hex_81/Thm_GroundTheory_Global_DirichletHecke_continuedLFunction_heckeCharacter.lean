@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_81.Thm_GroundTheory_Global_DirichletHecke_continuedLFunction_heckeCharacter
 -- name    : GroundTheory.Global.DirichletHecke.continuedLFunction_heckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:30.934301+00:00
 -- url     : https://prove2.me/theorems/288167e8-7480-5037-94c4-79b79d744a1e

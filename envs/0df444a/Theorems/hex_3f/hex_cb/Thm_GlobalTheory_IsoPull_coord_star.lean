@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cb.Thm_GlobalTheory_IsoPull_coord_star
 -- name    : GlobalTheory.IsoPull.coord_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:02.045062+00:00
 -- url     : https://prove2.me/theorems/3fcba787-91a8-5298-aa55-d7009c757111

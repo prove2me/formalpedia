@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_98.Thm_GlobalTheory_PtCore_exists_continuous_complementFamily
 -- name    : GlobalTheory.PtCore.exists_continuous_complementFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:56.6805+00:00
 -- url     : https://prove2.me/theorems/77982723-f02d-51ff-b46d-d83cf81133d1

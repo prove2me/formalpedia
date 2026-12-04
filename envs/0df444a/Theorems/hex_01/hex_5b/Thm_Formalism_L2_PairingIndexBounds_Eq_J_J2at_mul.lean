@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5b.Thm_Formalism_L2_PairingIndexBounds_Eq_J_J2at_mul
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.J2at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:25:36.43074+00:00
 -- url     : https://prove2.me/theorems/015bdbaa-5da4-570c-9d0e-ee9dceef84ae

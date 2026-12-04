@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a5.Thm_GlobalTheory_Proof_dualLocalBases_eigenframe_at_ramifiedPrime_sum_le_one
 -- name    : GlobalTheory.Proof.dualLocalBases_eigenframe_at_ramifiedPrime.sum_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:00.004166+00:00
 -- url     : https://prove2.me/theorems/b1a5ed45-77b9-5a1a-a557-e581a64a9356

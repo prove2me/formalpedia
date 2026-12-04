@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c0.Thm_GlobalTheory_LevTrans_fin_cA
 -- name    : GlobalTheory.LevTrans.fin_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:58.775482+00:00
 -- url     : https://prove2.me/theorems/cbc0195f-977b-59e6-928c-d93a383ebade

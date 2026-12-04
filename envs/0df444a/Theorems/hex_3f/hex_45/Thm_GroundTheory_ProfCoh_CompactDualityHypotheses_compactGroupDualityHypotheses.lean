@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_45.Thm_GroundTheory_ProfCoh_CompactDualityHypotheses_compactGroupDualityHypotheses
 -- name    : GroundTheory.ProfCoh.CompactDualityHypotheses.compactGroupDualityHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:41.31859+00:00
 -- url     : https://prove2.me/theorems/3f453077-6f04-5043-ae9b-f03e564a19e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d1.Thm_GlobalTheory_T_identity_integralUnitaryFrameCoordinates_of_unitGram
 -- name    : GlobalTheory.T.identity_integralUnitaryFrameCoordinates_of_unitGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:05:40.079306+00:00
 -- url     : https://prove2.me/theorems/b9d1d309-5196-5362-9ec3-9360c98423e8

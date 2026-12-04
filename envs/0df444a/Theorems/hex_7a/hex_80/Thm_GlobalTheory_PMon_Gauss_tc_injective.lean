@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_80.Thm_GlobalTheory_PMon_Gauss_tc_injective
 -- name    : GlobalTheory.PMon.Gauss.tc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:24.326481+00:00
 -- url     : https://prove2.me/theorems/7a80eca8-be25-5715-9cb7-91c785d1a89c

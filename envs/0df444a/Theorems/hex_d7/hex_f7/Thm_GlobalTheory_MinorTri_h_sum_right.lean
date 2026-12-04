@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f7.Thm_GlobalTheory_MinorTri_h_sum_right
 -- name    : GlobalTheory.MinorTri.h_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:22.1646+00:00
 -- url     : https://prove2.me/theorems/d7f75d39-9ec0-5588-9e8e-107e8ecdfc75

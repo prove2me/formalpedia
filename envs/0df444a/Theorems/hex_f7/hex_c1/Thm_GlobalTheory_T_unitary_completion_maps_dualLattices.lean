@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c1.Thm_GlobalTheory_T_unitary_completion_maps_dualLattices
 -- name    : GlobalTheory.T.unitary_completion_maps_dualLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:05.111812+00:00
 -- url     : https://prove2.me/theorems/f7c1998d-859d-55a2-a571-d980095ed079

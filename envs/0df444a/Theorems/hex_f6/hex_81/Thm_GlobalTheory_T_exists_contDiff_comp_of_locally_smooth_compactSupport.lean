@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_81.Thm_GlobalTheory_T_exists_contDiff_comp_of_locally_smooth_compactSupport
 -- name    : GlobalTheory.T.exists_contDiff_comp_of_locally_smooth_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:22.096796+00:00
 -- url     : https://prove2.me/theorems/f6810072-642e-5f3a-a32e-2d1da8f7aa95

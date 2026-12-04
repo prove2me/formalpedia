@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d0.Thm_GlobalTheory_LamLoc_IntLie_mul_push
 -- name    : GlobalTheory.LamLoc.IntLie.mul_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:23:51.299488+00:00
 -- url     : https://prove2.me/theorems/a6d06c54-2682-5a4b-bc35-d77566d6f391

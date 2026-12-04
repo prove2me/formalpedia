@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a6.Thm_GlobalTheory_ThetaMean_thetaMean_eq
 -- name    : GlobalTheory.ThetaMean.thetaMean_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:18.392823+00:00
 -- url     : https://prove2.me/theorems/38a6402c-3e61-5324-88c4-1a0c2bf12a4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_50.Thm_GlobalTheory_MomT_HalfIncl_expS_conj
 -- name    : GlobalTheory.MomT.HalfIncl.expS_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:25.522215+00:00
 -- url     : https://prove2.me/theorems/df50495b-9c00-52d8-a95d-ee2b6acdbac9

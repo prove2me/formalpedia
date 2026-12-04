@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_53.Thm_GlobalTheory_T_flag_model_common_refinement
 -- name    : GlobalTheory.T.flag_model_common_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:23:12.809195+00:00
 -- url     : https://prove2.me/theorems/e153d68a-924c-5e3c-88be-3c55ff267164

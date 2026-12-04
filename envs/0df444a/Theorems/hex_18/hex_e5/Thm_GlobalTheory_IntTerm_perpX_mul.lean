@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e5.Thm_GlobalTheory_IntTerm_perpX_mul
 -- name    : GlobalTheory.IntTerm.perpX_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:35.411609+00:00
 -- url     : https://prove2.me/theorems/18e5367d-77bd-5f93-a095-6b8e20c32c17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0a.Thm_GlobalTheory_ProjVar_Var_HasVal_sub
 -- name    : GlobalTheory.ProjVar.Var.HasVal.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:54:12.375783+00:00
 -- url     : https://prove2.me/theorems/8d0ace80-9e3d-518a-ac8c-3f508a60ba5c

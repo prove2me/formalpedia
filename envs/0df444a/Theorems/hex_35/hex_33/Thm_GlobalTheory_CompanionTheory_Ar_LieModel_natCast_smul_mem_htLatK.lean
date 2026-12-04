@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_LieModel_natCast_smul_mem_htLatK
 -- name    : GlobalTheory.CompanionTheory.Ar.LieModel.natCast_smul_mem_htLatK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:14:09.95992+00:00
 -- url     : https://prove2.me/theorems/3533da87-8a3f-5040-a884-9a2ed3c2d295

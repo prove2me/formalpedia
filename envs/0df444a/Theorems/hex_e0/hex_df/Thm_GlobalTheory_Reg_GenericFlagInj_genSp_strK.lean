@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_df.Thm_GlobalTheory_Reg_GenericFlagInj_genSp_strK
 -- name    : GlobalTheory.Reg.GenericFlagInj.genSp_strK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:32.637806+00:00
 -- url     : https://prove2.me/theorems/e0dfe145-fd73-564d-981e-83d09cc8bde3

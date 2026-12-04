@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_32.Thm_GlobalTheory_LawDer_MonoIter_prod_X_pow
 -- name    : GlobalTheory.LawDer.MonoIter.prod_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:14.040172+00:00
 -- url     : https://prove2.me/theorems/f5323937-22b4-5301-9665-70065fd78b63

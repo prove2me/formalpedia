@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d9.Thm_GlobalTheory_PMon_Ram_mem_integer_iff_norm_le_and_valuation_lt_one_iff_norm_lt
 -- name    : GlobalTheory.PMon.Ram.mem_integer_iff_norm_le_and_valuation_lt_one_iff_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:22.786953+00:00
 -- url     : https://prove2.me/theorems/66d99f60-4358-5dd1-818a-4f91aaef59ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b1.Thm_GlobalTheory_Poinc_Renorm_alg_frame
 -- name    : GlobalTheory.Poinc.Renorm.alg_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:51.997495+00:00
 -- url     : https://prove2.me/theorems/c5b155d4-5650-5f4f-9ae2-195fe4e1602f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6b.Thm_Formalism_FourierDecayAlt_P_CutSE_boundary_torus_invariance
 -- name    : Formalism.FourierDecayAlt.P.CutSE.boundary_torus_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:52.526483+00:00
 -- url     : https://prove2.me/theorems/216b7ca7-d9fe-56c1-8e67-4cf06e47dc62

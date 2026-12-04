@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b4.Thm_GlobalTheory_Orb_integral_mul_right_of_compact
 -- name    : GlobalTheory.Orb.integral_mul_right_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:20.305855+00:00
 -- url     : https://prove2.me/theorems/01b42bdf-5438-5295-a182-b55d4765e26f

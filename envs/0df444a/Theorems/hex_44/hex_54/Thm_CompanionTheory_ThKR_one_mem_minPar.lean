@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_CompanionTheory_ThKR_one_mem_minPar
 -- name    : CompanionTheory.ThKR.one_mem_minPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:43.018866+00:00
 -- url     : https://prove2.me/theorems/4454a31b-8d3c-5d5f-a52d-d13d3274f867

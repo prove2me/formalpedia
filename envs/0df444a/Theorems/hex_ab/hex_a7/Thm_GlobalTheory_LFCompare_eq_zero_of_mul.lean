@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a7.Thm_GlobalTheory_LFCompare_eq_zero_of_mul
 -- name    : GlobalTheory.LFCompare.eq_zero_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:43.489765+00:00
 -- url     : https://prove2.me/theorems/aba7e9c2-7062-5f29-bf77-5c1ffd6d41e0

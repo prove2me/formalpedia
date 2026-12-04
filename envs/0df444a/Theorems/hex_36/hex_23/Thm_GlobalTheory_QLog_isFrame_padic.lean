@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_23.Thm_GlobalTheory_QLog_isFrame_padic
 -- name    : GlobalTheory.QLog.isFrame_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:42.779653+00:00
 -- url     : https://prove2.me/theorems/362355a2-bff4-5fe8-af24-b74fa261e8ad

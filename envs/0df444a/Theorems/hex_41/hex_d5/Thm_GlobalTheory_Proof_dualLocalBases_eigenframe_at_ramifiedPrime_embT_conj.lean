@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d5.Thm_GlobalTheory_Proof_dualLocalBases_eigenframe_at_ramifiedPrime_embT_conj
 -- name    : GlobalTheory.Proof.dualLocalBases_eigenframe_at_ramifiedPrime.embT_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:57.737817+00:00
 -- url     : https://prove2.me/theorems/41d51412-ac18-574e-b371-9c5baf4a02a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_GlobalTheory_ProdReorder_reorderClaim_succ
 -- name    : GlobalTheory.ProdReorder.reorderClaim_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:31:27.7002+00:00
 -- url     : https://prove2.me/theorems/c9dd3a0f-e468-5473-828e-9325c24a3678

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_89.Thm_GlobalTheory_Mem_BSpan_smul_mem_of_dvd
 -- name    : GlobalTheory.Mem.BSpan.smul_mem_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:05.939503+00:00
 -- url     : https://prove2.me/theorems/e1892e85-d2a2-5bdb-ad0f-d45fa37bd877

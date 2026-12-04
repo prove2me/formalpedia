@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1d.Thm_Formalism_MainNotions_GappedMultiplicityBounds_theorem_three_rows_family_holds
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.theorem_three_rows_family_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:49:33.8521+00:00
 -- url     : https://prove2.me/theorems/4d1daab1-4f4f-5672-95c9-4db9d79734ff

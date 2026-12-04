@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_66.Thm_P2M_GlobalTheory_Cyc_ExpBound_cob___498ccbd638f5
 -- name    : P2M_GlobalTheory_Cyc_ExpBound_cob___498ccbd638f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:02.850607+00:00
 -- url     : https://prove2.me/theorems/b566b132-5733-5a59-98d8-edfd7f18c327

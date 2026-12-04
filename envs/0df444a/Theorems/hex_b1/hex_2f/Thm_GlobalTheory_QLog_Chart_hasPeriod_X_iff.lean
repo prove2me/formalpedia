@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2f.Thm_GlobalTheory_QLog_Chart_hasPeriod_X_iff
 -- name    : GlobalTheory.QLog.Chart.hasPeriod_X_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:44:07.459535+00:00
 -- url     : https://prove2.me/theorems/b12f8ee0-5e30-59c9-8f71-d3c997411041

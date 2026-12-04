@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_21.Thm_GlobalTheory_Mem_R3_Res_isChainW
 -- name    : GlobalTheory.Mem.R3.Res.isChainW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:17.343118+00:00
 -- url     : https://prove2.me/theorems/ac21abc1-a448-5804-9fe0-e5c01dce9c1e

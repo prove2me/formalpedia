@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_91.Thm_GlobalTheory_Mean4O_IsCompModel_dense_comp
 -- name    : GlobalTheory.Mean4O.IsCompModel.dense_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:56:22.086494+00:00
 -- url     : https://prove2.me/theorems/5d91cf4c-195b-5f6d-be3c-8981f515e5e4

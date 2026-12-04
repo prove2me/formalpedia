@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ae.Thm_GlobalTheory_T_coeffsInIdeal_solution_of_unipotent_series_matrix
 -- name    : GlobalTheory.T.coeffsInIdeal_solution_of_unipotent_series_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:15.237482+00:00
 -- url     : https://prove2.me/theorems/caae0e0b-ed71-51d8-aa07-4d337cda5acd

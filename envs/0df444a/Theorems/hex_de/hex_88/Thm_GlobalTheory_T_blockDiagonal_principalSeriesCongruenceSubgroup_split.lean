@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_88.Thm_GlobalTheory_T_blockDiagonal_principalSeriesCongruenceSubgroup_split
 -- name    : GlobalTheory.T.blockDiagonal_principalSeriesCongruenceSubgroup_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:15:17.62751+00:00
 -- url     : https://prove2.me/theorems/de88aecf-66b1-4266-90f0-ad86e40bf668

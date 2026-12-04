@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_P2M_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_Examples__exampleTwistChoice_w0C_40198bbf5c43
 -- name    : P2M_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_Examples__exampleTwistChoice_w0C_40198bbf5c43
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:21.756178+00:00
 -- url     : https://prove2.me/theorems/accfe8b3-465b-5316-88d8-ddf67d78cea4

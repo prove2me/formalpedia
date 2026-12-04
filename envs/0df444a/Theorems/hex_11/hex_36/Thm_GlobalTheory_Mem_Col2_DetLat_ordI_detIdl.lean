@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_36.Thm_GlobalTheory_Mem_Col2_DetLat_ordI_detIdl
 -- name    : GlobalTheory.Mem.Col2.DetLat.ordI_detIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:05.76048+00:00
 -- url     : https://prove2.me/theorems/1136f9bd-c5db-5d47-b43f-3b8b740b45a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d0.Thm_GroundTheory_Automorphic_UnitaryAdmissible_coe_zInf
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.coe_zInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:38.392837+00:00
 -- url     : https://prove2.me/theorems/cfd0c73f-b03f-5807-a4a4-e52e4a666d6c

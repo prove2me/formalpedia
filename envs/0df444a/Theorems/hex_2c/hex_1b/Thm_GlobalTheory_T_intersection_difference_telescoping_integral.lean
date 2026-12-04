@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_GlobalTheory_T_intersection_difference_telescoping_integral
 -- name    : GlobalTheory.T.intersection_difference_telescoping_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:19.50903+00:00
 -- url     : https://prove2.me/theorems/2c1b497a-9a82-5417-9427-829b807b5b72

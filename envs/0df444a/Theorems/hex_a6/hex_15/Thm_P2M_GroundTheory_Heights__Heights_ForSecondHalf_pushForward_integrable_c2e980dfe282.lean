@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_15.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_pushForward_integrable_c2e980dfe282
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_pushForward_integrable_c2e980dfe282
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:41.592478+00:00
 -- url     : https://prove2.me/theorems/a6159948-50fc-5507-8213-26179d0b0cbd

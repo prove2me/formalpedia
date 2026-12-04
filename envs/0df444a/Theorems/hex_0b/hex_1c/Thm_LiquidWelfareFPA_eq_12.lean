@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1c.Thm_LiquidWelfareFPA_eq_12
 -- name    : LiquidWelfareFPA.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-04T05:32:47.453222+00:00
 -- url     : https://prove2.me/theorems/0b1c9de4-d55b-4c6f-ab1b-eba6346db4f6

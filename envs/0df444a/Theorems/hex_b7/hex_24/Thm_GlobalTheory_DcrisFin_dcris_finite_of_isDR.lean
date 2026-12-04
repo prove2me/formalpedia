@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_24.Thm_GlobalTheory_DcrisFin_dcris_finite_of_isDR
 -- name    : GlobalTheory.DcrisFin.dcris_finite_of_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:49:55.866774+00:00
 -- url     : https://prove2.me/theorems/b724e49f-ae71-5f60-8540-0c759dd7f99a

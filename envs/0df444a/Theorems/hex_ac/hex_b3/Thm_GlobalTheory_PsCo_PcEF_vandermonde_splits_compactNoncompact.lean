@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b3.Thm_GlobalTheory_PsCo_PcEF_vandermonde_splits_compactNoncompact
 -- name    : GlobalTheory.PsCo.PcEF.vandermonde_splits_compactNoncompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:12.575895+00:00
 -- url     : https://prove2.me/theorems/acb3d5d3-034f-52d7-99af-f5c44de488a7

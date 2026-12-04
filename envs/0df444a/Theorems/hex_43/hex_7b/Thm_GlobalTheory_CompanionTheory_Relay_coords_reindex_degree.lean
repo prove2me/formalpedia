@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7b.Thm_GlobalTheory_CompanionTheory_Relay_coords_reindex_degree
 -- name    : GlobalTheory.CompanionTheory.Relay.coords_reindex_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:00:30.163137+00:00
 -- url     : https://prove2.me/theorems/437b3bf2-2f1e-5eeb-bd78-18c79af6a837

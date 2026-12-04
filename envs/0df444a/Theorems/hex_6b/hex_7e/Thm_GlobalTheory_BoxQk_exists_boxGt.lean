@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7e.Thm_GlobalTheory_BoxQk_exists_boxGt
 -- name    : GlobalTheory.BoxQk.exists_boxGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:56:17.010874+00:00
 -- url     : https://prove2.me/theorems/6b7e4a34-9c7f-5528-9781-1b4bb4925971

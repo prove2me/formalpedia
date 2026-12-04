@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bb.Thm_GlobalTheory_T_weakly_small_of_not_isUnit_of_dvd_pow
 -- name    : GlobalTheory.T.weakly_small_of_not_isUnit_of_dvd_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:30.067619+00:00
 -- url     : https://prove2.me/theorems/4dbbae51-40de-577c-a698-af7497e07954

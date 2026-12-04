@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f0.Thm_GlobalTheory_T_untiltFrobeniusLaurentSeries_add_sub_le
 -- name    : GlobalTheory.T.untiltFrobeniusLaurentSeries_add_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:55.698034+00:00
 -- url     : https://prove2.me/theorems/5df0bf1a-afb9-55c2-b27c-5efc471b3a5a

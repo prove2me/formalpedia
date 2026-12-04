@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_29.Thm_GlobalTheory_LiftDat_lamHom_apply
 -- name    : GlobalTheory.LiftDat.lamHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:55.198676+00:00
 -- url     : https://prove2.me/theorems/68294ad0-2ece-5acc-b1e0-3b2d78bb47ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5b.Thm_GlobalTheory_Mem_ChiDet_ordSub_detSub_stdL
 -- name    : GlobalTheory.Mem.ChiDet.ordSub_detSub_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:27.322927+00:00
 -- url     : https://prove2.me/theorems/315b81cb-5e0f-5e64-8189-67252aeb12a0

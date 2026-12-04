@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_aa.Thm_GlobalTheory_Cyc_integers_mem_closure_levels
 -- name    : GlobalTheory.Cyc.integers_mem_closure_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:36.174744+00:00
 -- url     : https://prove2.me/theorems/a7aae078-2580-5a61-b5fd-670aea9097c1

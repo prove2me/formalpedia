@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c0.Thm_YoungConventions_Perturbed_lemma_2
 -- name    : YoungConventions.Perturbed.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T16:01:26.630993+00:00
 -- url     : https://prove2.me/theorems/ecc0b86c-f532-40c9-90f6-432a245bef12

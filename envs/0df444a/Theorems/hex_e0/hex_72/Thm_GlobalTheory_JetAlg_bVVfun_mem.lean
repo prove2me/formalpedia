@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_72.Thm_GlobalTheory_JetAlg_bVVfun_mem
 -- name    : GlobalTheory.JetAlg.bVVfun_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:43.816006+00:00
 -- url     : https://prove2.me/theorems/e0722434-1dda-5320-8205-b16109a18393

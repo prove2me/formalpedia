@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_33.Thm_GlobalTheory_RawLift_Eu_finite_mul_liftLevel_mem_finite
 -- name    : GlobalTheory.RawLift.Eu.finite_mul_liftLevel_mem_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:36.406488+00:00
 -- url     : https://prove2.me/theorems/ad3342a1-2b9a-5f20-af6b-cc84a0c13c5b

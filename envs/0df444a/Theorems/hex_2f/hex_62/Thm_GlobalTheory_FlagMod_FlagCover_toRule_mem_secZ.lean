@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_GlobalTheory_FlagMod_FlagCover_toRule_mem_secZ
 -- name    : GlobalTheory.FlagMod.FlagCover.toRule_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:28:20.605481+00:00
 -- url     : https://prove2.me/theorems/2f62c7d7-6d3a-5cf5-ac12-e9f6e261899a

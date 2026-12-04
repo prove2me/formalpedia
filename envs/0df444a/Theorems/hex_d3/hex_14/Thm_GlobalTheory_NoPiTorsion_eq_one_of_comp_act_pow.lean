@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_14.Thm_GlobalTheory_NoPiTorsion_eq_one_of_comp_act_pow
 -- name    : GlobalTheory.NoPiTorsion.eq_one_of_comp_act_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:52.598481+00:00
 -- url     : https://prove2.me/theorems/d3149bca-26aa-5e97-adae-b2c65884559b

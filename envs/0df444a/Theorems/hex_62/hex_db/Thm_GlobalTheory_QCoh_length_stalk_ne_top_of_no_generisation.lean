@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_db.Thm_GlobalTheory_QCoh_length_stalk_ne_top_of_no_generisation
 -- name    : GlobalTheory.QCoh.length_stalk_ne_top_of_no_generisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:11:37.547623+00:00
 -- url     : https://prove2.me/theorems/62db9827-9c69-5308-b254-349f824c87d4

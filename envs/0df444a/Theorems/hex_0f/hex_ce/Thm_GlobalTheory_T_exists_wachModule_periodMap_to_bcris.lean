@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ce.Thm_GlobalTheory_T_exists_wachModule_periodMap_to_bcris
 -- name    : GlobalTheory.T.exists_wachModule_periodMap_to_bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:52.932372+00:00
 -- url     : https://prove2.me/theorems/0fce6b40-a4ef-5759-b35d-3a671caaf6c0

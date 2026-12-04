@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_63.Thm_GlobalTheory_MirrorToda_mq_zero
 -- name    : GlobalTheory.MirrorToda.mq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:03.069974+00:00
 -- url     : https://prove2.me/theorems/d16311a4-eabf-5f59-9471-92e2ad65ea60

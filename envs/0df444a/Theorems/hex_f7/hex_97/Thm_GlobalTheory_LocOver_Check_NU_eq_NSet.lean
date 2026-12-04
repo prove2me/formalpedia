@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_97.Thm_GlobalTheory_LocOver_Check_NU_eq_NSet
 -- name    : GlobalTheory.LocOver.Check.NU_eq_NSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:53.163465+00:00
 -- url     : https://prove2.me/theorems/f797edee-615b-57d4-b58c-bf32cf06c0d8

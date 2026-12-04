@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8a.Thm_GlobalTheory_ArchRec_ParPair_lamAt_lt_of_lt
 -- name    : GlobalTheory.ArchRec.ParPair.lamAt_lt_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:32.301879+00:00
 -- url     : https://prove2.me/theorems/288a5e0c-bfff-5d93-92f0-3015902ecfc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_01.Thm_PositivityTheory_SiegelWeilFormula_Afc_eps_of_sign
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.eps_of_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:11.739228+00:00
 -- url     : https://prove2.me/theorems/ae01af10-423b-5ce7-90bc-9d7c3ceac3e6

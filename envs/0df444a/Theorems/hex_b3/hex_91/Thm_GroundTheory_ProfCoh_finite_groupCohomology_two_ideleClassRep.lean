@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_91.Thm_GroundTheory_ProfCoh_finite_groupCohomology_two_ideleClassRep
 -- name    : GroundTheory.ProfCoh.finite_groupCohomology_two_ideleClassRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:20.052716+00:00
 -- url     : https://prove2.me/theorems/b391e0d7-0264-5200-8a67-72ffc41c001d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_81.Thm_GlobalTheory_RayOnto_containsRayField_comp
 -- name    : GlobalTheory.RayOnto.containsRayField_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:22.47848+00:00
 -- url     : https://prove2.me/theorems/2d811ef1-6c3b-5f5f-bf17-48e1671dab36

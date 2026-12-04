@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fe.Thm_GlobalTheory_LawDer_Kernel_constantCoeff_iterate_invDer_mem
 -- name    : GlobalTheory.LawDer.Kernel.constantCoeff_iterate_invDer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:00.414013+00:00
 -- url     : https://prove2.me/theorems/11fecb2b-d2af-5083-a73d-3410c3d2fa92

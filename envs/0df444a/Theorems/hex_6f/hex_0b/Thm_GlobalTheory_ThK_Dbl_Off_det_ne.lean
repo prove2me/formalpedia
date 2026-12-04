@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_6f.hex_0b.Thm_GlobalTheory_ThK_Dbl_Off_det_ne
+-- name    : GlobalTheory.ThK.Dbl.Off.det_ne
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-04T11:43:52.781063+00:00
+-- url     : https://prove2.me/theorems/6f0babbd-5c33-57c6-a473-d3e396f24c70
+-- title:
+--   Off: det ne
+-- statement:
+--   The Off construction uses the det ne property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/LatticeBasics/OffOpen.lean#L30-L39
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/LatticeBasics/OffOpen.lean#L30-L39
+
+import Definitions.hex_7a.hex_b4.Def_Development_WeilBound_ThetaLifts_LatticeBasics_OffOpenAlt
+import Definitions.hex_41.hex_70.Def_Development_WeilBound_ThetaLifts_LatticeBasics_UnfoldB
+import Definitions.hex_7e.hex_42.Def_Development_WeilBound_ThetaLifts_LatticeBasics_OffOpen
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+set_option linter.unusedSectionVars false
+open GlobalTheory GlobalTheory.ThK GlobalTheory.ThK.Dbl
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open Matrix PositivityTheory.ThKEnd
+open GlobalTheory.ThK.Dbl.Off
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E} {n : ℕ} {Y : Spc F E n}
+
+theorem GlobalTheory.ThK.Dbl.Off.det_ne {B : Base F E} {r s : ℕ} (h : Y.IsSkew σ B r s) : Y.J.det ≠ 0 := by sorry

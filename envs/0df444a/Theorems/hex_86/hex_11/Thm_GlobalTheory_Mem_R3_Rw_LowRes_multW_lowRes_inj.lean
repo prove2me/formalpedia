@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_11.Thm_GlobalTheory_Mem_R3_Rw_LowRes_multW_lowRes_inj
 -- name    : GlobalTheory.Mem.R3.Rw.LowRes.multW_lowRes_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:54.15177+00:00
 -- url     : https://prove2.me/theorems/86116ce7-89a0-5d76-acee-99fb0ff70549

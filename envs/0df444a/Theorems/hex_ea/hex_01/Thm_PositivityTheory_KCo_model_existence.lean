@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_01.Thm_PositivityTheory_KCo_model_existence
 -- name    : PositivityTheory.KCo.model_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:51:07.276314+00:00
 -- url     : https://prove2.me/theorems/ea0108d7-42bc-5910-8ec7-9e6ebaca5758

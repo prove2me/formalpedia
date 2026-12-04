@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_91.Thm_GlobalTheory_T_typePrime_places_isSplitPlace
 -- name    : GlobalTheory.T.typePrime_places_isSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:44.65865+00:00
 -- url     : https://prove2.me/theorems/ab91f455-fc21-537b-a875-42f2201e3694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2d.Thm_Formalism_L2_SG_Pf_RelativeIndexFlags_stabAutConj_holds
 -- name    : Formalism.L2.SG.Pf.RelativeIndexFlags.stabAutConj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:46.021397+00:00
 -- url     : https://prove2.me/theorems/bc2d1df8-dfe0-573e-bf96-d9f0e8cac4b3

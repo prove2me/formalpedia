@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_aa.Thm_GlobalTheory_MixedHW_pderiv_neg_zero
 -- name    : GlobalTheory.MixedHW.pderiv_neg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:43.877208+00:00
 -- url     : https://prove2.me/theorems/f3aa8e78-3951-5701-8826-b15f62f71712

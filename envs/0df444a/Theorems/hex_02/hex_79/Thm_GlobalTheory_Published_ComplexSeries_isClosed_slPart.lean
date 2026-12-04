@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_79.Thm_GlobalTheory_Published_ComplexSeries_isClosed_slPart
 -- name    : GlobalTheory.Published.ComplexSeries.isClosed_slPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:19.31347+00:00
 -- url     : https://prove2.me/theorems/02798132-6d5b-5aca-b5df-ca3670289656

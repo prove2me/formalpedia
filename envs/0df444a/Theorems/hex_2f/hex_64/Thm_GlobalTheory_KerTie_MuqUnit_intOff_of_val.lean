@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_64.Thm_GlobalTheory_KerTie_MuqUnit_intOff_of_val
 -- name    : GlobalTheory.KerTie.MuqUnit.intOff_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:33:28.798631+00:00
 -- url     : https://prove2.me/theorems/2f64d5a8-ddbc-5674-9065-77750babf0af

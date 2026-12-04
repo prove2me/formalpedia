@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_89.Thm_GlobalTheory_RatData_exists_linear_level
 -- name    : GlobalTheory.RatData.exists_linear_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:01:07.570484+00:00
 -- url     : https://prove2.me/theorems/a1899eed-05d9-5109-a8d0-8c0e48723e6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_72.Thm_GlobalTheory_PlaneSkew_isLattice_lowLat
 -- name    : GlobalTheory.PlaneSkew.isLattice_lowLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:08.04786+00:00
 -- url     : https://prove2.me/theorems/e472215a-5e43-545e-a359-cff99fda6978

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e8.Thm_GroundTheory_ProfCoh_localCochains_injective
 -- name    : GroundTheory.ProfCoh.localCochains_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:20:25.932017+00:00
 -- url     : https://prove2.me/theorems/efe8d181-6ee6-591b-9cf4-8d60af9b8326

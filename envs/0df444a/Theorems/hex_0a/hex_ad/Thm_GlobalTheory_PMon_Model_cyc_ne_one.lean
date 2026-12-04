@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ad.Thm_GlobalTheory_PMon_Model_cyc_ne_one
 -- name    : GlobalTheory.PMon.Model.cyc_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:59.703664+00:00
 -- url     : https://prove2.me/theorems/0aadb40c-5b94-5a86-a1a7-9f9bc3475682

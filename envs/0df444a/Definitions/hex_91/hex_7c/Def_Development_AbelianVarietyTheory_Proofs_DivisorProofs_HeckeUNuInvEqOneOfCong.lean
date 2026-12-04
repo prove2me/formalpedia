@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_91.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeUNuInvEqOneOfCong
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeUNuInvEqOneOfCong
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-04T11:59:00.357535+00:00
+-- url     : https://prove2.me/theorems/917ca8e7-b784-5e2c-8a95-437a80d0acff
+-- title:
+--   Hecke UNu Inv Eq One Of Cong
+-- statement:
+--   Definitions and structural lemmas for Hecke UNu Inv Eq One Of Cong, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeckeUNuInvEqOneOfCong.lean
+
+import Mathlib
+import Definitions.hex_3f.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetVecEq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped Pointwise
+open Formalism.BasicNotions Formalism.IndefR.Links IsDedekindDomain NumberField
+open Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.StandardLatticesGL3
+open Formalism.L2.Host (HChar)
+open GlobalTheory.ChiGrid GlobalTheory.LeafRestExamples GlobalTheory.FunObj.SqNum GlobalTheory.NormSum GlobalTheory.FunObj.StdDatum
+open GlobalTheory.Mem.Col2.SplitChar (finIdl)
+noncomputable section
+namespace GlobalTheory.FunObj.SqNum.NuCond
+open GlobalTheory.Mem.Col2.SplitChar GlobalTheory.Mem.Chr
+variable {D : D7}
+end GlobalTheory.FunObj.SqNum.NuCond
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f5.Thm_GlobalTheory_QLog_LieAdd_up_nmul
 -- name    : GlobalTheory.QLog.LieAdd.up_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:02.00101+00:00
 -- url     : https://prove2.me/theorems/94f5ab3f-5b1b-5043-a975-d9592e29eb19

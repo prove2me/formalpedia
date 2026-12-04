@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ea.Thm_UpperTheory_TP_RP_kron_left_pow
 -- name    : UpperTheory.TP.RP.kron_left_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:12.51206+00:00
 -- url     : https://prove2.me/theorems/a2ea06b7-7bee-5b26-aba3-3b77ce0dfe65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f9.Thm_GlobalTheory_CjInv_valuation_equiv
 -- name    : GlobalTheory.CjInv.valuation_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:23.632934+00:00
 -- url     : https://prove2.me/theorems/bbf923fa-fe6e-528f-8b05-911fffd51ed4

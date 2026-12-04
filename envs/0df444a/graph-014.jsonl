@@ -5511,11 +5511,11 @@
 {"parent": "GlobalTheory.NL.GradedLat.expand", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.NL.GradedLat.expand", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.NL.GradedLat.expand", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["solution"]}
-{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnramifiedSubfieldLeCyclotomicExt", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SingleMemOfSupportSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachExpansionLatticeGradedOfLevelLe", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["statement"]}
+{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnramifiedSubfieldLeCyclotomicExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SingleMemOfSupportSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachExpansionLatticeGradedOfLevelLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.GradedLat.graded_Lat", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.GradedLat.latSpan_stable", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.GradedLat.latSpan_stable", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnramifiedSubfieldLeCyclotomicExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NL.GradedLat.latSpan_stable", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SingleMemOfSupportSubset", "via": ["solution", "statement"]}
@@ -14782,13 +14782,13 @@
 {"parent": "GlobalTheory.PDiv.mulBy_of_cobOne_eq_zero", "child": "GlobalTheory.PDiv.muChar_muT", "via": ["solution"]}
 {"parent": "GlobalTheory.PDiv.mulBy_of_cobOne_eq_zero", "child": "GlobalTheory.PDivGroup.muLieGen_dlogT", "via": ["solution"]}
 {"parent": "GlobalTheory.PDiv.mulBy_of_cobOne_eq_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqZeroOfCobOneEqZero_fe26957659067348", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BialgHomCotangentPullbackInjectiveOfSqStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DUnitMemRangeOfMemKerIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPowEqOfIntegers", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulPMemSqCounitKerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivGroupOmegaNoPTorsionOfCotangentInjectiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigOfOmegaInjectiveOfEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BialgHomCotangentPullbackInjectiveOfSqStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DUnitMemRangeOfMemKerIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPowEqOfIntegers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulPMemSqCounitKerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivGroupOmegaNoPTorsionOfCotangentInjectiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigOfOmegaInjectiveOfEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PDiv.omega_finite_projective", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsDiscreteValuationRingIntegralClosurePadicInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDiv.pow_digit_add", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerIdealCompOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDiv.pow_digit_add", "child": "Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_MemPrimitiveTensorsIffIsPrimitiveElem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDiv.pow_digit_add", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FinrankOfIsStandardSmoothOfRelativeDimension", "via": ["solution", "statement"]}
@@ -24775,15 +24775,15 @@
 {"parent": "GlobalTheory.PosOne.FJTarget.exists_isQuotInt_tInt", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOne.FJTarget.exists_isQuotInt_tInt", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOne.FJTarget.exists_isQuotInt_tInt", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiTargetBilinearFormIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzBruhatMatrixExistsOpenAddSubgroupInvaria", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiTargetBilinearFormIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzBruhatMatrixExistsOpenAddSubgroupInvaria", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOne.FJTarget.target_bilinear", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOne.RrLin.exists_isQuotInt_tInt", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOne.RrLin.exists_isQuotInt_tInt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsLinearIsQuotIntTInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOne.RrLin.exists_isQuotInt_tInt", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CharEqOneOfOpENeZero", "via": ["solution", "statement"]}
@@ -31610,9 +31610,9 @@
 {"parent": "GlobalTheory.PsType.avg_eig", "child": "GlobalTheory.SmGL.IsSmoothChar.mul", "via": ["solution"]}
 {"parent": "GlobalTheory.PsType.avg_shift", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_OrderedConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsType.avg_shift", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_CharacterAverageTwistedSpanEqZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_T2SpaceGeneralLinearGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_OrderedConst", "via": ["statement"]}
-{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_BlockDiagonalPrincipalSeriesCongruenceSubgroupSp", "via": ["statement"]}
+{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_T2SpaceGeneralLinearGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_OrderedConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PsType.block_diag_mem_grp", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_BlockDiagonalPrincipalSeriesCongruenceSubgroupSp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsType.castAdd_eq_stdSum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_T2SpaceGeneralLinearGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsType.castAdd_eq_stdSum", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_OrderedConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PsType.castAdd_eq_stdSum", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_BlockDiagonalPrincipalSeriesCongruenceSubgroupSp", "via": ["solution", "statement"]}
@@ -41350,13 +41350,13 @@
 {"parent": "GlobalTheory.QuotIntFJ.integral_rotate_three", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ProperTripleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuotIntFJ.integral_rotate_three", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuotIntFJ.integral_rotate_three", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicQuotient", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumn", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemNormalizerOfTri", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ProperTriple", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["statement"]}
-{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemNormalizerOfTri", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ProperTriple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QuotIntFJ.quotIntFJ_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuotIntFJ.weil_formula_FJ", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuotIntFJ.weil_formula_FJ", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsMulLeftInvariantVolGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuotIntFJ.weil_formula_FJ", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ProperTripleStatement", "via": ["solution", "statement"]}
@@ -51798,36 +51798,36 @@
 {"parent": "GlobalTheory.RootEx.FourierJacobi.fj_indep", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.fj_indep", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.fj_indep", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergSubgroupFourierJacobiCommutatorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatConvolutionLocalFieldPowerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatSupportedNhdsIntegralOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSumSmulOfLocallyConstantCompactSupportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiUnipotentEqProdRootExchangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableOfMemSB", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnimodularBlockUpperTriangularSymmetricLevelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LinearChangeOfVariablesLocalFieldMatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumnStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemRootExchangeParabolicAndFourierJacobiIffEntriStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OrbitLocallyConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeHeisenbergVariableSignStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeOperatorWeilRowUnipotentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeSupportAndFourierRelation", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeUnipotentSubgroupSuccDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzFourierTransformPiSurjectiveSchwartzBruhStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalBasic", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicQuotientStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergSubgroupFourierJacobiCommutatorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatConvolutionLocalFieldPowerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatSupportedNhdsIntegralOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSumSmulOfLocallyConstantCompactSupportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiUnipotentEqProdRootExchangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableOfMemSB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnimodularBlockUpperTriangularSymmetricLevelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LinearChangeOfVariablesLocalFieldMatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumnStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemRootExchangeParabolicAndFourierJacobiIffEntriStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OrbitLocallyConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeHeisenbergVariableSignStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeOperatorWeilRowUnipotentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeSupportAndFourierRelation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeUnipotentSubgroupSuccDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzFourierTransformPiSurjectiveSchwartzBruhStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalBasic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicQuotientStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.fourierJacobiBessel", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.heisenberg", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.heisenberg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.heisenberg", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["solution", "statement"]}
@@ -52076,36 +52076,36 @@
 {"parent": "GlobalTheory.RootEx.FourierJacobi.stab_nhds", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.stab_nhds", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.stab_nhds", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergSubgroupFourierJacobiCommutatorStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatConvolutionLocalFieldPowerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatSupportedNhdsIntegralOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSumSmulOfLocallyConstantCompactSupportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiUnipotentEqProdRootExchangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableOfMemSB", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnimodularBlockUpperTriangularSymmetricLevelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LinearChangeOfVariablesLocalFieldMatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumnStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemRootExchangeParabolicAndFourierJacobiIffEntriStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OrbitLocallyConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeHeisenbergVariableSignStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeOperatorWeilRowUnipotentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeSupportAndFourierRelation", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeUnipotentSubgroupSuccDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzFourierTransformPiSurjectiveSchwartzBruhStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalBasic", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicQuotientStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["statement"]}
-{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHeisenbergSubgroupFourierJacobiCommutatorStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatConvolutionLocalFieldPowerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzBruhatSupportedNhdsIntegralOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSumSmulOfLocallyConstantCompactSupportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiUnipotentEqProdRootExchangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegrableOfMemSB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralMulOfSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsUnimodularBlockUpperTriangularSymmetricLevelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LinearChangeOfVariablesLocalFieldMatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemFourierJacobiSubgroupIffParabolicMulColumnStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemRootExchangeParabolicAndFourierJacobiIffEntriStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OrbitLocallyConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotIntFJUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralParabolicUnfolding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralWhittakerTwist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeHeisenbergVariableSignStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeOperatorWeilRowUnipotentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeSupportAndFourierRelation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RootExchangeUnipotentSubgroupSuccDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchwartzFourierTransformPiSurjectiveSchwartzBruhStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnipotentRadicalBasic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicIntersection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilFormulaRootExchangeParabolicQuotientStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_smooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.omR_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RootEx.FourierJacobi.target", "child": "GlobalTheory.RootEx.Unfolding.orbit_locallyConstant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.uniqueBessel", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_FourierJacobiAverage", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.uniqueBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousCharactersLocallyConstantNonarchLocalFStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RootEx.FourierJacobi.uniqueBessel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExDownExUpAndExUpExDown", "via": ["solution", "statement"]}
@@ -54506,17 +54506,17 @@
 {"parent": "GlobalTheory.RowKernel.ge_of_pow", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowKernel.ge_of_pow", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowKernel.ge_of_pow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsSaturatedGoodVectorsSmallCorankStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugedFormalGroupKernelSmallOfSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GoodCurvesPairingMemMaxIdealStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_CharacteristicFromRanks", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsSaturatedGoodVectorsSmallCorankStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugedFormalGroupKernelSmallOfSecond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GoodCurvesPairingMemMaxIdealStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_CharacteristicFromRanks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowKernel.independenceBoundCondition_of_rankMaximalCondition", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowKernel.mm_ge", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowKernel.mm_ge", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsSaturatedGoodVectorsSmallCorankStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowKernel.mm_ge", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugedFormalGroupKernelSmallOfSecond", "via": ["solution", "statement"]}
@@ -56290,16 +56290,16 @@
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.exists_sum", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.exists_sum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.exists_sum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLaw", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism.L2.FormalSeriesBounds.Van.subst", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLaw", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism.L2.FormalSeriesBounds.Van.subst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.GaugeDeriv.group_point", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.hAt_eq", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.hAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.GaugeDeriv.hAt_eq", "child": "Formalism.L2.FormalSeriesBounds.Van.subst", "via": ["solution", "statement"]}
@@ -58460,14 +58460,14 @@
 {"parent": "GlobalTheory.RowLaw.bexp_inj", "child": "ReciprocityTheory.PGsh.Up.Smith.blockOne_zero_succ_alt", "via": ["solution"]}
 {"parent": "GlobalTheory.RowLaw.bexp_inj", "child": "ReciprocityTheory.PGsh.Up.Smith.blockOne_zero_zero_alt", "via": ["solution"]}
 {"parent": "GlobalTheory.RowLaw.bexp_inj", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLaw", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLaw", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.cEqSt_of_rLaw", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.cartHyp_of_rlaw", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.cartHyp_of_rlaw", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AddCurveStableOfIntegralGaugedFormalGroupLawStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.cartHyp_of_rlaw", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_CartHypOfIntegralGaugedFormalGroupLaw", "via": ["solution", "statement"]}

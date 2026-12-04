@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_GlobalTheory_JetOpWeylLat_mem_localization_weylLattice_iff
 -- name    : GlobalTheory.JetOpWeylLat.mem_localization_weylLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:22.179492+00:00
 -- url     : https://prove2.me/theorems/e8e15bcf-81c8-566b-a494-16113b6777f7

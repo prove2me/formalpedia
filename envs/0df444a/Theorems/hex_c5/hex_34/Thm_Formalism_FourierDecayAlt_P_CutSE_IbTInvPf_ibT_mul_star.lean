@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_34.Thm_Formalism_FourierDecayAlt_P_CutSE_IbTInvPf_ibT_mul_star
 -- name    : Formalism.FourierDecayAlt.P.CutSE.IbTInvPf.ibT_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:20:17.797715+00:00
 -- url     : https://prove2.me/theorems/c53433d3-0140-5455-a58a-4e05be652f86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_14.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_map
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:29.674228+00:00
 -- url     : https://prove2.me/theorems/2a1483ac-122e-58d0-ab89-68f01f4ba449

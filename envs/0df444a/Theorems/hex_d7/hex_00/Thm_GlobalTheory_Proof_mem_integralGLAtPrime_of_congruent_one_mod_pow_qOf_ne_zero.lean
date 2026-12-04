@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_00.Thm_GlobalTheory_Proof_mem_integralGLAtPrime_of_congruent_one_mod_pow_qOf_ne_zero
 -- name    : GlobalTheory.Proof.mem_integralGLAtPrime_of_congruent_one_mod_pow.qOf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:29.811648+00:00
 -- url     : https://prove2.me/theorems/d7008e8c-38c3-55bf-8b9d-92f5bfda644c

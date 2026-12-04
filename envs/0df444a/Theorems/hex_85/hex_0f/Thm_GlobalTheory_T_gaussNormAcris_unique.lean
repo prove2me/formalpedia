@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0f.Thm_GlobalTheory_T_gaussNormAcris_unique
 -- name    : GlobalTheory.T.gaussNormAcris_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:18.605907+00:00
 -- url     : https://prove2.me/theorems/850f461f-117c-528c-ba58-f09b72dbc44c

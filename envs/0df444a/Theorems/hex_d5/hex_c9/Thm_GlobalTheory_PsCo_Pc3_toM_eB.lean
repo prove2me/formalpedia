@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c9.Thm_GlobalTheory_PsCo_Pc3_toM_eB
 -- name    : GlobalTheory.PsCo.Pc3.toM_eB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:13.839102+00:00
 -- url     : https://prove2.me/theorems/d5c9e1d2-6595-5058-a18c-d18e0bbf46a3

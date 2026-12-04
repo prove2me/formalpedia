@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ec.Thm_GlobalTheory_PMon_Ram_ordIs_eq_card_inertia
 -- name    : GlobalTheory.PMon.Ram.ordIs_eq_card_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:54.692597+00:00
 -- url     : https://prove2.me/theorems/6aec9aaa-9ec9-509f-8d8c-6c74dab3c3f6

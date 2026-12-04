@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2a.Thm_GroundTheory_Arith_SchemeCoh_ProjHom_eq_fromOfGlobalSections
 -- name    : GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T04:31:56.026791+00:00
 -- url     : https://prove2.me/theorems/d62aa1c5-1dee-4e59-886f-6de85c4a71bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0f.Thm_GlobalTheory_Proof_NarrowJetMoments_jetSum_congr
 -- name    : GlobalTheory.Proof.NarrowJetMoments.jetSum_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:01.71384+00:00
 -- url     : https://prove2.me/theorems/df0f6452-efb1-58ef-a652-7348204358b6

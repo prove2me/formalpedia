@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_52.Thm_GlobalTheory_LocalApprox_one_fin_mul
 -- name    : GlobalTheory.LocalApprox.one_fin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:27.881571+00:00
 -- url     : https://prove2.me/theorems/a9529725-4044-57f1-8f43-b44c6447cfae

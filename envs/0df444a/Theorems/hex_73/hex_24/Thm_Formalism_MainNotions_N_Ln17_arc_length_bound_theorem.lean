@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_24.Thm_Formalism_MainNotions_N_Ln17_arc_length_bound_theorem
 -- name    : Formalism.MainNotions.N.Ln17.arc_length_bound_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:56:06.771152+00:00
 -- url     : https://prove2.me/theorems/732435c0-d5da-58a3-abb9-ebd387932f34

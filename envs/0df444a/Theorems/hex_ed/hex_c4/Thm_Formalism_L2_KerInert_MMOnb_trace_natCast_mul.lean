@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c4.Thm_Formalism_L2_KerInert_MMOnb_trace_natCast_mul
 -- name    : Formalism.L2.KerInert.MMOnb.trace_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:18:43.171336+00:00
 -- url     : https://prove2.me/theorems/edc45a59-a9bf-5e7a-a0e9-10e2b1035c91

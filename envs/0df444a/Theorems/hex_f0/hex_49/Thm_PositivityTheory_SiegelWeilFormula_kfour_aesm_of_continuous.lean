@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_49.Thm_PositivityTheory_SiegelWeilFormula_kfour_aesm_of_continuous
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.aesm_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:13:48.561185+00:00
 -- url     : https://prove2.me/theorems/f0492d72-c471-5b78-a393-e4a60f22976f

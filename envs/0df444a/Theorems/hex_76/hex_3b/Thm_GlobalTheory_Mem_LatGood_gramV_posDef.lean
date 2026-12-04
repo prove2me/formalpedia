@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3b.Thm_GlobalTheory_Mem_LatGood_gramV_posDef
 -- name    : GlobalTheory.Mem.LatGood.gramV_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:23.124365+00:00
 -- url     : https://prove2.me/theorems/763bdd22-0ccb-5846-aaae-cba3b717a9d9

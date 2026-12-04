@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_24.Thm_P2M_GroundTheory_ProfCoh_trivRep___apply_b896b7cc15d5
 -- name    : P2M_GroundTheory_ProfCoh_trivRep___apply_b896b7cc15d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:31.211681+00:00
 -- url     : https://prove2.me/theorems/e12422f4-e543-5e13-8c7a-6e5c2b485210

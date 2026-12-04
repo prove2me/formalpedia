@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_86.Thm_GlobalTheory_Mem_NatEqui_chiFac_right
 -- name    : GlobalTheory.Mem.NatEqui.chiFac_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:07.412483+00:00
 -- url     : https://prove2.me/theorems/6f86310e-b0d3-5fb0-b532-6e9a0fe0aedb

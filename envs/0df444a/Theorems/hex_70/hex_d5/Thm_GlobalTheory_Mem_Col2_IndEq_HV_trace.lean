@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d5.Thm_GlobalTheory_Mem_Col2_IndEq_HV_trace
 -- name    : GlobalTheory.Mem.Col2.IndEq.HV_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:43.025508+00:00
 -- url     : https://prove2.me/theorems/70d51289-453d-5311-8d66-e5347116a904

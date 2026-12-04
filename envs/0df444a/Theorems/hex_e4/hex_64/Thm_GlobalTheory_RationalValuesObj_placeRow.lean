@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_64.Thm_GlobalTheory_RationalValuesObj_placeRow
 -- name    : GlobalTheory.RationalValuesObj.placeRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:57.890791+00:00
 -- url     : https://prove2.me/theorems/e464e12e-02a4-5f75-9e30-b236907188ca

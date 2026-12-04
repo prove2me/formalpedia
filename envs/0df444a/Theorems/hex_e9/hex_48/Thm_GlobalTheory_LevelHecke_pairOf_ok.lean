@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_48.Thm_GlobalTheory_LevelHecke_pairOf_ok
 -- name    : GlobalTheory.LevelHecke.pairOf_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:07.617538+00:00
 -- url     : https://prove2.me/theorems/e948d181-bbfe-5e51-b53c-20079027df08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_88.Thm_GlobalTheory_Mem_SRe_measTie_reX
 -- name    : GlobalTheory.Mem.SRe.measTie_reX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:59.588594+00:00
 -- url     : https://prove2.me/theorems/1788689d-b64b-5964-b2cc-47a20a768d10

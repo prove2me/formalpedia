@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_55.Thm_GlobalTheory_QuotGlue_cover_prop
 -- name    : GlobalTheory.QuotGlue.cover_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:18.04348+00:00
 -- url     : https://prove2.me/theorems/16551709-aa09-514f-b74d-1e43a4b0e420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_67.Thm_GlobalTheory_ProjVar_Var_exists_open_regC
 -- name    : GlobalTheory.ProjVar.Var.exists_open_regC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:53:36.389122+00:00
 -- url     : https://prove2.me/theorems/4267a4ce-7bb3-5f90-88ee-3e8605d20fff

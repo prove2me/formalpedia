@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ce.Thm_P2M_GlobalTheory_Cyc_Graded__root_pow_85c9825510bf
 -- name    : P2M_GlobalTheory_Cyc_Graded__root_pow_85c9825510bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:01.402133+00:00
 -- url     : https://prove2.me/theorems/24cebddf-92dd-5ea9-adcb-8fe083fad2db

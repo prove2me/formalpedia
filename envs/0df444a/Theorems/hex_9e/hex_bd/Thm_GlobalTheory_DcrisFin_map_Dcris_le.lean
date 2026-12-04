@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bd.Thm_GlobalTheory_DcrisFin_map_Dcris_le
 -- name    : GlobalTheory.DcrisFin.map_Dcris_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:49:51.882575+00:00
 -- url     : https://prove2.me/theorems/9ebdbc6d-95a3-544c-905c-ca9614c0d544

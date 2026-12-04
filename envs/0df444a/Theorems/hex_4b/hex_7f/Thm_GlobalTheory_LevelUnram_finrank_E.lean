@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7f.Thm_GlobalTheory_LevelUnram_finrank_E
 -- name    : GlobalTheory.LevelUnram.finrank_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:57.37656+00:00
 -- url     : https://prove2.me/theorems/4b7fe721-a304-521c-8129-091b7f5c526f

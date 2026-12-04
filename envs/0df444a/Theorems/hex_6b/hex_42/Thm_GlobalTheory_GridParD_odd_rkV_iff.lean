@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_42.Thm_GlobalTheory_GridParD_odd_rkV_iff
 -- name    : GlobalTheory.GridParD.odd_rkV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:41.276483+00:00
 -- url     : https://prove2.me/theorems/6b426154-cbee-5400-89f1-ac6fefd197bb

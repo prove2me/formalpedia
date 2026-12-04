@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_GlobalTheory_PsiOp_repr_mul_pow
 -- name    : GlobalTheory.PsiOp.repr_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:37.788246+00:00
 -- url     : https://prove2.me/theorems/74179ae1-e6f3-501f-81fa-4c382f33edbe

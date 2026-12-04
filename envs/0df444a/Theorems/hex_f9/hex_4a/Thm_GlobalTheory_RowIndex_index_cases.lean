@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4a.Thm_GlobalTheory_RowIndex_index_cases
 -- name    : GlobalTheory.RowIndex.index_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:10.793678+00:00
 -- url     : https://prove2.me/theorems/f94acf2a-f682-5532-953f-6e409fcac6a2

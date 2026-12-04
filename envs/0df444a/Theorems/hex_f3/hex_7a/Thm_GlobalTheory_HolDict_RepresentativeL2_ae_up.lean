@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7a.Thm_GlobalTheory_HolDict_RepresentativeL2_ae_up
 -- name    : GlobalTheory.HolDict.RepresentativeL2.ae_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:07.284194+00:00
 -- url     : https://prove2.me/theorems/f37ab5c5-716c-587f-a1c6-c83584eb1190

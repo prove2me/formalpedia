@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_65.Thm_GlobalTheory_Mem_Col2_DiaCl_card_stab_cl
 -- name    : GlobalTheory.Mem.Col2.DiaCl.card_stab_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:14.306218+00:00
 -- url     : https://prove2.me/theorems/2765f8be-b3bb-517a-8225-7aaa179de4b7

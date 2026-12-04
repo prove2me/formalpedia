@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_62.Thm_GlobalTheory_LevelHecke_UpInj_rel_ex
 -- name    : GlobalTheory.LevelHecke.UpInj.rel_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:18.754572+00:00
 -- url     : https://prove2.me/theorems/19626e21-02df-5d74-96c5-abe4e5427e1f

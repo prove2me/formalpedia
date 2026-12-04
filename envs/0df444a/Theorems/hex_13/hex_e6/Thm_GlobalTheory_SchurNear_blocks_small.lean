@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e6.Thm_GlobalTheory_SchurNear_blocks_small
 -- name    : GlobalTheory.SchurNear.blocks_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:05.298123+00:00
 -- url     : https://prove2.me/theorems/13e63440-4a75-5a88-86d1-8e454689280d

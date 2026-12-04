@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_GlobalTheory_SerLocal_inePol_speh
 -- name    : GlobalTheory.SerLocal.inePol_speh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:38.796036+00:00
 -- url     : https://prove2.me/theorems/abc771d2-4472-56e9-8cee-ea2135293697

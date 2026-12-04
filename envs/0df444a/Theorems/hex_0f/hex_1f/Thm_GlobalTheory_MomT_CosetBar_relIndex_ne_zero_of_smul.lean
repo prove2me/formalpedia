@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1f.Thm_GlobalTheory_MomT_CosetBar_relIndex_ne_zero_of_smul
 -- name    : GlobalTheory.MomT.CosetBar.relIndex_ne_zero_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:25.448383+00:00
 -- url     : https://prove2.me/theorems/0f1fddfa-035f-5568-9acb-a8ba84df6d88

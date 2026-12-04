@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ac.Thm_GlobalTheory_Mem_Col2_AdComp_adAt_eps_mul_of_under
 -- name    : GlobalTheory.Mem.Col2.AdComp.adAt_eps_mul_of_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:00.161487+00:00
 -- url     : https://prove2.me/theorems/63acb409-645a-5572-a3fb-9258f1f108f2

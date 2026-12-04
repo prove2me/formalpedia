@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_42.Thm_GlobalTheory_Poinc_Tors_FrameTors_formEq_of_eq
 -- name    : GlobalTheory.Poinc.Tors.FrameTors.formEq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:27.403471+00:00
 -- url     : https://prove2.me/theorems/3742c65f-0659-59f4-9b19-aa2edcedda19

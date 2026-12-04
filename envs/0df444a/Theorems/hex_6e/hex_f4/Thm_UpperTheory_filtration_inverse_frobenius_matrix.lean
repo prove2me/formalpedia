@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f4.Thm_UpperTheory_filtration_inverse_frobenius_matrix
 -- name    : UpperTheory.filtration_inverse_frobenius_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:12:09.708205+00:00
 -- url     : https://prove2.me/theorems/6ef42024-bcef-527e-a1f6-4fc5b98b21a7

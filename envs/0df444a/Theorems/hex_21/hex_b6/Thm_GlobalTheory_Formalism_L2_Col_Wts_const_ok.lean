@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b6.Thm_GlobalTheory_Formalism_L2_Col_Wts_const_ok
 -- name    : GlobalTheory.Formalism.L2.Col.Wts.const_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:16.940479+00:00
 -- url     : https://prove2.me/theorems/21b6eda1-49bd-53ea-8aec-598f32565412

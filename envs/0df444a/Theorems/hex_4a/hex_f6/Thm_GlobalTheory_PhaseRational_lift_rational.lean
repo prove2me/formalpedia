@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f6.Thm_GlobalTheory_PhaseRational_lift_rational
 -- name    : GlobalTheory.PhaseRational.lift_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:16:33.695673+00:00
 -- url     : https://prove2.me/theorems/4af615fd-4af8-5e61-a472-9903512ccba3

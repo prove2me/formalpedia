@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ba.Thm_GlobalTheory_LatCongImage_natCast_isUnit
 -- name    : GlobalTheory.LatCongImage.natCast_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:54.82628+00:00
 -- url     : https://prove2.me/theorems/b0ba84a0-d1b1-5f42-af7f-e1eeb04e386b

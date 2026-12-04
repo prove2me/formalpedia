@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_GroundTheory_ProfCoh_bijective_tateCompactDualityMap_of_sum
 -- name    : GroundTheory.ProfCoh.bijective_tateCompactDualityMap_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:59.257561+00:00
 -- url     : https://prove2.me/theorems/4272d45d-9fed-55f1-a432-ef57ee16e6d1

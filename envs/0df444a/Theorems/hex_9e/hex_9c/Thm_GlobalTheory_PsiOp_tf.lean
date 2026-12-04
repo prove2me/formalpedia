@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9c.Thm_GlobalTheory_PsiOp_tf
 -- name    : GlobalTheory.PsiOp.tf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:48.610731+00:00
 -- url     : https://prove2.me/theorems/9e9cc690-7fd1-536c-bce5-94bac5ca48a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2a.Thm_GlobalTheory_LeviCut_lp_ext
 -- name    : GlobalTheory.LeviCut.lp_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:43.005649+00:00
 -- url     : https://prove2.me/theorems/832a43cb-d6f2-581e-b7d7-aa250695458f

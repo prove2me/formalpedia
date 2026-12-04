@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ab.Thm_GlobalTheory_PlaceTensor_AdjCoord_isCoord_comp
 -- name    : GlobalTheory.PlaceTensor.AdjCoord.isCoord_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:23.610405+00:00
 -- url     : https://prove2.me/theorems/2aabc3c4-57c2-5bc6-8cf9-292ff6dbe66a

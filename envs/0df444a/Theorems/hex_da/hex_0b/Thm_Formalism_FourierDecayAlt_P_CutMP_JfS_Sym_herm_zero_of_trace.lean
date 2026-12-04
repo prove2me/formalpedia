@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_herm_zero_of_trace
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.herm_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:23:24.848304+00:00
 -- url     : https://prove2.me/theorems/da0bc4f8-4f1f-5e36-a9e4-982d363475c0

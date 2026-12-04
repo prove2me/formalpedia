@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_aa.Thm_GlobalTheory_CapPair_qdet_op
 -- name    : GlobalTheory.CapPair.qdet_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:47.903969+00:00
 -- url     : https://prove2.me/theorems/49aa5ba8-2dd4-52f4-b2d5-098376d30393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bc.Thm_Formalism_L2_KerInert_ModelP_phNormOKInertAll_of
 -- name    : Formalism.L2.KerInert.ModelP.phNormOKInertAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:27:31.71705+00:00
 -- url     : https://prove2.me/theorems/36bca4b2-9a11-5bcc-ad88-361abb90df8e

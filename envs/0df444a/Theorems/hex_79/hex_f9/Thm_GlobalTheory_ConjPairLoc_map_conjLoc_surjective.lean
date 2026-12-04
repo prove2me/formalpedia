@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f9.Thm_GlobalTheory_ConjPairLoc_map_conjLoc_surjective
 -- name    : GlobalTheory.ConjPairLoc.map_conjLoc_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:24:41.301245+00:00
 -- url     : https://prove2.me/theorems/79f9b8f4-814f-5a28-8cf6-82c1d3ec461f

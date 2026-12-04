@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7d.Thm_GlobalTheory_TrivDescentCompare_iso_ext
 -- name    : GlobalTheory.TrivDescentCompare.iso_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:59.496483+00:00
 -- url     : https://prove2.me/theorems/d97dc4f0-7899-578e-93ad-27b756dd9db8

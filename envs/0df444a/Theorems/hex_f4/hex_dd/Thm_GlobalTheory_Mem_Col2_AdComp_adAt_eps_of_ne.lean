@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_dd.Thm_GlobalTheory_Mem_Col2_AdComp_adAt_eps_of_ne
 -- name    : GlobalTheory.Mem.Col2.AdComp.adAt_eps_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:40.784278+00:00
 -- url     : https://prove2.me/theorems/f4dd6447-2dc8-5f76-80f1-21d6199af3d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_47.Thm_GlobalTheory_Mem_LevCong_val_natCast_lt_one
 -- name    : GlobalTheory.Mem.LevCong.val_natCast_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:12.19662+00:00
 -- url     : https://prove2.me/theorems/dd470f04-353a-5ff5-8487-0dbf6bfcf9c1

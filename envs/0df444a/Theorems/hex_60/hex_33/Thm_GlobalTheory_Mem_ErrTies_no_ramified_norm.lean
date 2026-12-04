@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_33.Thm_GlobalTheory_Mem_ErrTies_no_ramified_norm
 -- name    : GlobalTheory.Mem.ErrTies.no_ramified_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:01.227019+00:00
 -- url     : https://prove2.me/theorems/60337720-7602-56d1-8f21-f0c16beae45f

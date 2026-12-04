@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.KerT.term_congr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T12:21:29.316565+00:00
+-- url     : https://prove2.me/submissions/a6c5bbba-511e-4fdb-97f1-8344626dcf29
+
+import Mathlib
+import Definitions.hex_2b.hex_8a.Def_Formalism_LocalToGlobal_Columns_CoefCol
+import Definitions.hex_10.hex_24.Def_Formalism_LocalToGlobal_Columns_DecoFin
+import Definitions.hex_07.hex_c5.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_IndexExponentDegree
+import Definitions.hex_24.hex_26.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_JetSumTable
+import Definitions.hex_96.hex_26.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_CharacterValuation
+import Definitions.hex_3b.hex_53.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_BelowFiniteNonempty
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.KerT
+open NumberField IsDedekindDomain
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker
+open GlobalTheory.IndefiniteRowSideFullHecke.IndexExponentDegree (AgreeOff InBox JetsIn moveScal)
+variable {X : Fields} {Pr : Primes X} {R : Ranks} (W : Wts X Pr.Word R) (Ch : Chars X Pr R.m)
+  (sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)) {S : Set ℕ}
+  (mu : Tup X.F X.E X.K S) (cst : LocCst X (rowSG Pr sel mu)) (A : Amb X) (u : Pr.Word) (i j : ℕ)
+namespace GlobalTheory.KerT
+theorem _root_.solution {SG₁ SG₂ SG₁' SG₂' : Finset (HeightOneSpectrum (𝓞 X.E))} (d₁ : DecoSet X.E (R.N i) (Pr.vT u) SG₁)
+    (d₂ : DecoSet X.E (R.N i) (Pr.vT u) SG₂) (d₁' : DecoSet X.E (R.N j) (Pr.vT u) SG₁') (d₂' : DecoSet X.E (R.N j) (Pr.vT u) SG₂')
+    (hN : d₁.1.N = d₂.1.N) (hf : d₁.1.f = d₂.1.f) (hN' : d₁'.1.N = d₂'.1.N) (hf' : d₁'.1.f = d₂'.1.f)
+    (fr : Frs X.E (R.N i) (rowSG Pr sel mu)) (fr' : Frs X.E (R.N j) (rowSG Pr sel mu)) (Ξ₀ : HomE X.E (R.N i) (R.N j) → X.K) :
+    term W Ch sel mu cst A u i j d₁ fr d₁' fr' Ξ₀ = term W Ch sel mu cst A u i j d₂ fr d₂' fr' Ξ₀ := by
+  have h : phiT X.K d₁.1 d₁'.1 = phiT X.K d₂.1 d₂'.1 := by
+    funext x
+    unfold phiT Deco.at
+    rw [hN, hf, hN', hf']
+  unfold term
+  rw [h, hN, hN']
+end GlobalTheory.KerT

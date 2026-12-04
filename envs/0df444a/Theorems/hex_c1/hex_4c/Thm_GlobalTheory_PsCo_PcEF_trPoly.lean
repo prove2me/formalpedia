@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4c.Thm_GlobalTheory_PsCo_PcEF_trPoly
 -- name    : GlobalTheory.PsCo.PcEF.trPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:56.922641+00:00
 -- url     : https://prove2.me/theorems/c14ca248-53d5-5ba0-9b0a-6c0f8519bdb4

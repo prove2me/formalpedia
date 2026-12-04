@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_GlobalTheory_Mem_LiftForms_orth_inf_range
 -- name    : GlobalTheory.Mem.LiftForms.orth_inf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:29.636783+00:00
 -- url     : https://prove2.me/theorems/4fe17611-480b-50d3-9b88-140bf9bd02bd

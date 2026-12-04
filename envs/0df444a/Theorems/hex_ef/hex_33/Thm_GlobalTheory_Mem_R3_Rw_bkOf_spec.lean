@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_GlobalTheory_Mem_R3_Rw_bkOf_spec
 -- name    : GlobalTheory.Mem.R3.Rw.bkOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:10.682366+00:00
 -- url     : https://prove2.me/theorems/ef33aa6a-9998-5289-8469-77de8a4e1084

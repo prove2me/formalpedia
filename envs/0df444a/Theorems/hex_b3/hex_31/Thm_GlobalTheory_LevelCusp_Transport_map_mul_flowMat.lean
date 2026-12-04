@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_31.Thm_GlobalTheory_LevelCusp_Transport_map_mul_flowMat
 -- name    : GlobalTheory.LevelCusp.Transport.map_mul_flowMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:10.120585+00:00
 -- url     : https://prove2.me/theorems/b33141fe-5faf-54f5-8a05-498e5e8da789

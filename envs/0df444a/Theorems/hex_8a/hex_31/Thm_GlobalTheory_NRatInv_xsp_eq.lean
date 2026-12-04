@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_31.Thm_GlobalTheory_NRatInv_xsp_eq
 -- name    : GlobalTheory.NRatInv.xsp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:23.377929+00:00
 -- url     : https://prove2.me/theorems/8a31a5a4-92ef-55f5-a355-bcef7e62e06c

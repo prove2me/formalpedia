@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ec.Thm_GlobalTheory_Per_PerMat_li_of_frac
 -- name    : GlobalTheory.Per.PerMat.li_of_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:07.105775+00:00
 -- url     : https://prove2.me/theorems/5eecb8c7-8c12-5b37-a587-780a1c31a609

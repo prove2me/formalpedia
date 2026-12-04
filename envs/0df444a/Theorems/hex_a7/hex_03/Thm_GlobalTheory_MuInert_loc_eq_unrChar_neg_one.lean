@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_03.Thm_GlobalTheory_MuInert_loc_eq_unrChar_neg_one
 -- name    : GlobalTheory.MuInert.loc_eq_unrChar_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:39:30.001381+00:00
 -- url     : https://prove2.me/theorems/a70319e3-9dd4-5b0e-8e1e-fb357df12ddc

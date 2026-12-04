@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0b.Thm_GlobalTheory_FlagChange_exists_unip
 -- name    : GlobalTheory.FlagChange.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:16.197584+00:00
 -- url     : https://prove2.me/theorems/510b2c03-98b0-57ab-86e0-7b795bf5742e

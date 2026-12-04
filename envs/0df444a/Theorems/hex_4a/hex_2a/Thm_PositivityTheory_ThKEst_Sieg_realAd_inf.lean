@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2a.Thm_PositivityTheory_ThKEst_Sieg_realAd_inf
 -- name    : PositivityTheory.ThKEst.Sieg.realAd_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:19:25.664996+00:00
 -- url     : https://prove2.me/theorems/4a2ae550-054a-563b-8f9d-bedcefbd6d29

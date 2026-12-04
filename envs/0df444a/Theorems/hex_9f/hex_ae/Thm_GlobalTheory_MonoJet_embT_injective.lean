@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ae.Thm_GlobalTheory_MonoJet_embT_injective
 -- name    : GlobalTheory.MonoJet.embT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:38.086223+00:00
 -- url     : https://prove2.me/theorems/9faea24c-e775-5791-99db-4e5651a00a4c

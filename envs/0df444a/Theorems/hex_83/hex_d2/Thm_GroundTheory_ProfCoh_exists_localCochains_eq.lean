@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d2.Thm_GroundTheory_ProfCoh_exists_localCochains_eq
 -- name    : GroundTheory.ProfCoh.exists_localCochains_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:20:43.094847+00:00
 -- url     : https://prove2.me/theorems/83d2ef00-d608-58fd-9032-84ce4a6da9c1

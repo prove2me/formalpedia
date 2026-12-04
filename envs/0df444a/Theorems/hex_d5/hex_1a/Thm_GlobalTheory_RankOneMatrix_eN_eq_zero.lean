@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1a.Thm_GlobalTheory_RankOneMatrix_eN_eq_zero
 -- name    : GlobalTheory.RankOneMatrix.eN_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:40.703484+00:00
 -- url     : https://prove2.me/theorems/d51a15de-1c78-53dc-bee6-b70951cb5527

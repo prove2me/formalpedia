@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0a.Thm_GlobalTheory_QLog_pullTwo_mulBy_pow_self
 -- name    : GlobalTheory.QLog.pullTwo_mulBy_pow_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:17.372698+00:00
 -- url     : https://prove2.me/theorems/ba0a79f9-b96a-5869-a0d4-0e14a458ce61

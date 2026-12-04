@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_47.Thm_GlobalTheory_MomT_IdxBound_apply_mem_of_std
 -- name    : GlobalTheory.MomT.IdxBound.apply_mem_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:52.65291+00:00
 -- url     : https://prove2.me/theorems/76478af0-27c9-5d47-bb66-f0ece15fefa8

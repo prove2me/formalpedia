@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e1.Thm_GlobalTheory_Mem_TypePrimes_orderOf_ofUnitHom
 -- name    : GlobalTheory.Mem.TypePrimes.orderOf_ofUnitHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:01:55.819033+00:00
 -- url     : https://prove2.me/theorems/c5e1b69f-f044-585e-8d79-be7ebc1916d9

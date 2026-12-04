@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_57.Thm_GlobalTheory_LoopVol_ratCoord_conj_eq_stCoord
 -- name    : GlobalTheory.LoopVol.ratCoord_conj_eq_stCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:28.051486+00:00
 -- url     : https://prove2.me/theorems/325738d7-d490-5e23-a26c-4f78a20e866b

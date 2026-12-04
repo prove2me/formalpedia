@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_19.Thm_GlobalTheory_Mem_Col2_HostK_card_tau
 -- name    : GlobalTheory.Mem.Col2.HostK.card_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:44.976838+00:00
 -- url     : https://prove2.me/theorems/6b193d7a-308a-58ee-bd3a-ea5d34e97e23

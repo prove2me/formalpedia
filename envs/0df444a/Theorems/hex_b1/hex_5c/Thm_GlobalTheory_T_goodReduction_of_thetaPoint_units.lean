@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5c.Thm_GlobalTheory_T_goodReduction_of_thetaPoint_units
 -- name    : GlobalTheory.T.goodReduction_of_thetaPoint_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:17.650784+00:00
 -- url     : https://prove2.me/theorems/b15c6250-6173-538f-9d17-3748c66f2093

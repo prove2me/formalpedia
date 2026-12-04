@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2b.Thm_GlobalTheory_frob_comb_zero_left
 -- name    : GlobalTheory.frob_comb_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:14.441636+00:00
 -- url     : https://prove2.me/theorems/c92ba6cb-0334-53c0-a830-bbff32e057d3

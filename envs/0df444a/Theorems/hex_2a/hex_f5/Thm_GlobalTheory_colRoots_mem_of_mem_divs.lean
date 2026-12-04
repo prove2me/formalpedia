@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_colRoots_mem_of_mem_divs
 -- name    : GlobalTheory.colRoots_mem_of_mem_divs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:25.30199+00:00
 -- url     : https://prove2.me/theorems/2af58ea0-ce64-5f9d-867e-1223b7c27811

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8b.Thm_GlobalTheory_KerT_PStd_norm_le_one_iff
 -- name    : GlobalTheory.KerT.PStd.norm_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:52.313571+00:00
 -- url     : https://prove2.me/theorems/068b83b8-359a-5b14-9c35-0adcb1d14a35

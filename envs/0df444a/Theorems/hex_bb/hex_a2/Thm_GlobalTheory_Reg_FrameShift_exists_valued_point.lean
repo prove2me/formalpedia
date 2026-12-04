@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_GlobalTheory_Reg_FrameShift_exists_valued_point
 -- name    : GlobalTheory.Reg.FrameShift.exists_valued_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:37.377469+00:00
 -- url     : https://prove2.me/theorems/bba27bec-918d-5b47-8dc5-8034c3ce1f00

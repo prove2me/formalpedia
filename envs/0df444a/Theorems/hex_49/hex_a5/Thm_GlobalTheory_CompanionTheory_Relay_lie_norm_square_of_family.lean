@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a5.Thm_GlobalTheory_CompanionTheory_Relay_lie_norm_square_of_family
 -- name    : GlobalTheory.CompanionTheory.Relay.lie_norm_square_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:17.088485+00:00
 -- url     : https://prove2.me/theorems/49a59f9d-317b-5ae0-bb03-c12132514f09

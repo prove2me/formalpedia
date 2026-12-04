@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_Principalise_Model_hyp_proj
 -- name    : GlobalTheory.Principalise.Model.hyp_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:34.213307+00:00
 -- url     : https://prove2.me/theorems/b8c4ba5b-3b1b-53dc-83de-874f5431cc8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_P2M_GroundTheory_ProfCoh_cohomologyInfl___coindInvQuot_c2ddd74ba51f
 -- name    : P2M_GroundTheory_ProfCoh_cohomologyInfl___coindInvQuot_c2ddd74ba51f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:59.705792+00:00
 -- url     : https://prove2.me/theorems/6acb5918-0b0a-5188-8cca-5faa868176a4

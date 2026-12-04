@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1e.Thm_GlobalTheory_Poinc_Renorm_alg_rig
 -- name    : GlobalTheory.Poinc.Renorm.alg_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:26.735674+00:00
 -- url     : https://prove2.me/theorems/5b1e7aa5-83c8-5e39-b510-b5818a68e4e9

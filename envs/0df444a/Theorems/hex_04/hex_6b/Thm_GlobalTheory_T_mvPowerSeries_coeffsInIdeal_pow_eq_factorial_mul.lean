@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6b.Thm_GlobalTheory_T_mvPowerSeries_coeffsInIdeal_pow_eq_factorial_mul
 -- name    : GlobalTheory.T.mvPowerSeries_coeffsInIdeal_pow_eq_factorial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:56.338936+00:00
 -- url     : https://prove2.me/theorems/046b363c-90b8-5cbb-a4cf-16bf2022a061

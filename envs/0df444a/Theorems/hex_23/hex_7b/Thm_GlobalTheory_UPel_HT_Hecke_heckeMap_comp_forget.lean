@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7b.Thm_GlobalTheory_UPel_HT_Hecke_heckeMap_comp_forget
 -- name    : GlobalTheory.UPel.HT.Hecke.heckeMap_comp_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:01:14.898962+00:00
 -- url     : https://prove2.me/theorems/237b838e-1626-5b15-aa1f-cbf62b17407f

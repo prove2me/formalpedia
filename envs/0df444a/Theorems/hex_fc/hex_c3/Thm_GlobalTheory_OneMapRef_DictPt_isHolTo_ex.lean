@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c3.Thm_GlobalTheory_OneMapRef_DictPt_isHolTo_ex
 -- name    : GlobalTheory.OneMapRef.DictPt.isHolTo_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:58.454073+00:00
 -- url     : https://prove2.me/theorems/fcc30dc4-b083-5bfa-a7ca-6252b12648b7

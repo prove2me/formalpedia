@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5d.Thm_GlobalTheory_LoopC_PairMean_K_bound
 -- name    : GlobalTheory.LoopC.PairMean.K_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:39.331586+00:00
 -- url     : https://prove2.me/theorems/df5d2254-1194-5d3d-839c-33508bcf653a

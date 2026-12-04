@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8c.Thm_Formalism_FourierDecayAlt_P_Qx6_evaluation_bordered_minor
 -- name    : Formalism.FourierDecayAlt.P.Qx6.evaluation_bordered_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:19.341062+00:00
 -- url     : https://prove2.me/theorems/ae8c378b-0f3d-52d6-8485-20ebd79b70d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4a.Thm_GlobalTheory_Mem_Col2_LevFun_fv_of_smul
 -- name    : GlobalTheory.Mem.Col2.LevFun.fv_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:06.354583+00:00
 -- url     : https://prove2.me/theorems/a94a5ff6-d380-51ac-9174-400158c5113e

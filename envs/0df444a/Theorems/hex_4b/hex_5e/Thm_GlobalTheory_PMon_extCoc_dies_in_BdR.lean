@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5e.Thm_GlobalTheory_PMon_extCoc_dies_in_BdR
 -- name    : GlobalTheory.PMon.extCoc_dies_in_BdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:53.352946+00:00
 -- url     : https://prove2.me/theorems/4b5e8dac-812c-526d-ac76-3a0d9035e81f

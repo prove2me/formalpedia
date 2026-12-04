@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_dc.Thm_GlobalTheory_JacBlock_blocks_succ
 -- name    : GlobalTheory.JacBlock.blocks_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:11:12.423845+00:00
 -- url     : https://prove2.me/theorems/5bdc479a-aea7-51d2-833e-a5f22db95966

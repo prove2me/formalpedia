@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cd.Thm_GlobalTheory_Mem_SRe_locCompat_reX
 -- name    : GlobalTheory.Mem.SRe.locCompat_reX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:56.137965+00:00
 -- url     : https://prove2.me/theorems/fbcd8fed-940a-5697-b546-c3f70e13dd7b

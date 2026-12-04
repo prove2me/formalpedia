@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a4.Thm_GlobalTheory_LeviCut_GridScalarProof_pow_mem_of
 -- name    : GlobalTheory.LeviCut.GridScalarProof.pow_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:45:54.984386+00:00
 -- url     : https://prove2.me/theorems/49a4d914-8e32-57a8-84ac-e16e4f88c38d

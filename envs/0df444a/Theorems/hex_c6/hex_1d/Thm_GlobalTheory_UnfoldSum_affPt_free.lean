@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1d.Thm_GlobalTheory_UnfoldSum_affPt_free
 -- name    : GlobalTheory.UnfoldSum.affPt_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:21.115518+00:00
 -- url     : https://prove2.me/theorems/c61df82f-cb8e-5547-8e67-ddb7fa96ea72

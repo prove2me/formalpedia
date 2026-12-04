@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_43.Thm_GlobalTheory_VacuumFockLaws_vacuumFock_of_thetaSquareIntegrable
 -- name    : GlobalTheory.VacuumFockLaws.vacuumFock_of_thetaSquareIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:02.203251+00:00
 -- url     : https://prove2.me/theorems/8843783e-80c3-5925-9043-4a464f2758a7

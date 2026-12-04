@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0f.Thm_GlobalTheory_LeviOriginMargin_coeff_kap
 -- name    : GlobalTheory.LeviOriginMargin.coeff_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:32.288659+00:00
 -- url     : https://prove2.me/theorems/140fdd9d-e682-5a4b-ab01-8488ff2f6ee1

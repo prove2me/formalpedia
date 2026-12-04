@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_db.Thm_GlobalTheory_PsCo_Pc3_stPolar
 -- name    : GlobalTheory.PsCo.Pc3.stPolar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:31.618985+00:00
 -- url     : https://prove2.me/theorems/c3dbfb30-a609-5455-99a5-f3c3b80b56e0

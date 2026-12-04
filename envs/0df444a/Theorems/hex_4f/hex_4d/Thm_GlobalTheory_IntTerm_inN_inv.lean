@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4d.Thm_GlobalTheory_IntTerm_inN_inv
 -- name    : GlobalTheory.IntTerm.inN_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:54.426929+00:00
 -- url     : https://prove2.me/theorems/4f4da7bc-1b72-5a7b-8a48-9ba3f18671b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_28.Thm_GlobalTheory_T_isFineModuliAtComplexEmbedding_complexBaseChange
 -- name    : GlobalTheory.T.isFineModuliAtComplexEmbedding_complexBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:47.486588+00:00
 -- url     : https://prove2.me/theorems/45285f4c-8f80-50c9-9e8b-e93aaa71020e

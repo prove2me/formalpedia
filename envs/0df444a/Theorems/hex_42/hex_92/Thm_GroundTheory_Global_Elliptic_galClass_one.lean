@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_92.Thm_GroundTheory_Global_Elliptic_galClass_one
 -- name    : GroundTheory.Global.Elliptic.galClass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:27.957016+00:00
 -- url     : https://prove2.me/theorems/4292af5c-e296-572f-af52-23553a489e16

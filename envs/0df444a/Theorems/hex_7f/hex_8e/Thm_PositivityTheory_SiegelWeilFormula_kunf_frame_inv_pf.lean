@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8e.Thm_PositivityTheory_SiegelWeilFormula_kunf_frame_inv_pf
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.frame_inv_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:14.457123+00:00
 -- url     : https://prove2.me/theorems/7f8eba29-b352-5447-b5ca-4aedfd8bba71

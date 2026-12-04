@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_GlobalTheory_mem_span_boxFam
 -- name    : GlobalTheory.mem_span_boxFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:24.885685+00:00
 -- url     : https://prove2.me/theorems/5ab50c22-0337-58bf-a867-c028d4a9bb6a

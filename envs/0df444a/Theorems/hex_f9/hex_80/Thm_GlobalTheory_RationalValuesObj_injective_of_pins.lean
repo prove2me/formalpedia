@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_80.Thm_GlobalTheory_RationalValuesObj_injective_of_pins
 -- name    : GlobalTheory.RationalValuesObj.injective_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:49.3598+00:00
 -- url     : https://prove2.me/theorems/f980cb55-5660-54dd-b0c8-f5f731f55dd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_73.Thm_GlobalTheory_Proof_PlaceExtensionValues_ext_stable
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.ext_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:40:00.087893+00:00
 -- url     : https://prove2.me/theorems/bc73b1bd-a14c-59ef-a4d9-92daec1c00df

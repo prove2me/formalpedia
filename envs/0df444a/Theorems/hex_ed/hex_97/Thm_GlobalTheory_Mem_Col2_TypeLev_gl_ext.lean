@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_97.Thm_GlobalTheory_Mem_Col2_TypeLev_gl_ext
 -- name    : GlobalTheory.Mem.Col2.TypeLev.gl_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:57.506144+00:00
 -- url     : https://prove2.me/theorems/ed976c05-7f22-5696-8fc4-79771d121401

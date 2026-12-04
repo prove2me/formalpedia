@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_14.Thm_GlobalTheory_WindowIso_isNil_lift
 -- name    : GlobalTheory.WindowIso.isNil_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:29.878614+00:00
 -- url     : https://prove2.me/theorems/3e140761-afe0-57dc-a793-fd74bd3f00bb

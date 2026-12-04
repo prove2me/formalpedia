@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_26.Thm_ReciprocityTheory_ChartRestriction_L1_kerProdAt_of_norm
 -- name    : ReciprocityTheory.ChartRestriction.L1.kerProdAt_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:47:15.853966+00:00
 -- url     : https://prove2.me/theorems/e92619d5-4d27-45fa-97ec-7af9e1682faa

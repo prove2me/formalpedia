@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1a.Thm_GlobalTheory_UnfoldedEntries_volumeCancels
 -- name    : GlobalTheory.UnfoldedEntries.volumeCancels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T22:42:21.183623+00:00
 -- url     : https://prove2.me/theorems/b21a8afb-31a4-401a-937c-b93cae257e10

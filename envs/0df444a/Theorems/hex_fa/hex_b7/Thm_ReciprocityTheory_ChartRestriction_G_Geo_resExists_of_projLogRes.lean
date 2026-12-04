@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b7.Thm_ReciprocityTheory_ChartRestriction_G_Geo_resExists_of_projLogRes
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.resExists_of_projLogRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:18:42.730086+00:00
 -- url     : https://prove2.me/theorems/fab74737-98f2-5221-83f2-7e918dd95b6d

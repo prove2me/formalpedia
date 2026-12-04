@@ -27905,7 +27905,7 @@
 {"parent": "RegExperiment.firm_rejection_mono_liability", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment.first_best_low_externality", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment.lenient_high_externality", "child": "RegExperiment_Regulation", "via": ["statement"]}
-{"parent": "RegExperiment.optimal_withdrawal_standard", "child": "RegExperiment_Model", "via": ["statement"]}
+{"parent": "RegExperiment.optimal_withdrawal_standard", "child": "RegExperiment_Model", "via": ["solution", "statement"]}
 {"parent": "RegExperiment.proposition_1", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment.proposition_6", "child": "RegExperiment_Regulation", "via": ["statement"]}
 {"parent": "RegExperiment_ExAnte", "child": "RegExperiment_Model", "via": ["statement"]}
@@ -28999,9 +28999,9 @@
 {"parent": "RelaxedPRS.BestIter.eq_1_16", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.eq_1_16", "child": "RelaxedPRS_BestIter_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.eq_1_16", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "RelaxedPRS_BestIter_Setting", "via": ["statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "MoreauProx_Characterization_GammaZero", "via": ["solution", "statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "RelaxedPRS_BestIter_Setting", "via": ["solution", "statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "RelaxedPRS_BestIter_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
@@ -42857,8 +42857,8 @@
 {"parent": "RotationContagion.Rotation.relaxed_solution", "child": "RotationContagion.Rotation.lemma_3", "via": ["solution"]}
 {"parent": "RotationContagion.Rotation.relaxed_solution", "child": "RotationContagion_Rotation_Model", "via": ["solution", "statement"]}
 {"parent": "RotationContagion.Rotation.symmetrization", "child": "RotationContagion_Rotation_Model", "via": ["solution", "statement"]}
-{"parent": "RotationLadder.Protocol.accuracy_same_axis", "child": "RotationLadder_Protocol_accuracy", "via": ["statement"]}
-{"parent": "RotationLadder.Protocol.accuracy_same_axis", "child": "RotationLadder_Protocol_zRot", "via": ["statement"]}
+{"parent": "RotationLadder.Protocol.accuracy_same_axis", "child": "RotationLadder_Protocol_accuracy", "via": ["solution", "statement"]}
+{"parent": "RotationLadder.Protocol.accuracy_same_axis", "child": "RotationLadder_Protocol_zRot", "via": ["solution", "statement"]}
 {"parent": "RotationLadder.Protocol.arbitrary_rotation_protocol", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "RotationLadder.Protocol.arbitrary_rotation_protocol", "child": "QAlgorithms_Defs_Gates", "via": ["statement"]}
 {"parent": "RotationLadder.Protocol.arbitrary_rotation_protocol", "child": "RotationLadder_Protocol_IsClosestRule", "via": ["statement"]}
@@ -43730,7 +43730,7 @@
 {"parent": "RudnevIncidence.PointPlane.lemma_6_a", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.lemma_6_b", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.lemma_9", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
-{"parent": "RudnevIncidence.PointPlane.line_zeros_le_degree", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
+{"parent": "RudnevIncidence.PointPlane.line_zeros_le_degree", "child": "RudnevIncidence_PointPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "RudnevIncidence.PointPlane.projection_argument", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.theorem_12", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
 {"parent": "RudnevIncidence.PointPlane.theorem_2", "child": "RudnevIncidence_PointPlane_Setting", "via": ["statement"]}
@@ -44191,7 +44191,7 @@
 {"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "MultiplierAssoc206_Resolution_CNF", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_2_16_nonwitnessing", "child": "SAInterp_Res2_SherAdams", "via": ["statement"]}
-{"parent": "SAInterp.Res2.theorem_3_1", "child": "SAInterp_Res2_Interp", "via": ["statement"]}
+{"parent": "SAInterp.Res2.theorem_3_1", "child": "SAInterp_Res2_Interp", "via": ["solution", "statement"]}
 {"parent": "SAInterp.Res2.theorem_6_2", "child": "SAInterp_Res2_CPLS", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_6_2", "child": "SAInterp_Res2_CPLSDist", "via": ["statement"]}
 {"parent": "SAInterp.Res2.theorem_6_2", "child": "SAInterp_Res2_Indicator", "via": ["statement"]}
@@ -50586,7 +50586,7 @@
 {"parent": "SYKEdge.lemma_4_18", "child": "SYKEdge_Hamiltonian", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_18", "child": "SYKEdge_Krylov", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_18", "child": "SYKEdge_MatrixNorms", "via": ["statement"]}
-{"parent": "SYKEdge.lemma_4_2", "child": "SYKEdge_Fock", "via": ["statement"]}
+{"parent": "SYKEdge.lemma_4_2", "child": "SYKEdge_Fock", "via": ["solution", "statement"]}
 {"parent": "SYKEdge.lemma_4_4", "child": "SYKEdge_Fock", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_4", "child": "SYKEdge_Hamiltonian", "via": ["statement"]}
 {"parent": "SYKEdge.lemma_4_5", "child": "SYKEdge_Fock", "via": ["statement"]}
@@ -58280,7 +58280,7 @@
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_L2R", "via": ["statement"]}
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_gaussKernel", "via": ["statement"]}
 {"parent": "ScutaruFid.rule_R2", "child": "ScutaruFid_opSqrt", "via": ["statement"]}
-{"parent": "ScutaruFid.thermal_kernel", "child": "ScutaruFid_stateKernel", "via": ["statement"]}
+{"parent": "ScutaruFid.thermal_kernel", "child": "ScutaruFid_stateKernel", "via": ["solution", "statement"]}
 {"parent": "ScutaruFid_IsDensityOperator", "child": "QAlgorithms_Papers_Independent_Dependency50_P13", "via": ["statement"]}
 {"parent": "ScutaruFid_IsKernelOperator", "child": "ScutaruFid_L2R", "via": ["statement"]}
 {"parent": "ScutaruFid_IsWeylOperator", "child": "ScutaruFid_L2R", "via": ["statement"]}

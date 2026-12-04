@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a4.Thm_GlobalTheory_PlaceInt_FormSum_box_smul
 -- name    : GlobalTheory.PlaceInt.FormSum.box_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:12.46654+00:00
 -- url     : https://prove2.me/theorems/1aa4984f-6591-5984-8692-4e4f71f434d5

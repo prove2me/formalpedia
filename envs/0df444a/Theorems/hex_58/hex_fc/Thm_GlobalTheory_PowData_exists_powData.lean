@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fc.Thm_GlobalTheory_PowData_exists_powData
 -- name    : GlobalTheory.PowData.exists_powData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:12:22.10555+00:00
 -- url     : https://prove2.me/theorems/58fcda7c-ec08-5c38-aac2-ca3eaad6d704

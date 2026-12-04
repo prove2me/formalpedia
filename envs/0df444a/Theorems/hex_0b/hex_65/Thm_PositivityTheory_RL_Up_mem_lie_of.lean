@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_65.Thm_PositivityTheory_RL_Up_mem_lie_of
 -- name    : PositivityTheory.RL.Up.mem_lie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:30.528024+00:00
 -- url     : https://prove2.me/theorems/0b653c6e-80f6-55a6-974f-413d07a42330

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_94.Thm_UpperTheory_V_Loc_PstExact_flag
 -- name    : UpperTheory.V.Loc.PstExact.flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:21.666707+00:00
 -- url     : https://prove2.me/theorems/8194c84c-4045-5913-ad84-3b430e5d1346

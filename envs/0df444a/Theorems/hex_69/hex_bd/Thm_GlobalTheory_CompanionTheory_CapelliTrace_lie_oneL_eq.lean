@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bd.Thm_GlobalTheory_CompanionTheory_CapelliTrace_lie_oneL_eq
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.lie_oneL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:26:06.680466+00:00
 -- url     : https://prove2.me/theorems/69bd1888-f2ce-5843-8bbe-0805bb471594

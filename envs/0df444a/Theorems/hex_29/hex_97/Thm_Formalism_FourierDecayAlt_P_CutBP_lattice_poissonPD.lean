@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_97.Thm_Formalism_FourierDecayAlt_P_CutBP_lattice_poissonPD
 -- name    : Formalism.FourierDecayAlt.P.CutBP.lattice_poissonPD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:32.205582+00:00
 -- url     : https://prove2.me/theorems/2997bd88-4756-5a54-80e2-b8e10fa6b9fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a1.Thm_GlobalTheory_Published_PolarizedPairModel_evalOne_line
 -- name    : GlobalTheory.Published.PolarizedPairModel.evalOne_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:30.647695+00:00
 -- url     : https://prove2.me/theorems/e7a1f32e-99bd-5cb8-9228-3a0bf664324b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_58.Thm_PositivityTheory_ThK_split_character_fixes_evaluation
 -- name    : PositivityTheory.ThK.split_character_fixes_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:27.908476+00:00
 -- url     : https://prove2.me/theorems/b358be0a-606b-5bdc-b90a-143fb56584c4

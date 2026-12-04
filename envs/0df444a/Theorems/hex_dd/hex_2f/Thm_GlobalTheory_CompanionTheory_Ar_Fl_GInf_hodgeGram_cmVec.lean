@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2f.Thm_GlobalTheory_CompanionTheory_Ar_Fl_GInf_hodgeGram_cmVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.GInf.hodgeGram_cmVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:26.952479+00:00
 -- url     : https://prove2.me/theorems/dd2f0d56-d895-5d6d-9e5f-5b740e28642f

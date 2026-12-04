@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_12.Thm_GlobalTheory_MomT_Riemann_norm_ind_le
 -- name    : GlobalTheory.MomT.Riemann.norm_ind_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:26.158292+00:00
 -- url     : https://prove2.me/theorems/0412da2d-678d-5951-85be-959f4918e355

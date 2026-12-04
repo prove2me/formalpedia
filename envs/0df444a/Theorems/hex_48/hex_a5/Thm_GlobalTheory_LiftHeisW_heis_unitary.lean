@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_GlobalTheory_LiftHeisW_heis_unitary
 -- name    : GlobalTheory.LiftHeisW.heis_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:43.167474+00:00
 -- url     : https://prove2.me/theorems/48a5d72b-8223-5c12-b570-9136c50b99e6

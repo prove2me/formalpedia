@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_67.Thm_GlobalTheory_NL_EvdR_exists_ev_dR
 -- name    : GlobalTheory.NL.EvdR.exists_ev_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:13.41736+00:00
 -- url     : https://prove2.me/theorems/1a67770e-7577-578c-800f-3aadb2dd7152

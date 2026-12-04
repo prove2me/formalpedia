@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1b.Thm_GlobalTheory_MtIn_exists_lvlForm
 -- name    : GlobalTheory.MtIn.exists_lvlForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:26.885047+00:00
 -- url     : https://prove2.me/theorems/441b26cd-7c05-5a07-bde3-4a35344c5984

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_13.Thm_GlobalTheory_Mem_SingleQ_map_rowsH
 -- name    : GlobalTheory.Mem.SingleQ.map_rowsH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:27.465106+00:00
 -- url     : https://prove2.me/theorems/a813f948-52cd-59c4-a1f7-f0e8b8713766

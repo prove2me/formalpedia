@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c1.Thm_GlobalTheory_LowRow_ParWidth_le_toNat_floor
 -- name    : GlobalTheory.LowRow.ParWidth.le_toNat_floor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:46:58.497018+00:00
 -- url     : https://prove2.me/theorems/f0c102a7-14fc-57aa-bb54-d230a11d4bf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6f.Thm_GlobalTheory_Mem_Col2_IndEq_gmap_toAddSubgroup
 -- name    : GlobalTheory.Mem.Col2.IndEq.gmap_toAddSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:37.78856+00:00
 -- url     : https://prove2.me/theorems/f76f3bf1-9d2a-5e25-a167-3f549d4a7bd3

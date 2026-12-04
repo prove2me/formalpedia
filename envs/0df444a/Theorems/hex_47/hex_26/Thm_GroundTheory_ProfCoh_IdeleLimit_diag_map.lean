@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_GroundTheory_ProfCoh_IdeleLimit_diag_map
 -- name    : GroundTheory.ProfCoh.IdeleLimit.diag_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:33.544584+00:00
 -- url     : https://prove2.me/theorems/472673a4-3524-5ea9-9e4b-5c6b51fb2895

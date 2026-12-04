@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_51.Thm_GlobalTheory_ResLoc_exists_lift_lt_one
 -- name    : GlobalTheory.ResLoc.exists_lift_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:55.330486+00:00
 -- url     : https://prove2.me/theorems/0c51d587-bddf-57ec-80d8-9870ccf81caa

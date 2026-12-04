@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_be.Thm_GlobalTheory_DatumOfMatrices_hasDatum_of_matrices
 -- name    : GlobalTheory.DatumOfMatrices.hasDatum_of_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:36:16.710039+00:00
 -- url     : https://prove2.me/theorems/87befbf6-4bc5-53aa-87a2-96c1e039e9f2

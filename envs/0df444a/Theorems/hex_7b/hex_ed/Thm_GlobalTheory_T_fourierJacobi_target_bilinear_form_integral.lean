@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ed.Thm_GlobalTheory_T_fourierJacobi_target_bilinear_form_integral
 -- name    : GlobalTheory.T.fourierJacobi_target_bilinear_form_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T22:57:40.346311+00:00
 -- url     : https://prove2.me/theorems/7bed3e3b-6215-4ea6-9799-3fcbc040f014

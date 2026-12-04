@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ff.Thm_P2M_Formalism_BasicNotions_Examples__NZ_nuDef_of_aa6def192e18
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_nuDef_of_aa6def192e18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:57.038359+00:00
 -- url     : https://prove2.me/theorems/cbff2ee5-232c-56cf-be08-6853baa33ab3

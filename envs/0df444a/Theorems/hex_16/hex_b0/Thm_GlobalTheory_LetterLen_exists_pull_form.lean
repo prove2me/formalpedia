@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b0.Thm_GlobalTheory_LetterLen_exists_pull_form
 -- name    : GlobalTheory.LetterLen.exists_pull_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:05.460488+00:00
 -- url     : https://prove2.me/theorems/16b05fcf-544c-5f5a-8927-a6844308f4ef

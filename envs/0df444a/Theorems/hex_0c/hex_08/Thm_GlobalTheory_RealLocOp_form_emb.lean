@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_08.Thm_GlobalTheory_RealLocOp_form_emb
 -- name    : GlobalTheory.RealLocOp.form_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:32.680646+00:00
 -- url     : https://prove2.me/theorems/0c0864b0-e27c-5407-815e-afcd005df853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9d.Thm_GlobalTheory_NBand_band_arith
 -- name    : GlobalTheory.NBand.band_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:32.841352+00:00
 -- url     : https://prove2.me/theorems/569d5179-c07a-5233-b8ee-5b4a0e0b7a25

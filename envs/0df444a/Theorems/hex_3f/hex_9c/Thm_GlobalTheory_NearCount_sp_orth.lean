@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9c.Thm_GlobalTheory_NearCount_sp_orth
 -- name    : GlobalTheory.NearCount.sp_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:56:30.300854+00:00
 -- url     : https://prove2.me/theorems/3f9ce523-8935-5ae1-afc3-e2c286c099d8

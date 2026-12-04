@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f8.Thm_GlobalTheory_OneOrder_sv_of_tie_at
 -- name    : GlobalTheory.OneOrder.sv_of_tie_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:34.366477+00:00
 -- url     : https://prove2.me/theorems/faf8dd8b-c435-5afc-93e9-3a400a5fc414

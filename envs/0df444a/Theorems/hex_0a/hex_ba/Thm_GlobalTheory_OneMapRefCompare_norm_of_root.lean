@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ba.Thm_GlobalTheory_OneMapRefCompare_norm_of_root
 -- name    : GlobalTheory.OneMapRefCompare.norm_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:44.301315+00:00
 -- url     : https://prove2.me/theorems/0abaf5a8-8e44-5071-b6bb-1cd497c68278

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1f.Thm_GroundTheory_Automorphic_UnitaryAdmissible_apply_mul_centralSection
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.apply_mul_centralSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:30:56.454749+00:00
 -- url     : https://prove2.me/theorems/9f1f7f08-be61-5ae3-8973-3c0fee95c805

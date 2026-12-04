@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e4.Thm_GlobalTheory_Models_InhabZOn_exists_dim_triple
 -- name    : GlobalTheory.Models.InhabZOn.exists_dim_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:13.925531+00:00
 -- url     : https://prove2.me/theorems/9ee48ea2-0fcf-5f49-b237-b07de7a3cadc

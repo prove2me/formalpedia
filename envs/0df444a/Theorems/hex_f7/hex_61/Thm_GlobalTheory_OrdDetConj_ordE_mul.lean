@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_61.Thm_GlobalTheory_OrdDetConj_ordE_mul
 -- name    : GlobalTheory.OrdDetConj.ordE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:38.274604+00:00
 -- url     : https://prove2.me/theorems/f761f71f-d9c1-5ca3-bec9-c73b9703005b

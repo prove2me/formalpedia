@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a4.Thm_GlobalTheory_QLog_KLift_kerQ
 -- name    : GlobalTheory.QLog.KLift.kerQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:59:26.147831+00:00
 -- url     : https://prove2.me/theorems/dca4372c-9ee0-52a4-8265-183d4bc37d70

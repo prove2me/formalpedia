@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4f.Thm_GlobalTheory_T_germ_existsUnique_linear
 -- name    : GlobalTheory.T.germ_existsUnique_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:21.878331+00:00
 -- url     : https://prove2.me/theorems/f04f7837-41e9-5bd9-859b-87aadd99c826

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_db.Thm_GlobalTheory_FLam_exists_lam
 -- name    : GlobalTheory.FLam.exists_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:50:51.46711+00:00
 -- url     : https://prove2.me/theorems/40db0b77-8858-582d-acc0-42e685573fbc

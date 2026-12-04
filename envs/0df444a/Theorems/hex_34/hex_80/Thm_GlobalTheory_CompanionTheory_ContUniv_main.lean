@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_GlobalTheory_CompanionTheory_ContUniv_main
 -- name    : GlobalTheory.CompanionTheory.ContUniv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:14.524482+00:00
 -- url     : https://prove2.me/theorems/3480c6cd-03e5-59ed-b5c6-e5850d52f3f9

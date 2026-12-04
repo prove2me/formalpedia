@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f3.Thm_GlobalTheory_HeckeEx_hkMap_isPullback
 -- name    : GlobalTheory.HeckeEx.hkMap_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:51:02.697484+00:00
 -- url     : https://prove2.me/theorems/e6f3fe05-d71b-5a79-9bac-a58e781c18c5

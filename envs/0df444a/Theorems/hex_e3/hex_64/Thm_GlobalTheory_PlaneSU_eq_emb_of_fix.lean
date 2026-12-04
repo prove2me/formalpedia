@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_64.Thm_GlobalTheory_PlaneSU_eq_emb_of_fix
 -- name    : GlobalTheory.PlaneSU.eq_emb_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:00.689249+00:00
 -- url     : https://prove2.me/theorems/e3646ce4-b5bb-503e-a72f-26cb1475d9ab

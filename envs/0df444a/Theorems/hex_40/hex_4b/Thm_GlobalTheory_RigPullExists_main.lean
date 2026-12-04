@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_4b.Thm_GlobalTheory_RigPullExists_main
 -- name    : GlobalTheory.RigPullExists.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:06:22.569118+00:00
 -- url     : https://prove2.me/theorems/404be902-6690-5a14-97d8-81d21fcccca0

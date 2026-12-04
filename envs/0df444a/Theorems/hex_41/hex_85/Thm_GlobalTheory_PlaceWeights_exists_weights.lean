@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_85.Thm_GlobalTheory_PlaceWeights_exists_weights
 -- name    : GlobalTheory.PlaceWeights.exists_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:20.040149+00:00
 -- url     : https://prove2.me/theorems/418568b7-284d-5600-bbbc-4f0ba2830a74

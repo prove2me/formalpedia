@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2c.Thm_GlobalTheory_PowTorusCoord_gm_char_pow
 -- name    : GlobalTheory.PowTorusCoord.gm_char_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:35.139502+00:00
 -- url     : https://prove2.me/theorems/5d2c41e6-a700-5592-b655-5af540d646c9

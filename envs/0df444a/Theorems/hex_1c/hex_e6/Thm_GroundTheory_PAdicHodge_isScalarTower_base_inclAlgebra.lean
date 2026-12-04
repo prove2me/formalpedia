@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_GroundTheory_PAdicHodge_isScalarTower_base_inclAlgebra
 -- name    : GroundTheory.PAdicHodge.isScalarTower_base_inclAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:09.326145+00:00
 -- url     : https://prove2.me/theorems/1ce6eeb4-4595-5455-9c68-4819ccdc3850

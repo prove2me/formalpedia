@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_52.Thm_GlobalTheory_MomT_ChiMove_val_det_ker
 -- name    : GlobalTheory.MomT.ChiMove.val_det_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:27.64162+00:00
 -- url     : https://prove2.me/theorems/be526d26-4017-59c1-a69a-51056a5722f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_31.Thm_GlobalTheory_RowTest_Choice_FieldOK_hasNumberField
 -- name    : GlobalTheory.RowTest.Choice.FieldOK.hasNumberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:37:12.567484+00:00
 -- url     : https://prove2.me/theorems/b831aecf-9e2e-511b-bb21-68478082d915

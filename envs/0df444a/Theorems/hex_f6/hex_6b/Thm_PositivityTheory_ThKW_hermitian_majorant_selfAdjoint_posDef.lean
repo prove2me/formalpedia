@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6b.Thm_PositivityTheory_ThKW_hermitian_majorant_selfAdjoint_posDef
 -- name    : PositivityTheory.ThKW.hermitian_majorant_selfAdjoint_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:24.755295+00:00
 -- url     : https://prove2.me/theorems/f66b2138-9615-51c1-b804-35b4b7ca953e

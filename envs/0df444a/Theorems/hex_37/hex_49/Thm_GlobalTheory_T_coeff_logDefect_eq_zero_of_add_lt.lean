@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_49.Thm_GlobalTheory_T_coeff_logDefect_eq_zero_of_add_lt
 -- name    : GlobalTheory.T.coeff_logDefect_eq_zero_of_add_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:41.367825+00:00
 -- url     : https://prove2.me/theorems/3749cec0-29c1-5a4f-ae2f-185bf2827398

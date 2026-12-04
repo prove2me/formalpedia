@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a1.Thm_GlobalTheory_InertiaPairs_mem_Kur_of_pow
 -- name    : GlobalTheory.InertiaPairs.mem_Kur_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:21.480314+00:00
 -- url     : https://prove2.me/theorems/9ca1a26d-adf8-5307-bd91-2e89211841ac

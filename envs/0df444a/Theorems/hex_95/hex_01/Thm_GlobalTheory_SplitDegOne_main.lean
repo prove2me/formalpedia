@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_01.Thm_GlobalTheory_SplitDegOne_main
 -- name    : GlobalTheory.SplitDegOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:36:31.33658+00:00
 -- url     : https://prove2.me/theorems/95016486-5b4e-5efe-97d0-65a2ca4146e7

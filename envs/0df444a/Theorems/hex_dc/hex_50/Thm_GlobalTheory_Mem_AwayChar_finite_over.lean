@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_50.Thm_GlobalTheory_Mem_AwayChar_finite_over
 -- name    : GlobalTheory.Mem.AwayChar.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:47.541693+00:00
 -- url     : https://prove2.me/theorems/dc50a4e6-4747-58f0-90e8-d87ac391ea74

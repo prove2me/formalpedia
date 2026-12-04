@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_GlobalTheory_T_splitPlace_annihilator_relativelyCompact
 -- name    : GlobalTheory.T.splitPlace_annihilator_relativelyCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:23:14.985415+00:00
 -- url     : https://prove2.me/theorems/2a38418b-0fd9-5a41-8c12-9e4a162f288a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f3.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_toMK_injective
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.toMK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:12.01878+00:00
 -- url     : https://prove2.me/theorems/84f390d2-fc6b-534a-9218-1376502b082c

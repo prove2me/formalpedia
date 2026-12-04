@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_84.Thm_GlobalTheory_PMon_Gauss_gC_pos_of_ne_zero
 -- name    : GlobalTheory.PMon.Gauss.gC_pos_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:28.189583+00:00
 -- url     : https://prove2.me/theorems/6684904a-a62a-5357-a62f-d6096daa7f31

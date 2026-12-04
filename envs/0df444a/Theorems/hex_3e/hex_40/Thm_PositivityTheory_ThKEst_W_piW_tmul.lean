@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_40.Thm_PositivityTheory_ThKEst_W_piW_tmul
 -- name    : PositivityTheory.ThKEst.W.piW_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:09.977013+00:00
 -- url     : https://prove2.me/theorems/3e40b0a3-ca2a-59de-b5ec-42e27ac143e6

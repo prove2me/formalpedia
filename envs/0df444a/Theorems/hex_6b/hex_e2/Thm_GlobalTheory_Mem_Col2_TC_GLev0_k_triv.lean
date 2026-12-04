@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_Mem_Col2_TC_GLev0_k_triv
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.k_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:20.114747+00:00
 -- url     : https://prove2.me/theorems/6be28fc6-2f46-5c2b-9d19-085d9c20765b

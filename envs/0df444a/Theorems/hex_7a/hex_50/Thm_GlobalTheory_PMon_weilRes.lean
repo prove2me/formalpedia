@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_50.Thm_GlobalTheory_PMon_weilRes
 -- name    : GlobalTheory.PMon.weilRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:33.31349+00:00
 -- url     : https://prove2.me/theorems/7a50dc86-81ad-5b61-9b86-ffe00a2b48c3

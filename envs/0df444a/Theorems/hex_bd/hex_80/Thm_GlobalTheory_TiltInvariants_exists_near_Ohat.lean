@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_TiltInvariants_exists_near_Ohat
 -- name    : GlobalTheory.TiltInvariants.exists_near_Ohat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:42.325881+00:00
 -- url     : https://prove2.me/theorems/bd808762-bc55-5185-8bef-3261e191dee9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_42.Thm_GlobalTheory_PMon_Gauss_isGauss_eq_on_acris0
 -- name    : GlobalTheory.PMon.Gauss.isGauss_eq_on_acris0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:15.514782+00:00
 -- url     : https://prove2.me/theorems/7e425fef-e055-5856-82f8-24aee2d2c7cc

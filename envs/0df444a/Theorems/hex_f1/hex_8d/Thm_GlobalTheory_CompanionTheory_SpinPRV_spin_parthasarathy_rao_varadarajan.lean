@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_GlobalTheory_CompanionTheory_SpinPRV_spin_parthasarathy_rao_varadarajan
 -- name    : GlobalTheory.CompanionTheory.SpinPRV.spin_parthasarathy_rao_varadarajan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:34:06.698007+00:00
 -- url     : https://prove2.me/theorems/f18ddd34-1920-550d-9558-813281b41eca

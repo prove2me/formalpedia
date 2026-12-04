@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_48.Thm_GlobalTheory_CompRatModel_signs
 -- name    : GlobalTheory.CompRatModel.signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:32.173566+00:00
 -- url     : https://prove2.me/theorems/ca48df91-adec-513b-90e9-f35eaf1c3a1d

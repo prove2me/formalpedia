@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_95.Thm_GlobalTheory_ParahoricLiftDet_idem_mul_det
 -- name    : GlobalTheory.ParahoricLiftDet.idem_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:39.633885+00:00
 -- url     : https://prove2.me/theorems/879502b8-a40e-5f0a-89a2-497577745b37

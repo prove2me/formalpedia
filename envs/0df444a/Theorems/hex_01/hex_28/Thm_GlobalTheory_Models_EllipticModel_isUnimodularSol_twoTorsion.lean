@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_28.Thm_GlobalTheory_Models_EllipticModel_isUnimodularSol_twoTorsion
 -- name    : GlobalTheory.Models.EllipticModel.isUnimodularSol_twoTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:00.842664+00:00
 -- url     : https://prove2.me/theorems/0128af61-388e-5eef-975f-2259b0b0345f

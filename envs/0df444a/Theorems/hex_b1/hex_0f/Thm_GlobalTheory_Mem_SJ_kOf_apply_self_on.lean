@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0f.Thm_GlobalTheory_Mem_SJ_kOf_apply_self_on
 -- name    : GlobalTheory.Mem.SJ.kOf_apply_self_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:16:39.068958+00:00
 -- url     : https://prove2.me/theorems/b10fdf9c-c892-589c-b43a-d308f1427967

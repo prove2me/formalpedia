@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_96.Thm_UpperTheory_V_Loc_PosPhi_noFix_quot
 -- name    : UpperTheory.V.Loc.PosPhi.noFix_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:47.465738+00:00
 -- url     : https://prove2.me/theorems/b7961b63-921b-53ae-9520-5bb819d72e38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c8.Thm_GlobalTheory_RawLift_Eig_hecke_sum_mem
 -- name    : GlobalTheory.RawLift.Eig.hecke_sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:53.488857+00:00
 -- url     : https://prove2.me/theorems/f4c8cf03-d242-57c2-9df7-8f1d81dfacd3

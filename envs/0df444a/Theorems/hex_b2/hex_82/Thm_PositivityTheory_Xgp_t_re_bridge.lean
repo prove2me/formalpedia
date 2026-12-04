@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_82.Thm_PositivityTheory_Xgp_t_re_bridge
 -- name    : PositivityTheory.Xgp.t_re_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:22.300594+00:00
 -- url     : https://prove2.me/theorems/b28222e7-22bd-5c84-aedd-5a68fb006db3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_integral_span
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.integral_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:01.585108+00:00
 -- url     : https://prove2.me/theorems/5d56cddf-e461-5056-9e01-8606d9acd927

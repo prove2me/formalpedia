@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_GlobalTheory_RealLocOp_exists_coord
 -- name    : GlobalTheory.RealLocOp.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:22.679709+00:00
 -- url     : https://prove2.me/theorems/4937a102-8e25-561d-a166-b476fe5c02cc

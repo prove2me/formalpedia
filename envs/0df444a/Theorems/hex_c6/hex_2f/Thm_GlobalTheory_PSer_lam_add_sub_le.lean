@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2f.Thm_GlobalTheory_PSer_lam_add_sub_le
 -- name    : GlobalTheory.PSer.lam_add_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:23.754478+00:00
 -- url     : https://prove2.me/theorems/c62f7960-bcee-53d4-a47b-b234f9ea2b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_84.Thm_GlobalTheory_LevelCusp_Transport_integral_eq_zero_cast
 -- name    : GlobalTheory.LevelCusp.Transport.integral_eq_zero_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:36.636981+00:00
 -- url     : https://prove2.me/theorems/758486c6-5ce7-5d65-a644-d9410668a333

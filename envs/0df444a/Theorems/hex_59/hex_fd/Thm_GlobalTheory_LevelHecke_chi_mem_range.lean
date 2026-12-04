@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fd.Thm_GlobalTheory_LevelHecke_chi_mem_range
 -- name    : GlobalTheory.LevelHecke.chi_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:12.904717+00:00
 -- url     : https://prove2.me/theorems/59fd3b5a-ac0b-538e-8776-12d1d6714f2c

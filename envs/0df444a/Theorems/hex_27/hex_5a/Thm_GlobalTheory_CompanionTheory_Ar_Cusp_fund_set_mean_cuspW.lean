@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_fund_set_mean_cuspW
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.fund_set_mean_cuspW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:57:40.847939+00:00
 -- url     : https://prove2.me/theorems/275a216a-56c2-5b2d-bcb8-fd6c5dac8b64

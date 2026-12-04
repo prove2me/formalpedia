@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_20.Thm_GlobalTheory_PullbackComparison_nDict
 -- name    : GlobalTheory.PullbackComparison.nDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:44.922022+00:00
 -- url     : https://prove2.me/theorems/1f207de7-6581-5e48-b8f7-7479fe622f5d

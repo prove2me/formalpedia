@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a3.Thm_GroundTheory_ProfCoh_levelRestrict_restrictHom
 -- name    : GroundTheory.ProfCoh.levelRestrict_restrictHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:34.78353+00:00
 -- url     : https://prove2.me/theorems/47a383f4-2d59-589c-8647-419ab6b03e4f

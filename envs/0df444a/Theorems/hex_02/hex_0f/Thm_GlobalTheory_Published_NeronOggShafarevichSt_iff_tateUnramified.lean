@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0f.Thm_GlobalTheory_Published_NeronOggShafarevichSt_iff_tateUnramified
 -- name    : GlobalTheory.Published.NeronOggShafarevichSt.iff_tateUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:21.032463+00:00
 -- url     : https://prove2.me/theorems/020facae-a0e3-5876-ae54-b8c0e5697a54

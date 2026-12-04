@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2f.Thm_GlobalTheory_Mem_Col2_CurveLat_exists_periodPair_mul_image
 -- name    : GlobalTheory.Mem.Col2.CurveLat.exists_periodPair_mul_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:16:47.528487+00:00
 -- url     : https://prove2.me/theorems/412f51df-8ebb-5cbf-81f7-ae6c903a8434

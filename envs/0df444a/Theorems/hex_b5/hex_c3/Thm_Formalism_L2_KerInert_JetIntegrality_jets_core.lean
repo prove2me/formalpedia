@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c3.Thm_Formalism_L2_KerInert_JetIntegrality_jets_core
 -- name    : Formalism.L2.KerInert.JetIntegrality.jets_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:51.09588+00:00
 -- url     : https://prove2.me/theorems/b5c37910-fb0f-5c64-90bb-7fb61996b06c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c8.Thm_GlobalTheory_ParHeckeTarget_coset_term
 -- name    : GlobalTheory.ParHeckeTarget.coset_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:56.100728+00:00
 -- url     : https://prove2.me/theorems/afc81c43-a1a9-5366-8958-ac39d6279156

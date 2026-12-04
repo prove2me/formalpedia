@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4b.Thm_GlobalTheory_ThetaMean_periodic_lagr
 -- name    : GlobalTheory.ThetaMean.periodic_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:27:10.68894+00:00
 -- url     : https://prove2.me/theorems/e04b55ce-3498-5f66-9aa1-71fe5ffe4b77

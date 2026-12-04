@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a6.Thm_GroundTheory_ProfCoh_coe_invariantsNorm
 -- name    : GroundTheory.ProfCoh.coe_invariantsNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:39.429489+00:00
 -- url     : https://prove2.me/theorems/f5a668d0-2841-5f54-ac78-fb0c37bebc1d

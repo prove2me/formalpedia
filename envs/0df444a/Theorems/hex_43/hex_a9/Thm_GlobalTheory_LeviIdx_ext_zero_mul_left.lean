@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_LeviIdx_ext_zero_mul_left
 -- name    : GlobalTheory.LeviIdx.ext_zero_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:26.310966+00:00
 -- url     : https://prove2.me/theorems/43a91d1c-dab7-519b-94a5-b545fcbee9a6

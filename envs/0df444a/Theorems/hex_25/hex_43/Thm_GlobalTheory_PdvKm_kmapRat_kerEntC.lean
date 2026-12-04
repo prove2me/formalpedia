@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_43.Thm_GlobalTheory_PdvKm_kmapRat_kerEntC
 -- name    : GlobalTheory.PdvKm.kmapRat_kerEntC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:02.465217+00:00
 -- url     : https://prove2.me/theorems/2543c4ff-7add-5d80-b91e-73c57fb8efe0

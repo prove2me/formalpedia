@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d3.Thm_GlobalTheory_Mem_LevCong_mem_Uloc_of_cong
 -- name    : GlobalTheory.Mem.LevCong.mem_Uloc_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:57:35.702339+00:00
 -- url     : https://prove2.me/theorems/b3d30066-b048-544d-afa3-354c921f1045

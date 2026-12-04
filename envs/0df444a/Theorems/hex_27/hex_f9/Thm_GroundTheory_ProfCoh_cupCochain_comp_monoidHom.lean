@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f9.Thm_GroundTheory_ProfCoh_cupCochain_comp_monoidHom
 -- name    : GroundTheory.ProfCoh.cupCochain_comp_monoidHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:13.801805+00:00
 -- url     : https://prove2.me/theorems/27f9fa22-f3f4-5d29-b787-f70eba356615

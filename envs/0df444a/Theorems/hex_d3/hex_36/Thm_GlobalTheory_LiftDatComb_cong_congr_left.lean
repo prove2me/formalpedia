@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_36.Thm_GlobalTheory_LiftDatComb_cong_congr_left
 -- name    : GlobalTheory.LiftDatComb.cong_congr_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:10.09711+00:00
 -- url     : https://prove2.me/theorems/d336c2ed-d0de-554a-bf8d-a82acabe32e6

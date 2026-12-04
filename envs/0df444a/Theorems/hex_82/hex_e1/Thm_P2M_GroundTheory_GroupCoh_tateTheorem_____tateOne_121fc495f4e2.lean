@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e1.Thm_P2M_GroundTheory_GroupCoh_tateTheorem_____tateOne_121fc495f4e2
 -- name    : P2M_GroundTheory_GroupCoh_tateTheorem_____tateOne_121fc495f4e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:22.216628+00:00
 -- url     : https://prove2.me/theorems/82e19806-958f-587d-94a2-5daf5216735d

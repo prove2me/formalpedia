@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b2.Thm_GlobalTheory_PsCo_TrAdm_kStableSub_iSup
 -- name    : GlobalTheory.PsCo.TrAdm.kStableSub_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:47:33.769993+00:00
 -- url     : https://prove2.me/theorems/26b2978b-33e6-5c02-9cfd-39a07992f295

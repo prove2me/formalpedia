@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e2.Thm_UpperTheory_V_Z_Sym_Glob_sg_ev
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:36.310729+00:00
 -- url     : https://prove2.me/theorems/17e264c7-d1a7-5cd6-9bfb-ed7f744331c3

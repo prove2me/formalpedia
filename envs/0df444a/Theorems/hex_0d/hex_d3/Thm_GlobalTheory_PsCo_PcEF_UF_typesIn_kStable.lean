@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d3.Thm_GlobalTheory_PsCo_PcEF_UF_typesIn_kStable
 -- name    : GlobalTheory.PsCo.PcEF.UF.typesIn_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:51.627251+00:00
 -- url     : https://prove2.me/theorems/0dd3d2dd-9357-5052-910b-1b026f43445e

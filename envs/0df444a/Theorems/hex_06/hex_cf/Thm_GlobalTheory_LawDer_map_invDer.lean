@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cf.Thm_GlobalTheory_LawDer_map_invDer
 -- name    : GlobalTheory.LawDer.map_invDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:54.608479+00:00
 -- url     : https://prove2.me/theorems/06cf8834-58bb-5c57-9040-16d31b44d7cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_38.Thm_GlobalTheory_Mem_Lift_exists_scalar_of_forall_eigen
 -- name    : GlobalTheory.Mem.Lift.exists_scalar_of_forall_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:20.302476+00:00
 -- url     : https://prove2.me/theorems/98384638-cd24-51a0-ac9e-293532c8f0ba

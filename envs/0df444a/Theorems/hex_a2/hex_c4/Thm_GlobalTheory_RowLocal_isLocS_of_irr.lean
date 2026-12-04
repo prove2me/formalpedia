@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c4.Thm_GlobalTheory_RowLocal_isLocS_of_irr
 -- name    : GlobalTheory.RowLocal.isLocS_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:05:49.244256+00:00
 -- url     : https://prove2.me/theorems/a2c4f98a-5fa0-5db8-b846-700d0d11cd4f

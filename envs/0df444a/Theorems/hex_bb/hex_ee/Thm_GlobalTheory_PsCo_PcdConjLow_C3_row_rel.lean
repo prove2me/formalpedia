@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ee.Thm_GlobalTheory_PsCo_PcdConjLow_C3_row_rel
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.row_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:55.867517+00:00
 -- url     : https://prove2.me/theorems/bbee4157-e219-54c5-985b-c3cb359e7cc4

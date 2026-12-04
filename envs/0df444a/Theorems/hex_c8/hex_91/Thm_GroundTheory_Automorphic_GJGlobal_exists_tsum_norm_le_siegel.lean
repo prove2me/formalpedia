@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_91.Thm_GroundTheory_Automorphic_GJGlobal_exists_tsum_norm_le_siegel
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_tsum_norm_le_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:19:38.330488+00:00
 -- url     : https://prove2.me/theorems/c8912b53-efc6-5cb9-a04c-cfc8cece6d4a

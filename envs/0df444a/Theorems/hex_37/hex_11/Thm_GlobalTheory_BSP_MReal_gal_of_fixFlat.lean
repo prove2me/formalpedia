@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_11.Thm_GlobalTheory_BSP_MReal_gal_of_fixFlat
 -- name    : GlobalTheory.BSP.MReal.gal_of_fixFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:54.311908+00:00
 -- url     : https://prove2.me/theorems/3711f4d0-62b5-57a0-b5b0-944df563ee6e

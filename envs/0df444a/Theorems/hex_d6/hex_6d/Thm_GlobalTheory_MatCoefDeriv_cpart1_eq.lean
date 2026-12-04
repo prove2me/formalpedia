@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6d.Thm_GlobalTheory_MatCoefDeriv_cpart1_eq
 -- name    : GlobalTheory.MatCoefDeriv.cpart1_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:58.03471+00:00
 -- url     : https://prove2.me/theorems/d66dc801-1e4a-5ca9-aa68-defbd4561c81

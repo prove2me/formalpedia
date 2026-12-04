@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_df.Thm_GlobalTheory_T_cohomologyContinuous_cofiltered_affine_limit
 -- name    : GlobalTheory.T.cohomologyContinuous_cofiltered_affine_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:12:48.632439+00:00
 -- url     : https://prove2.me/theorems/a5dfc88c-6531-5a47-8b74-e3a9a83d5ed7

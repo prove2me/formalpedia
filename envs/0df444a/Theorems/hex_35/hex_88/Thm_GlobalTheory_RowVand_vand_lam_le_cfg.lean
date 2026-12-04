@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_88.Thm_GlobalTheory_RowVand_vand_lam_le_cfg
 -- name    : GlobalTheory.RowVand.vand_lam_le_cfg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:02.733301+00:00
 -- url     : https://prove2.me/theorems/35888118-21cc-5844-9d7d-baf79282f6a7

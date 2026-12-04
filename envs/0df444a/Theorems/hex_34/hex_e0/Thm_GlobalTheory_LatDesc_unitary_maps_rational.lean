@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e0.Thm_GlobalTheory_LatDesc_unitary_maps_rational
 -- name    : GlobalTheory.LatDesc.unitary_maps_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:09.348553+00:00
 -- url     : https://prove2.me/theorems/34e03d7f-9dfd-5903-8d43-617012a2906f

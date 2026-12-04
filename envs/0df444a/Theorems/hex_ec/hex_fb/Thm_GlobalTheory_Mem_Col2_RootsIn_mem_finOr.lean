@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fb.Thm_GlobalTheory_Mem_Col2_RootsIn_mem_finOr
 -- name    : GlobalTheory.Mem.Col2.RootsIn.mem_finOr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:19.085771+00:00
 -- url     : https://prove2.me/theorems/ecfb5c3d-1a65-5317-92a4-9e1cbef7593c

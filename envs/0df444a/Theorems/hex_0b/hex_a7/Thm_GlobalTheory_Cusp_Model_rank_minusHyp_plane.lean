@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a7.Thm_GlobalTheory_Cusp_Model_rank_minusHyp_plane
 -- name    : GlobalTheory.Cusp.Model.rank_minusHyp_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:23.098042+00:00
 -- url     : https://prove2.me/theorems/0ba7aa28-8c0b-53ba-97af-465d6ab914f1

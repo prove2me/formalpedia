@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_NBand_prime_eq_of_mem
 -- name    : GlobalTheory.NBand.prime_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:33.408617+00:00
 -- url     : https://prove2.me/theorems/86d2c2d4-aa90-51ac-a6b9-ce2e03e1ed54

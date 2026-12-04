@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d5.Thm_GlobalTheory_LamTie_TeichEx_coprime_absNorm_sub_one
 -- name    : GlobalTheory.LamTie.TeichEx.coprime_absNorm_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:59.816487+00:00
 -- url     : https://prove2.me/theorems/acd51294-fb26-5887-927d-3cdf2d3c6822

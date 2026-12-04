@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f7.Thm_GlobalTheory_PlaceTensor_SplitProduct_smul_sum_zero
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.smul_sum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:44.701922+00:00
 -- url     : https://prove2.me/theorems/bdf74915-c6db-5068-b7b3-d42531843bf4

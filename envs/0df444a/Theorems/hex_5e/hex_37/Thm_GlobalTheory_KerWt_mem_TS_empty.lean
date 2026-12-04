@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_37.Thm_GlobalTheory_KerWt_mem_TS_empty
 -- name    : GlobalTheory.KerWt.mem_TS_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:40.879765+00:00
 -- url     : https://prove2.me/theorems/5e37e08d-91d0-57dc-9c55-b76c6db31225

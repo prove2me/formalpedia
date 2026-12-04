@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1e.Thm_GlobalTheory_Mem_LiftForms_mem_ker_of_orth
 -- name    : GlobalTheory.Mem.LiftForms.mem_ker_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:48.09273+00:00
 -- url     : https://prove2.me/theorems/811ebd7d-fa62-57c5-bba7-8d254e1debe4

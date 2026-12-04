@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_63.Thm_GlobalTheory_PosAtBase_EEp3_eq
 -- name    : GlobalTheory.PosAtBase.EEp3_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:59.266186+00:00
 -- url     : https://prove2.me/theorems/ed630eda-6d69-5718-97b3-ce0cee804f98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d6.Thm_GlobalTheory_KerWt_frInv_spec
 -- name    : GlobalTheory.KerWt.frInv_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:09.627122+00:00
 -- url     : https://prove2.me/theorems/dcd64cbb-bcc8-54bf-8262-613161b47a46

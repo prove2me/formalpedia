@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a3.Thm_GlobalTheory_T_continuity_cofiltered_limit_represented_affine
 -- name    : GlobalTheory.T.continuity_cofiltered_limit_represented_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:36.030623+00:00
 -- url     : https://prove2.me/theorems/9ca3e5de-4980-52bf-b340-48cf0d5274ac

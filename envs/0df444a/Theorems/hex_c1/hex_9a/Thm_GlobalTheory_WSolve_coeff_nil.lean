@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9a.Thm_GlobalTheory_WSolve_coeff_nil
 -- name    : GlobalTheory.WSolve.coeff_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:40.470962+00:00
 -- url     : https://prove2.me/theorems/c19a2588-616b-5772-be09-3a74c7bf9ef8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8b.Thm_GlobalTheory_Mem_Col2_RootsIn_overN_finite
 -- name    : GlobalTheory.Mem.Col2.RootsIn.overN_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:10.380731+00:00
 -- url     : https://prove2.me/theorems/f68bd924-7dfd-5384-a825-f8df48acb33d

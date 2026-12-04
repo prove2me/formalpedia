@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_GlobalTheory_CompanionTheory_InvStep_shiftOdd
 -- name    : GlobalTheory.CompanionTheory.InvStep.shiftOdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:06:11.318381+00:00
 -- url     : https://prove2.me/theorems/fc39a5e1-362f-5ad6-9d20-11f6e671fd0a

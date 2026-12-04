@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c7.Thm_GlobalTheory_TwistCube_cubeDiv_app
 -- name    : GlobalTheory.TwistCube.cubeDiv_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:12.349427+00:00
 -- url     : https://prove2.me/theorems/fdc745df-f3b4-57ba-83b2-2f4729997dda

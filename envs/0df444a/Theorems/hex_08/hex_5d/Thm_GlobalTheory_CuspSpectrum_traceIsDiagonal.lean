@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5d.Thm_GlobalTheory_CuspSpectrum_traceIsDiagonal
 -- name    : GlobalTheory.CuspSpectrum.traceIsDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:36:23.440665+00:00
 -- url     : https://prove2.me/theorems/085d77bf-3255-51d5-9beb-790b7544bc36

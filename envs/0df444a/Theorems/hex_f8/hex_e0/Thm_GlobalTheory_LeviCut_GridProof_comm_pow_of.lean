@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e0.Thm_GlobalTheory_LeviCut_GridProof_comm_pow_of
 -- name    : GlobalTheory.LeviCut.GridProof.comm_pow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:21.575493+00:00
 -- url     : https://prove2.me/theorems/f8e01954-fdbd-58ce-b1b0-842a5e1e3d08

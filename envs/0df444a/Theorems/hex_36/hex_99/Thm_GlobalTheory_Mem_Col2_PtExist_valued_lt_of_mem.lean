@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_99.Thm_GlobalTheory_Mem_Col2_PtExist_valued_lt_of_mem
 -- name    : GlobalTheory.Mem.Col2.PtExist.valued_lt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:31.603558+00:00
 -- url     : https://prove2.me/theorems/369973a9-9b8d-590e-86ca-4c7fc49ba198

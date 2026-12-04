@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3e.Thm_GlobalTheory_LieOfAdditive_existsUnique_lie_of_additive
 -- name    : GlobalTheory.LieOfAdditive.existsUnique_lie_of_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:35.106072+00:00
 -- url     : https://prove2.me/theorems/d43eafec-626b-544b-8c7f-a126a87dd63d

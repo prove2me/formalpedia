@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_63.Thm_GlobalTheory_ConjModelTr_ell_inv
 -- name    : GlobalTheory.ConjModelTr.ell_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:28.992497+00:00
 -- url     : https://prove2.me/theorems/066312b8-2e78-58a8-a9f5-ae29a7fee574

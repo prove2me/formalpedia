@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3e.Thm_GlobalTheory_RowClassSum_norm_levFn_flagL
 -- name    : GlobalTheory.RowClassSum.norm_levFn_flagL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:08.353261+00:00
 -- url     : https://prove2.me/theorems/d73eb740-0751-525a-969f-c03f9b7db34a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_KerWt_colSub1_diag
 -- name    : GlobalTheory.KerWt.colSub1_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:39.146756+00:00
 -- url     : https://prove2.me/theorems/bbe24394-1068-541c-8439-6ff11eb60c26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4e.Thm_PositivityTheory_ThKRed_HK_ext_alg
 -- name    : PositivityTheory.ThKRed.HK.ext_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:33.948493+00:00
 -- url     : https://prove2.me/theorems/6c4e7a2b-fb73-54d0-9d8b-021cc69c60d7

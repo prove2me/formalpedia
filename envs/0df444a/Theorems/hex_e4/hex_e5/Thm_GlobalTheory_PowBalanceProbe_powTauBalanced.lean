@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e5.Thm_GlobalTheory_PowBalanceProbe_powTauBalanced
 -- name    : GlobalTheory.PowBalanceProbe.powTauBalanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:51.571591+00:00
 -- url     : https://prove2.me/theorems/e4e5da02-97fa-5a67-84f9-997fb93c504a

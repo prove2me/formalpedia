@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_HT_TwDer_der_all
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.TwDer.der_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:17:44.046176+00:00
 -- url     : https://prove2.me/theorems/3a9e1fca-8fe1-55d5-bdf3-2cb1a162a072

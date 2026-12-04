@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_75.Thm_GroundTheory_ProfCoh_cohomologyMap_cohomologyCores
 -- name    : GroundTheory.ProfCoh.cohomologyMap_cohomologyCores
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:53.878061+00:00
 -- url     : https://prove2.me/theorems/f8758028-7e52-5bf8-bada-23c1e1b4d4aa

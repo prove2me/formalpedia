@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6b.Thm_GlobalTheory_PartsCompare_tri_add
 -- name    : GlobalTheory.PartsCompare.tri_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:45.297635+00:00
 -- url     : https://prove2.me/theorems/a76b0310-b370-528e-af6d-5aeb8df77afc

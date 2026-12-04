@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_13.Thm_GroundTheory_ProfCoh_infLocalTransition_comp_infLocalInfl
 -- name    : GroundTheory.ProfCoh.infLocalTransition_comp_infLocalInfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:47.613387+00:00
 -- url     : https://prove2.me/theorems/2a133b2c-a859-5e59-b539-bdbd781c3cc6

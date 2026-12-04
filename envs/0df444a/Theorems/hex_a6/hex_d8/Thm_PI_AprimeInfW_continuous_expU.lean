@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d8.Thm_PI_AprimeInfW_continuous_expU
 -- name    : PI.AprimeInfW.continuous_expU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:47.375986+00:00
 -- url     : https://prove2.me/theorems/a6d8c81c-b9ec-58be-9fe1-c81eda841194

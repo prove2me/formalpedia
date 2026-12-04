@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_83.Thm_PositivityTheory_KReal_nontrivial_of_form
 -- name    : PositivityTheory.KReal.nontrivial_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:35:05.367629+00:00
 -- url     : https://prove2.me/theorems/6183cb84-5a01-4d6d-b18d-32e4a9ffde06

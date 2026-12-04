@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ff.Thm_GlobalTheory_TrivDescentCompare_cpMap_unique
 -- name    : GlobalTheory.TrivDescentCompare.cpMap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:46.581323+00:00
 -- url     : https://prove2.me/theorems/2effce46-adb7-50ba-8712-8111b7b88771

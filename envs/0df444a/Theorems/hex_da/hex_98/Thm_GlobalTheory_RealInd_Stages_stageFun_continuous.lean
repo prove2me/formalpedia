@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_98.Thm_GlobalTheory_RealInd_Stages_stageFun_continuous
 -- name    : GlobalTheory.RealInd.Stages.stageFun_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:44.920501+00:00
 -- url     : https://prove2.me/theorems/da984474-868a-5a66-a1f1-832105283259

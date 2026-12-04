@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b5.Thm_GlobalTheory_LocLevel_level_at_splitOut
 -- name    : GlobalTheory.LocLevel.level_at_splitOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:10.249188+00:00
 -- url     : https://prove2.me/theorems/05b58ccf-f01b-5905-913c-4c8669619314

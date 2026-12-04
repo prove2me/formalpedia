@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8b.Thm_GlobalTheory_GlobFnsDvrChecks_not_without_properness
 -- name    : GlobalTheory.GlobFnsDvrChecks.not_without_properness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:38.501223+00:00
 -- url     : https://prove2.me/theorems/018bbefe-77d7-5bed-a0df-006c6a631fca

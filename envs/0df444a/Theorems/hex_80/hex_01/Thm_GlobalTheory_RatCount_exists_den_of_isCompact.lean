@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_01.Thm_GlobalTheory_RatCount_exists_den_of_isCompact
 -- name    : GlobalTheory.RatCount.exists_den_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:20.781116+00:00
 -- url     : https://prove2.me/theorems/80019678-4c8e-51be-bba9-8a6cb6b26f2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c7.Thm_GlobalTheory_OneMapRef_SplitProj_fmtC_mul
 -- name    : GlobalTheory.OneMapRef.SplitProj.fmtC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:39.754711+00:00
 -- url     : https://prove2.me/theorems/6ec7cd28-0ded-542e-9478-318d5017f41f

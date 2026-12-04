@@ -44562,11 +44562,11 @@
 {"parent": "GlobalTheory.CompanionTheory.Relay.algebraic_approximation_complete_dvr", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_AlgebraicApproximationCompleteDvr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.algebraic_approximation_complete_dvr", "child": "Development_WeilBound_CoreStatements_CommonZeroEvaluation_AlgebraicApproximationValued", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.algebraic_approximation_complete_dvr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_OneLtAbsNormReal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AugmentationLengthColengthBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_CntCoord", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AugmentationLengthColengthBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_CntCoord", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.augmentation_length_colength_bound", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.coordinate_projection_of_arith_system", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CoordinateProjectionOfArithSystem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.coordinate_projection_of_arith_system", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_PfCoordOfSystem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Relay.coordinate_projection_of_arith_system", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_49.Thm_GroundTheory_ProfCoh_sum_smulSubrepPairProj_incl
 -- name    : GroundTheory.ProfCoh.sum_smulSubrepPairProj_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:42.520313+00:00
 -- url     : https://prove2.me/theorems/cd491ad7-1b42-52a2-afe5-dbd0972ea415

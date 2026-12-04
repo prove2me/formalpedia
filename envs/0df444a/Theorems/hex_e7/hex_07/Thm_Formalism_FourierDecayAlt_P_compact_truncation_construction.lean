@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_07.Thm_Formalism_FourierDecayAlt_P_compact_truncation_construction
 -- name    : Formalism.FourierDecayAlt.P.compact_truncation_construction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:44:30.7256+00:00
 -- url     : https://prove2.me/theorems/e7074c22-3d44-5b45-b18f-a3d028729bfa

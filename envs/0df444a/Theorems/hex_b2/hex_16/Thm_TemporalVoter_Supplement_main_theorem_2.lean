@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_16.Thm_TemporalVoter_Supplement_main_theorem_2
 -- name    : TemporalVoter.Supplement.main_theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-15T23:32:49.548305+00:00
 -- url     : https://prove2.me/theorems/b2162b8a-c60a-4af4-a4cf-1c701cc797cc

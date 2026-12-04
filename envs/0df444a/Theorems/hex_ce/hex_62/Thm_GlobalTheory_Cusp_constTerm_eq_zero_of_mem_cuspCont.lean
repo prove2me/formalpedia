@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_62.Thm_GlobalTheory_Cusp_constTerm_eq_zero_of_mem_cuspCont
 -- name    : GlobalTheory.Cusp.constTerm_eq_zero_of_mem_cuspCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:33:49.813516+00:00
 -- url     : https://prove2.me/theorems/ce629426-e819-559a-bf51-7e4233884035

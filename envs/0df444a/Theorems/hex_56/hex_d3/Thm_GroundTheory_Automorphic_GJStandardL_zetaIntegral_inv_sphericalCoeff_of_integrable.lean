@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d3.Thm_GroundTheory_Automorphic_GJStandardL_zetaIntegral_inv_sphericalCoeff_of_integrable
 -- name    : GroundTheory.Automorphic.GJStandardL.zetaIntegral_inv_sphericalCoeff_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:07.66375+00:00
 -- url     : https://prove2.me/theorems/56d3e12d-625f-51ec-8b6e-f9938c5003b1

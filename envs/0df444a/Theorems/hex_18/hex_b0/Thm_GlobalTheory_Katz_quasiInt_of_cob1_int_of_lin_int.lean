@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b0.Thm_GlobalTheory_Katz_quasiInt_of_cob1_int_of_lin_int
 -- name    : GlobalTheory.Katz.quasiInt_of_cob1_int_of_lin_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:08.915583+00:00
 -- url     : https://prove2.me/theorems/18b0c18e-924f-587e-a8f7-06d04e8584e2

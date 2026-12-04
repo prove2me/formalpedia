@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_54.Thm_GlobalTheory_ZM_Model_exists_isE8_isSharpBasis
 -- name    : GlobalTheory.ZM.Model.exists_isE8_isSharpBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:55:05.696881+00:00
 -- url     : https://prove2.me/theorems/b254881f-2716-5bef-9fa1-6ea079a03253

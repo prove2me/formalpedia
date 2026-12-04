@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_69.Thm_GlobalTheory_ZM_Model_isSharpBasis_sharpBas
 -- name    : GlobalTheory.ZM.Model.isSharpBasis_sharpBas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:54:13.187477+00:00
 -- url     : https://prove2.me/theorems/636902df-50f2-51b2-8534-5892e013c875

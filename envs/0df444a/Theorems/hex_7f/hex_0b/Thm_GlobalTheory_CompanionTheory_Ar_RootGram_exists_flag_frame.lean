@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_RootGram_exists_flag_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.RootGram.exists_flag_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:51:05.627481+00:00
 -- url     : https://prove2.me/theorems/7f0b90f9-ed0d-5ddd-a73a-efd08eba54cb

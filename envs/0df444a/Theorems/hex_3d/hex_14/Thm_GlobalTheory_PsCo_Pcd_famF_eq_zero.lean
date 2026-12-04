@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_14.Thm_GlobalTheory_PsCo_Pcd_famF_eq_zero
 -- name    : GlobalTheory.PsCo.Pcd.famF_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:04:55.702932+00:00
 -- url     : https://prove2.me/theorems/3d141905-5886-58b2-a1f6-3aded87edd97

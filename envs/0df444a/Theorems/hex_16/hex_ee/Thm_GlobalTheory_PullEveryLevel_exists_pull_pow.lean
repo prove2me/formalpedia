@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ee.Thm_GlobalTheory_PullEveryLevel_exists_pull_pow
 -- name    : GlobalTheory.PullEveryLevel.exists_pull_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:00.074426+00:00
 -- url     : https://prove2.me/theorems/16ee4160-77b0-5dbf-a08b-3b9fccac3ffc

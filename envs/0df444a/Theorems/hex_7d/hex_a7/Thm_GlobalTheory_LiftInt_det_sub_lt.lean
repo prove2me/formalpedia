@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a7.Thm_GlobalTheory_LiftInt_det_sub_lt
 -- name    : GlobalTheory.LiftInt.det_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:02.325397+00:00
 -- url     : https://prove2.me/theorems/7da7086e-8afb-5101-bebf-c182125db17f

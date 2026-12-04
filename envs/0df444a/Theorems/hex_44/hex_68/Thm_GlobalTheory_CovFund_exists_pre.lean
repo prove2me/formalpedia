@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_68.Thm_GlobalTheory_CovFund_exists_pre
 -- name    : GlobalTheory.CovFund.exists_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:18.245553+00:00
 -- url     : https://prove2.me/theorems/44686820-8616-5b68-b7d2-9ebeda325dc8

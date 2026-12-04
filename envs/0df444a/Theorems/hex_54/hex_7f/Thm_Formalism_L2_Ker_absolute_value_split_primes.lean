@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7f.Thm_Formalism_L2_Ker_absolute_value_split_primes
 -- name    : Formalism.L2.Ker.absolute_value_split_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:17:44.215698+00:00
 -- url     : https://prove2.me/theorems/547f7be9-2f88-55ed-8581-69bc64c1402d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_eb.Thm_GroundTheory_PAdicHodge_galoisTiltEquiv_fixes_iff
 -- name    : GroundTheory.PAdicHodge.galoisTiltEquiv_fixes_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:43.116981+00:00
 -- url     : https://prove2.me/theorems/06eb3201-9ceb-5b7e-9574-8f1d9cd116ea

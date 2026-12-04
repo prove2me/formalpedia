@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b7.Thm_GlobalTheory_UnrChar_exists_normalized
 -- name    : GlobalTheory.UnrChar.exists_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:37.145312+00:00
 -- url     : https://prove2.me/theorems/4ab7eada-6a40-5b02-9163-0762e5b852c4

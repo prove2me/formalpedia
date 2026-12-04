@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_35.Thm_GlobalTheory_LeviFibre_fderiv_eq_of_quot
 -- name    : GlobalTheory.LeviFibre.fderiv_eq_of_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:06.765478+00:00
 -- url     : https://prove2.me/theorems/dc351826-abc3-5d3d-b312-8464505d39a6

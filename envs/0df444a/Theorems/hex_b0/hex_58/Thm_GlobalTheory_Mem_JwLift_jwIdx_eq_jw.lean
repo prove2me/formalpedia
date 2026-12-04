@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_Mem_JwLift_jwIdx_eq_jw
 -- name    : GlobalTheory.Mem.JwLift.jwIdx_eq_jw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:02.072906+00:00
 -- url     : https://prove2.me/theorems/b05848c2-f371-5b88-a7ce-bb1f3112ac84

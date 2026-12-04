@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cf.Thm_GlobalTheory_ConjModelTr_der_iff
 -- name    : GlobalTheory.ConjModelTr.der_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:52:08.012641+00:00
 -- url     : https://prove2.me/theorems/2dcf8483-a413-5a64-a622-8dd97f098d68

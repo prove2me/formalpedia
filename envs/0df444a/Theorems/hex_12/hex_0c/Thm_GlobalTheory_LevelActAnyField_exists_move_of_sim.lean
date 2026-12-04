@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0c.Thm_GlobalTheory_LevelActAnyField_exists_move_of_sim
 -- name    : GlobalTheory.LevelActAnyField.exists_move_of_sim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:48.931326+00:00
 -- url     : https://prove2.me/theorems/120ca0c2-3bdb-5110-a3c0-589f817d09c0

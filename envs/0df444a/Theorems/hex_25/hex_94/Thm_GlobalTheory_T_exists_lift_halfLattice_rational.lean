@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_94.Thm_GlobalTheory_T_exists_lift_halfLattice_rational
 -- name    : GlobalTheory.T.exists_lift_halfLattice_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:56.392287+00:00
 -- url     : https://prove2.me/theorems/2594ecf7-d190-5b67-adce-5ac2bad71e04

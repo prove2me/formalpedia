@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_Mem_Col2_StepOk_levQ_root
 -- name    : GlobalTheory.Mem.Col2.StepOk.levQ_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:15.454485+00:00
 -- url     : https://prove2.me/theorems/92d531b5-49ec-58a8-975d-d55139c96276

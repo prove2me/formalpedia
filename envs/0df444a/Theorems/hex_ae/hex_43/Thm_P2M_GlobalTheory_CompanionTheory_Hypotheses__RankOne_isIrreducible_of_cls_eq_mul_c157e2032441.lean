@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_43.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_isIrreducible_of_cls_eq_mul_c157e2032441
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_isIrreducible_of_cls_eq_mul_c157e2032441
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:20.011419+00:00
 -- url     : https://prove2.me/theorems/ae4314a0-eb3a-5264-b31e-e40d50fc316d

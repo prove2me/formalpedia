@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7e.Thm_GlobalTheory_KerT_UK_agreeOff_dnN
 -- name    : GlobalTheory.KerT.UK.agreeOff_dnN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:27.959489+00:00
 -- url     : https://prove2.me/theorems/347e7904-cd92-54cf-93d1-d04589e988d1

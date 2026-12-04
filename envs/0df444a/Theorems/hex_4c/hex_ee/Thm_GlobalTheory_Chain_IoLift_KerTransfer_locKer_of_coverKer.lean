@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ee.Thm_GlobalTheory_Chain_IoLift_KerTransfer_locKer_of_coverKer
 -- name    : GlobalTheory.Chain.IoLift.KerTransfer.locKer_of_coverKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:27:18.349941+00:00
 -- url     : https://prove2.me/theorems/4cee2358-360c-58c2-9921-a238e9c37808

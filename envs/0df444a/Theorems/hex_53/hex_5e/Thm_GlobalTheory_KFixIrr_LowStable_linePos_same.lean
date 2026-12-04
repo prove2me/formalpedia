@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_GlobalTheory_KFixIrr_LowStable_linePos_same
 -- name    : GlobalTheory.KFixIrr.LowStable.linePos_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:33.347029+00:00
 -- url     : https://prove2.me/theorems/535e6272-0c56-58ed-9b94-57138323ad7f

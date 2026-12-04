@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ce.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LocInA_locInA_dl__fcde43414039
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LocInA_locInA_dl__fcde43414039
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:29.519488+00:00
 -- url     : https://prove2.me/theorems/fccec2d1-ce32-5f21-bfcc-4742b357a8ae

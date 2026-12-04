@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1f.Thm_Formalism_FourierDecayAlt_P_CutEXPbSupp_orbit_point
 -- name    : Formalism.FourierDecayAlt.P.CutEXPbSupp.orbit_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:46:35.236678+00:00
 -- url     : https://prove2.me/theorems/1e1fce49-6df6-5a7c-b245-2bf6bf8d12b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_GlobalTheory_RefPins_exists_BIs
 -- name    : GlobalTheory.RefPins.exists_BIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:59.192215+00:00
 -- url     : https://prove2.me/theorems/9dd89fec-d2fb-5a4a-8029-0365f9c01a02

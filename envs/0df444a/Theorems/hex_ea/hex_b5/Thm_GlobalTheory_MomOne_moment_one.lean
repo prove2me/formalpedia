@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b5.Thm_GlobalTheory_MomOne_moment_one
 -- name    : GlobalTheory.MomOne.moment_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:11:40.147162+00:00
 -- url     : https://prove2.me/theorems/eab539a5-e33c-5155-91a1-54a533b94e8f

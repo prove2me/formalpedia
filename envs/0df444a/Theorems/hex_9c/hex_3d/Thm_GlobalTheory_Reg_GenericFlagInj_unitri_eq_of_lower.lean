@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3d.Thm_GlobalTheory_Reg_GenericFlagInj_unitri_eq_of_lower
 -- name    : GlobalTheory.Reg.GenericFlagInj.unitri_eq_of_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:17:51.504653+00:00
 -- url     : https://prove2.me/theorems/9c3d5d31-a3c4-5887-a0c7-3966872412a2

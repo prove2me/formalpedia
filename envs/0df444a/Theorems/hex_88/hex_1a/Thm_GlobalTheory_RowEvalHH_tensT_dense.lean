@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1a.Thm_GlobalTheory_RowEvalHH_tensT_dense
 -- name    : GlobalTheory.RowEvalHH.tensT_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:46.955502+00:00
 -- url     : https://prove2.me/theorems/881a73a0-2ba3-53b5-9847-c642e843c3d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_GlobalTheory_PullGraph_X_iff_of_map
 -- name    : GlobalTheory.PullGraph.X_iff_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:49.488247+00:00
 -- url     : https://prove2.me/theorems/91c5a30a-cce6-57eb-be63-4df1e0df2090

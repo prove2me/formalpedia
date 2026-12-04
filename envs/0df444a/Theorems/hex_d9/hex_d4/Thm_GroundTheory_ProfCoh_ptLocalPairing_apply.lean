@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d4.Thm_GroundTheory_ProfCoh_ptLocalPairing_apply
 -- name    : GroundTheory.ProfCoh.ptLocalPairing_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:43.16549+00:00
 -- url     : https://prove2.me/theorems/d9d41459-fdef-56cb-8aa9-b2d808b489ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_of_kind
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_of_kind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:45.919558+00:00
 -- url     : https://prove2.me/theorems/06d45191-c5c3-5dcc-8c48-235cc296a697

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_17.Thm_GlobalTheory_IntLetterCoord_mem_range_of_comb
 -- name    : GlobalTheory.IntLetterCoord.mem_range_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:43.513232+00:00
 -- url     : https://prove2.me/theorems/1e17bb5b-59e8-5628-b985-c56a1ed9823e

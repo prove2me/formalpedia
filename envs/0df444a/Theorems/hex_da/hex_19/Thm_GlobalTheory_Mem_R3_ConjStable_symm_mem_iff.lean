@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_19.Thm_GlobalTheory_Mem_R3_ConjStable_symm_mem_iff
 -- name    : GlobalTheory.Mem.R3.ConjStable.symm_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:11.825499+00:00
 -- url     : https://prove2.me/theorems/da19cea3-d355-5fb2-ba21-96d0fdb81798

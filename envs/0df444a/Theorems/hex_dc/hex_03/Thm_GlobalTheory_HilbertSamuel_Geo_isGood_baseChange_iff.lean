@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_03.Thm_GlobalTheory_HilbertSamuel_Geo_isGood_baseChange_iff
 -- name    : GlobalTheory.HilbertSamuel.Geo.isGood_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:01.118641+00:00
 -- url     : https://prove2.me/theorems/dc03dd3c-10a9-5ead-838e-ef5a10823226

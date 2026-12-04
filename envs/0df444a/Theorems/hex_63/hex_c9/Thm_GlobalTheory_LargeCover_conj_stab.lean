@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_GlobalTheory_LargeCover_conj_stab
 -- name    : GlobalTheory.LargeCover.conj_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:53.867618+00:00
 -- url     : https://prove2.me/theorems/63c91261-030e-5187-925f-2844a22da7ef

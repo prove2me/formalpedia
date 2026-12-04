@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_24.Thm_GlobalTheory_LevelZeroApprox_ccle_sub
 -- name    : GlobalTheory.LevelZeroApprox.ccle_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:01.985977+00:00
 -- url     : https://prove2.me/theorems/7c24cecf-3f32-509f-8685-79daad5fb861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_76.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_invBr_layerInf
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.invBr_layerInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:47:11.305028+00:00
 -- url     : https://prove2.me/theorems/d476c462-557d-5a11-9353-8bb66fe7dc2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a2.Thm_PI_AprimeInfW_unimodInf_holds
 -- name    : PI.AprimeInfW.unimodInf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:31:39.146097+00:00
 -- url     : https://prove2.me/theorems/7aa21d33-c059-5831-8463-30f61b705129

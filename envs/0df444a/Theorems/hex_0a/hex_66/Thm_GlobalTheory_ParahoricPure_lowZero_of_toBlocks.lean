@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_66.Thm_GlobalTheory_ParahoricPure_lowZero_of_toBlocks
 -- name    : GlobalTheory.ParahoricPure.lowZero_of_toBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:25.772234+00:00
 -- url     : https://prove2.me/theorems/0a66566a-5f33-5f52-ab15-c0cdeefe1779

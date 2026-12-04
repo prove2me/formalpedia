@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d2.Thm_GlobalTheory_PsCo_PcdSFB_stFamBlow_of
 -- name    : GlobalTheory.PsCo.PcdSFB.stFamBlow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:53.36493+00:00
 -- url     : https://prove2.me/theorems/e0d2a1f1-a8fc-5cf5-9d60-347fdadeee67

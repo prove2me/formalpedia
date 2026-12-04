@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ec.Thm_GlobalTheory_T_uniform_first_cohomology_kernels_exist
 -- name    : GlobalTheory.T.uniform_first_cohomology_kernels_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:52:18.452133+00:00
 -- url     : https://prove2.me/theorems/2fec4aca-4ba0-53a9-ab7d-cbe03bf74faa

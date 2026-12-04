@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_03.Thm_GlobalTheory_PtExt_sys_inj
 -- name    : GlobalTheory.PtExt.sys_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:47:58.62403+00:00
 -- url     : https://prove2.me/theorems/c80361b4-9017-51dc-9c0f-84700af28b37

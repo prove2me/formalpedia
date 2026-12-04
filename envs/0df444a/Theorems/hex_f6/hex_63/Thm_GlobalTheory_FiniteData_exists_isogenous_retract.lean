@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_63.Thm_GlobalTheory_FiniteData_exists_isogenous_retract
 -- name    : GlobalTheory.FiniteData.exists_isogenous_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:26.212819+00:00
 -- url     : https://prove2.me/theorems/f663d0fc-1ee6-5911-bd8f-96e40d5f6c73

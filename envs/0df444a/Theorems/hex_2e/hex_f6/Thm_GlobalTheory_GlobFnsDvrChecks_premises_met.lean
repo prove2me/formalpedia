@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f6.Thm_GlobalTheory_GlobFnsDvrChecks_premises_met
 -- name    : GlobalTheory.GlobFnsDvrChecks.premises_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:43.714347+00:00
 -- url     : https://prove2.me/theorems/2ef6cbf6-88c3-5e8f-9c20-c205d993dddd

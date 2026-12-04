@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:43.683676+00:00
 -- url     : https://prove2.me/theorems/7da3b3c3-cc62-5e84-b017-36cf38ccb72f
 -- title:
---   $41_b^{(t)}$ is a $b$-repdigit Sierpiński number
+--   The repdigit 41 (base b, t copies) is a b-repdigit Sierpiński number
 -- statement:
 --   Let $b\ge2$ with $b\equiv87\pmod{11184810}$ and let $t\ge1$ with $t\equiv59\pmod{120}$. Then $41<b$ and $41_b^{(t)}=41\,(b^t-1)/(b-1)$ is a Sierpiński number; in particular it is a $b$-repdigit Sierpiński number.
 --

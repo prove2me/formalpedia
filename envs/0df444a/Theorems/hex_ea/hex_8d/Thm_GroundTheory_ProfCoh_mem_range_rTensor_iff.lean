@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8d.Thm_GroundTheory_ProfCoh_mem_range_rTensor_iff
 -- name    : GroundTheory.ProfCoh.mem_range_rTensor_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:22.619582+00:00
 -- url     : https://prove2.me/theorems/ea8d795e-457b-5559-a6d1-33668f7d8ca4

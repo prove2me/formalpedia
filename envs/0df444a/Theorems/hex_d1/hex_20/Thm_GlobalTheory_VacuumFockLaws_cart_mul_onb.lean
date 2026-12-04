@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_20.Thm_GlobalTheory_VacuumFockLaws_cart_mul_onb
 -- name    : GlobalTheory.VacuumFockLaws.cart_mul_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:55.220717+00:00
 -- url     : https://prove2.me/theorems/d1203cb5-8f14-5b4d-9a90-e04c0f72910e

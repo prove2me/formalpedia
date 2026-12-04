@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_40.Thm_GlobalTheory_OneMapRef_Frames_mvZ_mul
 -- name    : GlobalTheory.OneMapRef.Frames.mvZ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:53.115489+00:00
 -- url     : https://prove2.me/theorems/324049fc-d212-5ea4-9d14-4b6702fa24bb

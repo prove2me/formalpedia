@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_wordBound_of_basis_5e666ae67c52
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_wordBound_of_basis_5e666ae67c52
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:02:59.517562+00:00
 -- url     : https://prove2.me/theorems/2efd8f6d-69ca-5e7c-8517-fe65d3155756

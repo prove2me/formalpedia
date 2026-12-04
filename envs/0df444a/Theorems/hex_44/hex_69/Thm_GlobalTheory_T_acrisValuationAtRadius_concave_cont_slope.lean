@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_69.Thm_GlobalTheory_T_acrisValuationAtRadius_concave_cont_slope
 -- name    : GlobalTheory.T.acrisValuationAtRadius_concave_cont_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:43:33.737038+00:00
 -- url     : https://prove2.me/theorems/4469d81e-573a-5498-80ff-087ea00a3f08

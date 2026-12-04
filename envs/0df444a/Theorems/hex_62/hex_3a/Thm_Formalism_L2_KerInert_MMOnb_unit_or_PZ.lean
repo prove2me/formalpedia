@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3a.Thm_Formalism_L2_KerInert_MMOnb_unit_or_PZ
 -- name    : Formalism.L2.KerInert.MMOnb.unit_or_PZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:31.97859+00:00
 -- url     : https://prove2.me/theorems/623a342b-eb8e-5470-9c28-0f0706007922

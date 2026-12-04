@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2d.Thm_GlobalTheory_LaStdEntries_homL_le
 -- name    : GlobalTheory.LaStdEntries.homL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:52.106481+00:00
 -- url     : https://prove2.me/theorems/ff2dcc87-7ce6-5422-9290-771684e9e8d1

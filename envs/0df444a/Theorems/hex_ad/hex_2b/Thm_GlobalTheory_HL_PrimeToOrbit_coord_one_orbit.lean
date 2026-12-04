@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2b.Thm_GlobalTheory_HL_PrimeToOrbit_coord_one_orbit
 -- name    : GlobalTheory.HL.PrimeToOrbit.coord_one_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:12:12.012203+00:00
 -- url     : https://prove2.me/theorems/ad2bb059-c066-54ca-91a4-fba442cc1506

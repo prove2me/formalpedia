@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_45.Thm_GlobalTheory_PendOf_SecProof_exists_ext_dual
 -- name    : GlobalTheory.PendOf.SecProof.exists_ext_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:30.439409+00:00
 -- url     : https://prove2.me/theorems/9045cd5c-422d-5c7b-b714-06a30680be2d

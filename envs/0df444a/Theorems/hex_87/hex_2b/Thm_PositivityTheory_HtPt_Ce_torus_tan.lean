@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2b.Thm_PositivityTheory_HtPt_Ce_torus_tan
 -- name    : PositivityTheory.HtPt.Ce.torus_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:50.258206+00:00
 -- url     : https://prove2.me/theorems/872b4278-2f9b-5c77-a137-3bfdb51f880d

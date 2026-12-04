@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_dc.Thm_GlobalTheory_T_inertDatum_local_mem_unitaryGroup_antidiagonal
 -- name    : GlobalTheory.T.inertDatum_local_mem_unitaryGroup_antidiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:20:36.901408+00:00
 -- url     : https://prove2.me/theorems/bedcf3b4-19fa-5299-b65d-4b8eadc9ebb5

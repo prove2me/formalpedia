@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b2.Thm_GlobalTheory_PMon_Gauss_vrlaw_gC_zero
 -- name    : GlobalTheory.PMon.Gauss.vrlaw_gC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:43.535661+00:00
 -- url     : https://prove2.me/theorems/37b239ab-fe42-562f-9549-afe3f857bbbd

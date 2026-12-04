@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a2.Thm_GlobalTheory_PowGerm_FrameN_mapsAt_of_val
 -- name    : GlobalTheory.PowGerm.FrameN.mapsAt_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:50:30.084734+00:00
 -- url     : https://prove2.me/theorems/a3a298a9-2bfb-5252-a706-75a3d7601241

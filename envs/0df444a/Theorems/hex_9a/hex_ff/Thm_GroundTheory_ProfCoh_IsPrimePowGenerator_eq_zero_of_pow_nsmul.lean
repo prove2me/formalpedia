@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ff.Thm_GroundTheory_ProfCoh_IsPrimePowGenerator_eq_zero_of_pow_nsmul
 -- name    : GroundTheory.ProfCoh.IsPrimePowGenerator.eq_zero_of_pow_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:56.948917+00:00
 -- url     : https://prove2.me/theorems/9affb688-cd37-5c0c-af66-381191b92d86

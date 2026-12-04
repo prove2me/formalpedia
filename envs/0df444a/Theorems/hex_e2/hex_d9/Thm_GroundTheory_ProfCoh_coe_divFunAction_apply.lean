@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d9.Thm_GroundTheory_ProfCoh_coe_divFunAction_apply
 -- name    : GroundTheory.ProfCoh.coe_divFunAction_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:06.516505+00:00
 -- url     : https://prove2.me/theorems/e2d9feb0-f486-5570-96bf-7bc660f03435

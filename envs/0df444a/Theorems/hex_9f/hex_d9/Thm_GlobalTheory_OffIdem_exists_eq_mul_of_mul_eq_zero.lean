@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d9.Thm_GlobalTheory_OffIdem_exists_eq_mul_of_mul_eq_zero
 -- name    : GlobalTheory.OffIdem.exists_eq_mul_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:22.675032+00:00
 -- url     : https://prove2.me/theorems/9fd94ec6-d6ca-5f6f-b367-3c6253dcd568

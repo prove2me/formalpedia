@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_49.Thm_GroundTheory_Automorphic_GL2Classical_archCompactRepCusp_cuspOp_one
 -- name    : GroundTheory.Automorphic.GL2Classical.archCompactRepCusp_cuspOp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:50:33.385407+00:00
 -- url     : https://prove2.me/theorems/a14971a3-1fcc-5f97-878c-2fb3b32b9716

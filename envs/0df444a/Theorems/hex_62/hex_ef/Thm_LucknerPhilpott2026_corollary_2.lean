@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:03:47.23759+00:00
 -- url     : https://prove2.me/theorems/62ef5ff0-77a5-582c-bd65-76ebc1cce4c3
 -- title:
---   Luckner–Philpott Corollary 2: infinitely many prime Riesel numbers in a progression
+--   Luckner and Philpott Corollary 2: infinitely many prime Riesel numbers in a progression
 -- statement:
 --   For the explicit $A$ and $B$ of Corollary 2 there are infinitely many primes $p=Am+B$ ($m\ge0$) that are Riesel numbers, i.e. odd with $p\cdot2^n-1$ composite for every $n\ge0$.
 --

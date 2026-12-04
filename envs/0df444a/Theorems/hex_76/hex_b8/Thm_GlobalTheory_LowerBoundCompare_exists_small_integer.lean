@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b8.Thm_GlobalTheory_LowerBoundCompare_exists_small_integer
 -- name    : GlobalTheory.LowerBoundCompare.exists_small_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:15.090577+00:00
 -- url     : https://prove2.me/theorems/76b83b98-f7f0-55ab-8a6e-9339bf735b7b

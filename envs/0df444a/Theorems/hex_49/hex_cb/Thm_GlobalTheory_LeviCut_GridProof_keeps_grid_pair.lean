@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_GlobalTheory_LeviCut_GridProof_keeps_grid_pair
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_grid_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:47.771961+00:00
 -- url     : https://prove2.me/theorems/49cbd3f6-326e-5ff1-8e70-47fa11889abb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bf.Thm_GlobalTheory_T_graph_inversion_endomorphism_cut_bounded_degree
 -- name    : GlobalTheory.T.graph_inversion_endomorphism_cut_bounded_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:07.286026+00:00
 -- url     : https://prove2.me/theorems/e7bf7b2c-c8f5-5cea-9f3c-e857f5bd419b

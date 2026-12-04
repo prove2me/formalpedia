@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_19.Thm_GlobalTheory_QuotExist_weil_of_cutoff
 -- name    : GlobalTheory.QuotExist.weil_of_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:07.464539+00:00
 -- url     : https://prove2.me/theorems/ae1916ec-51fb-582e-9171-1daec0b8ca72

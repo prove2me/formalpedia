@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_97.Thm_Formalism_MainNotions_N_Ln03_realised2_pf
 -- name    : Formalism.MainNotions.N.Ln03.realised2_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:23:35.256826+00:00
 -- url     : https://prove2.me/theorems/0f975b81-8014-5a88-8266-4b44cde07286

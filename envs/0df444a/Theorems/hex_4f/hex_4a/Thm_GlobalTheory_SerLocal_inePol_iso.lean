@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4a.Thm_GlobalTheory_SerLocal_inePol_iso
 -- name    : GlobalTheory.SerLocal.inePol_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:38.329798+00:00
 -- url     : https://prove2.me/theorems/4f4a7deb-52c6-5629-b375-b0e0bb10e1c4

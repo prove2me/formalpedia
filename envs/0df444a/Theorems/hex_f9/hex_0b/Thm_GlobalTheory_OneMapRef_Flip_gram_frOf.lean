@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0b.Thm_GlobalTheory_OneMapRef_Flip_gram_frOf
 -- name    : GlobalTheory.OneMapRef.Flip.gram_frOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:51.412623+00:00
 -- url     : https://prove2.me/theorems/f90b8b57-4ce0-53ce-bb6b-492a563808e0

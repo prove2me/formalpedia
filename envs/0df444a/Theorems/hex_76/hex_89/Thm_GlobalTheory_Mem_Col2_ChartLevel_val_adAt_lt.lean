@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_89.Thm_GlobalTheory_Mem_Col2_ChartLevel_val_adAt_lt
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.val_adAt_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:51.405787+00:00
 -- url     : https://prove2.me/theorems/76896fa0-0dcc-5394-a48d-047083a57a86

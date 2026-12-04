@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_GlobalTheory_QhtUnip_HeightBound_heightGL_bdd
 -- name    : GlobalTheory.QhtUnip.HeightBound.heightGL_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:03.878482+00:00
 -- url     : https://prove2.me/theorems/5112ae57-fceb-5463-84c8-84123fb8399e

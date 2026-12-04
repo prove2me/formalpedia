@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0f.Thm_Formalism_L2_KerInert_RepFrame_colTie_of
 -- name    : Formalism.L2.KerInert.RepFrame.colTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:45.87098+00:00
 -- url     : https://prove2.me/theorems/100ff576-2ab0-53d1-bc00-4e2b0f5f71f9

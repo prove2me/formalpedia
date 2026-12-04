@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_Models_FamTest_zOn_self
 -- name    : GlobalTheory.Models.FamTest.zOn_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:54.743806+00:00
 -- url     : https://prove2.me/theorems/eedf1742-bb7f-5883-82ca-ed3e0cca7bb5

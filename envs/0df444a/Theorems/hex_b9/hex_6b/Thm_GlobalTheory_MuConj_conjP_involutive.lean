@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6b.Thm_GlobalTheory_MuConj_conjP_involutive
 -- name    : GlobalTheory.MuConj.conjP_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:05.530501+00:00
 -- url     : https://prove2.me/theorems/b96b39dc-cfe0-54b9-a341-993f7f499cfa

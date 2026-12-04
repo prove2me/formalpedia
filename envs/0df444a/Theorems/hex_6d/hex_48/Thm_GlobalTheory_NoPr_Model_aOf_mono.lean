@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_48.Thm_GlobalTheory_NoPr_Model_aOf_mono
 -- name    : GlobalTheory.NoPr.Model.aOf_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:44:23.030672+00:00
 -- url     : https://prove2.me/theorems/6d48f4f9-01ba-5348-8fab-52d8cf2dfc8c

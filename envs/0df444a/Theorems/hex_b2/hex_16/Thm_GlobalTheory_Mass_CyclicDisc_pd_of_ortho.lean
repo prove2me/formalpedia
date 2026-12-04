@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_16.Thm_GlobalTheory_Mass_CyclicDisc_pd_of_ortho
 -- name    : GlobalTheory.Mass.CyclicDisc.pd_of_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:42.881487+00:00
 -- url     : https://prove2.me/theorems/b216868f-94bb-5858-b432-3127fe46d0b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b6.Thm_GlobalTheory_ParahoricLiftDet_finite_maximalSpectrum_kP
 -- name    : GlobalTheory.ParahoricLiftDet.finite_maximalSpectrum_kP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:29.102518+00:00
 -- url     : https://prove2.me/theorems/c7b674a8-81d4-5550-aef9-f66547a542b0

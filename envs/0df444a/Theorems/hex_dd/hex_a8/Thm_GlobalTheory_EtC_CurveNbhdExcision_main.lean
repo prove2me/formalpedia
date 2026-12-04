@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a8.Thm_GlobalTheory_EtC_CurveNbhdExcision_main
 -- name    : GlobalTheory.EtC.CurveNbhdExcision.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:13.391792+00:00
 -- url     : https://prove2.me/theorems/dda86fb1-5515-53dd-b299-18e94703dd3b

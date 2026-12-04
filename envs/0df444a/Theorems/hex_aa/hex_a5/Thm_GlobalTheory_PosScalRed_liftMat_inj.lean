@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a5.Thm_GlobalTheory_PosScalRed_liftMat_inj
 -- name    : GlobalTheory.PosScalRed.liftMat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:10.332479+00:00
 -- url     : https://prove2.me/theorems/aaa571f3-409c-59f4-ab05-28e2f4ba7dd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e7.Thm_GlobalTheory_T_absIrr_distinct_constituents_after_extension
 -- name    : GlobalTheory.T.absIrr_distinct_constituents_after_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:16:43.192892+00:00
 -- url     : https://prove2.me/theorems/65e71e9a-0107-5077-9bca-3014274ccc3d

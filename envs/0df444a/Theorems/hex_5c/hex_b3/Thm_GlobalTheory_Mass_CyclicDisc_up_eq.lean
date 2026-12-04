@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b3.Thm_GlobalTheory_Mass_CyclicDisc_up_eq
 -- name    : GlobalTheory.Mass.CyclicDisc.up_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:45.470691+00:00
 -- url     : https://prove2.me/theorems/5cb34aab-9400-50b1-9317-4433c84434d9

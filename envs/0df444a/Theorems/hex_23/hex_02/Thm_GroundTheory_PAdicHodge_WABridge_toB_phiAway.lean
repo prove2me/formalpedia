@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_02.Thm_GroundTheory_PAdicHodge_WABridge_toB_phiAway
 -- name    : GroundTheory.PAdicHodge.WABridge.toB_phiAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:55.703592+00:00
 -- url     : https://prove2.me/theorems/23029127-9d2c-5439-878c-fa803358721f

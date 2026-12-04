@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_43.Thm_GlobalTheory_T_exists_splitPlace_localLatticeBasis_hyperbolicPlane
 -- name    : GlobalTheory.T.exists_splitPlace_localLatticeBasis_hyperbolicPlane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:39:33.622073+00:00
 -- url     : https://prove2.me/theorems/7f43bdfd-885b-5d66-8b8c-55b12fec47a5

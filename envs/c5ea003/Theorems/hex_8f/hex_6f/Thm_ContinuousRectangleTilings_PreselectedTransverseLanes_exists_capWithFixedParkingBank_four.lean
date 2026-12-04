@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6f.Thm_ContinuousRectangleTilings_PreselectedTransverseLanes_exists_capWithFixedParkingBank_four
 -- name    : ContinuousRectangleTilings.PreselectedTransverseLanes.exists_capWithFixedParkingBank_four
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:18:53.248477+00:00
 -- url     : https://prove2.me/theorems/8f6f8558-0378-555e-91e9-2ccd86215bc9

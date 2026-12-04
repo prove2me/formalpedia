@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_82.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_one_sub_tor
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.one_sub_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:03.243566+00:00
 -- url     : https://prove2.me/theorems/cc829899-9906-5d94-b025-d0d703da9b3b

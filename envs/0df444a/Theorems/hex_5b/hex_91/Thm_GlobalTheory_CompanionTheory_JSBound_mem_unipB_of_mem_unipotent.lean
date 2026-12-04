@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_91.Thm_GlobalTheory_CompanionTheory_JSBound_mem_unipB_of_mem_unipotent
 -- name    : GlobalTheory.CompanionTheory.JSBound.mem_unipB_of_mem_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:13.520399+00:00
 -- url     : https://prove2.me/theorems/5b915e52-7274-52c1-8f3b-f27d711037a8

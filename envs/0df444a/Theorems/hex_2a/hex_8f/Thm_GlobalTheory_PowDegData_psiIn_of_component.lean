@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8f.Thm_GlobalTheory_PowDegData_psiIn_of_component
 -- name    : GlobalTheory.PowDegData.psiIn_of_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:49.496491+00:00
 -- url     : https://prove2.me/theorems/2a8fde49-26c4-5ae7-b150-be62403981a5

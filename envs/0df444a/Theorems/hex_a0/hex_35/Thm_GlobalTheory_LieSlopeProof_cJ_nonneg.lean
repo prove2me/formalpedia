@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_35.Thm_GlobalTheory_LieSlopeProof_cJ_nonneg
 -- name    : GlobalTheory.LieSlopeProof.cJ_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:22.501132+00:00
 -- url     : https://prove2.me/theorems/a0359b3f-8cbd-5758-82aa-596e980fc052

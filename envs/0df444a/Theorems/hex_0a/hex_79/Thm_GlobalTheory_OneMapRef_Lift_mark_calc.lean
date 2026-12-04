@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_79.Thm_GlobalTheory_OneMapRef_Lift_mark_calc
 -- name    : GlobalTheory.OneMapRef.Lift.mark_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:13.717535+00:00
 -- url     : https://prove2.me/theorems/0a79b13b-4ec2-5e42-9788-0e8b777cb37d

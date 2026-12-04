@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_GlobalTheory_T_rosati_adjoint_balanced_power_lift
 -- name    : GlobalTheory.T.rosati_adjoint_balanced_power_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:27.497064+00:00
 -- url     : https://prove2.me/theorems/3d581341-f021-5bfe-81b5-880754b15329

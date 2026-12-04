@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d3.Thm_GlobalTheory_LvT_Built_DilPass_ext_ev
 -- name    : GlobalTheory.LvT.Built.DilPass.ext_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:03.783313+00:00
 -- url     : https://prove2.me/theorems/e6d3659e-d8f3-5a92-95e3-a29e9f87c847

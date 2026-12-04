@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e8.Thm_GlobalTheory_LatSplit_latLoc_span
 -- name    : GlobalTheory.LatSplit.latLoc_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:55.535107+00:00
 -- url     : https://prove2.me/theorems/2de82f58-1337-5668-980e-5b03946b4565

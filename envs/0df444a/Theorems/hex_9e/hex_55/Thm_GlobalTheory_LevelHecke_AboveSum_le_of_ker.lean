@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_55.Thm_GlobalTheory_LevelHecke_AboveSum_le_of_ker
 -- name    : GlobalTheory.LevelHecke.AboveSum.le_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:31:18.706517+00:00
 -- url     : https://prove2.me/theorems/9e55dd06-17cf-56ea-b0c5-a70fa916e550

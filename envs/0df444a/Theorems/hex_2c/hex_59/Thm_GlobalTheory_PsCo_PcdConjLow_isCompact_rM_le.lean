@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_59.Thm_GlobalTheory_PsCo_PcdConjLow_isCompact_rM_le
 -- name    : GlobalTheory.PsCo.PcdConjLow.isCompact_rM_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:40:50.323653+00:00
 -- url     : https://prove2.me/theorems/2c594387-2dde-5b45-9f3b-7c0e6e67bdab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d8.Thm_GlobalTheory_RatAut_subst_one
 -- name    : GlobalTheory.RatAut.subst_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:44.027031+00:00
 -- url     : https://prove2.me/theorems/dad83545-5ef9-53b2-b6f9-984d273d41ca

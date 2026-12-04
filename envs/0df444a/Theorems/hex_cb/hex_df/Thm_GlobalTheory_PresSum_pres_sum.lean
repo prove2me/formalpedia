@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_df.Thm_GlobalTheory_PresSum_pres_sum
 -- name    : GlobalTheory.PresSum.pres_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:13.245801+00:00
 -- url     : https://prove2.me/theorems/cbdf0d6b-17d0-5f45-9354-008642d5abf1

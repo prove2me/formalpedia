@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_55.Thm_P2M_GlobalTheory_T_compactSpace_aTop__e407b6c2e70b
 -- name    : P2M_GlobalTheory_T_compactSpace_aTop__e407b6c2e70b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:02:30.833028+00:00
 -- url     : https://prove2.me/theorems/60552637-919f-5245-b8fc-c84262739830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5e.Thm_GlobalTheory_ArchRec_JointTransfer_jm_eq
 -- name    : GlobalTheory.ArchRec.JointTransfer.jm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:43.11139+00:00
 -- url     : https://prove2.me/theorems/cc5e4494-0882-53c7-bc8e-962eb5151c08

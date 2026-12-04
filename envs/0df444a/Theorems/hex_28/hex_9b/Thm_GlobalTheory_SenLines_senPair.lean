@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9b.Thm_GlobalTheory_SenLines_senPair
 -- name    : GlobalTheory.SenLines.senPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:00:01.415859+00:00
 -- url     : https://prove2.me/theorems/289b5765-bcd3-4721-9fdb-d15692ac9550

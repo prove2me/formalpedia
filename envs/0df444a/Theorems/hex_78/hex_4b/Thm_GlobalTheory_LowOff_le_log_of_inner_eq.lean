@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4b.Thm_GlobalTheory_LowOff_le_log_of_inner_eq
 -- name    : GlobalTheory.LowOff.le_log_of_inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:39.11277+00:00
 -- url     : https://prove2.me/theorems/784b5326-f2ba-5609-aaa4-21ec68bb072e

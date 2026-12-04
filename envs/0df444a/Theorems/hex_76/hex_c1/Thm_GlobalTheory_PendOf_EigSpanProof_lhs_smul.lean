@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c1.Thm_GlobalTheory_PendOf_EigSpanProof_lhs_smul
 -- name    : GlobalTheory.PendOf.EigSpanProof.lhs_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:13.05711+00:00
 -- url     : https://prove2.me/theorems/76c14c6e-284d-5643-b798-f22883a5729b

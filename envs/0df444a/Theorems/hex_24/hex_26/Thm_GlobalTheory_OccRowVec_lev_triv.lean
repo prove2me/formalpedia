@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_26.Thm_GlobalTheory_OccRowVec_lev_triv
 -- name    : GlobalTheory.OccRowVec.lev_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:13.659835+00:00
 -- url     : https://prove2.me/theorems/24261e09-a3b5-53dc-b68e-7c99dea1519f

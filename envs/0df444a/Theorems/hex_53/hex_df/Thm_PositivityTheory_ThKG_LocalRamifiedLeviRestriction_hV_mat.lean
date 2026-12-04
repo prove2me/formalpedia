@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_PositivityTheory_ThKG_LocalRamifiedLeviRestriction_hV_mat
 -- name    : PositivityTheory.ThKG.LocalRamifiedLeviRestriction.hV_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:54.381912+00:00
 -- url     : https://prove2.me/theorems/53df302c-a4ff-51b4-b589-2dd1e8d4a0ad

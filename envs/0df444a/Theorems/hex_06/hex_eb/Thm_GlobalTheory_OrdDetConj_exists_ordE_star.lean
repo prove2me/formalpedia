@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_eb.Thm_GlobalTheory_OrdDetConj_exists_ordE_star
 -- name    : GlobalTheory.OrdDetConj.exists_ordE_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:56.005422+00:00
 -- url     : https://prove2.me/theorems/06eb5300-c37c-5667-b043-3411b0a136d9

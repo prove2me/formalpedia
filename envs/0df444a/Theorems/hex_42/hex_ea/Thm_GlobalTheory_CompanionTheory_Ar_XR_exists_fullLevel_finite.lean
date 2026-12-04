@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_XR_exists_fullLevel_finite
 -- name    : GlobalTheory.CompanionTheory.Ar.XR.exists_fullLevel_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:51:56.0828+00:00
 -- url     : https://prove2.me/theorems/42ea21b4-7c38-5368-9701-a7a5776fcf74

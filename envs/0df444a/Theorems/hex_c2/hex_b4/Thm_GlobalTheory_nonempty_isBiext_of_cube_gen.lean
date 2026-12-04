@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b4.Thm_GlobalTheory_nonempty_isBiext_of_cube_gen
 -- name    : GlobalTheory.nonempty_isBiext_of_cube_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:44.823488+00:00
 -- url     : https://prove2.me/theorems/c2b4a7e5-a716-54d8-8d77-01ceca3a5da5

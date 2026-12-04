@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_87.Thm_P2M_GlobalTheory_Decompl_let__smul_letE_bcd145590037
 -- name    : P2M_GlobalTheory_Decompl_let__smul_letE_bcd145590037
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:35.13487+00:00
 -- url     : https://prove2.me/theorems/9487f33c-b70f-51ed-bac7-608be1277fca

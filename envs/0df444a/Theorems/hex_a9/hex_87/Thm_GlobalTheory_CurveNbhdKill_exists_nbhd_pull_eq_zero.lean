@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_87.Thm_GlobalTheory_CurveNbhdKill_exists_nbhd_pull_eq_zero
 -- name    : GlobalTheory.CurveNbhdKill.exists_nbhd_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:15.344488+00:00
 -- url     : https://prove2.me/theorems/a9874e22-fec2-570d-a405-0cde3b0bb471

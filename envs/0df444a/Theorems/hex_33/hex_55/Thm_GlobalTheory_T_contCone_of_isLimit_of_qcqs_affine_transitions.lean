@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_55.Thm_GlobalTheory_T_contCone_of_isLimit_of_qcqs_affine_transitions
 -- name    : GlobalTheory.T.contCone_of_isLimit_of_qcqs_affine_transitions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:25.046497+00:00
 -- url     : https://prove2.me/theorems/3355ff47-45a3-50c2-b6d5-44276f8baaa2

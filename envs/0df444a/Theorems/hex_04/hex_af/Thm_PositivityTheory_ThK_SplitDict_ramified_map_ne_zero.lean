@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_af.Thm_PositivityTheory_ThK_SplitDict_ramified_map_ne_zero
 -- name    : PositivityTheory.ThK.SplitDict.ramified_map_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:11:15.373551+00:00
 -- url     : https://prove2.me/theorems/04af083b-88db-53b7-aa9f-e2e51cf11c87

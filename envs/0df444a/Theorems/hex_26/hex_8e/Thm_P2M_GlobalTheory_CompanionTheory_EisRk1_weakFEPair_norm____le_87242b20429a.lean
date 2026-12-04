@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8e.Thm_P2M_GlobalTheory_CompanionTheory_EisRk1_weakFEPair_norm____le_87242b20429a
 -- name    : P2M_GlobalTheory_CompanionTheory_EisRk1_weakFEPair_norm____le_87242b20429a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:31.701916+00:00
 -- url     : https://prove2.me/theorems/268e10b0-2642-5917-a773-11e042acf38d

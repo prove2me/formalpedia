@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_52.Thm_GlobalTheory_RealInd_Stages_restr_mem_indFun_stage
 -- name    : GlobalTheory.RealInd.Stages.restr_mem_indFun_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:17.418832+00:00
 -- url     : https://prove2.me/theorems/3852065d-f671-5115-b22f-11349ec6b847

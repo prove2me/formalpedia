@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a2.Thm_GlobalTheory_RatGen_exists_conj_ne
 -- name    : GlobalTheory.RatGen.exists_conj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:43.107487+00:00
 -- url     : https://prove2.me/theorems/50a23d0b-2db8-54b1-8e44-65118f94bf55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_12.Thm_GroundTheory_Automorphic_GL2Classical_isRot_of_det_pos
 -- name    : GroundTheory.Automorphic.GL2Classical.isRot_of_det_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:14:26.488999+00:00
 -- url     : https://prove2.me/theorems/cb125951-20ff-5ad1-9f2f-d7ffc7235045

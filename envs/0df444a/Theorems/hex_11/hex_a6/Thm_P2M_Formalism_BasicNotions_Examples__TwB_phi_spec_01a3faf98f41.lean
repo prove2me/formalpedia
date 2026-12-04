@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a6.Thm_P2M_Formalism_BasicNotions_Examples__TwB_phi_spec_01a3faf98f41
 -- name    : P2M_Formalism_BasicNotions_Examples__TwB_phi_spec_01a3faf98f41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:12.328586+00:00
 -- url     : https://prove2.me/theorems/11a6ff00-3d37-5407-ac89-5df961093800

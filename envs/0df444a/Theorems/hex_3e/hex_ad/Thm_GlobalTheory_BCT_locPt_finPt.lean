@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ad.Thm_GlobalTheory_BCT_locPt_finPt
 -- name    : GlobalTheory.BCT.locPt_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:38:33.798813+00:00
 -- url     : https://prove2.me/theorems/3eadca11-de51-5cb0-b68b-c17948e8f60a

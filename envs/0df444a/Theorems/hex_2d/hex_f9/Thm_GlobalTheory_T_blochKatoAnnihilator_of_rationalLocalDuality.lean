@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_GlobalTheory_T_blochKatoAnnihilator_of_rationalLocalDuality
 -- name    : GlobalTheory.T.blochKatoAnnihilator_of_rationalLocalDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:53.773722+00:00
 -- url     : https://prove2.me/theorems/2df90995-0d98-56f3-bbc8-0d1786fbd8e3

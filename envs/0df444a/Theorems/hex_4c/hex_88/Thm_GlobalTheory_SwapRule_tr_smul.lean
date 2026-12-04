@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_88.Thm_GlobalTheory_SwapRule_tr_smul
 -- name    : GlobalTheory.SwapRule.tr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:06.503297+00:00
 -- url     : https://prove2.me/theorems/4c88ae68-2674-5dac-a9c5-8f97784c8b44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d8.Thm_GlobalTheory_Reg_exists_cusp_of_integral_all
 -- name    : GlobalTheory.Reg.exists_cusp_of_integral_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:43.257481+00:00
 -- url     : https://prove2.me/theorems/46d88089-0f85-5fa6-856a-a4fb7b12f213

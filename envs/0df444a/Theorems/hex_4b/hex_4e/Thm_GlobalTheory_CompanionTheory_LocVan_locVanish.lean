@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4e.Thm_GlobalTheory_CompanionTheory_LocVan_locVanish
 -- name    : GlobalTheory.CompanionTheory.LocVan.locVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:19:05.976156+00:00
 -- url     : https://prove2.me/theorems/4b4ed7d6-6561-581e-bf08-9095085db195

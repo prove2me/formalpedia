@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ad.Thm_GlobalTheory_RegAlgPurityModel_absPow_model
 -- name    : GlobalTheory.RegAlgPurityModel.absPow_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:25:44.648494+00:00
 -- url     : https://prove2.me/theorems/fcade7f4-6eab-5ce3-b969-5caf55df65b7

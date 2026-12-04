@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_GlobalTheory_T_exists_integer_fixedField_trace_eq_sq_mul_of_ax
 -- name    : GlobalTheory.T.exists_integer_fixedField_trace_eq_sq_mul_of_ax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:16.591522+00:00
 -- url     : https://prove2.me/theorems/52dcecad-c4e7-5663-a5c6-09842a4b5047

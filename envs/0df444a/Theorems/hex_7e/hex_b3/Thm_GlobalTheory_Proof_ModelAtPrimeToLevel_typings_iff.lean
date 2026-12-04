@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b3.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_typings_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.typings_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:11.005406+00:00
 -- url     : https://prove2.me/theorems/7eb376c1-0f90-5e37-972b-23057fc0498b

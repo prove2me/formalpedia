@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ca.Thm_GlobalTheory_KerWt_sum_castLE
 -- name    : GlobalTheory.KerWt.sum_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:16.536028+00:00
 -- url     : https://prove2.me/theorems/f9cae0a3-1919-525e-a1e4-959bd620857d

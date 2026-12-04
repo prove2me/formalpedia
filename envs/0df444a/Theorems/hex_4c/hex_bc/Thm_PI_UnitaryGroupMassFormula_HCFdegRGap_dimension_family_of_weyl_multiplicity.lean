@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bc.Thm_PI_UnitaryGroupMassFormula_HCFdegRGap_dimension_family_of_weyl_multiplicity
 -- name    : PI.UnitaryGroupMassFormula.HCFdegRGap.dimension_family_of_weyl_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:13.614527+00:00
 -- url     : https://prove2.me/theorems/4cbc5b5f-7927-59ac-b6b4-d5fee46ecfb0

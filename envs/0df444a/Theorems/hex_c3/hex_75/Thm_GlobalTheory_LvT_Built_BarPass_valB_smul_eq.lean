@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_75.Thm_GlobalTheory_LvT_Built_BarPass_valB_smul_eq
 -- name    : GlobalTheory.LvT.Built.BarPass.valB_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:22.548033+00:00
 -- url     : https://prove2.me/theorems/c3759f60-c854-5db9-a51b-6cf01ffb65db

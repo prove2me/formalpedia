@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_39.Thm_Tw_LatParam_latAtV_param
 -- name    : Tw.LatParam.latAtV_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:27:17.847164+00:00
 -- url     : https://prove2.me/theorems/0f390772-cee9-54bb-8d7f-5aaa6b00b70d

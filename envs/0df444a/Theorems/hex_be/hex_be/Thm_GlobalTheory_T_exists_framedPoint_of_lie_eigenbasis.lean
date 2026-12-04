@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_be.Thm_GlobalTheory_T_exists_framedPoint_of_lie_eigenbasis
 -- name    : GlobalTheory.T.exists_framedPoint_of_lie_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:43:11.03427+00:00
 -- url     : https://prove2.me/theorems/bebe3dfd-60b4-5d60-86cb-bdaa2f5fb416

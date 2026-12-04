@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_09.Thm_GlobalTheory_Mem_R3_DTheta_downTo_sharp
 -- name    : GlobalTheory.Mem.R3.DTheta.downTo_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:53.592563+00:00
 -- url     : https://prove2.me/theorems/c309e78d-5968-5359-b38e-1a95a1c9b754

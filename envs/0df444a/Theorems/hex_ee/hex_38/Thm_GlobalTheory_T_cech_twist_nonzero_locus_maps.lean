@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_38.Thm_GlobalTheory_T_cech_twist_nonzero_locus_maps
 -- name    : GlobalTheory.T.cech_twist_nonzero_locus_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:06.237219+00:00
 -- url     : https://prove2.me/theorems/ee3869c2-6419-5852-84d2-ca9fe4c82f0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_49.Thm_GlobalTheory_SerLocal_serLoc
 -- name    : GlobalTheory.SerLocal.serLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:24:58.356941+00:00
 -- url     : https://prove2.me/theorems/e349a3f3-bd20-5630-90b1-4ea74c96b648

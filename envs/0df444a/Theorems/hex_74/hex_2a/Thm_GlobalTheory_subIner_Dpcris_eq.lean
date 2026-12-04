@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2a.Thm_GlobalTheory_subIner_Dpcris_eq
 -- name    : GlobalTheory.subIner_Dpcris_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:40:27.908229+00:00
 -- url     : https://prove2.me/theorems/742ab604-8f9f-59ba-9dad-8d038bac76f5

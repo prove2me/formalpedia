@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_GlobalTheory_RadicalOrb_diagPart_mul
 -- name    : GlobalTheory.RadicalOrb.diagPart_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:03.676572+00:00
 -- url     : https://prove2.me/theorems/f7154359-b06e-5430-aa17-0b187adba5f3

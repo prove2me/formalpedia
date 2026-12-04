@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_08.Thm_GlobalTheory_CharFlag_main_gen
 -- name    : GlobalTheory.CharFlag.main_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:42:39.149343+00:00
 -- url     : https://prove2.me/theorems/0b085666-1719-540d-a5fc-623277a6f57f

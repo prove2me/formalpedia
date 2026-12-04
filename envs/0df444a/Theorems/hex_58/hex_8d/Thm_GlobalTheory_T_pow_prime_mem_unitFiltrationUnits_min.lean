@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_GlobalTheory_T_pow_prime_mem_unitFiltrationUnits_min
 -- name    : GlobalTheory.T.pow_prime_mem_unitFiltrationUnits_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:30.763483+00:00
 -- url     : https://prove2.me/theorems/588df0b9-6668-5f64-9d87-fe10c02ac3be

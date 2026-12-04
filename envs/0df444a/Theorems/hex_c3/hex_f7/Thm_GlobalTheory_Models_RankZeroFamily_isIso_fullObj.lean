@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f7.Thm_GlobalTheory_Models_RankZeroFamily_isIso_fullObj
 -- name    : GlobalTheory.Models.RankZeroFamily.isIso_fullObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:00.169482+00:00
 -- url     : https://prove2.me/theorems/c3f794e9-1a97-5651-8ca6-7610a591cc98

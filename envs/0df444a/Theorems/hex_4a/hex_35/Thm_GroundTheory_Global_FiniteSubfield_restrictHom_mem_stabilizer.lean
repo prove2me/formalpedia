@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_35.Thm_GroundTheory_Global_FiniteSubfield_restrictHom_mem_stabilizer
 -- name    : GroundTheory.Global.FiniteSubfield.restrictHom_mem_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:31:09.570194+00:00
 -- url     : https://prove2.me/theorems/4a359b05-c4ed-50fd-af7b-4336ac2bb184

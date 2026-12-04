@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4e.Thm_GlobalTheory_Orb_conv_typeIdem
 -- name    : GlobalTheory.Orb.conv_typeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:01.472152+00:00
 -- url     : https://prove2.me/theorems/694e9146-6164-517b-97d8-61c1eb10928e

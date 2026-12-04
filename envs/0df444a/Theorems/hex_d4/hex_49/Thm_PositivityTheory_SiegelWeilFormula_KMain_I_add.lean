@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_49.Thm_PositivityTheory_SiegelWeilFormula_KMain_I_add
 -- name    : PositivityTheory.SiegelWeilFormula.KMain.I_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:05.584012+00:00
 -- url     : https://prove2.me/theorems/d44930b4-d952-59a7-ade4-1918f001ad5d

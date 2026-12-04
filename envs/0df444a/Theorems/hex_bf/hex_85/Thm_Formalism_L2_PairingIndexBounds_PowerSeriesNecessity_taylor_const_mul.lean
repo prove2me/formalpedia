@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_85.Thm_Formalism_L2_PairingIndexBounds_PowerSeriesNecessity_taylor_const_mul
 -- name    : Formalism.L2.PairingIndexBounds.PowerSeriesNecessity.taylor_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:32:03.18357+00:00
 -- url     : https://prove2.me/theorems/bf85b777-fdb9-5b68-88bd-ccee7c9b2add

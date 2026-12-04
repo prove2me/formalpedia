@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Fl_CoordPart_isDerivAt0_of_isCMVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.CoordPart.isDerivAt0_of_isCMVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:15:36.160191+00:00
 -- url     : https://prove2.me/theorems/c5f531c6-c0ff-5382-9e92-344f97d87536

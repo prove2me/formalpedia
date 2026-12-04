@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a8.Thm_GlobalTheory_UnrChar_PowOn_mul
 -- name    : GlobalTheory.UnrChar.PowOn.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:33.563952+00:00
 -- url     : https://prove2.me/theorems/f4a84dce-d5dd-5ac7-beb7-b4e54be50812

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_79.Thm_P2M_GlobalTheory_FunObj_Comparison__exists_resS_eq_ae85b2a3bbdf
 -- name    : P2M_GlobalTheory_FunObj_Comparison__exists_resS_eq_ae85b2a3bbdf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:27.08948+00:00
 -- url     : https://prove2.me/theorems/5f79e0de-2a9a-5363-8a11-920d0e4fa70b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0b.Thm_UpperTheory_Lit_Car_lgG
 -- name    : UpperTheory.Lit.Car.lgG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:47.809582+00:00
 -- url     : https://prove2.me/theorems/3f0bbe80-2773-5cd8-9343-afbbf6822c02

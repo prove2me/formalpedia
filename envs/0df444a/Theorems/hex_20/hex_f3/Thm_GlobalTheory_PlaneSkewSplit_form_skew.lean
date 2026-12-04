@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f3.Thm_GlobalTheory_PlaneSkewSplit_form_skew
 -- name    : GlobalTheory.PlaneSkewSplit.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:12:58.512702+00:00
 -- url     : https://prove2.me/theorems/20f36d19-41e1-56e2-a0b6-7465ba6f4fe1

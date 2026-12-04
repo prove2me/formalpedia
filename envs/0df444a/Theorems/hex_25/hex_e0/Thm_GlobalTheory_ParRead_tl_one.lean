@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e0.Thm_GlobalTheory_ParRead_tl_one
 -- name    : GlobalTheory.ParRead.tl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:29:17.864593+00:00
 -- url     : https://prove2.me/theorems/25e05167-4ee0-5707-bbfb-8f78f16f472a

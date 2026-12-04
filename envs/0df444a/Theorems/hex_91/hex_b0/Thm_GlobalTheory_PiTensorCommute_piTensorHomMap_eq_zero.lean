@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b0.Thm_GlobalTheory_PiTensorCommute_piTensorHomMap_eq_zero
 -- name    : GlobalTheory.PiTensorCommute.piTensorHomMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:35:25.6126+00:00
 -- url     : https://prove2.me/theorems/91b0bc7b-94d7-57f0-8cd9-38e815e27e4e

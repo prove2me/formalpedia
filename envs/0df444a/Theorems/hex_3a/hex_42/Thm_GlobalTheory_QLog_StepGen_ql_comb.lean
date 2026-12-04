@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_42.Thm_GlobalTheory_QLog_StepGen_ql_comb
 -- name    : GlobalTheory.QLog.StepGen.ql_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:28:38.784832+00:00
 -- url     : https://prove2.me/theorems/3a42f798-baff-5e77-9ec7-d98a61a23d3a

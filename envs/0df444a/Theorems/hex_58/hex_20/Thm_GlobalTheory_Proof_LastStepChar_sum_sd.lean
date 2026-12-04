@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_20.Thm_GlobalTheory_Proof_LastStepChar_sum_sd
 -- name    : GlobalTheory.Proof.LastStepChar.sum_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:48.60643+00:00
 -- url     : https://prove2.me/theorems/58203bd5-47a3-55a9-9bab-98450a01bc6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_GlobalTheory_NonDomVanish_evR_frBor_univ
 -- name    : GlobalTheory.NonDomVanish.evR_frBor_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:24.065551+00:00
 -- url     : https://prove2.me/theorems/d2572947-a3c4-59c4-bfa0-feba173ff5d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1f.Thm_GlobalTheory_T_exists_eq_sum_padicInt_mul_rootsOfUnity
 -- name    : GlobalTheory.T.exists_eq_sum_padicInt_mul_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:16.565481+00:00
 -- url     : https://prove2.me/theorems/811f418c-ba2e-5c61-a55c-9335a4ed5ba3

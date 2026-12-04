@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_GlobalTheory_PsCo_Pc3_sum_mode
 -- name    : GlobalTheory.PsCo.Pc3.sum_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:03.73117+00:00
 -- url     : https://prove2.me/theorems/5d4526b4-3b98-5cc5-b15c-35eb98a385a9

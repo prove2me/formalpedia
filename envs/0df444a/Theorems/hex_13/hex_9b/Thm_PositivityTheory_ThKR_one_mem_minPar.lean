@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_13.hex_9b.Thm_PositivityTheory_ThKR_one_mem_minPar
+-- name    : PositivityTheory.ThKR.one_mem_minPar
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-04T12:16:58.106707+00:00
+-- url     : https://prove2.me/theorems/139b6687-3d31-53d7-9081-251f7df840c4
+-- title:
+--   Th KR: one mem min Par
+-- statement:
+--   The Th KR construction uses the one mem min Par property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/Reductions/SiegelCore.lean#L52-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/Reductions/SiegelCore.lean#L52-L53
+
+import Definitions.hex_17.hex_9d.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca
+import Definitions.hex_27.hex_62.Def_Development_WeilBound_ThetaLifts_Reductions_SiegelCore
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+noncomputable section
+open NumberField MeasureTheory Matrix Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.AdelicU
+open Formalism.UG (cT)
+open scoped TensorProduct NNReal ENNReal
+open PositivityTheory PositivityTheory.ThKR
+open GlobalTheory.SiegelSet
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+  (σ : E →ₐ[F] E) {n : ℕ} (J : Matrix (Fin n) (Fin n) E) {r : ℕ}
+
+theorem PositivityTheory.ThKR.one_mem_minPar (X : Matrix (Fin n) (Fin r) E) : (1 : GAd σ J) ∈ minPar σ J X := by sorry

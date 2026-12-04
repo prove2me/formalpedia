@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_36.Thm_GlobalTheory_Proof_NarrowJetMoments_sq_ne_neg_g
 -- name    : GlobalTheory.Proof.NarrowJetMoments.sq_ne_neg_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:40:26.045314+00:00
 -- url     : https://prove2.me/theorems/4936b178-c3a8-5a78-bdfd-3a346a6ad391

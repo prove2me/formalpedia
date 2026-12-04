@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_55.Thm_GlobalTheory_BranchBlock_rhoVr_brAt_eq_brStd
 -- name    : GlobalTheory.BranchBlock.rhoVr_brAt_eq_brStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:15:25.270481+00:00
 -- url     : https://prove2.me/theorems/0455c338-fe32-5c78-af41-bce89a31bd63

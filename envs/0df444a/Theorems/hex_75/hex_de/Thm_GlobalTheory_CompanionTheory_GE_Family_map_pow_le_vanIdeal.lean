@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_de.Thm_GlobalTheory_CompanionTheory_GE_Family_map_pow_le_vanIdeal
 -- name    : GlobalTheory.CompanionTheory.GE.Family.map_pow_le_vanIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:19.661281+00:00
 -- url     : https://prove2.me/theorems/75de2bf0-eea6-5652-a6f3-4f437614ff36

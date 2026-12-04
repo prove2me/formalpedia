@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a4.Thm_GlobalTheory_PlaneCartan_swapI_iso
 -- name    : GlobalTheory.PlaneCartan.swapI_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:32:38.434588+00:00
 -- url     : https://prove2.me/theorems/b2a49fda-bb30-5033-93eb-4b37a7e1eb03

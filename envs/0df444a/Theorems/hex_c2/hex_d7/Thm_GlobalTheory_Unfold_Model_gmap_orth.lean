@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d7.Thm_GlobalTheory_Unfold_Model_gmap_orth
 -- name    : GlobalTheory.Unfold.Model.gmap_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:49.838159+00:00
 -- url     : https://prove2.me/theorems/c2d70599-c642-595a-a6fd-7597ee94999a

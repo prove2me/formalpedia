@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7c.Thm_GlobalTheory_RealPar_CoverFactor_dictionary
 -- name    : GlobalTheory.RealPar.CoverFactor.dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:26:58.582597+00:00
 -- url     : https://prove2.me/theorems/2e7c062d-f523-52eb-b76e-19491db5758e

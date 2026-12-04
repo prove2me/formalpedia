@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fe.Thm_Formalism_L2_SG_Pf_Coef_hL_at
 -- name    : Formalism.L2.SG.Pf.Coef.hL_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:18:11.962609+00:00
 -- url     : https://prove2.me/theorems/9ffe560a-cf59-566d-b1f4-859c4842c19f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_GlobalTheory_InvariantLift_core
 -- name    : GlobalTheory.InvariantLift.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:56.209053+00:00
 -- url     : https://prove2.me/theorems/ae033bbb-c22f-56c3-88df-decf59cf8ab6

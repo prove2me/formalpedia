@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_65.Thm_GlobalTheory_MtIn_lvlForm_eig
 -- name    : GlobalTheory.MtIn.lvlForm_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:27.438777+00:00
 -- url     : https://prove2.me/theorems/3965621d-b304-5484-8c2c-b7e5d80f76a7

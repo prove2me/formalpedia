@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f7.Thm_GlobalTheory_Mem_GroupLoc_Crt_mL_eq
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.mL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:57.519124+00:00
 -- url     : https://prove2.me/theorems/15f7b4d3-b700-5426-810a-21b2a397c35d

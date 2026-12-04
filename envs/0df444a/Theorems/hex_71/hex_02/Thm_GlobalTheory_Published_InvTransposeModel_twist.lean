@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_02.Thm_GlobalTheory_Published_InvTransposeModel_twist
 -- name    : GlobalTheory.Published.InvTransposeModel.twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:20.10307+00:00
 -- url     : https://prove2.me/theorems/7102b200-028c-5c74-a7f5-f407d6fc5226

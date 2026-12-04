@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f7.Thm_GlobalTheory_Mem_Col2_MetricTie_shiftOf_lamT
 -- name    : GlobalTheory.Mem.Col2.MetricTie.shiftOf_lamT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:06:05.835194+00:00
 -- url     : https://prove2.me/theorems/b1f76b40-7ddd-5826-9007-b078428404ca

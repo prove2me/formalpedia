@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_58.Thm_GlobalTheory_PeriodTransport_mem_AA_iff
 -- name    : GlobalTheory.PeriodTransport.mem_AA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:26.642586+00:00
 -- url     : https://prove2.me/theorems/f558b76c-8171-5765-9de1-6a185b9ee2c8

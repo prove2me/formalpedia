@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_e1.hex_78.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmL_h_sub_left
+-- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.h_sub_left
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T12:42:08.268413+00:00
+-- url     : https://prove2.me/theorems/e17804e2-d422-5dbb-9bc4-0685673a1eb0
+-- title:
+--   Om L: h sub left
+-- statement:
+--   The Om L construction uses the h sub left property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/FStarOmLocPf.lean#L31-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/FStarOmLocPf.lean#L31-L34
+
+import Mathlib
+import Definitions.hex_a8.hex_09.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmPart
+import Definitions.hex_e5.hex_c4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ScalarFramePfA
+import Definitions.hex_65.hex_47.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarOmLocPf
+import Theorems.hex_04.hex_42.Thm_Formalism_L2_SG_Pf_ScalarFramePf_h_sub_left
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical
+open NumberField Module Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.DataCut
+  Formalism.L2.SG.LsDatumB Formalism.L2.SG.TermLoc Formalism.L2.SG.Pf.PCount Formalism.L2.SG.Pf.FrameGlobalPatching Matrix
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.FrameGlobalPatching Formalism.L2.SG.Pf.FrameGlobalPatching.FStar
+open OmP
+open Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL
+variable {F : Type} [Field F] [ValuativeRel F] [TopologicalSpace F]
+variable {E : Type} [CommRing E] [Algebra F E] [TopologicalSpace E] [MeasurableSpace E]
+variable {M : Loc.Model F E} {V : Type} [AddCommGroup V] [Module E V] (H : Loc.HermSp M V)
+
+theorem Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.h_sub_left (x y z : V) : H.h (x - y) z = H.h x z - H.h y z := by sorry

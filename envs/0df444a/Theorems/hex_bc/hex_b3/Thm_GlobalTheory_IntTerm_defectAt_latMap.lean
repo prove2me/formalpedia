@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b3.Thm_GlobalTheory_IntTerm_defectAt_latMap
 -- name    : GlobalTheory.IntTerm.defectAt_latMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:04.527408+00:00
 -- url     : https://prove2.me/theorems/bcb3cedb-2171-5a8f-9bf8-ef4390dd9e03

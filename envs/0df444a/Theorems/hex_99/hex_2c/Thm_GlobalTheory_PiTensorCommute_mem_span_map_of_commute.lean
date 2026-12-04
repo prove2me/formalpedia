@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2c.Thm_GlobalTheory_PiTensorCommute_mem_span_map_of_commute
 -- name    : GlobalTheory.PiTensorCommute.mem_span_map_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:23:08.516144+00:00
 -- url     : https://prove2.me/theorems/992c1dc9-0b5f-5caf-b29e-151e0c72fc9f

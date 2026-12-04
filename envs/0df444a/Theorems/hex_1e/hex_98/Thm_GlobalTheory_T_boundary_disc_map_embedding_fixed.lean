@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_98.Thm_GlobalTheory_T_boundary_disc_map_embedding_fixed
 -- name    : GlobalTheory.T.boundary_disc_map_embedding_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:53:44.977666+00:00
 -- url     : https://prove2.me/theorems/1e98e040-badd-5c32-bef0-8f012ba80818

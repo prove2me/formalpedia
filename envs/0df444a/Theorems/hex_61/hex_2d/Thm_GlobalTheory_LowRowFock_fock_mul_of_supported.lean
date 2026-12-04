@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2d.Thm_GlobalTheory_LowRowFock_fock_mul_of_supported
 -- name    : GlobalTheory.LowRowFock.fock_mul_of_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:27.86241+00:00
 -- url     : https://prove2.me/theorems/612d9ef4-6466-5a4e-8d16-db8eb8b563fd

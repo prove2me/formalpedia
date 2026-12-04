@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_41.Thm_GlobalTheory_TauUniq_step
 -- name    : GlobalTheory.TauUniq.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:37:44.649016+00:00
 -- url     : https://prove2.me/theorems/94411b8b-93d7-5fac-abfe-cc4720890bee

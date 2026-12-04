@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_88.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_cmpSt_of_cxSt
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.cmpSt_of_cxSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:15.909824+00:00
 -- url     : https://prove2.me/theorems/47885b40-4dfa-561b-a742-e2539d404e74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4e.Thm_GlobalTheory_PlaceInt_exists_ramified_eigenLifts
 -- name    : GlobalTheory.PlaceInt.exists_ramified_eigenLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:45.605743+00:00
 -- url     : https://prove2.me/theorems/644ea7fa-2df7-531d-a0b6-e7674e1beea9

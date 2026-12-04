@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_22.Thm_GlobalTheory_IoExtend_exists_coords
 -- name    : GlobalTheory.IoExtend.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:15.353646+00:00
 -- url     : https://prove2.me/theorems/9322ce83-43f7-5e8e-ab62-a5cabb6d7e85

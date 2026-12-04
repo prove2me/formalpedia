@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_87.Thm_GlobalTheory_OnePlaceFock_fockIp_eq
 -- name    : GlobalTheory.OnePlaceFock.fockIp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:02.833789+00:00
 -- url     : https://prove2.me/theorems/3b874b84-3962-520b-9c9f-b392540b0fbd

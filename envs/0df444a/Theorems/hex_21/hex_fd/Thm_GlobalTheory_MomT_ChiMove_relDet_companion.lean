@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fd.Thm_GlobalTheory_MomT_ChiMove_relDet_companion
 -- name    : GlobalTheory.MomT.ChiMove.relDet_companion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:18.476502+00:00
 -- url     : https://prove2.me/theorems/21fd747e-3819-5bac-941e-908b651e6b45

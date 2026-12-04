@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a3.Thm_GlobalTheory_EtC_KummerStep_of_steps
 -- name    : GlobalTheory.EtC.KummerStep.of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:54.14878+00:00
 -- url     : https://prove2.me/theorems/8ca34944-774b-5557-9965-6f5a21adedc3

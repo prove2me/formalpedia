@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ec.Thm_PositivityTheory_ThKG_Tow_stabEx
 -- name    : PositivityTheory.ThKG.Tow.stabEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:56:40.933039+00:00
 -- url     : https://prove2.me/theorems/49ecc987-9a72-5461-8680-5581ed8156a0

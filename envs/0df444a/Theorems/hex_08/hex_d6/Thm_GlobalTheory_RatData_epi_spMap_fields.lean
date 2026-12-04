@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d6.Thm_GlobalTheory_RatData_epi_spMap_fields
 -- name    : GlobalTheory.RatData.epi_spMap_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:01:19.0431+00:00
 -- url     : https://prove2.me/theorems/08d69bdd-911c-5712-b787-3805ef8c0c58

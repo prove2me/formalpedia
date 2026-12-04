@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_77.Thm_GlobalTheory_Phase_ChangePt_theta_finsum
 -- name    : GlobalTheory.Phase.ChangePt.theta_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:49:56.764149+00:00
 -- url     : https://prove2.me/theorems/1d778f94-8add-5a63-b2fb-8c7f3b8d3017

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b0.Thm_GlobalTheory_RealInd_Stages_exists_refine_nat
 -- name    : GlobalTheory.RealInd.Stages.exists_refine_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:42.561728+00:00
 -- url     : https://prove2.me/theorems/2cb0f10e-0d3d-5dd0-bc26-b4d46f55a0f9

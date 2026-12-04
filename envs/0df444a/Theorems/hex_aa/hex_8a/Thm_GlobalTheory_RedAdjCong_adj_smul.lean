@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8a.Thm_GlobalTheory_RedAdjCong_adj_smul
 -- name    : GlobalTheory.RedAdjCong.adj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:08.717966+00:00
 -- url     : https://prove2.me/theorems/aa8a862b-f462-5014-a575-8455a88422d1

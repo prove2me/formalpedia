@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c7.Thm_GlobalTheory_Mem_R3_Res_isGrp
 -- name    : GlobalTheory.Mem.R3.Res.isGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:33.985563+00:00
 -- url     : https://prove2.me/theorems/c4c75e6c-6910-524b-a6db-85590930a63f

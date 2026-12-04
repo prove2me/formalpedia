@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a6.Thm_GlobalTheory_KapIsom_form_u
 -- name    : GlobalTheory.KapIsom.form_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:16.08604+00:00
 -- url     : https://prove2.me/theorems/21a65353-a621-5b9c-ae93-23713f72392a

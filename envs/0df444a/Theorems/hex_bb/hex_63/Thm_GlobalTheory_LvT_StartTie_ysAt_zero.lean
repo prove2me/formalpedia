@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_GlobalTheory_LvT_StartTie_ysAt_zero
 -- name    : GlobalTheory.LvT.StartTie.ysAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:28.882949+00:00
 -- url     : https://prove2.me/theorems/bb6398bb-96b1-5f33-935c-337485e1e188

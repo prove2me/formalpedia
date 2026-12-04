@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cf.Thm_GroundTheory_ProfCoh_tensorLiftOfAlgHom_eq
 -- name    : GroundTheory.ProfCoh.tensorLiftOfAlgHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:19.645718+00:00
 -- url     : https://prove2.me/theorems/0dcfbffc-ac6f-5d2c-9c8e-384ce5d6fb0a

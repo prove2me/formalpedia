@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f1.Thm_GlobalTheory_LamT_LocClause_evR_scale
 -- name    : GlobalTheory.LamT.LocClause.evR_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:24.686566+00:00
 -- url     : https://prove2.me/theorems/fbf1de69-8de0-5628-9903-46f2fc50bb8f

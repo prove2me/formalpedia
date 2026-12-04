@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b1.Thm_GlobalTheory_Mem_GoodLatFree_ring_span
 -- name    : GlobalTheory.Mem.GoodLatFree.ring_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:48.370332+00:00
 -- url     : https://prove2.me/theorems/f4b1e486-2a97-57d7-8da7-d066fbf50c29

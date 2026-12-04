@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_41.Thm_GlobalTheory_PrismSplit_exists_root_ne
 -- name    : GlobalTheory.PrismSplit.exists_root_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:23.737919+00:00
 -- url     : https://prove2.me/theorems/4641af1e-8048-578a-b0d9-f0864018f8f0

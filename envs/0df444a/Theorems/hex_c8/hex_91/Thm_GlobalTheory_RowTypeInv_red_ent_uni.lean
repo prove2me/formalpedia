@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_91.Thm_GlobalTheory_RowTypeInv_red_ent_uni
 -- name    : GlobalTheory.RowTypeInv.red_ent_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:49.636144+00:00
 -- url     : https://prove2.me/theorems/c8914c09-39a9-5e47-a5ee-f1dd7e8ac36f

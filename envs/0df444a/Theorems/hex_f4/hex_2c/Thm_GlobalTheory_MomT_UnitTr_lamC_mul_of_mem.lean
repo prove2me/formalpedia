@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2c.Thm_GlobalTheory_MomT_UnitTr_lamC_mul_of_mem
 -- name    : GlobalTheory.MomT.UnitTr.lamC_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:24.514424+00:00
 -- url     : https://prove2.me/theorems/f42c11b5-7a7e-5a89-a724-f4ea2879e8b4

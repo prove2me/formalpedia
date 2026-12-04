@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_GlobalTheory_Poinc_Tors_torsion_exhaust_geometric
 -- name    : GlobalTheory.Poinc.Tors.torsion_exhaust_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:41.621291+00:00
 -- url     : https://prove2.me/theorems/c15fadc0-4f8e-56d8-9f17-4c7c8db80f23

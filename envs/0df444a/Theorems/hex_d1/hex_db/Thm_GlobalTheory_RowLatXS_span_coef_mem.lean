@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_db.Thm_GlobalTheory_RowLatXS_span_coef_mem
 -- name    : GlobalTheory.RowLatXS.span_coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:40.634508+00:00
 -- url     : https://prove2.me/theorems/d1dbac7b-7ec9-5560-a219-4f908fe94d8b

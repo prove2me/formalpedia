@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7b.Thm_GroundTheory_Automorphic_GJGlobal_continuous_tsum_ratMat
 -- name    : GroundTheory.Automorphic.GJGlobal.continuous_tsum_ratMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:04.731476+00:00
 -- url     : https://prove2.me/theorems/ac7ba356-c004-5710-80d7-af555df9101d

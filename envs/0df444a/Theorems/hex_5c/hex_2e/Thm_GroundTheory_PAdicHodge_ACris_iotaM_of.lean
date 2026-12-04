@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2e.Thm_GroundTheory_PAdicHodge_ACris_iotaM_of
 -- name    : GroundTheory.PAdicHodge.ACris.iotaM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:59:17.052569+00:00
 -- url     : https://prove2.me/theorems/5c2e58ce-f387-5529-8fad-769b9ba6e12a

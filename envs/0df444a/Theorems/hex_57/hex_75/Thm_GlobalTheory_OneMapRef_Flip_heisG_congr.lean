@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_75.Thm_GlobalTheory_OneMapRef_Flip_heisG_congr
 -- name    : GlobalTheory.OneMapRef.Flip.heisG_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:38.19071+00:00
 -- url     : https://prove2.me/theorems/577591e2-bfcb-5dc4-9319-92ee394ac3b1

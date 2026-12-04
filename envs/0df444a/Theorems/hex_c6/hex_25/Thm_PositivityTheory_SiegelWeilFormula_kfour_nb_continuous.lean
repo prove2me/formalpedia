@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_25.Thm_PositivityTheory_SiegelWeilFormula_kfour_nb_continuous
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.nb_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:50.670901+00:00
 -- url     : https://prove2.me/theorems/c6252ee0-ed21-57ca-8608-a09450e32f5b

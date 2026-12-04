@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f6.Thm_GlobalTheory_Mem_DiscRoot_exists_vieta_two
 -- name    : GlobalTheory.Mem.DiscRoot.exists_vieta_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:40.03348+00:00
 -- url     : https://prove2.me/theorems/d9f6bcbf-7eb0-56bb-8f89-22265756b24d

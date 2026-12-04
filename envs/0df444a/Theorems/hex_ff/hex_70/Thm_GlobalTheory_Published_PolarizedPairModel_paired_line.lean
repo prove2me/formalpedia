@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_70.Thm_GlobalTheory_Published_PolarizedPairModel_paired_line
 -- name    : GlobalTheory.Published.PolarizedPairModel.paired_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:05.597482+00:00
 -- url     : https://prove2.me/theorems/ff704cf1-b64c-5632-8ecb-3a712811ef75

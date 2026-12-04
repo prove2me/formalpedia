@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_75.Thm_GlobalTheory_PsCo_PcdConjLow_C3_rM_eq_sum
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.rM_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:54.302427+00:00
 -- url     : https://prove2.me/theorems/7575009d-37be-5330-afd3-2786ee444965

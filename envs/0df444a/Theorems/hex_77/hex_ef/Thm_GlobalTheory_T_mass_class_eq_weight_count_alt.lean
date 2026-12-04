@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ef.Thm_GlobalTheory_T_mass_class_eq_weight_count_alt
 -- name    : GlobalTheory.T.mass_class_eq_weight_count_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:53:03.759244+00:00
 -- url     : https://prove2.me/theorems/77efa688-5e72-580e-a298-ad684ddcf893

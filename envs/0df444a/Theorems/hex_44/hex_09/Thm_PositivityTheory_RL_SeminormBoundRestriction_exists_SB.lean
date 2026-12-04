@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_09.Thm_PositivityTheory_RL_SeminormBoundRestriction_exists_SB
 -- name    : PositivityTheory.RL.SeminormBoundRestriction.exists_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:00:19.635292+00:00
 -- url     : https://prove2.me/theorems/440967cf-b646-568c-8152-5fb2ba949949

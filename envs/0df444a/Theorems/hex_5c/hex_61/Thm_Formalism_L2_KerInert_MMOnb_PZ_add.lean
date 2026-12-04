@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_Formalism_L2_KerInert_MMOnb_PZ_add
 -- name    : Formalism.L2.KerInert.MMOnb.PZ_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:26.779593+00:00
 -- url     : https://prove2.me/theorems/5c61f29d-ea7a-5a5e-bccf-8e150d1894f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a8.Thm_GlobalTheory_T_parahoric_hecke_sum_term_at_coset
 -- name    : GlobalTheory.T.parahoric_hecke_sum_term_at_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:22.335724+00:00
 -- url     : https://prove2.me/theorems/57a86d03-586d-59cf-9bc3-65f8a138f92e

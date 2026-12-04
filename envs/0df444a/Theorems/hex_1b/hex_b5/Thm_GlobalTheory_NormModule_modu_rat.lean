@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b5.Thm_GlobalTheory_NormModule_modu_rat
 -- name    : GlobalTheory.NormModule.modu_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:11.304092+00:00
 -- url     : https://prove2.me/theorems/1bb59514-9d0e-5966-a1cd-d14350ed9dfd

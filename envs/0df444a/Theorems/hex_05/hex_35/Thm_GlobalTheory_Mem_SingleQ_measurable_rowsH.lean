@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_Mem_SingleQ_measurable_rowsH
 -- name    : GlobalTheory.Mem.SingleQ.measurable_rowsH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:37.391425+00:00
 -- url     : https://prove2.me/theorems/0535efaf-15d1-512d-8280-027ddac4041f

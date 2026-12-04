@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_89.Thm_GlobalTheory_MapLaw_constantCoeff_op
 -- name    : GlobalTheory.MapLaw.constantCoeff_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:29.803283+00:00
 -- url     : https://prove2.me/theorems/5f899ed5-12d3-5203-a4a6-7551708ba3d4

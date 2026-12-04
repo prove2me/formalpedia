@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0d.Thm_GlobalTheory_T_ramificationJumpSum_add_two_mul_differentExponent_le
 -- name    : GlobalTheory.T.ramificationJumpSum_add_two_mul_differentExponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:08.128822+00:00
 -- url     : https://prove2.me/theorems/050dfd89-db2a-5f26-ba4c-f21203cbc4c7

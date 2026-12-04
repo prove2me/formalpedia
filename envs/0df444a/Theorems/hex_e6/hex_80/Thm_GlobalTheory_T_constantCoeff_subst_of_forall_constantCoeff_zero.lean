@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_GlobalTheory_T_constantCoeff_subst_of_forall_constantCoeff_zero
 -- name    : GlobalTheory.T.constantCoeff_subst_of_forall_constantCoeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:43.944954+00:00
 -- url     : https://prove2.me/theorems/e680204c-0924-5bf5-9459-da178d1d0b2a

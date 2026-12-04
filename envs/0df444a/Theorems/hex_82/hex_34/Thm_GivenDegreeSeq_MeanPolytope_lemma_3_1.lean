@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_34.Thm_GivenDegreeSeq_MeanPolytope_lemma_3_1
 -- name    : GivenDegreeSeq.MeanPolytope.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:41.301701+00:00
 -- url     : https://prove2.me/theorems/82342222-0980-42f2-b9d4-bfb4e1ae6f81

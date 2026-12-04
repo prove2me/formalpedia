@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_92.Thm_GlobalTheory_Mem_R3_pins_updS
 -- name    : GlobalTheory.Mem.R3.pins_updS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:17:47.622095+00:00
 -- url     : https://prove2.me/theorems/6e92e957-1212-51a9-8954-05eda5d16bc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b9.Thm_GlobalTheory_LogUniq_eq_zero_of_linear_zero_coboundary_zero_fractions
 -- name    : GlobalTheory.LogUniq.eq_zero_of_linear_zero_coboundary_zero_fractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:52.523319+00:00
 -- url     : https://prove2.me/theorems/dab99fb9-f3bd-56e6-9cd6-9fa19e915b48

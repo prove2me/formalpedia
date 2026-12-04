@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c8.Thm_GlobalTheory_RealCompare_isValueAt_sum
 -- name    : GlobalTheory.RealCompare.isValueAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:35.481327+00:00
 -- url     : https://prove2.me/theorems/72c85204-9a9a-5440-baa1-bfb5e8d37291

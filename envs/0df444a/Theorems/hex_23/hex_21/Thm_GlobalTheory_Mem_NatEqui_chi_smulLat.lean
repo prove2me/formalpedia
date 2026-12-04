@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_21.Thm_GlobalTheory_Mem_NatEqui_chi_smulLat
 -- name    : GlobalTheory.Mem.NatEqui.chi_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:38:49.782859+00:00
 -- url     : https://prove2.me/theorems/23218a39-c699-5e3a-bce8-bc2e7c9548c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ba.Thm_PositivityTheory_ThKEnd_Cusp_LocB_piv_SB
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.piv_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:56.087034+00:00
 -- url     : https://prove2.me/theorems/28ba5965-1ca8-5208-86b6-8cb404963fdc

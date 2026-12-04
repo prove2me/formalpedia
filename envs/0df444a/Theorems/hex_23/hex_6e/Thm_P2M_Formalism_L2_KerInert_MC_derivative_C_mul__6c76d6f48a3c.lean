@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6e.Thm_P2M_Formalism_L2_KerInert_MC_derivative_C_mul__6c76d6f48a3c
 -- name    : P2M_Formalism_L2_KerInert_MC_derivative_C_mul__6c76d6f48a3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:44:33.434487+00:00
 -- url     : https://prove2.me/theorems/236e1fa8-48a2-51c5-9308-222b04b09ee0

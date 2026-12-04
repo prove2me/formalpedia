@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2c.Thm_GlobalTheory_T_ringHom_conj_of_trace_eq_harrisTaylorOrder
 -- name    : GlobalTheory.T.ringHom_conj_of_trace_eq_harrisTaylorOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:40.795363+00:00
 -- url     : https://prove2.me/theorems/0d2c96ce-f5c3-5128-80f3-d95640e99306

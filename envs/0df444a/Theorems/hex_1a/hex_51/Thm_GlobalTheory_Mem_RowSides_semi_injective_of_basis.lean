@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_GlobalTheory_Mem_RowSides_semi_injective_of_basis
 -- name    : GlobalTheory.Mem.RowSides.semi_injective_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:04.163863+00:00
 -- url     : https://prove2.me/theorems/1a51e2fe-9e09-5cbc-8e4c-a7b8c02f5f15

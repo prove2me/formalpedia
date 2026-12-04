@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_05.Thm_GlobalTheory_DownLift_SplitSep_invForms_separate
 -- name    : GlobalTheory.DownLift.SplitSep.invForms_separate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:06:10.290717+00:00
 -- url     : https://prove2.me/theorems/ef055b04-f4a5-5e68-9623-a788018b4790

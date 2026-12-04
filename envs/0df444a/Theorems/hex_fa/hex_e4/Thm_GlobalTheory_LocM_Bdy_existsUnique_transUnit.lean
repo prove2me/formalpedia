@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e4.Thm_GlobalTheory_LocM_Bdy_existsUnique_transUnit
 -- name    : GlobalTheory.LocM.Bdy.existsUnique_transUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:10.787473+00:00
 -- url     : https://prove2.me/theorems/fae4c61d-7f22-58d3-8366-cbace2b8fb1d

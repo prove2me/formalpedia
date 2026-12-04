@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_df.Thm_GlobalTheory_SW_SpanMain_theta_span
 -- name    : GlobalTheory.SW.SpanMain.theta_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:25:50.402598+00:00
 -- url     : https://prove2.me/theorems/20df1cf6-7fd5-5327-a577-d33fa8beaddf

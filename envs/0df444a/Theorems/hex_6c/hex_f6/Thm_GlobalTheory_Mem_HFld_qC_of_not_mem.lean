@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f6.Thm_GlobalTheory_Mem_HFld_qC_of_not_mem
 -- name    : GlobalTheory.Mem.HFld.qC_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:36.171576+00:00
 -- url     : https://prove2.me/theorems/6cf6ac20-82d9-59ee-b470-77745037bcdb

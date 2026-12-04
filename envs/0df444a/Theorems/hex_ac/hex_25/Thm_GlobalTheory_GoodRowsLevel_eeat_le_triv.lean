@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_25.Thm_GlobalTheory_GoodRowsLevel_eeat_le_triv
 -- name    : GlobalTheory.GoodRowsLevel.eeat_le_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:28:30.305726+00:00
 -- url     : https://prove2.me/theorems/ac25453b-4f3d-569e-9f2b-8451bc9210d2

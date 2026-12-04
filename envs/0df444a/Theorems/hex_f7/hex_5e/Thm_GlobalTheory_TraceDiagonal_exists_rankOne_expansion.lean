@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5e.Thm_GlobalTheory_TraceDiagonal_exists_rankOne_expansion
 -- name    : GlobalTheory.TraceDiagonal.exists_rankOne_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:16.381059+00:00
 -- url     : https://prove2.me/theorems/f75ef1ac-85ca-5965-b5d9-1ea9d326c589

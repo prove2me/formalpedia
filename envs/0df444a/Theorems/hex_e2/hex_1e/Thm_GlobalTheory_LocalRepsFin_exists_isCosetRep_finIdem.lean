@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1e.Thm_GlobalTheory_LocalRepsFin_exists_isCosetRep_finIdem
 -- name    : GlobalTheory.LocalRepsFin.exists_isCosetRep_finIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:17.752282+00:00
 -- url     : https://prove2.me/theorems/e21e6d59-f03b-5806-af2e-16cc36595218

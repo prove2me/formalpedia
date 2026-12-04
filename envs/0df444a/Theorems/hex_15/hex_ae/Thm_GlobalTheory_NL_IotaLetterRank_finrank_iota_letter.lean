@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ae.Thm_GlobalTheory_NL_IotaLetterRank_finrank_iota_letter
 -- name    : GlobalTheory.NL.IotaLetterRank.finrank_iota_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:46.992605+00:00
 -- url     : https://prove2.me/theorems/15ae6b86-53f9-528b-b812-92e43fb81d15

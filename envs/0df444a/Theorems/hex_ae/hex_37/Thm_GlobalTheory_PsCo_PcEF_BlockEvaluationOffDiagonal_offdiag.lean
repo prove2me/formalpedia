@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_37.Thm_GlobalTheory_PsCo_PcEF_BlockEvaluationOffDiagonal_offdiag
 -- name    : GlobalTheory.PsCo.PcEF.BlockEvaluationOffDiagonal.offdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:17.723331+00:00
 -- url     : https://prove2.me/theorems/ae373c0e-2a62-5acf-a6b6-e4fe0cf3098e

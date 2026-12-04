@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c0.Thm_P2M_CompanionTheory_WaveGrid_grid__sq_757aab81018a
 -- name    : P2M_CompanionTheory_WaveGrid_grid__sq_757aab81018a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:59.658271+00:00
 -- url     : https://prove2.me/theorems/f9c0c766-81eb-5758-981e-301232db0cf2

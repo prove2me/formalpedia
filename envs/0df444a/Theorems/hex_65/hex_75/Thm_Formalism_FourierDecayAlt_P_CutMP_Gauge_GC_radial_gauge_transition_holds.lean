@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_75.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_radial_gauge_transition_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.radial_gauge_transition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:45:53.788562+00:00
 -- url     : https://prove2.me/theorems/65750c87-beb4-5d59-94b4-ae6aa97cb4b1

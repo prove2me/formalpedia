@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7c.Thm_GlobalTheory_T_exists_finiteEtaleScheme_representing_etaleLevels
 -- name    : GlobalTheory.T.exists_finiteEtaleScheme_representing_etaleLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:08.733949+00:00
 -- url     : https://prove2.me/theorems/b47ce604-3da6-5201-b0ed-b59abbe02631

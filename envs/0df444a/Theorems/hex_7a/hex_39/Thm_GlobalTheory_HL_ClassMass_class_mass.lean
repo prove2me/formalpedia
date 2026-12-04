@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_39.Thm_GlobalTheory_HL_ClassMass_class_mass
 -- name    : GlobalTheory.HL.ClassMass.class_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:45:13.085941+00:00
 -- url     : https://prove2.me/theorems/7a39eb9a-61f4-4d05-a75d-d131b5085218

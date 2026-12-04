@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_18.Thm_GlobalTheory_RecDict_genus_bc_mem_HR
 -- name    : GlobalTheory.RecDict.genus_bc_mem_HR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:55.156722+00:00
 -- url     : https://prove2.me/theorems/4f181121-58e0-5477-b557-d9d11a976f04

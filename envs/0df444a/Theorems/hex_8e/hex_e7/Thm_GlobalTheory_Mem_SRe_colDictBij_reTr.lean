@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e7.Thm_GlobalTheory_Mem_SRe_colDictBij_reTr
 -- name    : GlobalTheory.Mem.SRe.colDictBij_reTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:37.212611+00:00
 -- url     : https://prove2.me/theorems/8ee7349c-da2b-5717-90f2-b2fdea9c232c

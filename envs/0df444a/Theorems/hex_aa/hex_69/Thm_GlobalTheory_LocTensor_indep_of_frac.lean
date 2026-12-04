@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_69.Thm_GlobalTheory_LocTensor_indep_of_frac
 -- name    : GlobalTheory.LocTensor.indep_of_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:52.006462+00:00
 -- url     : https://prove2.me/theorems/aa692080-e6d6-50de-8b89-bc97b9f136b7

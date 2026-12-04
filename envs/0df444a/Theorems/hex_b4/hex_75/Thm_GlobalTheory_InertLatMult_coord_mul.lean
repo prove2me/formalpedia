@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_75.Thm_GlobalTheory_InertLatMult_coord_mul
 -- name    : GlobalTheory.InertLatMult.coord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:16.284201+00:00
 -- url     : https://prove2.me/theorems/b4755765-53cc-5158-b382-99cd1f62436c

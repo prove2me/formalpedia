@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f6.Thm_GlobalTheory_PMon_Gauss_abs_sub_le_of_le_max
 -- name    : GlobalTheory.PMon.Gauss.abs_sub_le_of_le_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:22.533502+00:00
 -- url     : https://prove2.me/theorems/e4f6eb16-1a05-521b-b3bd-aa7fa6994f85

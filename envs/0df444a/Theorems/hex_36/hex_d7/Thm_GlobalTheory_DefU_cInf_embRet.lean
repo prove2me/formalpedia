@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d7.Thm_GlobalTheory_DefU_cInf_embRet
 -- name    : GlobalTheory.DefU.cInf_embRet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:20.21436+00:00
 -- url     : https://prove2.me/theorems/36d77c66-bfa7-5b54-a91d-5c63820d895f

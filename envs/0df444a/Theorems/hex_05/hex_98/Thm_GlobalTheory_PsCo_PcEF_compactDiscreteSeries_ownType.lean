@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_PsCo_PcEF_compactDiscreteSeries_ownType
 -- name    : GlobalTheory.PsCo.PcEF.compactDiscreteSeries_ownType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:46.261509+00:00
 -- url     : https://prove2.me/theorems/05984eaf-8465-51d2-a4b9-9501cd483ec8

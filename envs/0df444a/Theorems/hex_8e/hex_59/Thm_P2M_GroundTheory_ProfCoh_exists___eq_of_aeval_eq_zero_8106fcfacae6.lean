@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_59.Thm_P2M_GroundTheory_ProfCoh_exists___eq_of_aeval_eq_zero_8106fcfacae6
 -- name    : P2M_GroundTheory_ProfCoh_exists___eq_of_aeval_eq_zero_8106fcfacae6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:00.335857+00:00
 -- url     : https://prove2.me/theorems/8e59c6f8-43b2-5b6c-b8db-7082a50dc4a1

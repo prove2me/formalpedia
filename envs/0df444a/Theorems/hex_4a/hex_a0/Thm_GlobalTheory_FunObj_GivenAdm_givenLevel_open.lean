@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a0.Thm_GlobalTheory_FunObj_GivenAdm_givenLevel_open
 -- name    : GlobalTheory.FunObj.GivenAdm.givenLevel_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:15:15.296369+00:00
 -- url     : https://prove2.me/theorems/4aa05175-f235-5200-a4a6-3303d0066593

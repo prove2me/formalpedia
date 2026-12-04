@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_38.Thm_GlobalTheory_PlaneSkewScale_exists_max
 -- name    : GlobalTheory.PlaneSkewScale.exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:50.150193+00:00
 -- url     : https://prove2.me/theorems/eb38fa69-74ef-5e69-aab9-9c9d0b10321e

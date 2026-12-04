@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_15.Thm_GlobalTheory_LowerHecke_exists_lowU_diag_coset
 -- name    : GlobalTheory.LowerHecke.exists_lowU_diag_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:03.778068+00:00
 -- url     : https://prove2.me/theorems/bb159975-171e-55a8-a7a6-6e82232478a3

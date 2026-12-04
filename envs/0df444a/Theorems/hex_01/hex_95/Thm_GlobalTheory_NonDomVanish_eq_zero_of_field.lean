@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_95.Thm_GlobalTheory_NonDomVanish_eq_zero_of_field
 -- name    : GlobalTheory.NonDomVanish.eq_zero_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:27.069918+00:00
 -- url     : https://prove2.me/theorems/019511b2-fdb6-5c29-9f59-f4f85ec207cd

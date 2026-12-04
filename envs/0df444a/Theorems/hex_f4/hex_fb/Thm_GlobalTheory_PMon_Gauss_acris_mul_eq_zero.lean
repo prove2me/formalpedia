@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fb.Thm_GlobalTheory_PMon_Gauss_acris_mul_eq_zero
 -- name    : GlobalTheory.PMon.Gauss.acris_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:54.974732+00:00
 -- url     : https://prove2.me/theorems/f4fb17bb-a2dd-5205-82e5-9d70ebe62fac

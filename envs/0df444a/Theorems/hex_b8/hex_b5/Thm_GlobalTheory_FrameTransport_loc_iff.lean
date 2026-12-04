@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b5.Thm_GlobalTheory_FrameTransport_loc_iff
 -- name    : GlobalTheory.FrameTransport.loc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:01:03.033984+00:00
 -- url     : https://prove2.me/theorems/b8b5905a-b664-557f-9d67-3b421152caab

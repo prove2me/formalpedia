@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8e.Thm_GlobalTheory_NLink_starAD_of_global
 -- name    : GlobalTheory.NLink.starAD_of_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:03.450581+00:00
 -- url     : https://prove2.me/theorems/4c8e033d-42c8-541e-bd32-9fa7615c0a49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_95.Thm_GlobalTheory_Ex_OneGen_basis_at_trait
 -- name    : GlobalTheory.Ex.OneGen.basis_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:30:31.48155+00:00
 -- url     : https://prove2.me/theorems/2995befd-1d0b-5f43-ad86-8b8b866e209e

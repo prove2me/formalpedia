@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4d.Thm_GlobalTheory_SymCocycleMV_smul_eq_zero_of_not_dvd
 -- name    : GlobalTheory.SymCocycleMV.smul_eq_zero_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:13.058695+00:00
 -- url     : https://prove2.me/theorems/664dee20-4f85-5253-8692-de8124580e1e

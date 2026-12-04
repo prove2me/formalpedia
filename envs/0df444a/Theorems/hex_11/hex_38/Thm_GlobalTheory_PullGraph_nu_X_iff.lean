@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_GlobalTheory_PullGraph_nu_X_iff
 -- name    : GlobalTheory.PullGraph.nu_X_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:15.546482+00:00
 -- url     : https://prove2.me/theorems/11383730-fb6d-56cb-9d42-4336ae401cff

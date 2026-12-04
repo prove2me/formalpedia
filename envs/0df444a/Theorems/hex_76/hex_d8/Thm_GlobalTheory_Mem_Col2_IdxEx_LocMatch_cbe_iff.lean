@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GlobalTheory_Mem_Col2_IdxEx_LocMatch_cbe_iff
 -- name    : GlobalTheory.Mem.Col2.IdxEx.LocMatch.cbe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:23.306474+00:00
 -- url     : https://prove2.me/theorems/76d8f28f-f859-52cd-b3e2-95adb306bc60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7c.Thm_GlobalTheory_T_isUnit_block_det_of_conj_lower
 -- name    : GlobalTheory.T.isUnit_block_det_of_conj_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:01.392502+00:00
 -- url     : https://prove2.me/theorems/7d7c54bb-241b-57b6-b539-235a92d547b3

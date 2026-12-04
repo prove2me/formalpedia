@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_30.Thm_GlobalTheory_EtaleCompletionLift_exists_extension_of_surjective
 -- name    : GlobalTheory.EtaleCompletionLift.exists_extension_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:41:50.043909+00:00
 -- url     : https://prove2.me/theorems/4d302a30-d6f7-50f3-ae60-c5f9450ec718

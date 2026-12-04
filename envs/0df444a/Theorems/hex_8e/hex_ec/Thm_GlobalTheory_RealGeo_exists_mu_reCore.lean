@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_RealGeo_exists_mu_reCore
 -- name    : GlobalTheory.RealGeo.exists_mu_reCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:26.785626+00:00
 -- url     : https://prove2.me/theorems/8eecae50-d53f-56a0-ad92-1fb09c22b41d

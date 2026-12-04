@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_TrivialModel_exists_model_of_rank_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.TrivialModel.exists_model_of_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:59.865647+00:00
 -- url     : https://prove2.me/theorems/dd1bbcd9-a953-58cf-8a2b-514ff30da4fd

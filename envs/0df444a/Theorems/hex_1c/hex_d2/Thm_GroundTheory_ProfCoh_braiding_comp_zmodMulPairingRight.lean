@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d2.Thm_GroundTheory_ProfCoh_braiding_comp_zmodMulPairingRight
 -- name    : GroundTheory.ProfCoh.braiding_comp_zmodMulPairingRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:43.168485+00:00
 -- url     : https://prove2.me/theorems/1cd2c2f1-5151-5685-befd-4bafa849cc46

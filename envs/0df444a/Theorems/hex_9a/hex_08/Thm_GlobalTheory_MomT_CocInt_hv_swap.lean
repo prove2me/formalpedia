@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_08.Thm_GlobalTheory_MomT_CocInt_hv_swap
 -- name    : GlobalTheory.MomT.CocInt.hv_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:36.553337+00:00
 -- url     : https://prove2.me/theorems/9a08d4c6-6417-525b-b0aa-efb9b32718db

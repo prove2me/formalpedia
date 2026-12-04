@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_71.Thm_UpperTheory_Lit_Car_lgPst
 -- name    : UpperTheory.Lit.Car.lgPst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:32:50.73548+00:00
 -- url     : https://prove2.me/theorems/1e71abd9-9590-55a8-8e4a-663786a3da19

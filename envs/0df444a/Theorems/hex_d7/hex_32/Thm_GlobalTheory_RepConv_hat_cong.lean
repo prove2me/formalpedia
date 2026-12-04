@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_32.Thm_GlobalTheory_RepConv_hat_cong
 -- name    : GlobalTheory.RepConv.hat_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:51.297794+00:00
 -- url     : https://prove2.me/theorems/d7320582-0fee-548d-81cc-9fe497251c4d

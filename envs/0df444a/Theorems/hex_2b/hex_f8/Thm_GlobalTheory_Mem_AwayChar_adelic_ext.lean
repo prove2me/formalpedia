@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f8.Thm_GlobalTheory_Mem_AwayChar_adelic_ext
 -- name    : GlobalTheory.Mem.AwayChar.adelic_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:03.494827+00:00
 -- url     : https://prove2.me/theorems/2bf843ff-6f7d-5c92-b4d7-b5928c40b849

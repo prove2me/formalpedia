@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_11.Thm_PI_HwFix_Line_hwFixedLine_main
 -- name    : PI.HwFix.Line.hwFixedLine_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:58:59.346311+00:00
 -- url     : https://prove2.me/theorems/c4118a32-f8d1-44a2-a338-3489936212aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_39.Thm_GlobalTheory_BSP_TopBasis_eq_zero_of_c_eq_zero
 -- name    : GlobalTheory.BSP.TopBasis.eq_zero_of_c_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:51.173505+00:00
 -- url     : https://prove2.me/theorems/ad39ad29-63e4-5a71-8caa-081e634daa20

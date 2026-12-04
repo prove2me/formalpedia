@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9a.Thm_GlobalTheory_QLog_FrobQL_in_map
 -- name    : GlobalTheory.QLog.FrobQL.in_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:23.333677+00:00
 -- url     : https://prove2.me/theorems/8f9a49e8-c7d6-5a21-bb62-f4c4fa7773a4

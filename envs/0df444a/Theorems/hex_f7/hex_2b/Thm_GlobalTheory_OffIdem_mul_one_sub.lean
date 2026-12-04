@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2b.Thm_GlobalTheory_OffIdem_mul_one_sub
 -- name    : GlobalTheory.OffIdem.mul_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:18.19748+00:00
 -- url     : https://prove2.me/theorems/f72b677d-60a7-5827-8c01-c544c9f8fb4e

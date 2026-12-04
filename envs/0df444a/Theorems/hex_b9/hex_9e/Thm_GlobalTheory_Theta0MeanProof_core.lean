@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9e.Thm_GlobalTheory_Theta0MeanProof_core
 -- name    : GlobalTheory.Theta0MeanProof.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:59:40.161324+00:00
 -- url     : https://prove2.me/theorems/b99e5080-f918-50aa-90f8-d420627e78d0

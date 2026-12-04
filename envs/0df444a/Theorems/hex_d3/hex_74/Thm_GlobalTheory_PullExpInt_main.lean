@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_74.Thm_GlobalTheory_PullExpInt_main
 -- name    : GlobalTheory.PullExpInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:08.755532+00:00
 -- url     : https://prove2.me/theorems/d374d8f3-6945-5025-8ad2-5fe90017373f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_Formalism_L2_KerInert_MMOnb_hYY_smul_left
 -- name    : Formalism.L2.KerInert.MMOnb.hYY_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:11.917138+00:00
 -- url     : https://prove2.me/theorems/28a2e983-19e1-5c36-8e9c-bc010cf7b246

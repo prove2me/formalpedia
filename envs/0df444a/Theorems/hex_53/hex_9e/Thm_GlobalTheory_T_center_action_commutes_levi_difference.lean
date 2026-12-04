@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9e.Thm_GlobalTheory_T_center_action_commutes_levi_difference
 -- name    : GlobalTheory.T.center_action_commutes_levi_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:32:31.113623+00:00
 -- url     : https://prove2.me/theorems/539e0d3e-d4bb-59c5-b6a7-5b347f2c0aec

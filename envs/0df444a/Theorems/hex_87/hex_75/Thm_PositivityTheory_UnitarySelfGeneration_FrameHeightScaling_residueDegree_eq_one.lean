@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_75.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_residueDegree_eq_one
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.residueDegree_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:46.786786+00:00
 -- url     : https://prove2.me/theorems/87753ba8-9447-5e29-8b44-f5f514b32d67

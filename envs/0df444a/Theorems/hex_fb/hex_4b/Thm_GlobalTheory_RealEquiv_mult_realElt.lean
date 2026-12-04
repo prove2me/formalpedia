@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_4b.Thm_GlobalTheory_RealEquiv_mult_realElt
 -- name    : GlobalTheory.RealEquiv.mult_realElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:34:28.365214+00:00
 -- url     : https://prove2.me/theorems/fb4be120-0171-5bbb-98a6-c3a4d44e7be0

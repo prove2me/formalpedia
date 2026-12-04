@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a9.Thm_GlobalTheory_MemLevRed_mem_lev_of_reductions
 -- name    : GlobalTheory.MemLevRed.mem_lev_of_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:05.625147+00:00
 -- url     : https://prove2.me/theorems/bea9f941-df61-56d9-8454-749d679865c7

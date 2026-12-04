@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_74.Thm_GlobalTheory_CompanionTheory_Ar_Sl_frame_fn_existsUnique
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.frame_fn_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:19:56.348027+00:00
 -- url     : https://prove2.me/theorems/b97463fd-6f47-566c-92d6-78db73b1418b

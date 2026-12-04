@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_31.Thm_GlobalTheory_LevFinCong_isOpen_comap_Kg
 -- name    : GlobalTheory.LevFinCong.isOpen_comap_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:32.325734+00:00
 -- url     : https://prove2.me/theorems/2431e210-c624-575a-8718-d23f570d3e2e

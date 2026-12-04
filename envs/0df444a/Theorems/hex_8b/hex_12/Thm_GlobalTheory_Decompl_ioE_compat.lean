@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_GlobalTheory_Decompl_ioE_compat
 -- name    : GlobalTheory.Decompl.ioE_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:00:44.800415+00:00
 -- url     : https://prove2.me/theorems/8b127051-0b3d-5eed-9d8d-e18c6976dd85

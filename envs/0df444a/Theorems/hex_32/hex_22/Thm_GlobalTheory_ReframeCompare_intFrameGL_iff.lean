@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_22.Thm_GlobalTheory_ReframeCompare_intFrameGL_iff
 -- name    : GlobalTheory.ReframeCompare.intFrameGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:25.985771+00:00
 -- url     : https://prove2.me/theorems/3222498d-772c-5652-8141-db1a116dd670

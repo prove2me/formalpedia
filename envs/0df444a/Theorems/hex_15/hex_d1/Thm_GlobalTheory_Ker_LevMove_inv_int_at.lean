@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d1.Thm_GlobalTheory_Ker_LevMove_inv_int_at
 -- name    : GlobalTheory.Ker.LevMove.inv_int_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:12.438487+00:00
 -- url     : https://prove2.me/theorems/15d1cd8c-4806-5a8d-b6d4-60c7d9177cfa

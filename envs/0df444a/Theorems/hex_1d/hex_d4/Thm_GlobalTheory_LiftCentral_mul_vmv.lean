@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d4.Thm_GlobalTheory_LiftCentral_mul_vmv
 -- name    : GlobalTheory.LiftCentral.mul_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:26.235892+00:00
 -- url     : https://prove2.me/theorems/1dd4e9af-5930-5e9c-8557-f4544482b6e3

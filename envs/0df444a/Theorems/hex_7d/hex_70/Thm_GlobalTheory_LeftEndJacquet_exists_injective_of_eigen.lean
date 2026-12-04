@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_70.Thm_GlobalTheory_LeftEndJacquet_exists_injective_of_eigen
 -- name    : GlobalTheory.LeftEndJacquet.exists_injective_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:30.058491+00:00
 -- url     : https://prove2.me/theorems/7d700cce-2646-5f3d-8abd-98ca5147e373

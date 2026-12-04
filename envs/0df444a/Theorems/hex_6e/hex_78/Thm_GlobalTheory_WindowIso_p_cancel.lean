@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_78.Thm_GlobalTheory_WindowIso_p_cancel
 -- name    : GlobalTheory.WindowIso.p_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:08.332618+00:00
 -- url     : https://prove2.me/theorems/6e782839-065e-5f17-830a-ddc157da1163

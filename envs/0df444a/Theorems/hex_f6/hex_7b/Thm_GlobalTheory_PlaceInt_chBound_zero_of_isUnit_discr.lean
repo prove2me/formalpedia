@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7b.Thm_GlobalTheory_PlaceInt_chBound_zero_of_isUnit_discr
 -- name    : GlobalTheory.PlaceInt.chBound_zero_of_isUnit_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:30.593064+00:00
 -- url     : https://prove2.me/theorems/f67bca36-5f65-54b5-bc6a-761d194879f9

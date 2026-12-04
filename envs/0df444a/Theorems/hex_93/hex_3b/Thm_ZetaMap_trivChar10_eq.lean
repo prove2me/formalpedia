@@ -5,7 +5,7 @@
 -- created : 2026-12-02T03:40:59.874176+00:00
 -- url     : https://prove2.me/theorems/933b06ba-75bf-5ba9-9aae-f5e8cfcb915f
 -- title:
---   The same identity for every $s\ne1$
+--   The same identity for every s other than 1
 -- statement:
 --   For every complex $s\ne1$: $L(\mathbf 1_{10},s)=(1-2^{-s})(1-5^{-s})\,\zeta(s)$, where $\mathbf 1_{10}$ is the trivial character mod $10$ and $L$ is analytically continued.
 -- source:

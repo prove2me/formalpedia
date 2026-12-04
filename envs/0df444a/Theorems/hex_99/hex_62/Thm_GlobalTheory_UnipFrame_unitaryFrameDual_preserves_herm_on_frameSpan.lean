@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_62.Thm_GlobalTheory_UnipFrame_unitaryFrameDual_preserves_herm_on_frameSpan
 -- name    : GlobalTheory.UnipFrame.unitaryFrameDual_preserves_herm_on_frameSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:29.233671+00:00
 -- url     : https://prove2.me/theorems/9962a7a7-a154-5d32-94f7-91e94ce1a7e8

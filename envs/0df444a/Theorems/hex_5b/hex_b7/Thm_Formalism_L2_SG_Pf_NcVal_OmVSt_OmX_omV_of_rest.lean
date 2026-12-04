@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b7.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmX_omV_of_rest
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmX.omV_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:37:48.790906+00:00
 -- url     : https://prove2.me/theorems/5bb77c28-e6fc-5fa4-b0ab-988a899b217a

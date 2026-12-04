@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ce.Thm_GlobalTheory_QLog_SubstDiff_euler_prod_mem
 -- name    : GlobalTheory.QLog.SubstDiff.euler_prod_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:04.324422+00:00
 -- url     : https://prove2.me/theorems/82ce885d-d7ce-5bcb-bfe3-6f2782f926b7

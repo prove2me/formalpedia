@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_03.Thm_GlobalTheory_PMon_Gauss_continuousOn_gC
 -- name    : GlobalTheory.PMon.Gauss.continuousOn_gC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:38.972485+00:00
 -- url     : https://prove2.me/theorems/1703e83a-3497-5ce7-be53-62dd3c9ffb64

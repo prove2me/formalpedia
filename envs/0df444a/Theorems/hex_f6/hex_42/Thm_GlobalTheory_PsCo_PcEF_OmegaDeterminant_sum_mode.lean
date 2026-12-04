@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_42.Thm_GlobalTheory_PsCo_PcEF_OmegaDeterminant_sum_mode
 -- name    : GlobalTheory.PsCo.PcEF.OmegaDeterminant.sum_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:02.712479+00:00
 -- url     : https://prove2.me/theorems/f642f35a-d3b3-515b-b59a-99eee7889837

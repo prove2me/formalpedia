@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_30.Thm_GlobalTheory_LvT_Built_KerExt_exists_cplx
 -- name    : GlobalTheory.LvT.Built.KerExt.exists_cplx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:36.283664+00:00
 -- url     : https://prove2.me/theorems/6c305b08-9428-5bd7-8474-0c14a48ddb0d

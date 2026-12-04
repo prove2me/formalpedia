@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_62.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_isFrob_wild_mul
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.isFrob_wild_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:57.745248+00:00
 -- url     : https://prove2.me/theorems/94629cb1-a380-57c0-b72b-a8db572370db

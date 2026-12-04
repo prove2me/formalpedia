@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a4.Thm_GlobalTheory_T_adelicUnitaryComponentAtPlace_laws
 -- name    : GlobalTheory.T.adelicUnitaryComponentAtPlace_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:23:05.793631+00:00
 -- url     : https://prove2.me/theorems/68a46d8a-4fa8-59c7-93e6-af5802ab0d30

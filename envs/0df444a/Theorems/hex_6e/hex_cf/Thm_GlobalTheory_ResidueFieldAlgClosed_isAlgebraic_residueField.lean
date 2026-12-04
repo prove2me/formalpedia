@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cf.Thm_GlobalTheory_ResidueFieldAlgClosed_isAlgebraic_residueField
 -- name    : GlobalTheory.ResidueFieldAlgClosed.isAlgebraic_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:19.763953+00:00
 -- url     : https://prove2.me/theorems/6ecf2f37-db97-5cd6-8bb0-24f4fafea944

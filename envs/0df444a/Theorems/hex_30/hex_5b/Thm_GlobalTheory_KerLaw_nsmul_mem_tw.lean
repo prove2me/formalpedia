@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5b.Thm_GlobalTheory_KerLaw_nsmul_mem_tw
 -- name    : GlobalTheory.KerLaw.nsmul_mem_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:30.023946+00:00
 -- url     : https://prove2.me/theorems/305bdebf-3460-5847-a22e-fdd3fd7afd8d

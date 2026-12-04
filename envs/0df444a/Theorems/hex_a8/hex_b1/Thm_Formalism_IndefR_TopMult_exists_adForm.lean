@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b1.Thm_Formalism_IndefR_TopMult_exists_adForm
 -- name    : Formalism.IndefR.TopMult.exists_adForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:36.738142+00:00
 -- url     : https://prove2.me/theorems/a8b16c32-5b24-5cb6-a7ce-b70ecf0f97b7

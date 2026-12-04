@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_46.Thm_GlobalTheory_PowQuotient_comp_prod
 -- name    : GlobalTheory.PowQuotient.comp_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:39.631665+00:00
 -- url     : https://prove2.me/theorems/ec46610b-15a1-5ccb-b44d-076698919b57

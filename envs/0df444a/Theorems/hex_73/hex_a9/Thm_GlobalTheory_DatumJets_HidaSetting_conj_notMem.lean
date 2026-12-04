@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a9.Thm_GlobalTheory_DatumJets_HidaSetting_conj_notMem
 -- name    : GlobalTheory.DatumJets.HidaSetting.conj_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:12.289092+00:00
 -- url     : https://prove2.me/theorems/73a96572-1034-5932-bd71-52e39b3bda87

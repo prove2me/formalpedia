@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_84.Thm_GlobalTheory_T_exists_constant_integral_arc_frames
 -- name    : GlobalTheory.T.exists_constant_integral_arc_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:50.452824+00:00
 -- url     : https://prove2.me/theorems/5c84a337-a621-54f4-baa8-d5ed352b28f9

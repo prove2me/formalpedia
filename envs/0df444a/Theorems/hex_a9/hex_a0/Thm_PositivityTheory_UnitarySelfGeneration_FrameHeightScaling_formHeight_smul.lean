@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a0.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_formHeight_smul
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.formHeight_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:20.584123+00:00
 -- url     : https://prove2.me/theorems/a9a03a23-28c1-5fe8-a776-a260febc50ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b7.Thm_GlobalTheory_InertLift_compAt_lift_same
 -- name    : GlobalTheory.InertLift.compAt_lift_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:19.486488+00:00
 -- url     : https://prove2.me/theorems/ecb7f45c-02a5-5cdd-bbec-4c19f16f5824

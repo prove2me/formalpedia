@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7c.Thm_GlobalTheory_Unfold_Model_one_mem_stabY
 -- name    : GlobalTheory.Unfold.Model.one_mem_stabY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:32:48.971137+00:00
 -- url     : https://prove2.me/theorems/897cde68-be03-5111-bb15-5685358f04a8

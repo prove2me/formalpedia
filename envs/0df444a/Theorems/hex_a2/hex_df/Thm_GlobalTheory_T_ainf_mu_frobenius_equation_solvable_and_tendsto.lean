@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_df.Thm_GlobalTheory_T_ainf_mu_frobenius_equation_solvable_and_tendsto
 -- name    : GlobalTheory.T.ainf_mu_frobenius_equation_solvable_and_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:38.516852+00:00
 -- url     : https://prove2.me/theorems/a2df0bb5-b655-5a81-978c-74e49df262a0

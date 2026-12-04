@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a1.Thm_GlobalTheory_MtIn_GenOff_mem_iff_of_conj
 -- name    : GlobalTheory.MtIn.GenOff.mem_iff_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:11.380844+00:00
 -- url     : https://prove2.me/theorems/d1a13cbe-e0e3-5af4-9ccd-5e86a01f4d3a

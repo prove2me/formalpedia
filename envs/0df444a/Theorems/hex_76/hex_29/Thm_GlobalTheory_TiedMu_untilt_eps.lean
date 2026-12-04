@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_29.Thm_GlobalTheory_TiedMu_untilt_eps
 -- name    : GlobalTheory.TiedMu.untilt_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:22.374045+00:00
 -- url     : https://prove2.me/theorems/76296212-12df-590e-a92d-1a7ee5e9e1b3

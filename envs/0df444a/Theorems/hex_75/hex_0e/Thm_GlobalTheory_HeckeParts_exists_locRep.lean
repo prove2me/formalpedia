@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0e.Thm_GlobalTheory_HeckeParts_exists_locRep
 -- name    : GlobalTheory.HeckeParts.exists_locRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:50.712593+00:00
 -- url     : https://prove2.me/theorems/750e726e-e23e-553b-ab22-b2946877ec32

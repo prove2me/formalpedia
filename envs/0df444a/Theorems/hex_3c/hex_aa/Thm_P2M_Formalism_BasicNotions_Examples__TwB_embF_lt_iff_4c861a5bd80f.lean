@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_aa.Thm_P2M_Formalism_BasicNotions_Examples__TwB_embF_lt_iff_4c861a5bd80f
 -- name    : P2M_Formalism_BasicNotions_Examples__TwB_embF_lt_iff_4c861a5bd80f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:20.410611+00:00
 -- url     : https://prove2.me/theorems/3caaa977-8959-566c-b41f-b4ff637aac83

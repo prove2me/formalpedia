@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7e.Thm_GlobalTheory_Mem_Num_Chosen_top_ex
 -- name    : GlobalTheory.Mem.Num.Chosen.top_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:58.362331+00:00
 -- url     : https://prove2.me/theorems/207e8d30-2707-521b-852f-328bc82882ef

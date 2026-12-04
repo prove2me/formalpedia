@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d6.Thm_GlobalTheory_UPel_HT_Hecke_harrisTaylor_heckeMap_comp_forgetLevel_general
 -- name    : GlobalTheory.UPel.HT.Hecke.harrisTaylor_heckeMap_comp_forgetLevel_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:01:38.840799+00:00
 -- url     : https://prove2.me/theorems/3fd62a88-8df8-5990-b3d7-cabcf7818a87

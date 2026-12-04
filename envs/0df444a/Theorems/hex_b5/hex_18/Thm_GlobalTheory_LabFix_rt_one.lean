@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_18.Thm_GlobalTheory_LabFix_rt_one
 -- name    : GlobalTheory.LabFix.rt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:50.180036+00:00
 -- url     : https://prove2.me/theorems/b5188f28-ad78-5043-bb51-13e86c9c3ab8

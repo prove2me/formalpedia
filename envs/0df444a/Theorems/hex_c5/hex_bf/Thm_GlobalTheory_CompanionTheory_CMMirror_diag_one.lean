@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bf.Thm_GlobalTheory_CompanionTheory_CMMirror_diag_one
 -- name    : GlobalTheory.CompanionTheory.CMMirror.diag_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:40.156309+00:00
 -- url     : https://prove2.me/theorems/c5bfdf9b-1e86-54c4-a723-4be117654838

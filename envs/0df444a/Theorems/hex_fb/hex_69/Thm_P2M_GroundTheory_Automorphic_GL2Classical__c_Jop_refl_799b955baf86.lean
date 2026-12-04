@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_69.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_Jop_refl_799b955baf86
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_Jop_refl_799b955baf86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:18.735671+00:00
 -- url     : https://prove2.me/theorems/fb69ffaf-132b-5ce0-a8c8-11de1410957d

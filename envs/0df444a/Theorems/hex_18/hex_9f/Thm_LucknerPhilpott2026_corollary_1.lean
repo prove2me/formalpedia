@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:03:36.513184+00:00
 -- url     : https://prove2.me/theorems/189f83ec-3d14-5176-8a59-6bb859403029
 -- title:
---   Luckner–Philpott Corollary 1: infinitely many prime Sierpiński numbers in a progression
+--   Luckner and Philpott Corollary 1: infinitely many prime Sierpiński numbers in a progression
 -- statement:
 --   There are infinitely many primes $p=36893488147419103230\,m+10691053702625738573$ ($m\ge0$) that are Sierpiński numbers, i.e. odd with $p\cdot2^n+1$ composite for every $n\ge0$.
 --

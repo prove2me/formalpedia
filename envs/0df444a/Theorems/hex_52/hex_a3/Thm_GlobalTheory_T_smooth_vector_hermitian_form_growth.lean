@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_GlobalTheory_T_smooth_vector_hermitian_form_growth
 -- name    : GlobalTheory.T.smooth_vector_hermitian_form_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:04:32.502086+00:00
 -- url     : https://prove2.me/theorems/52a307ba-b525-576b-b2f4-54dae28b4525

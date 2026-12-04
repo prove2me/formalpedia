@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6c.Thm_GlobalTheory_Per_DdREqDcris_mulVdR_one
 -- name    : GlobalTheory.Per.DdREqDcris.mulVdR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:27.071586+00:00
 -- url     : https://prove2.me/theorems/146c61fd-bf46-52ee-9bf1-f98691a6d580

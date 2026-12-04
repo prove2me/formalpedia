@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f4.Thm_UpperTheory_TP_RP_hasSum_of_mem_span
 -- name    : UpperTheory.TP.RP.hasSum_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:09:57.495493+00:00
 -- url     : https://prove2.me/theorems/e0f4f8ec-9a44-55e2-a353-f0ca1051aaae

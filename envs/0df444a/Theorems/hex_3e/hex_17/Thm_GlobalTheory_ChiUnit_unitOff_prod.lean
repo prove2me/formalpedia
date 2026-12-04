@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_17.Thm_GlobalTheory_ChiUnit_unitOff_prod
 -- name    : GlobalTheory.ChiUnit.unitOff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:55:00.54565+00:00
 -- url     : https://prove2.me/theorems/3e17b2dc-67fa-5db5-b9fb-132ff51150c8

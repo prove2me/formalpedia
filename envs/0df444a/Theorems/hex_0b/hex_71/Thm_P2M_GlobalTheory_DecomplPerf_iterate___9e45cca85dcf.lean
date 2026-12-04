@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_71.Thm_P2M_GlobalTheory_DecomplPerf_iterate___9e45cca85dcf
 -- name    : P2M_GlobalTheory_DecomplPerf_iterate___9e45cca85dcf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:33.587522+00:00
 -- url     : https://prove2.me/theorems/0b715799-af28-5339-8bdf-a94ebb9d1b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9d.Thm_GlobalTheory_Met_detWeight_ofWeight
 -- name    : GlobalTheory.Met.detWeight_ofWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:10.780259+00:00
 -- url     : https://prove2.me/theorems/fc9dccb2-fcb0-5f47-bcc8-809d47d0cb00

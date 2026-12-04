@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0f.Thm_GlobalTheory_LabLaws_labTame_of_labTie
 -- name    : GlobalTheory.LabLaws.labTame_of_labTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:20.062042+00:00
 -- url     : https://prove2.me/theorems/c90f18ca-e9bc-5339-bc1c-f544d87006d5

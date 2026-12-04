@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_51.Thm_GlobalTheory_QhtUnip_heis_rel_of_unit
 -- name    : GlobalTheory.QhtUnip.heis_rel_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:27.267735+00:00
 -- url     : https://prove2.me/theorems/4e517b95-0129-5c4b-9faf-ade50d6ac448

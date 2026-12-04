@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_GlobalTheory_Mem_ColAd_dep_succ_le
 -- name    : GlobalTheory.Mem.ColAd.dep_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:35.359487+00:00
 -- url     : https://prove2.me/theorems/fc51ff39-0293-5308-9a0e-e145f4e3b2f8

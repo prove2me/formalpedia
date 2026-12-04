@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_GlobalTheory_BCT_GoodInt_eventually_mem_KGL
 -- name    : GlobalTheory.BCT.GoodInt.eventually_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:44.962488+00:00
 -- url     : https://prove2.me/theorems/ed844c5b-09a0-5f58-a78b-7180b37df36d

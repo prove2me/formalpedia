@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a7.Thm_Formalism_MainNotions_GappedMultiplicityBounds_theorem_three_of_weyl_gapped_multiplicity
 -- name    : Formalism.MainNotions.GappedMultiplicityBounds.theorem_three_of_weyl_gapped_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:18.13621+00:00
 -- url     : https://prove2.me/theorems/22a766fc-be73-5b75-b36d-0bbf87c8bfe4

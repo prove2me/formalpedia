@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3e.Thm_GlobalTheory_CrysAnn_cocycle_crys_add_ann
 -- name    : GlobalTheory.CrysAnn.cocycle_crys_add_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:07:43.812127+00:00
 -- url     : https://prove2.me/theorems/643edea1-c900-5334-b662-9f9f7a5234e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b5.Thm_PositivityTheory_Rg_Rs_dich_of
 -- name    : PositivityTheory.Rg.Rs.dich_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:34:08.293196+00:00
 -- url     : https://prove2.me/theorems/ecb552a3-d966-52b0-ae76-fdce06f95819

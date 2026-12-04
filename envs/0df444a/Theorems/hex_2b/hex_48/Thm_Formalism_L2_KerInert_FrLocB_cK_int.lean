@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_48.Thm_Formalism_L2_KerInert_FrLocB_cK_int
 -- name    : Formalism.L2.KerInert.FrLocB.cK_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:29.785316+00:00
 -- url     : https://prove2.me/theorems/2b485a6b-c4d2-5be4-8862-0c9664a2e3d9

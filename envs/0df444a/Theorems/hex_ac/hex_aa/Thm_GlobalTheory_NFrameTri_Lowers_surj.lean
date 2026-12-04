@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_aa.Thm_GlobalTheory_NFrameTri_Lowers_surj
 -- name    : GlobalTheory.NFrameTri.Lowers.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:49.699568+00:00
 -- url     : https://prove2.me/theorems/acaaaa96-c0f0-58df-971e-4a99c85723b0

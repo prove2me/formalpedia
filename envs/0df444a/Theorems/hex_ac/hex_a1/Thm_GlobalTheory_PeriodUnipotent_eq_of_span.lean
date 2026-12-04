@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a1.Thm_GlobalTheory_PeriodUnipotent_eq_of_span
 -- name    : GlobalTheory.PeriodUnipotent.eq_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:15.860495+00:00
 -- url     : https://prove2.me/theorems/aca18946-b2f8-5b97-8be8-d5a8f2bbed0f

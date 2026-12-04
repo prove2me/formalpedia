@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_57.Thm_GlobalTheory_Mem_Col2_DilPt_hasRes_lt_one
 -- name    : GlobalTheory.Mem.Col2.DilPt.hasRes_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:54:10.562731+00:00
 -- url     : https://prove2.me/theorems/e95793cf-3184-55db-af13-680bd216dfaa

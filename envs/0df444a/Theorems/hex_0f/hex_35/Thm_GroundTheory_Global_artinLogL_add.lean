@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_35.Thm_GroundTheory_Global_artinLogL_add
 -- name    : GroundTheory.Global.artinLogL_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:55.880552+00:00
 -- url     : https://prove2.me/theorems/0f352a6d-4953-5691-92fa-dd7bf3d0352a

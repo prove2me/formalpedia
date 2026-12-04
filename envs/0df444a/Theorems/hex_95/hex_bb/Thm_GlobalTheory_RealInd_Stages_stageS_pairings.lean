@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bb.Thm_GlobalTheory_RealInd_Stages_stageS_pairings
 -- name    : GlobalTheory.RealInd.Stages.stageS_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:46.157656+00:00
 -- url     : https://prove2.me/theorems/95bb0319-e3b8-509f-ac19-374e13d5c61c

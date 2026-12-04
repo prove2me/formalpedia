@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_df.Thm_GlobalTheory_T_sphericalHecke_scalar_on_spherical_vectors
 -- name    : GlobalTheory.T.sphericalHecke_scalar_on_spherical_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:46:04.569714+00:00
 -- url     : https://prove2.me/theorems/b5dfcbfb-abb1-5254-8a09-017c9029bf26

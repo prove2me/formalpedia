@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d7.Thm_GlobalTheory_MomT_PtMoments_pu_emb_smul
 -- name    : GlobalTheory.MomT.PtMoments.pu_emb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:48.758482+00:00
 -- url     : https://prove2.me/theorems/2bd71f17-cc22-5bf9-93ff-1789eb2195b1

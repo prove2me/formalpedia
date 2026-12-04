@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_55.Thm_PositivityTheory_Lord_zeta_euler
 -- name    : PositivityTheory.Lord.zeta_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:36:31.128622+00:00
 -- url     : https://prove2.me/theorems/1c550e4b-bca5-5ae4-b5f7-79e543782713

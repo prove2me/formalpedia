@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_51.Thm_GlobalTheory_Proof_PlaceExtensionValues_rationalValuesAt_iff
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.rationalValuesAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:56:44.177219+00:00
 -- url     : https://prove2.me/theorems/d8518c36-2bb4-5add-9c2a-aa0fc1ca7ae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_SecTensor_tensorSecEquiv
 -- name    : GlobalTheory.SecTensor.tensorSecEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:34.041344+00:00
 -- url     : https://prove2.me/theorems/9421082e-7521-539c-b558-5ea881795a11

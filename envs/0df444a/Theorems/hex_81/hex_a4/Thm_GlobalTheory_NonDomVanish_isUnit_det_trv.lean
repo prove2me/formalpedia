@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a4.Thm_GlobalTheory_NonDomVanish_isUnit_det_trv
 -- name    : GlobalTheory.NonDomVanish.isUnit_det_trv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:36.182566+00:00
 -- url     : https://prove2.me/theorems/81a43374-5647-51d2-8749-1c53f14b4f34

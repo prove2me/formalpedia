@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_64.Thm_GlobalTheory_T_hermitianFramePair_tsum_reps_eq_const_mul_orbits
 -- name    : GlobalTheory.T.hermitianFramePair_tsum_reps_eq_const_mul_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:35:04.496331+00:00
 -- url     : https://prove2.me/theorems/6a647154-3f3b-4b46-a9e5-503ef7a3f01c

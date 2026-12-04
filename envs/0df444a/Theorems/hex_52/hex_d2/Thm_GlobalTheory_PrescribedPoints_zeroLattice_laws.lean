@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d2.Thm_GlobalTheory_PrescribedPoints_zeroLattice_laws
 -- name    : GlobalTheory.PrescribedPoints.zeroLattice_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:56.866485+00:00
 -- url     : https://prove2.me/theorems/52d23785-1442-59cb-9b2e-371d30e61101

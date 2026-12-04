@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_79.Thm_GlobalTheory_LocOver_Check_norms_of_over
 -- name    : GlobalTheory.LocOver.Check.norms_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:01.068482+00:00
 -- url     : https://prove2.me/theorems/bb794e35-e8a1-5574-92b0-1d910ffbafbd

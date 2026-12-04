@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4b.Thm_GlobalTheory_MuCLoc_exists_muC
 -- name    : GlobalTheory.MuCLoc.exists_muC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:57.270353+00:00
 -- url     : https://prove2.me/theorems/e94bd818-b0ae-5465-8e14-aeda86788dda

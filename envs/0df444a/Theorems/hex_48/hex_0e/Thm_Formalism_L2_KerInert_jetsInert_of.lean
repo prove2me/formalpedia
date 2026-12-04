@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0e.Thm_Formalism_L2_KerInert_jetsInert_of
 -- name    : Formalism.L2.KerInert.jetsInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:40:06.971531+00:00
 -- url     : https://prove2.me/theorems/480ed639-e4bb-5708-9af1-615cf00385a3

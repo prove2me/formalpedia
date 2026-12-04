@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c6.Thm_Tw_VacIndic_symp_smul_incM
 -- name    : Tw.VacIndic.symp_smul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:53:41.102711+00:00
 -- url     : https://prove2.me/theorems/d1c6cfe5-4f93-5f27-913e-4dd32bd903d4

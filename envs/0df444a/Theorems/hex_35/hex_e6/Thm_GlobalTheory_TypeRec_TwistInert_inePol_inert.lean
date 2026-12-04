@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e6.Thm_GlobalTheory_TypeRec_TwistInert_inePol_inert
 -- name    : GlobalTheory.TypeRec.TwistInert.inePol_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:42.274493+00:00
 -- url     : https://prove2.me/theorems/35e6b925-329e-5c03-8db8-c07aef6dba66

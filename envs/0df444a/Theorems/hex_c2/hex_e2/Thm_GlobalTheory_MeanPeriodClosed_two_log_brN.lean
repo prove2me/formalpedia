@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e2.Thm_GlobalTheory_MeanPeriodClosed_two_log_brN
 -- name    : GlobalTheory.MeanPeriodClosed.two_log_brN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:01.488655+00:00
 -- url     : https://prove2.me/theorems/c2e29187-cf62-5282-9dc1-8115b250b752

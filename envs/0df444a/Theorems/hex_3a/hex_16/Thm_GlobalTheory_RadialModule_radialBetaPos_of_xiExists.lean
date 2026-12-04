@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_16.Thm_GlobalTheory_RadialModule_radialBetaPos_of_xiExists
 -- name    : GlobalTheory.RadialModule.radialBetaPos_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:18.804582+00:00
 -- url     : https://prove2.me/theorems/3a16af8e-cf5b-5262-a44d-2c88e35f9069

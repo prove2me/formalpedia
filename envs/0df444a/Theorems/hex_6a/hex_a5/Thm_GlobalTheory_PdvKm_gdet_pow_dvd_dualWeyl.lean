@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a5.Thm_GlobalTheory_PdvKm_gdet_pow_dvd_dualWeyl
 -- name    : GlobalTheory.PdvKm.gdet_pow_dvd_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:54.868256+00:00
 -- url     : https://prove2.me/theorems/6aa5f828-1213-5c6b-93d3-f83f1f9efd9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_18.Thm_GlobalTheory_T_mulP_mem_sq_counit_ker
 -- name    : GlobalTheory.T.mulP_mem_sq_counit_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:48:00.9408+00:00
 -- url     : https://prove2.me/theorems/b318b0e7-9479-4195-b290-4bae04a75513

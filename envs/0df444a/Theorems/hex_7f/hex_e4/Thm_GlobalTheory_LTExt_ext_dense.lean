@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e4.Thm_GlobalTheory_LTExt_ext_dense
 -- name    : GlobalTheory.LTExt.ext_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:34.031483+00:00
 -- url     : https://prove2.me/theorems/7fe4a709-22b9-5839-951a-7c4271156efe

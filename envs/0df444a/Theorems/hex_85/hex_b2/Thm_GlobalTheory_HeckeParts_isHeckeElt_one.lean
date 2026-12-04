@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b2.Thm_GlobalTheory_HeckeParts_isHeckeElt_one
 -- name    : GlobalTheory.HeckeParts.isHeckeElt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:21:40.066611+00:00
 -- url     : https://prove2.me/theorems/85b2edf0-79a0-5f42-b3f9-380e49440890

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_22.Thm_GlobalTheory_LiftDatComb_conjRes_det
 -- name    : GlobalTheory.LiftDatComb.conjRes_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:26.891998+00:00
 -- url     : https://prove2.me/theorems/a022c925-3003-572b-a0e0-0c5202e008cd

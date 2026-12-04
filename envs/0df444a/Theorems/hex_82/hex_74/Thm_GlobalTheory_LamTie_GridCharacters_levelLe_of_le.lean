@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_74.Thm_GlobalTheory_LamTie_GridCharacters_levelLe_of_le
 -- name    : GlobalTheory.LamTie.GridCharacters.levelLe_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:38:13.933551+00:00
 -- url     : https://prove2.me/theorems/82748ef5-3cfa-512c-b7b3-83a75cd6c424

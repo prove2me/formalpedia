@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c7.Thm_GlobalTheory_PeriodSpaceCount_Isometric_refl
 -- name    : GlobalTheory.PeriodSpaceCount.Isometric.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:46.466855+00:00
 -- url     : https://prove2.me/theorems/9ac78d8f-dd5c-5e8e-afd8-9a5a916bdf3a

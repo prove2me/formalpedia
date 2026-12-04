@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_GlobalTheory_PZ_LTModel_ltData
 -- name    : GlobalTheory.PZ.LTModel.ltData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:09.76948+00:00
 -- url     : https://prove2.me/theorems/66fb2dd0-dcbe-5e1e-8805-2e8a06c9ca62

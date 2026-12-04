@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3c.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_unitary_P
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.unitary_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:10.575487+00:00
 -- url     : https://prove2.me/theorems/313c23d9-9bc9-5d84-a362-c2cea1e8e660

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c9.Thm_GroundTheory_PAdicHodge_ACris_iotaQ_log
 -- name    : GroundTheory.PAdicHodge.ACris.iotaQ_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:53:26.330559+00:00
 -- url     : https://prove2.me/theorems/fbc9bc25-16f2-5741-8274-8cfc0206fd80

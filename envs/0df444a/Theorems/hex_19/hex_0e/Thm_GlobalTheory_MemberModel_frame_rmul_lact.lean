@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0e.Thm_GlobalTheory_MemberModel_frame_rmul_lact
 -- name    : GlobalTheory.MemberModel.frame_rmul_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:40.365145+00:00
 -- url     : https://prove2.me/theorems/190e6bea-1123-50f5-903f-e7e163417cf1

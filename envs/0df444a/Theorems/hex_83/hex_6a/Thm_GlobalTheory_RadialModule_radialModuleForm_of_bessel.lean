@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6a.Thm_GlobalTheory_RadialModule_radialModuleForm_of_bessel
 -- name    : GlobalTheory.RadialModule.radialModuleForm_of_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:01:54.03548+00:00
 -- url     : https://prove2.me/theorems/836a345a-5207-5a15-bb16-cc73628ee1c5

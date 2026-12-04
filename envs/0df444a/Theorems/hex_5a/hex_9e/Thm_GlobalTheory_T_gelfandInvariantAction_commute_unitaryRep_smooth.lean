@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_GlobalTheory_T_gelfandInvariantAction_commute_unitaryRep_smooth
 -- name    : GlobalTheory.T.gelfandInvariantAction_commute_unitaryRep_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:26:56.640628+00:00
 -- url     : https://prove2.me/theorems/5a9e5e28-9461-52ab-a168-9c62f376c233

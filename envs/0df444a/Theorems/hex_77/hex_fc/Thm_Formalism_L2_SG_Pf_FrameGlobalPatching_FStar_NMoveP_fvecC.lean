@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fc.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_NMoveP_fvecC
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.NMoveP.fvecC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:20:53.958375+00:00
 -- url     : https://prove2.me/theorems/77fce9d1-5cbb-5361-8680-48722b8dfcdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dc.Thm_GlobalTheory_LvT_StabOrder_prime_le_of_embed_GL
 -- name    : GlobalTheory.LvT.StabOrder.prime_le_of_embed_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:12.061748+00:00
 -- url     : https://prove2.me/theorems/93dc3609-9302-5c64-ab20-74fc3428785f

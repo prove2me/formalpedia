@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_98.Thm_GlobalTheory_PlaneCartan_transport
 -- name    : GlobalTheory.PlaneCartan.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:32:41.471001+00:00
 -- url     : https://prove2.me/theorems/1098f72a-f20b-58b9-87c4-260ee22b283d

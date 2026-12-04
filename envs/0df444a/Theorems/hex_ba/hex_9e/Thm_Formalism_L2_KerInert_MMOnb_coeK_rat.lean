@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9e.Thm_Formalism_L2_KerInert_MMOnb_coeK_rat
 -- name    : Formalism.L2.KerInert.MMOnb.coeK_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:02.239681+00:00
 -- url     : https://prove2.me/theorems/ba9e16df-7a3f-5905-92ef-e151f4a2b153

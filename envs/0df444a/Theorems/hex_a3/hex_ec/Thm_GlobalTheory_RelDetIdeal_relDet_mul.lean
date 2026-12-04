@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ec.Thm_GlobalTheory_RelDetIdeal_relDet_mul
 -- name    : GlobalTheory.RelDetIdeal.relDet_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:30.116484+00:00
 -- url     : https://prove2.me/theorems/a3ec95b7-a016-541e-8245-51dc03f6f121

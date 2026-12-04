@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8b.Thm_GroundTheory_ProfCoh_tateCompactCochainsResMap_add
 -- name    : GroundTheory.ProfCoh.tateCompactCochainsResMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:32.992041+00:00
 -- url     : https://prove2.me/theorems/fe8b00c3-e6e5-5ed9-aacb-ed673caea810

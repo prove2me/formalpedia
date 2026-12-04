@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b2.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_pow_mem_fixingSubgroup
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_pow_mem_fixingSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:51.605572+00:00
 -- url     : https://prove2.me/theorems/49b25487-c61b-5292-acc0-35ab66965300

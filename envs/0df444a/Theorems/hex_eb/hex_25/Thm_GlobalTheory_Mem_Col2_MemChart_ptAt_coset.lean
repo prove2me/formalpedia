@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_GlobalTheory_Mem_Col2_MemChart_ptAt_coset
 -- name    : GlobalTheory.Mem.Col2.MemChart.ptAt_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:37.068479+00:00
 -- url     : https://prove2.me/theorems/eb25976b-4cc1-546f-8df1-ccfafbb750fa

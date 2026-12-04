@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_Inter_PoincareLelongAlt_proof_caf6fb4d3a0e
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PoincareLelongAlt_proof_caf6fb4d3a0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:29:53.837156+00:00
 -- url     : https://prove2.me/theorems/9b9fc4ae-dcc4-54fa-8d8c-db4a2662c863

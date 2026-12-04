@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_af.Thm_GlobalTheory_ZH_PreModel_exists_pre
 -- name    : GlobalTheory.ZH.PreModel.exists_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:50:36.629999+00:00
 -- url     : https://prove2.me/theorems/45af6c3b-8582-5ade-a113-4c41dec6bb0b

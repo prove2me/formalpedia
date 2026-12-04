@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fa.Thm_GlobalTheory_PhiRootVal_lamGvS_root
 -- name    : GlobalTheory.PhiRootVal.lamGvS_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:22.363508+00:00
 -- url     : https://prove2.me/theorems/d3fa720d-6705-5e96-bd7a-220fb2e0d45e

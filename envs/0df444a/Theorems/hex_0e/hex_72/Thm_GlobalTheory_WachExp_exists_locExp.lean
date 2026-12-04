@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_72.Thm_GlobalTheory_WachExp_exists_locExp
 -- name    : GlobalTheory.WachExp.exists_locExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:28.977482+00:00
 -- url     : https://prove2.me/theorems/0e72e1db-70a3-544d-86e7-c1a72ab68f22

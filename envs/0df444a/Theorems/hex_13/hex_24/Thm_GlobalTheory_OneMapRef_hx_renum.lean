@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_24.Thm_GlobalTheory_OneMapRef_hx_renum
 -- name    : GlobalTheory.OneMapRef.hx_renum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:05.343861+00:00
 -- url     : https://prove2.me/theorems/13244511-7d71-5cd8-a924-3fc69da3bfba

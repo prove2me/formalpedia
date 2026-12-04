@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_59.Thm_Gp91_GlobalTheory_smooth_gl_module
 -- name    : Gp91.GlobalTheory.smooth_gl_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:42:53.179644+00:00
 -- url     : https://prove2.me/theorems/2d59c751-82d4-5130-969c-fb35c829ff0f

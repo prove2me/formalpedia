@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2b.Thm_GlobalTheory_AdelicScalar_zeta_eval
 -- name    : GlobalTheory.AdelicScalar.zeta_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:01:20.568905+00:00
 -- url     : https://prove2.me/theorems/5e2b8ccd-dd51-5976-823f-881f930d4259

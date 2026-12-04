@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ad.Thm_GlobalTheory_KJInf_subY_smul
 -- name    : GlobalTheory.KJInf.subY_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:00.471302+00:00
 -- url     : https://prove2.me/theorems/62ad5139-be35-5c91-b9d1-68b82c9c6b71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d0.Thm_GlobalTheory_PendOf_Model_tameLP_iff
 -- name    : GlobalTheory.PendOf.Model.tameLP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:47.699477+00:00
 -- url     : https://prove2.me/theorems/27d00216-d3c5-5af4-bd0d-be74700172bc

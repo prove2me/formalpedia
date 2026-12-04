@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ed.Thm_GroundTheory_Automorphic_GL2Classical_Jop_Lop_apply
 -- name    : GroundTheory.Automorphic.GL2Classical.Jop_Lop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:14:25.653759+00:00
 -- url     : https://prove2.me/theorems/d0edb4e6-aa2b-52da-853c-7b9b20fd0054

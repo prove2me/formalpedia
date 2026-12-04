@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_29.Thm_GlobalTheory_LocalChart_exists_localised_base_change
 -- name    : GlobalTheory.LocalChart.exists_localised_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:26.263978+00:00
 -- url     : https://prove2.me/theorems/63299bcd-ea13-5ee0-b33d-a83edf8a9606

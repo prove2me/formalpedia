@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_eb.Thm_PositivityTheory_ThKRed_HK_heckeL_ne_zero
 -- name    : PositivityTheory.ThKRed.HK.heckeL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:32.893955+00:00
 -- url     : https://prove2.me/theorems/5aeb86c3-91b1-5842-942e-b158f3126d83

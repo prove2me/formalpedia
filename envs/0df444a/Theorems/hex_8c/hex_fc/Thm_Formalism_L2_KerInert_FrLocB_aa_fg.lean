@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fc.Thm_Formalism_L2_KerInert_FrLocB_aa_fg
 -- name    : Formalism.L2.KerInert.FrLocB.aa_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:19.671604+00:00
 -- url     : https://prove2.me/theorems/8cfccf46-4c06-50b8-9694-32bc1d873b85

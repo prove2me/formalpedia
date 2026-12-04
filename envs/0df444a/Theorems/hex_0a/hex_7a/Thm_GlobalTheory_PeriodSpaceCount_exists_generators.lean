@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7a.Thm_GlobalTheory_PeriodSpaceCount_exists_generators
 -- name    : GlobalTheory.PeriodSpaceCount.exists_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:34:19.867483+00:00
 -- url     : https://prove2.me/theorems/0a7a23d2-e727-57dd-8b77-bfb2e4265ef3

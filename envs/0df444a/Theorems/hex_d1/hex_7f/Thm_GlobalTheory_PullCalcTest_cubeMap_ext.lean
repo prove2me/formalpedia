@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7f.Thm_GlobalTheory_PullCalcTest_cubeMap_ext
 -- name    : GlobalTheory.PullCalcTest.cubeMap_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:30.861486+00:00
 -- url     : https://prove2.me/theorems/d17f209f-f3e3-551d-a60c-e6a230dfb2ba

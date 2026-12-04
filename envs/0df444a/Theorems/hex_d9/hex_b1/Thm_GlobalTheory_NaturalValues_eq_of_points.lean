@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b1.Thm_GlobalTheory_NaturalValues_eq_of_points
 -- name    : GlobalTheory.NaturalValues.eq_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:35:07.187239+00:00
 -- url     : https://prove2.me/theorems/d9b1aedb-ca00-579b-86df-6ac963fca9e8

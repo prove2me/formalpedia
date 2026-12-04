@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5f.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_preferred_iff_canonicalRep
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_preferred_iff_canonicalRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:16:37.197994+00:00
 -- url     : https://prove2.me/theorems/1b5fa75e-bdc0-53a8-9276-8d0da8d91ac1

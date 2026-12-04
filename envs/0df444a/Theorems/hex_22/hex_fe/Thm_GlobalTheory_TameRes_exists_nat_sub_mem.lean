@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fe.Thm_GlobalTheory_TameRes_exists_nat_sub_mem
 -- name    : GlobalTheory.TameRes.exists_nat_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:05.722978+00:00
 -- url     : https://prove2.me/theorems/22fe9984-2220-56e6-81d8-70fac0176c5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_45.Thm_GlobalTheory_PZ_LTModel_cycK_ne_one
 -- name    : GlobalTheory.PZ.LTModel.cycK_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:19.9016+00:00
 -- url     : https://prove2.me/theorems/0d45c4ad-50a6-5eb8-ad90-e41eca683cba

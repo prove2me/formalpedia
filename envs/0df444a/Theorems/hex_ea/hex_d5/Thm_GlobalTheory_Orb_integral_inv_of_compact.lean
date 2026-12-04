@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d5.Thm_GlobalTheory_Orb_integral_inv_of_compact
 -- name    : GlobalTheory.Orb.integral_inv_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:12.98564+00:00
 -- url     : https://prove2.me/theorems/ead5f540-b16b-5d92-bc2a-cdd558345d0b

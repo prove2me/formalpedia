@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c2.Thm_GlobalTheory_PMon_matThm_of_steps
 -- name    : GlobalTheory.PMon.matThm_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:19.693623+00:00
 -- url     : https://prove2.me/theorems/10c2e995-5c86-5539-8d20-ca8a14001bf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4c.Thm_Tw_HeisLatVac_lc_exists_open_ker
 -- name    : Tw.HeisLatVac.lc_exists_open_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:49.274376+00:00
 -- url     : https://prove2.me/theorems/a04c5d16-9434-50e7-9a9b-01e57e0189d5

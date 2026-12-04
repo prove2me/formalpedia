@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6e.Thm_GlobalTheory_PDivGroup_exists_perfect_idempotent
 -- name    : GlobalTheory.PDivGroup.exists_perfect_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:01.877856+00:00
 -- url     : https://prove2.me/theorems/e96e6960-c075-5de5-9105-382e534bb083

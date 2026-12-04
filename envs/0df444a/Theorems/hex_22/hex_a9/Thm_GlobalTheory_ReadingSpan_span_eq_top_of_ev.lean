@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a9.Thm_GlobalTheory_ReadingSpan_span_eq_top_of_ev
 -- name    : GlobalTheory.ReadingSpan.span_eq_top_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:13.732291+00:00
 -- url     : https://prove2.me/theorems/22a996a4-cd35-5ef0-bcd0-817f28e03dbe

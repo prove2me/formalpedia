@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d5.Thm_GlobalTheory_AdTh_SplitClass_exists_rat_sub_mem
 -- name    : GlobalTheory.AdTh.SplitClass.exists_rat_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:26:36.784006+00:00
 -- url     : https://prove2.me/theorems/33d5a5b4-a6cc-51fb-aca1-cba6670f9067

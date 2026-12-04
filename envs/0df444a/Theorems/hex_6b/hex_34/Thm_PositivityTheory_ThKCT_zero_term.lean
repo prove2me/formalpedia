@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_34.Thm_PositivityTheory_ThKCT_zero_term
 -- name    : PositivityTheory.ThKCT.zero_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:37.768198+00:00
 -- url     : https://prove2.me/theorems/6b34352b-9bb0-53b9-bf12-d34d89b2f3ee

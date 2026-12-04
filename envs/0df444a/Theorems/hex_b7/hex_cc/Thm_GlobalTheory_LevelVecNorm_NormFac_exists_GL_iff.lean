@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cc.Thm_GlobalTheory_LevelVecNorm_NormFac_exists_GL_iff
 -- name    : GlobalTheory.LevelVecNorm.NormFac.exists_GL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:54.135725+00:00
 -- url     : https://prove2.me/theorems/b7ccf3c5-4500-5c8e-bd71-d49dc5745213

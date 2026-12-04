@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7d.Thm_GlobalTheory_PolRangeInf_piInf_adAt_ne
 -- name    : GlobalTheory.PolRangeInf.piInf_adAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:54.42748+00:00
 -- url     : https://prove2.me/theorems/137d576d-3347-5417-9950-9c5f6a1b398a

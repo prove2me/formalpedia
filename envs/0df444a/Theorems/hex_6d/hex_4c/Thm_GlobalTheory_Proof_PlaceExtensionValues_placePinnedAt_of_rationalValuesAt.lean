@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4c.Thm_GlobalTheory_Proof_PlaceExtensionValues_placePinnedAt_of_rationalValuesAt
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.placePinnedAt_of_rationalValuesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:51.815656+00:00
 -- url     : https://prove2.me/theorems/6d4c9cf2-b67b-57a2-b9bc-0d9788e59f0b

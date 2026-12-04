@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c5.Thm_GlobalTheory_T_ncard_rationalPoints_translatedCompact_le_pow
 -- name    : GlobalTheory.T.ncard_rationalPoints_translatedCompact_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:52.426158+00:00
 -- url     : https://prove2.me/theorems/99c55092-8206-5ac6-8974-fd88359de91c

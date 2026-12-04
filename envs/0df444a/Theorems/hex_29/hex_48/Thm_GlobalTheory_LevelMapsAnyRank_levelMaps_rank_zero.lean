@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_48.Thm_GlobalTheory_LevelMapsAnyRank_levelMaps_rank_zero
 -- name    : GlobalTheory.LevelMapsAnyRank.levelMaps_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:40.04259+00:00
 -- url     : https://prove2.me/theorems/2948703c-6996-538b-9209-6acab68d36dd

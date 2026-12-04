@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_62.Thm_GlobalTheory_CompanionTheory_InvStep_shiftCore
 -- name    : GlobalTheory.CompanionTheory.InvStep.shiftCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:08:44.452173+00:00
 -- url     : https://prove2.me/theorems/7562a433-6d26-5e84-aa34-aa28ee0d6881

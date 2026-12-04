@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3f.Thm_GlobalTheory_LowRow_CompactDualScale_omegaDensity_smul
 -- name    : GlobalTheory.LowRow.CompactDualScale.omegaDensity_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:21.08899+00:00
 -- url     : https://prove2.me/theorems/9a3f59d8-02b2-5141-bcb1-08ee546ebac4

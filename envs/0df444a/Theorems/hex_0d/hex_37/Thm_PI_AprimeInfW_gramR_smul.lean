@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_37.Thm_PI_AprimeInfW_gramR_smul
 -- name    : PI.AprimeInfW.gramR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:51.228129+00:00
 -- url     : https://prove2.me/theorems/0d371784-6c43-5ad2-9daa-ee9e09791a26

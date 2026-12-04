@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_01.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_one_or_two_case_b
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_or_two_case_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:11:52.696222+00:00
 -- url     : https://prove2.me/theorems/4001a7bc-a771-5ca1-bb4d-f7028739348a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ff.Thm_GlobalTheory_RealLift_SpLie_Jm_eq_diagonal
 -- name    : GlobalTheory.RealLift.SpLie.Jm_eq_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:01:39.221489+00:00
 -- url     : https://prove2.me/theorems/beff09f2-754d-582c-8f09-2345dcaff043

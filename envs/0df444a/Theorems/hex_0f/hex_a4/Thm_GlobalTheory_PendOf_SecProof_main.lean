@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a4.Thm_GlobalTheory_PendOf_SecProof_main
 -- name    : GlobalTheory.PendOf.SecProof.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:33:47.248616+00:00
 -- url     : https://prove2.me/theorems/0fa4e1cb-b6b6-557e-b42e-ec8b0d59de2f

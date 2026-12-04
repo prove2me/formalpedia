@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1d.Thm_GlobalTheory_LevRead_eq_const_mul_of_norm_one
 -- name    : GlobalTheory.LevRead.eq_const_mul_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:33:02.708719+00:00
 -- url     : https://prove2.me/theorems/341d7741-b329-5a84-896c-0df2a04ae176

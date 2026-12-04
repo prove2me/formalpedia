@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cd.Thm_GlobalTheory_QLog_StepGen_formalGroupLawCoboundaryTwo_zero
 -- name    : GlobalTheory.QLog.StepGen.formalGroupLawCoboundaryTwo_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:14.620682+00:00
 -- url     : https://prove2.me/theorems/22cd1a74-b3fe-5b51-86ba-1069acb593e1

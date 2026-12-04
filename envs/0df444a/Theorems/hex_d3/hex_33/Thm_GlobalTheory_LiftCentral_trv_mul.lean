@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_33.Thm_GlobalTheory_LiftCentral_trv_mul
 -- name    : GlobalTheory.LiftCentral.trv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:57.098789+00:00
 -- url     : https://prove2.me/theorems/d3331de8-7e5f-57b4-a32f-56b3def910b8

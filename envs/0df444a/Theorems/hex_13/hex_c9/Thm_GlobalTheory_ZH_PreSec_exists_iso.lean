@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c9.Thm_GlobalTheory_ZH_PreSec_exists_iso
 -- name    : GlobalTheory.ZH.PreSec.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:51.645733+00:00
 -- url     : https://prove2.me/theorems/13c9a071-71f3-54cb-acdd-38056a6c301e

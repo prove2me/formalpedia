@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_00.Thm_GlobalTheory_Orb_typeIdem_projector
 -- name    : GlobalTheory.Orb.typeIdem_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:11:33.577727+00:00
 -- url     : https://prove2.me/theorems/7400f36b-2dc3-5573-a116-39a3f3860b9c

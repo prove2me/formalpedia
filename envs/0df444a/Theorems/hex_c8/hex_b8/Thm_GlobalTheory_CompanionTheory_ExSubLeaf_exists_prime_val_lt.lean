@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b8.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_exists_prime_val_lt
 -- name    : GlobalTheory.CompanionTheory.ExSubLeaf.exists_prime_val_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:11.041619+00:00
 -- url     : https://prove2.me/theorems/c8b84835-b293-5e88-a831-61a12a8f1d36

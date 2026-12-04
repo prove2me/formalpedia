@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1d.Thm_GlobalTheory_PsCo_Pc1_localPC4_of
 -- name    : GlobalTheory.PsCo.Pc1.localPC4_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:18.427685+00:00
 -- url     : https://prove2.me/theorems/841d8a49-99ad-56c9-a3d3-b784fe8a62e2

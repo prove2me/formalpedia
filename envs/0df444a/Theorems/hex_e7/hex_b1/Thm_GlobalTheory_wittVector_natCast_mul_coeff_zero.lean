@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_GlobalTheory_wittVector_natCast_mul_coeff_zero
 -- name    : GlobalTheory.wittVector_natCast_mul_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:17.128602+00:00
 -- url     : https://prove2.me/theorems/e7b121d1-e13b-5f68-be3d-aaad37ec2666

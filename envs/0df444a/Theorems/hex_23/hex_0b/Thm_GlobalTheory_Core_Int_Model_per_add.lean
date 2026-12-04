@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0b.Thm_GlobalTheory_Core_Int_Model_per_add
 -- name    : GlobalTheory.Core.Int.Model.per_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:19.612691+00:00
 -- url     : https://prove2.me/theorems/230b1cca-3009-5212-bc30-bb84aacdcaf4

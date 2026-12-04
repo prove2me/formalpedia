@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_52.Thm_GlobalTheory_LevelProduct_int_of_mem_St
 -- name    : GlobalTheory.LevelProduct.int_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:57.61007+00:00
 -- url     : https://prove2.me/theorems/fe52b408-c333-5cbf-8293-b2a73185d879

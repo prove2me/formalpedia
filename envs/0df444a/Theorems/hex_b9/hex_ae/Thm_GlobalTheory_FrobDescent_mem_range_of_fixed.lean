@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ae.Thm_GlobalTheory_FrobDescent_mem_range_of_fixed
 -- name    : GlobalTheory.FrobDescent.mem_range_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:53:22.416501+00:00
 -- url     : https://prove2.me/theorems/b9ae070b-433e-5916-81bf-0b923139480a

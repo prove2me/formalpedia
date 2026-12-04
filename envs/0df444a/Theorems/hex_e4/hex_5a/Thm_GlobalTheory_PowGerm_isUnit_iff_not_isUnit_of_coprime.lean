@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5a.Thm_GlobalTheory_PowGerm_isUnit_iff_not_isUnit_of_coprime
 -- name    : GlobalTheory.PowGerm.isUnit_iff_not_isUnit_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:07.341499+00:00
 -- url     : https://prove2.me/theorems/e45aaabd-0bd4-51fb-ad5d-b99e8a5e4cd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_85.Thm_GlobalTheory_PDivGroup_IdemSplit_finrank_range_baseChange_of_idem
 -- name    : GlobalTheory.PDivGroup.IdemSplit.finrank_range_baseChange_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:27.57459+00:00
 -- url     : https://prove2.me/theorems/eb85549a-0a4a-5d3e-9654-c12abaf61ae2

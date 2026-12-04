@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_66.Thm_GlobalTheory_RealCoefSq_lowestKType_coefficients_sq_integrable
 -- name    : GlobalTheory.RealCoefSq.lowestKType_coefficients_sq_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:06.225277+00:00
 -- url     : https://prove2.me/theorems/14662142-b166-52e0-9925-68dca92f115b

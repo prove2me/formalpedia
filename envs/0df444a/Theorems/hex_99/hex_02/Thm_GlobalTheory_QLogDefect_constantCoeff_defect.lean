@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_02.Thm_GlobalTheory_QLogDefect_constantCoeff_defect
 -- name    : GlobalTheory.QLogDefect.constantCoeff_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:45.555136+00:00
 -- url     : https://prove2.me/theorems/99020e9c-1aa6-5944-83ed-2c8d36bd579d

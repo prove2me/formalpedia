@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_09.Thm_GlobalTheory_Dict_readings_independent
 -- name    : GlobalTheory.Dict.readings_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:32:20.829977+00:00
 -- url     : https://prove2.me/theorems/d809fcf2-f00c-5cf9-a330-a6e1b9927fe8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a4.Thm_GlobalTheory_LetterLen_eq_zero_of_trace
 -- name    : GlobalTheory.LetterLen.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:16.665486+00:00
 -- url     : https://prove2.me/theorems/4da4f53b-f4de-5d41-ad3c-19b4bb88e7b9

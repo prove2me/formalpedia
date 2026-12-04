@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e7.Thm_Formalism_L2_SG_AmpOrbClosed_ampOrb0
 -- name    : Formalism.L2.SG.AmpOrbClosed.ampOrb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:01:09.926131+00:00
 -- url     : https://prove2.me/theorems/d3e77fba-1a30-599e-a79f-9071cd0e8b66

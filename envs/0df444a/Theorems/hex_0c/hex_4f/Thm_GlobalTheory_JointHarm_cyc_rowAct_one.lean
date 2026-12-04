@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4f.Thm_GlobalTheory_JointHarm_cyc_rowAct_one
 -- name    : GlobalTheory.JointHarm.cyc_rowAct_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:34.226247+00:00
 -- url     : https://prove2.me/theorems/0c4fdc43-0213-5e1b-b669-77af17dccee1

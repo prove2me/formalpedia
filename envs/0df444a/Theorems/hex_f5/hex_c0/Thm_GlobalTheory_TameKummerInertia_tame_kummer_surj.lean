@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c0.Thm_GlobalTheory_TameKummerInertia_tame_kummer_surj
 -- name    : GlobalTheory.TameKummerInertia.tame_kummer_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:28:36.105936+00:00
 -- url     : https://prove2.me/theorems/f5c08e63-372e-527a-b859-fd272ec0c663

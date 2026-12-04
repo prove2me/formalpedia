@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6c.Thm_GlobalTheory_WinLift_mu_dvd_of_xi_mul
 -- name    : GlobalTheory.WinLift.mu_dvd_of_xi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:15:37.72843+00:00
 -- url     : https://prove2.me/theorems/186c1898-38b7-5f8e-bca5-71c598b8be8d

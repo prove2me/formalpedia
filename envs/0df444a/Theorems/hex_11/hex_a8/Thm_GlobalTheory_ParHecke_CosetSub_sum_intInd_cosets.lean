@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a8.Thm_GlobalTheory_ParHecke_CosetSub_sum_intInd_cosets
 -- name    : GlobalTheory.ParHecke.CosetSub.sum_intInd_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:36.347474+00:00
 -- url     : https://prove2.me/theorems/11a82bc2-417d-58b7-892d-fc45274f02e5

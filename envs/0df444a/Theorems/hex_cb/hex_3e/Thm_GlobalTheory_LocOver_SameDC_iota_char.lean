@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3e.Thm_GlobalTheory_LocOver_SameDC_iota_char
 -- name    : GlobalTheory.LocOver.SameDC.iota_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:17.641887+00:00
 -- url     : https://prove2.me/theorems/cb3e46b0-f2bd-5bf9-a118-88502afcf750

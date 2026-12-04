@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_da.Thm_GlobalTheory_CompanionTheory_Hodge_Nerve_nerveCx_map_f
 -- name    : GlobalTheory.CompanionTheory.Hodge.Nerve.nerveCx_map_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:13.541904+00:00
 -- url     : https://prove2.me/theorems/f3da373f-2eb2-5b0e-aefe-946dbdfb0581

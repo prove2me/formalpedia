@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f9.Thm_GlobalTheory_cusp_of_integral_of_dom
 -- name    : GlobalTheory.cusp_of_integral_of_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:19:45.008355+00:00
 -- url     : https://prove2.me/theorems/33f9b8c4-072e-569c-bbdb-9e3d4695a288

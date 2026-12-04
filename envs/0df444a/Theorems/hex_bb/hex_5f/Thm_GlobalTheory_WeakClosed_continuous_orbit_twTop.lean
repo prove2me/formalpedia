@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5f.Thm_GlobalTheory_WeakClosed_continuous_orbit_twTop
 -- name    : GlobalTheory.WeakClosed.continuous_orbit_twTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:08.478373+00:00
 -- url     : https://prove2.me/theorems/bb5fd157-5f37-5820-bf3e-152b14857341

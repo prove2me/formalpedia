@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c2.Thm_PositivityTheory_ThKRed_HK_hc_toIdele
 -- name    : PositivityTheory.ThKRed.HK.hc_toIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:35.159543+00:00
 -- url     : https://prove2.me/theorems/3cc2ebc3-5a70-5f8e-bbf0-ba179f9c3914

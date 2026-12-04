@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2e.Thm_GlobalTheory_MomT_FromComb_kap_add_right
 -- name    : GlobalTheory.MomT.FromComb.kap_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:57.371486+00:00
 -- url     : https://prove2.me/theorems/492e1505-05fc-535e-8dfb-5554638c1438

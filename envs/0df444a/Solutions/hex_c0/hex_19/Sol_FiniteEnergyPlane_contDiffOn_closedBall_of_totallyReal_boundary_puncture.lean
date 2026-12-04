@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.contDiffOn_closedBall_of_totallyReal_boundary_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T00:49:01.637169+00:00
 -- url     : https://prove2.me/submissions/21a38ce1-176b-45f9-bc1e-65b33ce98d8c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_bf.hex_50.Thm_FiniteEnergyPlane_exists_straighteningChart_of_injective_fderiv

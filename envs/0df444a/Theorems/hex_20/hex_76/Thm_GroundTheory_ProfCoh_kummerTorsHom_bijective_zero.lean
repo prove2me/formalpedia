@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_76.Thm_GroundTheory_ProfCoh_kummerTorsHom_bijective_zero
 -- name    : GroundTheory.ProfCoh.kummerTorsHom_bijective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:19.661678+00:00
 -- url     : https://prove2.me/theorems/2076e0fa-5d0a-557b-a477-02625631bbb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_67.Thm_GlobalTheory_PsCo_PcdConjLow_sum_sqNorm_column_unitary_mul
 -- name    : GlobalTheory.PsCo.PcdConjLow.sum_sqNorm_column_unitary_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:56.492996+00:00
 -- url     : https://prove2.me/theorems/b267dfaa-f914-5239-acbf-472c34c9bcf7

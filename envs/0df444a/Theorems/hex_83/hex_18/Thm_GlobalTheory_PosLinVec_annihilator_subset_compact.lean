@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_18.Thm_GlobalTheory_PosLinVec_annihilator_subset_compact
 -- name    : GlobalTheory.PosLinVec.annihilator_subset_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:00.063394+00:00
 -- url     : https://prove2.me/theorems/8318eec9-18c1-5276-979c-44ebb1111671

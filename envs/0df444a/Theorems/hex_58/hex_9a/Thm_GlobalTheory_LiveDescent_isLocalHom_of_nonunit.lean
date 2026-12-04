@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9a.Thm_GlobalTheory_LiveDescent_isLocalHom_of_nonunit
 -- name    : GlobalTheory.LiveDescent.isLocalHom_of_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:59.420319+00:00
 -- url     : https://prove2.me/theorems/589ac470-a1bf-566c-b78f-d0889e5e8673

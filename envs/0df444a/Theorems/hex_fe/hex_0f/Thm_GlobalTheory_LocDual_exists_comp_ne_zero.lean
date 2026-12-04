@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0f.Thm_GlobalTheory_LocDual_exists_comp_ne_zero
 -- name    : GlobalTheory.LocDual.exists_comp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:47:48.789482+00:00
 -- url     : https://prove2.me/theorems/fe0fd1dc-0f1a-577a-90d4-c72dc3eb5c84

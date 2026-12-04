@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c0.Thm_GlobalTheory_BSP_TopBasisCons_exists_step
 -- name    : GlobalTheory.BSP.TopBasisCons.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:03.870296+00:00
 -- url     : https://prove2.me/theorems/4ec0988b-e512-535d-b308-2d9dfb637a29

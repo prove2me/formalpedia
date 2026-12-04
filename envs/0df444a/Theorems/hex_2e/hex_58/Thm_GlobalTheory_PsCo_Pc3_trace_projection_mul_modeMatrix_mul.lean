@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_58.Thm_GlobalTheory_PsCo_Pc3_trace_projection_mul_modeMatrix_mul
 -- name    : GlobalTheory.PsCo.Pc3.trace_projection_mul_modeMatrix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:37:28.767496+00:00
 -- url     : https://prove2.me/theorems/2e589391-6cfb-5263-9e60-f1d0cdc67aa5

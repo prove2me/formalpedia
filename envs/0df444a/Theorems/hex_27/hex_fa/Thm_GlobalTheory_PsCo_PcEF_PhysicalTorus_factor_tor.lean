@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fa.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_factor_tor
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.factor_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:25.096487+00:00
 -- url     : https://prove2.me/theorems/27fad3f2-f9ba-56f7-a4af-bc6f19beeda7

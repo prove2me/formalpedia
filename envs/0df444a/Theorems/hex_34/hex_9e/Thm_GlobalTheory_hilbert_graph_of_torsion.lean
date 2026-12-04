@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9e.Thm_GlobalTheory_hilbert_graph_of_torsion
 -- name    : GlobalTheory.hilbert_graph_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:59.977243+00:00
 -- url     : https://prove2.me/theorems/349ebd97-e96c-5fd7-860b-0c01fdfb2e8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_01.Thm_GlobalTheory_PrismS_IoDescent_exists_span
 -- name    : GlobalTheory.PrismS.IoDescent.exists_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:39.548791+00:00
 -- url     : https://prove2.me/theorems/b501732f-55cb-56a8-8414-640d612795c8

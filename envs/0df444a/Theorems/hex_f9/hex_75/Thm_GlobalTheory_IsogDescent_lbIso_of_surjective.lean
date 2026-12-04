@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_75.Thm_GlobalTheory_IsogDescent_lbIso_of_surjective
 -- name    : GlobalTheory.IsogDescent.lbIso_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:23.921825+00:00
 -- url     : https://prove2.me/theorems/f975ab09-46d2-5ebf-af2e-6384141d49f5

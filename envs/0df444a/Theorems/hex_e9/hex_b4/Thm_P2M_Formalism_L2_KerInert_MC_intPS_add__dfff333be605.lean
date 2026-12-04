@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b4.Thm_P2M_Formalism_L2_KerInert_MC_intPS_add__dfff333be605
 -- name    : P2M_Formalism_L2_KerInert_MC_intPS_add__dfff333be605
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:21.137577+00:00
 -- url     : https://prove2.me/theorems/e9b411b2-63a9-5592-a440-0d605f3855e1

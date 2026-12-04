@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e0.Thm_P2M_GroundTheory_Heights__Heights_Inter_ProjectiveLineOverRationals_of_remaining_8336738dc3cd
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ProjectiveLineOverRationals_of_remaining_8336738dc3cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:44.84116+00:00
 -- url     : https://prove2.me/theorems/eae02b94-3ab2-5227-ae6b-63a204e9525c

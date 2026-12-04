@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_18.Thm_GlobalTheory_QLog_Chart_isLie_comb
 -- name    : GlobalTheory.QLog.Chart.isLie_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:48.559601+00:00
 -- url     : https://prove2.me/theorems/54187ec6-a3cf-5989-bdfb-7cdee59abdc1

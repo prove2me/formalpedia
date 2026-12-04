@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_16.Thm_GlobalTheory_PSer_Laws_lam_pow
 -- name    : GlobalTheory.PSer.Laws.lam_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:49.342492+00:00
 -- url     : https://prove2.me/theorems/ff16e51d-3c24-5699-a13e-ac0f06146f98

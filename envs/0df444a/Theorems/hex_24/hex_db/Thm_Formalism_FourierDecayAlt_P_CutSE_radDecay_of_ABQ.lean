@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_24.hex_db.Thm_Formalism_FourierDecayAlt_P_CutSE_radDecay_of_ABQ
+-- name    : Formalism.FourierDecayAlt.P.CutSE.radDecay_of_ABQ
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T12:48:36.731243+00:00
+-- url     : https://prove2.me/theorems/24db3a26-2992-5488-a522-7ec6ad9cf2e5
+-- title:
+--   Cut SE: rad Decay of ABQ
+-- statement:
+--   The Cut SE construction uses the rad Decay of ABQ property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RadialIdentityOfQuadratic.lean#L78-L78
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RadialIdentityOfQuadratic.lean#L78-L78
+
+import Definitions.hex_0b.hex_d8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDIdentOfAB
+import Definitions.hex_67.hex_5b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_cut_JA_LocLemmas
+import Definitions.hex_88.hex_2e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbitalIntegralAeConvergenceContinuity
+import Definitions.hex_32.hex_67.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialIdentityOfQuadratic
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology
+open scoped Matrix
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt.Q Formalism.FourierDecayAlt.Wd Formalism.FourierDecayAlt.P5
+
+theorem Formalism.FourierDecayAlt.P.CutSE.radDecay_of_ABQ (h : RDIdentABQ) : RadDecay := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_54.Thm_GlobalTheory_MinorFrame_colSub_eq_lsub
 -- name    : GlobalTheory.MinorFrame.colSub_eq_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:16:51.577208+00:00
 -- url     : https://prove2.me/theorems/0f545ee2-83fe-5dcc-bd9f-603bc6da82a5

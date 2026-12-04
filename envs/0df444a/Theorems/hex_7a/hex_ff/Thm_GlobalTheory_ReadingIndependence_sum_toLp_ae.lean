@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ff.Thm_GlobalTheory_ReadingIndependence_sum_toLp_ae
 -- name    : GlobalTheory.ReadingIndependence.sum_toLp_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:27.880489+00:00
 -- url     : https://prove2.me/theorems/7aff9971-1229-5767-ba42-e316ea4d5919

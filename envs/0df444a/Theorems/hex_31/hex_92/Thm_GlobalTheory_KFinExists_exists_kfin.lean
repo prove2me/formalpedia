@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_92.Thm_GlobalTheory_KFinExists_exists_kfin
 -- name    : GlobalTheory.KFinExists.exists_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:45.213795+00:00
 -- url     : https://prove2.me/theorems/3192be04-5f75-5c5f-a410-0085dcd33864

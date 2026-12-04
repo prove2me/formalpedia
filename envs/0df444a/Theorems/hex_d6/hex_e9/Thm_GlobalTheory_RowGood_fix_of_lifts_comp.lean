@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e9.Thm_GlobalTheory_RowGood_fix_of_lifts_comp
 -- name    : GlobalTheory.RowGood.fix_of_lifts_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:20.125418+00:00
 -- url     : https://prove2.me/theorems/d6e92e28-7507-5f9a-a966-1af1df749e36

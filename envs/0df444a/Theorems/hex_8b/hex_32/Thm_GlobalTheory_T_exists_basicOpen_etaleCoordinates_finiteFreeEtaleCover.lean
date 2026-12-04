@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_32.Thm_GlobalTheory_T_exists_basicOpen_etaleCoordinates_finiteFreeEtaleCover
 -- name    : GlobalTheory.T.exists_basicOpen_etaleCoordinates_finiteFreeEtaleCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:05.406851+00:00
 -- url     : https://prove2.me/theorems/8b322774-be0b-53dd-8582-ac9cab201e94

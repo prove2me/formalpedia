@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_RedFun_realD
 -- name    : GlobalTheory.RedFun.realD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:34:28.358534+00:00
 -- url     : https://prove2.me/theorems/11c76436-5086-5f2c-85ec-ffe1ac9ecb24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4e.Thm_GlobalTheory_T_coboundaryMod_iff_forall_traceForm_coboundary
 -- name    : GlobalTheory.T.coboundaryMod_iff_forall_traceForm_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:48.345742+00:00
 -- url     : https://prove2.me/theorems/3d4efc61-dc2e-5cb2-baf2-98431e1f7bb1

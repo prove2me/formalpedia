@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_UpperTheory_torsionDatum_finiteCocycles_baseChange
 -- name    : UpperTheory.torsionDatum_finiteCocycles_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:18.27849+00:00
 -- url     : https://prove2.me/theorems/b50e6b5e-b017-58b4-9756-e1a283a15f56

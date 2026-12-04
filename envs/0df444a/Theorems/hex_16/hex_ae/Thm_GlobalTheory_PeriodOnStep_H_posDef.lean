@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ae.Thm_GlobalTheory_PeriodOnStep_H_posDef
 -- name    : GlobalTheory.PeriodOnStep.H_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:17.037618+00:00
 -- url     : https://prove2.me/theorems/16ae5321-daf1-5e69-af83-7627041bc7fa

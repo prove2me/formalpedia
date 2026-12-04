@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bb.Thm_GroundTheory_ProfCoh_bijective_nsmul_of_dvd
 -- name    : GroundTheory.ProfCoh.bijective_nsmul_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:16.171534+00:00
 -- url     : https://prove2.me/theorems/1abb782d-1bb6-58c2-b258-3031ecb610ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ea.Thm_PositivityTheory_ThKRed_HK_hasProd_euler
 -- name    : PositivityTheory.ThKRed.HK.hasProd_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:35.549994+00:00
 -- url     : https://prove2.me/theorems/3feaa23d-794c-503f-90a3-5b38bcff0773

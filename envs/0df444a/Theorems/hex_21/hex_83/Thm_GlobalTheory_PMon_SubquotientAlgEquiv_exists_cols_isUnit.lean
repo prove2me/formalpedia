@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_83.Thm_GlobalTheory_PMon_SubquotientAlgEquiv_exists_cols_isUnit
 -- name    : GlobalTheory.PMon.SubquotientAlgEquiv.exists_cols_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:31.456487+00:00
 -- url     : https://prove2.me/theorems/2183831d-aab8-52af-8d7b-c52c56404c35

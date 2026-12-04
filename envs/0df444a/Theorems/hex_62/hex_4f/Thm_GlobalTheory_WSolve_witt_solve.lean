@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4f.Thm_GlobalTheory_WSolve_witt_solve
 -- name    : GlobalTheory.WSolve.witt_solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:20.455866+00:00
 -- url     : https://prove2.me/theorems/624fd2b7-0d6c-59d9-a4d0-855f43a54e5b

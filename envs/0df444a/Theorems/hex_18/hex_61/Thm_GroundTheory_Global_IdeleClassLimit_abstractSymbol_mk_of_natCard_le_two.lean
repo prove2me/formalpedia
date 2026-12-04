@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_61.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_of_natCard_le_two
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_of_natCard_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:32:27.488778+00:00
 -- url     : https://prove2.me/theorems/1861b1c2-add3-5533-bc5d-e051046e05bf

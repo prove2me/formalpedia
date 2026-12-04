@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9d.Thm_P2M_GroundTheory_ProfCoh_exists_infLocalInfl_eq_homology__1235eb76fb39
 -- name    : P2M_GroundTheory_ProfCoh_exists_infLocalInfl_eq_homology__1235eb76fb39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:58.627072+00:00
 -- url     : https://prove2.me/theorems/d29d3cbf-0518-5e2e-8f9a-19b0bbe20771

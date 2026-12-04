@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_GlobalTheory_T_hermitian_datum_direct_power
 -- name    : GlobalTheory.T.hermitian_datum_direct_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:39:51.09048+00:00
 -- url     : https://prove2.me/theorems/72f7cc28-a044-5059-8cfd-e08645c1aed9

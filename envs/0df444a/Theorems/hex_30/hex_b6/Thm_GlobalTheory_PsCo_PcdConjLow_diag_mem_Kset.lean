@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b6.Thm_GlobalTheory_PsCo_PcdConjLow_diag_mem_Kset
 -- name    : GlobalTheory.PsCo.PcdConjLow.diag_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:25.669005+00:00
 -- url     : https://prove2.me/theorems/30b69bde-6fc7-5305-ac46-96e4e80da23e

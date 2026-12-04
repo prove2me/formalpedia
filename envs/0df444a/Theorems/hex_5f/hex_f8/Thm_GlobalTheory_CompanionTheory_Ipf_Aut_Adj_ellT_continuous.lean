@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f8.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_ellT_continuous
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.ellT_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:04.359491+00:00
 -- url     : https://prove2.me/theorems/5ff89549-962b-5c73-bc5b-f2d6f37f1586

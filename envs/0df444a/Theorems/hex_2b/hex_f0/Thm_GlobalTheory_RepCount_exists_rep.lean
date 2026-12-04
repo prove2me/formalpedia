@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f0.Thm_GlobalTheory_RepCount_exists_rep
 -- name    : GlobalTheory.RepCount.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:04.673612+00:00
 -- url     : https://prove2.me/theorems/2bf0779f-e2cd-55ad-833e-a21b251defb7

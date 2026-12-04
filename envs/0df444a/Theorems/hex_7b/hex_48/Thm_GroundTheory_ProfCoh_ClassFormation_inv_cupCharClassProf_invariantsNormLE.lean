@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_48.Thm_GroundTheory_ProfCoh_ClassFormation_inv_cupCharClassProf_invariantsNormLE
 -- name    : GroundTheory.ProfCoh.ClassFormation.inv_cupCharClassProf_invariantsNormLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:16.812532+00:00
 -- url     : https://prove2.me/theorems/7b48f77e-28dc-542c-b2c6-7ff3f4a482ed

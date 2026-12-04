@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_03.Thm_GlobalTheory_PMon_Gauss_continuousOn_gC_target
 -- name    : GlobalTheory.PMon.Gauss.continuousOn_gC_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:39.516847+00:00
 -- url     : https://prove2.me/theorems/2c039411-fdec-5e5f-927d-0f0ef4b10d2e

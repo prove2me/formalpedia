@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5a.Thm_GlobalTheory_OneFormTest_surjective_of_scalar
 -- name    : GlobalTheory.OneFormTest.surjective_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:50.272479+00:00
 -- url     : https://prove2.me/theorems/fe5a9798-1f6c-53a8-bf0c-71a75eaee825

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4d.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_eventually_equation
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.eventually_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:22.78266+00:00
 -- url     : https://prove2.me/theorems/c44dfba7-6b22-5cbc-b527-a8b95e059af4

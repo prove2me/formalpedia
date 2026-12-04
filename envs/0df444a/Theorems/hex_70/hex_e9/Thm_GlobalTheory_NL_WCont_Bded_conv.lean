@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e9.Thm_GlobalTheory_NL_WCont_Bded_conv
 -- name    : GlobalTheory.NL.WCont.Bded.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:24.420789+00:00
 -- url     : https://prove2.me/theorems/70e9bf14-51f4-5431-968c-2464f074d5d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ac.Thm_GlobalTheory_LevGChar_natCast_lt
 -- name    : GlobalTheory.LevGChar.natCast_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:25.464168+00:00
 -- url     : https://prove2.me/theorems/88acb9eb-5670-5531-a70b-2a4d4af15b79

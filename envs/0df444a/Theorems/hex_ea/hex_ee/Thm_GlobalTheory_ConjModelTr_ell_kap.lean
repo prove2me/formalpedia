@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_GlobalTheory_ConjModelTr_ell_kap
 -- name    : GlobalTheory.ConjModelTr.ell_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:07.033847+00:00
 -- url     : https://prove2.me/theorems/eaee5de8-37eb-5876-ad8d-30b40cfef598

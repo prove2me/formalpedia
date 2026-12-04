@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_15.Thm_GlobalTheory_Mem_Col2_TC_FvChart_reGL_solve
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.reGL_solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:53.771485+00:00
 -- url     : https://prove2.me/theorems/4a15a929-4ac0-5945-a854-b8318499b79f

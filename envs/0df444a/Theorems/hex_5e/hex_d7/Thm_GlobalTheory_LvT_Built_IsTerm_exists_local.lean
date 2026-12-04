@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d7.Thm_GlobalTheory_LvT_Built_IsTerm_exists_local
 -- name    : GlobalTheory.LvT.Built.IsTerm.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:15:25.624951+00:00
 -- url     : https://prove2.me/theorems/5ed75158-469d-5a7d-95ab-539fe8e7aece

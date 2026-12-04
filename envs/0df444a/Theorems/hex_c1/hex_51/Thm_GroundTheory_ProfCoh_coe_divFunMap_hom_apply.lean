@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_51.Thm_GroundTheory_ProfCoh_coe_divFunMap_hom_apply
 -- name    : GroundTheory.ProfCoh.coe_divFunMap_hom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:18.140321+00:00
 -- url     : https://prove2.me/theorems/c1511990-a2f2-5809-87db-d8196e6feb75

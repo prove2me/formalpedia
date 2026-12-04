@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ab.Thm_GroundTheory_ProfCoh_isZero_groupCohomology_one_ideleClassRep_of_tower
 -- name    : GroundTheory.ProfCoh.isZero_groupCohomology_one_ideleClassRep_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:16.142644+00:00
 -- url     : https://prove2.me/theorems/b9ab9afd-321a-5822-9dda-db99113efe4d

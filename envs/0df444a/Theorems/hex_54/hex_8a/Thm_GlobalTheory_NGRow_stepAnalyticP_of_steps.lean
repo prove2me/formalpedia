@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8a.Thm_GlobalTheory_NGRow_stepAnalyticP_of_steps
 -- name    : GlobalTheory.NGRow.stepAnalyticP_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:44.944541+00:00
 -- url     : https://prove2.me/theorems/548a042c-bbc4-53bf-8e73-6ed8478295f5

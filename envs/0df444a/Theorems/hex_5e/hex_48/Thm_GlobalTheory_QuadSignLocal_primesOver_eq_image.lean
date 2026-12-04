@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_48.Thm_GlobalTheory_QuadSignLocal_primesOver_eq_image
 -- name    : GlobalTheory.QuadSignLocal.primesOver_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:49.346103+00:00
 -- url     : https://prove2.me/theorems/5e48b5d5-001b-577f-9fee-ef829f46d8d8

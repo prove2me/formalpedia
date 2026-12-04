@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_ParahoricPure_topL_eq
 -- name    : GlobalTheory.ParahoricPure.topL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:25.934155+00:00
 -- url     : https://prove2.me/theorems/476e101f-1d0a-577b-bfcd-fd8c2cc469da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_87.Thm_GlobalTheory_PMon_Ram_baseChange_fixedField
 -- name    : GlobalTheory.PMon.Ram.baseChange_fixedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:29.116586+00:00
 -- url     : https://prove2.me/theorems/af8701a5-3a79-555b-a7d2-9cc9b295daad

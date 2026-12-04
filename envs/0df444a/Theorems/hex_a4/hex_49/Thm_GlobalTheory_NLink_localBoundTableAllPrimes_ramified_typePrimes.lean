@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_49.Thm_GlobalTheory_NLink_localBoundTableAllPrimes_ramified_typePrimes
 -- name    : GlobalTheory.NLink.localBoundTableAllPrimes_ramified_typePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:33.186957+00:00
 -- url     : https://prove2.me/theorems/a449203d-b0cf-5e2c-9b34-5ca4bcbc1886

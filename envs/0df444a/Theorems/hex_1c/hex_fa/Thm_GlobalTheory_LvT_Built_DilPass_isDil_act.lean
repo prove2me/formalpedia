@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fa.Thm_GlobalTheory_LvT_Built_DilPass_isDil_act
 -- name    : GlobalTheory.LvT.Built.DilPass.isDil_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:18.392485+00:00
 -- url     : https://prove2.me/theorems/1cfa98aa-bdb6-55d4-ae1e-df1e9a8f7b77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0b.Thm_GlobalTheory_CompanionTheory_BKDim_lift_fil
 -- name    : GlobalTheory.CompanionTheory.BKDim.lift_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:36:16.7991+00:00
 -- url     : https://prove2.me/theorems/dd0b70ea-37d1-52f2-ad48-6fbe810e3bdc

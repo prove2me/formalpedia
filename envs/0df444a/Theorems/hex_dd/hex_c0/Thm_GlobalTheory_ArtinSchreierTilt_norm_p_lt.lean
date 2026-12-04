@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c0.Thm_GlobalTheory_ArtinSchreierTilt_norm_p_lt
 -- name    : GlobalTheory.ArtinSchreierTilt.norm_p_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:42.639221+00:00
 -- url     : https://prove2.me/theorems/ddc04561-92ef-5c2c-b459-0b9f66ad324a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_50.Thm_GlobalTheory_MiTop_CenIsom_ipC_eq_sum
 -- name    : GlobalTheory.MiTop.CenIsom.ipC_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:14.570568+00:00
 -- url     : https://prove2.me/theorems/b7507625-e423-505c-abbc-436d6405922c

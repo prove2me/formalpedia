@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_41.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_Line_NbarSmooth_hyps_inhabited_dff7c73cd4a2
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_Line_NbarSmooth_hyps_inhabited_dff7c73cd4a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:56.586491+00:00
 -- url     : https://prove2.me/theorems/464103b7-3574-55d9-b8bc-4af7bbb32afb

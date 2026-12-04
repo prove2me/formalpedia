@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ae.Thm_GlobalTheory_NoBase_rank_of_pins
 -- name    : GlobalTheory.NoBase.rank_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:46:01.712082+00:00
 -- url     : https://prove2.me/theorems/31aef9c1-0671-5861-9bc5-248c46d3d438

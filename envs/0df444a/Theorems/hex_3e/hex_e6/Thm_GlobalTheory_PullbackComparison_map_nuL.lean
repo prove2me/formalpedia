@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e6.Thm_GlobalTheory_PullbackComparison_map_nuL
 -- name    : GlobalTheory.PullbackComparison.map_nuL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:03:11.508243+00:00
 -- url     : https://prove2.me/theorems/3ee69fcf-05f8-52e3-8ff8-406df4c7ca60

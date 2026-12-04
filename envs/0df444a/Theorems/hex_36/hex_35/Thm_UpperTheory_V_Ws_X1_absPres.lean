@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_35.Thm_UpperTheory_V_Ws_X1_absPres
 -- name    : UpperTheory.V.Ws.X1.absPres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:43.663793+00:00
 -- url     : https://prove2.me/theorems/363504a5-8480-58b6-989a-3f9b548d0cca

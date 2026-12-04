@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Flat_germSys_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.germSys_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:50.877544+00:00
 -- url     : https://prove2.me/theorems/c082c4c0-afd6-5a4b-b560-88a647ec5b58

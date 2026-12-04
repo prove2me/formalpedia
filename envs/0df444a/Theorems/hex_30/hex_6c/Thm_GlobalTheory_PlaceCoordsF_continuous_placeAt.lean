@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6c.Thm_GlobalTheory_PlaceCoordsF_continuous_placeAt
 -- name    : GlobalTheory.PlaceCoordsF.continuous_placeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:39.613581+00:00
 -- url     : https://prove2.me/theorems/306c580d-f6c6-5792-9b79-33b756b39b7d

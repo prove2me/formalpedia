@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_15.Thm_GlobalTheory_PullComb_pull_add
 -- name    : GlobalTheory.PullComb.pull_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:43:47.754929+00:00
 -- url     : https://prove2.me/theorems/8d154de7-077b-57c6-9318-4ccbb91a6984

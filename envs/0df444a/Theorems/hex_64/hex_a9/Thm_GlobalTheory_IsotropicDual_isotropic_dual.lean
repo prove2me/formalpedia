@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a9.Thm_GlobalTheory_IsotropicDual_isotropic_dual
 -- name    : GlobalTheory.IsotropicDual.isotropic_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:25.290196+00:00
 -- url     : https://prove2.me/theorems/64a98f9b-3ab7-5c57-ad8a-b1df6d1fcf3b

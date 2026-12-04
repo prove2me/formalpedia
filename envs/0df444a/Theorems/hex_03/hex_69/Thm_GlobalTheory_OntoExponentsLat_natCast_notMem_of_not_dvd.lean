@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_69.Thm_GlobalTheory_OntoExponentsLat_natCast_notMem_of_not_dvd
 -- name    : GlobalTheory.OntoExponentsLat.natCast_notMem_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:22.346999+00:00
 -- url     : https://prove2.me/theorems/0369d322-917e-5e33-be86-3c1f945fdbe6

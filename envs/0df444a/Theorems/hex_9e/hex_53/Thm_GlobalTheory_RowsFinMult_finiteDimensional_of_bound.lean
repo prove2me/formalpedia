@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_53.Thm_GlobalTheory_RowsFinMult_finiteDimensional_of_bound
 -- name    : GlobalTheory.RowsFinMult.finiteDimensional_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:04.466099+00:00
 -- url     : https://prove2.me/theorems/9e539f3d-b9cc-5bc3-8abf-309ad154fcd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_de.Thm_GlobalTheory_Mem_R3_Res_isScal
 -- name    : GlobalTheory.Mem.R3.Res.isScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:50:12.85163+00:00
 -- url     : https://prove2.me/theorems/d9de5768-0abf-5536-8896-fc0adfd7b075

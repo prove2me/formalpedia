@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ff.Thm_GlobalTheory_QLog_hasPeriod_reduce
 -- name    : GlobalTheory.QLog.hasPeriod_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:40.739603+00:00
 -- url     : https://prove2.me/theorems/e3ffddfe-a7ab-5a18-8ea6-43abc73ab4b2

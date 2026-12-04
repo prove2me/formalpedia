@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0c.Thm_GroundTheory_ProfCoh_bijective_compactDualityMap_biproduct
 -- name    : GroundTheory.ProfCoh.bijective_compactDualityMap_biproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:01.070628+00:00
 -- url     : https://prove2.me/theorems/210cd635-f03a-52e5-bcd3-3366c482a770

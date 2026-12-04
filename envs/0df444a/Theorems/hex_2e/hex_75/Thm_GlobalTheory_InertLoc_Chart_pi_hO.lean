@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_75.Thm_GlobalTheory_InertLoc_Chart_pi_hO
 -- name    : GlobalTheory.InertLoc.Chart.pi_hO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:02.982723+00:00
 -- url     : https://prove2.me/theorems/2e75bcc9-f8f7-5925-8579-ad500c594c4e

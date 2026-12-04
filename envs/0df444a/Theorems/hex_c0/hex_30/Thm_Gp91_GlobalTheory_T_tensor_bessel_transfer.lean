@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_Gp91_GlobalTheory_T_tensor_bessel_transfer
 -- name    : Gp91.GlobalTheory.T.tensor_bessel_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:44:19.427947+00:00
 -- url     : https://prove2.me/theorems/c0305b3f-aed0-5b0c-9950-5e8260dc3047

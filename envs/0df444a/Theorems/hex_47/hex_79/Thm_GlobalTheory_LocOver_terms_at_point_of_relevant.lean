@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_79.Thm_GlobalTheory_LocOver_terms_at_point_of_relevant
 -- name    : GlobalTheory.LocOver.terms_at_point_of_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:29.749662+00:00
 -- url     : https://prove2.me/theorems/4779ec6a-0691-5250-ad42-3de10444e0df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d1.Thm_GlobalTheory_T_bcrisPlus_frobeniusStable_subring_in_filZero
 -- name    : GlobalTheory.T.bcrisPlus_frobeniusStable_subring_in_filZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:25.186379+00:00
 -- url     : https://prove2.me/theorems/d5d1ffaa-295e-5c4c-ac6e-947d16d03651

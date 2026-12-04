@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_GlobalTheory_T_blochKatoDim_of_Ql_dimensionFormula
 -- name    : GlobalTheory.T.blochKatoDim_of_Ql_dimensionFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:58.425256+00:00
 -- url     : https://prove2.me/theorems/dac34a2f-5a45-5bcd-b7ae-802c75583467

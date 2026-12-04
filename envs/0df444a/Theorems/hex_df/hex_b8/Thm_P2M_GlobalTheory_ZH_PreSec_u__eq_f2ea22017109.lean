@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b8.Thm_P2M_GlobalTheory_ZH_PreSec_u__eq_f2ea22017109
 -- name    : P2M_GlobalTheory_ZH_PreSec_u__eq_f2ea22017109
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:19.351526+00:00
 -- url     : https://prove2.me/theorems/dfb89d55-eb03-5d00-beed-c0fc43dac67e

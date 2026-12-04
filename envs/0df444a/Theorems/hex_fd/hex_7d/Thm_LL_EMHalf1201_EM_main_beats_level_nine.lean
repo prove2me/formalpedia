@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7d.Thm_LL_EMHalf1201_EM_main_beats_level_nine
 -- name    : LL_EMHalf1201.EM_main_beats_level_nine
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:39:05.894471+00:00
 -- url     : https://prove2.me/theorems/fd7d7578-ab05-5644-99c5-7f95c167ac10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_80.Thm_GlobalTheory_RatCount_exists_den_of_isCompact_tensor
 -- name    : GlobalTheory.RatCount.exists_den_of_isCompact_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:03.679021+00:00
 -- url     : https://prove2.me/theorems/ff8074d0-d53f-5023-9248-7c6a1f722006

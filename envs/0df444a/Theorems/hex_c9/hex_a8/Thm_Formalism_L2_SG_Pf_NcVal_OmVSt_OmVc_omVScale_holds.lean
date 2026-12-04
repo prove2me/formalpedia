@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a8.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmVc_omVScale_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmVc.omVScale_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:40:13.181646+00:00
 -- url     : https://prove2.me/theorems/c9a8d7da-d412-5216-91ba-34b81b720984

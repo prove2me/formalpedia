@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_02.Thm_GlobalTheory_LocalChart_localised_base_change_at_prime
 -- name    : GlobalTheory.LocalChart.localised_base_change_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:00.624706+00:00
 -- url     : https://prove2.me/theorems/9602e2ff-fe6f-5964-acee-14dceda24dc6

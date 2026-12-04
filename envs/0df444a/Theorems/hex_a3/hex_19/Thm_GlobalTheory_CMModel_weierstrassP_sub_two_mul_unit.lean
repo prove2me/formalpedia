@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_19.Thm_GlobalTheory_CMModel_weierstrassP_sub_two_mul_unit
 -- name    : GlobalTheory.CMModel.weierstrassP_sub_two_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:40:36.448736+00:00
 -- url     : https://prove2.me/theorems/a3198e94-f8f1-570d-91f4-d3cf36ced860

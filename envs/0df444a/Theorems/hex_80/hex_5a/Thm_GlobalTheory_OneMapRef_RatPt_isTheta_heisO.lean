@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5a.Thm_GlobalTheory_OneMapRef_RatPt_isTheta_heisO
 -- name    : GlobalTheory.OneMapRef.RatPt.isTheta_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:39:43.04606+00:00
 -- url     : https://prove2.me/theorems/805a3027-3e4a-57e1-bbb8-419eb6e1f2e8

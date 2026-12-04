@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d0.Thm_GlobalTheory_LamT_evR_frChg_mul_triangular
 -- name    : GlobalTheory.LamT.evR_frChg_mul_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:31.430668+00:00
 -- url     : https://prove2.me/theorems/70d02099-376c-5ece-a89d-a8f0624bf889

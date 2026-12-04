@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_30.Thm_PositivityTheory_RgBcC_RealD_hc_decomposition_levi_holds
 -- name    : PositivityTheory.RgBcC.RealD.hc_decomposition_levi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:05:59.693489+00:00
 -- url     : https://prove2.me/theorems/ac30462a-572f-5cbe-a0bd-4a576b3c92fb

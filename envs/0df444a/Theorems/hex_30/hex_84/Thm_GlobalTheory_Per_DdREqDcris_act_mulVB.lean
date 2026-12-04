@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_84.Thm_GlobalTheory_Per_DdREqDcris_act_mulVB
 -- name    : GlobalTheory.Per.DdREqDcris.act_mulVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:57.107485+00:00
 -- url     : https://prove2.me/theorems/30846742-9969-52eb-9208-a001f91f9136

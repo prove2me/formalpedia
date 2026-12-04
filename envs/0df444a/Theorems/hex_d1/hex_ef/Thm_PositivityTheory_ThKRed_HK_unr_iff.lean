@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ef.Thm_PositivityTheory_ThKRed_HK_unr_iff
 -- name    : PositivityTheory.ThKRed.HK.unr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:27.988798+00:00
 -- url     : https://prove2.me/theorems/d1ef3b84-dde9-5aad-8c35-38b28b83f614

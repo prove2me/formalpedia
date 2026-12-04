@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_88.Thm_GroundTheory_Automorphic_GJGlobal_isLeftInvariant_conj
 -- name    : GroundTheory.Automorphic.GJGlobal.isLeftInvariant_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:19.706516+00:00
 -- url     : https://prove2.me/theorems/b988302c-44c3-5dc6-8769-0fa9eb67e409

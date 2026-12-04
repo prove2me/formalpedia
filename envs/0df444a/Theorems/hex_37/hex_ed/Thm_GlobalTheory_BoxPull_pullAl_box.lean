@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ed.Thm_GlobalTheory_BoxPull_pullAl_box
 -- name    : GlobalTheory.BoxPull.pullAl_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:08:40.424378+00:00
 -- url     : https://prove2.me/theorems/37ed90e3-9c3f-5750-b2fc-309f41763f05

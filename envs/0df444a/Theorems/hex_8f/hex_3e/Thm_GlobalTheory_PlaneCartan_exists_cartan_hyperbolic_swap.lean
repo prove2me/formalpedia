@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_GlobalTheory_PlaneCartan_exists_cartan_hyperbolic_swap
 -- name    : GlobalTheory.PlaneCartan.exists_cartan_hyperbolic_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:13.767747+00:00
 -- url     : https://prove2.me/theorems/8f3eb8be-a968-5662-afe9-372c68fdac4f

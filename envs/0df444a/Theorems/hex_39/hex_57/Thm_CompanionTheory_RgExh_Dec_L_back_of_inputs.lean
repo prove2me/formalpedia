@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_57.Thm_CompanionTheory_RgExh_Dec_L_back_of_inputs
 -- name    : CompanionTheory.RgExh.Dec.L.back_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:42:05.003018+00:00
 -- url     : https://prove2.me/theorems/3957ed90-587a-5c4f-9983-8927de836d38

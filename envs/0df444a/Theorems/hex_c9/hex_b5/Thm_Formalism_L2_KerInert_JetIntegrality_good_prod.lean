@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b5.Thm_Formalism_L2_KerInert_JetIntegrality_good_prod
 -- name    : Formalism.L2.KerInert.JetIntegrality.good_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:32.537543+00:00
 -- url     : https://prove2.me/theorems/c9b5259c-cc35-54e6-9037-8a6f88179c7b

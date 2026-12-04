@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_75.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_smul_364c75d6f485
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_smul_364c75d6f485
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:04:14.883392+00:00
 -- url     : https://prove2.me/theorems/2d752742-854e-5659-b2da-d0d8690834dd

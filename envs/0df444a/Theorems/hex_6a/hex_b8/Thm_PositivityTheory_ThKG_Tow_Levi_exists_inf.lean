@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b8.Thm_PositivityTheory_ThKG_Tow_Levi_exists_inf
 -- name    : PositivityTheory.ThKG.Tow.Levi.exists_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:48:43.44516+00:00
 -- url     : https://prove2.me/theorems/6ab8950d-063d-54d3-abb7-e88ad265e75c

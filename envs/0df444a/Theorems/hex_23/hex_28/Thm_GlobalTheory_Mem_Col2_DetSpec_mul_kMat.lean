@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_28.Thm_GlobalTheory_Mem_Col2_DetSpec_mul_kMat
 -- name    : GlobalTheory.Mem.Col2.DetSpec.mul_kMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:37.729866+00:00
 -- url     : https://prove2.me/theorems/23289f05-b95b-5bb1-9727-7dd107174af0

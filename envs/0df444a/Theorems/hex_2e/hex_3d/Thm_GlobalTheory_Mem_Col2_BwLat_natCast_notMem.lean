@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3d.Thm_GlobalTheory_Mem_Col2_BwLat_natCast_notMem
 -- name    : GlobalTheory.Mem.Col2.BwLat.natCast_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:28.218525+00:00
 -- url     : https://prove2.me/theorems/2e3d9898-0d20-552c-9cec-491832d7d62c

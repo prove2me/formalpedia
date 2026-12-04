@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_36.Thm_GlobalTheory_bkACore_of_rationalDuality
 -- name    : GlobalTheory.bkACore_of_rationalDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:25.795482+00:00
 -- url     : https://prove2.me/theorems/5136f165-9217-5651-8d24-dca55be02201

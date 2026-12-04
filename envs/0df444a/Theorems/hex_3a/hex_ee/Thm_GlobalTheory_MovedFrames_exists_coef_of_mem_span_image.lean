@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ee.Thm_GlobalTheory_MovedFrames_exists_coef_of_mem_span_image
 -- name    : GlobalTheory.MovedFrames.exists_coef_of_mem_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:08.879233+00:00
 -- url     : https://prove2.me/theorems/3aeefcc0-8d33-52eb-a8a6-7f14d0a61fb1

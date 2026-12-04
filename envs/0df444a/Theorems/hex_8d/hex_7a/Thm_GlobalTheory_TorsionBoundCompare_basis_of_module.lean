@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_GlobalTheory_TorsionBoundCompare_basis_of_module
 -- name    : GlobalTheory.TorsionBoundCompare.basis_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:56:07.075048+00:00
 -- url     : https://prove2.me/theorems/8d7a6de9-d7fa-4aad-b6c1-a3d1f93d3016

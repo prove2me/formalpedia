@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ed.Thm_GlobalTheory_ResDeg_natDegree_res_le
 -- name    : GlobalTheory.ResDeg.natDegree_res_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:45.518792+00:00
 -- url     : https://prove2.me/theorems/07ed938c-7f3c-5d2f-ae27-328ac66fd980

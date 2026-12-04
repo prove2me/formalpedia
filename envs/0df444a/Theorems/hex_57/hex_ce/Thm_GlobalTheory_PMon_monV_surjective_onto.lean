@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ce.Thm_GlobalTheory_PMon_monV_surjective_onto
 -- name    : GlobalTheory.PMon.monV_surjective_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:13.958668+00:00
 -- url     : https://prove2.me/theorems/57ce63cc-0f7d-5a59-a430-c499e4d9f378

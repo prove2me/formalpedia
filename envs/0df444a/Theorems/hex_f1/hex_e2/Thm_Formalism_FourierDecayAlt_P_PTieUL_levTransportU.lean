@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e2.Thm_Formalism_FourierDecayAlt_P_PTieUL_levTransportU
 -- name    : Formalism.FourierDecayAlt.P.PTieUL.levTransportU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:46.859043+00:00
 -- url     : https://prove2.me/theorems/f1e20126-7d3e-5820-b5b7-e3e016b38f4f

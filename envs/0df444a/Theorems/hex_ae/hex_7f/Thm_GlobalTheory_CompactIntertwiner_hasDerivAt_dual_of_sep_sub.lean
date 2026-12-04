@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7f.Thm_GlobalTheory_CompactIntertwiner_hasDerivAt_dual_of_sep_sub
 -- name    : GlobalTheory.CompactIntertwiner.hasDerivAt_dual_of_sep_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:27:46.668893+00:00
 -- url     : https://prove2.me/theorems/ae7f1a15-2760-5632-9d8c-8941494822bd

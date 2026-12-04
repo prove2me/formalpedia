@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_78.Thm_GlobalTheory_LeviCut_GridScalarProof_listProd_mem
 -- name    : GlobalTheory.LeviCut.GridScalarProof.listProd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:26.346025+00:00
 -- url     : https://prove2.me/theorems/f278b1c6-82c3-5388-8ba5-8d1c31fcfde5

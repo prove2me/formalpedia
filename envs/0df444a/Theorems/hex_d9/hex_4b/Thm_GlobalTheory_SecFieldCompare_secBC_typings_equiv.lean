@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4b.Thm_GlobalTheory_SecFieldCompare_secBC_typings_equiv
 -- name    : GlobalTheory.SecFieldCompare.secBC_typings_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:09.553479+00:00
 -- url     : https://prove2.me/theorems/d94b404d-7df8-5df3-a4aa-5a9441cc9b84

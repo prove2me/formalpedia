@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c6.Thm_GlobalTheory_OneMapRef_DictPt_isDerivAt0_comp
 -- name    : GlobalTheory.OneMapRef.DictPt.isDerivAt0_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:29.210249+00:00
 -- url     : https://prove2.me/theorems/a2c6ecf7-b7fb-5a96-aa0c-e18f619c7b43

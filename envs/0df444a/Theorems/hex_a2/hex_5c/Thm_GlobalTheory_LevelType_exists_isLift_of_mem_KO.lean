@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5c.Thm_GlobalTheory_LevelType_exists_isLift_of_mem_KO
 -- name    : GlobalTheory.LevelType.exists_isLift_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:25.204807+00:00
 -- url     : https://prove2.me/theorems/a25c91e3-0252-50ac-859a-0fa476af09fa

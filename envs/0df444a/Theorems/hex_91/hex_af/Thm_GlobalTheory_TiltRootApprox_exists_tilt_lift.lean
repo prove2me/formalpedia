@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_af.Thm_GlobalTheory_TiltRootApprox_exists_tilt_lift
 -- name    : GlobalTheory.TiltRootApprox.exists_tilt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:46.551309+00:00
 -- url     : https://prove2.me/theorems/91af0f7c-865b-5ba8-9eda-a22deef2f28b

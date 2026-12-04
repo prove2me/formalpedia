@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_16.Thm_GlobalTheory_Published_CuspFormsBoundedGL_isUnitary
 -- name    : GlobalTheory.Published.CuspFormsBoundedGL.isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:31:41.201053+00:00
 -- url     : https://prove2.me/theorems/2816259b-766a-5165-b3f7-59f92607057f

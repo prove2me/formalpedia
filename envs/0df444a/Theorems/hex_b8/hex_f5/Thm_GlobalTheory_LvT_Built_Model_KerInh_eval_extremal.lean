@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f5.Thm_GlobalTheory_LvT_Built_Model_KerInh_eval_extremal
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.eval_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:22.277461+00:00
 -- url     : https://prove2.me/theorems/b8f568fd-692c-5841-86a0-5e671e9b152f

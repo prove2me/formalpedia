@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0c.Thm_GlobalTheory_CompanionTheory_BKDim_connecting
 -- name    : GlobalTheory.CompanionTheory.BKDim.connecting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:37:02.943336+00:00
 -- url     : https://prove2.me/theorems/7b0cf679-d1ec-517a-8007-a7a46afdcc35

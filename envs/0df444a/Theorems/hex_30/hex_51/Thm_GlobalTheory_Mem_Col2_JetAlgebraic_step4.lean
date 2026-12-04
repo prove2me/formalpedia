@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_51.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_step4
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.step4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:18.441915+00:00
 -- url     : https://prove2.me/theorems/30511d6f-abd1-5c0f-a753-33f146928f5b

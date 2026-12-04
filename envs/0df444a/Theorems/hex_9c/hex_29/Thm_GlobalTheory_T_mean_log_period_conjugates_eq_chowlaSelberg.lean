@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_29.Thm_GlobalTheory_T_mean_log_period_conjugates_eq_chowlaSelberg
 -- name    : GlobalTheory.T.mean_log_period_conjugates_eq_chowlaSelberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:27:14.450844+00:00
 -- url     : https://prove2.me/theorems/9c293f1c-3cd9-51d7-8de1-f69de53b9073

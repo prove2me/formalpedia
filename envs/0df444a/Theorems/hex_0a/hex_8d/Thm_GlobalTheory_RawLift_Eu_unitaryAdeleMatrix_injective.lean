@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8d.Thm_GlobalTheory_RawLift_Eu_unitaryAdeleMatrix_injective
 -- name    : GlobalTheory.RawLift.Eu.unitaryAdeleMatrix_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:01.755602+00:00
 -- url     : https://prove2.me/theorems/0a8db256-8984-5b1e-8bbf-b3712e0f6316

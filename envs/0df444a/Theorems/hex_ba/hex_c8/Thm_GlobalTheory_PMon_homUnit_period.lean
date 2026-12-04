@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c8.Thm_GlobalTheory_PMon_homUnit_period
 -- name    : GlobalTheory.PMon.homUnit_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:29.239794+00:00
 -- url     : https://prove2.me/theorems/bac89e0f-9662-5cae-a41d-100e236b87ed

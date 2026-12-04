@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f7.Thm_GlobalTheory_Mem_Th_RealisesE_allTied
 -- name    : GlobalTheory.Mem.Th.RealisesE.allTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:21:02.975619+00:00
 -- url     : https://prove2.me/theorems/d0f7f813-9b72-54dd-8533-fce43f248715

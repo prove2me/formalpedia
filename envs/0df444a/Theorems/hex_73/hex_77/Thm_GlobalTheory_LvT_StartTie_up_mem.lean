@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_GlobalTheory_LvT_StartTie_up_mem
 -- name    : GlobalTheory.LvT.StartTie.up_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:11.591654+00:00
 -- url     : https://prove2.me/theorems/7377354c-b009-5285-950b-dbc0c2fd2452

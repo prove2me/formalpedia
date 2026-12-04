@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d7.Thm_GlobalTheory_Proof_TwistedNormalForms_twNF_imp_matNF
 -- name    : GlobalTheory.Proof.TwistedNormalForms.twNF_imp_matNF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:26.854279+00:00
 -- url     : https://prove2.me/theorems/f9d7eeba-aa1d-59b3-87a5-61a460b1bbc0

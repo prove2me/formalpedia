@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_58.Thm_GlobalTheory_PeakWeight_numerics
 -- name    : GlobalTheory.PeakWeight.numerics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:54.704485+00:00
 -- url     : https://prove2.me/theorems/69584a2f-a74a-537b-88f5-8470bd6a5860

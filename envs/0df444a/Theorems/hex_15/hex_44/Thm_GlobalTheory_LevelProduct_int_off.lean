@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_44.Thm_GlobalTheory_LevelProduct_int_off
 -- name    : GlobalTheory.LevelProduct.int_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:56.317479+00:00
 -- url     : https://prove2.me/theorems/1544f3ec-6f3f-5dce-b1e0-557dbbb23899

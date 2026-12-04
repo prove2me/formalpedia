@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1e.Thm_GlobalTheory_Eis_EisRegularAt_of_poleLE
 -- name    : GlobalTheory.Eis.EisRegularAt.of_poleLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:28:34.18149+00:00
 -- url     : https://prove2.me/theorems/cb1e2bb6-fee6-5748-bb8b-8d721613c6be

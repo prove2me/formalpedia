@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6c.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_saturation_fraction_module
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.saturation_fraction_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:05:42.233606+00:00
 -- url     : https://prove2.me/theorems/8c6c9659-631e-5dae-8f19-46018a113168

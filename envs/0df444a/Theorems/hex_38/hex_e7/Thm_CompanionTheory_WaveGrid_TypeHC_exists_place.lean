@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e7.Thm_CompanionTheory_WaveGrid_TypeHC_exists_place
 -- name    : CompanionTheory.WaveGrid.TypeHC.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:25.366679+00:00
 -- url     : https://prove2.me/theorems/38e7a004-a8c9-5cb4-a581-22dad30528d3

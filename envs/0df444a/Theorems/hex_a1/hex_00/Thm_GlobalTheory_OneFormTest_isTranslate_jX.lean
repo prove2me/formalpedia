@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_00.Thm_GlobalTheory_OneFormTest_isTranslate_jX
 -- name    : GlobalTheory.OneFormTest.isTranslate_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:29.328698+00:00
 -- url     : https://prove2.me/theorems/a100bb6c-07f7-58cd-9689-8c0d69860663

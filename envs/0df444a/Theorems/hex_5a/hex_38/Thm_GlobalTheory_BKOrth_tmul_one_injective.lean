@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_38.Thm_GlobalTheory_BKOrth_tmul_one_injective
 -- name    : GlobalTheory.BKOrth.tmul_one_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:14:05.80134+00:00
 -- url     : https://prove2.me/theorems/5a38ae44-8182-51b6-ac96-6f9b856b0885

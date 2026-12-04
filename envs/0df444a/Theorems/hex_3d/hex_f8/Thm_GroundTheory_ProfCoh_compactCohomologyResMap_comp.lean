@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f8.Thm_GroundTheory_ProfCoh_compactCohomologyResMap_comp
 -- name    : GroundTheory.ProfCoh.compactCohomologyResMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:47.471149+00:00
 -- url     : https://prove2.me/theorems/3df8d8eb-b8f8-5ebe-a373-df92844f0da9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_81.Thm_GlobalTheory_PlaceComponent_mix_act_smul
 -- name    : GlobalTheory.PlaceComponent.mix_act_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:38.898692+00:00
 -- url     : https://prove2.me/theorems/b981f44f-3cc0-5fc6-a273-9b250ed51ad3

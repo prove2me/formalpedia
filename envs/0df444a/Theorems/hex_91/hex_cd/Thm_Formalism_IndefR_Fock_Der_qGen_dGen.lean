@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cd.Thm_Formalism_IndefR_Fock_Der_qGen_dGen
 -- name    : Formalism.IndefR.Fock.Der.qGen_dGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:30:34.740486+00:00
 -- url     : https://prove2.me/theorems/91cd4de4-0002-5729-9067-0db063afd4fc

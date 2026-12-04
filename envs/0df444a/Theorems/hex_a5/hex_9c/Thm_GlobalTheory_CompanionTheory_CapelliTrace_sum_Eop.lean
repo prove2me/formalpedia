@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9c.Thm_GlobalTheory_CompanionTheory_CapelliTrace_sum_Eop
 -- name    : GlobalTheory.CompanionTheory.CapelliTrace.sum_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:43.033385+00:00
 -- url     : https://prove2.me/theorems/a59c282e-5652-54b0-8088-54cffe7e6605

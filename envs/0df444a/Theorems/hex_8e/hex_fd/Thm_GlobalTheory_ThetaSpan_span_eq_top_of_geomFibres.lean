@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fd.Thm_GlobalTheory_ThetaSpan_span_eq_top_of_geomFibres
 -- name    : GlobalTheory.ThetaSpan.span_eq_top_of_geomFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:45.709531+00:00
 -- url     : https://prove2.me/theorems/8efdffa2-fec9-53cc-8c6f-721eb0dc20c9

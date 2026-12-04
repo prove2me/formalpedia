@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cf.Thm_GlobalTheory_LevelHecke_pm_mulsF_of_mem
 -- name    : GlobalTheory.LevelHecke.pm_mulsF_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:41.896503+00:00
 -- url     : https://prove2.me/theorems/b9cfbcbe-83fd-51b5-9679-83c5aa49c679

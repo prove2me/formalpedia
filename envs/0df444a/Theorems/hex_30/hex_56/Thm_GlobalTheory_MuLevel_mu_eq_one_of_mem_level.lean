@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_56.Thm_GlobalTheory_MuLevel_mu_eq_one_of_mem_level
 -- name    : GlobalTheory.MuLevel.mu_eq_one_of_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:52:17.797336+00:00
 -- url     : https://prove2.me/theorems/305680e9-a8bc-542e-8037-0b337e38f14c

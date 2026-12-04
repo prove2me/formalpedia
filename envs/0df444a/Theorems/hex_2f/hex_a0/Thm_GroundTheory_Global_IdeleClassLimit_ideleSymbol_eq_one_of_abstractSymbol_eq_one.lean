@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a0.Thm_GroundTheory_Global_IdeleClassLimit_ideleSymbol_eq_one_of_abstractSymbol_eq_one
 -- name    : GroundTheory.Global.IdeleClassLimit.ideleSymbol_eq_one_of_abstractSymbol_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:32:27.859705+00:00
 -- url     : https://prove2.me/theorems/2fa02433-ff41-50aa-9fc2-91ffbac0ba17

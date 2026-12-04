@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7a.Thm_GlobalTheory_SymCocycleMV_atom_line
 -- name    : GlobalTheory.SymCocycleMV.atom_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:33.284289+00:00
 -- url     : https://prove2.me/theorems/167a58b4-5ea0-500c-ae55-972bffcbe813

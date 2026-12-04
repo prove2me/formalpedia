@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_10.Thm_GlobalTheory_LevelCompare_Nlev_eq_map
 -- name    : GlobalTheory.LevelCompare.Nlev_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:17.886487+00:00
 -- url     : https://prove2.me/theorems/911048a4-228e-5cb8-baae-787e19b24438

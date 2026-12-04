@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1d.Thm_P2M_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_Examples__stdLat_isLattice_7f3c2723bc98
 -- name    : P2M_GlobalTheory_IndefiniteRowSideFullHecke_TwistChoiceExample_Examples__stdLat_isLattice_7f3c2723bc98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:35.858323+00:00
 -- url     : https://prove2.me/theorems/f11d6b6e-7445-57e2-ab57-70057136cfdc

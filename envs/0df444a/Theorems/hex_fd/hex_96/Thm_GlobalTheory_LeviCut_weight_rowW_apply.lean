@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_96.Thm_GlobalTheory_LeviCut_weight_rowW_apply
 -- name    : GlobalTheory.LeviCut.weight_rowW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:40:07.178046+00:00
 -- url     : https://prove2.me/theorems/fd9646d3-e16e-52d1-9b16-c3806e306ea7

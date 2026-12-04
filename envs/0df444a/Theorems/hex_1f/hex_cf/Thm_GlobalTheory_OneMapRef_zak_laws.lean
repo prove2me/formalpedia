@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cf.Thm_GlobalTheory_OneMapRef_zak_laws
 -- name    : GlobalTheory.OneMapRef.zak_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:25.255513+00:00
 -- url     : https://prove2.me/theorems/1fcfd477-39d3-5d91-b2ef-0772fca0f7f3

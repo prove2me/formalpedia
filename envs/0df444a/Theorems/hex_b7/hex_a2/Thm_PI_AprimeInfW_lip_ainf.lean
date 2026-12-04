@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a2.Thm_PI_AprimeInfW_lip_ainf
 -- name    : PI.AprimeInfW.lip_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:37.897148+00:00
 -- url     : https://prove2.me/theorems/b7a23608-6660-5e8b-9090-f743627d6d8c

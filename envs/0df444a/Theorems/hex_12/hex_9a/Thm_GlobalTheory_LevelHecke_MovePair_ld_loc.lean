@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9a.Thm_GlobalTheory_LevelHecke_MovePair_ld_loc
 -- name    : GlobalTheory.LevelHecke.MovePair.ld_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:17:49.830871+00:00
 -- url     : https://prove2.me/theorems/129a40f2-1f9a-58c6-ac54-db8cc0a27a9a

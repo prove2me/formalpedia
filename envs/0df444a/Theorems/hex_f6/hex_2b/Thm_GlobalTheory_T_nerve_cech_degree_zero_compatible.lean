@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2b.Thm_GlobalTheory_T_nerve_cech_degree_zero_compatible
 -- name    : GlobalTheory.T.nerve_cech_degree_zero_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:42:33.402257+00:00
 -- url     : https://prove2.me/theorems/f62b0101-e911-59c1-93d8-c9d4bbe46154

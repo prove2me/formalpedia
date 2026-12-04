@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5c.Thm_TemporalVoter_corollary_3_6
 -- name    : TemporalVoter.corollary_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:14:03.746487+00:00
 -- url     : https://prove2.me/theorems/835c54f7-1f2d-4f25-95d1-3c8df837bbac

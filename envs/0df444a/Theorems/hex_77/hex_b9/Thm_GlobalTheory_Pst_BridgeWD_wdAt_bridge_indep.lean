@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b9.Thm_GlobalTheory_Pst_BridgeWD_wdAt_bridge_indep
 -- name    : GlobalTheory.Pst.BridgeWD.wdAt_bridge_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:23.709631+00:00
 -- url     : https://prove2.me/theorems/77b99959-2b4c-508f-8f0e-9e06743ff1ca

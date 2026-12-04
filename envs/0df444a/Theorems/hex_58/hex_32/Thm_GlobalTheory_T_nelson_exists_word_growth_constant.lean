@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_32.Thm_GlobalTheory_T_nelson_exists_word_growth_constant
 -- name    : GlobalTheory.T.nelson_exists_word_growth_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:02:32.04307+00:00
 -- url     : https://prove2.me/theorems/58324c46-8520-57d6-a9a4-d26d166b18f5

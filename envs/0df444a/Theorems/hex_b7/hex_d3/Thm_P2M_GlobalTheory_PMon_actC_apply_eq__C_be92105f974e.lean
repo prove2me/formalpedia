@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_P2M_GlobalTheory_PMon_actC_apply_eq__C_be92105f974e
 -- name    : P2M_GlobalTheory_PMon_actC_apply_eq__C_be92105f974e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:33.522981+00:00
 -- url     : https://prove2.me/theorems/b7d3bc6d-4cb9-5a7c-8e99-aa319bb80a87

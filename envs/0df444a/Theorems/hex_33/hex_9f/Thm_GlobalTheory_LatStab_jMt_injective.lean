@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9f.Thm_GlobalTheory_LatStab_jMt_injective
 -- name    : GlobalTheory.LatStab.jMt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:39.765562+00:00
 -- url     : https://prove2.me/theorems/339f4f7c-9ab1-506c-90e0-890137a7f160

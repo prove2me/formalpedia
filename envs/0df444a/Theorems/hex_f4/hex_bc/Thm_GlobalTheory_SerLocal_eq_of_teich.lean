@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bc.Thm_GlobalTheory_SerLocal_eq_of_teich
 -- name    : GlobalTheory.SerLocal.eq_of_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:31.734016+00:00
 -- url     : https://prove2.me/theorems/f4bc62a5-2e67-5cf3-98d8-7bdcba9368a8

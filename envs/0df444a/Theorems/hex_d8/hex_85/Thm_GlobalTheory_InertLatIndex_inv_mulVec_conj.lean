@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_85.Thm_GlobalTheory_InertLatIndex_inv_mulVec_conj
 -- name    : GlobalTheory.InertLatIndex.inv_mulVec_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:51.461232+00:00
 -- url     : https://prove2.me/theorems/d885618f-8c34-5f3a-94f6-ccdf80571fb8

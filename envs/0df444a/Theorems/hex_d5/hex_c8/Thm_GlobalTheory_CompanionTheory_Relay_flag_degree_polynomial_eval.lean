@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c8.Thm_GlobalTheory_CompanionTheory_Relay_flag_degree_polynomial_eval
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_degree_polynomial_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:24:17.766574+00:00
 -- url     : https://prove2.me/theorems/d5c88ef9-1bfd-57a6-b527-56a55dc33574

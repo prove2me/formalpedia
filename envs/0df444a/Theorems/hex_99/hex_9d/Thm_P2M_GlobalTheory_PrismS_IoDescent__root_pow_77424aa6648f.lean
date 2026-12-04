@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9d.Thm_P2M_GlobalTheory_PrismS_IoDescent__root_pow_77424aa6648f
 -- name    : P2M_GlobalTheory_PrismS_IoDescent__root_pow_77424aa6648f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:29.855536+00:00
 -- url     : https://prove2.me/theorems/999d1022-94a4-565a-b9e6-9c0b585abb06

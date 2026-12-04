@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_90.Thm_GlobalTheory_NL_LevInj_card_eq_rank
 -- name    : GlobalTheory.NL.LevInj.card_eq_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:37.63248+00:00
 -- url     : https://prove2.me/theorems/cb90bf90-61f1-59a7-adab-9cef316214c4

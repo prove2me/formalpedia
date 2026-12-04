@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_PureOrth_sesq_eq_zero_of_opposite_pure
 -- name    : GlobalTheory.CompanionTheory.Ar.PureOrth.sesq_eq_zero_of_opposite_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:20:02.23623+00:00
 -- url     : https://prove2.me/theorems/c3678f56-b835-5402-b337-1b491725b06c

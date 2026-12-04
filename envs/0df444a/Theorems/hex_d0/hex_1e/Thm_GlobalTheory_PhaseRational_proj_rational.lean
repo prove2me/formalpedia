@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1e.Thm_GlobalTheory_PhaseRational_proj_rational
 -- name    : GlobalTheory.PhaseRational.proj_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:42.742599+00:00
 -- url     : https://prove2.me/theorems/d01e4ac8-cbf9-5621-8f01-f0e275590d6e

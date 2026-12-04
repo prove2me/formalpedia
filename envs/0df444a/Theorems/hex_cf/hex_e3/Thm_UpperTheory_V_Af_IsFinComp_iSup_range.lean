@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e3.Thm_UpperTheory_V_Af_IsFinComp_iSup_range
 -- name    : UpperTheory.V.Af.IsFinComp.iSup_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:01:26.13626+00:00
 -- url     : https://prove2.me/theorems/cfe326d1-9b17-5853-9584-be003edc579a

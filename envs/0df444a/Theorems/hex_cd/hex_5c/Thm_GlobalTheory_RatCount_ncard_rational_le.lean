@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5c.Thm_GlobalTheory_RatCount_ncard_rational_le
 -- name    : GlobalTheory.RatCount.ncard_rational_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:44.833348+00:00
 -- url     : https://prove2.me/theorems/cd5cd2d5-f919-5f70-ae87-8c0010c10207

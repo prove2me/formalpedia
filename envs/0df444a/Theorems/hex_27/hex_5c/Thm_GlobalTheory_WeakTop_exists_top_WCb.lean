@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5c.Thm_GlobalTheory_WeakTop_exists_top_WCb
 -- name    : GlobalTheory.WeakTop.exists_top_WCb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:19:34.513618+00:00
 -- url     : https://prove2.me/theorems/275c4b9a-ed8e-5789-894d-6ab05110c5fd

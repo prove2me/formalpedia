@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7f.Thm_GroundTheory_Arith_SchemeCoh_quotPowSC_shortExact
 -- name    : GroundTheory.Arith.SchemeCoh.quotPowSC_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:54.602693+00:00
 -- url     : https://prove2.me/theorems/937ff981-ba69-502b-8dd7-3a9c8a7a3591

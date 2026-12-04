@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3b.Thm_GlobalTheory_QLog_LieAdd_subst_nmul
 -- name    : GlobalTheory.QLog.LieAdd.subst_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:47.810488+00:00
 -- url     : https://prove2.me/theorems/ec3bafbc-34be-5a2a-857d-63beeb0f55fb

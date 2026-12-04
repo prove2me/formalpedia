@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2a.Thm_GlobalTheory_T_commute_unitaryArchimedeanPoints_distinct_places
 -- name    : GlobalTheory.T.commute_unitaryArchimedeanPoints_distinct_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:21.966262+00:00
 -- url     : https://prove2.me/theorems/292af32c-19d3-5d91-af06-886ee7054b59

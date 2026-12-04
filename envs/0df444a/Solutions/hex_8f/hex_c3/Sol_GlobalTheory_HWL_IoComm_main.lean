@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.HWL.IoComm.main
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T11:58:04.074759+00:00
+-- url     : https://prove2.me/submissions/6bc2bdc7-d98e-4154-aaf8-f346194d9fef
+
+import Mathlib
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_d9.hex_19.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConvZero
+import Definitions.hex_c6.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PowMulMemLatIff
+import Definitions.hex_41.hex_40.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodOfComplete
+import Definitions.hex_ce.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltWittEqZeroOfPrimeMulEqZero
+import Definitions.hex_36.hex_72.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionLayerIoCommutesFrobeniusGalois
+import Theorems.hex_78.hex_57.Thm_P2M_GlobalTheory_HWL_IoComm_incl_io___8c66e4c4d2ed
+import Theorems.hex_1b.hex_f6.Thm_P2M_GlobalTheory_HWL_IoComm_incl_io___11faba794f6e
+import Theorems.hex_49.hex_3e.Thm_P2M_GlobalTheory_HWL_IoComm_transfer___4b73da803dd7
+import Theorems.hex_58.hex_ee.Thm_P2M_GlobalTheory_HWL_IoComm_transfer___4566e600e325
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations TensorProduct GlobalTheory.HWL
+open GlobalTheory GlobalTheory.HWL GlobalTheory.HWL.IoComm
+variable {l : ℕ} [Fact l.Prime]
+namespace GlobalTheory.HWL.IoComm
+theorem _root_.solution : ∀ (l : ℕ) [Fact l.Prime] (P : LocPrime l) (AI : LocAinf l P) (K : FinExt l) (s : ℕ) (LL : FinExt l) (Γ : GamS P K s LL) (R : WSer Γ) (I : IoS AI R) (S : Type) [CommRing S] (f f' : RA LL →+* S), ((∀ o w, f' (o ⊗ₜ[ℤ_[l]] w) = f (o ⊗ₜ[ℤ_[l]] WittVector.frobenius w)) → ∀ a, f (I.io (letφ R.φ₀ a)) = f' (I.io a)) ∧ ∀ g : ↥(GK K), (∀ o w, f' (o ⊗ₜ[ℤ_[l]] w) = f (o ⊗ₜ[ℤ_[l]] AI.actW (g : GQ l) w)) → ∀ a, f (I.io (letγ (R.γ₀ (Γ.resΓ g)) a)) = f' (I.io a) := by
+  intro l _ P AI K s LL Γ R I S _ f f'
+  exact ⟨fun hf a => transfer_φ LL f f' hf _ _ (incl_io_φ I a),
+    fun g hf a => transfer_γ AI (g : GQ l) LL f f' hf _ _ (incl_io_γ I g a)⟩
+end GlobalTheory.HWL.IoComm

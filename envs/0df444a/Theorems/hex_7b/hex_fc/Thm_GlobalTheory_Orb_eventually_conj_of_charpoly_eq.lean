@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fc.Thm_GlobalTheory_Orb_eventually_conj_of_charpoly_eq
 -- name    : GlobalTheory.Orb.eventually_conj_of_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:07:04.724867+00:00
 -- url     : https://prove2.me/theorems/7bfce0a4-535c-5d69-870a-1003088980ca

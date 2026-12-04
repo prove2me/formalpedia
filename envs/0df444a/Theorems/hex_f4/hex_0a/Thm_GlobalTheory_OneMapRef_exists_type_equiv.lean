@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0a.Thm_GlobalTheory_OneMapRef_exists_type_equiv
 -- name    : GlobalTheory.OneMapRef.exists_type_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:48:22.082468+00:00
 -- url     : https://prove2.me/theorems/f40af2f9-dbf4-50c4-87c1-d452b596bf00

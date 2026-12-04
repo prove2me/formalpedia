@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fb.Thm_GlobalTheory_T_exists_eq_smul_of_dvd_dualDistrib
 -- name    : GlobalTheory.T.exists_eq_smul_of_dvd_dualDistrib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:08.440652+00:00
 -- url     : https://prove2.me/theorems/24fb1a23-217a-510c-be46-82e44a558cd7

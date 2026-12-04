@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4a.Thm_GroundTheory_Global_Elliptic_mem_lattice_iff_of_scale
 -- name    : GroundTheory.Global.Elliptic.mem_lattice_iff_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:47.371043+00:00
 -- url     : https://prove2.me/theorems/7e4a5b2e-8a14-5751-a78d-be6595267ce6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_73.Thm_GlobalTheory_PairingCompare_injective_of_isExtension
 -- name    : GlobalTheory.PairingCompare.injective_of_isExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:25.159976+00:00
 -- url     : https://prove2.me/theorems/a4733649-7c3f-514c-9e8c-b3c5df097708

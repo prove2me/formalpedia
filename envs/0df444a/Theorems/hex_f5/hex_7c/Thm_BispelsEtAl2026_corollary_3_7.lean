@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:39:26.791155+00:00
 -- url     : https://prove2.me/theorems/f57ca8b0-6027-5607-a082-476166dca29a
 -- title:
---   Infinitely many $b$-repdigit Sierpiński numbers for $b>78557$
+--   Infinitely many b-repdigit Sierpiński numbers for b > 78557
 -- statement:
 --   For every integer $b>78557$, the set of numbers $N$ that are $b$-repdigits (that is, $N=d_b^{(t)}$ with $0<d<b$ and $t\ge1$) and Sierpiński numbers is infinite.
 --

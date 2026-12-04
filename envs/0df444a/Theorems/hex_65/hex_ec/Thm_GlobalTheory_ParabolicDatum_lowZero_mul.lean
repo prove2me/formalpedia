@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ec.Thm_GlobalTheory_ParabolicDatum_lowZero_mul
 -- name    : GlobalTheory.ParabolicDatum.lowZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:20.782727+00:00
 -- url     : https://prove2.me/theorems/65ec6052-e427-5f97-80c9-c6f959e3253a

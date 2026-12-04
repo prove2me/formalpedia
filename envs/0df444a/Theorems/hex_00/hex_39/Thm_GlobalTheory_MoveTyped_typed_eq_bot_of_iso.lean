@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_39.Thm_GlobalTheory_MoveTyped_typed_eq_bot_of_iso
 -- name    : GlobalTheory.MoveTyped.typed_eq_bot_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:35.681351+00:00
 -- url     : https://prove2.me/theorems/0039a278-dcad-5a0e-970a-e85d78c8981d

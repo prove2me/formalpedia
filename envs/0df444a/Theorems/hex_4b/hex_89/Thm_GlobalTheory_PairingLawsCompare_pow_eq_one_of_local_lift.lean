@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_89.Thm_GlobalTheory_PairingLawsCompare_pow_eq_one_of_local_lift
 -- name    : GlobalTheory.PairingLawsCompare.pow_eq_one_of_local_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:17.969001+00:00
 -- url     : https://prove2.me/theorems/4b892a1c-b1ca-501c-ba79-43bf2bf11395

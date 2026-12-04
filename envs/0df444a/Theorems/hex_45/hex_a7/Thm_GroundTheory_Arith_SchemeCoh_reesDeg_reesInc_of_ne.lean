@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_GroundTheory_Arith_SchemeCoh_reesDeg_reesInc_of_ne
 -- name    : GroundTheory.Arith.SchemeCoh.reesDeg_reesInc_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:47.570676+00:00
 -- url     : https://prove2.me/theorems/45a7d095-9a33-5edc-baa0-7b69e6563836

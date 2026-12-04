@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3a.Thm_GlobalTheory_PMon_ResR_eq_zero_of_sum_kd_mul_U0_mem_fil
 -- name    : GlobalTheory.PMon.ResR.eq_zero_of_sum_kd_mul_U0_mem_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:59.888484+00:00
 -- url     : https://prove2.me/theorems/b93a6b78-3574-51f7-8b31-2ea4e8dd6f44

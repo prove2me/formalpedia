@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ae.Thm_UpperTheory_GalS_weak
 -- name    : UpperTheory.GalS.weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:46.471351+00:00
 -- url     : https://prove2.me/theorems/d0ae21fd-3f71-5b41-bc06-a5ed92bbb5fe

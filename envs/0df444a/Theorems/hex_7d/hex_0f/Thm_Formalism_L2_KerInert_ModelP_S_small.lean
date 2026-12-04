@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0f.Thm_Formalism_L2_KerInert_ModelP_S_small
 -- name    : Formalism.L2.KerInert.ModelP.S_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:16:38.76685+00:00
 -- url     : https://prove2.me/theorems/7d0f6eba-0615-57f2-97ce-1563a164e9d0

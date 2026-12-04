@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_03.Thm_GlobalTheory_T_finite_image_of_trivial_on_inf_isOpen
 -- name    : GlobalTheory.T.finite_image_of_trivial_on_inf_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:59.617044+00:00
 -- url     : https://prove2.me/theorems/63034af8-f414-5f65-8f69-792d88f5d184

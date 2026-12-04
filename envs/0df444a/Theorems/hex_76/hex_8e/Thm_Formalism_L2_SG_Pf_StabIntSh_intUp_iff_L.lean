@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8e.Thm_Formalism_L2_SG_Pf_StabIntSh_intUp_iff_L
 -- name    : Formalism.L2.SG.Pf.StabIntSh.intUp_iff_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:54:35.313841+00:00
 -- url     : https://prove2.me/theorems/768ed5eb-802c-5e75-b22d-48797812bdfd

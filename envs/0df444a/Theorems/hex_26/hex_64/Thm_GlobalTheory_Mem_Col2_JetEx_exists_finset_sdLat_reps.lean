@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_64.Thm_GlobalTheory_Mem_Col2_JetEx_exists_finset_sdLat_reps
 -- name    : GlobalTheory.Mem.Col2.JetEx.exists_finset_sdLat_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:17.902088+00:00
 -- url     : https://prove2.me/theorems/2664cd5b-8d5f-5317-ba24-fdb43b4e1ecf

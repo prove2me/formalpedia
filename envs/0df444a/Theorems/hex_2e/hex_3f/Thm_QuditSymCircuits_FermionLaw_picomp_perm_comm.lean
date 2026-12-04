@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3f.Thm_QuditSymCircuits_FermionLaw_picomp_perm_comm
 -- name    : QuditSymCircuits.FermionLaw.picomp_perm_comm
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:31:56.779295+00:00
 -- url     : https://prove2.me/theorems/2e3f455b-ebd0-48bd-ae55-fdc0f5a61168

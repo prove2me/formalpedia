@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3f.Thm_GlobalTheory_T_tilt_untilt_injective_and_dvd_of_norm_le
 -- name    : GlobalTheory.T.tilt_untilt_injective_and_dvd_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:30.970482+00:00
 -- url     : https://prove2.me/theorems/873fd171-109c-54b1-af93-38d3f28a98e3

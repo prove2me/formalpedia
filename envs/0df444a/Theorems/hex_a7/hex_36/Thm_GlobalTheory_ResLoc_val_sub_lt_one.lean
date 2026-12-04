@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_36.Thm_GlobalTheory_ResLoc_val_sub_lt_one
 -- name    : GlobalTheory.ResLoc.val_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:01:52.464013+00:00
 -- url     : https://prove2.me/theorems/a7365450-ab24-5563-9db1-98657481fa7d

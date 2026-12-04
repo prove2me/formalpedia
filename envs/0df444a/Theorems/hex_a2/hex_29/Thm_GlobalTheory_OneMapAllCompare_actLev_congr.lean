@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_29.Thm_GlobalTheory_OneMapAllCompare_actLev_congr
 -- name    : GlobalTheory.OneMapAllCompare.actLev_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:30:31.273102+00:00
 -- url     : https://prove2.me/theorems/a2291d24-b044-4284-a999-ad4b3d9cf22d

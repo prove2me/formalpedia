@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5b.Thm_GlobalTheory_Reg_sec_eq_zero_of_finite_values
 -- name    : GlobalTheory.Reg.sec_eq_zero_of_finite_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:30.145888+00:00
 -- url     : https://prove2.me/theorems/425b2815-c71a-5633-8e0c-7f47a0edd21d

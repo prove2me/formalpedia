@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9a.Thm_GlobalTheory_IsoTypScalar_heckeD_eq_sum_of
 -- name    : GlobalTheory.IsoTypScalar.heckeD_eq_sum_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:43.218506+00:00
 -- url     : https://prove2.me/theorems/389a9daf-1e26-5380-8f52-6df1752465e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_BSP_TopBasisCons_Approx_eq_zero
 -- name    : GlobalTheory.BSP.TopBasisCons.Approx.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:55.716318+00:00
 -- url     : https://prove2.me/theorems/44929c07-2512-50b0-a7c5-fc3b7f738bf1

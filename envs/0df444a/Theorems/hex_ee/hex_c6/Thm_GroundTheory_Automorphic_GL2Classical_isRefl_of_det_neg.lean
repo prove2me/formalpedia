@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c6.Thm_GroundTheory_Automorphic_GL2Classical_isRefl_of_det_neg
 -- name    : GroundTheory.Automorphic.GL2Classical.isRefl_of_det_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:14:25.600787+00:00
 -- url     : https://prove2.me/theorems/eec66b45-2195-5fcb-b7a7-9d3aa46b28eb

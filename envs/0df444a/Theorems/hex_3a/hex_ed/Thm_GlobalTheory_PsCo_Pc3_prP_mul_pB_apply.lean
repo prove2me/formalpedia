@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ed.Thm_GlobalTheory_PsCo_Pc3_prP_mul_pB_apply
 -- name    : GlobalTheory.PsCo.Pc3.prP_mul_pB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:05.597587+00:00
 -- url     : https://prove2.me/theorems/3aedd21e-a13e-505b-b033-b595ec77b145

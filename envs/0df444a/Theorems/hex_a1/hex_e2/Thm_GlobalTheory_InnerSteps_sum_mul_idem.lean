@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e2.Thm_GlobalTheory_InnerSteps_sum_mul_idem
 -- name    : GlobalTheory.InnerSteps.sum_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:19.544528+00:00
 -- url     : https://prove2.me/theorems/a1e2d97c-e3e2-564f-93d3-c7b93ceea4a6

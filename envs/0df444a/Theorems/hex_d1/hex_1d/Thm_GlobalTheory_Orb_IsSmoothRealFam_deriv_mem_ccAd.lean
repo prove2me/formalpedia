@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_GlobalTheory_Orb_IsSmoothRealFam_deriv_mem_ccAd
 -- name    : GlobalTheory.Orb.IsSmoothRealFam.deriv_mem_ccAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:54.990603+00:00
 -- url     : https://prove2.me/theorems/d11d40fd-d19e-592c-a6a7-b42a606a4dd7

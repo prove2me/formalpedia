@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_48.Thm_GlobalTheory_PSer_iter_tm
 -- name    : GlobalTheory.PSer.iter_tm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:40.672774+00:00
 -- url     : https://prove2.me/theorems/6748615c-ae13-5f76-b35a-915ac9b27aad

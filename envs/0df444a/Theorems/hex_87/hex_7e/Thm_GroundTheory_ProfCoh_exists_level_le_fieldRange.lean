@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7e.Thm_GroundTheory_ProfCoh_exists_level_le_fieldRange
 -- name    : GroundTheory.ProfCoh.exists_level_le_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:07.009701+00:00
 -- url     : https://prove2.me/theorems/877eecd4-5f73-5f0c-9f5d-7414cb250d09

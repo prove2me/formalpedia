@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b3.Thm_GlobalTheory_Orb_isProperOrbit_GAd_of_local
 -- name    : GlobalTheory.Orb.isProperOrbit_GAd_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:49.979281+00:00
 -- url     : https://prove2.me/theorems/61b337e4-451d-5f5c-bcf9-661761f38cfb

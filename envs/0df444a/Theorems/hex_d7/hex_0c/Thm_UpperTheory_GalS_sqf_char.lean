@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0c.Thm_UpperTheory_GalS_sqf_char
 -- name    : UpperTheory.GalS.sqf_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:29.839597+00:00
 -- url     : https://prove2.me/theorems/d70c30a2-d480-54f8-81d5-1bbc46b866f1

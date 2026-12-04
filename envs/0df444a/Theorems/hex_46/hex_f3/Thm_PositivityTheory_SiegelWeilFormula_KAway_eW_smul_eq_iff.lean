@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f3.Thm_PositivityTheory_SiegelWeilFormula_KAway_eW_smul_eq_iff
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.eW_smul_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:24:04.610201+00:00
 -- url     : https://prove2.me/theorems/46f3b22b-d761-5463-bf7e-84c72f3c69a6

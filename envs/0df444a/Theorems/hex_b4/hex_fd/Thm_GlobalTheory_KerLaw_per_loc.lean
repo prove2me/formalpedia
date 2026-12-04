@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fd.Thm_GlobalTheory_KerLaw_per_loc
 -- name    : GlobalTheory.KerLaw.per_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:32.081626+00:00
 -- url     : https://prove2.me/theorems/b4fd17d5-c690-5fcb-bf64-f36c3a458108

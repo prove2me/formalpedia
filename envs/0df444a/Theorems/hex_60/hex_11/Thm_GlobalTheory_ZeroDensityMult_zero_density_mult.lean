@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_11.Thm_GlobalTheory_ZeroDensityMult_zero_density_mult
 -- name    : GlobalTheory.ZeroDensityMult.zero_density_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:17:37.104705+00:00
 -- url     : https://prove2.me/theorems/6011eced-6aa0-439a-9149-2c22d7a57503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b5.Thm_GlobalTheory_TypeInertia_ySet_spec
 -- name    : GlobalTheory.TypeInertia.ySet_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:10:55.32314+00:00
 -- url     : https://prove2.me/theorems/c3b52d23-0ca1-59d3-9f77-fe70433bf8dc

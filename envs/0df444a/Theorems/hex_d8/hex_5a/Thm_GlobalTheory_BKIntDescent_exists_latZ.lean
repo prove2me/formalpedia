@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5a.Thm_GlobalTheory_BKIntDescent_exists_latZ
 -- name    : GlobalTheory.BKIntDescent.exists_latZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:03.322611+00:00
 -- url     : https://prove2.me/theorems/d85ac6e1-33b2-5d8d-aac5-fb1e41751371

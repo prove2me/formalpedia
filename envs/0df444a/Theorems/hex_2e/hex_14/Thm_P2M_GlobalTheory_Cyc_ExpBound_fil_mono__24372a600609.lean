@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_14.Thm_P2M_GlobalTheory_Cyc_ExpBound_fil_mono__24372a600609
 -- name    : P2M_GlobalTheory_Cyc_ExpBound_fil_mono__24372a600609
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:11.187647+00:00
 -- url     : https://prove2.me/theorems/2e14bba1-0114-5129-a044-3b37ab8c3e71

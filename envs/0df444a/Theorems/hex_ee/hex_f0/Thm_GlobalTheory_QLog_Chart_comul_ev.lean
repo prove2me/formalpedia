@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f0.Thm_GlobalTheory_QLog_Chart_comul_ev
 -- name    : GlobalTheory.QLog.Chart.comul_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:14.553488+00:00
 -- url     : https://prove2.me/theorems/eef05ac4-f9c7-5bbc-ab97-4d0668f1073e

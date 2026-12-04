@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ee.Thm_GroundTheory_Global_Elliptic_limPunctured_eq_zero_of_pos
 -- name    : GroundTheory.Global.Elliptic.limPunctured_eq_zero_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:44.880548+00:00
 -- url     : https://prove2.me/theorems/79ee245e-9546-5298-b0a5-af92602dc247

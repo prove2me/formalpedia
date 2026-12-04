@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bb.Thm_GlobalTheory_SmoothStable_rep_mem_sm
 -- name    : GlobalTheory.SmoothStable.rep_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:22.615688+00:00
 -- url     : https://prove2.me/theorems/e8bb6b85-8b51-5c1d-b060-8586f0428d29

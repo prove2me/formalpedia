@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6a.Thm_GlobalTheory_KJInf_continuous_lin_mvZ
 -- name    : GlobalTheory.KJInf.continuous_lin_mvZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:16.784834+00:00
 -- url     : https://prove2.me/theorems/fd6a92d2-ad9b-5063-a7d7-02b940789956

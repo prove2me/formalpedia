@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_db.Thm_P2M_PositivityTheory_ThK_SplitLoc_pRam__add_46858b977870
 -- name    : P2M_PositivityTheory_ThK_SplitLoc_pRam__add_46858b977870
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:11:09.560426+00:00
 -- url     : https://prove2.me/theorems/05db1f14-c53c-57cf-af47-efb9ea8f8ce5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f0.Thm_GlobalTheory_PhiOperatorCompare_phiRel_total
 -- name    : GlobalTheory.PhiOperatorCompare.phiRel_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:54.921202+00:00
 -- url     : https://prove2.me/theorems/98f06973-ff1a-5000-87cc-7a671c618647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f7.Thm_GlobalTheory_LoopC_PairMean_sum_bound
 -- name    : GlobalTheory.LoopC.PairMean.sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:48.200732+00:00
 -- url     : https://prove2.me/theorems/47f710de-7c6f-5e8a-af70-f407ab569966

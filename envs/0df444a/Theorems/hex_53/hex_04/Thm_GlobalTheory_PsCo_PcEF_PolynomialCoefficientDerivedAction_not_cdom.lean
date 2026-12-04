@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_04.Thm_GlobalTheory_PsCo_PcEF_PolynomialCoefficientDerivedAction_not_cdom
 -- name    : GlobalTheory.PsCo.PcEF.PolynomialCoefficientDerivedAction.not_cdom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:55.4172+00:00
 -- url     : https://prove2.me/theorems/5304bcb1-abe5-584f-9aaf-4cbc5a98b5f2

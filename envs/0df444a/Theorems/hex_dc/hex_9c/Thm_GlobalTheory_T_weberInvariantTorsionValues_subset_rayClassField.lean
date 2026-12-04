@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9c.Thm_GlobalTheory_T_weberInvariantTorsionValues_subset_rayClassField
 -- name    : GlobalTheory.T.weberInvariantTorsionValues_subset_rayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:58.480735+00:00
 -- url     : https://prove2.me/theorems/dc9ccb9c-face-54be-98d6-a0ae9db54dc2

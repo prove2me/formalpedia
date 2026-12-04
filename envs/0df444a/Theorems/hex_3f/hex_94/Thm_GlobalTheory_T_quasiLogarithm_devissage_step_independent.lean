@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_94.Thm_GlobalTheory_T_quasiLogarithm_devissage_step_independent
 -- name    : GlobalTheory.T.quasiLogarithm_devissage_step_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:02.304865+00:00
 -- url     : https://prove2.me/theorems/3f94e778-4ccb-5f56-bfc0-345c185331b4

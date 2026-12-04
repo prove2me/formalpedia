@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e7.Thm_GroundTheory_ProfCoh_exists_levelTransition_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_levelTransition_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:37.211804+00:00
 -- url     : https://prove2.me/theorems/43e79a90-8a15-5d20-b0ec-2ee20f9b92bc

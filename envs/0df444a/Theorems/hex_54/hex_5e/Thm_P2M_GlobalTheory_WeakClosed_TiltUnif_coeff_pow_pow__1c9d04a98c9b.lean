@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5e.Thm_P2M_GlobalTheory_WeakClosed_TiltUnif_coeff_pow_pow__1c9d04a98c9b
 -- name    : P2M_GlobalTheory_WeakClosed_TiltUnif_coeff_pow_pow__1c9d04a98c9b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:12.363563+00:00
 -- url     : https://prove2.me/theorems/545e28fa-0aaf-5037-8117-5a3d1bcbc9ee

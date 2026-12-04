@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_62.Thm_GlobalTheory_Mem_Col2_JetEx_VacEqPf_vec_smulE
 -- name    : GlobalTheory.Mem.Col2.JetEx.VacEqPf.vec_smulE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:46.94949+00:00
 -- url     : https://prove2.me/theorems/4562a6f2-f308-5058-8691-114a81448a95

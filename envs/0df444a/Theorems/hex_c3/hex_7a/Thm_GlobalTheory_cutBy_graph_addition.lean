@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7a.Thm_GlobalTheory_cutBy_graph_addition
 -- name    : GlobalTheory.cutBy_graph_addition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:12.831524+00:00
 -- url     : https://prove2.me/theorems/c37ae46c-b8a9-5c6c-834d-692c36ce0f6e

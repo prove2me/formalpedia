@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c7.Thm_GlobalTheory_TwistLabel_prod_scaleRoots
 -- name    : GlobalTheory.TwistLabel.prod_scaleRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:21.165251+00:00
 -- url     : https://prove2.me/theorems/16c7307d-3d10-5165-abaa-34fe138387dd

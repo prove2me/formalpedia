@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_21.Thm_GlobalTheory_WigSh_wigner_step_raise
 -- name    : GlobalTheory.WigSh.wigner_step_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:23:07.61836+00:00
 -- url     : https://prove2.me/theorems/5e21510b-65e3-57f4-a685-46cc7e73ede8

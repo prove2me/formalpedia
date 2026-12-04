@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4f.Thm_GlobalTheory_Cusp_KinfCompact_isCompact_Kinf_and_conj
 -- name    : GlobalTheory.Cusp.KinfCompact.isCompact_Kinf_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:16.77331+00:00
 -- url     : https://prove2.me/theorems/304fba29-d2c2-577a-9eb0-5388e01736f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_23.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_Line_NbarLeviChartReg_hyps_inhabited_5617b61c8f5e
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_Line_NbarLeviChartReg_hyps_inhabited_5617b61c8f5e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:26.287745+00:00
 -- url     : https://prove2.me/theorems/1d23800e-cd4b-5c5a-90ae-2a7e9d4797e1

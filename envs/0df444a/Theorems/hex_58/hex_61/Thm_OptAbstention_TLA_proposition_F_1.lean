@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_61.Thm_OptAbstention_TLA_proposition_F_1
 -- name    : OptAbstention.TLA.proposition_F_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:08:10.719526+00:00
 -- url     : https://prove2.me/theorems/58616375-633e-4523-8b80-84e31f8bf765

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ca.Thm_GlobalTheory_UnitPerp_ofKind_stdSpace
 -- name    : GlobalTheory.UnitPerp.ofKind_stdSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:41.148146+00:00
 -- url     : https://prove2.me/theorems/76cad777-5359-522d-aa16-2cbcb895643c

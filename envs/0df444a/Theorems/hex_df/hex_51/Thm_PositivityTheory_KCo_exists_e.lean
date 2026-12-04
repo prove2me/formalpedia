@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_51.Thm_PositivityTheory_KCo_exists_e
 -- name    : PositivityTheory.KCo.exists_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:15:10.704769+00:00
 -- url     : https://prove2.me/theorems/df5199a0-069e-564f-be3a-e1fe31ea6388

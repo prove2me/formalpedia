@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cc.Thm_GroundTheory_ProfCoh_kummerTorsHom_eq_zero_iff
 -- name    : GroundTheory.ProfCoh.kummerTorsHom_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:29.16596+00:00
 -- url     : https://prove2.me/theorems/abccf53d-43fc-5fe2-934a-210a7a9cf542

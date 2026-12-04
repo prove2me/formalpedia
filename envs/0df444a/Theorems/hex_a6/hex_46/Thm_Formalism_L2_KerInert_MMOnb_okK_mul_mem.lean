@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_46.Thm_Formalism_L2_KerInert_MMOnb_okK_mul_mem
 -- name    : Formalism.L2.KerInert.MMOnb.okK_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:00.852421+00:00
 -- url     : https://prove2.me/theorems/a646a4ad-b937-56d2-bd2f-be55df7a140f

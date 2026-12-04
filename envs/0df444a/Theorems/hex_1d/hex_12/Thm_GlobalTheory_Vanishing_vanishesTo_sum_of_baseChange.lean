@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_12.Thm_GlobalTheory_Vanishing_vanishesTo_sum_of_baseChange
 -- name    : GlobalTheory.Vanishing.vanishesTo_sum_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:57.429801+00:00
 -- url     : https://prove2.me/theorems/1d12ba01-a8ff-5ee9-83b5-dde32352023c

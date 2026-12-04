@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_63.Thm_Formalism_FourierDecayAlt_P_PBP_rd_act
 -- name    : Formalism.FourierDecayAlt.P.PBP.rd_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:53:07.78119+00:00
 -- url     : https://prove2.me/theorems/3a63109b-0871-55d2-805a-d2ee7325a45b

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T12:42:30.334175+00:00
 -- url     : https://prove2.me/theorems/fed018c6-d281-50f6-915a-b5abb8e31770
 -- title:
---   Cohen–Selfridge: an arithmetic progression of odd numbers avoiding $2^n\pm p$ and $p-2^n$
+--   Cohen and Selfridge: an arithmetic progression of odd numbers avoiding 2^n ± p and p − 2^n
 -- statement:
 --   There are natural numbers $a$ and $d$ with $d>0$ such that every term $a+dm$ ($m\ge 0$) is odd, and for all $m,n\ge0$ and every prime $p$,
 --   $$a+dm\ne 2^n+p,\qquad a+dm+2^n\ne p,\qquad a+dm+p\ne 2^n .$$

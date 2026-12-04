@@ -67303,17 +67303,17 @@
 {"parent": "GlobalTheory.Mem.EigenLine.map_mem_ellLat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemInvMulDifferent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.EigenLine.map_mem_ellLat", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsHalfPtIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.EigenLine.map_mem_ellLat", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ExistsPowPrincipalFractionalIdeal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.ptwise", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.res_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeHomSections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.res_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNaturalHomotopyEquivChainsConstantPresheafStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.SchLocExact.res_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
@@ -75522,21 +75522,21 @@
 {"parent": "Scott1980_Neighborhood_Exercise812eD", "child": "P2M_Scott1980_Neighborhood_ApproximableMap__mem_toElementMap__b047a4182865", "via": ["statement"]}
 {"parent": "Scott1980_Neighborhood_Exercise812eD", "child": "Scott1980.Neighborhood.toElementMap_projN", "via": ["statement"]}
 {"parent": "Scott1980_Neighborhood_Exercise812eD", "child": "Scott1980.Neighborhood.Exercise722.catEps_step_inl_none", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfield", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.CompanionTheory.Ar.IsCtrOf.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator", "via": ["statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfield", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.CompanionTheory.Ar.IsCtrOf.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.generic_coords_descend_subfield", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.aeval_mem_invariants", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_ExistsXPowMul", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.aeval_mem_invariants", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_RkMultVNonneg", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.aeval_mem_invariants", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LatticeBoundsOfThreeParts", "via": ["solution", "statement"]}
@@ -78465,17 +78465,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AcyclicExtendScalarsZmodOfFlatBoundedBelow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafShortComplexExactIffLocallyStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AcyclicExtendScalarsZmodOfFlatBoundedBelow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendScalarsUliftHomAdditive", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AcyclicExtendScalarsZmodOfFlatBoundedBelow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallyFlatEtaleSheafLocallyDivisibleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c211", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c211", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.effectivelyIsomorphic_812d", "child": "Scott1980_Neighborhood_Exercise812c", "via": ["solution", "statement"]}
@@ -92600,17 +92600,17 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w132", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w132", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w132", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w132", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaJetMeanL2Bound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeFundamentalDomainHermitianStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedDerivativeGaussianBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicContinuousIntegrableDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodicIntegralLeFundamentalDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianNormTriangleInequalityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeHermitianEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeanValueHolomorphicEllipsoidStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecJets4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaJetMean.L_ellVol", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_EtaleMayerVietorisShortExact", "child": "Development_EtaleCohomology_EtaleSheaves_MayerVietorisSequence", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_EtaleMayerVietorisShortExact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSpaceChainsMayerVietorisShortExactStatement", "via": ["statement"]}
 {"parent": "LateralTheory.Fin.LeafIndExc.etale_boundary_good_pair_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_PresSheafify", "via": ["solution", "statement"]}

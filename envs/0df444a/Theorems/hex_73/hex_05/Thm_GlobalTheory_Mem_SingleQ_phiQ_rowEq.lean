@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_05.Thm_GlobalTheory_Mem_SingleQ_phiQ_rowEq
 -- name    : GlobalTheory.Mem.SingleQ.phiQ_rowEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:21.865481+00:00
 -- url     : https://prove2.me/theorems/73058e60-7d4c-577a-949f-c0f31b6b2fa6

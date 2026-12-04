@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_48.Thm_GlobalTheory_PMon_Twist_sum_weights
 -- name    : GlobalTheory.PMon.Twist.sum_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:22.766504+00:00
 -- url     : https://prove2.me/theorems/3b48124b-43d2-59c0-ac48-91bb02aaa1b8

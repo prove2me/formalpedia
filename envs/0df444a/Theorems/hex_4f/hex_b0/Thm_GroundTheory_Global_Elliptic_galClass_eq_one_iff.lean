@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b0.Thm_GroundTheory_Global_Elliptic_galClass_eq_one_iff
 -- name    : GroundTheory.Global.Elliptic.galClass_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:13.557487+00:00
 -- url     : https://prove2.me/theorems/4fb0c004-0226-53ca-a396-f8e5127af50e

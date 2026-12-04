@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_LocCong_qsmul_latP_le_gS
 -- name    : GlobalTheory.LocCong.qsmul_latP_le_gS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:58.216577+00:00
 -- url     : https://prove2.me/theorems/5c279277-3862-5fc1-a6c2-ea1e31273d06

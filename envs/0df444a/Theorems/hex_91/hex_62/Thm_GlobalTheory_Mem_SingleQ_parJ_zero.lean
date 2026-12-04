@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_62.Thm_GlobalTheory_Mem_SingleQ_parJ_zero
 -- name    : GlobalTheory.Mem.SingleQ.parJ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:50.048483+00:00
 -- url     : https://prove2.me/theorems/91627c56-cbb5-5bfc-aac1-042f73839a89

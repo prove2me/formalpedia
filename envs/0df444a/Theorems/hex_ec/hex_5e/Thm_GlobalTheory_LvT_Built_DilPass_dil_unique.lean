@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_GlobalTheory_LvT_Built_DilPass_dil_unique
 -- name    : GlobalTheory.LvT.Built.DilPass.dil_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:32.778963+00:00
 -- url     : https://prove2.me/theorems/ec5e073d-2720-5b96-bb26-7a4f68f21222

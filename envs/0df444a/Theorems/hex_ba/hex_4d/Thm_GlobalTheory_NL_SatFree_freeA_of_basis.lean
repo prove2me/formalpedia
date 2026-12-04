@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_GlobalTheory_NL_SatFree_freeA_of_basis
 -- name    : GlobalTheory.NL.SatFree.freeA_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:20:58.347981+00:00
 -- url     : https://prove2.me/theorems/ba4d472d-f5ab-59fb-9e78-f8091d217d41

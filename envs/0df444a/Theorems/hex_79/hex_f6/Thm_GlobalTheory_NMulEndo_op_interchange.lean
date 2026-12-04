@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f6.Thm_GlobalTheory_NMulEndo_op_interchange
 -- name    : GlobalTheory.NMulEndo.op_interchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:03.47748+00:00
 -- url     : https://prove2.me/theorems/79f62d48-1fcb-55ca-b70c-de640d103a1e

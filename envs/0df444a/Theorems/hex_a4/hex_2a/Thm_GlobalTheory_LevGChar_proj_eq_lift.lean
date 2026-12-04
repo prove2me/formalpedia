@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2a.Thm_GlobalTheory_LevGChar_proj_eq_lift
 -- name    : GlobalTheory.LevGChar.proj_eq_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:20.539481+00:00
 -- url     : https://prove2.me/theorems/a42aff22-bd67-54f3-afb7-112210ffda54

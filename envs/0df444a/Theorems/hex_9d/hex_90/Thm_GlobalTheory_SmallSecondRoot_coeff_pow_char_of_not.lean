@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_90.Thm_GlobalTheory_SmallSecondRoot_coeff_pow_char_of_not
 -- name    : GlobalTheory.SmallSecondRoot.coeff_pow_char_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:33.306801+00:00
 -- url     : https://prove2.me/theorems/9d903d95-84e4-5a59-8847-5f44a59a9dba

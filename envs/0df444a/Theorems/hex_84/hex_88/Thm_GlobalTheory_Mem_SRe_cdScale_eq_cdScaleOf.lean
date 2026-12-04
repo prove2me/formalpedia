@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_GlobalTheory_Mem_SRe_cdScale_eq_cdScaleOf
 -- name    : GlobalTheory.Mem.SRe.cdScale_eq_cdScaleOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:16.478002+00:00
 -- url     : https://prove2.me/theorems/8488bdde-885f-5d21-ae45-bc21a8f94df0

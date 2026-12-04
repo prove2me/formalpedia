@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_58.Thm_GlobalTheory_GraphCut_cutBy_graphIdeal
 -- name    : GlobalTheory.GraphCut.cutBy_graphIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:56.619602+00:00
 -- url     : https://prove2.me/theorems/4d58848f-ee16-5187-ac96-4d2133356d9f

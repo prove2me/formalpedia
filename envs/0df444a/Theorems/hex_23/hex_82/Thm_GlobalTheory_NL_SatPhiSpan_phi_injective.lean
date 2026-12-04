@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_82.Thm_GlobalTheory_NL_SatPhiSpan_phi_injective
 -- name    : GlobalTheory.NL.SatPhiSpan.phi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:14.180499+00:00
 -- url     : https://prove2.me/theorems/2382015f-4dde-5f2c-a5b6-992ea6440b4d

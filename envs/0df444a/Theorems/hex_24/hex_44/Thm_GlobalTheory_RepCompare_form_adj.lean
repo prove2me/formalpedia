@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_44.Thm_GlobalTheory_RepCompare_form_adj
 -- name    : GlobalTheory.RepCompare.form_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:18.79572+00:00
 -- url     : https://prove2.me/theorems/2444d080-a6c1-5071-a972-2bddb85b8e7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_06.Thm_GlobalTheory_PlaceTensor_SplitProduct_attach_kill
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.attach_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:21:01.828913+00:00
 -- url     : https://prove2.me/theorems/b306b78a-6cc9-5b0c-a39d-ae6fc3a75487

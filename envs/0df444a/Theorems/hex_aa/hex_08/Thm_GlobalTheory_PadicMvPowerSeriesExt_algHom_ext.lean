@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_08.Thm_GlobalTheory_PadicMvPowerSeriesExt_algHom_ext
 -- name    : GlobalTheory.PadicMvPowerSeriesExt.algHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:30.851091+00:00
 -- url     : https://prove2.me/theorems/aa084b5e-4620-5eb5-ad51-5b15ae01f06b

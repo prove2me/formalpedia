@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4d.Thm_GlobalTheory_RecDict_exists_markSpec
 -- name    : GlobalTheory.RecDict.exists_markSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:47.569482+00:00
 -- url     : https://prove2.me/theorems/d84d9c21-df81-5b34-a08d-1911feea9a4e

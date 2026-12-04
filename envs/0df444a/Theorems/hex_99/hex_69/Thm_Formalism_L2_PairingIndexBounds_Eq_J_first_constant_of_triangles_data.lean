@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_69.Thm_Formalism_L2_PairingIndexBounds_Eq_J_first_constant_of_triangles_data
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.first_constant_of_triangles_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:26:00.035136+00:00
 -- url     : https://prove2.me/theorems/9969c312-3128-508f-9c35-ae66a0a6d2d7

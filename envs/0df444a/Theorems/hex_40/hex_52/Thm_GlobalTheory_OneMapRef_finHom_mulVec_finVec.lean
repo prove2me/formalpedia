@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_52.Thm_GlobalTheory_OneMapRef_finHom_mulVec_finVec
 -- name    : GlobalTheory.OneMapRef.finHom_mulVec_finVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:50.584663+00:00
 -- url     : https://prove2.me/theorems/4052afb4-b7a2-52f5-9724-32b537024172

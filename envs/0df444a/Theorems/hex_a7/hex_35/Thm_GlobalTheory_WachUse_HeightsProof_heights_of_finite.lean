@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_35.Thm_GlobalTheory_WachUse_HeightsProof_heights_of_finite
 -- name    : GlobalTheory.WachUse.HeightsProof.heights_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:34.354503+00:00
 -- url     : https://prove2.me/theorems/a735b327-c3d8-581b-ac45-62f6a3d4169c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e1.Thm_Formalism_L2_KerInert_JetIntegrality_jetsInt_of_goodB
 -- name    : Formalism.L2.KerInert.JetIntegrality.jetsInt_of_goodB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:33.723278+00:00
 -- url     : https://prove2.me/theorems/d6e186e9-c6a1-5d90-8f95-3efd2929d58d

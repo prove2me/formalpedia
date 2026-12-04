@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ed.Thm_GlobalTheory_OneMapRef_Flip_polyDeriv_thA_rename
 -- name    : GlobalTheory.OneMapRef.Flip.polyDeriv_thA_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:52.851682+00:00
 -- url     : https://prove2.me/theorems/cdedbac9-28d1-50be-936f-38e6a01f9236

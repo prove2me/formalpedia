@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5e.Thm_GlobalTheory_UnipFrame_preserves_form_left
 -- name    : GlobalTheory.UnipFrame.preserves_form_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:22.892479+00:00
 -- url     : https://prove2.me/theorems/e25eb8b6-27df-5a12-9b38-4288933d5cb5

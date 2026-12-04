@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_47.Thm_GlobalTheory_Mem_ValFin_locInf_eq_one
 -- name    : GlobalTheory.Mem.ValFin.locInf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:59.140421+00:00
 -- url     : https://prove2.me/theorems/4a47af8b-60ab-57b0-87ce-86d8f000ca73

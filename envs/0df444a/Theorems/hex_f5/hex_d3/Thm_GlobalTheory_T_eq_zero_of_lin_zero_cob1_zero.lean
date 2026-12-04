@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d3.Thm_GlobalTheory_T_eq_zero_of_lin_zero_cob1_zero
 -- name    : GlobalTheory.T.eq_zero_of_lin_zero_cob1_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:30:38.672847+00:00
 -- url     : https://prove2.me/theorems/f5d3d49c-d117-549a-93ef-ba8ec954d5ea

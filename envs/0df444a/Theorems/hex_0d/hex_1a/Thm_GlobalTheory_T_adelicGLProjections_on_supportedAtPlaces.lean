@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1a.Thm_GlobalTheory_T_adelicGLProjections_on_supportedAtPlaces
 -- name    : GlobalTheory.T.adelicGLProjections_on_supportedAtPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:27.934315+00:00
 -- url     : https://prove2.me/theorems/0d1abd2b-ccd6-5af1-8f54-524fc64c36b4

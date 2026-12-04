@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_98.Thm_GlobalTheory_PMon_Gauss_gC_logConvex
 -- name    : GlobalTheory.PMon.Gauss.gC_logConvex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:02.084626+00:00
 -- url     : https://prove2.me/theorems/cc98cbbf-a3ab-5fa4-8db3-92250db019ff

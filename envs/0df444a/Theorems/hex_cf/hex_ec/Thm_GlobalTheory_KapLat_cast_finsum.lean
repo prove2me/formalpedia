@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ec.Thm_GlobalTheory_KapLat_cast_finsum
 -- name    : GlobalTheory.KapLat.cast_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:02.005562+00:00
 -- url     : https://prove2.me/theorems/cfec56d8-c478-5630-b6f1-b7ce00405fb0

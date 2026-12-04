@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d4.Thm_GlobalTheory_NL_CompD_exists_factor
 -- name    : GlobalTheory.NL.CompD.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:41.64159+00:00
 -- url     : https://prove2.me/theorems/07d42803-eebf-59ce-837c-f6f895e27857

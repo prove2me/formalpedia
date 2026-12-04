@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d9.Thm_GlobalTheory_Mass_LineMass_sub_count
 -- name    : GlobalTheory.Mass.LineMass.sub_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:19.342145+00:00
 -- url     : https://prove2.me/theorems/7ad9a91d-53e6-5119-89bb-e92ad7597571

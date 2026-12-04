@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_63.Thm_GlobalTheory_OneMapRefCompare_rationalLaw_iff
 -- name    : GlobalTheory.OneMapRefCompare.rationalLaw_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:21.632478+00:00
 -- url     : https://prove2.me/theorems/4463debf-7f26-5b90-a72f-d933c3550aa8

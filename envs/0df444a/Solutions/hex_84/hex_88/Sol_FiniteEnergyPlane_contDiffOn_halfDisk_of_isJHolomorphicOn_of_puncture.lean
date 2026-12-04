@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.contDiffOn_halfDisk_of_isJHolomorphicOn_of_puncture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T10:07:45.59254+00:00
 -- url     : https://prove2.me/submissions/075c5aac-7cbe-4a63-a8a2-c8aa574bb11a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_15.hex_9a.Def_JHolomorphic_Setting
 import Theorems.hex_6c.hex_08.Thm_FiniteEnergyPlane_exists_lintegral_halfDisk_le_rpow_of_puncture

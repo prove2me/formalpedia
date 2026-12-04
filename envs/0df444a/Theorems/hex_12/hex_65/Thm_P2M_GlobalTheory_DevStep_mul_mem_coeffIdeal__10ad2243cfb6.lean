@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_65.Thm_P2M_GlobalTheory_DevStep_mul_mem_coeffIdeal__10ad2243cfb6
 -- name    : P2M_GlobalTheory_DevStep_mul_mem_coeffIdeal__10ad2243cfb6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:38.84165+00:00
 -- url     : https://prove2.me/theorems/12658238-d200-5b4a-8390-5aeea4654913

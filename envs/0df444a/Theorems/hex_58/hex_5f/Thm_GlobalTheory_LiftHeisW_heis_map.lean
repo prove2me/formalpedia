@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5f.Thm_GlobalTheory_LiftHeisW_heis_map
 -- name    : GlobalTheory.LiftHeisW.heis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:03.518862+00:00
 -- url     : https://prove2.me/theorems/585f615c-f531-5530-b60c-5c89358263e9

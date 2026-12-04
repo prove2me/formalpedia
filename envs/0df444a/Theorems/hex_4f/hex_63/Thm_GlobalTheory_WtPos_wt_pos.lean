@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_63.Thm_GlobalTheory_WtPos_wt_pos
 -- name    : GlobalTheory.WtPos.wt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:48.727664+00:00
 -- url     : https://prove2.me/theorems/4f636b0f-0b64-5b17-8bce-3db6fbc51521

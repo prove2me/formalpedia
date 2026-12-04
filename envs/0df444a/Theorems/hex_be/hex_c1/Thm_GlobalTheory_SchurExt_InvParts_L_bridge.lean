@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c1.Thm_GlobalTheory_SchurExt_InvParts_L_bridge
 -- name    : GlobalTheory.SchurExt.InvParts.L_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:47.16327+00:00
 -- url     : https://prove2.me/theorems/bec1c7fa-b1ef-5583-895f-af4a18ac75c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_86.Thm_GlobalTheory_PsCo_PcEF_CoefPolyPf_polyAlg_poly
 -- name    : GlobalTheory.PsCo.PcEF.CoefPolyPf.polyAlg_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:24.920421+00:00
 -- url     : https://prove2.me/theorems/89869e91-400b-50ed-b235-aeb7f513b6c2

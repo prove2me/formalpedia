@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8e.Thm_GlobalTheory_Mem_Col2_JetFin_thInd_congr
 -- name    : GlobalTheory.Mem.Col2.JetFin.thInd_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:13.873194+00:00
 -- url     : https://prove2.me/theorems/fb8ecfe1-881d-5729-b4f5-872a6f0a2f57

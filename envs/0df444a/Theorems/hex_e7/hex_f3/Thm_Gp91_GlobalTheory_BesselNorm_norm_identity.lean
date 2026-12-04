@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f3.Thm_Gp91_GlobalTheory_BesselNorm_norm_identity
 -- name    : Gp91.GlobalTheory.BesselNorm.norm_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T04:05:02.986293+00:00
 -- url     : https://prove2.me/theorems/e7f3101f-bf67-5b88-8791-757f64888184

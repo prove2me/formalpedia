@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_29.Thm_GlobalTheory_TenTypes_tensor_dict
 -- name    : GlobalTheory.TenTypes.tensor_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:57:22.081119+00:00
 -- url     : https://prove2.me/theorems/a8293b5c-d097-5a83-8448-07a456650246

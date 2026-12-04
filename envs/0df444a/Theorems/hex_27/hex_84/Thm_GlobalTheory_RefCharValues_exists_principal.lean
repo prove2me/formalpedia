@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_84.Thm_GlobalTheory_RefCharValues_exists_principal
 -- name    : GlobalTheory.RefCharValues.exists_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:11.316746+00:00
 -- url     : https://prove2.me/theorems/278478ba-c9bd-5920-8c86-ff5a01098288

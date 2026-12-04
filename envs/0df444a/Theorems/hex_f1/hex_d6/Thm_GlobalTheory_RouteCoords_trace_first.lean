@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d6.Thm_GlobalTheory_RouteCoords_trace_first
 -- name    : GlobalTheory.RouteCoords.trace_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:19:22.927602+00:00
 -- url     : https://prove2.me/theorems/f1d6a415-f33d-5679-a360-aa584819273c

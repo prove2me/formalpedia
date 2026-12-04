@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d0.Thm_GlobalTheory_TauBalElem_tauBal_elem
 -- name    : GlobalTheory.TauBalElem.tauBal_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:15.31648+00:00
 -- url     : https://prove2.me/theorems/bfd0bb7e-5799-5afd-84a1-6c41974a34f8

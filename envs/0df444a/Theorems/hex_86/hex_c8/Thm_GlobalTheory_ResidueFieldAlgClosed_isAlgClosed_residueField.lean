@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c8.Thm_GlobalTheory_ResidueFieldAlgClosed_isAlgClosed_residueField
 -- name    : GlobalTheory.ResidueFieldAlgClosed.isAlgClosed_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:11.119358+00:00
 -- url     : https://prove2.me/theorems/86c8a2ba-74fd-5cde-a1e6-c3f6dd26a6e9

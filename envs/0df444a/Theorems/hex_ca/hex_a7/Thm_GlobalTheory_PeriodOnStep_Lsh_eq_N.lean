@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a7.Thm_GlobalTheory_PeriodOnStep_Lsh_eq_N
 -- name    : GlobalTheory.PeriodOnStep.Lsh_eq_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:30.611734+00:00
 -- url     : https://prove2.me/theorems/caa7c14d-2ca0-5f91-84eb-ba403e7dbeb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0e.Thm_P2M_GlobalTheory_RemoveBlock_mem_shift__04d318d6e506
 -- name    : P2M_GlobalTheory_RemoveBlock_mem_shift__04d318d6e506
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:24:22.643987+00:00
 -- url     : https://prove2.me/theorems/f50eef98-94fc-5e66-95f0-10efa8240517

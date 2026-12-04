@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_97.Thm_GlobalTheory_Mem_R3_partAt_updS_reFace
 -- name    : GlobalTheory.Mem.R3.partAt_updS_reFace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:17:44.469333+00:00
 -- url     : https://prove2.me/theorems/ad97f3d0-35f3-56de-86ae-5d53993cf4bd

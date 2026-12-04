@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ba.Thm_GlobalTheory_ReframeCompare_claims_iff
 -- name    : GlobalTheory.ReframeCompare.claims_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:42.813121+00:00
 -- url     : https://prove2.me/theorems/0bba3c7c-56f4-5205-8a17-1235c748541b

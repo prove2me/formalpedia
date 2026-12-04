@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a3.Thm_GlobalTheory_Published_CharWDTest_exists_prime_notMem
 -- name    : GlobalTheory.Published.CharWDTest.exists_prime_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:22.811207+00:00
 -- url     : https://prove2.me/theorems/04a331a7-ca94-5462-9967-11da70d112e6

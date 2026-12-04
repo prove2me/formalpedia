@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3a.Thm_GlobalTheory_T_coeff_evalTwoGroups_threeGroups_eq_zero_of_ne_zero
 -- name    : GlobalTheory.T.coeff_evalTwoGroups_threeGroups_eq_zero_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:45.046717+00:00
 -- url     : https://prove2.me/theorems/3b3a1bdc-7b63-5e18-b7ec-45bf47474079

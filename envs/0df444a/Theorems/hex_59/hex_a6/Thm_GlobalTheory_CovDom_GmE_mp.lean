@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a6.Thm_GlobalTheory_CovDom_GmE_mp
 -- name    : GlobalTheory.CovDom.GmE_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:19:36.82273+00:00
 -- url     : https://prove2.me/theorems/59a6b7af-8395-545c-bcc9-3d8a07e8476c

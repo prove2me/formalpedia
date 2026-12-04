@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_49.Thm_GlobalTheory_LocOver_ZStep_eichG_inv
 -- name    : GlobalTheory.LocOver.ZStep.eichG_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:03.21558+00:00
 -- url     : https://prove2.me/theorems/d8495642-750a-54f8-b2df-47e63b5d8385

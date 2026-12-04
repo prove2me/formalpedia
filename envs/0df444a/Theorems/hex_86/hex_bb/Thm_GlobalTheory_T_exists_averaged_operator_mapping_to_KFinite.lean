@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bb.Thm_GlobalTheory_T_exists_averaged_operator_mapping_to_KFinite
 -- name    : GlobalTheory.T.exists_averaged_operator_mapping_to_KFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:30:28.246485+00:00
 -- url     : https://prove2.me/theorems/86bb60c1-9cbb-508d-b9ca-5af697247c6a

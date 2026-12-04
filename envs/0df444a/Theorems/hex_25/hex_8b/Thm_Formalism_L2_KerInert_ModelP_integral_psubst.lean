@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8b.Thm_Formalism_L2_KerInert_ModelP_integral_psubst
 -- name    : Formalism.L2.KerInert.ModelP.integral_psubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:17:12.229821+00:00
 -- url     : https://prove2.me/theorems/258b0870-8338-5bf8-ad3d-98986c37e57b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_60.Thm_GlobalTheory_PsCo_Pc3_stR
 -- name    : GlobalTheory.PsCo.Pc3.stR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:36.70363+00:00
 -- url     : https://prove2.me/theorems/9160c24e-0731-5a63-a924-fbd122673c42

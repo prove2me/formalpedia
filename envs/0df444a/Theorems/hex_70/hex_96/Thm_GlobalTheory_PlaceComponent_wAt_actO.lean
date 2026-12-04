@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_96.Thm_GlobalTheory_PlaceComponent_wAt_actO
 -- name    : GlobalTheory.PlaceComponent.wAt_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:42.601058+00:00
 -- url     : https://prove2.me/theorems/7096305c-a86f-5d8f-9211-3e64b546fbad

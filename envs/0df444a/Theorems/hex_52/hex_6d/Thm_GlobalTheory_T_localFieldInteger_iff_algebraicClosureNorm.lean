@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6d.Thm_GlobalTheory_T_localFieldInteger_iff_algebraicClosureNorm
 -- name    : GlobalTheory.T.localFieldInteger_iff_algebraicClosureNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:09.063342+00:00
 -- url     : https://prove2.me/theorems/526df65d-696f-5b4b-93cb-fd955eeb9596

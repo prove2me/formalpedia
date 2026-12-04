@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ee.Thm_GroundTheory_Arith_Abelian_charpoly_endTate
 -- name    : GroundTheory.Arith.Abelian.charpoly_endTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:04:39.059133+00:00
 -- url     : https://prove2.me/theorems/9dee7e15-c318-5b74-808f-1c894f2905f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1c.Thm_GlobalTheory_PsCo_PcEF_equiv_of_index
 -- name    : GlobalTheory.PsCo.PcEF.equiv_of_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:12.318479+00:00
 -- url     : https://prove2.me/theorems/471ca7cc-76c7-5788-88ac-ee23420b31eb

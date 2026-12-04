@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6d.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_derivAt0_mul
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.derivAt0_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:02.925861+00:00
 -- url     : https://prove2.me/theorems/286db94c-7acb-56dc-a1b0-bd8b8c8dd5a2

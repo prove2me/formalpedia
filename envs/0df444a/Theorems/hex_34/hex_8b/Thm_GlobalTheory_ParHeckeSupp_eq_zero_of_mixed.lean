@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8b.Thm_GlobalTheory_ParHeckeSupp_eq_zero_of_mixed
 -- name    : GlobalTheory.ParHeckeSupp.eq_zero_of_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:30.32385+00:00
 -- url     : https://prove2.me/theorems/348bc7b0-0dfa-5272-a3d0-63ca989deb8c

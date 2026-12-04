@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_39.Thm_GlobalTheory_LeviCut_phiR_psiR
 -- name    : GlobalTheory.LeviCut.phiR_psiR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:56.616521+00:00
 -- url     : https://prove2.me/theorems/7339bf9a-96ed-5dbc-b2e2-de9214d3d0fb

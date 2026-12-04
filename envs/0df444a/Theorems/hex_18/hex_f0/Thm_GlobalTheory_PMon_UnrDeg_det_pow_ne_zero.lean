@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f0.Thm_GlobalTheory_PMon_UnrDeg_det_pow_ne_zero
 -- name    : GlobalTheory.PMon.UnrDeg.det_pow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:40.476757+00:00
 -- url     : https://prove2.me/theorems/18f02fbf-a9f5-5e19-a77b-225a670a5341

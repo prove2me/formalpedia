@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_70.Thm_GlobalTheory_KerT_PStd_tauLat_colLat
 -- name    : GlobalTheory.KerT.PStd.tauLat_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:20.668511+00:00
 -- url     : https://prove2.me/theorems/2170238e-9570-5ed9-b081-f91433060e38

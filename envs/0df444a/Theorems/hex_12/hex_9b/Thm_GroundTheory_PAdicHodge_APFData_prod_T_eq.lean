@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9b.Thm_GroundTheory_PAdicHodge_APFData_prod_T_eq
 -- name    : GroundTheory.PAdicHodge.APFData.prod_T_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:44:12.199021+00:00
 -- url     : https://prove2.me/theorems/129bc93f-87e0-5202-bf6a-90e4f8e07192

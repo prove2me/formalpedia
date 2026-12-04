@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e0.Thm_GlobalTheory_LieHt_SemiFib_exists_isRho
 -- name    : GlobalTheory.LieHt.SemiFib.exists_isRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:18.034087+00:00
 -- url     : https://prove2.me/theorems/42e01adc-2ae4-56c9-8f24-85a0659365b5

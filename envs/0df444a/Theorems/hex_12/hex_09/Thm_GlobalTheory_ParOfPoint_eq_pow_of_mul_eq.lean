@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_09.Thm_GlobalTheory_ParOfPoint_eq_pow_of_mul_eq
 -- name    : GlobalTheory.ParOfPoint.eq_pow_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:40.000736+00:00
 -- url     : https://prove2.me/theorems/12093bb8-edce-5b05-91d4-c92834f30d1f

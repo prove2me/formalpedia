@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_87.Thm_GlobalTheory_CompanionTheory_RealHCLv_hcdecLv
 -- name    : GlobalTheory.CompanionTheory.RealHCLv.hcdecLv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:17:26.05984+00:00
 -- url     : https://prove2.me/theorems/bd87aa89-b1fd-5d20-82c1-585ffe771ce3

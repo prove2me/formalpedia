@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_dc.Thm_GlobalTheory_RepsMod_sum_prod_reps
 -- name    : GlobalTheory.RepsMod.sum_prod_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:52.229005+00:00
 -- url     : https://prove2.me/theorems/d2dc928e-bcdb-527c-90f3-6a534654347f

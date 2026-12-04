@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d2.Thm_GlobalTheory_Mem_R3_DTheta_StepLevFock_om_ptY_of_finite
 -- name    : GlobalTheory.Mem.R3.DTheta.StepLevFock.om_ptY_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:21.809491+00:00
 -- url     : https://prove2.me/theorems/73d2ba64-b200-5b91-87e4-188ed5dcd8e5

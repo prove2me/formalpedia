@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_36.Thm_GlobalTheory_IntCuspLat_exists_dataX
 -- name    : GlobalTheory.IntCuspLat.exists_dataX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:51.636111+00:00
 -- url     : https://prove2.me/theorems/d93684cf-457a-5492-8525-8a04dd910a1b

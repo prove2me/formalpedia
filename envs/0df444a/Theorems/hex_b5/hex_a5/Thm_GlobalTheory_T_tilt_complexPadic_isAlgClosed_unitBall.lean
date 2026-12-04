@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a5.Thm_GlobalTheory_T_tilt_complexPadic_isAlgClosed_unitBall
 -- name    : GlobalTheory.T.tilt_complexPadic_isAlgClosed_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:48.421585+00:00
 -- url     : https://prove2.me/theorems/b5a59459-5b46-5591-96f6-53bfc45a8982

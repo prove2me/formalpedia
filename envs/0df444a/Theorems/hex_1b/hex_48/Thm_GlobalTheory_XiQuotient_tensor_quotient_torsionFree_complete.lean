@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_48.Thm_GlobalTheory_XiQuotient_tensor_quotient_torsionFree_complete
 -- name    : GlobalTheory.XiQuotient.tensor_quotient_torsionFree_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:50:32.128052+00:00
 -- url     : https://prove2.me/theorems/1b486cb9-7171-5688-8f8f-6c1e8b41a3ca

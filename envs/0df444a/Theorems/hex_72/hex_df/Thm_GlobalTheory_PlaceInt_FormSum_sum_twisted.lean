@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_df.Thm_GlobalTheory_PlaceInt_FormSum_sum_twisted
 -- name    : GlobalTheory.PlaceInt.FormSum.sum_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:33:20.158331+00:00
 -- url     : https://prove2.me/theorems/72df9fa4-48c3-570a-846f-66590757d77a

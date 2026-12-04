@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b4.Thm_GroundTheory_PAdicHodge_APFData_isTowerFor
 -- name    : GroundTheory.PAdicHodge.APFData.isTowerFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:53:54.206243+00:00
 -- url     : https://prove2.me/theorems/cbb415f9-d002-52ba-86c2-fb1518971ec7

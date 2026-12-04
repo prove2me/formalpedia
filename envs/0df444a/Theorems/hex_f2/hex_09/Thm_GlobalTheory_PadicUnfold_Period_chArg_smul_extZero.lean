@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_09.Thm_GlobalTheory_PadicUnfold_Period_chArg_smul_extZero
 -- name    : GlobalTheory.PadicUnfold.Period.chArg_smul_extZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:16.890352+00:00
 -- url     : https://prove2.me/theorems/f2091884-12ed-5109-926d-81794f929c0f

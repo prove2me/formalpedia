@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6a.Thm_GlobalTheory_T_exists_frobeniusFixed_matrix_units_of_lattice_basis
 -- name    : GlobalTheory.T.exists_frobeniusFixed_matrix_units_of_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:40.273044+00:00
 -- url     : https://prove2.me/theorems/8a6a10d7-d526-5616-8201-14ad506b7324

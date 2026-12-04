@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_da.Thm_GlobalTheory_SettingHypotheses_setHyp_of_isTriple_of_galHodge
 -- name    : GlobalTheory.SettingHypotheses.setHyp_of_isTriple_of_galHodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:31:39.442506+00:00
 -- url     : https://prove2.me/theorems/e6da6c2c-71f5-51da-83ef-62f12f74bcbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e9.Thm_GlobalTheory_LvT_Built_UpLaw_same_of_above
 -- name    : GlobalTheory.LvT.Built.UpLaw.same_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:25.001481+00:00
 -- url     : https://prove2.me/theorems/c4e9eac1-def2-59ca-9030-d1cc286d5709

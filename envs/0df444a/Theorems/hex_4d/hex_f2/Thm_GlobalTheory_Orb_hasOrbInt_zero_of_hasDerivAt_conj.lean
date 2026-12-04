@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f2.Thm_GlobalTheory_Orb_hasOrbInt_zero_of_hasDerivAt_conj
 -- name    : GlobalTheory.Orb.hasOrbInt_zero_of_hasDerivAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:13.0224+00:00
 -- url     : https://prove2.me/theorems/4df29e08-01b8-5a96-9235-cab444a2ad22

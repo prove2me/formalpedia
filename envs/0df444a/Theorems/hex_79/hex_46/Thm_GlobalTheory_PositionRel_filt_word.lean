@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_46.Thm_GlobalTheory_PositionRel_filt_word
 -- name    : GlobalTheory.PositionRel.filt_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:11.921025+00:00
 -- url     : https://prove2.me/theorems/79465545-1d6e-52f3-9012-3dae2368e9b7

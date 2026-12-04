@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_GlobalTheory_LamF_LieType_exists_label
 -- name    : GlobalTheory.LamF.LieType.exists_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:39:25.748486+00:00
 -- url     : https://prove2.me/theorems/bc6c2822-d223-539b-b63f-04d15ca3d67f

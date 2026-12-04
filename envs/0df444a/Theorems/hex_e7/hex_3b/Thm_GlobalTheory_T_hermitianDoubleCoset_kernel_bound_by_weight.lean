@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3b.Thm_GlobalTheory_T_hermitianDoubleCoset_kernel_bound_by_weight
 -- name    : GlobalTheory.T.hermitianDoubleCoset_kernel_bound_by_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T09:37:34.041425+00:00
 -- url     : https://prove2.me/theorems/e73b28da-14ed-4cab-baa4-e3cde47be4b6

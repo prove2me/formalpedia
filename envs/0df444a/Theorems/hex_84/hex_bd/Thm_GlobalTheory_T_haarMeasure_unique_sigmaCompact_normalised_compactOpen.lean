@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_bd.Thm_GlobalTheory_T_haarMeasure_unique_sigmaCompact_normalised_compactOpen
 -- name    : GlobalTheory.T.haarMeasure_unique_sigmaCompact_normalised_compactOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:57:23.853034+00:00
 -- url     : https://prove2.me/theorems/84bde9f6-6cfe-51fb-8be8-81f5b87f6869

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_04.Thm_GlobalTheory_NormalHyp_diag_mem
 -- name    : GlobalTheory.NormalHyp.diag_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:46.53425+00:00
 -- url     : https://prove2.me/theorems/230498e5-4aa0-58aa-9c92-5717197e2085

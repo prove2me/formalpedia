@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bd.Thm_GlobalTheory_FrameDepth_HasDepth_mul_glLatCong
 -- name    : GlobalTheory.FrameDepth.HasDepth.mul_glLatCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:17:46.514976+00:00
 -- url     : https://prove2.me/theorems/28bd18e4-cbef-5fe1-b396-c71556aba945

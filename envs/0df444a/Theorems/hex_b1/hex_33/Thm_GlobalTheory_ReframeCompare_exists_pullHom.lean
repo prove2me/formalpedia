@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_33.Thm_GlobalTheory_ReframeCompare_exists_pullHom
 -- name    : GlobalTheory.ReframeCompare.exists_pullHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:29.41778+00:00
 -- url     : https://prove2.me/theorems/b1335355-4ef8-5b54-823a-a9edbb23098b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_64.Thm_GlobalTheory_DetInv_detElt_transport_isom
 -- name    : GlobalTheory.DetInv.detElt_transport_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:37:21.7116+00:00
 -- url     : https://prove2.me/theorems/6b643b10-3a75-5f10-839c-a2deed690e3d

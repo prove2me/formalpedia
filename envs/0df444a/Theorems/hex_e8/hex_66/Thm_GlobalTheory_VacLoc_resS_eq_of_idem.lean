@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_66.Thm_GlobalTheory_VacLoc_resS_eq_of_idem
 -- name    : GlobalTheory.VacLoc.resS_eq_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:25.757396+00:00
 -- url     : https://prove2.me/theorems/e8665446-52f0-5436-ac67-d6a7c669666f

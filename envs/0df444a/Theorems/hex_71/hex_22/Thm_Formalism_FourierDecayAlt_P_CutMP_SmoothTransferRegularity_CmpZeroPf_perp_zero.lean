@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_22.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_CmpZeroPf_perp_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.CmpZeroPf.perp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:00.53586+00:00
 -- url     : https://prove2.me/theorems/7122c05d-bfb2-5451-b4c8-085d58c0ca02

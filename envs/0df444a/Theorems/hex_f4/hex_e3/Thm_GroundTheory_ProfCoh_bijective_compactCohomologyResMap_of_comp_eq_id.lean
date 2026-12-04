@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e3.Thm_GroundTheory_ProfCoh_bijective_compactCohomologyResMap_of_comp_eq_id
 -- name    : GroundTheory.ProfCoh.bijective_compactCohomologyResMap_of_comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:08.254701+00:00
 -- url     : https://prove2.me/theorems/f4e36b26-7d9d-5583-8793-2e9b04f18bb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ea.Thm_GlobalTheory_QLog_StepGen_coeff_formalGroupLawCoboundaryTwo_mem_ideal
 -- name    : GlobalTheory.QLog.StepGen.coeff_formalGroupLawCoboundaryTwo_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:12.828509+00:00
 -- url     : https://prove2.me/theorems/d7eab484-8681-5eb4-9021-b04e2f42ace4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_17.Thm_GlobalTheory_OneMapRef_unitMap_perm
 -- name    : GlobalTheory.OneMapRef.unitMap_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:43.357573+00:00
 -- url     : https://prove2.me/theorems/4c17c6c4-0da7-5c5b-88bc-accda63d34eb

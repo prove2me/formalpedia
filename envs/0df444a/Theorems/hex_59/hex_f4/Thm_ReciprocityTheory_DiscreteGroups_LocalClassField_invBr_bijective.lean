@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f4.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_invBr_bijective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.invBr_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:47:11.440496+00:00
 -- url     : https://prove2.me/theorems/59f4d064-cdae-57fd-a685-09676e51cc30

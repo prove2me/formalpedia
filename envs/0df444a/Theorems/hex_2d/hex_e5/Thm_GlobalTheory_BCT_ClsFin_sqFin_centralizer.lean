@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e5.Thm_GlobalTheory_BCT_ClsFin_sqFin_centralizer
 -- name    : GlobalTheory.BCT.ClsFin.sqFin_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:33.341943+00:00
 -- url     : https://prove2.me/theorems/2de59d1b-2271-5cd5-989f-80743f7f530e

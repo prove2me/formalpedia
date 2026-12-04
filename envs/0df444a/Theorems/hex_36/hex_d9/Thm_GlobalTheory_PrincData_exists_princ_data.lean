@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d9.Thm_GlobalTheory_PrincData_exists_princ_data
 -- name    : GlobalTheory.PrincData.exists_princ_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:25:23.421241+00:00
 -- url     : https://prove2.me/theorems/36d9194c-26ad-5e63-952d-524d86e1cd91

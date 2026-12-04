@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_cd.Thm_GlobalTheory_BSP_TopBasis_exists_coeffs_eq_of_null
 -- name    : GlobalTheory.BSP.TopBasis.exists_coeffs_eq_of_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:43.942432+00:00
 -- url     : https://prove2.me/theorems/a3cd495d-b927-5d67-a33a-40f46e0596dd

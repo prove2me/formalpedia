@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e5.Thm_GlobalTheory_TraceDiagonal_norm_projSum_le
 -- name    : GlobalTheory.TraceDiagonal.norm_projSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:10.189868+00:00
 -- url     : https://prove2.me/theorems/89e58dc3-cf0d-523b-9ed1-dbb73b66ada8

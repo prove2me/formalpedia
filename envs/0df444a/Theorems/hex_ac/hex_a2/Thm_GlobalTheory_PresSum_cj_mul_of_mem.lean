@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a2.Thm_GlobalTheory_PresSum_cj_mul_of_mem
 -- name    : GlobalTheory.PresSum.cj_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:13.995954+00:00
 -- url     : https://prove2.me/theorems/aca27c59-3516-5234-912f-7d187b2e58de

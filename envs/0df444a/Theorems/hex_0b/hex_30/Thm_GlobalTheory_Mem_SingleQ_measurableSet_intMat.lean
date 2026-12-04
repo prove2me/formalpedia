@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_30.Thm_GlobalTheory_Mem_SingleQ_measurableSet_intMat
 -- name    : GlobalTheory.Mem.SingleQ.measurableSet_intMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:43.548734+00:00
 -- url     : https://prove2.me/theorems/0b30b2cb-1e47-5341-bac0-810030f0deaf

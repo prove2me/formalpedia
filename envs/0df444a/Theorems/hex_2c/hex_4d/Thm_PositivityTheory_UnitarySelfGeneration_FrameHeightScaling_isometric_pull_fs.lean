@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4d.Thm_PositivityTheory_UnitarySelfGeneration_FrameHeightScaling_isometric_pull_fs
 -- name    : PositivityTheory.UnitarySelfGeneration.FrameHeightScaling.isometric_pull_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:52.541837+00:00
 -- url     : https://prove2.me/theorems/2c4d404c-3969-5062-b101-af5b54b9278d

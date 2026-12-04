@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_05.Thm_GlobalTheory_ArtinSchreierTilt_norm_eq_val
 -- name    : GlobalTheory.ArtinSchreierTilt.norm_eq_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:42.201775+00:00
 -- url     : https://prove2.me/theorems/f0054261-be63-570b-a497-a3c718e169af

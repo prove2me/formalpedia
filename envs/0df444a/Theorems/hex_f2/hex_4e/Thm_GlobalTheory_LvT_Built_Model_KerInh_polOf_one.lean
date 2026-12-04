@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4e.Thm_GlobalTheory_LvT_Built_Model_KerInh_polOf_one
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.polOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:23.323388+00:00
 -- url     : https://prove2.me/theorems/f24ec23d-4845-5bd4-9f44-9cbd3f8acec4

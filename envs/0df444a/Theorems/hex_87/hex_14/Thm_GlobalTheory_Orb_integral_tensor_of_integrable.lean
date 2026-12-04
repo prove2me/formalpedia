@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_14.Thm_GlobalTheory_Orb_integral_tensor_of_integrable
 -- name    : GlobalTheory.Orb.integral_tensor_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:37.628589+00:00
 -- url     : https://prove2.me/theorems/8714b274-e91e-5d5f-bd16-6a40b51fdead

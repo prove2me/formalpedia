@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c5.Thm_GlobalTheory_DefU_unitaryRead_nbc
 -- name    : GlobalTheory.DefU.unitaryRead_nbc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:26.363149+00:00
 -- url     : https://prove2.me/theorems/10c5318e-7cd1-5bf2-a618-a2467ac3a684

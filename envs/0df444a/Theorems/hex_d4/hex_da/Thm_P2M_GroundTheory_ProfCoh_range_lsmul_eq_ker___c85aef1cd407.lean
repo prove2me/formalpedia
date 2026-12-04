@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_da.Thm_P2M_GroundTheory_ProfCoh_range_lsmul_eq_ker___c85aef1cd407
 -- name    : P2M_GroundTheory_ProfCoh_range_lsmul_eq_ker___c85aef1cd407
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:17.797621+00:00
 -- url     : https://prove2.me/theorems/d4da3a18-3bf5-521e-995c-f4d46124b07a

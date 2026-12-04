@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2d.Thm_GlobalTheory_PsCo_Pc3_RK_ev_conjT_mul
 -- name    : GlobalTheory.PsCo.Pc3.RK.ev_conjT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:38.627542+00:00
 -- url     : https://prove2.me/theorems/152ddba1-6630-56cf-b525-b16e154beae5

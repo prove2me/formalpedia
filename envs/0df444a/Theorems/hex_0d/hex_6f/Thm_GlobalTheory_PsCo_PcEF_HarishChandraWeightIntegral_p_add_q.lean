@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6f.Thm_GlobalTheory_PsCo_PcEF_HarishChandraWeightIntegral_p_add_q
 -- name    : GlobalTheory.PsCo.PcEF.HarishChandraWeightIntegral.p_add_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:52.330935+00:00
 -- url     : https://prove2.me/theorems/0d6fc1a6-c501-5dcb-8d7a-81ebbd01b862

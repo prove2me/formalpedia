@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4f.Thm_GlobalTheory_LevTrans_frGL_conj
 -- name    : GlobalTheory.LevTrans.frGL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:47.981611+00:00
 -- url     : https://prove2.me/theorems/f04fa6ac-8972-55be-b945-f4ebc6ca63b0

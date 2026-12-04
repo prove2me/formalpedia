@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_23.Thm_GlobalTheory_PsCo_PcEF_PhysicalMatrixDeterminant_physM_one
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalMatrixDeterminant.physM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:20.025851+00:00
 -- url     : https://prove2.me/theorems/e32397d1-5efc-521c-ab2d-e355a25f34b5

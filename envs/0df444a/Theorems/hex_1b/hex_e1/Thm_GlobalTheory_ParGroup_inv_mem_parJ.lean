@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e1.Thm_GlobalTheory_ParGroup_inv_mem_parJ
 -- name    : GlobalTheory.ParGroup.inv_mem_parJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:40.122487+00:00
 -- url     : https://prove2.me/theorems/1be16990-a200-539b-a449-5a0df4438dbf

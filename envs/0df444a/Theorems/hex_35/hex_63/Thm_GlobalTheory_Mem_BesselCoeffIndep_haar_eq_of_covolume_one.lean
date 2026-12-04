@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_63.Thm_GlobalTheory_Mem_BesselCoeffIndep_haar_eq_of_covolume_one
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.haar_eq_of_covolume_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:21.084932+00:00
 -- url     : https://prove2.me/theorems/35631819-b7ec-5d7c-823f-f7af74258336

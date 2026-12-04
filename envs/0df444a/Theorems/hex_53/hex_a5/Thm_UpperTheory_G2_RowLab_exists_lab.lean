@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a5.Thm_UpperTheory_G2_RowLab_exists_lab
 -- name    : UpperTheory.G2.RowLab.exists_lab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:10:40.47814+00:00
 -- url     : https://prove2.me/theorems/53a5a8b3-7cf9-54e6-ac3b-54d956d1533a

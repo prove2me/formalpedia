@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ce.Thm_P2M_GlobalTheory_DecomplPerf_gen_aux__6bfed198ca8d
 -- name    : P2M_GlobalTheory_DecomplPerf_gen_aux__6bfed198ca8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:31.77669+00:00
 -- url     : https://prove2.me/theorems/74cebbf5-652c-5da4-a6c4-87e41480b9ff

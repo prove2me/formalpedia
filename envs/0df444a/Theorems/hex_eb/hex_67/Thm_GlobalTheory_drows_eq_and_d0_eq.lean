@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_GlobalTheory_drows_eq_and_d0_eq
 -- name    : GlobalTheory.drows_eq_and_d0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:46.399218+00:00
 -- url     : https://prove2.me/theorems/eb679e3b-c2b5-541f-b274-2b5bd6883908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cf.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_equivariance_embedding
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.geometry_equivariance_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:45:12.187152+00:00
 -- url     : https://prove2.me/theorems/21cf7be4-24fc-5a64-bdd8-ffbec92db7b6

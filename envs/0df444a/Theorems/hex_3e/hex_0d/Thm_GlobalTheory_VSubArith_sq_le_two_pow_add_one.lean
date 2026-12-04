@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0d.Thm_GlobalTheory_VSubArith_sq_le_two_pow_add_one
 -- name    : GlobalTheory.VSubArith.sq_le_two_pow_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:38.398955+00:00
 -- url     : https://prove2.me/theorems/3e0de091-8f3d-546e-8771-0c6b83b0fa93

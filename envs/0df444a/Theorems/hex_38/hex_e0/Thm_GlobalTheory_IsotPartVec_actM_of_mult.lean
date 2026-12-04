@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e0.Thm_GlobalTheory_IsotPartVec_actM_of_mult
 -- name    : GlobalTheory.IsotPartVec.actM_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:09.408909+00:00
 -- url     : https://prove2.me/theorems/38e021a1-a378-5000-bd96-f6ae0a64af42

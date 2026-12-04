@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_GenWeilModel_nontrivial
 -- name    : GlobalTheory.CompanionTheory.Ar.GenWeilModel.nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:35:33.29648+00:00
 -- url     : https://prove2.me/theorems/4a4000a0-1204-5d10-9a37-8c6fc821eba0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_GroundTheory_ProfCoh_completionEmbeddingOfAlgHom_algebraMap
 -- name    : GroundTheory.ProfCoh.completionEmbeddingOfAlgHom_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:00:36.802874+00:00
 -- url     : https://prove2.me/theorems/8c6f91b3-02ad-5be6-baca-a05a0525044c

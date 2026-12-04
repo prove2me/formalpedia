@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b6.Thm_GlobalTheory_RawLift_FamSum_coef_out
 -- name    : GlobalTheory.RawLift.FamSum.coef_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:25.514006+00:00
 -- url     : https://prove2.me/theorems/46b6930f-ec13-5915-8c25-1cfb59c9c0bb

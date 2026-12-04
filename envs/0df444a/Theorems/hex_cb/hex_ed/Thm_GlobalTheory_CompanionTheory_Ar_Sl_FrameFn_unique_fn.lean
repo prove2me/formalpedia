@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_Sl_FrameFn_unique_fn
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.FrameFn.unique_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:20:07.466096+00:00
 -- url     : https://prove2.me/theorems/cbedc708-edfb-5d2f-ba72-4fad54f02cd6

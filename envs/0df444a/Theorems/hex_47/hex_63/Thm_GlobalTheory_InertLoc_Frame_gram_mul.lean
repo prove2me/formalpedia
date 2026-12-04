@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_63.Thm_GlobalTheory_InertLoc_Frame_gram_mul
 -- name    : GlobalTheory.InertLoc.Frame.gram_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:06.281783+00:00
 -- url     : https://prove2.me/theorems/476325d0-4002-5257-b422-e9b8fe141aad

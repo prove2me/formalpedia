@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c8.Thm_GroundTheory_Global_Cyclotomic_exists_mem_decompositionDegreeImageIn_ne_zero
 -- name    : GroundTheory.Global.Cyclotomic.exists_mem_decompositionDegreeImageIn_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:24.674059+00:00
 -- url     : https://prove2.me/theorems/26c8dc0c-270f-5915-9594-d73c15d29dc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_55.Thm_GlobalTheory_Ker_LevMove_smul_vec
 -- name    : GlobalTheory.Ker.LevMove.smul_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:31.960081+00:00
 -- url     : https://prove2.me/theorems/0355ebc8-0ff7-5f10-8b44-a90751b0f801

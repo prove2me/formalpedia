@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_96.Thm_GlobalTheory_AdIsomCorrection_gram_mA
 -- name    : GlobalTheory.AdIsomCorrection.gram_mA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:06.377494+00:00
 -- url     : https://prove2.me/theorems/ee96de49-40f4-574c-bde5-f9c6a0b52b15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_dc.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_gL_mul
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.gL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:53.796291+00:00
 -- url     : https://prove2.me/theorems/01dc8188-d2ef-5c62-8a40-e05912ee4a1e

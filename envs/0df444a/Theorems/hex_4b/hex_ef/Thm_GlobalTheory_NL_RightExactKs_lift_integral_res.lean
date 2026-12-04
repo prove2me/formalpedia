@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ef.Thm_GlobalTheory_NL_RightExactKs_lift_integral_res
 -- name    : GlobalTheory.NL.RightExactKs.lift_integral_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:08.707219+00:00
 -- url     : https://prove2.me/theorems/4befe663-e8f2-51fb-b226-9d4ceaa44cdf

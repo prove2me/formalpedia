@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_65.Thm_GlobalTheory_ArchTop_archSt_of_inp
 -- name    : GlobalTheory.ArchTop.archSt_of_inp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:26.583118+00:00
 -- url     : https://prove2.me/theorems/bd65a7cc-9c10-5c39-90dd-7e42e9adefce

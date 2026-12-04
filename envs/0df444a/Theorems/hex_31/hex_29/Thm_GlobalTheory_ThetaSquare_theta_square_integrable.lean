@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_29.Thm_GlobalTheory_ThetaSquare_theta_square_integrable
 -- name    : GlobalTheory.ThetaSquare.theta_square_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:33:45.807886+00:00
 -- url     : https://prove2.me/theorems/3129a7f0-1bab-5e02-b72f-d45dcb250109

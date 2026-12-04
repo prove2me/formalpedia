@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_90.Thm_PositivityTheory_ThK_SplitLoc_law_parab
 -- name    : PositivityTheory.ThK.SplitLoc.law_parab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:17:36.691251+00:00
 -- url     : https://prove2.me/theorems/f19003a2-aef6-5fa9-8be1-16594078e201

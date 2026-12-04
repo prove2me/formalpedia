@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_06.Thm_GlobalTheory_LamTie_AuxiliaryPrimeFunction_finite_over
 -- name    : GlobalTheory.LamTie.AuxiliaryPrimeFunction.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:44.613339+00:00
 -- url     : https://prove2.me/theorems/b3062333-480d-5afd-a005-45668f765ff8

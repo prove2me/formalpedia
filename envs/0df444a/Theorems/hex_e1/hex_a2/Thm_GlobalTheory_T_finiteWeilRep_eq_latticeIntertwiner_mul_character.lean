@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a2.Thm_GlobalTheory_T_finiteWeilRep_eq_latticeIntertwiner_mul_character
 -- name    : GlobalTheory.T.finiteWeilRep_eq_latticeIntertwiner_mul_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:45:40.580491+00:00
 -- url     : https://prove2.me/theorems/e1a2af85-8c04-58b6-9f84-bf1eaf41c4ed

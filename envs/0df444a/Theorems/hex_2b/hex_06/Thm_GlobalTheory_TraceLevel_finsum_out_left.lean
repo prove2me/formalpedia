@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_06.Thm_GlobalTheory_TraceLevel_finsum_out_left
 -- name    : GlobalTheory.TraceLevel.finsum_out_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:12.588721+00:00
 -- url     : https://prove2.me/theorems/2b062880-c191-5894-98b5-229708f99c3f

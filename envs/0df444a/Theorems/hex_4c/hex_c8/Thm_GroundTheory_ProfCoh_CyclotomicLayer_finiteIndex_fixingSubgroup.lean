@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c8.Thm_GroundTheory_ProfCoh_CyclotomicLayer_finiteIndex_fixingSubgroup
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.finiteIndex_fixingSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:31.308888+00:00
 -- url     : https://prove2.me/theorems/4cc85ee4-611b-515d-811c-da41282a6a55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6b.Thm_GlobalTheory_Mem_HostFrames_log_add_rpow_le
 -- name    : GlobalTheory.Mem.HostFrames.log_add_rpow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:23.744481+00:00
 -- url     : https://prove2.me/theorems/066b0989-5097-5b17-8c88-7eca14ad1454

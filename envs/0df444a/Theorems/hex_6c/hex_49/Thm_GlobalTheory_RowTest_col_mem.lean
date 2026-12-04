@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GlobalTheory_RowTest_col_mem
 -- name    : GlobalTheory.RowTest.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:26:32.327484+00:00
 -- url     : https://prove2.me/theorems/6c49bd3c-a094-5834-a1b8-5ad3261087dd

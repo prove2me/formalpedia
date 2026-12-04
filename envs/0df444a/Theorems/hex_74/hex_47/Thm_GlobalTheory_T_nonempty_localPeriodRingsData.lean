@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_47.Thm_GlobalTheory_T_nonempty_localPeriodRingsData
 -- name    : GlobalTheory.T.nonempty_localPeriodRingsData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:12.610055+00:00
 -- url     : https://prove2.me/theorems/74471551-3043-54e2-b7db-fc3e97addc14

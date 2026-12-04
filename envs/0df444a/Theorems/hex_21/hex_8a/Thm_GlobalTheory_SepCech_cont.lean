@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8a.Thm_GlobalTheory_SepCech_cont
 -- name    : GlobalTheory.SepCech.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:39.015107+00:00
 -- url     : https://prove2.me/theorems/218a943f-eebe-5181-8307-09aee9be20cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0c.Thm_GlobalTheory_LatLevEq_conj_apply_mem
 -- name    : GlobalTheory.LatLevEq.conj_apply_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:25.048485+00:00
 -- url     : https://prove2.me/theorems/740c9d49-58dc-5e8e-848f-5a58c494dcfc

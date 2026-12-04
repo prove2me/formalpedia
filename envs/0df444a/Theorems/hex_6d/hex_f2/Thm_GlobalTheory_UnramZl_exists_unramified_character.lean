@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f2.Thm_GlobalTheory_UnramZl_exists_unramified_character
 -- name    : GlobalTheory.UnramZl.exists_unramified_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:20.02849+00:00
 -- url     : https://prove2.me/theorems/6df25fc6-f70c-59d7-93be-c5003b7adc8e

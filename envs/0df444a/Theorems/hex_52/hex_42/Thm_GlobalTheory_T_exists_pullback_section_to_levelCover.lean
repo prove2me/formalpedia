@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_42.Thm_GlobalTheory_T_exists_pullback_section_to_levelCover
 -- name    : GlobalTheory.T.exists_pullback_section_to_levelCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:47:01.576548+00:00
 -- url     : https://prove2.me/theorems/52424c60-9ade-57bb-8617-e88ef04f119d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b1.Thm_GroundTheory_ProfCoh_cupPairing_pairingRes_zmodMulPairing_two_zero
 -- name    : GroundTheory.ProfCoh.cupPairing_pairingRes_zmodMulPairing_two_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:25.177628+00:00
 -- url     : https://prove2.me/theorems/3ab11407-76e8-51c8-a4b4-8869f118c531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0f.Thm_GlobalTheory_PlaceCoordsF_coords_at_place
 -- name    : GlobalTheory.PlaceCoordsF.coords_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:42:11.16597+00:00
 -- url     : https://prove2.me/theorems/cd0f2ba5-cea1-5809-9e50-d62760ced9db

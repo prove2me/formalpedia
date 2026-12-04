@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_60.Thm_GlobalTheory_T_strongApproximation_quaternion_normOne_split
 -- name    : GlobalTheory.T.strongApproximation_quaternion_normOne_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:50:53.877804+00:00
 -- url     : https://prove2.me/theorems/44604ab7-c7d7-51ff-93d9-e8b7033d1501

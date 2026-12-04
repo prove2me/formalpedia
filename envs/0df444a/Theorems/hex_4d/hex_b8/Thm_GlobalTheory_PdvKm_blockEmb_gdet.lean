@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b8.Thm_GlobalTheory_PdvKm_blockEmb_gdet
 -- name    : GlobalTheory.PdvKm.blockEmb_gdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:54.040901+00:00
 -- url     : https://prove2.me/theorems/4db871ae-755f-5e8c-9b30-5fc47ee6af18

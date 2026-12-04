@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_39.Thm_GlobalTheory_PSer_Laws_bdd_sz
 -- name    : GlobalTheory.PSer.Laws.bdd_sz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:32.311626+00:00
 -- url     : https://prove2.me/theorems/3639d7cc-82ea-54b5-a7ce-f2fa8b1378f8

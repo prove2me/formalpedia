@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6d.Thm_GlobalTheory_LowRow_ZetaProd_re_neg_half
 -- name    : GlobalTheory.LowRow.ZetaProd.re_neg_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:24.742382+00:00
 -- url     : https://prove2.me/theorems/946d8983-a967-58d1-a7b8-dec46dc858ce

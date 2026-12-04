@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7e.Thm_GlobalTheory_Reg_GenInt_genFr_integral
 -- name    : GlobalTheory.Reg.GenInt.genFr_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:21.40347+00:00
 -- url     : https://prove2.me/theorems/f27e6c3f-cae3-54c1-830c-8f212cc34f1f

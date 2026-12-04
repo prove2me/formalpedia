@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2a.Thm_GlobalTheory_PMon_Trans_map_prod_ne_zero_pt
 -- name    : GlobalTheory.PMon.Trans.map_prod_ne_zero_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:57.136789+00:00
 -- url     : https://prove2.me/theorems/2b2a20b1-a6b0-5fbb-8f02-ca632b592661

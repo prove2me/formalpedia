@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ab.Thm_GlobalTheory_PowGerm_isAdicComplete_ov_of_range
 -- name    : GlobalTheory.PowGerm.isAdicComplete_ov_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:51.271983+00:00
 -- url     : https://prove2.me/theorems/d2abb501-0249-56b9-a400-6d11f200c027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_GlobalTheory_RatDenseEnd_blockAct_univ
 -- name    : GlobalTheory.RatDenseEnd.blockAct_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:02:16.028089+00:00
 -- url     : https://prove2.me/theorems/e092061d-138a-5d69-9c6b-0372e017c898

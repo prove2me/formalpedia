@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ec.Thm_GlobalTheory_Orb_proj_of_charIdem
 -- name    : GlobalTheory.Orb.proj_of_charIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:22.195418+00:00
 -- url     : https://prove2.me/theorems/65eca09d-b4e8-5b57-a839-321e89ae8b3b

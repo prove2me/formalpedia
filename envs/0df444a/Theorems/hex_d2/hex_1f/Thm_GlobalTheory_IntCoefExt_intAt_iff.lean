@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1f.Thm_GlobalTheory_IntCoefExt_intAt_iff
 -- name    : GlobalTheory.IntCoefExt.intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:21:10.03955+00:00
 -- url     : https://prove2.me/theorems/d21f10f9-4929-5b1f-9a70-e4c2e5dd2107

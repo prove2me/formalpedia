@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b6.Thm_GlobalTheory_IotaDense_iota_dense
 -- name    : GlobalTheory.IotaDense.iota_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:28.844978+00:00
 -- url     : https://prove2.me/theorems/7cb633d9-6ec9-5577-bb81-2ce17eb23478

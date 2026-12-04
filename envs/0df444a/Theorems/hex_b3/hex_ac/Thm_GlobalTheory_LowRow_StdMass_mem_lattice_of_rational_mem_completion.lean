@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_GlobalTheory_LowRow_StdMass_mem_lattice_of_rational_mem_completion
 -- name    : GlobalTheory.LowRow.StdMass.mem_lattice_of_rational_mem_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:03.546076+00:00
 -- url     : https://prove2.me/theorems/b3acc386-b1d5-528a-b9be-b90c790ae404

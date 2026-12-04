@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fc.Thm_GlobalTheory_NablaDensity_prod_rowDeg
 -- name    : GlobalTheory.NablaDensity.prod_rowDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:48.893478+00:00
 -- url     : https://prove2.me/theorems/9ffc917c-05f9-5e53-b3ff-d3ee63691745

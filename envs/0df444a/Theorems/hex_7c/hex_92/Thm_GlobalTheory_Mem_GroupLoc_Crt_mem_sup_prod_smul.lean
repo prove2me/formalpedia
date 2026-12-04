@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_92.Thm_GlobalTheory_Mem_GroupLoc_Crt_mem_sup_prod_smul
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.mem_sup_prod_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:57.43348+00:00
 -- url     : https://prove2.me/theorems/7c9225c8-51cb-51d9-bf6a-9a2ee8f763c9

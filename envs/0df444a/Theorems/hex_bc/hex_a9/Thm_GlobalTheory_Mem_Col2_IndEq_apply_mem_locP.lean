@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a9.Thm_GlobalTheory_Mem_Col2_IndEq_apply_mem_locP
 -- name    : GlobalTheory.Mem.Col2.IndEq.apply_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:54.293659+00:00
 -- url     : https://prove2.me/theorems/bca909e2-7c95-5067-9e7d-21a0a7f802de

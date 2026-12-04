@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_GlobalTheory_InsepDescent_exists_torus
 -- name    : GlobalTheory.InsepDescent.exists_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T08:37:23.137421+00:00
 -- url     : https://prove2.me/theorems/28cad41a-d3b4-442b-91e7-c1af9be50f10

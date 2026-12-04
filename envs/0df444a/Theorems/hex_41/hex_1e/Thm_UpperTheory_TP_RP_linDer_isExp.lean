@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1e.Thm_UpperTheory_TP_RP_linDer_isExp
 -- name    : UpperTheory.TP.RP.linDer_isExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:09.81257+00:00
 -- url     : https://prove2.me/theorems/411e7f86-f2c3-593d-ac2e-457fa2a30d89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a2.Thm_GlobalTheory_MirrorToda_quantumMinor_mirror
 -- name    : GlobalTheory.MirrorToda.quantumMinor_mirror
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:59.01037+00:00
 -- url     : https://prove2.me/theorems/41a2cac5-f397-52ce-9a11-f6a6c5e5f1af

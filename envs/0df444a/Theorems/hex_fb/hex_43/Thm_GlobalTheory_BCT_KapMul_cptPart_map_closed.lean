@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_43.Thm_GlobalTheory_BCT_KapMul_cptPart_map_closed
 -- name    : GlobalTheory.BCT.KapMul.cptPart_map_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:14.773124+00:00
 -- url     : https://prove2.me/theorems/fb43f399-336e-5442-ab7b-5191a31febc1

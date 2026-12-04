@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_28.Thm_PositivityTheory_SiegelWeilFormula_KFock_archEquiv
 -- name    : PositivityTheory.SiegelWeilFormula.KFock.archEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:24.797698+00:00
 -- url     : https://prove2.me/theorems/6428c651-6efa-5319-9cad-12f074fcc627

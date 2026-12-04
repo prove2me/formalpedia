@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_12.Thm_GlobalTheory_PsCo_Pc3_pB_zero
 -- name    : GlobalTheory.PsCo.Pc3.pB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:48.537274+00:00
 -- url     : https://prove2.me/theorems/7012effe-f405-559b-a6e2-32d59f9aa2ec

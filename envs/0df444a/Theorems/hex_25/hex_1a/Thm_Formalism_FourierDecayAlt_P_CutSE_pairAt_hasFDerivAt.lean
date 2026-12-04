@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1a.Thm_Formalism_FourierDecayAlt_P_CutSE_pairAt_hasFDerivAt
 -- name    : Formalism.FourierDecayAlt.P.CutSE.pairAt_hasFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:54:19.535619+00:00
 -- url     : https://prove2.me/theorems/251ae1f6-ba5d-534f-a692-49a800c2f770

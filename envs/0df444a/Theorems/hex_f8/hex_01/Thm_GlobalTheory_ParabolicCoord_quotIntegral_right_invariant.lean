@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_01.Thm_GlobalTheory_ParabolicCoord_quotIntegral_right_invariant
 -- name    : GlobalTheory.ParabolicCoord.quotIntegral_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:31.46361+00:00
 -- url     : https://prove2.me/theorems/f8013552-b23d-59d7-82f2-2639627cef0f

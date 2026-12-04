@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1d.Thm_Formalism_FourierDecayAlt_P_PTieH_levTransportHer_of
 -- name    : Formalism.FourierDecayAlt.P.PTieH.levTransportHer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:11.488151+00:00
 -- url     : https://prove2.me/theorems/711d1006-5fd4-50b7-9f40-11680ddf42b7

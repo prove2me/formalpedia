@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f0.Thm_GlobalTheory_T_levi_action_commutes_with_total_boundary
 -- name    : GlobalTheory.T.levi_action_commutes_with_total_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:22.59348+00:00
 -- url     : https://prove2.me/theorems/6df035c7-681a-57a1-9d99-c955829e50ec

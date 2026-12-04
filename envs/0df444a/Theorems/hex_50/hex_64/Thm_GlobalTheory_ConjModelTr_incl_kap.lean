@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_64.Thm_GlobalTheory_ConjModelTr_incl_kap
 -- name    : GlobalTheory.ConjModelTr.incl_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:29.575997+00:00
 -- url     : https://prove2.me/theorems/50645899-242f-5308-a612-6ce8ab277212

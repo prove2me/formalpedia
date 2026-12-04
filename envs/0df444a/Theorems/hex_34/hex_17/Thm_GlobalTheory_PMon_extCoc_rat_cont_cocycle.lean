@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_17.Thm_GlobalTheory_PMon_extCoc_rat_cont_cocycle
 -- name    : GlobalTheory.PMon.extCoc_rat_cont_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:34.403857+00:00
 -- url     : https://prove2.me/theorems/34178fe5-cc6c-5129-ba12-3fece7a1950f

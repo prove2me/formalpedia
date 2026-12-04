@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_64.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_ld_add_corner
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.ld_add_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:07.901667+00:00
 -- url     : https://prove2.me/theorems/96641307-a138-5712-8841-bef76d5b492e

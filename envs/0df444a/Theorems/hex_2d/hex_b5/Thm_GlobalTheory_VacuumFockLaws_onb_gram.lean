@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b5.Thm_GlobalTheory_VacuumFockLaws_onb_gram
 -- name    : GlobalTheory.VacuumFockLaws.onb_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:36.581573+00:00
 -- url     : https://prove2.me/theorems/2db57be6-117f-5cc4-b4fb-c12017c5438d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_GlobalTheory_PiTensorCommute_dualDistrib_apply_piTensorHomMap
 -- name    : GlobalTheory.PiTensorCommute.dualDistrib_apply_piTensorHomMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:23.130954+00:00
 -- url     : https://prove2.me/theorems/fa3e0fc5-1608-5656-93cf-a229d96275da

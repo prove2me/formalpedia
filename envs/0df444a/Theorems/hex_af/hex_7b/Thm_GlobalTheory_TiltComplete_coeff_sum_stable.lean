@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7b.Thm_GlobalTheory_TiltComplete_coeff_sum_stable
 -- name    : GlobalTheory.TiltComplete.coeff_sum_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:26.033578+00:00
 -- url     : https://prove2.me/theorems/af7bc035-87b6-534b-b25f-75de630ac80f

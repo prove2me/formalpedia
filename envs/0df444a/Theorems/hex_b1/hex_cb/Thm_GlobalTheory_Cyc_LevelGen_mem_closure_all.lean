@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cb.Thm_GlobalTheory_Cyc_LevelGen_mem_closure_all
 -- name    : GlobalTheory.Cyc.LevelGen.mem_closure_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:33:56.312679+00:00
 -- url     : https://prove2.me/theorems/b1cbf2d6-830c-5145-b81b-f23f7d134970

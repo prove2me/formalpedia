@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_11.Thm_GroundTheory_Global_exists_norm_tsum_goodTerm_le
 -- name    : GroundTheory.Global.exists_norm_tsum_goodTerm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:55.216319+00:00
 -- url     : https://prove2.me/theorems/8c1176d6-e1b6-5f30-8237-a9f2c246440d

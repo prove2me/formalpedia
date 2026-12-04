@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_73.Thm_DRCVRP_RCI_twoIndexFlow_to_rvrp
 -- name    : DRCVRP.RCI.twoIndexFlow_to_rvrp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:25:17.773319+00:00
 -- url     : https://prove2.me/theorems/c373d58f-1863-4150-ae2f-91628c6f9872

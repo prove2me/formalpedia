@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_82.Thm_GlobalTheory_T_formalChart_hasPeriod_linear_integral
 -- name    : GlobalTheory.T.formalChart_hasPeriod_linear_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:14.738954+00:00
 -- url     : https://prove2.me/theorems/d2821d83-acf8-5b5a-87c9-4cfb8948c456

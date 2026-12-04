@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_17.Thm_GlobalTheory_Mem_R3_DTheta_downTo_succ_cast
 -- name    : GlobalTheory.Mem.R3.DTheta.downTo_succ_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:59.802222+00:00
 -- url     : https://prove2.me/theorems/521773c6-8be5-5a59-9f91-db0453b7af38

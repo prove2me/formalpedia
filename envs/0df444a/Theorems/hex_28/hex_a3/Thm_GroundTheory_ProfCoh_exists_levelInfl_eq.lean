@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a3.Thm_GroundTheory_ProfCoh_exists_levelInfl_eq
 -- name    : GroundTheory.ProfCoh.exists_levelInfl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:41.160166+00:00
 -- url     : https://prove2.me/theorems/28a33145-8bb8-5b3c-b755-d473fffa3cee

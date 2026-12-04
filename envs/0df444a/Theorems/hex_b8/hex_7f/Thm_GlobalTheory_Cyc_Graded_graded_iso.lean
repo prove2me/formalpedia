@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_GlobalTheory_Cyc_Graded_graded_iso
 -- name    : GlobalTheory.Cyc.Graded.graded_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:33:55.50575+00:00
 -- url     : https://prove2.me/theorems/b87f1044-b33d-5154-903f-6e531fd854bf

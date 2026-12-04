@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_69.Thm_GlobalTheory_CritLevel_along_family_of_massRatio
 -- name    : GlobalTheory.CritLevel.along_family_of_massRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:20:28.970706+00:00
 -- url     : https://prove2.me/theorems/61699c5c-b322-5f75-9a58-2e1848bab1ce

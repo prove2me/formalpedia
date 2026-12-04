@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_62.Thm_GlobalTheory_MomT_Move_embH_inj
 -- name    : GlobalTheory.MomT.Move.embH_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:55.921656+00:00
 -- url     : https://prove2.me/theorems/5d6259dc-0242-50ac-b2bc-ddcf6d184a6e

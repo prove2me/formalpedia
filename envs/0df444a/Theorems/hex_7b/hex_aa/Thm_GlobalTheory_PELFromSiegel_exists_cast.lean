@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_aa.Thm_GlobalTheory_PELFromSiegel_exists_cast
 -- name    : GlobalTheory.PELFromSiegel.exists_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:32.300825+00:00
 -- url     : https://prove2.me/theorems/7baa61e1-0a69-52e6-a722-e340005076df

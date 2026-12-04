@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f7.Thm_P2M_GlobalTheory_BinomRight_prod_monomial__1c012b5c5bc7
 -- name    : P2M_GlobalTheory_BinomRight_prod_monomial__1c012b5c5bc7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:23.32154+00:00
 -- url     : https://prove2.me/theorems/d9f7449a-9a56-5e31-8ca9-76694c736842

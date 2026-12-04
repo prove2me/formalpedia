@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c5.Thm_GlobalTheory_OneMapRef_VacUnit_frOf_mem_dom
 -- name    : GlobalTheory.OneMapRef.VacUnit.frOf_mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:55.734437+00:00
 -- url     : https://prove2.me/theorems/8cc5a75f-5171-59ea-9339-7a99a50c9175

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_GlobalTheory_LowRow_ParWidth_lamAt_b
 -- name    : GlobalTheory.LowRow.ParWidth.lamAt_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:46:52.540486+00:00
 -- url     : https://prove2.me/theorems/6f036dd7-925e-5a19-9067-e2661838feb1

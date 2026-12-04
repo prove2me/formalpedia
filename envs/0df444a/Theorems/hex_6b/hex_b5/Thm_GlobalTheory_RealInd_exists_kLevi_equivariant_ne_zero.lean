@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_GlobalTheory_RealInd_exists_kLevi_equivariant_ne_zero
 -- name    : GlobalTheory.RealInd.exists_kLevi_equivariant_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:43.953489+00:00
 -- url     : https://prove2.me/theorems/6bb5364c-00d6-5de0-954d-2b61065244ea

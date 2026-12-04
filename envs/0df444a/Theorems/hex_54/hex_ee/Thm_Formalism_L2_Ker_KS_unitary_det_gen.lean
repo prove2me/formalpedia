@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ee.Thm_Formalism_L2_Ker_KS_unitary_det_gen
 -- name    : Formalism.L2.Ker.KS.unitary_det_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:26:31.128397+00:00
 -- url     : https://prove2.me/theorems/54ee321c-c79b-563c-b53d-b6d36ac9786d

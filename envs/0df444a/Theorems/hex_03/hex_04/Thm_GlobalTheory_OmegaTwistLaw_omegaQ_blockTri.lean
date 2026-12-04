@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_04.Thm_GlobalTheory_OmegaTwistLaw_omegaQ_blockTri
 -- name    : GlobalTheory.OmegaTwistLaw.omegaQ_blockTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:45.492479+00:00
 -- url     : https://prove2.me/theorems/0304b971-f1f9-581c-965a-b169cbb39bab

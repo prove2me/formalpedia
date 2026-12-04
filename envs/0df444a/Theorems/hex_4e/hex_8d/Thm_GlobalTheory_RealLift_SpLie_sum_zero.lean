@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_GlobalTheory_RealLift_SpLie_sum_zero
 -- name    : GlobalTheory.RealLift.SpLie.sum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:11:21.706903+00:00
 -- url     : https://prove2.me/theorems/4e8d6048-984b-57aa-82ec-98fd9b5429f2

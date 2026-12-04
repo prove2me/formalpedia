@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_81.Thm_PositivityTheory_HtPt_Cd_germ_affine
 -- name    : PositivityTheory.HtPt.Cd.germ_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:31:44.110253+00:00
 -- url     : https://prove2.me/theorems/38814885-c9e1-5817-b480-f96f98447e4c

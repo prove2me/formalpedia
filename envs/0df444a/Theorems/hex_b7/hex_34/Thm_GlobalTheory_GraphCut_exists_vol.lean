@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_34.Thm_GlobalTheory_GraphCut_exists_vol
 -- name    : GlobalTheory.GraphCut.exists_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:45:53.097617+00:00
 -- url     : https://prove2.me/theorems/b734a52d-f6c2-5f2e-82d0-28e99b639861

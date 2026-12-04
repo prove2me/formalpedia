@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_06.Thm_GlobalTheory_T_cyclotomicKernel_tilt_invariants_faithful
 -- name    : GlobalTheory.T.cyclotomicKernel_tilt_invariants_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:28:03.924168+00:00
 -- url     : https://prove2.me/theorems/d906b416-dd97-5821-8bab-9b4e6133b827

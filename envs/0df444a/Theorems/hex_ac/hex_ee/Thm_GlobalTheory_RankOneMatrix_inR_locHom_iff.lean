@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ee.Thm_GlobalTheory_RankOneMatrix_inR_locHom_iff
 -- name    : GlobalTheory.RankOneMatrix.inR_locHom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:54.441931+00:00
 -- url     : https://prove2.me/theorems/aceee5ad-ede8-53d1-8cdd-b1fdf8db909f

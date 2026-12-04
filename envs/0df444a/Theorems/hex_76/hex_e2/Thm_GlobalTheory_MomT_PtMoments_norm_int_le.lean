@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e2.Thm_GlobalTheory_MomT_PtMoments_norm_int_le
 -- name    : GlobalTheory.MomT.PtMoments.norm_int_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:44.787759+00:00
 -- url     : https://prove2.me/theorems/76e2cda2-fc38-5cd2-b788-fc47bfc5fd9f

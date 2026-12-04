@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f5.Thm_GlobalTheory_HeckeParts_Rder_rTr
 -- name    : GlobalTheory.HeckeParts.Rder_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:49.395968+00:00
 -- url     : https://prove2.me/theorems/cdf54c72-9e80-5719-b8f9-cc56ea889073

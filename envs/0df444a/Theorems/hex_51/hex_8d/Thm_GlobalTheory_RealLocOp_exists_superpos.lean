@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8d.Thm_GlobalTheory_RealLocOp_exists_superpos
 -- name    : GlobalTheory.RealLocOp.exists_superpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:37.840269+00:00
 -- url     : https://prove2.me/theorems/518d2a52-2d7f-5e89-bac6-da7379a8a6e6

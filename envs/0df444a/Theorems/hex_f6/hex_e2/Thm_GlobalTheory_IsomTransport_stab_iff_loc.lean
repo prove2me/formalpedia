@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e2.Thm_GlobalTheory_IsomTransport_stab_iff_loc
 -- name    : GlobalTheory.IsomTransport.stab_iff_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:37.27686+00:00
 -- url     : https://prove2.me/theorems/f6e2652a-21e6-58dc-b696-4cc374be85f8

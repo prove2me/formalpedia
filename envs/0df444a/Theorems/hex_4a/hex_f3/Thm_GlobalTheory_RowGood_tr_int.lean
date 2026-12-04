@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f3.Thm_GlobalTheory_RowGood_tr_int
 -- name    : GlobalTheory.RowGood.tr_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:46.127795+00:00
 -- url     : https://prove2.me/theorems/4af31ca5-b5a5-5b69-b99f-63094a98831f

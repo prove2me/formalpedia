@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4c.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__pow_surj_99fd634bef77
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_lvFil__pow_surj_99fd634bef77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:04:46.115189+00:00
 -- url     : https://prove2.me/theorems/734cf74d-506c-5b2d-84ac-723cf1d0a973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c6.Thm_GlobalTheory_PowUnif_even_box
 -- name    : GlobalTheory.PowUnif.even_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:39.439528+00:00
 -- url     : https://prove2.me/theorems/d1c6fdac-4c4c-5811-855e-e74c776f2491

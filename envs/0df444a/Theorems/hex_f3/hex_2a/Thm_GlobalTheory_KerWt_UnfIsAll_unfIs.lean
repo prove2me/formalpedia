@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2a.Thm_GlobalTheory_KerWt_UnfIsAll_unfIs
 -- name    : GlobalTheory.KerWt.UnfIsAll.unfIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:33:32.320285+00:00
 -- url     : https://prove2.me/theorems/f32a5a0c-7819-58bf-b8a8-747377a6c60f

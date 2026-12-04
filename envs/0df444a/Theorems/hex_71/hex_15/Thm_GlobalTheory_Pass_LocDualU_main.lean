@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_15.Thm_GlobalTheory_Pass_LocDualU_main
 -- name    : GlobalTheory.Pass.LocDualU.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:18:41.837288+00:00
 -- url     : https://prove2.me/theorems/71154d5e-d3c1-5d79-aee7-aabad2cb726b

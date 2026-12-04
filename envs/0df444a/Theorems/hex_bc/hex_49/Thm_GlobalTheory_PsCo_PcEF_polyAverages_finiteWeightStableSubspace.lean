@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_49.Thm_GlobalTheory_PsCo_PcEF_polyAverages_finiteWeightStableSubspace
 -- name    : GlobalTheory.PsCo.PcEF.polyAverages_finiteWeightStableSubspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:56.842396+00:00
 -- url     : https://prove2.me/theorems/bc49af42-abdf-58f3-b6bb-08e5391eaad9

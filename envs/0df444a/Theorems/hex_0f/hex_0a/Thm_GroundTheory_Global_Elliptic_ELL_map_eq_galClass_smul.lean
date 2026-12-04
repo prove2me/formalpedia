@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0a.Thm_GroundTheory_Global_Elliptic_ELL_map_eq_galClass_smul
 -- name    : GroundTheory.Global.Elliptic.ELL.map_eq_galClass_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:39:14.782843+00:00
 -- url     : https://prove2.me/theorems/0f0a7a52-792d-5044-85b3-0e1bd34e2913

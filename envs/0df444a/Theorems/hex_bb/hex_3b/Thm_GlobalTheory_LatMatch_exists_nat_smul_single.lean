@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3b.Thm_GlobalTheory_LatMatch_exists_nat_smul_single
 -- name    : GlobalTheory.LatMatch.exists_nat_smul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:50.97358+00:00
 -- url     : https://prove2.me/theorems/bb3b2d49-bc93-5ecc-94fb-e93dc14d8e6f

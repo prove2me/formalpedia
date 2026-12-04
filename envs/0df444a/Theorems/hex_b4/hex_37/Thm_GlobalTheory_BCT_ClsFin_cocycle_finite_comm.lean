@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_GlobalTheory_BCT_ClsFin_cocycle_finite_comm
 -- name    : GlobalTheory.BCT.ClsFin.cocycle_finite_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:26.532811+00:00
 -- url     : https://prove2.me/theorems/b43764d9-8dd6-5cce-8190-e141ee96f2cc

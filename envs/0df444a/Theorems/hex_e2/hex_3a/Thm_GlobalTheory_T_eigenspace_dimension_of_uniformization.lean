@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3a.Thm_GlobalTheory_T_eigenspace_dimension_of_uniformization
 -- name    : GlobalTheory.T.eigenspace_dimension_of_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:39:59.273663+00:00
 -- url     : https://prove2.me/theorems/e23ad8f4-5958-5ea1-9297-a8e6aaba6bb8

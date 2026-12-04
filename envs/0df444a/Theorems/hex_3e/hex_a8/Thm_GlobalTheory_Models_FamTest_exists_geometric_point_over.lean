@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a8.Thm_GlobalTheory_Models_FamTest_exists_geometric_point_over
 -- name    : GlobalTheory.Models.FamTest.exists_geometric_point_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:43.715519+00:00
 -- url     : https://prove2.me/theorems/3ea8390e-2a6c-54a6-8c92-7e40c9dd336b

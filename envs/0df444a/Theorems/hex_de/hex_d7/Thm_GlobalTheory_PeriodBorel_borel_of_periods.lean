@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d7.Thm_GlobalTheory_PeriodBorel_borel_of_periods
 -- name    : GlobalTheory.PeriodBorel.borel_of_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:08:48.428199+00:00
 -- url     : https://prove2.me/theorems/ded768f7-0c4a-5ff9-ac8e-10bbb2d5e508

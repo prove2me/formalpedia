@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e1.Thm_GlobalTheory_PSer_terms_mem
 -- name    : GlobalTheory.PSer.terms_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:07.949583+00:00
 -- url     : https://prove2.me/theorems/4de12b75-10b6-5e58-8c14-9ca3390538f4

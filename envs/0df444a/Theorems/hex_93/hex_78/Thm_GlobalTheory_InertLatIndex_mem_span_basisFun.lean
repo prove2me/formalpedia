@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_78.Thm_GlobalTheory_InertLatIndex_mem_span_basisFun
 -- name    : GlobalTheory.InertLatIndex.mem_span_basisFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:18.312675+00:00
 -- url     : https://prove2.me/theorems/93788e5a-8614-5e5a-8d79-e09f957974b3

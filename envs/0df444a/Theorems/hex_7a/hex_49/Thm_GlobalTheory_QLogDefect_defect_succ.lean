@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_49.Thm_GlobalTheory_QLogDefect_defect_succ
 -- name    : GlobalTheory.QLogDefect.defect_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:27:56.154289+00:00
 -- url     : https://prove2.me/theorems/7a497e37-7099-5e81-84fd-65aec5051b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d9.Thm_GlobalTheory_T_hilbert_class_field_lattice_transport
 -- name    : GlobalTheory.T.hilbert_class_field_lattice_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:31:21.458784+00:00
 -- url     : https://prove2.me/theorems/e3d90bd4-73d3-5925-83a1-0f04ec09fd2f

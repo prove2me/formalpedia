@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_75.Thm_GlobalTheory_RawLift_Eu_representative_placeSupportedLevelCoset_rel
 -- name    : GlobalTheory.RawLift.Eu.representative_placeSupportedLevelCoset_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:51.284336+00:00
 -- url     : https://prove2.me/theorems/3275f5b1-73fc-597a-ad2e-cc1542fd861d

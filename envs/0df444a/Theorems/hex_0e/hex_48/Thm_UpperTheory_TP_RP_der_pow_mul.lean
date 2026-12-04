@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_UpperTheory_TP_RP_der_pow_mul
 -- name    : UpperTheory.TP.RP.der_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:04:19.25059+00:00
 -- url     : https://prove2.me/theorems/0e486cea-e90e-5c14-b6ed-7ac2c1da7ea7

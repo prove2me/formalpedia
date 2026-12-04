@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_GlobalTheory_MomT_exists_lift_halfAO
 -- name    : GlobalTheory.MomT.exists_lift_halfAO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:39.711012+00:00
 -- url     : https://prove2.me/theorems/f6bca58d-3c15-5c28-b7f0-732b152bdd02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Geom_geometry_equivariance_first_vector
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Geom.geometry_equivariance_first_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:56:00.934747+00:00
 -- url     : https://prove2.me/theorems/e79a20f4-d1ec-5ceb-a0da-cc7cc5c763a9

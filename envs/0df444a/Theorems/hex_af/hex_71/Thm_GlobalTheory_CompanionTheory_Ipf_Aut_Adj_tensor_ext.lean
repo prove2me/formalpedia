@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_71.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_tensor_ext
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.tensor_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:14.554266+00:00
 -- url     : https://prove2.me/theorems/af7192b0-8120-55e0-8572-31050a8f0264

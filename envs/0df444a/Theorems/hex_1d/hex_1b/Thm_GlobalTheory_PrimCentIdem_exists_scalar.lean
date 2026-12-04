@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1b.Thm_GlobalTheory_PrimCentIdem_exists_scalar
 -- name    : GlobalTheory.PrimCentIdem.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:08.113484+00:00
 -- url     : https://prove2.me/theorems/1d1b7d9e-4ed7-54a7-9aa8-3f8864774e8f

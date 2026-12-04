@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ee.Thm_GlobalTheory_PsCo_PcEF_HarishChandraWeightIntegral_gaW_eq
 -- name    : GlobalTheory.PsCo.PcEF.HarishChandraWeightIntegral.gaW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:24.262466+00:00
 -- url     : https://prove2.me/theorems/32ee7ab8-7695-5018-8e4a-187481bbd379

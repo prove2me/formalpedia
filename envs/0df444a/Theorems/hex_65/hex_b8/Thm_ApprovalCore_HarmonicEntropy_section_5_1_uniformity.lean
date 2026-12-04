@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b8.Thm_ApprovalCore_HarmonicEntropy_section_5_1_uniformity
 -- name    : ApprovalCore.HarmonicEntropy.section_5_1_uniformity
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:31:23.693736+00:00
 -- url     : https://prove2.me/theorems/65b878ec-6520-43b7-ae09-f626aca34fae

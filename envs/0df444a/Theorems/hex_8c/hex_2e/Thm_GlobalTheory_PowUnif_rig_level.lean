@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2e.Thm_GlobalTheory_PowUnif_rig_level
 -- name    : GlobalTheory.PowUnif.rig_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:14.73748+00:00
 -- url     : https://prove2.me/theorems/8c2ee790-268c-5448-9b98-8a1cfc192b51

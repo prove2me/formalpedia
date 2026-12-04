@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d9.Thm_MindUpload_ShiftedIntegration_shortestWindowPath_minimax
 -- name    : MindUpload.ShiftedIntegration.shortestWindowPath_minimax
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T04:31:37.643087+00:00
 -- url     : https://prove2.me/theorems/28d9f933-9c91-595c-a3d2-c24ef3cf6360

@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.LatBAsm.absNorm_ddPow
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T13:13:49.055656+00:00
+-- url     : https://prove2.me/submissions/8ecec143-f15a-4f28-af41-322d56db7c18
+
+import Definitions.hex_25.hex_84.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabilizerLatticeCoordinatesOf
+import Definitions.hex_f6.hex_76.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfLat
+import Definitions.hex_b3.hex_72.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LeadingMinorIntegrality
+import Definitions.hex_dd.hex_9a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FinrankLeOfMapLe
+import Definitions.hex_83.hex_1b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PeriodLatticeFactsSplitOfGeneral
+import Definitions.hex_28.hex_18.Def_Formalism_SharpRestriction_CuspSpanNormBounds_LocalModelPeriodLattices
+import Definitions.hex_d3.hex_4b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BlockEstimateWords
+import Definitions.hex_f5.hex_5c.Def_Formalism_SharpRestriction_CuspSpanNormBounds_OscillatoryIntegralBounds
+import Definitions.hex_40.hex_20.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_FamilySeparationBound
+import Definitions.hex_ff.hex_4b.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LatBAsm
+import Theorems.hex_74.hex_c3.Thm_Formalism_L2_SG_LatBAsm_ddPow_eq
+import Theorems.hex_83.hex_aa.Thm_Formalism_FrobeniusOrbits_DiscrB_rdE
+import Theorems.hex_d3.hex_9e.Thm_Formalism_L2_SG_NGCut_LeadingMinorIntegrality_absNorm_dI
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.L2.SG.Pf.StabIntSh Formalism.L2.SG.Pf.StabIntLat
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.LatBAsm
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+namespace Formalism.L2.SG.LatBAsm
+theorem _root_.solution (h : ℕ) :
+    ((FractionalIdeal.absNorm (ddPow D h) : ℚ) : ℝ) = (D.host.rdE ^ (2 * D.R.f * h))⁻¹ := by
+  rw [ddPow_eq, map_inv₀, FractionalIdeal.coeIdeal_absNorm, map_pow]
+  push_cast
+  rw [Formalism.L2.SG.NGCut.LeadingMinorIntegrality.absNorm_dI]
+  ring
+end Formalism.L2.SG.LatBAsm

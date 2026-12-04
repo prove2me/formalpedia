@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cf.Thm_GlobalTheory_Principalise_Model_mem_support
 -- name    : GlobalTheory.Principalise.Model.mem_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:34.104948+00:00
 -- url     : https://prove2.me/theorems/b2cf22fd-a883-5be3-80da-5dd7647cbbaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_41.Thm_GlobalTheory_T_absIrreducible_constituent_ranks_unique_of_charpoly
 -- name    : GlobalTheory.T.absIrreducible_constituent_ranks_unique_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:16:26.765802+00:00
 -- url     : https://prove2.me/theorems/9741856d-031f-50e2-a375-bec2bf908f98

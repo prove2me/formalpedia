@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4b.Thm_GlobalTheory_BoxPull_main
 -- name    : GlobalTheory.BoxPull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:11:57.722709+00:00
 -- url     : https://prove2.me/theorems/a54b28cb-248a-51db-bf16-dc155692e159

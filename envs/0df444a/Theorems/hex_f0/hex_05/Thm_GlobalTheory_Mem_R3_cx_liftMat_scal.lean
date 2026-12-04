@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_05.Thm_GlobalTheory_Mem_R3_cx_liftMat_scal
 -- name    : GlobalTheory.Mem.R3.cx_liftMat_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:10.368478+00:00
 -- url     : https://prove2.me/theorems/f005608c-9adf-5fe2-be6f-8bdbfd9a5ecb

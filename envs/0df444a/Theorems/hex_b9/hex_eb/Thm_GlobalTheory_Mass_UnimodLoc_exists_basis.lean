@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_eb.Thm_GlobalTheory_Mass_UnimodLoc_exists_basis
 -- name    : GlobalTheory.Mass.UnimodLoc.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:48.408479+00:00
 -- url     : https://prove2.me/theorems/b9ebb441-e401-5283-be8e-fdec8da926ed

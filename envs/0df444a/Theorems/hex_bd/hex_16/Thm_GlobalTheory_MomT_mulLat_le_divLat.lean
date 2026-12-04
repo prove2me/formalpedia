@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_GlobalTheory_MomT_mulLat_le_divLat
 -- name    : GlobalTheory.MomT.mulLat_le_divLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:05.163632+00:00
 -- url     : https://prove2.me/theorems/bd169eea-e636-57bf-967f-55befff06c76

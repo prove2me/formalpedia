@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_48.Thm_GlobalTheory_T_galoisFixedTensorWitt_complete_piAdic_modEll
 -- name    : GlobalTheory.T.galoisFixedTensorWitt_complete_piAdic_modEll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:44:51.72685+00:00
 -- url     : https://prove2.me/theorems/e7480e2b-30e3-5da9-9e1e-fcfc2eaae60b

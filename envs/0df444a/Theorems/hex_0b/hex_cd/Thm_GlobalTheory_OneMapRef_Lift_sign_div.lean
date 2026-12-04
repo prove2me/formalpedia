@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cd.Thm_GlobalTheory_OneMapRef_Lift_sign_div
 -- name    : GlobalTheory.OneMapRef.Lift.sign_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:39:24.548293+00:00
 -- url     : https://prove2.me/theorems/0bcd756c-1bf8-5db9-a262-baf9706200ec

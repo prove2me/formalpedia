@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_83.Thm_GlobalTheory_OneFormTest_exists_orth
 -- name    : GlobalTheory.OneFormTest.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:50.645776+00:00
 -- url     : https://prove2.me/theorems/3a83fb66-7b14-5beb-970d-0678e5a8ea80

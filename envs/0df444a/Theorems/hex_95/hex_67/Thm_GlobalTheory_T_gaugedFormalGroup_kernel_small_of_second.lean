@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_67.Thm_GlobalTheory_T_gaugedFormalGroup_kernel_small_of_second
 -- name    : GlobalTheory.T.gaugedFormalGroup_kernel_small_of_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T06:12:54.426938+00:00
 -- url     : https://prove2.me/theorems/95678bb3-e2f1-5f13-8637-9b89dd31024e

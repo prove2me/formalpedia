@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e9.Thm_GlobalTheory_ExpImage_epsT_pow_taylor
 -- name    : GlobalTheory.ExpImage.epsT_pow_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:43:16.037512+00:00
 -- url     : https://prove2.me/theorems/18e93bd3-7fd2-5e0d-99a5-10a4d3ee56c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d6.Thm_PositivityTheory_Xgn_HodgeFreeStalk_exists_hom
 -- name    : PositivityTheory.Xgn.HodgeFreeStalk.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:18:17.265734+00:00
 -- url     : https://prove2.me/theorems/f1d6f933-db2a-57dc-a903-71f663daf5b2

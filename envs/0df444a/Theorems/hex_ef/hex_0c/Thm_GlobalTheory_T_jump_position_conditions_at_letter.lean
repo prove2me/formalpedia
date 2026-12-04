@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0c.Thm_GlobalTheory_T_jump_position_conditions_at_letter
 -- name    : GlobalTheory.T.jump_position_conditions_at_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:58:00.601035+00:00
 -- url     : https://prove2.me/theorems/ef0c6207-b561-4b14-96a4-ee00b7b11944

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c0.Thm_GlobalTheory_PairingLawZeroCounterexample_isotropic_at_sq
 -- name    : GlobalTheory.PairingLawZeroCounterexample.isotropic_at_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:44.485622+00:00
 -- url     : https://prove2.me/theorems/ffc09ad2-6cf5-5bfc-9463-4470b0a9c802

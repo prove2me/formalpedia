@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_20.Thm_GlobalTheory_T_levelPoint_smul_integral_of_fourierCoeff_ne_zero
 -- name    : GlobalTheory.T.levelPoint_smul_integral_of_fourierCoeff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:21:33.020866+00:00
 -- url     : https://prove2.me/theorems/8f203e89-327d-5da4-b013-3877a035cfb2

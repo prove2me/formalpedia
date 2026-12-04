@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ec.Thm_GlobalTheory_DualCompletion_dual_move
 -- name    : GlobalTheory.DualCompletion.dual_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:44:11.67719+00:00
 -- url     : https://prove2.me/theorems/47ecf062-ee4f-5bef-88bc-d5f7fce40b38

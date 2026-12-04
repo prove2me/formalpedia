@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_30.Thm_GlobalTheory_BoxPowerProbe_rosati_tate
 -- name    : GlobalTheory.BoxPowerProbe.rosati_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:55.079884+00:00
 -- url     : https://prove2.me/theorems/a230c3ed-2567-525b-97d8-3e4b31eb0ab9

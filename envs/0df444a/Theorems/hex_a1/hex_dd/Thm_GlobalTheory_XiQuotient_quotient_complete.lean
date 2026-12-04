@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dd.Thm_GlobalTheory_XiQuotient_quotient_complete
 -- name    : GlobalTheory.XiQuotient.quotient_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:43:22.376875+00:00
 -- url     : https://prove2.me/theorems/a1dd78ce-cf46-59a4-81d6-caff9168af23

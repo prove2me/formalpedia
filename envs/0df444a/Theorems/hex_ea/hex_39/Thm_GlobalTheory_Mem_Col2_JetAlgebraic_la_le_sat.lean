@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_39.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_la_le_sat
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.la_le_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:43:22.041245+00:00
 -- url     : https://prove2.me/theorems/ea39f271-7758-591e-a5d6-a039c9010b53

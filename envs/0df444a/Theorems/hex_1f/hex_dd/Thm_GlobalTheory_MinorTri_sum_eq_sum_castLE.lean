@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_dd.Thm_GlobalTheory_MinorTri_sum_eq_sum_castLE
 -- name    : GlobalTheory.MinorTri.sum_eq_sum_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:19.511512+00:00
 -- url     : https://prove2.me/theorems/1fdd774a-aefb-5609-a82f-82a5eb474713

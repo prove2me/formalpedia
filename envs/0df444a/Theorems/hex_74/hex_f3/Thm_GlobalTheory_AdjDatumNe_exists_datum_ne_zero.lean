@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f3.Thm_GlobalTheory_AdjDatumNe_exists_datum_ne_zero
 -- name    : GlobalTheory.AdjDatumNe.exists_datum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:41:12.340924+00:00
 -- url     : https://prove2.me/theorems/74f37304-683e-51a7-a740-51863aaccd4a

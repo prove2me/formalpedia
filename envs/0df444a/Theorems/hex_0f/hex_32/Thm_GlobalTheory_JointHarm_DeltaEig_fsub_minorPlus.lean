@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_32.Thm_GlobalTheory_JointHarm_DeltaEig_fsub_minorPlus
 -- name    : GlobalTheory.JointHarm.DeltaEig.fsub_minorPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:48.432573+00:00
 -- url     : https://prove2.me/theorems/0f32f56e-5d44-5e25-ada1-3518324fe21d

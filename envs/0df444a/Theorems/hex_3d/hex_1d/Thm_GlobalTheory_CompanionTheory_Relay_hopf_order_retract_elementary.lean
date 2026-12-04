@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1d.Thm_GlobalTheory_CompanionTheory_Relay_hopf_order_retract_elementary
 -- name    : GlobalTheory.CompanionTheory.Relay.hopf_order_retract_elementary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:37:12.231079+00:00
 -- url     : https://prove2.me/theorems/3d1ddef4-f771-5448-9b93-e7ba87a02d48

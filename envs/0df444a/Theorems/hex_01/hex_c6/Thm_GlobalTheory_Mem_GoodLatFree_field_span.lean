@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_GlobalTheory_Mem_GoodLatFree_field_span
 -- name    : GlobalTheory.Mem.GoodLatFree.field_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:44.738576+00:00
 -- url     : https://prove2.me/theorems/01c6da97-08a0-5e7b-ac2c-6163819d7bf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_82.Thm_GlobalTheory_OneMapRef_Lift_isMov_of_mem_St
 -- name    : GlobalTheory.OneMapRef.Lift.isMov_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:52.237687+00:00
 -- url     : https://prove2.me/theorems/e5823c9d-6a88-52bc-bc24-5e1b1485936e

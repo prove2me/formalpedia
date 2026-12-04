@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ef.Thm_GlobalTheory_PeakWeight_sum_entries
 -- name    : GlobalTheory.PeakWeight.sum_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:24.916848+00:00
 -- url     : https://prove2.me/theorems/1eefd565-291d-5cbe-86fe-a69ee715cf3d

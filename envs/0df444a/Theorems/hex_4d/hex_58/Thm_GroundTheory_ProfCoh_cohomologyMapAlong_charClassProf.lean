@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_58.Thm_GroundTheory_ProfCoh_cohomologyMapAlong_charClassProf
 -- name    : GroundTheory.ProfCoh.cohomologyMapAlong_charClassProf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:45.505573+00:00
 -- url     : https://prove2.me/theorems/4d58ffb5-519b-5d86-8026-ad7258a7c052

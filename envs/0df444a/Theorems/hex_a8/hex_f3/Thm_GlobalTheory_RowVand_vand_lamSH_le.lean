@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f3.Thm_GlobalTheory_RowVand_vand_lamSH_le
 -- name    : GlobalTheory.RowVand.vand_lamSH_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:23:19.954391+00:00
 -- url     : https://prove2.me/theorems/a8f3cd26-25a4-5e1e-b1c0-113277c3ba90

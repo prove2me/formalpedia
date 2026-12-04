@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_GlobalTheory_T_local_galois_rep_induced_matches
 -- name    : GlobalTheory.T.local_galois_rep_induced_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:11:58.263786+00:00
 -- url     : https://prove2.me/theorems/d845e0dd-b89c-5c65-873e-0a6dde24d32f

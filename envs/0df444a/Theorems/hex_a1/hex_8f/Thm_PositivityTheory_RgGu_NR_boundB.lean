@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8f.Thm_PositivityTheory_RgGu_NR_boundB
 -- name    : PositivityTheory.RgGu.NR.boundB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:31.395819+00:00
 -- url     : https://prove2.me/theorems/a18f2d2c-1190-5917-af9b-7f15b4c69929

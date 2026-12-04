@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2b.Thm_Formalism_L2_KerInert_ISd_idx_coprime
 -- name    : Formalism.L2.KerInert.ISd.idx_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:16.256643+00:00
 -- url     : https://prove2.me/theorems/f32b186e-178b-5862-a0fd-495c71402b5a

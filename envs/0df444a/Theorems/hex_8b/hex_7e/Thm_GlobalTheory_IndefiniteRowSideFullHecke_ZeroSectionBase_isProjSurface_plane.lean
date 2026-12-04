@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZeroSectionBase_isProjSurface_plane
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZeroSectionBase.isProjSurface_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:24.724545+00:00
 -- url     : https://prove2.me/theorems/8b7e817f-9cf7-5737-bc62-b85cdb7534e9

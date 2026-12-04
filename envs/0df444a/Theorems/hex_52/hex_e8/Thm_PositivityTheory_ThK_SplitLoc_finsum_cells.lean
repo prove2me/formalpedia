@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_PositivityTheory_ThK_SplitLoc_finsum_cells
 -- name    : PositivityTheory.ThK.SplitLoc.finsum_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:09:24.335579+00:00
 -- url     : https://prove2.me/theorems/52e8a385-fcc3-55f3-a066-a26947938c71

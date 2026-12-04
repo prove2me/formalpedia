@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bc.Thm_GlobalTheory_Mem_TypePrimes_transport_apply
 -- name    : GlobalTheory.Mem.TypePrimes.transport_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:20.712879+00:00
 -- url     : https://prove2.me/theorems/1fbc299b-3822-5982-96da-a305472f66a7

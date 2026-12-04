@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8b.Thm_GlobalTheory_Mem_SRe_isoPair_lift
 -- name    : GlobalTheory.Mem.SRe.isoPair_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:12:49.126493+00:00
 -- url     : https://prove2.me/theorems/a18b9a4d-458c-57d9-8885-fdf7aba70b1e

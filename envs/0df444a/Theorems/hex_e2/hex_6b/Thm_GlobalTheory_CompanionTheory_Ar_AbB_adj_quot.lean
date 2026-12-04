@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6b.Thm_GlobalTheory_CompanionTheory_Ar_AbB_adj_quot
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.adj_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:32:08.61796+00:00
 -- url     : https://prove2.me/theorems/e26bcdf1-9ffd-53dd-9823-f09d1b1dae75

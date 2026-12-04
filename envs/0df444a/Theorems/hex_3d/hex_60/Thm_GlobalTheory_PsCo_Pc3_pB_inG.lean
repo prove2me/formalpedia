@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_60.Thm_GlobalTheory_PsCo_Pc3_pB_inG
 -- name    : GlobalTheory.PsCo.Pc3.pB_inG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:36.758239+00:00
 -- url     : https://prove2.me/theorems/3d60004e-4706-5361-8460-043d48eb3e80

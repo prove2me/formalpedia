@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_85.Thm_GlobalTheory_SymCocycleMV_exists_smul_eq
 -- name    : GlobalTheory.SymCocycleMV.exists_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:02.308877+00:00
 -- url     : https://prove2.me/theorems/ed856052-038b-5462-b8ec-c68b4366de8a

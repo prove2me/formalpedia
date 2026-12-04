@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a3.Thm_GlobalTheory_NL_CompD_mu_FilV
 -- name    : GlobalTheory.NL.CompD.mu_FilV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:25.618739+00:00
 -- url     : https://prove2.me/theorems/eea3e0d3-2f86-5660-94c4-0fc95a1b5b18

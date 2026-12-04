@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_50.Thm_Formalism_FourierDecayAlt_P_GaugeNormPower_loc_AAop
 -- name    : Formalism.FourierDecayAlt.P.GaugeNormPower.loc_AAop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:15:40.939567+00:00
 -- url     : https://prove2.me/theorems/fd5091e7-c49a-50c5-af8c-093b66f51b05

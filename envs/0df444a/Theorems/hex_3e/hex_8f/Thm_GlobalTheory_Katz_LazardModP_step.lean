@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8f.Thm_GlobalTheory_Katz_LazardModP_step
 -- name    : GlobalTheory.Katz.LazardModP.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:58.954099+00:00
 -- url     : https://prove2.me/theorems/3e8fdabc-5027-5575-b8f3-794c72c9b84a

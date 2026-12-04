@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_81.Thm_P2M_GroundTheory_ProfCoh_tateCompactRes_exact__ac3ba4bfa79e
 -- name    : P2M_GroundTheory_ProfCoh_tateCompactRes_exact__ac3ba4bfa79e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:25.335842+00:00
 -- url     : https://prove2.me/theorems/d481f619-3349-55d4-b8d7-1177797721cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4d.Thm_GlobalTheory_TiltInvariants_norm_le_l
 -- name    : GlobalTheory.TiltInvariants.norm_le_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:46.686899+00:00
 -- url     : https://prove2.me/theorems/9a4d1355-dd82-5087-9cde-01c3fc4603ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1a.Thm_GlobalTheory_PeakWeightLevi_derivs_cutLog
 -- name    : GlobalTheory.PeakWeightLevi.derivs_cutLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:06.792119+00:00
 -- url     : https://prove2.me/theorems/521a586e-f051-5ba5-8dc1-f47efdc29a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6e.Thm_GlobalTheory_RepCount_semisimple_sSup_pieces
 -- name    : GlobalTheory.RepCount.semisimple_sSup_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:14.32985+00:00
 -- url     : https://prove2.me/theorems/e26edf8c-86be-5e9b-bdd8-a424b1ddb91d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_22.Thm_GlobalTheory_ParahoricTopo_isClopen_mulSet
 -- name    : GlobalTheory.ParahoricTopo.isClopen_mulSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:17.937822+00:00
 -- url     : https://prove2.me/theorems/f4228cb4-6d10-572b-968f-1343cde9987f

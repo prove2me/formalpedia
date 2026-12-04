@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d1.Thm_GlobalTheory_BKIntDescent_bkBCore_of_integralDuality
 -- name    : GlobalTheory.BKIntDescent.bkBCore_of_integralDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:04:02.123125+00:00
 -- url     : https://prove2.me/theorems/cbd1373c-7ccd-5818-a767-f5291d802579

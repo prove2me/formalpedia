@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4c.Thm_GlobalTheory_QuotGlue_exists_restrict
 -- name    : GlobalTheory.QuotGlue.exists_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:29.242482+00:00
 -- url     : https://prove2.me/theorems/984ccd0f-fac0-5dac-9c13-58801bc1b99b

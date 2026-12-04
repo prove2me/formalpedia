@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d4.Thm_GlobalTheory_CompanionTheory_ExtCharU_rr_anti
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.rr_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:04.898068+00:00
 -- url     : https://prove2.me/theorems/9dd42482-4125-51b0-b18e-ff1dd107a2bc

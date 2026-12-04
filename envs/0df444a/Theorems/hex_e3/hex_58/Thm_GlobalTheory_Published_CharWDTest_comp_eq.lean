@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_58.Thm_GlobalTheory_Published_CharWDTest_comp_eq
 -- name    : GlobalTheory.Published.CharWDTest.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:59:06.96683+00:00
 -- url     : https://prove2.me/theorems/e358c2f1-1528-5895-88a1-77717d6407dd

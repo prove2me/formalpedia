@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_22.Thm_GlobalTheory_LocalApprox_placeIdem_mul_idemE
 -- name    : GlobalTheory.LocalApprox.placeIdem_mul_idemE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:36.211498+00:00
 -- url     : https://prove2.me/theorems/1722285d-5687-59fa-9958-cfb3e7da0f9f

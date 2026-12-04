@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_15.Thm_GlobalTheory_Mem_Isom_IsoMat_kap_mem_GQ
 -- name    : GlobalTheory.Mem.Isom.IsoMat.kap_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:02:53.528479+00:00
 -- url     : https://prove2.me/theorems/2315975f-251c-5c76-b13c-ffd74802d002

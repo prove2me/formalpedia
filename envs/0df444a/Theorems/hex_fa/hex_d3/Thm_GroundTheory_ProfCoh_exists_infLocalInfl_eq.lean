@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d3.Thm_GroundTheory_ProfCoh_exists_infLocalInfl_eq
 -- name    : GroundTheory.ProfCoh.exists_infLocalInfl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:29.147073+00:00
 -- url     : https://prove2.me/theorems/fad37f7a-5f01-52a9-b83e-51800bc38605

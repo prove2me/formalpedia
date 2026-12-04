@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_39.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRCentre_hasDerivAt_genW
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRCentre.hasDerivAt_genW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:16:51.159214+00:00
 -- url     : https://prove2.me/theorems/2c391c98-fbf7-5ee1-b92e-d05af5ee8db8

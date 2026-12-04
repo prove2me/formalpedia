@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_49.Thm_GlobalTheory_T_coeff_sumElim_powerSeriesSwapVariableGroups
 -- name    : GlobalTheory.T.coeff_sumElim_powerSeriesSwapVariableGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:03.75404+00:00
 -- url     : https://prove2.me/theorems/8d49f0cd-43a6-5692-aa8b-3cdbdd3ef57a

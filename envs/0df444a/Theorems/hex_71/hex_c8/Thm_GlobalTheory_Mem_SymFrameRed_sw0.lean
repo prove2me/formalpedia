@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c8.Thm_GlobalTheory_Mem_SymFrameRed_sw0
 -- name    : GlobalTheory.Mem.SymFrameRed.sw0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:48.021755+00:00
 -- url     : https://prove2.me/theorems/71c8c04f-45b0-5cc5-8438-6a541670fb6d

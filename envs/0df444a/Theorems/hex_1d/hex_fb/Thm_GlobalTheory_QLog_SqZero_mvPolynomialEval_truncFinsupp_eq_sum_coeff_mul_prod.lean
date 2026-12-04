@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fb.Thm_GlobalTheory_QLog_SqZero_mvPolynomialEval_truncFinsupp_eq_sum_coeff_mul_prod
 -- name    : GlobalTheory.QLog.SqZero.mvPolynomialEval_truncFinsupp_eq_sum_coeff_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:31.42925+00:00
 -- url     : https://prove2.me/theorems/1dfb6072-c014-558f-afa6-49d5fd7faf1d

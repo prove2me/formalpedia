@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_30.Thm_GlobalTheory_T_exists_inv_io_pi_alt
 -- name    : GlobalTheory.T.exists_inv_io_pi_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:21.925732+00:00
 -- url     : https://prove2.me/theorems/6430f64a-4d83-57b2-889e-f078e83f1120

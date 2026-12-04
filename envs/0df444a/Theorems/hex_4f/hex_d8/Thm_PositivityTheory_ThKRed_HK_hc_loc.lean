@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d8.Thm_PositivityTheory_ThKRed_HK_hc_loc
 -- name    : PositivityTheory.ThKRed.HK.hc_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:35.108577+00:00
 -- url     : https://prove2.me/theorems/4fd8e8d2-7757-510c-97a6-d2c4fea8bbc7

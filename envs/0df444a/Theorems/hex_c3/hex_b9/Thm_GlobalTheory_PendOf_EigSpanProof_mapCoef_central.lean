@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b9.Thm_GlobalTheory_PendOf_EigSpanProof_mapCoef_central
 -- name    : GlobalTheory.PendOf.EigSpanProof.mapCoef_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:16.192633+00:00
 -- url     : https://prove2.me/theorems/c3b9d1b6-2d40-5eb5-ba3a-5a09fa5f0204

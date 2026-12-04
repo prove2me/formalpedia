@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9e.Thm_GlobalTheory_T_arc_levelOne_section_eq_kappa_theta
 -- name    : GlobalTheory.T.arc_levelOne_section_eq_kappa_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:59.851639+00:00
 -- url     : https://prove2.me/theorems/6b9e54cf-c3c2-5e89-8819-b7a76816f6db

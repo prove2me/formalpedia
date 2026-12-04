@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_40.Thm_P2M_GlobalTheory_CompanionTheory_InertOpen_continuous_toAb__b88c99806e28
 -- name    : P2M_GlobalTheory_CompanionTheory_InertOpen_continuous_toAb__b88c99806e28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:36.6165+00:00
 -- url     : https://prove2.me/theorems/1140f884-af09-530c-99ef-1a9ba2991aa9

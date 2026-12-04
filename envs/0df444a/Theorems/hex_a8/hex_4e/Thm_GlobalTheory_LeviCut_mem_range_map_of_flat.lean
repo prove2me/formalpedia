@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4e.Thm_GlobalTheory_LeviCut_mem_range_map_of_flat
 -- name    : GlobalTheory.LeviCut.mem_range_map_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:29:31.691487+00:00
 -- url     : https://prove2.me/theorems/a84e446c-c2de-533d-ace9-45a9c0b0c563

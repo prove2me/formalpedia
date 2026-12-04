@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a9.Thm_GlobalTheory_PsCo_PcEF_supertrace_carriedBy_diracKernel
 -- name    : GlobalTheory.PsCo.PcEF.supertrace_carriedBy_diracKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:24.232744+00:00
 -- url     : https://prove2.me/theorems/63a9b6b4-5a49-5f58-b3bb-00225c72ce6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7f.Thm_GlobalTheory_InertConv_finsum_eq_of_support_subset_range
 -- name    : GlobalTheory.InertConv.finsum_eq_of_support_subset_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:43.528707+00:00
 -- url     : https://prove2.me/theorems/3e7f9c25-2d84-57e3-a150-00868cf84c4d

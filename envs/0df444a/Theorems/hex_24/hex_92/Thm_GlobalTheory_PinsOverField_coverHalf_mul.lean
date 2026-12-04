@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_92.Thm_GlobalTheory_PinsOverField_coverHalf_mul
 -- name    : GlobalTheory.PinsOverField.coverHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:49:09.994716+00:00
 -- url     : https://prove2.me/theorems/2492630b-1978-544c-a930-84f4fdd25819

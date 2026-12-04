@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_GroundTheory_ProfCoh_tateCompactCohomologyResMap_add
 -- name    : GroundTheory.ProfCoh.tateCompactCohomologyResMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:35.983973+00:00
 -- url     : https://prove2.me/theorems/5ad2537f-48fd-507e-b8a8-4898915a12c7

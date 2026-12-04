@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0b.Thm_GlobalTheory_T_goodEigSum_sup_compl_eigSum_eq_top
 -- name    : GlobalTheory.T.goodEigSum_sup_compl_eigSum_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:28.18547+00:00
 -- url     : https://prove2.me/theorems/9f0bd11e-4837-55d9-97a1-3dfeb7d3b0df

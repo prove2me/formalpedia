@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_HTPullK_main
 -- name    : GlobalTheory.CompanionTheory.Ar.HTPullK.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:09:03.749161+00:00
 -- url     : https://prove2.me/theorems/2e436d14-39c1-5a80-a205-8f74d2d3a725

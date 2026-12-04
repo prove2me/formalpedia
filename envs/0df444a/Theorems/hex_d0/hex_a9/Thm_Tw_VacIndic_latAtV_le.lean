@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a9.Thm_Tw_VacIndic_latAtV_le
 -- name    : Tw.VacIndic.latAtV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:12.543927+00:00
 -- url     : https://prove2.me/theorems/d0a9c40e-32d5-51b6-b673-9b7bab069965

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ab.Thm_GlobalTheory_Mem_BVal_exists_field_BIs
 -- name    : GlobalTheory.Mem.BVal.exists_field_BIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:06.739363+00:00
 -- url     : https://prove2.me/theorems/49abc835-cd95-5cb6-9209-2d77143fd2dc

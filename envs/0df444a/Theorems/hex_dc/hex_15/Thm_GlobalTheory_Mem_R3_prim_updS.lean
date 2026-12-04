@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_15.Thm_GlobalTheory_Mem_R3_prim_updS
 -- name    : GlobalTheory.Mem.R3.prim_updS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:20:03.167577+00:00
 -- url     : https://prove2.me/theorems/dc15c1c7-8977-5691-a2e9-059158560f49

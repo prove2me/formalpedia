@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jAdjTrQQ_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jAdjTrQQ_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:03.259144+00:00
 -- url     : https://prove2.me/theorems/0b4dd992-7321-52f5-95dc-6c7644ce69b5

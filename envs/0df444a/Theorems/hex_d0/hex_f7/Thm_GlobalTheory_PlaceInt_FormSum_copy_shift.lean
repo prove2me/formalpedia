@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f7.Thm_GlobalTheory_PlaceInt_FormSum_copy_shift
 -- name    : GlobalTheory.PlaceInt.FormSum.copy_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:42.409299+00:00
 -- url     : https://prove2.me/theorems/d0f724d7-a06a-5d79-a5e5-f82b7488fb1b

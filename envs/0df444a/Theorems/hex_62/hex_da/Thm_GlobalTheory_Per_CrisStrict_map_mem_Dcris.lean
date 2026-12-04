@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_da.Thm_GlobalTheory_Per_CrisStrict_map_mem_Dcris
 -- name    : GlobalTheory.Per.CrisStrict.map_mem_Dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:56.338614+00:00
 -- url     : https://prove2.me/theorems/62da7e31-4149-5c5e-adf1-2e2a66d4fa74

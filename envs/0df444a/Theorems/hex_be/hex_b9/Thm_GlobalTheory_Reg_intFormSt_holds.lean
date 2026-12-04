@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b9.Thm_GlobalTheory_Reg_intFormSt_holds
 -- name    : GlobalTheory.Reg.intFormSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:46.934758+00:00
 -- url     : https://prove2.me/theorems/beb9a8de-6d3b-5e8f-af79-dcc5a2385020

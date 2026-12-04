@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_53.Thm_GlobalTheory_TiedMu_locAinf_untilt_epsOne_eq_zeta
 -- name    : GlobalTheory.TiedMu.locAinf_untilt_epsOne_eq_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:19.504478+00:00
 -- url     : https://prove2.me/theorems/7c53209a-7d58-52ad-b1c5-31c4d14d9fec

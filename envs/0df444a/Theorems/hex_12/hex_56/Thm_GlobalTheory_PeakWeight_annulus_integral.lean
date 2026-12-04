@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_56.Thm_GlobalTheory_PeakWeight_annulus_integral
 -- name    : GlobalTheory.PeakWeight.annulus_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:05.323479+00:00
 -- url     : https://prove2.me/theorems/1256cd22-bfbf-52ce-9988-425a39a91e17

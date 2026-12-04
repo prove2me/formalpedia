@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_56.Thm_GlobalTheory_RatCount_exists_repr_le_house
 -- name    : GlobalTheory.RatCount.exists_repr_le_house
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:04.010123+00:00
 -- url     : https://prove2.me/theorems/e856c79f-c787-5e96-b811-d891da7c8393

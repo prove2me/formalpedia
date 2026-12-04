@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_70.Thm_GlobalTheory_TiedMu_eps_ne_one
 -- name    : GlobalTheory.TiedMu.eps_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:40:59.454566+00:00
 -- url     : https://prove2.me/theorems/fb70a2a3-7050-56fb-a148-75ba633124a3

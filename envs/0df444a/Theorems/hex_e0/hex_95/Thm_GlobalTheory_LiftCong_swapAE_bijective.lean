@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_95.Thm_GlobalTheory_LiftCong_swapAE_bijective
 -- name    : GlobalTheory.LiftCong.swapAE_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:15.014587+00:00
 -- url     : https://prove2.me/theorems/e0950cc4-a232-54f5-8ba7-d2052a66643f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_GroundTheory_ProfCoh_compactCohomologyResMap_add
 -- name    : GroundTheory.ProfCoh.compactCohomologyResMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:20.242624+00:00
 -- url     : https://prove2.me/theorems/97408715-54cb-515d-b1e0-832de4f9298d

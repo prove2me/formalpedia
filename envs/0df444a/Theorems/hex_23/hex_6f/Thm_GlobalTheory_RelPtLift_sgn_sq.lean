@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6f.Thm_GlobalTheory_RelPtLift_sgn_sq
 -- name    : GlobalTheory.RelPtLift.sgn_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:55.107839+00:00
 -- url     : https://prove2.me/theorems/236f0496-cc9c-598e-925b-95ab1a51b158

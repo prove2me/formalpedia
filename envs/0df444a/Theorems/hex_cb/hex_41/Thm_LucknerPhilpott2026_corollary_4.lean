@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:04:11.178167+00:00
 -- url     : https://prove2.me/theorems/cb41a69e-43b2-5bbc-8887-641f8cdc8f97
 -- title:
---   Luckner–Philpott Corollary 4: $k$ consecutive translated unit sensitive Brier primes
+--   Luckner and Philpott Corollary 4: k consecutive translated unit sensitive Brier primes
 -- statement:
 --   For every integer $k\ge1$ there is an index $\ell$ such that the $k$ consecutive primes $p_\ell,p_{\ell+1},\dots,p_{\ell+k-1}$ are each $[0,\infty)$-translated unit sensitive and Brier numbers. Here $p_0=2,p_1=3,\dots$ is the increasing enumeration of the primes.
 --

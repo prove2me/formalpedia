@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a5.Thm_GlobalTheory_PendOf_LabIneAll_main
 -- name    : GlobalTheory.PendOf.LabIneAll.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:19:05.642408+00:00
 -- url     : https://prove2.me/theorems/4ea53738-7c0f-56d2-b465-d944bd4eb3d3

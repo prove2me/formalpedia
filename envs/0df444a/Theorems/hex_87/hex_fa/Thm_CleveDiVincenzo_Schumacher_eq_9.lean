@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fa.Thm_CleveDiVincenzo_Schumacher_eq_9
 -- name    : CleveDiVincenzo.Schumacher.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T15:21:22.743831+00:00
 -- url     : https://prove2.me/theorems/87fafabe-2af7-46b0-b04c-c1748f21170c

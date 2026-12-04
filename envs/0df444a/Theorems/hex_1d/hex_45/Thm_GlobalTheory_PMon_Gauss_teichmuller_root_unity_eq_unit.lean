@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_45.Thm_GlobalTheory_PMon_Gauss_teichmuller_root_unity_eq_unit
 -- name    : GlobalTheory.PMon.Gauss.teichmuller_root_unity_eq_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:45.806946+00:00
 -- url     : https://prove2.me/theorems/1d4504b6-f85c-5fee-8dd8-b59ac50b5adb

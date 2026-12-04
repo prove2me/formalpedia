@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cc.Thm_Gp91_GlobalTheory_T_smoothVectors_discreteSeries_glModule
 -- name    : Gp91.GlobalTheory.T.smoothVectors_discreteSeries_glModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:42:42.070293+00:00
 -- url     : https://prove2.me/theorems/b0cc6ea1-d9e5-5f24-8491-55f6163f8a55

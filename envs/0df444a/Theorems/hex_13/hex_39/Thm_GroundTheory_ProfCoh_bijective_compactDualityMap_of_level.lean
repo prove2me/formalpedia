@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_39.Thm_GroundTheory_ProfCoh_bijective_compactDualityMap_of_level
 -- name    : GroundTheory.ProfCoh.bijective_compactDualityMap_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:33.608422+00:00
 -- url     : https://prove2.me/theorems/1339d08d-5848-5852-abc8-aba9fc14557d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9a.Thm_P2M_GlobalTheory_PrismS_IoDescent__root_sub_not_unit_93d88f793a4b
 -- name    : P2M_GlobalTheory_PrismS_IoDescent__root_sub_not_unit_93d88f793a4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:39.153778+00:00
 -- url     : https://prove2.me/theorems/fd9a5d6e-1168-5540-a219-17ed8f54d1ab

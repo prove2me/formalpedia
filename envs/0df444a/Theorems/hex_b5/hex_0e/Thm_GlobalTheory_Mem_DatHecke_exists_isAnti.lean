@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_GlobalTheory_Mem_DatHecke_exists_isAnti
 -- name    : GlobalTheory.Mem.DatHecke.exists_isAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:55.187673+00:00
 -- url     : https://prove2.me/theorems/b50ea70d-3869-526c-be25-12407a5a29ad

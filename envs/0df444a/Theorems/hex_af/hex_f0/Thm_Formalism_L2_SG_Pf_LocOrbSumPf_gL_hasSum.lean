@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_gL_hasSum
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.gL_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:43.776163+00:00
 -- url     : https://prove2.me/theorems/aff05b89-e5d7-57b7-ab31-d693a9690cc7

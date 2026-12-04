@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c6.Thm_GlobalTheory_OneMapRef_RatPt_compAt_rat
 -- name    : GlobalTheory.OneMapRef.RatPt.compAt_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:35.572479+00:00
 -- url     : https://prove2.me/theorems/bec675cf-5edc-5bee-a70d-658e7f6314ad

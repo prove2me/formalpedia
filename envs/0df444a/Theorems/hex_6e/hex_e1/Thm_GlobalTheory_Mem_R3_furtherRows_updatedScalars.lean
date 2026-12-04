@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e1.Thm_GlobalTheory_Mem_R3_furtherRows_updatedScalars
 -- name    : GlobalTheory.Mem.R3.furtherRows_updatedScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:36.93993+00:00
 -- url     : https://prove2.me/theorems/6ee1a390-4456-5895-90f3-95ca037c6d29

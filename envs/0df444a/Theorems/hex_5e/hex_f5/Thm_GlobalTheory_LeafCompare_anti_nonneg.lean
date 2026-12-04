@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f5.Thm_GlobalTheory_LeafCompare_anti_nonneg
 -- name    : GlobalTheory.LeafCompare.anti_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:09.921168+00:00
 -- url     : https://prove2.me/theorems/5ef5eeb3-473b-542c-be02-e94fe8633962

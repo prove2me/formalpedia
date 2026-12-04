@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ce.Thm_GlobalTheory_PsCo_PcEF_casimirScalar_stableSumSpace
 -- name    : GlobalTheory.PsCo.PcEF.casimirScalar_stableSumSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:00.28548+00:00
 -- url     : https://prove2.me/theorems/ffce61ab-0ef3-5fab-a6cc-11bed2ffc13b

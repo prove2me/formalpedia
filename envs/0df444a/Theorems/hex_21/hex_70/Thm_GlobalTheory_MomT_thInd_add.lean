@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_70.Thm_GlobalTheory_MomT_thInd_add
 -- name    : GlobalTheory.MomT.thInd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:49.50459+00:00
 -- url     : https://prove2.me/theorems/21707249-06f8-521f-9db1-4dfc516aada0

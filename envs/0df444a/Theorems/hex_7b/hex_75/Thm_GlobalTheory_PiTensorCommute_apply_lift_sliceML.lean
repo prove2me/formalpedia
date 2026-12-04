@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_GlobalTheory_PiTensorCommute_apply_lift_sliceML
 -- name    : GlobalTheory.PiTensorCommute.apply_lift_sliceML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:42.568611+00:00
 -- url     : https://prove2.me/theorems/7b75f1a0-a794-5803-b59c-fc46fb2af123

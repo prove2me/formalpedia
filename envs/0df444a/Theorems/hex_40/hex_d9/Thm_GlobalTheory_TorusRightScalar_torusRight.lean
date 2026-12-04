@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d9.Thm_GlobalTheory_TorusRightScalar_torusRight
 -- name    : GlobalTheory.TorusRightScalar.torusRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:55.200507+00:00
 -- url     : https://prove2.me/theorems/40d96f47-473f-5dc6-919f-045023e5bce1

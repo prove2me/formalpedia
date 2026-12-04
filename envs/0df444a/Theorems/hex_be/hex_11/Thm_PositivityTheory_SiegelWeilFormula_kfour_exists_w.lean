@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_11.Thm_PositivityTheory_SiegelWeilFormula_kfour_exists_w
 -- name    : PositivityTheory.SiegelWeilFormula.kfour.exists_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:49.404715+00:00
 -- url     : https://prove2.me/theorems/be11021c-ff44-5811-96bb-e136a95c943f

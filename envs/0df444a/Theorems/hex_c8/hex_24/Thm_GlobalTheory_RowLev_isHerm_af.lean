@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_24.Thm_GlobalTheory_RowLev_isHerm_af
 -- name    : GlobalTheory.RowLev.isHerm_af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:29.795871+00:00
 -- url     : https://prove2.me/theorems/c824ca22-edf0-50a6-a888-ee88b70c9f83

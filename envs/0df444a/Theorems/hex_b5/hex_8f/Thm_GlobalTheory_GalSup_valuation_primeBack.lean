@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8f.Thm_GlobalTheory_GalSup_valuation_primeBack
 -- name    : GlobalTheory.GalSup.valuation_primeBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:02.452482+00:00
 -- url     : https://prove2.me/theorems/b58f223c-b786-556c-975d-888b2aad8add

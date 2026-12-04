@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_24.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_TopClosed_besselNVG
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.TopClosed.besselNVG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:52:10.163305+00:00
 -- url     : https://prove2.me/theorems/6324431e-6d1a-5d20-a46c-cc62c84e15b4

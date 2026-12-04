@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_50.Thm_GlobalTheory_IotaLocA_io_sub
 -- name    : GlobalTheory.IotaLocA.io_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:21.728395+00:00
 -- url     : https://prove2.me/theorems/f45074ba-a91c-544a-a629-13248519a564

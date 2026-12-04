@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c3.Thm_GlobalTheory_TwistCube_cechCubeMap_mul_comp_cubeDiv
 -- name    : GlobalTheory.TwistCube.cechCubeMap_mul_comp_cubeDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:27.371635+00:00
 -- url     : https://prove2.me/theorems/78c3df06-e4da-5f6f-9c66-5b4f9e2b013f

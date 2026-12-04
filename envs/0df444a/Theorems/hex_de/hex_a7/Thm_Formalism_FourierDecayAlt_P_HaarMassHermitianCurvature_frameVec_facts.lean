@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a7.Thm_Formalism_FourierDecayAlt_P_HaarMassHermitianCurvature_frameVec_facts
 -- name    : Formalism.FourierDecayAlt.P.HaarMassHermitianCurvature.frameVec_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:43:58.078499+00:00
 -- url     : https://prove2.me/theorems/dea7198f-c1cd-5851-9eff-33786652f205

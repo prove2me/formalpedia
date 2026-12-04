@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6b.Thm_GlobalTheory_Weight_IsCInf_locDens_eq
 -- name    : GlobalTheory.Weight.IsCInf.locDens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:33:04.436313+00:00
 -- url     : https://prove2.me/theorems/376b75b3-2b5a-5d43-b5b5-f033edf52577

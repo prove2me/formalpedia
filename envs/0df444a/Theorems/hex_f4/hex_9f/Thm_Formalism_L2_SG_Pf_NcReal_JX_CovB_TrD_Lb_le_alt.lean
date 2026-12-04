@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9f.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_Lb_le_alt
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.Lb_le_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:13:31.149341+00:00
 -- url     : https://prove2.me/theorems/f49fbbec-d1f9-5fce-8b94-8f6887c8ba6f

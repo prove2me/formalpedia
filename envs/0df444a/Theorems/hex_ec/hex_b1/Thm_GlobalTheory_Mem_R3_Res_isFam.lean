@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b1.Thm_GlobalTheory_Mem_R3_Res_isFam
 -- name    : GlobalTheory.Mem.R3.Res.isFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:19.291488+00:00
 -- url     : https://prove2.me/theorems/ecb10683-2abc-5993-8f06-816f2ff2d910

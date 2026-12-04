@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6d.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsPairClass_unique
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsPairClass.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:55.425041+00:00
 -- url     : https://prove2.me/theorems/0d6ddd65-35ad-5350-aef7-c54fe40deb9c

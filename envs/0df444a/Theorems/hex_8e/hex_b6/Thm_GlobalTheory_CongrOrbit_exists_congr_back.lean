@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b6.Thm_GlobalTheory_CongrOrbit_exists_congr_back
 -- name    : GlobalTheory.CongrOrbit.exists_congr_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:35:09.494512+00:00
 -- url     : https://prove2.me/theorems/8eb64c3e-75f9-5b04-8b19-e1f01f71e2fd

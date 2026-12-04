@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_IotaExists_val_tauW
 -- name    : GlobalTheory.IotaExists.val_tauW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:33.308692+00:00
 -- url     : https://prove2.me/theorems/25edb4e9-5d46-5197-bd66-29fdf0430a79

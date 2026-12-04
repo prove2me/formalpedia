@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f8.Thm_GlobalTheory_Poinc_Renorm_cst_gm
 -- name    : GlobalTheory.Poinc.Renorm.cst_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:58.149489+00:00
 -- url     : https://prove2.me/theorems/91f833cc-2b46-5345-b83c-34a4d9f123d4

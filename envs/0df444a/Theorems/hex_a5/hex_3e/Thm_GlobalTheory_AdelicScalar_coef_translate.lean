@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3e.Thm_GlobalTheory_AdelicScalar_coef_translate
 -- name    : GlobalTheory.AdelicScalar.coef_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:00:23.428538+00:00
 -- url     : https://prove2.me/theorems/a53ecef7-557a-5f4f-9681-cb7bec092bcf

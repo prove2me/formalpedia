@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7e.Thm_GroundTheory_ProfCoh_BaseDualityHypotheses_compactCupRes_zmodMulPairing_eq
 -- name    : GroundTheory.ProfCoh.BaseDualityHypotheses.compactCupRes_zmodMulPairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:38:24.190153+00:00
 -- url     : https://prove2.me/theorems/347e0d06-9987-5e58-91dd-8eac5db021c7

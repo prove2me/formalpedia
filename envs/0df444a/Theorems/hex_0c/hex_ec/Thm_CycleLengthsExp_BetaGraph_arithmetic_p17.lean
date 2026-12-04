@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ec.Thm_CycleLengthsExp_BetaGraph_arithmetic_p17
 -- name    : CycleLengthsExp.BetaGraph.arithmetic_p17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:24:25.740477+00:00
 -- url     : https://prove2.me/theorems/0cecae21-3b60-4b3f-a0b0-4dc57776407b

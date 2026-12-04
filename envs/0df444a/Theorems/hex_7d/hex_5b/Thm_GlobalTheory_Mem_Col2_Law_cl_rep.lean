@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5b.Thm_GlobalTheory_Mem_Col2_Law_cl_rep
 -- name    : GlobalTheory.Mem.Col2.Law.cl_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:15.375868+00:00
 -- url     : https://prove2.me/theorems/7d5b8300-a797-5df1-bcbd-67473c2b1217

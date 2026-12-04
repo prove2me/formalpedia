@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_01.Thm_DiscreteGroups_sglob_DzType_narrow_of_leaves
 -- name    : DiscreteGroups.sglob.DzType.narrow_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:13.270683+00:00
 -- url     : https://prove2.me/theorems/0e018586-fef6-5c89-92f3-188126e80daf

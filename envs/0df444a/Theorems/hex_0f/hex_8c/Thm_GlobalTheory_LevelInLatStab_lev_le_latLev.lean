@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8c.Thm_GlobalTheory_LevelInLatStab_lev_le_latLev
 -- name    : GlobalTheory.LevelInLatStab.lev_le_latLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:25:26.67276+00:00
 -- url     : https://prove2.me/theorems/0f8ccfcc-43f2-5d76-b35c-61c5d9227ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_57.Thm_GlobalTheory_T_unique_embedding_extension
 -- name    : GlobalTheory.T.unique_embedding_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:06.058747+00:00
 -- url     : https://prove2.me/theorems/29574484-de79-5e9b-a512-3614fb61d7ff

@@ -5,7 +5,7 @@
 -- created : 2026-12-01T14:40:17.084475+00:00
 -- url     : https://prove2.me/theorems/1215c2d6-2ed1-506f-a56c-3b6f05606650
 -- title:
---   Infinitely many $b$-repunit Riesel numbers
+--   Infinitely many b-repunit Riesel numbers
 -- statement:
 --   Let $b\equiv16518444216571\pmod{18446744073709551615}$ (the modulus is $2^{64}-1$). Then infinitely many $b$-repunits $1_b^{(t)}$ are Riesel numbers.
 --

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_da.Thm_GlobalTheory_Mem_SymFrame_edgeSum_bc
 -- name    : GlobalTheory.Mem.SymFrame.edgeSum_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:22:11.785981+00:00
 -- url     : https://prove2.me/theorems/06dacfd8-12b7-5ffc-97b5-77bbe8f4e055

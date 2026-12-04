@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e1.Thm_GlobalTheory_LvT_Built_ValLat_co_eq_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.co_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:52.20064+00:00
 -- url     : https://prove2.me/theorems/49e19f41-61c4-5ae9-88f8-130d2714d1f2

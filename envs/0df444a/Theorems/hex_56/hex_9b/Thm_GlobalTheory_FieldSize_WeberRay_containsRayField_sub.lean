@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9b.Thm_GlobalTheory_FieldSize_WeberRay_containsRayField_sub
 -- name    : GlobalTheory.FieldSize.WeberRay.containsRayField_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:32.266937+00:00
 -- url     : https://prove2.me/theorems/569b2eca-56ed-5f62-a6a1-5a1131fc4475

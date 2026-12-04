@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_36.Thm_GlobalTheory_T_denominator_bound_weierstrass_cm_torsion
 -- name    : GlobalTheory.T.denominator_bound_weierstrass_cm_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:21:27.606982+00:00
 -- url     : https://prove2.me/theorems/e936d891-5a3e-57fd-8068-0023e68b8d66

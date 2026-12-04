@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b7.Thm_GlobalTheory_LamF_LenOne_diff_single_eq
 -- name    : GlobalTheory.LamF.LenOne.diff_single_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:56.8095+00:00
 -- url     : https://prove2.me/theorems/c0b7fc87-83e1-5a33-9116-8ce58688019f

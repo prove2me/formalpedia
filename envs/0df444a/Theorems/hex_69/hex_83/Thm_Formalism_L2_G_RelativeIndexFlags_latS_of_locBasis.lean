@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_83.Thm_Formalism_L2_G_RelativeIndexFlags_latS_of_locBasis
 -- name    : Formalism.L2.G.RelativeIndexFlags.latS_of_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:28:27.552027+00:00
 -- url     : https://prove2.me/theorems/6983563d-8928-5b0c-b666-233c2a115291

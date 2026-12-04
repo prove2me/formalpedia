@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e9.Thm_GlobalTheory_ZMTFin_exists_finite_openImmersion
 -- name    : GlobalTheory.ZMTFin.exists_finite_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T22:05:30.567825+00:00
 -- url     : https://prove2.me/theorems/64e963a8-b351-4302-8ec7-f0b046006e5f

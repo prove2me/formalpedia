@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c4.Thm_GroundTheory_ProfCoh_CompactDualityHypotheses_bijective_compactDualityMap_coind
 -- name    : GroundTheory.ProfCoh.CompactDualityHypotheses.bijective_compactDualityMap_coind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:29.138328+00:00
 -- url     : https://prove2.me/theorems/60c448aa-f9d2-5ead-8269-343cf794efb6

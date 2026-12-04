@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_80.Thm_GlobalTheory_KerLaw_vac_leftE
 -- name    : GlobalTheory.KerLaw.vac_leftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:21:00.666845+00:00
 -- url     : https://prove2.me/theorems/dd80d843-105a-5acf-966d-d665e588a5aa

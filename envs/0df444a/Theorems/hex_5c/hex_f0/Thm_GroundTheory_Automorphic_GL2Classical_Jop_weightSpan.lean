@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f0.Thm_GroundTheory_Automorphic_GL2Classical_Jop_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.Jop_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:14:34.336437+00:00
 -- url     : https://prove2.me/theorems/5cf03396-e0f2-5131-9b57-c4076b1985f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_87.Thm_GlobalTheory_ArchRec_SideAt_mem_wtSub
 -- name    : GlobalTheory.ArchRec.SideAt.mem_wtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:08.54308+00:00
 -- url     : https://prove2.me/theorems/8987cc95-fff6-54bb-aa29-10635ddf1e3e

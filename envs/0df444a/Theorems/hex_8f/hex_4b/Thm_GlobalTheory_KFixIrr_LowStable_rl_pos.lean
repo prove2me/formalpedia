@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4b.Thm_GlobalTheory_KFixIrr_LowStable_rl_pos
 -- name    : GlobalTheory.KFixIrr.LowStable.rl_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:00.355376+00:00
 -- url     : https://prove2.me/theorems/8f4b8c82-947d-5741-acb1-ea2f5b127738

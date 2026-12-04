@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_62.Thm_GlobalTheory_Hk3_HoweG_selfDual_eq_unitary_mul_int
 -- name    : GlobalTheory.Hk3.HoweG.selfDual_eq_unitary_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:31:06.555825+00:00
 -- url     : https://prove2.me/theorems/ed6239fe-4b37-5752-86e4-9e57c1e108aa

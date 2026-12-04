@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_GlobalTheory_LowIrr_zyW_inj
 -- name    : GlobalTheory.LowIrr.zyW_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:58.211902+00:00
 -- url     : https://prove2.me/theorems/1e20d3f3-f3c9-5411-9694-b336e704859b

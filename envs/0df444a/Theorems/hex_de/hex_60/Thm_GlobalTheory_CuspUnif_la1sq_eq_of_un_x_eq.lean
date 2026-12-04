@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_60.Thm_GlobalTheory_CuspUnif_la1sq_eq_of_un_x_eq
 -- name    : GlobalTheory.CuspUnif.la1sq_eq_of_un_x_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:58.941745+00:00
 -- url     : https://prove2.me/theorems/de602225-dda0-5b76-ba7f-2f370634486b

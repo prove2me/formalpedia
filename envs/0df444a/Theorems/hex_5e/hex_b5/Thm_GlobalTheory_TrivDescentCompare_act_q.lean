@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b5.Thm_GlobalTheory_TrivDescentCompare_act_q
 -- name    : GlobalTheory.TrivDescentCompare.act_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:46.16546+00:00
 -- url     : https://prove2.me/theorems/5eb53af8-8075-500a-9998-3fbd5af31798

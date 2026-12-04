@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_76.Thm_GroundTheory_ProfCoh_isIsoModCoprime_cohomologyMap_of_injective
 -- name    : GroundTheory.ProfCoh.isIsoModCoprime_cohomologyMap_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:34.819388+00:00
 -- url     : https://prove2.me/theorems/7576eb2c-2ede-5b73-9211-ea84a7c14dc1

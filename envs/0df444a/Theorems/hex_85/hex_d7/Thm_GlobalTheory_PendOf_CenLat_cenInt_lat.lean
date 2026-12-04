@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d7.Thm_GlobalTheory_PendOf_CenLat_cenInt_lat
 -- name    : GlobalTheory.PendOf.CenLat.cenInt_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:06.432266+00:00
 -- url     : https://prove2.me/theorems/85d795f5-fd55-5749-89a1-485bef8c1ddd

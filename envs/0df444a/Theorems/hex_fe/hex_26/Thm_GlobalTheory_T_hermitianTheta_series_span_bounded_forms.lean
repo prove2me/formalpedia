@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_26.Thm_GlobalTheory_T_hermitianTheta_series_span_bounded_forms
 -- name    : GlobalTheory.T.hermitianTheta_series_span_bounded_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T12:27:24.914038+00:00
 -- url     : https://prove2.me/theorems/fe26c694-48c2-52e6-a8ef-14caf2c1e297

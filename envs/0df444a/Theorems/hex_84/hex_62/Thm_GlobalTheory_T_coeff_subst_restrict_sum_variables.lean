@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_62.Thm_GlobalTheory_T_coeff_subst_restrict_sum_variables
 -- name    : GlobalTheory.T.coeff_subst_restrict_sum_variables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:52:53.042124+00:00
 -- url     : https://prove2.me/theorems/8462e309-af62-505a-9d83-a607e034c424

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c0.Thm_GlobalTheory_ReadingIndependence_jInjAt_of_aeDom
 -- name    : GlobalTheory.ReadingIndependence.jInjAt_of_aeDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:26.543586+00:00
 -- url     : https://prove2.me/theorems/71c0cbd9-a0bd-54f5-84aa-96d50c0eed57

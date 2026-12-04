@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bd.Thm_GlobalTheory_CompanionTheory_CuspFinDeriv_splitCentre_eq_infGL
 -- name    : GlobalTheory.CompanionTheory.CuspFinDeriv.splitCentre_eq_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:48.269498+00:00
 -- url     : https://prove2.me/theorems/30bd2768-df8e-51be-94d9-57aa0c8a806e

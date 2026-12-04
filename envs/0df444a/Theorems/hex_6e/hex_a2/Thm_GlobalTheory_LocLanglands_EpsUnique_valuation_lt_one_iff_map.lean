@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a2.Thm_GlobalTheory_LocLanglands_EpsUnique_valuation_lt_one_iff_map
 -- name    : GlobalTheory.LocLanglands.EpsUnique.valuation_lt_one_iff_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:44.434982+00:00
 -- url     : https://prove2.me/theorems/6ea25050-07eb-5117-a352-005bb5b39d31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_de.Thm_GlobalTheory_Vanishing_Fil_span_pullChart_of_free
 -- name    : GlobalTheory.Vanishing.Fil_span_pullChart_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:46.087405+00:00
 -- url     : https://prove2.me/theorems/78de7b62-bb47-520c-8b8a-0656bb3e41fe

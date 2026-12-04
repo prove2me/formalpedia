@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_GlobalTheory_SmallSecond_formalGroupLawCoboundaryOne_map_eq_zero
 -- name    : GlobalTheory.SmallSecond.formalGroupLawCoboundaryOne_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:10.930781+00:00
 -- url     : https://prove2.me/theorems/e36b8bb0-4cb4-57f0-8b3b-b27aa60dc328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a9.Thm_GlobalTheory_UnramIdem_aeval_teich
 -- name    : GlobalTheory.UnramIdem.aeval_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:04.146481+00:00
 -- url     : https://prove2.me/theorems/dca9d212-2af6-5dd1-8e4c-862d7f8f4a29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_03.Thm_Gp91_GlobalTheory_T_bessel_functional_l2_bound_and_isometry
 -- name    : Gp91.GlobalTheory.T.bessel_functional_l2_bound_and_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:01:42.825109+00:00
 -- url     : https://prove2.me/theorems/9f034a11-84ba-51bf-8f71-cedaaecfb18b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dc.Thm_GlobalTheory_SobFrame_foldr_dRep_conj_inv
 -- name    : GlobalTheory.SobFrame.foldr_dRep_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:34:44.734001+00:00
 -- url     : https://prove2.me/theorems/dadce6f8-ac0b-5962-9aaa-fb435c7467eb

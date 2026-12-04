@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9d.Thm_GlobalTheory_FieldPair_klt_ring_iff
 -- name    : GlobalTheory.FieldPair.klt_ring_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:50.740487+00:00
 -- url     : https://prove2.me/theorems/c19d6144-e042-597e-88e6-7a6fe67080c4

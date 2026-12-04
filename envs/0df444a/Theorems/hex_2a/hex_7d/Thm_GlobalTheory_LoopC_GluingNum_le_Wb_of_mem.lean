@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7d.Thm_GlobalTheory_LoopC_GluingNum_le_Wb_of_mem
 -- name    : GlobalTheory.LoopC.GluingNum.le_Wb_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:18.974483+00:00
 -- url     : https://prove2.me/theorems/2a7d6160-8a5b-5d38-97cc-128a7cc1161a

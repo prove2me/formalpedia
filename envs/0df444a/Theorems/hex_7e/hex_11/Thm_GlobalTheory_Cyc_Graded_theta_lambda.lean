@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_11.Thm_GlobalTheory_Cyc_Graded_theta_lambda
 -- name    : GlobalTheory.Cyc.Graded.theta_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:24:38.054886+00:00
 -- url     : https://prove2.me/theorems/7e11e154-7d19-5f0f-b519-b63d1772002f

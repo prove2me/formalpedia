@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2e.Thm_GlobalTheory_LevelHecke_cls_le_dual
 -- name    : GlobalTheory.LevelHecke.cls_le_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:58.431777+00:00
 -- url     : https://prove2.me/theorems/f92ee4d6-291c-5aee-a823-d9c4f07a8176

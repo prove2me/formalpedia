@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_60.Thm_GlobalTheory_StepLiftPf_liftFam_core
 -- name    : GlobalTheory.StepLiftPf.liftFam_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:13:06.490807+00:00
 -- url     : https://prove2.me/theorems/9760d8fc-a609-5f60-bf64-0d1cd3122a48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d8.Thm_ContinuousRectangleTilings_TwoAxisCondition_exists_capReservations_forAttachedEvent_four
 -- name    : ContinuousRectangleTilings.TwoAxisCondition.exists_capReservations_forAttachedEvent_four
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:19:10.394465+00:00
 -- url     : https://prove2.me/theorems/4fd86730-908e-581d-9bf5-b1fe6af8955b

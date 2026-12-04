@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_41.Thm_GlobalTheory_LieLin_constantCoeff_subst_of
 -- name    : GlobalTheory.LieLin.constantCoeff_subst_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:52.450482+00:00
 -- url     : https://prove2.me/theorems/6141fd4a-e14e-5b34-8cb8-9a36d7ae06fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ff.Thm_GlobalTheory_T_parthasarathy_rao_varadarajan
 -- name    : GlobalTheory.T.parthasarathy_rao_varadarajan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T18:35:04.11284+00:00
 -- url     : https://prove2.me/theorems/19ff48cf-7545-56ca-80f6-7e54f23306e0

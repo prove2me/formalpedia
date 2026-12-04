@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_23.Thm_GlobalTheory_Per_CrisStrict_mem_FilV_of_injective
 -- name    : GlobalTheory.Per.CrisStrict.mem_FilV_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:49.266231+00:00
 -- url     : https://prove2.me/theorems/85237427-8f79-5cdc-8949-77b7e2bec239

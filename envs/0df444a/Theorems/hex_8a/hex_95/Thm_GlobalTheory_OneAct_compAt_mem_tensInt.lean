@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_95.Thm_GlobalTheory_OneAct_compAt_mem_tensInt
 -- name    : GlobalTheory.OneAct.compAt_mem_tensInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:00.506056+00:00
 -- url     : https://prove2.me/theorems/8a95d8bb-3973-5f14-9e7e-45b1b2ceaf8d

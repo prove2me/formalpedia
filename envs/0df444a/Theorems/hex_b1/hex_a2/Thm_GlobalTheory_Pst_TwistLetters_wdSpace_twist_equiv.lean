@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a2.Thm_GlobalTheory_Pst_TwistLetters_wdSpace_twist_equiv
 -- name    : GlobalTheory.Pst.TwistLetters.wdSpace_twist_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:02:46.488864+00:00
 -- url     : https://prove2.me/theorems/b1a236a7-0b8c-5519-b375-fb4dc44fcca8

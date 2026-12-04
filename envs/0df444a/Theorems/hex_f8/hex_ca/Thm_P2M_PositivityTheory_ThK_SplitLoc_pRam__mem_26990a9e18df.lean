@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ca.Thm_P2M_PositivityTheory_ThK_SplitLoc_pRam__mem_26990a9e18df
 -- name    : P2M_PositivityTheory_ThK_SplitLoc_pRam__mem_26990a9e18df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:09:27.532682+00:00
 -- url     : https://prove2.me/theorems/f8cacd9c-12e8-5843-95ab-b319cfc3c90d

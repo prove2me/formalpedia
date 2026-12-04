@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9a.Thm_GlobalTheory_ParHeckeSupp_prod_mulSingle_inr
 -- name    : GlobalTheory.ParHeckeSupp.prod_mulSingle_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:46.570336+00:00
 -- url     : https://prove2.me/theorems/139a6281-fb64-5806-b526-48436c212eae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_80.Thm_GlobalTheory_CompRatModel_wC_injective
 -- name    : GlobalTheory.CompRatModel.wC_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:32.396481+00:00
 -- url     : https://prove2.me/theorems/ba802127-5b04-5986-abeb-4da41380c43c

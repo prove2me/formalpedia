@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c9.Thm_GlobalTheory_T_splitPlace_invariantForms_separate_thetaFunctions
 -- name    : GlobalTheory.T.splitPlace_invariantForms_separate_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:04.86225+00:00
 -- url     : https://prove2.me/theorems/bcc92df3-8f34-5a01-a494-406a393ab0bd

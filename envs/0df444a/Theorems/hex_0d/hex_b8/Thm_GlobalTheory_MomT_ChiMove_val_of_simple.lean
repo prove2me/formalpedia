@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b8.Thm_GlobalTheory_MomT_ChiMove_val_of_simple
 -- name    : GlobalTheory.MomT.ChiMove.val_of_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:43.157628+00:00
 -- url     : https://prove2.me/theorems/0db8a40f-1c41-505b-b73d-6182a3c72b40

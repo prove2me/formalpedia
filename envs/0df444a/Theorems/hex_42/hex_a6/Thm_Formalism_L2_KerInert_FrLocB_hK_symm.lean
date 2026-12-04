@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a6.Thm_Formalism_L2_KerInert_FrLocB_hK_symm
 -- name    : Formalism.L2.KerInert.FrLocB.hK_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:21:48.925158+00:00
 -- url     : https://prove2.me/theorems/42a68a85-d6b3-5994-b6f6-409d016ed21c

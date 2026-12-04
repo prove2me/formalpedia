@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8e.Thm_GlobalTheory_Mem_Col2_IdxEx_LocMatch_inX_mem_lamYat_iff
 -- name    : GlobalTheory.Mem.Col2.IdxEx.LocMatch.inX_mem_lamYat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:31.611509+00:00
 -- url     : https://prove2.me/theorems/6c8e8d6a-e89c-5cb7-89a8-6023ab66ece1

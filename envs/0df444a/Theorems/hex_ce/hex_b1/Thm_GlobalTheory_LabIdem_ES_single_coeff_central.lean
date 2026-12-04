@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b1.Thm_GlobalTheory_LabIdem_ES_single_coeff_central
 -- name    : GlobalTheory.LabIdem.ES_single_coeff_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:55.298665+00:00
 -- url     : https://prove2.me/theorems/ceb1739e-051c-5ae6-84c2-3f3b5119f01e

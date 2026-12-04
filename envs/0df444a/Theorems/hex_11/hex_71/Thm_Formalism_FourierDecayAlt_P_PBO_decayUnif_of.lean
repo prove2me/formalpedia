@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_71.Thm_Formalism_FourierDecayAlt_P_PBO_decayUnif_of
 -- name    : Formalism.FourierDecayAlt.P.PBO.decayUnif_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:29.123854+00:00
 -- url     : https://prove2.me/theorems/1171c20d-6636-5c27-a828-03ec54f7f9c9

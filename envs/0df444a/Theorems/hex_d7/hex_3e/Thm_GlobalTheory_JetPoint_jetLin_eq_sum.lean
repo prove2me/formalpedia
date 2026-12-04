@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3e.Thm_GlobalTheory_JetPoint_jetLin_eq_sum
 -- name    : GlobalTheory.JetPoint.jetLin_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:01.081685+00:00
 -- url     : https://prove2.me/theorems/d73e01a3-7981-536e-a5a0-68ba7b6436ab

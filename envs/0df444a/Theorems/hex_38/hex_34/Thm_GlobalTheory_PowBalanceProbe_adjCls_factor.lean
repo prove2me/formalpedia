@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_34.Thm_GlobalTheory_PowBalanceProbe_adjCls_factor
 -- name    : GlobalTheory.PowBalanceProbe.adjCls_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:44.633017+00:00
 -- url     : https://prove2.me/theorems/3834176b-c95d-5865-95a6-2f941055de6f

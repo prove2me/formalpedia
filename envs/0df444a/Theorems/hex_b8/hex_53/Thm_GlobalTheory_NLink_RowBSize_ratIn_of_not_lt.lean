@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_53.Thm_GlobalTheory_NLink_RowBSize_ratIn_of_not_lt
 -- name    : GlobalTheory.NLink.RowBSize.ratIn_of_not_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:01.801302+00:00
 -- url     : https://prove2.me/theorems/b85320ae-8fea-58f7-9361-18af7785d640

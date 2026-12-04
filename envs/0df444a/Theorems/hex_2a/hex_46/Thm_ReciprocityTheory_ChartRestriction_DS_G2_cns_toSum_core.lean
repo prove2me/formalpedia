@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_46.Thm_ReciprocityTheory_ChartRestriction_DS_G2_cns_toSum_core
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.cns_toSum_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:20:30.633626+00:00
 -- url     : https://prove2.me/theorems/2a463368-fde9-567c-a11d-d7df1d5c6855

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_98.Thm_PositivityTheory_HtPt_Ce_comb_bc
 -- name    : PositivityTheory.HtPt.Ce.comb_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:54.661711+00:00
 -- url     : https://prove2.me/theorems/fe988cfe-be7f-5b82-8b25-559ac34c5e6f

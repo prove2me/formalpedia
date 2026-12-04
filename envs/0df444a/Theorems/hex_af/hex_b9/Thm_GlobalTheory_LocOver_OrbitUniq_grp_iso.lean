@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b9.Thm_GlobalTheory_LocOver_OrbitUniq_grp_iso
 -- name    : GlobalTheory.LocOver.OrbitUniq.grp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:51.655615+00:00
 -- url     : https://prove2.me/theorems/afb91af4-8ae2-55b8-b0f1-afba314c3e2d

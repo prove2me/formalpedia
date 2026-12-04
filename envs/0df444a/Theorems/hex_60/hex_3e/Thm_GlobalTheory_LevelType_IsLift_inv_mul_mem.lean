@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_GlobalTheory_LevelType_IsLift_inv_mul_mem
 -- name    : GlobalTheory.LevelType.IsLift.inv_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:35.208487+00:00
 -- url     : https://prove2.me/theorems/603e37f7-0c67-50f2-b8ad-d6b6288059ef

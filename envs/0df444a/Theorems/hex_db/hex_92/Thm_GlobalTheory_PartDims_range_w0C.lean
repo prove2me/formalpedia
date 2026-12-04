@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_92.Thm_GlobalTheory_PartDims_range_w0C
 -- name    : GlobalTheory.PartDims.range_w0C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:29:03.584184+00:00
 -- url     : https://prove2.me/theorems/db929d98-c06c-5e0a-b9c9-5784f6dbdb89

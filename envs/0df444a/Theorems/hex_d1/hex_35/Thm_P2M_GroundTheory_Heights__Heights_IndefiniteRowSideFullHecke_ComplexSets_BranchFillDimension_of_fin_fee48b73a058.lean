@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_35.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_BranchFillDimension_of_fin_fee48b73a058
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_BranchFillDimension_of_fin_fee48b73a058
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:12:44.538661+00:00
 -- url     : https://prove2.me/theorems/d1352593-c9e7-5d88-bda4-cf1b0cae507d

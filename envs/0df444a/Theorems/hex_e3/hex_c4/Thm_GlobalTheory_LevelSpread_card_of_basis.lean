@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c4.Thm_GlobalTheory_LevelSpread_card_of_basis
 -- name    : GlobalTheory.LevelSpread.card_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:06.056644+00:00
 -- url     : https://prove2.me/theorems/e3c44f28-8d43-539c-a4f7-b5a0a10de80c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_33.Thm_GlobalTheory_KerWt_map_subD
 -- name    : GlobalTheory.KerWt.map_subD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:46.665536+00:00
 -- url     : https://prove2.me/theorems/ba3350ef-7d8b-5293-8e32-67a0b678f069

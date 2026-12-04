@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a8.Thm_GlobalTheory_T_flat_of_finite_flat_geometric_fibres_over_base
 -- name    : GlobalTheory.T.flat_of_finite_flat_geometric_fibres_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:00.459623+00:00
 -- url     : https://prove2.me/theorems/3da8364c-a2d3-5336-a8a2-4ae7100e7a56

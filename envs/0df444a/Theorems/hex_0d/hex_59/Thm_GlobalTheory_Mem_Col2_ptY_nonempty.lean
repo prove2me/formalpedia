@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_59.Thm_GlobalTheory_Mem_Col2_ptY_nonempty
 -- name    : GlobalTheory.Mem.Col2.ptY_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:28.490015+00:00
 -- url     : https://prove2.me/theorems/0d590184-1c61-57b6-a71a-f585f5d3981e

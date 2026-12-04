@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6e.Thm_GlobalTheory_RigIsoDescent_exists_gen_of_field
 -- name    : GlobalTheory.RigIsoDescent.exists_gen_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:36.688483+00:00
 -- url     : https://prove2.me/theorems/826ed2ec-cd18-587f-8283-3804eaf6ee09

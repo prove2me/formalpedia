@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_21.Thm_PI_AprimeInfW_BJ_herm
 -- name    : PI.AprimeInfW.BJ_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:16:55.393558+00:00
 -- url     : https://prove2.me/theorems/22219b46-66ec-5d18-a52d-48d5e2eec639

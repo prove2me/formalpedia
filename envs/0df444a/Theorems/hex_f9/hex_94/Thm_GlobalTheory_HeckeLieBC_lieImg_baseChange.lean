@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_94.Thm_GlobalTheory_HeckeLieBC_lieImg_baseChange
 -- name    : GlobalTheory.HeckeLieBC.lieImg_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:12:12.403417+00:00
 -- url     : https://prove2.me/theorems/f9948420-3da8-5126-a1ca-8522a330def6

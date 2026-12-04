@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8b.Thm_GlobalTheory_Vanishing_vanishesTo_baseChange_iff
 -- name    : GlobalTheory.Vanishing.vanishesTo_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:57.042812+00:00
 -- url     : https://prove2.me/theorems/dd8b3380-b66e-5b31-b0aa-1e6d99c8f348

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a4.Thm_GlobalTheory_Mem_HD_RamBoth_unrAt_of_pair
 -- name    : GlobalTheory.Mem.HD.RamBoth.unrAt_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:41.821329+00:00
 -- url     : https://prove2.me/theorems/11a48bed-11ea-5679-bafb-489c0d0e16f0

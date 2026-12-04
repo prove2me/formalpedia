@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_03.Thm_GlobalTheory_PDivGroup_exists_coords_of_isConn
 -- name    : GlobalTheory.PDivGroup.exists_coords_of_isConn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:13.263476+00:00
 -- url     : https://prove2.me/theorems/f50384e8-ba3f-5155-850a-c8a3e04b1ff7

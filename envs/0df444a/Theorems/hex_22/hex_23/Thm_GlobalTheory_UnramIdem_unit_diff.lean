@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_23.Thm_GlobalTheory_UnramIdem_unit_diff
 -- name    : GlobalTheory.UnramIdem.unit_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:25.152613+00:00
 -- url     : https://prove2.me/theorems/22231589-3b1d-5407-b018-d7a00d102946

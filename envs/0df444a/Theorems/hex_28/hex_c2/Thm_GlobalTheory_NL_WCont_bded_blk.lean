@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_GlobalTheory_NL_WCont_bded_blk
 -- name    : GlobalTheory.NL.WCont.bded_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:26.266295+00:00
 -- url     : https://prove2.me/theorems/28c2d691-c57c-52b8-81ed-f407b91d911b

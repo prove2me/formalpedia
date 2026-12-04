@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e2.Thm_GlobalTheory_LevModel_exists_frBor_of_frOver
 -- name    : GlobalTheory.LevModel.exists_frBor_of_frOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:35.573319+00:00
 -- url     : https://prove2.me/theorems/d6e24511-937f-5938-acef-cdfea5b384e6

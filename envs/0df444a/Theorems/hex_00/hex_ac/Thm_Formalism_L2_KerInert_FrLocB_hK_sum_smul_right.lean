@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ac.Thm_Formalism_L2_KerInert_FrLocB_hK_sum_smul_right
 -- name    : Formalism.L2.KerInert.FrLocB.hK_sum_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:21:49.464486+00:00
 -- url     : https://prove2.me/theorems/00acb1a1-b5db-5342-a55a-475bbfcf3d46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_19.Thm_GlobalTheory_T_nontrivial_X_of_not_range_subset_abLocus
 -- name    : GlobalTheory.T.nontrivial_X_of_not_range_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:28.744204+00:00
 -- url     : https://prove2.me/theorems/80193a75-1916-5780-9ce7-415faa9370fc

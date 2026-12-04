@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bb.Thm_PositivityTheory_HtPt_Ce_comp_listProd
 -- name    : PositivityTheory.HtPt.Ce.comp_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:44:22.753642+00:00
 -- url     : https://prove2.me/theorems/67bbff4e-0143-5cc4-9d96-36e78801ac19

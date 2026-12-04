@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_91.Thm_GlobalTheory_Mem_Col2_DilFv_exists_red_dual
 -- name    : GlobalTheory.Mem.Col2.DilFv.exists_red_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:16.095145+00:00
 -- url     : https://prove2.me/theorems/9691cb2c-0156-5f95-af7e-49ada83e1c8b

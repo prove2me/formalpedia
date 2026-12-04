@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_00.Thm_GlobalTheory_T_memberDictionary_invariant_rational_level
 -- name    : GlobalTheory.T.memberDictionary_invariant_rational_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:38.003697+00:00
 -- url     : https://prove2.me/theorems/430088c3-7157-5588-9808-77a70fd07899

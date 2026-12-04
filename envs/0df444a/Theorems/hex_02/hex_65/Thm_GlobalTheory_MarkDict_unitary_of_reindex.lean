@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_65.Thm_GlobalTheory_MarkDict_unitary_of_reindex
 -- name    : GlobalTheory.MarkDict.unitary_of_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:31.09376+00:00
 -- url     : https://prove2.me/theorems/02652093-282b-5182-b763-38cd4ec4877e

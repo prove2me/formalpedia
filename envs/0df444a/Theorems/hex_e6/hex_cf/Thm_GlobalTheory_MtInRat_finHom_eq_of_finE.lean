@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cf.Thm_GlobalTheory_MtInRat_finHom_eq_of_finE
 -- name    : GlobalTheory.MtInRat.finHom_eq_of_finE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:53:11.371517+00:00
 -- url     : https://prove2.me/theorems/e6cf753e-5bb5-541a-8ed8-f3632f3a61e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_42.Thm_GlobalTheory_Conormal_exists_isFrame
 -- name    : GlobalTheory.Conormal.exists_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:29:35.428692+00:00
 -- url     : https://prove2.me/theorems/94424ad2-e210-5be1-bb4f-2ba075f66d04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_63.Thm_P2M_GlobalTheory_CompanionTheory_Ar_IndefiniteRowSideFullHecke_degFlPoly_eval__8dfbf1765a1d
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_IndefiniteRowSideFullHecke_degFlPoly_eval__8dfbf1765a1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:37:39.8115+00:00
 -- url     : https://prove2.me/theorems/566352d4-bb42-5d87-9a15-64151557df95

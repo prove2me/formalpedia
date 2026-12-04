@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_15.Thm_GlobalTheory_PsCo_Pcd_stFamBlow
 -- name    : GlobalTheory.PsCo.Pcd.stFamBlow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:29.663293+00:00
 -- url     : https://prove2.me/theorems/0a1512b2-c176-561c-a7a1-4366406bd8d5

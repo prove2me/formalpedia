@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_59.Thm_GlobalTheory_PtCore_exists_ptFam
 -- name    : GlobalTheory.PtCore.exists_ptFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:52:51.829722+00:00
 -- url     : https://prove2.me/theorems/6559c4d2-f021-579d-841b-76ca9beae0ae

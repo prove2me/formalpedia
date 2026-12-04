@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_PB_agree_cauchy
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.agree_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:37.053616+00:00
 -- url     : https://prove2.me/theorems/73b4bec4-8d41-5018-b1ba-a43663613031

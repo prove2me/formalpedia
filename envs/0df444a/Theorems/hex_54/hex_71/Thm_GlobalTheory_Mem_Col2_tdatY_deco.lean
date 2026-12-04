@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_71.Thm_GlobalTheory_Mem_Col2_tdatY_deco
 -- name    : GlobalTheory.Mem.Col2.tdatY_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:18.940612+00:00
 -- url     : https://prove2.me/theorems/547155c5-bc0c-53b8-b8c1-fad628966551

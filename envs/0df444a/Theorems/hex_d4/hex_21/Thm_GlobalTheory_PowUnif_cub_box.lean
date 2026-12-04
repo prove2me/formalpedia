@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_21.Thm_GlobalTheory_PowUnif_cub_box
 -- name    : GlobalTheory.PowUnif.cub_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:39.979638+00:00
 -- url     : https://prove2.me/theorems/d421c441-3b6a-57ab-a25e-2fc723c6dcba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ba.Thm_GlobalTheory_PdvKm_vqTieU_of
 -- name    : GlobalTheory.PdvKm.vqTieU_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:10.91448+00:00
 -- url     : https://prove2.me/theorems/5abad9f8-03f2-59ef-9409-6f50ac0d5c26

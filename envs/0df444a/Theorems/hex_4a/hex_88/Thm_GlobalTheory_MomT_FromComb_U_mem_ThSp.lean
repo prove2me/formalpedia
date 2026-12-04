@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_88.Thm_GlobalTheory_MomT_FromComb_U_mem_ThSp
 -- name    : GlobalTheory.MomT.FromComb.U_mem_ThSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:06.530484+00:00
 -- url     : https://prove2.me/theorems/4a88efc0-161e-528b-b1c9-bce37e60c13d

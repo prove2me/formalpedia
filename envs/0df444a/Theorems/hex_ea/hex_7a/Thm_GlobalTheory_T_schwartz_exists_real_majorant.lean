@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_T_schwartz_exists_real_majorant
 -- name    : GlobalTheory.T.schwartz_exists_real_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:48.349242+00:00
 -- url     : https://prove2.me/theorems/ea7a292d-3cb7-5974-a324-0167b9e2bf5d

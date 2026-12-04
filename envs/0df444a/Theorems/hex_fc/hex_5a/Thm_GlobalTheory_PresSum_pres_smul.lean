@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5a.Thm_GlobalTheory_PresSum_pres_smul
 -- name    : GlobalTheory.PresSum.pres_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:30.593483+00:00
 -- url     : https://prove2.me/theorems/fc5a2267-0b07-5afb-abd9-8293f5a5777d

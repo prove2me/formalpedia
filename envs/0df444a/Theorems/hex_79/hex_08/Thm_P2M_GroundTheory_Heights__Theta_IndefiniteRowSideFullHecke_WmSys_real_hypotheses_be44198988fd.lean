@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_08.Thm_P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_real_hypotheses_be44198988fd
 -- name    : P2M_GroundTheory_Heights__Theta_IndefiniteRowSideFullHecke_WmSys_real_hypotheses_be44198988fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:59.374042+00:00
 -- url     : https://prove2.me/theorems/7908fde9-12ac-5fde-93fc-825f3bf9bc8c

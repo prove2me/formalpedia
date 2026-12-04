@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_30.Thm_GroundTheory_ProfCoh_compactDualityMap_coind
 -- name    : GroundTheory.ProfCoh.compactDualityMap_coind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:26.275362+00:00
 -- url     : https://prove2.me/theorems/d530c66c-c789-5aaf-8a71-57b327850670

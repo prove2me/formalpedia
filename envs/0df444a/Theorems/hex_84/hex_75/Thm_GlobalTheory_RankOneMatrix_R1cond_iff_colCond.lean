@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_75.Thm_GlobalTheory_RankOneMatrix_R1cond_iff_colCond
 -- name    : GlobalTheory.RankOneMatrix.R1cond_iff_colCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:12.509585+00:00
 -- url     : https://prove2.me/theorems/8475805f-f92d-5333-9213-97bd7295c09e

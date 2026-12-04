@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_20.Thm_GlobalTheory_PinnedData_exists_sig
 -- name    : GlobalTheory.PinnedData.exists_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:49:10.518574+00:00
 -- url     : https://prove2.me/theorems/4320f043-a8eb-5ac5-a276-6afc3736a1b0

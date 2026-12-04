@@ -5,7 +5,7 @@
 -- created : 2026-12-01T10:35:28.462139+00:00
 -- url     : https://prove2.me/theorems/b85e0107-bd34-5198-9845-8370201435eb
 -- title:
---   Erdős: when $p+a_k$ has positive density
+--   Erdős: when p + a_k has positive density
 -- statement:
 --   Let $a_0<a_1<a_2<\cdots$ be natural numbers with $a_0\ge1$ and $a_k \mid a_{k+1}$ for every $k$. Then the set
 --   $$S=\{p+a_k : p \text{ prime},\ k\ge 0\}$$

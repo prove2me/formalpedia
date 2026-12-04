@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_60.Thm_GlobalTheory_PsCo_Pc3_RK_eval_map_eq
 -- name    : GlobalTheory.PsCo.Pc3.RK.eval_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:08.12648+00:00
 -- url     : https://prove2.me/theorems/ee603fa1-fcb5-564e-8436-805b78e59c8d

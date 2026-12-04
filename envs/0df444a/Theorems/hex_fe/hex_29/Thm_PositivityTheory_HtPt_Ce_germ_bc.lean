@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_29.Thm_PositivityTheory_HtPt_Ce_germ_bc
 -- name    : PositivityTheory.HtPt.Ce.germ_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:19:58.61802+00:00
 -- url     : https://prove2.me/theorems/fe291a0d-069b-555d-8de0-675ade105e70

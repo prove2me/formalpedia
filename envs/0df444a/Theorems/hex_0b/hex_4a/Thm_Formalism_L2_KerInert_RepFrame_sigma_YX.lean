@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4a.Thm_Formalism_L2_KerInert_RepFrame_sigma_YX
 -- name    : Formalism.L2.KerInert.RepFrame.sigma_YX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:56.24748+00:00
 -- url     : https://prove2.me/theorems/0b4abb52-e3c0-5799-8fce-e4ff2a820ada

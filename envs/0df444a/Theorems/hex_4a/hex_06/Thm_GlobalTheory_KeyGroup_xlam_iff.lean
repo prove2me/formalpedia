@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_GlobalTheory_KeyGroup_xlam_iff
 -- name    : GlobalTheory.KeyGroup.xlam_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:30:28.313413+00:00
 -- url     : https://prove2.me/theorems/4a06a5c0-c03e-58a5-bbbf-baa26b09505b

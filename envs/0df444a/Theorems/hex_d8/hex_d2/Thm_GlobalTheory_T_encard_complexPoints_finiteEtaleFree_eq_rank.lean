@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d2.Thm_GlobalTheory_T_encard_complexPoints_finiteEtaleFree_eq_rank
 -- name    : GlobalTheory.T.encard_complexPoints_finiteEtaleFree_eq_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:51:03.429476+00:00
 -- url     : https://prove2.me/theorems/d8d2d250-d125-53fe-ad48-c62bf924f132

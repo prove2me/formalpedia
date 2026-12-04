@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_47.Thm_Formalism_IndefR_Fin_VacEx_phase_expand
 -- name    : Formalism.IndefR.Fin.VacEx.phase_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:19:49.921241+00:00
 -- url     : https://prove2.me/theorems/a34772df-d20d-5c0c-b923-ec41c6e1c7f0

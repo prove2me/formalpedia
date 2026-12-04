@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_df.Thm_GlobalTheory_DcrisFin_Dcris_finite
 -- name    : GlobalTheory.DcrisFin.Dcris_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:49:54.315484+00:00
 -- url     : https://prove2.me/theorems/64dfcf9f-f670-5574-9182-05a27b2018b2

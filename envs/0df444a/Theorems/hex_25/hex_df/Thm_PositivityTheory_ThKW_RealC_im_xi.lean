@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_df.Thm_PositivityTheory_ThKW_RealC_im_xi
 -- name    : PositivityTheory.ThKW.RealC.im_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:54:13.356155+00:00
 -- url     : https://prove2.me/theorems/25df4b93-956e-5f94-aaa2-fb08cd804874

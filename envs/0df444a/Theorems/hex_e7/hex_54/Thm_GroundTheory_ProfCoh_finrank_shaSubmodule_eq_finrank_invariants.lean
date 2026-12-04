@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_54.Thm_GroundTheory_ProfCoh_finrank_shaSubmodule_eq_finrank_invariants
 -- name    : GroundTheory.ProfCoh.finrank_shaSubmodule_eq_finrank_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:28.547093+00:00
 -- url     : https://prove2.me/theorems/e754caea-afad-56b9-ab32-7df58563f6fd

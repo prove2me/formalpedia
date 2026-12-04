@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b1.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_LocInA_locSet_back
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.LocInA.locSet_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:34:53.592526+00:00
 -- url     : https://prove2.me/theorems/efb191ac-1448-5ebb-a043-cf855eafa3e3

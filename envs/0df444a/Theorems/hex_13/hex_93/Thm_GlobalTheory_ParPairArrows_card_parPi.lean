@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_93.Thm_GlobalTheory_ParPairArrows_card_parPi
 -- name    : GlobalTheory.ParPairArrows.card_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:18:25.506285+00:00
 -- url     : https://prove2.me/theorems/1393fc81-9030-549c-ac2c-4d80fb942e56

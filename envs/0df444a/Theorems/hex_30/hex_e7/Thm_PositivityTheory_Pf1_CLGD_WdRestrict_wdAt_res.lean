@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e7.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdAt_res
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdAt_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:41.811979+00:00
 -- url     : https://prove2.me/theorems/30e7463c-c74b-52b1-a0b1-1a254654b4b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_66.Thm_GlobalTheory_MomT_FromComb_eNat_mem
 -- name    : GlobalTheory.MomT.FromComb.eNat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:08.011913+00:00
 -- url     : https://prove2.me/theorems/d566b827-e8bb-5f9c-b880-57772fe2f6d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_87.Thm_GlobalTheory_Mean4O_TieArOn_exists_rel
 -- name    : GlobalTheory.Mean4O.TieArOn.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:56:25.964198+00:00
 -- url     : https://prove2.me/theorems/1887db30-7694-5c5a-b777-bf65064f64f9

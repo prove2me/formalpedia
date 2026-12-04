@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b4.Thm_GlobalTheory_RealInd_Stages_exists_chain_between
 -- name    : GlobalTheory.RealInd.Stages.exists_chain_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:33.417326+00:00
 -- url     : https://prove2.me/theorems/c0b43e08-58ea-529e-a0e5-f12da85946eb

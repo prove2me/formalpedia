@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a2.Thm_GlobalTheory_Mem_SJ_Place_scale_norm
 -- name    : GlobalTheory.Mem.SJ.Place.scale_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:01.133967+00:00
 -- url     : https://prove2.me/theorems/07a2406b-9141-5918-8a67-24840da10a4d

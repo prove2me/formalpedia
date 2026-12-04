@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_39.Thm_GlobalTheory_PcrisTwist_inertia_cyc
 -- name    : GlobalTheory.PcrisTwist.inertia_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:05.864567+00:00
 -- url     : https://prove2.me/theorems/1939aaf5-fefd-55e2-9a56-1277296fab58

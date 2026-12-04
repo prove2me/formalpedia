@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b9.Thm_GlobalTheory_NatAtStd_chi_one
 -- name    : GlobalTheory.NatAtStd.chi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:21.615755+00:00
 -- url     : https://prove2.me/theorems/7fb9445d-cf9d-58d2-928f-639354bcd232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ec.Thm_GlobalTheory_PlaceCoordsF_eq_placeAt_of_mul
 -- name    : GlobalTheory.PlaceCoordsF.eq_placeAt_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:35.5485+00:00
 -- url     : https://prove2.me/theorems/e2ecd277-39f6-5d95-b594-bd6a6947d972

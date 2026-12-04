@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_57.Thm_GlobalTheory_PlaceInjectivity_eq_or_conj_of_comap_eq
 -- name    : GlobalTheory.PlaceInjectivity.eq_or_conj_of_comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:42.481478+00:00
 -- url     : https://prove2.me/theorems/575777c2-e6c8-5096-99c6-efff18a98132

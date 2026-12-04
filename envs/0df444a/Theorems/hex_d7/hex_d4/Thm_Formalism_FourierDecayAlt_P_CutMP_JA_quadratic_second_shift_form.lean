@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_quadratic_second_shift_form
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.quadratic_second_shift_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:11:16.489162+00:00
 -- url     : https://prove2.me/theorems/d7d43540-daa5-5db2-ac05-0f7308d013f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fb.Thm_GlobalTheory_Principalise_Model_smooth_origin
 -- name    : GlobalTheory.Principalise.Model.smooth_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:01:26.785462+00:00
 -- url     : https://prove2.me/theorems/36fb212f-8728-5dfc-a7d4-dace06d18e99

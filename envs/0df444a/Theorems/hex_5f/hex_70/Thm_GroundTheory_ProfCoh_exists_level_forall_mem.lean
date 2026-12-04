@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_70.Thm_GroundTheory_ProfCoh_exists_level_forall_mem
 -- name    : GroundTheory.ProfCoh.exists_level_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:00:03.600776+00:00
 -- url     : https://prove2.me/theorems/5f700f50-b23c-54f0-840a-454b1c1e7cec

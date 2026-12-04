@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0e.Thm_GlobalTheory_DownLift_PlaceTranslate_actO_fix
 -- name    : GlobalTheory.DownLift.PlaceTranslate.actO_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:45:39.413512+00:00
 -- url     : https://prove2.me/theorems/5d0e234d-0afd-588f-8ded-6781779d7963

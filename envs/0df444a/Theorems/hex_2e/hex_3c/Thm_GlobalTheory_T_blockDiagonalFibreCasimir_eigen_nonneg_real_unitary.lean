@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3c.Thm_GlobalTheory_T_blockDiagonalFibreCasimir_eigen_nonneg_real_unitary
 -- name    : GlobalTheory.T.blockDiagonalFibreCasimir_eigen_nonneg_real_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:57:18.571938+00:00
 -- url     : https://prove2.me/theorems/2e3c491f-885e-5741-9c05-1dc9a3ab2471

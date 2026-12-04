@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ee.Thm_GlobalTheory_T_crystallineFrobenius_bijOn_letters_directSum
 -- name    : GlobalTheory.T.crystallineFrobenius_bijOn_letters_directSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:49.600392+00:00
 -- url     : https://prove2.me/theorems/17ee20e4-6cbb-5935-9daf-643f1979e7d6

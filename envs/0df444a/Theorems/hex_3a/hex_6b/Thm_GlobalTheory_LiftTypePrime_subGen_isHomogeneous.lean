@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6b.Thm_GlobalTheory_LiftTypePrime_subGen_isHomogeneous
 -- name    : GlobalTheory.LiftTypePrime.subGen_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:42.191152+00:00
 -- url     : https://prove2.me/theorems/3a6bce9f-2bb3-5c94-9cab-625cf95227a9

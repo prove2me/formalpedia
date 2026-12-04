@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_14.Thm_GroundTheory_ProfCoh_compactTransport_compactCupRes
 -- name    : GroundTheory.ProfCoh.compactTransport_compactCupRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:14.895598+00:00
 -- url     : https://prove2.me/theorems/c614f8ff-0945-5df5-9409-927a47288397

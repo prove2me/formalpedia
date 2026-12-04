@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_63.Thm_GlobalTheory_Orb_real_eq_card_mul
 -- name    : GlobalTheory.Orb.real_eq_card_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:38.728562+00:00
 -- url     : https://prove2.me/theorems/4d63a82e-2e9c-554c-a8c5-141a91fcaad6

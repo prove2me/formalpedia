@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d5.Thm_GlobalTheory_Mem_R3_RowWeight_lamRdef_eq
 -- name    : GlobalTheory.Mem.R3.RowWeight.lamRdef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:03.521355+00:00
 -- url     : https://prove2.me/theorems/afd58583-2d0a-568a-9ab3-f30e78c74d86

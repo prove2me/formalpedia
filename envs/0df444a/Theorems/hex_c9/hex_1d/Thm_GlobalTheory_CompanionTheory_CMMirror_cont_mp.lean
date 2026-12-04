@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1d.Thm_GlobalTheory_CompanionTheory_CMMirror_cont_mp
 -- name    : GlobalTheory.CompanionTheory.CMMirror.cont_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:02.795618+00:00
 -- url     : https://prove2.me/theorems/c91d0360-6628-5611-8236-66c294cf1fc8

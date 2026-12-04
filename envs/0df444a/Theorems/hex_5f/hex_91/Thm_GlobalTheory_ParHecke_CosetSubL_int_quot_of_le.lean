@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_91.Thm_GlobalTheory_ParHecke_CosetSubL_int_quot_of_le
 -- name    : GlobalTheory.ParHecke.CosetSubL.int_quot_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:40.832908+00:00
 -- url     : https://prove2.me/theorems/5f919b28-f2ec-5e38-adee-074e98d2bb89

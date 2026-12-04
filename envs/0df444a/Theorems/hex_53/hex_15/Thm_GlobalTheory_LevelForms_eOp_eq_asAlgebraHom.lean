@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_15.Thm_GlobalTheory_LevelForms_eOp_eq_asAlgebraHom
 -- name    : GlobalTheory.LevelForms.eOp_eq_asAlgebraHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:21.639435+00:00
 -- url     : https://prove2.me/theorems/531582a9-bb6c-5793-8699-9712a9170043

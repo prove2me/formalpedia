@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_11.Thm_GlobalTheory_TangentCob_commGroup_coboundary_relation_identity
 -- name    : GlobalTheory.TangentCob.commGroup_coboundary_relation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:38.73156+00:00
 -- url     : https://prove2.me/theorems/4d1181ce-108e-506b-8013-8cdd557116c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_11.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_coreW
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.coreW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:37:48.351186+00:00
 -- url     : https://prove2.me/theorems/6f1159fb-0878-5f2c-9bd4-cd469ca3e456

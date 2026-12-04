@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_49.Thm_GlobalTheory_LamF_map_eigLat_of_iso
 -- name    : GlobalTheory.LamF.map_eigLat_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:23.820366+00:00
 -- url     : https://prove2.me/theorems/2a49f194-ea4a-590f-9364-2529eb9d68f2

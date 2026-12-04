@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bd.Thm_GlobalTheory_PerpInst_hasSignature_all
 -- name    : GlobalTheory.PerpInst.hasSignature_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:53.191482+00:00
 -- url     : https://prove2.me/theorems/aebd2f0a-f01c-5ec2-b2c0-8d8875d22e44

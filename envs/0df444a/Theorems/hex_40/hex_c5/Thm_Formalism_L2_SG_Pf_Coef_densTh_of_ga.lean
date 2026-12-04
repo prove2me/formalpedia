@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c5.Thm_Formalism_L2_SG_Pf_Coef_densTh_of_ga
 -- name    : Formalism.L2.SG.Pf.Coef.densTh_of_ga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:16:29.652639+00:00
 -- url     : https://prove2.me/theorems/40c56c17-27c2-5c39-be42-cec0e26866a6

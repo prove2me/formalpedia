@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6c.Thm_GroundTheory_ProfCoh_mackeyLocalHomotopy_hom_eq
 -- name    : GroundTheory.ProfCoh.mackeyLocalHomotopy_hom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:50.161243+00:00
 -- url     : https://prove2.me/theorems/786ce0df-493e-57be-8dd2-40cdbd114ef5

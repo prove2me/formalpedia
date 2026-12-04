@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_58.Thm_GlobalTheory_ModelTypings_splitFib_of_splitFibres
 -- name    : GlobalTheory.ModelTypings.splitFib_of_splitFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:18:40.304483+00:00
 -- url     : https://prove2.me/theorems/cd58c66d-9b75-56dc-80b9-18a39ce31619

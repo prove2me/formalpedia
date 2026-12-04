@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0a.Thm_GlobalTheory_QLog_SmallFirst_coeff_comb
 -- name    : GlobalTheory.QLog.SmallFirst.coeff_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:18.970006+00:00
 -- url     : https://prove2.me/theorems/0a0a7302-9e6a-5edb-9258-811e7b0cf8fd

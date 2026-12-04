@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_73.Thm_GlobalTheory_ResDeg_blocks_prod
 -- name    : GlobalTheory.ResDeg.blocks_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:36.234594+00:00
 -- url     : https://prove2.me/theorems/ef73c47f-f02d-5b14-b5bd-865474366dd0

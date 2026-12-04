@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c2.Thm_GlobalTheory_TauUniq_core
 -- name    : GlobalTheory.TauUniq.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:18.354394+00:00
 -- url     : https://prove2.me/theorems/dfc2f48b-b1c2-5ade-83f2-8f37f8df2c23

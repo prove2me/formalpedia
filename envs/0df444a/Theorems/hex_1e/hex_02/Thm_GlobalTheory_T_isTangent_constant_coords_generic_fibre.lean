@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_02.Thm_GlobalTheory_T_isTangent_constant_coords_generic_fibre
 -- name    : GlobalTheory.T.isTangent_constant_coords_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:43:02.926578+00:00
 -- url     : https://prove2.me/theorems/1e024f72-8014-5529-a02e-06fcc2c7fbfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e2.Thm_GlobalTheory_PMon_Twist_fr_mul_of_fixed
 -- name    : GlobalTheory.PMon.Twist.fr_mul_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:15.911773+00:00
 -- url     : https://prove2.me/theorems/3ae24054-5164-5d94-a1a3-fa5ef712c8fa

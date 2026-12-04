@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4f.Thm_GlobalTheory_T_coeff_prod_pow_x1_x2_add_x3
 -- name    : GlobalTheory.T.coeff_prod_pow_x1_x2_add_x3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:58.345479+00:00
 -- url     : https://prove2.me/theorems/fc4fad9b-0034-5406-accc-15df23450a09

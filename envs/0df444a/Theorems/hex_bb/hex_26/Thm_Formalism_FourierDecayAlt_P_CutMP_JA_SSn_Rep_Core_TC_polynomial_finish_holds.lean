@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_26.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_polynomial_finish_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.polynomial_finish_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:25.391264+00:00
 -- url     : https://prove2.me/theorems/bb267a05-3285-5604-8d65-fcf13f93f98e

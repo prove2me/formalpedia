@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_82.Thm_PositivityTheory_ThKCT_split_uniq
 -- name    : PositivityTheory.ThKCT.split_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:17.333198+00:00
 -- url     : https://prove2.me/theorems/78825448-83ed-5123-b82a-ea5e06df4908

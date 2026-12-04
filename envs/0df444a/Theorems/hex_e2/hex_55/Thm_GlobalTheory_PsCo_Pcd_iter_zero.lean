@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_55.Thm_GlobalTheory_PsCo_Pcd_iter_zero
 -- name    : GlobalTheory.PsCo.Pcd.iter_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:20.457234+00:00
 -- url     : https://prove2.me/theorems/e255dba3-dc37-5ed0-9d1b-09ba7e7f5f3a

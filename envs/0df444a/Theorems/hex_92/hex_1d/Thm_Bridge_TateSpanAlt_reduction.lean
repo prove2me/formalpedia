@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1d.Thm_Bridge_TateSpanAlt_reduction
 -- name    : Bridge.TateSpanAlt.reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:58.706519+00:00
 -- url     : https://prove2.me/theorems/921de5aa-5d12-5ba6-afa4-54f3441928ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_cb.Thm_GlobalTheory_AmbMetric_cInfAt_mul
 -- name    : GlobalTheory.AmbMetric.cInfAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:00.535466+00:00
 -- url     : https://prove2.me/theorems/7ccb4012-134c-5b05-bf67-bddd1d162a51

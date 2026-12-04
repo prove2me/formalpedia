@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dc.Thm_GlobalTheory_Mem_Col2_PiDiv_prV_inclE
 -- name    : GlobalTheory.Mem.Col2.PiDiv.prV_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:18.459316+00:00
 -- url     : https://prove2.me/theorems/3bdcb699-15f6-5533-afbf-7dd0e8727829

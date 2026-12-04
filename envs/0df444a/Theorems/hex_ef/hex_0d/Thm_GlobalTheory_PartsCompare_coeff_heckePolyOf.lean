@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0d.Thm_GlobalTheory_PartsCompare_coeff_heckePolyOf
 -- name    : GlobalTheory.PartsCompare.coeff_heckePolyOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:03.3693+00:00
 -- url     : https://prove2.me/theorems/ef0d53b7-9bc3-5a83-9c09-d848da4191ca

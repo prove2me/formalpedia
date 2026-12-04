@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_GlobalTheory_PsCo_PcdConjLow_C3_re_mul_real_mul_star_eq_sqNorm
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.re_mul_real_mul_star_eq_sqNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:47.085124+00:00
 -- url     : https://prove2.me/theorems/988f5300-6937-57b1-b55f-ee12f70a3319

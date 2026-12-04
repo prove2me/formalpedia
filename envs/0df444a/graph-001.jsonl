@@ -15934,7 +15934,7 @@
 {"parent": "AvgCaseTI.lemma_3_2", "child": "AvgCaseTI_hull", "via": ["solution", "statement"]}
 {"parent": "AvgCaseTI.proposition_2_1", "child": "AvgCaseTI_cn", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_2_1", "child": "AvgCaseTI_hull", "via": ["statement"]}
-{"parent": "AvgCaseTI.proposition_2_2", "child": "AvgCaseTI_cn", "via": ["statement"]}
+{"parent": "AvgCaseTI.proposition_2_2", "child": "AvgCaseTI_cn", "via": ["solution", "statement"]}
 {"parent": "AvgCaseTI.proposition_3_3", "child": "AvgCaseTI_hullProb", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_3_3", "child": "AvgCaseTI_pi1", "via": ["statement"]}
 {"parent": "AvgCaseTI.proposition_3_4", "child": "AvgCaseTI_hull", "via": ["statement"]}

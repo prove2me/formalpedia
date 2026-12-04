@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_32.Thm_GlobalTheory_WeylMinorDual_dualWeyl_eq_span_colProd
 -- name    : GlobalTheory.WeylMinorDual.dualWeyl_eq_span_colProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:46:19.45318+00:00
 -- url     : https://prove2.me/theorems/9832169a-0516-5bf6-95a9-6b936e955160

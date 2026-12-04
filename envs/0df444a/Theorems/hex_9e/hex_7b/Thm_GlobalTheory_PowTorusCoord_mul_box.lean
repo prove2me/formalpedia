@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7b.Thm_GlobalTheory_PowTorusCoord_mul_box
 -- name    : GlobalTheory.PowTorusCoord.mul_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:36.5957+00:00
 -- url     : https://prove2.me/theorems/9e7b8632-12f3-507f-9987-0044f643fa50

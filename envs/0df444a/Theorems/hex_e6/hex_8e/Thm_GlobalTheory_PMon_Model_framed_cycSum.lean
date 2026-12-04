@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_GlobalTheory_PMon_Model_framed_cycSum
 -- name    : GlobalTheory.PMon.Model.framed_cycSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:18.593119+00:00
 -- url     : https://prove2.me/theorems/e68e2804-fa3b-5cca-b3ec-8bda5016b0b2

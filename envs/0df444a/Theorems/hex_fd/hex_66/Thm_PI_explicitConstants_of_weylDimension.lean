@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_66.Thm_PI_explicitConstants_of_weylDimension
 -- name    : PI.explicitConstants_of_weylDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:53:07.661318+00:00
 -- url     : https://prove2.me/theorems/fd66a598-6e48-5d70-a04d-1679a6b7b770

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_65.Thm_GlobalTheory_MirrorToda_drb_apply
 -- name    : GlobalTheory.MirrorToda.drb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:51.958748+00:00
 -- url     : https://prove2.me/theorems/4565bbac-b6ed-5060-af40-2ac9bc700a2c

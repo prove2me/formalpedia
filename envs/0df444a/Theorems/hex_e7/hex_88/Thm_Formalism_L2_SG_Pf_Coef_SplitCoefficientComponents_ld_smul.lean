@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_88.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_ld_smul
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.ld_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:26:03.484377+00:00
 -- url     : https://prove2.me/theorems/e7881e54-6ff4-5a95-996f-dd689d7d2fc0

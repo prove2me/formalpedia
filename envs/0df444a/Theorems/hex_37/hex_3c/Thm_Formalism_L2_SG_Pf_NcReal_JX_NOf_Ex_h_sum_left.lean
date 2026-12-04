@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3c.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Ex_h_sum_left
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Ex.h_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:02.028392+00:00
 -- url     : https://prove2.me/theorems/373cc208-6d50-595e-a571-f9e8604a82c7

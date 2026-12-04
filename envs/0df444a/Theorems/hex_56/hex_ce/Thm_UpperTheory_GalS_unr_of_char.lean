@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ce.Thm_UpperTheory_GalS_unr_of_char
 -- name    : UpperTheory.GalS.unr_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:22.757242+00:00
 -- url     : https://prove2.me/theorems/56ce96c7-2791-5fe4-b29f-5e5d1d8aa5bc

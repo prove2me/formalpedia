@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_49.Thm_GlobalTheory_Mem_Col2_ClassSumPos_classSum_pos_herm
 -- name    : GlobalTheory.Mem.Col2.ClassSumPos.classSum_pos_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:22.464397+00:00
 -- url     : https://prove2.me/theorems/74499897-78b1-5e37-b6ce-0ae9f30a9910

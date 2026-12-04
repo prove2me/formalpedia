@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1b.Thm_GlobalTheory_MixedHW_eab_kc
 -- name    : GlobalTheory.MixedHW.eab_kc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:12.357056+00:00
 -- url     : https://prove2.me/theorems/061bb65e-a6aa-5b8c-8c44-a91efa9c122b

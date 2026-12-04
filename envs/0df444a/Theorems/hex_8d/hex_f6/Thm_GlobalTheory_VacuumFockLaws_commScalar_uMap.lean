@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f6.Thm_GlobalTheory_VacuumFockLaws_commScalar_uMap
 -- name    : GlobalTheory.VacuumFockLaws.commScalar_uMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:31.505884+00:00
 -- url     : https://prove2.me/theorems/8df683e0-0751-5c42-8720-4c9920aa69db

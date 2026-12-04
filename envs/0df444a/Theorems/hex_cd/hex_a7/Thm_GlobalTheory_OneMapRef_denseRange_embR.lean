@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a7.Thm_GlobalTheory_OneMapRef_denseRange_embR
 -- name    : GlobalTheory.OneMapRef.denseRange_embR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:43.883627+00:00
 -- url     : https://prove2.me/theorems/cda72590-a0fa-5574-94f8-340508eb56b5

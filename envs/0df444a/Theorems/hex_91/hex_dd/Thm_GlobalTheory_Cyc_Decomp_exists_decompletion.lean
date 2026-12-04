@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_dd.Thm_GlobalTheory_Cyc_Decomp_exists_decompletion
 -- name    : GlobalTheory.Cyc.Decomp.exists_decompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:01.700981+00:00
 -- url     : https://prove2.me/theorems/91ddaf2c-a518-5952-8e07-f8ed9ec9c02f

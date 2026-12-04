@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_51.Thm_GlobalTheory_OpenChrRam_inv_natCast_mem
 -- name    : GlobalTheory.OpenChrRam.inv_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:20.358736+00:00
 -- url     : https://prove2.me/theorems/fc51a431-cf34-573f-8ad8-e6265da89a10

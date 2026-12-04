@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_17.Thm_FiniteEnergyPlane_eq_of_strip_dlambdaEnergy_eq_zero
 -- name    : FiniteEnergyPlane.eq_of_strip_dlambdaEnergy_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T10:40:47.177481+00:00
 -- url     : https://prove2.me/theorems/ab17d43c-5b3b-59bd-bb1c-32875f1ae9d5

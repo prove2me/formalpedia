@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_24.Thm_GlobalTheory_ParabCompact_continuous_of_continuous_mul
 -- name    : GlobalTheory.ParabCompact.continuous_of_continuous_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:44.987141+00:00
 -- url     : https://prove2.me/theorems/2724550e-f44c-53a5-9a6d-4aefa7a9e322

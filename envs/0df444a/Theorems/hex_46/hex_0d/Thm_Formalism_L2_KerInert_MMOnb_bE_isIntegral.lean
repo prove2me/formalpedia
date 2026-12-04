@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0d.Thm_Formalism_L2_KerInert_MMOnb_bE_isIntegral
 -- name    : Formalism.L2.KerInert.MMOnb.bE_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:21.611051+00:00
 -- url     : https://prove2.me/theorems/460df155-e575-5f78-92f6-cde94d7cc15a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c2.Thm_GlobalTheory_RawLift_FamSum_mul_listProd
 -- name    : GlobalTheory.RawLift.FamSum.mul_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:31.575508+00:00
 -- url     : https://prove2.me/theorems/e6c2e1da-f1e9-54ea-85a9-d5b4f6fba32c

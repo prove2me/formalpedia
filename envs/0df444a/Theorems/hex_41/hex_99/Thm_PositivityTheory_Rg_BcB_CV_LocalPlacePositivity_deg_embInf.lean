@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_99.Thm_PositivityTheory_Rg_BcB_CV_LocalPlacePositivity_deg_embInf
 -- name    : PositivityTheory.Rg.BcB.CV.LocalPlacePositivity.deg_embInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:08:29.7658+00:00
 -- url     : https://prove2.me/theorems/4199cc84-8ca5-50ce-8c18-261c4c4bd07c

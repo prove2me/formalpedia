@@ -31290,7 +31290,7 @@
 {"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsOWPGAt", "via": ["statement"]}
 {"parent": "DPVerify.lemma_4_4", "child": "DPVerify_IsReplicableAt", "via": ["statement"]}
 {"parent": "DPVerify.lemma_4_4", "child": "DPVerify_RandAlg", "via": ["statement"]}
-{"parent": "DPVerify.pure_dp_gate", "child": "DPVerify_gate", "via": ["statement"]}
+{"parent": "DPVerify.pure_dp_gate", "child": "DPVerify_gate", "via": ["solution", "statement"]}
 {"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol", "via": ["statement"]}
 {"parent": "DPVerify.theorem_4_1", "child": "DPVerify_AMProtocol_IsDP", "via": ["statement"]}
 {"parent": "DPVerify.theorem_4_1", "child": "DPVerify_IsReplicableAt", "via": ["statement"]}
@@ -31682,10 +31682,10 @@
 {"parent": "DRCVRP.RCI.rvrp_to_twoIndexFlow", "child": "DRCVRP_RCI_Formulations", "via": ["statement"]}
 {"parent": "DRCVRP.RCI.rvrp_to_twoIndexFlow", "child": "DRCVRP_RCI_RouteSet", "via": ["statement"]}
 {"parent": "DRCVRP.RCI.rvrp_to_twoIndexFlow", "child": "MultistageStochastic_RiskFunctional", "via": ["statement"]}
-{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_DemandEstimator", "via": ["statement"]}
-{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_Formulations", "via": ["statement"]}
-{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_RouteSet", "via": ["statement"]}
-{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "MultistageStochastic_RiskFunctional", "via": ["statement"]}
+{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_DemandEstimator", "via": ["solution", "statement"]}
+{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_Formulations", "via": ["solution", "statement"]}
+{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "DRCVRP_RCI_RouteSet", "via": ["solution", "statement"]}
+{"parent": "DRCVRP.RCI.twoIndexFlow_to_rvrp", "child": "MultistageStochastic_RiskFunctional", "via": ["solution", "statement"]}
 {"parent": "DRCVRP_Covariance_AmbiguitySet", "child": "MultistageStochastic_RiskFunctional", "via": ["statement"]}
 {"parent": "DRCVRP_FirstOrder_AmbiguitySet", "child": "MultistageStochastic_RiskFunctional", "via": ["statement"]}
 {"parent": "DRCVRP_Marginal_WorstCaseVaR", "child": "MultistageStochastic_RiskFunctional", "via": ["statement"]}

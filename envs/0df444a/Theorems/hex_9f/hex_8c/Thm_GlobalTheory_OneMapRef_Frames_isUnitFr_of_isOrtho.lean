@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8c.Thm_GlobalTheory_OneMapRef_Frames_isUnitFr_of_isOrtho
 -- name    : GlobalTheory.OneMapRef.Frames.isUnitFr_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:56.596484+00:00
 -- url     : https://prove2.me/theorems/9f8cf48f-9f2e-502f-9d76-050ddcd63525

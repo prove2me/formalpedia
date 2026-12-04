@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f4.Thm_GlobalTheory_MomT_DualCount_relIndex_le_of_selfDual
 -- name    : GlobalTheory.MomT.DualCount.relIndex_le_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:48.050588+00:00
 -- url     : https://prove2.me/theorems/6ff40eb9-2551-5295-bb05-1513fa569af5

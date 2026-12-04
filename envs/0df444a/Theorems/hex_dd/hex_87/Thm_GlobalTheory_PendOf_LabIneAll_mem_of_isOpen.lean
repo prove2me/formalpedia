@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_87.Thm_GlobalTheory_PendOf_LabIneAll_mem_of_isOpen
 -- name    : GlobalTheory.PendOf.LabIneAll.mem_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:26.961484+00:00
 -- url     : https://prove2.me/theorems/dd877227-06c5-5fa4-be3e-2c9f34987bf0

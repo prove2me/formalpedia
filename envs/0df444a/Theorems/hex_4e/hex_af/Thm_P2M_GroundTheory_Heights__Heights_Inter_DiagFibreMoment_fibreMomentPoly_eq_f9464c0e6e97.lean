@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_af.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_fibreMomentPoly_eq_f9464c0e6e97
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagFibreMoment_fibreMomentPoly_eq_f9464c0e6e97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:28:14.320053+00:00
 -- url     : https://prove2.me/theorems/4eafcfab-7c24-54fc-bf4b-aef18ed94c6c

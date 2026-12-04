@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7b.Thm_GlobalTheory_NoFixOne_Yv_kc
 -- name    : GlobalTheory.NoFixOne.Yv_kc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:09.69294+00:00
 -- url     : https://prove2.me/theorems/657b4709-cc96-5ff8-944e-ec260f1b8ff0

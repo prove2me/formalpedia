@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_40.Thm_GlobalTheory_Models_FamTest_exists_geom
 -- name    : GlobalTheory.Models.FamTest.exists_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:17.597933+00:00
 -- url     : https://prove2.me/theorems/9240bd68-6f97-5346-92ca-2828c277fd34

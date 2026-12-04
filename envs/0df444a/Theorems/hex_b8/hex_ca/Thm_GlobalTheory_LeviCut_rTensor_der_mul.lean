@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ca.Thm_GlobalTheory_LeviCut_rTensor_der_mul
 -- name    : GlobalTheory.LeviCut.rTensor_der_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:27.050597+00:00
 -- url     : https://prove2.me/theorems/b8ca432f-0620-59ab-a020-f5bd9cabeac2

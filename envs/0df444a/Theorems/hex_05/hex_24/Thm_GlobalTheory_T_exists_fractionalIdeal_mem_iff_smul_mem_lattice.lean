@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_24.Thm_GlobalTheory_T_exists_fractionalIdeal_mem_iff_smul_mem_lattice
 -- name    : GlobalTheory.T.exists_fractionalIdeal_mem_iff_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:13:40.037873+00:00
 -- url     : https://prove2.me/theorems/0524995d-cae9-5d46-81d1-76b1b18b6fa3

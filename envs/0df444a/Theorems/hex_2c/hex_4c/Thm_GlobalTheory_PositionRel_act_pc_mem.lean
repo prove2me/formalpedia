@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4c.Thm_GlobalTheory_PositionRel_act_pc_mem
 -- name    : GlobalTheory.PositionRel.act_pc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:46.657488+00:00
 -- url     : https://prove2.me/theorems/2c4cae00-5d40-59b1-852d-e6c6ef5b21d0

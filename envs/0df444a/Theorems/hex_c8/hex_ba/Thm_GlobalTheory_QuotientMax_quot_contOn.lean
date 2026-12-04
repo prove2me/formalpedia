@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_GlobalTheory_QuotientMax_quot_contOn
 -- name    : GlobalTheory.QuotientMax.quot_contOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:41.043656+00:00
 -- url     : https://prove2.me/theorems/c8bad100-2c3f-5ca4-b8dc-76f670ca871f

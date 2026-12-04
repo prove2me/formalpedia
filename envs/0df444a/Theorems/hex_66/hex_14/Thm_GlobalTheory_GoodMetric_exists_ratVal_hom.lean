@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_14.Thm_GlobalTheory_GoodMetric_exists_ratVal_hom
 -- name    : GlobalTheory.GoodMetric.exists_ratVal_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:18:06.275108+00:00
 -- url     : https://prove2.me/theorems/66142ecf-ea47-54e8-a7d7-729726cb35bd

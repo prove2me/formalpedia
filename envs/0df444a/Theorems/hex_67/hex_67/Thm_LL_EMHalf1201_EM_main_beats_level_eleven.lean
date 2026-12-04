@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_67.Thm_LL_EMHalf1201_EM_main_beats_level_eleven
 -- name    : LL_EMHalf1201.EM_main_beats_level_eleven
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:39:16.143066+00:00
 -- url     : https://prove2.me/theorems/6767331e-6c25-5361-b810-6e0ae7121ff5

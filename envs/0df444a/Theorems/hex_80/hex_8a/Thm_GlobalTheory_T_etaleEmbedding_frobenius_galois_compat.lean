@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8a.Thm_GlobalTheory_T_etaleEmbedding_frobenius_galois_compat
 -- name    : GlobalTheory.T.etaleEmbedding_frobenius_galois_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:23:04.970158+00:00
 -- url     : https://prove2.me/theorems/808a5900-d92a-5e9b-880c-f8e08ea95f8e

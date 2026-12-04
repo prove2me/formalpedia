@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_80.Thm_GlobalTheory_framedPoint_baseChange_clauses
 -- name    : GlobalTheory.framedPoint_baseChange_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:35:47.626482+00:00
 -- url     : https://prove2.me/theorems/b980e837-2b2e-5f21-9a3a-18c189e06f19

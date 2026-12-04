@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_be.Thm_GlobalTheory_IntegralToOrder_lintegral_norm_lt_top
 -- name    : GlobalTheory.IntegralToOrder.lintegral_norm_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:55.74213+00:00
 -- url     : https://prove2.me/theorems/19bea3ec-9b31-5953-b9d3-d14ee7cdc197

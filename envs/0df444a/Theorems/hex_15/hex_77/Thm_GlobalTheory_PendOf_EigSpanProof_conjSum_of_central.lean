@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_77.Thm_GlobalTheory_PendOf_EigSpanProof_conjSum_of_central
 -- name    : GlobalTheory.PendOf.EigSpanProof.conjSum_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:06.093662+00:00
 -- url     : https://prove2.me/theorems/15776162-3062-5c9b-9de1-88f55c19a127

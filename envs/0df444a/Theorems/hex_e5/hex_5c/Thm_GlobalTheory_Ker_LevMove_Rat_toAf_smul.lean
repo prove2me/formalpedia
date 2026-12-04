@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5c.Thm_GlobalTheory_Ker_LevMove_Rat_toAf_smul
 -- name    : GlobalTheory.Ker.LevMove.Rat.toAf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:13.08499+00:00
 -- url     : https://prove2.me/theorems/e55c6864-d08f-58c6-a2d9-9d44d1675400

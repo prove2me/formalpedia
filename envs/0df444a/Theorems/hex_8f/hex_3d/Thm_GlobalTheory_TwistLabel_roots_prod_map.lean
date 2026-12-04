@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3d.Thm_GlobalTheory_TwistLabel_roots_prod_map
 -- name    : GlobalTheory.TwistLabel.roots_prod_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:26.009313+00:00
 -- url     : https://prove2.me/theorems/8f3d13d7-84a4-53b4-9e5e-9c87e40a0ccf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_GlobalTheory_PullGraph_main_abs
 -- name    : GlobalTheory.PullGraph.main_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:49.15649+00:00
 -- url     : https://prove2.me/theorems/9a814e47-5018-5328-a81f-45c4189b4b20

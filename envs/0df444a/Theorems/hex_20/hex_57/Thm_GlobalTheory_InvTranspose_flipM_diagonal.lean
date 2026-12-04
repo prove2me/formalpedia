@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_57.Thm_GlobalTheory_InvTranspose_flipM_diagonal
 -- name    : GlobalTheory.InvTranspose.flipM_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:42.783338+00:00
 -- url     : https://prove2.me/theorems/205754f4-f9c6-5f05-aa42-8790f3f0ce85

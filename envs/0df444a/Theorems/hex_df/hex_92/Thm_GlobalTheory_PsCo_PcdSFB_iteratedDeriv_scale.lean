@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_92.Thm_GlobalTheory_PsCo_PcdSFB_iteratedDeriv_scale
 -- name    : GlobalTheory.PsCo.PcdSFB.iteratedDeriv_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:58.827998+00:00
 -- url     : https://prove2.me/theorems/df922370-816b-59cb-a3f2-d2b9975d7f3c

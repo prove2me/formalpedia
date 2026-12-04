@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ba.Thm_GlobalTheory_ShortMove_exists_root
 -- name    : GlobalTheory.ShortMove.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:29:09.584213+00:00
 -- url     : https://prove2.me/theorems/4bba4055-e2fa-50aa-9a1d-ef6f739acd93

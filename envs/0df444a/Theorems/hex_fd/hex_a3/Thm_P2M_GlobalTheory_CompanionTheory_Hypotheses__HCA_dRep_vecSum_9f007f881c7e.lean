@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_dRep_vecSum_9f007f881c7e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_dRep_vecSum_9f007f881c7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:05:20.185376+00:00
 -- url     : https://prove2.me/theorems/fda397a3-3b80-5e89-8173-073f32805cd7

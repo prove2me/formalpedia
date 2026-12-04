@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_12.Thm_GlobalTheory_Mem_Col2_MemChart_bar_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.bar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:05.567644+00:00
 -- url     : https://prove2.me/theorems/7b12b4f8-ec72-5fbb-93cc-604caed251da

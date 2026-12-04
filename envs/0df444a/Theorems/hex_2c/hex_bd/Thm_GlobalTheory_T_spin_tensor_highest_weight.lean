@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bd.Thm_GlobalTheory_T_spin_tensor_highest_weight
 -- name    : GlobalTheory.T.spin_tensor_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T18:32:53.243265+00:00
 -- url     : https://prove2.me/theorems/2cbdbe21-95b5-59d6-8de0-7f4abdf780db

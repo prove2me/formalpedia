@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9d.Thm_GlobalTheory_PSer_summable_Lam_terms
 -- name    : GlobalTheory.PSer.summable_Lam_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:52.779491+00:00
 -- url     : https://prove2.me/theorems/459d5af8-e90b-5d75-a618-39b6baa6529a

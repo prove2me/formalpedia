@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a8.Thm_GlobalTheory_RealInd_isSplit_commute_flagM
 -- name    : GlobalTheory.RealInd.isSplit_commute_flagM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:46.478727+00:00
 -- url     : https://prove2.me/theorems/3ea87d6d-ca7c-50d5-aeee-a148df809602

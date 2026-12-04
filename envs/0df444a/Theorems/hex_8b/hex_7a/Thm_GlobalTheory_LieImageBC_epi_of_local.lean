@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7a.Thm_GlobalTheory_LieImageBC_epi_of_local
 -- name    : GlobalTheory.LieImageBC.epi_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:10.752328+00:00
 -- url     : https://prove2.me/theorems/8b7a0def-8ec1-53d7-b907-644b91b85b6c

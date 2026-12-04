@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c6.Thm_ContinuousRectangleTilings_AuxiliaryBasePrimitiveCover_boundaryGaps_of_fatComplement
 -- name    : ContinuousRectangleTilings.AuxiliaryBasePrimitiveCover.boundaryGaps_of_fatComplement
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T10:19:40.211842+00:00
 -- url     : https://prove2.me/theorems/8ec62172-0d72-531a-896b-5cc23cc3014a

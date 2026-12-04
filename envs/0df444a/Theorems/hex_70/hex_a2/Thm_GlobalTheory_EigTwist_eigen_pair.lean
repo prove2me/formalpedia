@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a2.Thm_GlobalTheory_EigTwist_eigen_pair
 -- name    : GlobalTheory.EigTwist.eigen_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:03.523408+00:00
 -- url     : https://prove2.me/theorems/70a24dc1-8706-5db2-bf60-d8350361aced

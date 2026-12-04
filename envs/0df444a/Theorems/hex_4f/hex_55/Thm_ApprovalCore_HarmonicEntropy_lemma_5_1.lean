@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_55.Thm_ApprovalCore_HarmonicEntropy_lemma_5_1
 -- name    : ApprovalCore.HarmonicEntropy.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:31:17.432739+00:00
 -- url     : https://prove2.me/theorems/4f5507be-c17e-4c90-aa37-975cd463da9f

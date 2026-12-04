@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d6.Thm_GlobalTheory_T_exists_diagonalLagrangian_invariant_form
 -- name    : GlobalTheory.T.exists_diagonalLagrangian_invariant_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:23:55.426525+00:00
 -- url     : https://prove2.me/theorems/6ad68da2-d096-5685-b352-d6a4580058d6

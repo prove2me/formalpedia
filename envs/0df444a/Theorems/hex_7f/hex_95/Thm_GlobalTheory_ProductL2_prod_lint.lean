@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_95.Thm_GlobalTheory_ProductL2_prod_lint
 -- name    : GlobalTheory.ProductL2.prod_lint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:30.427766+00:00
 -- url     : https://prove2.me/theorems/7f958de5-babf-5237-a4c8-0ee4059f7610

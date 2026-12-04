@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_31.Thm_GlobalTheory_PowBalanceProbe_pointed_of_adjCls
 -- name    : GlobalTheory.PowBalanceProbe.pointed_of_adjCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:54.604979+00:00
 -- url     : https://prove2.me/theorems/70311d8c-35d1-5138-aae1-4e44a6db0eb8

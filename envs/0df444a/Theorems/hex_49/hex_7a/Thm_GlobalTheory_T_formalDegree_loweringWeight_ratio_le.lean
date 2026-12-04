@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7a.Thm_GlobalTheory_T_formalDegree_loweringWeight_ratio_le
 -- name    : GlobalTheory.T.formalDegree_loweringWeight_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T17:14:50.61261+00:00
 -- url     : https://prove2.me/theorems/497aad9a-44f7-510e-86a5-ac933898c7fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_15.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_hasModel_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.hasModel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:17.798755+00:00
 -- url     : https://prove2.me/theorems/3315577e-d510-5a88-b398-ba11d17a728d

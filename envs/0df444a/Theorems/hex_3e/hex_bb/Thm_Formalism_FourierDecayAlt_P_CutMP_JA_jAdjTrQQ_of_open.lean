@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bb.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jAdjTrQQ_of_open
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jAdjTrQQ_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:52.101391+00:00
 -- url     : https://prove2.me/theorems/3ebb741c-f2cf-5f78-97db-faff2638e32a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b3.Thm_GlobalTheory_LcImage_image_valuation_integralImage
 -- name    : GlobalTheory.LcImage.image_valuation_integralImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:00:28.016303+00:00
 -- url     : https://prove2.me/theorems/a5b39a71-f3d7-4c58-a3b0-2a703c7daca2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_49.Thm_GroundTheory_ProfCoh_IdeleLimit_mem_range_diag_iff
 -- name    : GroundTheory.ProfCoh.IdeleLimit.mem_range_diag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:30.936621+00:00
 -- url     : https://prove2.me/theorems/af49bd79-9b78-57f5-b289-21cf88b27122

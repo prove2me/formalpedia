@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_GlobalTheory_RationalValuesObj_ext_injective
 -- name    : GlobalTheory.RationalValuesObj.ext_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:30.287307+00:00
 -- url     : https://prove2.me/theorems/a089af6e-99a8-5743-af9a-3d0c2ed9b401

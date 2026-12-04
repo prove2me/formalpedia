@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_GlobalTheory_MomT_mem_suppBar_of_ne
 -- name    : GlobalTheory.MomT.mem_suppBar_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:23.218991+00:00
 -- url     : https://prove2.me/theorems/8b2ead39-bf0e-59ac-b257-9544e02b7587

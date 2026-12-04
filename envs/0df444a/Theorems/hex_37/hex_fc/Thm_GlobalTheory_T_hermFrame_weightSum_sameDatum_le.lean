@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fc.Thm_GlobalTheory_T_hermFrame_weightSum_sameDatum_le
 -- name    : GlobalTheory.T.hermFrame_weightSum_sameDatum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:47.734611+00:00
 -- url     : https://prove2.me/theorems/37fcb842-0a72-5fee-a7b9-3e5ecffae348

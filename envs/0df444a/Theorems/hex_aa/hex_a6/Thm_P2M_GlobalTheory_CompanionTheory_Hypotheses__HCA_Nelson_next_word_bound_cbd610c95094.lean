@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a6.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_next_word_bound_cbd610c95094
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Nelson_next_word_bound_cbd610c95094
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:03:26.356573+00:00
 -- url     : https://prove2.me/theorems/aaa6107b-2fb2-556c-9719-4a8362e1f023

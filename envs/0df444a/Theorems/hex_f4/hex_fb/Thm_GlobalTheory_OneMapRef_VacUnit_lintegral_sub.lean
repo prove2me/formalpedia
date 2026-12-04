@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fb.Thm_GlobalTheory_OneMapRef_VacUnit_lintegral_sub
 -- name    : GlobalTheory.OneMapRef.VacUnit.lintegral_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:16.62368+00:00
 -- url     : https://prove2.me/theorems/f4fbf905-a94e-55d1-87bb-143ef642ce7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8b.Thm_GlobalTheory_RowLev_redMat0_of_actsAs
 -- name    : GlobalTheory.RowLev.redMat0_of_actsAs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:14.881484+00:00
 -- url     : https://prove2.me/theorems/228b5ea7-f999-528b-8abe-990a45db1c95

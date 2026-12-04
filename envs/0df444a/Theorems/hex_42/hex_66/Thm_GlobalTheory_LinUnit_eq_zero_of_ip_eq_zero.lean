@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_66.Thm_GlobalTheory_LinUnit_eq_zero_of_ip_eq_zero
 -- name    : GlobalTheory.LinUnit.eq_zero_of_ip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:15.989493+00:00
 -- url     : https://prove2.me/theorems/426658b3-301e-5690-8190-391e45ada4b7

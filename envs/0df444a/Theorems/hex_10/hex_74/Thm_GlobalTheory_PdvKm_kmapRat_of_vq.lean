@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_74.Thm_GlobalTheory_PdvKm_kmapRat_of_vq
 -- name    : GlobalTheory.PdvKm.kmapRat_of_vq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:24:02.424735+00:00
 -- url     : https://prove2.me/theorems/10749802-70cb-5fbc-a0c0-664d217b9ba3

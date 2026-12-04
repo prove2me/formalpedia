@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_95.Thm_GlobalTheory_PositiveMeans_prod_roots
 -- name    : GlobalTheory.PositiveMeans.prod_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:47.922562+00:00
 -- url     : https://prove2.me/theorems/aa95afe1-da5e-5420-8085-71f1dcf1c716

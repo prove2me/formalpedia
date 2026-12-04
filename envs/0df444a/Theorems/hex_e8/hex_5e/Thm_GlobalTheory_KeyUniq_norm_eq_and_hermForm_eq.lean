@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5e.Thm_GlobalTheory_KeyUniq_norm_eq_and_hermForm_eq
 -- name    : GlobalTheory.KeyUniq.norm_eq_and_hermForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:08.94304+00:00
 -- url     : https://prove2.me/theorems/e85e7c98-ab74-5c89-aa14-344aeca11de6

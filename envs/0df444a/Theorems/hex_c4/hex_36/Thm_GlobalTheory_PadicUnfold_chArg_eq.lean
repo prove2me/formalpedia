@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_36.Thm_GlobalTheory_PadicUnfold_chArg_eq
 -- name    : GlobalTheory.PadicUnfold.chArg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:49:45.927623+00:00
 -- url     : https://prove2.me/theorems/c43615e0-cde7-5b4c-8bfc-694402a18eea

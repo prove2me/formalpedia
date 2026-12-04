@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3a.Thm_GlobalTheory_LieFaithful_germMap_comp_eq_one
 -- name    : GlobalTheory.LieFaithful.germMap_comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:50.95268+00:00
 -- url     : https://prove2.me/theorems/0d3a4a66-52c9-53db-aac1-ff82f3f09f18

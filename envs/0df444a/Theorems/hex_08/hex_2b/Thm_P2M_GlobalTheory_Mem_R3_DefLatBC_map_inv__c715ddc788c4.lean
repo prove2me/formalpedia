@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2b.Thm_P2M_GlobalTheory_Mem_R3_DefLatBC_map_inv__c715ddc788c4
 -- name    : P2M_GlobalTheory_Mem_R3_DefLatBC_map_inv__c715ddc788c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:32.564782+00:00
 -- url     : https://prove2.me/theorems/082b6e3e-2032-5baa-a2d3-297e01ac7abd

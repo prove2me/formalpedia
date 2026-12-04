@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7c.Thm_Formalism_FourierDecayAlt_P_raising_compact_support
 -- name    : Formalism.FourierDecayAlt.P.raising_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:07:45.471166+00:00
 -- url     : https://prove2.me/theorems/3d7c9eaf-2218-5bb7-8830-1505eb37249c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_25.Thm_GlobalTheory_Orb_conj_mem_kerSet
 -- name    : GlobalTheory.Orb.conj_mem_kerSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:59.347303+00:00
 -- url     : https://prove2.me/theorems/9a25d9a0-2ebe-535a-8e19-1d09d13abccc

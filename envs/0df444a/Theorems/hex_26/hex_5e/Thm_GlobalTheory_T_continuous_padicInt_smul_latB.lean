@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5e.Thm_GlobalTheory_T_continuous_padicInt_smul_latB
 -- name    : GlobalTheory.T.continuous_padicInt_smul_latB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:39:33.443475+00:00
 -- url     : https://prove2.me/theorems/265e7e8f-9772-5877-a53f-e6a0376cc8c9

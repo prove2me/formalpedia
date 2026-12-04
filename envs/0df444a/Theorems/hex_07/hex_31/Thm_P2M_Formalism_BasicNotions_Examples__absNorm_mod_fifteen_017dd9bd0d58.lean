@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_31.Thm_P2M_Formalism_BasicNotions_Examples__absNorm_mod_fifteen_017dd9bd0d58
 -- name    : P2M_Formalism_BasicNotions_Examples__absNorm_mod_fifteen_017dd9bd0d58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:07.598961+00:00
 -- url     : https://prove2.me/theorems/07313403-a3dd-5abf-8252-7e98b28389d3

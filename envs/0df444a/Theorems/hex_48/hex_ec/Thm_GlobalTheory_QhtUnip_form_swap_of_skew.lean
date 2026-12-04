@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ec.Thm_GlobalTheory_QhtUnip_form_swap_of_skew
 -- name    : GlobalTheory.QhtUnip.form_swap_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:08.236483+00:00
 -- url     : https://prove2.me/theorems/48ec02c5-e8e3-5004-bac9-02d6cb11b1f8

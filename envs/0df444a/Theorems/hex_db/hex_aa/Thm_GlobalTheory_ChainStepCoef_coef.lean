@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_aa.Thm_GlobalTheory_ChainStepCoef_coef
 -- name    : GlobalTheory.ChainStepCoef.coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:42:19.321223+00:00
 -- url     : https://prove2.me/theorems/dbaab9ef-8073-561e-8212-b72bfd427bd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9a.Thm_GlobalTheory_PeriodOnStep_emb_mem_cmMax
 -- name    : GlobalTheory.PeriodOnStep.emb_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:33.856639+00:00
 -- url     : https://prove2.me/theorems/d19af777-5a0b-5af6-8f58-c5e530767756

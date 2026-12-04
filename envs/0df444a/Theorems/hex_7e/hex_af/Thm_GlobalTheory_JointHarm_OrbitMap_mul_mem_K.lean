@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_af.Thm_GlobalTheory_JointHarm_OrbitMap_mul_mem_K
 -- name    : GlobalTheory.JointHarm.OrbitMap.mul_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:18.871988+00:00
 -- url     : https://prove2.me/theorems/7eaf36d8-445f-55b4-af17-bd22c6585162

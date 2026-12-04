@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5c.Thm_GlobalTheory_QhtUnip_heis_mul
 -- name    : GlobalTheory.QhtUnip.heis_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:18.76853+00:00
 -- url     : https://prove2.me/theorems/6a5c16d0-2f4b-50a1-a9ce-0f81998d9735

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_90.Thm_GlobalTheory_OnePlaceRead_subst_bivariateSeries_difference_pair
 -- name    : GlobalTheory.OnePlaceRead.subst_bivariateSeries_difference_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:53.481703+00:00
 -- url     : https://prove2.me/theorems/8590c7d3-d37b-53dd-a09f-e6ef80f68af6

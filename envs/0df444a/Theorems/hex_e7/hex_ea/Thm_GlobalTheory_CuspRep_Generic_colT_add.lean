@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ea.Thm_GlobalTheory_CuspRep_Generic_colT_add
 -- name    : GlobalTheory.CuspRep.Generic.colT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:35.033582+00:00
 -- url     : https://prove2.me/theorems/e7ea5028-1075-5c3a-8c2a-b34071abce41

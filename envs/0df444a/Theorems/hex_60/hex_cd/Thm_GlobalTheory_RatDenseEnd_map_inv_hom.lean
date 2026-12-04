@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cd.Thm_GlobalTheory_RatDenseEnd_map_inv_hom
 -- name    : GlobalTheory.RatDenseEnd.map_inv_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:28.429749+00:00
 -- url     : https://prove2.me/theorems/60cdd0b9-5248-55b8-a346-33eec9c1d721

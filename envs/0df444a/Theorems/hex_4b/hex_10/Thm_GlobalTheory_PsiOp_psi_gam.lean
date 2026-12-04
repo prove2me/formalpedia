@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_10.Thm_GlobalTheory_PsiOp_psi_gam
 -- name    : GlobalTheory.PsiOp.psi_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:09.998556+00:00
 -- url     : https://prove2.me/theorems/4b10fd68-db0a-5ca6-a5ac-096a80856f4f

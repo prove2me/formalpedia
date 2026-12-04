@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3f.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_prime_eq_span
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_prime_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:56.033602+00:00
 -- url     : https://prove2.me/theorems/523ff29c-77c5-5937-8b84-38e3df80a781

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_99.Thm_GlobalTheory_Prism_LocalValue_ennreal_volume_ratio_step_cancel
 -- name    : GlobalTheory.Prism.LocalValue.ennreal_volume_ratio_step_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:01:22.653895+00:00
 -- url     : https://prove2.me/theorems/1c9998a6-176a-5068-b6c2-e9b7d6ca3f3e

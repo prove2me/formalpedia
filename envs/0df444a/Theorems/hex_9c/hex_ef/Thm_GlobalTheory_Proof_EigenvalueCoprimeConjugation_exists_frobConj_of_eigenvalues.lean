@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ef.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_exists_frobConj_of_eigenvalues
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.exists_frobConj_of_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:44.189963+00:00
 -- url     : https://prove2.me/theorems/9cef8da5-8e7b-5709-b9cc-7b9d9b5579b8

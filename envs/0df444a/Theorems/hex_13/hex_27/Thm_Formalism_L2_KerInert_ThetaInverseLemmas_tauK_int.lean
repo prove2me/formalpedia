@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_27.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_tauK_int
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.tauK_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:07.180666+00:00
 -- url     : https://prove2.me/theorems/1327513d-5cff-5975-b7b4-9802782ec5f9

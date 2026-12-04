@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_57.Thm_GroundTheory_Global_artinL_zsmul
 -- name    : GroundTheory.Global.artinL_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:42.767319+00:00
 -- url     : https://prove2.me/theorems/ab5797d4-fcef-57c7-9fa1-dc11b56b2657

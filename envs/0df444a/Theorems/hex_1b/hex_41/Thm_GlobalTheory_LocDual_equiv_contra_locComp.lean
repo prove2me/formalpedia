@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_41.Thm_GlobalTheory_LocDual_equiv_contra_locComp
 -- name    : GlobalTheory.LocDual.equiv_contra_locComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:51:12.652237+00:00
 -- url     : https://prove2.me/theorems/1b41992e-4dbb-5152-934e-a407fcc90eea

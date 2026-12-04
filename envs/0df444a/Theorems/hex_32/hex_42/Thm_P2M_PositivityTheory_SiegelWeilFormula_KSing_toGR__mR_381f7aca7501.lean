@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_42.Thm_P2M_PositivityTheory_SiegelWeilFormula_KSing_toGR__mR_381f7aca7501
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KSing_toGR__mR_381f7aca7501
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:30:42.939989+00:00
 -- url     : https://prove2.me/theorems/3242f678-04b1-5de3-812b-777682dec39c

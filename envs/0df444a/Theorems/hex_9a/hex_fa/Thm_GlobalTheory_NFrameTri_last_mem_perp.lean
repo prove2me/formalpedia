@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_NFrameTri_last_mem_perp
 -- name    : GlobalTheory.NFrameTri.last_mem_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:00.981261+00:00
 -- url     : https://prove2.me/theorems/9afafa96-82f8-590f-b377-3263c3a562b7

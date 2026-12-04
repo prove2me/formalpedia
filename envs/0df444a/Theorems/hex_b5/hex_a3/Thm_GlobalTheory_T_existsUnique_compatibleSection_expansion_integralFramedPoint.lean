@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a3.Thm_GlobalTheory_T_existsUnique_compatibleSection_expansion_integralFramedPoint
 -- name    : GlobalTheory.T.existsUnique_compatibleSection_expansion_integralFramedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:58:27.089819+00:00
 -- url     : https://prove2.me/theorems/b5a3a9dc-e631-5bc2-b685-6bfe3a500e86

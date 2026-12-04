@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_65.Thm_GlobalTheory_HWL_Cmp_OpenDisc_exists_disc
 -- name    : GlobalTheory.HWL.Cmp.OpenDisc.exists_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:43.666497+00:00
 -- url     : https://prove2.me/theorems/d9656a5b-7bca-5c62-af64-cf32ce4cf5df

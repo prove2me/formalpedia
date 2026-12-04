@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7b.Thm_GlobalTheory_LvT_Built_ValLat_gm_unit
 -- name    : GlobalTheory.LvT.Built.ValLat.gm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:50.313348+00:00
 -- url     : https://prove2.me/theorems/527b3528-d351-53bf-bf0b-3b5ecef188d6

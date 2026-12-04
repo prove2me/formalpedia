@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_VSubArith_add_mul_le_of_pow_le
 -- name    : GlobalTheory.VSubArith.add_mul_le_of_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:40.591219+00:00
 -- url     : https://prove2.me/theorems/0fa0db71-0da0-5b97-a708-bc1d4ad7e750

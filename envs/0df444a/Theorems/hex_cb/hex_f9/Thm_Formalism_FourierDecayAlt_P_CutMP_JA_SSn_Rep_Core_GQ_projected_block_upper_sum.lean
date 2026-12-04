@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f9.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_projected_block_upper_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.projected_block_upper_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:00.934588+00:00
 -- url     : https://prove2.me/theorems/cbf99a47-e968-54cc-ab97-7944d7c74e8d

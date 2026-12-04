@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0f.Thm_PI_OmVe_fFInertB_holds
 -- name    : PI.OmVe.fFInertB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:21:50.043428+00:00
 -- url     : https://prove2.me/theorems/ca0fe79c-181a-5813-897a-eb46dcf0b51b

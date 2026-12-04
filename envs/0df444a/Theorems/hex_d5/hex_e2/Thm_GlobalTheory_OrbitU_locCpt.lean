@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_d5.hex_e2.Thm_GlobalTheory_OrbitU_locCpt
+-- name    : GlobalTheory.OrbitU.locCpt
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-04T12:47:40.844961+00:00
+-- url     : https://prove2.me/theorems/d5e2caad-1c9e-5608-b32f-ba63a6519db4
+-- title:
+--   Orbit U: loc Cpt
+-- statement:
+--   The Orbit U construction uses the loc Cpt property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularOrbitConjCompactModCentralizerUnitary.lean#L15-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/RegularOrbitConjCompactModCentralizerUnitary.lean#L15-L23
+
+import Mathlib
+import Definitions.hex_c2.hex_40.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GaloisRepOfPolarizedCuspidal
+import Definitions.hex_fd.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelIndexNeZeroOfSubsetCpt
+import Definitions.hex_e6.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitCompactModCentralizerSeparableLocal
+import Definitions.hex_fd.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommuteOfCommuteSeparableCharpoly
+import Definitions.hex_91.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceConjugationPropertiesCmField
+import Definitions.hex_4b.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompactModNormOneKernelInvolutionStatement
+import Definitions.hex_fc.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMatrixSqrtNearOneUltrametricStatement
+import Definitions.hex_65.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegularOrbitConjCompactModCentralizerUnitary
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Matrix Polynomial Filter GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC GlobalTheory.BCT
+open scoped Classical TensorProduct Pointwise
+noncomputable section
+open GlobalTheory GlobalTheory.OrbitU
+
+theorem GlobalTheory.OrbitU.locCpt (E : Type) [Field E] [NumberField E] (w : Pl E) : LocallyCompactSpace (w.adicCompletion E) := by sorry

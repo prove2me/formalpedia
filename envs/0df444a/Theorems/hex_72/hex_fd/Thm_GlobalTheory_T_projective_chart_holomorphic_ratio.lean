@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fd.Thm_GlobalTheory_T_projective_chart_holomorphic_ratio
 -- name    : GlobalTheory.T.projective_chart_holomorphic_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:35:28.951286+00:00
 -- url     : https://prove2.me/theorems/72fd0c52-569f-5f05-8e28-3ade0f515fbd

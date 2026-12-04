@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ec.Thm_GlobalTheory_SW_level_theta_span
 -- name    : GlobalTheory.SW.level_theta_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:34:11.738503+00:00
 -- url     : https://prove2.me/theorems/28ec4bcf-f13d-5f08-8c24-52099f060631

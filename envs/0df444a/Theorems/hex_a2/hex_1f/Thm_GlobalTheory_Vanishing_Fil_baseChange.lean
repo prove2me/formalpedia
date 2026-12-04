@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_GlobalTheory_Vanishing_Fil_baseChange
 -- name    : GlobalTheory.Vanishing.Fil_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:56.137493+00:00
 -- url     : https://prove2.me/theorems/a21f8881-7cea-58f8-86b6-0a47b0cd0ff3

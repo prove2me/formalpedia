@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_47.Thm_GlobalTheory_PartsCompare_q_ne_zero
 -- name    : GlobalTheory.PartsCompare.q_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:10.081241+00:00
 -- url     : https://prove2.me/theorems/8a479d4d-dc29-5a66-826d-b988874e813c

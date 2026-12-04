@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5f.Thm_GlobalTheory_RealLocOp_sm_heis
 -- name    : GlobalTheory.RealLocOp.sm_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:04:16.421132+00:00
 -- url     : https://prove2.me/theorems/a35f4a69-f231-5529-9a74-bfc988a5dec3

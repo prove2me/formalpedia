@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d6.Thm_PositivityTheory_HtPt_Famproj_regAt_loc
 -- name    : PositivityTheory.HtPt.Famproj.regAt_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:40.631612+00:00
 -- url     : https://prove2.me/theorems/97d6209e-0939-5735-a9ea-33591db3266d

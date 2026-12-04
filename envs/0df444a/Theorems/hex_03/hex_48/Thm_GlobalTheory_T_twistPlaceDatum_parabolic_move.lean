@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_48.Thm_GlobalTheory_T_twistPlaceDatum_parabolic_move
 -- name    : GlobalTheory.T.twistPlaceDatum_parabolic_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:25.514005+00:00
 -- url     : https://prove2.me/theorems/0348f4d5-1924-540e-836b-c3ce8a3b7efb

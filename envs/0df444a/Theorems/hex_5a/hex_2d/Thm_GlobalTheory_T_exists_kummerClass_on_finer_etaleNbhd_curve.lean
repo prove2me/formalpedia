@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2d.Thm_GlobalTheory_T_exists_kummerClass_on_finer_etaleNbhd_curve
 -- name    : GlobalTheory.T.exists_kummerClass_on_finer_etaleNbhd_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:58.118878+00:00
 -- url     : https://prove2.me/theorems/5a2d7b02-cbf9-5ad8-8a18-d510c59bbdc1

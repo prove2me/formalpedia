@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a0.Thm_GlobalTheory_T_exists_localComponent_eigenvector_at_splitPlace_isotypic
 -- name    : GlobalTheory.T.exists_localComponent_eigenvector_at_splitPlace_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:33.782137+00:00
 -- url     : https://prove2.me/theorems/54a05f62-aa7f-50f7-8ec3-2f114a89b5f1

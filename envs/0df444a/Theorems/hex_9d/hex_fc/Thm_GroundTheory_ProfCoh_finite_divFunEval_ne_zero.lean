@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fc.Thm_GroundTheory_ProfCoh_finite_divFunEval_ne_zero
 -- name    : GroundTheory.ProfCoh.finite_divFunEval_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:49:29.320489+00:00
 -- url     : https://prove2.me/theorems/9dfc5b7a-1377-5569-acca-a95f420db260

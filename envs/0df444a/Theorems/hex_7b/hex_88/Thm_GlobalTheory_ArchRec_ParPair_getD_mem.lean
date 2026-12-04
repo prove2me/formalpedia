@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_88.Thm_GlobalTheory_ArchRec_ParPair_getD_mem
 -- name    : GlobalTheory.ArchRec.ParPair.getD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:04.246166+00:00
 -- url     : https://prove2.me/theorems/7b887e61-7ecd-509e-bd51-1cd4b3068b2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Ex_h_nE_left
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Ex.h_nE_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:42.977512+00:00
 -- url     : https://prove2.me/theorems/47c80fce-aaa6-5aa7-9621-f2dd08e87536

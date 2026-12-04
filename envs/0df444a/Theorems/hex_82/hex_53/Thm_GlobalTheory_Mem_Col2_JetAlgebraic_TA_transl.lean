@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_53.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_TA_transl
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.TA.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:05:41.52114+00:00
 -- url     : https://prove2.me/theorems/82531c02-f4a7-5ad3-b3e9-6d0b8d220759

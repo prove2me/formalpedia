@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b8.Thm_GroundTheory_Global_Elliptic_ELL_finite_range_conj
 -- name    : GroundTheory.Global.Elliptic.ELL.finite_range_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:10.971757+00:00
 -- url     : https://prove2.me/theorems/e0b814d7-ff27-5513-a3e6-810066610df1

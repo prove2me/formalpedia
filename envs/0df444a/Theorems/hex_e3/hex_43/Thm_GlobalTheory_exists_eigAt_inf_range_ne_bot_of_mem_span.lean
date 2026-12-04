@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_43.Thm_GlobalTheory_exists_eigAt_inf_range_ne_bot_of_mem_span
 -- name    : GlobalTheory.exists_eigAt_inf_range_ne_bot_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:26.730613+00:00
 -- url     : https://prove2.me/theorems/e3438d23-f8d0-5474-8f57-6c68c736ffc8

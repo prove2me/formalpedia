@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0c.Thm_GlobalTheory_MomT_CosetSum_lat
 -- name    : GlobalTheory.MomT.CosetSum.lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:40:28.161006+00:00
 -- url     : https://prove2.me/theorems/380cdc13-b0af-5872-b5d4-0ce16d18ee7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_53.Thm_GlobalTheory_LoopC_GlueCount_glue_eq_of_sub_mem
 -- name    : GlobalTheory.LoopC.GlueCount.glue_eq_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:48:38.209782+00:00
 -- url     : https://prove2.me/theorems/1b530a6f-e871-5319-be41-423b2d7d9bd8

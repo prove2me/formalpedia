@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a2.Thm_GlobalTheory_QLog_hasPeriod_integral
 -- name    : GlobalTheory.QLog.hasPeriod_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:22:11.482466+00:00
 -- url     : https://prove2.me/theorems/b3a22bb3-e364-5ac5-a268-12b36dd77a77

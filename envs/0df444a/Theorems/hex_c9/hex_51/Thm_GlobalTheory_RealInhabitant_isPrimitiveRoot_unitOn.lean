@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_51.Thm_GlobalTheory_RealInhabitant_isPrimitiveRoot_unitOn
 -- name    : GlobalTheory.RealInhabitant.isPrimitiveRoot_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:45.62453+00:00
 -- url     : https://prove2.me/theorems/c951dd4e-9306-5e86-8011-1bac20d1c5fc

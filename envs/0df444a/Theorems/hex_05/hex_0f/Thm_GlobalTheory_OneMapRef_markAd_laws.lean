@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0f.Thm_GlobalTheory_OneMapRef_markAd_laws
 -- name    : GlobalTheory.OneMapRef.markAd_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:16:44.154341+00:00
 -- url     : https://prove2.me/theorems/050fa902-3e4c-5370-af5d-82972f2b3d2e

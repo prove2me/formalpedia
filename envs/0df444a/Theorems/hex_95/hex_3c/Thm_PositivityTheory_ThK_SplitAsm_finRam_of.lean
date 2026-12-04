@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3c.Thm_PositivityTheory_ThK_SplitAsm_finRam_of
 -- name    : PositivityTheory.ThK.SplitAsm.finRam_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:15:46.483482+00:00
 -- url     : https://prove2.me/theorems/953cb143-6579-555f-b5d7-4e7e9d7253fa

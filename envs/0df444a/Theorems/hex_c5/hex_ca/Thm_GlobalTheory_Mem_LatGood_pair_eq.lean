@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ca.Thm_GlobalTheory_Mem_LatGood_pair_eq
 -- name    : GlobalTheory.Mem.LatGood.pair_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:41.956809+00:00
 -- url     : https://prove2.me/theorems/c5ca599b-a67f-515b-b5f7-2c795ad8e408

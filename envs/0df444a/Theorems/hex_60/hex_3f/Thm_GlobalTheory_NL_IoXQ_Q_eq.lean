@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3f.Thm_GlobalTheory_NL_IoXQ_Q_eq
 -- name    : GlobalTheory.NL.IoXQ.Q_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:29:56.723664+00:00
 -- url     : https://prove2.me/theorems/603f9586-66b3-51df-9796-c01879a6e8cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_GlobalTheory_T_exists_integral_coboundaryOne_congr_frobenius
 -- name    : GlobalTheory.T.exists_integral_coboundaryOne_congr_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:45.967581+00:00
 -- url     : https://prove2.me/theorems/ea3b778c-1a4c-5ba7-bffa-d7b48256e109

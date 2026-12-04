@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_34.Thm_GlobalTheory_PeakWeightLevi_deriv_zero_of_eqOn
 -- name    : GlobalTheory.PeakWeightLevi.deriv_zero_of_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:03.670327+00:00
 -- url     : https://prove2.me/theorems/12345b8c-abdb-5afb-8cdf-98091b0db2d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c9.Thm_GlobalTheory_LiftInt_natCast_lt_one
 -- name    : GlobalTheory.LiftInt.natCast_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:29.778479+00:00
 -- url     : https://prove2.me/theorems/33c98714-3f4a-5d18-aa04-35046946a5ea

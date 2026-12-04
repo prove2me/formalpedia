@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_67.Thm_GlobalTheory_Principalise_Model_regular_stalk
 -- name    : GlobalTheory.Principalise.Model.regular_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:01:32.843671+00:00
 -- url     : https://prove2.me/theorems/7e6761c3-edb2-522e-ab9d-b8a3084db05d

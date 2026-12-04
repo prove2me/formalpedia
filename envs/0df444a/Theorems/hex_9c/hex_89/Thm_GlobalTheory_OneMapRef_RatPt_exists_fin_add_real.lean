@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_89.Thm_GlobalTheory_OneMapRef_RatPt_exists_fin_add_real
 -- name    : GlobalTheory.OneMapRef.RatPt.exists_fin_add_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:54.860487+00:00
 -- url     : https://prove2.me/theorems/9c896e8d-ccd3-52ae-a081-32752c7d8b19

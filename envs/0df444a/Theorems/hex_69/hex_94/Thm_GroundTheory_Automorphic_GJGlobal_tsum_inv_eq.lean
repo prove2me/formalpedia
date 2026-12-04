@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_94.Thm_GroundTheory_Automorphic_GJGlobal_tsum_inv_eq
 -- name    : GroundTheory.Automorphic.GJGlobal.tsum_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:30.384635+00:00
 -- url     : https://prove2.me/theorems/69945727-b13c-5c2f-b9e5-d49f88c7141b

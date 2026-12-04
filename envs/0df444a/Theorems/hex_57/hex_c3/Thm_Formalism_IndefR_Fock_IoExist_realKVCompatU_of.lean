@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c3.Thm_Formalism_IndefR_Fock_IoExist_realKVCompatU_of
 -- name    : Formalism.IndefR.Fock.IoExist.realKVCompatU_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:56:50.155873+00:00
 -- url     : https://prove2.me/theorems/57c32d26-8620-5b9a-abd2-f6ba58290358

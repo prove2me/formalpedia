@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_73.Thm_GlobalTheory_Published_PolarizedPairModel_dualIsConjBy_line_iff
 -- name    : GlobalTheory.Published.PolarizedPairModel.dualIsConjBy_line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:04.808956+00:00
 -- url     : https://prove2.me/theorems/3d734a77-a4f5-5903-ba68-38c6da7988b3

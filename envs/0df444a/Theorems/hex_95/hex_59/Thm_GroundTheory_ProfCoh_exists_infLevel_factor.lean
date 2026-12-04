@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_59.Thm_GroundTheory_ProfCoh_exists_infLevel_factor
 -- name    : GroundTheory.ProfCoh.exists_infLevel_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:26.288482+00:00
 -- url     : https://prove2.me/theorems/95592468-6ba5-5d5f-a301-693589bcd45c

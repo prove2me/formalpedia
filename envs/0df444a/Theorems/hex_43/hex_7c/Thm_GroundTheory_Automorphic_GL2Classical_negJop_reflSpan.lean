@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7c.Thm_GroundTheory_Automorphic_GL2Classical_negJop_reflSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.negJop_reflSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:13:12.085026+00:00
 -- url     : https://prove2.me/theorems/437c3c1a-1d27-5ad1-8659-03d1117a1f90

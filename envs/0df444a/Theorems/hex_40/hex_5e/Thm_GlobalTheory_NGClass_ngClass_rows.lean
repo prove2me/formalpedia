@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5e.Thm_GlobalTheory_NGClass_ngClass_rows
 -- name    : GlobalTheory.NGClass.ngClass_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:39.15525+00:00
 -- url     : https://prove2.me/theorems/405e7ec5-ba89-5270-ac01-a7c1083dc086

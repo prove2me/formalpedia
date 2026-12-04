@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d6.Thm_GlobalTheory_BSP_TopBasis_mem_map_pow_iff
 -- name    : GlobalTheory.BSP.TopBasis.mem_map_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:16.415509+00:00
 -- url     : https://prove2.me/theorems/a4d6ecf7-c3ca-5af3-b427-075098d7329c

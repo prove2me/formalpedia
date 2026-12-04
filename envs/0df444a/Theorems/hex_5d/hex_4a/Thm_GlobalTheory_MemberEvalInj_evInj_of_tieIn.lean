@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4a.Thm_GlobalTheory_MemberEvalInj_evInj_of_tieIn
 -- name    : GlobalTheory.MemberEvalInj.evInj_of_tieIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:16:51.211613+00:00
 -- url     : https://prove2.me/theorems/5d4aeba3-0fba-54d7-bc5a-288a2c039657

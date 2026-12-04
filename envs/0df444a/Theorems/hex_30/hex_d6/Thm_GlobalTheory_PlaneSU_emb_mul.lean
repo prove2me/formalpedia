@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_GlobalTheory_PlaneSU_emb_mul
 -- name    : GlobalTheory.PlaneSU.emb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:31.914101+00:00
 -- url     : https://prove2.me/theorems/30d62b1f-01d4-54b0-ae54-3b154cf0e44f

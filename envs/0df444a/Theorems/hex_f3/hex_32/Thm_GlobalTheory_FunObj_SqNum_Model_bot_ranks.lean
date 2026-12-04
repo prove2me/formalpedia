@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_32.Thm_GlobalTheory_FunObj_SqNum_Model_bot_ranks
 -- name    : GlobalTheory.FunObj.SqNum.Model.bot_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:09.354265+00:00
 -- url     : https://prove2.me/theorems/f33295ba-08fb-574e-a0ef-72903c013111

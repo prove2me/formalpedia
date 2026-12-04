@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6c.Thm_GlobalTheory_Mem_SRe_KeepD_aT_keep
 -- name    : GlobalTheory.Mem.SRe.KeepD.aT_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:13:00.266608+00:00
 -- url     : https://prove2.me/theorems/b16c9d3a-ef60-5b52-b4fd-62f5683ac5b1

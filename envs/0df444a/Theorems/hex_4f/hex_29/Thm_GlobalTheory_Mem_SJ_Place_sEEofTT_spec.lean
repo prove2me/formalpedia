@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_29.Thm_GlobalTheory_Mem_SJ_Place_sEEofTT_spec
 -- name    : GlobalTheory.Mem.SJ.Place.sEEofTT_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:18:54.057181+00:00
 -- url     : https://prove2.me/theorems/4f299e63-4a3d-52aa-911c-41b43869d2af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8e.Thm_GlobalTheory_OSplitCore_mem_mul_of_mem
 -- name    : GlobalTheory.OSplitCore.mem_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:18.296105+00:00
 -- url     : https://prove2.me/theorems/7f8e0a56-1b7d-57a0-988f-5ff3afec4023

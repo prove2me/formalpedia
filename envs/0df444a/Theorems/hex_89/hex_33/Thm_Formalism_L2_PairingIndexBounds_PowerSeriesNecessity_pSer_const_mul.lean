@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_33.Thm_Formalism_L2_PairingIndexBounds_PowerSeriesNecessity_pSer_const_mul
 -- name    : Formalism.L2.PairingIndexBounds.PowerSeriesNecessity.pSer_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:28:59.878186+00:00
 -- url     : https://prove2.me/theorems/893391bd-64e0-5f32-adb7-8b5d58c0f481

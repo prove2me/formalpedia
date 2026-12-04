@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2b.Thm_GlobalTheory_T_exists_smooth_whittakerBump_adelicGL
 -- name    : GlobalTheory.T.exists_smooth_whittakerBump_adelicGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:02.548662+00:00
 -- url     : https://prove2.me/theorems/7c2b3b6a-6313-539e-96dd-1376de36da61

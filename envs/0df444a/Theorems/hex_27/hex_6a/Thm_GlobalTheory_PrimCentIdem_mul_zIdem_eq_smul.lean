@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6a.Thm_GlobalTheory_PrimCentIdem_mul_zIdem_eq_smul
 -- name    : GlobalTheory.PrimCentIdem.mul_zIdem_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:08.06305+00:00
 -- url     : https://prove2.me/theorems/276a1347-9484-5c69-8e5a-3c6e99e81e4d

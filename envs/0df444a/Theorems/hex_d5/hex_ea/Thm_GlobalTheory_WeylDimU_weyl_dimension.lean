@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ea.Thm_GlobalTheory_WeylDimU_weyl_dimension
 -- name    : GlobalTheory.WeylDimU.weyl_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:17:29.30165+00:00
 -- url     : https://prove2.me/theorems/d5eabdee-82f7-5441-9ca7-c9e4d07ad280

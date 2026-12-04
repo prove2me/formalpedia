@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_79.Thm_GlobalTheory_Mem_Col2_LevRead_tmul_one_mem
 -- name    : GlobalTheory.Mem.Col2.LevRead.tmul_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:16.927516+00:00
 -- url     : https://prove2.me/theorems/6179b4ea-2664-575b-9bd5-87b9407fbaf4

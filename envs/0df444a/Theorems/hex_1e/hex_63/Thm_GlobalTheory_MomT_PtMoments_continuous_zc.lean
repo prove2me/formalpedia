@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_63.Thm_GlobalTheory_MomT_PtMoments_continuous_zc
 -- name    : GlobalTheory.MomT.PtMoments.continuous_zc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:49.647801+00:00
 -- url     : https://prove2.me/theorems/1e63795d-9233-569b-8075-0eaf02e655a8

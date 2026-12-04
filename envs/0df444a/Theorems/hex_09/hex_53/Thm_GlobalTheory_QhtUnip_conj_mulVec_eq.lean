@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_53.Thm_GlobalTheory_QhtUnip_conj_mulVec_eq
 -- name    : GlobalTheory.QhtUnip.conj_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:21.448705+00:00
 -- url     : https://prove2.me/theorems/095373cd-8939-59cf-bd24-1c3557fba272

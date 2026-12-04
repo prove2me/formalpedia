@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_bc.Thm_GlobalTheory_UnifJets_jets
 -- name    : GlobalTheory.UnifJets.jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:48:20.900816+00:00
 -- url     : https://prove2.me/theorems/f5bc33e9-0a29-523c-9a1d-430bb0bb3d16

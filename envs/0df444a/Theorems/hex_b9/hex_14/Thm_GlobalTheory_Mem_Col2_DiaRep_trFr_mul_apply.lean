@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_14.Thm_GlobalTheory_Mem_Col2_DiaRep_trFr_mul_apply
 -- name    : GlobalTheory.Mem.Col2.DiaRep.trFr_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:04.807488+00:00
 -- url     : https://prove2.me/theorems/b9147537-851e-56d4-87ea-4f3447064fed

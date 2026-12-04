@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c6.Thm_GlobalTheory_KSplit_absPow_mul_of_ne_zero
 -- name    : GlobalTheory.KSplit.absPow_mul_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:47.377548+00:00
 -- url     : https://prove2.me/theorems/4cc69f53-1bae-5c45-8e22-2ff4c63254f1

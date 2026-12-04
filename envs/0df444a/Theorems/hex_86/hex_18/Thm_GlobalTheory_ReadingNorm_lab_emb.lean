@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_18.Thm_GlobalTheory_ReadingNorm_lab_emb
 -- name    : GlobalTheory.ReadingNorm.lab_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:24.346646+00:00
 -- url     : https://prove2.me/theorems/8618a823-cf61-5a8c-9f09-0916acd6b611

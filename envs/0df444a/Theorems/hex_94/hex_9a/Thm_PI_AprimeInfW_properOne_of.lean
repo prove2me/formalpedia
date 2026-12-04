@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9a.Thm_PI_AprimeInfW_properOne_of
 -- name    : PI.AprimeInfW.properOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:04.65465+00:00
 -- url     : https://prove2.me/theorems/949a05f6-da54-5388-a472-15087089a40e

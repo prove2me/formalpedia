@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ae.Thm_GlobalTheory_Mem_Col2_ClsZero_canon_idem
 -- name    : GlobalTheory.Mem.Col2.ClsZero.canon_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:38.653485+00:00
 -- url     : https://prove2.me/theorems/09ae434d-1543-5da8-b75a-126192ef0860

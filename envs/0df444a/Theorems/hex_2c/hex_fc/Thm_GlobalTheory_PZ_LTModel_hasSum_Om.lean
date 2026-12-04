@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fc.Thm_GlobalTheory_PZ_LTModel_hasSum_Om
 -- name    : GlobalTheory.PZ.LTModel.hasSum_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:09.163068+00:00
 -- url     : https://prove2.me/theorems/2cfcf829-7db1-5546-b6e1-06500d0a2482

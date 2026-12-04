@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a7.Thm_GlobalTheory_SqLift_sqLifting_of_noetherian
 -- name    : GlobalTheory.SqLift.sqLifting_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:08:44.289994+00:00
 -- url     : https://prove2.me/theorems/83a7d216-8a52-51c1-9ca7-476a53cc1e58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2e.Thm_GlobalTheory_inertiaThrough_of_isSubFam
 -- name    : GlobalTheory.inertiaThrough_of_isSubFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:12:50.650327+00:00
 -- url     : https://prove2.me/theorems/a82ee59d-ae89-4ec2-975c-23ecaad503b6

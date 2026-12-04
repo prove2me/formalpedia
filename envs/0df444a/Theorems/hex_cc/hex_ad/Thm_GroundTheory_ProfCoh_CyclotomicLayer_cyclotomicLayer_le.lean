@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ad.Thm_GroundTheory_ProfCoh_CyclotomicLayer_cyclotomicLayer_le
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.cyclotomicLayer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:42.244434+00:00
 -- url     : https://prove2.me/theorems/ccad1912-59da-5351-b8d2-5cb379dad731

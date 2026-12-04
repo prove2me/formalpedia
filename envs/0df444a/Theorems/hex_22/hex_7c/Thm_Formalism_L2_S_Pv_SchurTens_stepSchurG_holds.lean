@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7c.Thm_Formalism_L2_S_Pv_SchurTens_stepSchurG_holds
 -- name    : Formalism.L2.S.Pv.SchurTens.stepSchurG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:16:41.200951+00:00
 -- url     : https://prove2.me/theorems/227c07d4-c7ed-59f2-aca5-f2c4c03fe685

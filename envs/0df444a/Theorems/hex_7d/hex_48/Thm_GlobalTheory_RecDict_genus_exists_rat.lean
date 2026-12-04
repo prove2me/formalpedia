@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_48.Thm_GlobalTheory_RecDict_genus_exists_rat
 -- name    : GlobalTheory.RecDict.genus_exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:58.500872+00:00
 -- url     : https://prove2.me/theorems/7d484bd6-3df4-53c4-8098-dcfe70b32d26

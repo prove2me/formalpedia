@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5d.Thm_Formalism_L2_KerInert_MMOnb_InC_add
 -- name    : Formalism.L2.KerInert.MMOnb.InC_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:27.857861+00:00
 -- url     : https://prove2.me/theorems/e55dd4e4-a2c3-59b2-b74b-be0cc2bdcbe3

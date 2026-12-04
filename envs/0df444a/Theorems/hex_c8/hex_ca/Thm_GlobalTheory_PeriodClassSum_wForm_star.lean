@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ca.Thm_GlobalTheory_PeriodClassSum_wForm_star
 -- name    : GlobalTheory.PeriodClassSum.wForm_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:26.437569+00:00
 -- url     : https://prove2.me/theorems/c8ca58e4-b43a-509d-82e0-ff90530e9639

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_64.Thm_GlobalTheory_RowTest_Choice_FieldOK_valLL
 -- name    : GlobalTheory.RowTest.Choice.FieldOK.valLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:37:13.631485+00:00
 -- url     : https://prove2.me/theorems/6564fe5c-4248-5046-af71-3a08ae692a86

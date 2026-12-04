@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_31.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_toZModPow_degreeComponent_ne_zero
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_toZModPow_degreeComponent_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:07.221145+00:00
 -- url     : https://prove2.me/theorems/0031d176-3d3a-55e4-84ea-b2114ffbd474

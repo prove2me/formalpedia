@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cb.Thm_GlobalTheory_BCT_KapMul_mem_range_map
 -- name    : GlobalTheory.BCT.KapMul.mem_range_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:15.902512+00:00
 -- url     : https://prove2.me/theorems/33cbfc46-d4fc-5d9e-a3a5-88322d3ccecb

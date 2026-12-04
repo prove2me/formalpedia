@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a4.Thm_GlobalTheory_NLink_RowA_two_eA_le
 -- name    : GlobalTheory.NLink.RowA.two_eA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:47.48762+00:00
 -- url     : https://prove2.me/theorems/f6a4d74a-1b23-5c76-af25-00570671b186

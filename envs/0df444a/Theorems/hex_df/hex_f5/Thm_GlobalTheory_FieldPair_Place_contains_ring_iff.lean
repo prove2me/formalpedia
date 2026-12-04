@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_FieldPair_Place_contains_ring_iff
 -- name    : GlobalTheory.FieldPair.Place.contains_ring_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:11:39.049402+00:00
 -- url     : https://prove2.me/theorems/dff5e64b-8943-57e7-aecc-e9c1cc836a4e

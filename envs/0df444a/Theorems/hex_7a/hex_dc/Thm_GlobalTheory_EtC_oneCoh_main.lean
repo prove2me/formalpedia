@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_dc.Thm_GlobalTheory_EtC_oneCoh_main
 -- name    : GlobalTheory.EtC.oneCoh_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:39.810707+00:00
 -- url     : https://prove2.me/theorems/7adcbc88-b3bd-5331-9b3d-41ca3aacd258

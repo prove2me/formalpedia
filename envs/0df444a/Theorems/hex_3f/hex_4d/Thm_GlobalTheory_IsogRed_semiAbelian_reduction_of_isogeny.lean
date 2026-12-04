@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4d.Thm_GlobalTheory_IsogRed_semiAbelian_reduction_of_isogeny
 -- name    : GlobalTheory.IsogRed.semiAbelian_reduction_of_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:31.213115+00:00
 -- url     : https://prove2.me/theorems/3f4d16de-8152-5af6-be4d-b87023bcbd78

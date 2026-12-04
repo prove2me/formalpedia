@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b2.Thm_GlobalTheory_TiltRootApprox_pow_pow_add_mul
 -- name    : GlobalTheory.TiltRootApprox.pow_pow_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:53.181813+00:00
 -- url     : https://prove2.me/theorems/6fb2a595-42e8-5a31-a385-c4e9be9e285c

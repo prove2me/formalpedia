@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bf.Thm_GlobalTheory_T_exists_adelic_whittaker_equivariant_bump_mirabolic
 -- name    : GlobalTheory.T.exists_adelic_whittaker_equivariant_bump_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:55.964728+00:00
 -- url     : https://prove2.me/theorems/b1bf2d78-15dd-5175-a7a6-940b6b092e5f

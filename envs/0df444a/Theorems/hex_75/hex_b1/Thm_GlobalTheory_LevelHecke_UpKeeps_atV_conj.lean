@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_GlobalTheory_LevelHecke_UpKeeps_atV_conj
 -- name    : GlobalTheory.LevelHecke.UpKeeps.atV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:11.942857+00:00
 -- url     : https://prove2.me/theorems/75b1d05f-76f7-5668-baaf-2f5712a6ec6a

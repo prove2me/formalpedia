@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3b.Thm_GlobalTheory_Mass_TotalMass_count_sets
 -- name    : GlobalTheory.Mass.TotalMass.count_sets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:24.784885+00:00
 -- url     : https://prove2.me/theorems/043be63b-3052-5965-a71f-5d0c8c0e535f

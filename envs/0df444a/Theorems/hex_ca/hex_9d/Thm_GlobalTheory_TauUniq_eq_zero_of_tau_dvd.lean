@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9d.Thm_GlobalTheory_TauUniq_eq_zero_of_tau_dvd
 -- name    : GlobalTheory.TauUniq.eq_zero_of_tau_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:37:26.665214+00:00
 -- url     : https://prove2.me/theorems/ca9d9e7f-b27f-536d-a703-9cef545cb391

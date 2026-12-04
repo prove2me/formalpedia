@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0c.Thm_PositivityTheory_SiegelWeilFormula_KLI_continuous_weight_factor_unitary
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.continuous_weight_factor_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:29.218955+00:00
 -- url     : https://prove2.me/theorems/c40c088a-9dca-5c0b-8136-9bd03225c8a1

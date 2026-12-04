@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_af.Thm_GlobalTheory_FieldPair_Place_ring_ne_top
 -- name    : GlobalTheory.FieldPair.Place.ring_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:30.215573+00:00
 -- url     : https://prove2.me/theorems/15af7ce0-aaf7-596e-a816-b85d2b64b7b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_40.Thm_GlobalTheory_PowGerm_FrameN_clause_iff
 -- name    : GlobalTheory.PowGerm.FrameN.clause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:09.411815+00:00
 -- url     : https://prove2.me/theorems/3b40b7c0-eeee-52fe-b475-308b0effb9d2

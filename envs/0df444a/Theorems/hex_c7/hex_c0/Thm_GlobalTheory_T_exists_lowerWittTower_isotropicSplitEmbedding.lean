@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c0.Thm_GlobalTheory_T_exists_lowerWittTower_isotropicSplitEmbedding
 -- name    : GlobalTheory.T.exists_lowerWittTower_isotropicSplitEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:05:02.817694+00:00
 -- url     : https://prove2.me/theorems/c7c05224-6102-5d26-a30c-c374d202fae5

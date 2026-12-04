@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_30.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_tauE_apply
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.tauE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:52.823638+00:00
 -- url     : https://prove2.me/theorems/f1304704-19b3-545d-93f4-7a6d554f5ca6

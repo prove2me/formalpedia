@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_35.Thm_GlobalTheory_PowerThickIso_exists_box_iso
 -- name    : GlobalTheory.PowerThickIso.exists_box_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:20.948879+00:00
 -- url     : https://prove2.me/theorems/4a353548-3e2a-5f06-abce-b1720f399f6a

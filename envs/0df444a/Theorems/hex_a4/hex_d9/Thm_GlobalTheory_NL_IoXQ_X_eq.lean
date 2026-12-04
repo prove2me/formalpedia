@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d9.Thm_GlobalTheory_NL_IoXQ_X_eq
 -- name    : GlobalTheory.NL.IoXQ.X_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:12.265494+00:00
 -- url     : https://prove2.me/theorems/a4d9f982-9331-50a9-b686-3d2196ec39f5

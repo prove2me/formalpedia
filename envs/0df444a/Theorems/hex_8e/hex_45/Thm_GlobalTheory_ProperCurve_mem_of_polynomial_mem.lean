@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_45.Thm_GlobalTheory_ProperCurve_mem_of_polynomial_mem
 -- name    : GlobalTheory.ProperCurve.mem_of_polynomial_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:42.140694+00:00
 -- url     : https://prove2.me/theorems/8e457761-3be4-575d-a65c-a9393ae50d60

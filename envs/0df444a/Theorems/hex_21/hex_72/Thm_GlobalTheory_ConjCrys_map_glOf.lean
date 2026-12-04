@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_72.Thm_GlobalTheory_ConjCrys_map_glOf
 -- name    : GlobalTheory.ConjCrys.map_glOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:53.042845+00:00
 -- url     : https://prove2.me/theorems/2172a54e-e062-5e67-b557-35891c871c16

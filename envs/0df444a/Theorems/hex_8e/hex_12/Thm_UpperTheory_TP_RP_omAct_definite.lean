@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_12.Thm_UpperTheory_TP_RP_omAct_definite
 -- name    : UpperTheory.TP.RP.omAct_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:29.256725+00:00
 -- url     : https://prove2.me/theorems/8e129c7b-d0e0-5e71-99ef-a99442640e22

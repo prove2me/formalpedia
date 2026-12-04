@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_62.Thm_GlobalTheory_T_ramificationJumpSum_mono_of_le
 -- name    : GlobalTheory.T.ramificationJumpSum_mono_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:12.225751+00:00
 -- url     : https://prove2.me/theorems/0c62e723-7de9-5cb6-848a-6f1b5861b832

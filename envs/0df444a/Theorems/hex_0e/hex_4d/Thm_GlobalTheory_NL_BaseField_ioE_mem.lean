@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4d.Thm_GlobalTheory_NL_BaseField_ioE_mem
 -- name    : GlobalTheory.NL.BaseField.ioE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:40.381273+00:00
 -- url     : https://prove2.me/theorems/0e4d482d-32bf-5df9-9d39-85b3ccb5257a

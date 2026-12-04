@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_eb.Thm_GlobalTheory_CurveNbhdKill_onePoint
 -- name    : GlobalTheory.CurveNbhdKill.onePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:38:19.947323+00:00
 -- url     : https://prove2.me/theorems/46eba555-d92e-57f5-bdbd-0bd6f4ec0f99

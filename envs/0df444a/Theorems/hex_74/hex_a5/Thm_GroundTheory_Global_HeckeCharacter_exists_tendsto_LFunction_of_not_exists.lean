@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a5.Thm_GroundTheory_Global_HeckeCharacter_exists_tendsto_LFunction_of_not_exists
 -- name    : GroundTheory.Global.HeckeCharacter.exists_tendsto_LFunction_of_not_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:09:26.20717+00:00
 -- url     : https://prove2.me/theorems/74a5cd7e-17c8-530e-91e2-1f9b77e0e4e4

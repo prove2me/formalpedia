@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cb.Thm_GroundTheory_Global_Elliptic_weierstrassP_scale
 -- name    : GroundTheory.Global.Elliptic.weierstrassP_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:22.730301+00:00
 -- url     : https://prove2.me/theorems/e2cbcb01-3294-5387-85dc-7d844b57f3bb

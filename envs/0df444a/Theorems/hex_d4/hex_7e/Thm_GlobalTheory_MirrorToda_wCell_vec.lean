@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7e.Thm_GlobalTheory_MirrorToda_wCell_vec
 -- name    : GlobalTheory.MirrorToda.wCell_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:05.376837+00:00
 -- url     : https://prove2.me/theorems/d47e9c58-6c54-540f-9cee-db9dc54dadfc

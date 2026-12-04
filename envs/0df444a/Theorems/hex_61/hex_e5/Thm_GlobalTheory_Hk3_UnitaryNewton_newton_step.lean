@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e5.Thm_GlobalTheory_Hk3_UnitaryNewton_newton_step
 -- name    : GlobalTheory.Hk3.UnitaryNewton.newton_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:40.728482+00:00
 -- url     : https://prove2.me/theorems/61e5b544-f28b-5787-9ccd-a13de13a1ac6

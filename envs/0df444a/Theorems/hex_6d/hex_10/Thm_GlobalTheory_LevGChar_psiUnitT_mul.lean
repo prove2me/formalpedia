@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_10.Thm_GlobalTheory_LevGChar_psiUnitT_mul
 -- name    : GlobalTheory.LevGChar.psiUnitT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:18.786001+00:00
 -- url     : https://prove2.me/theorems/6d1091fc-acf4-5522-9cf2-a8915fc437b3

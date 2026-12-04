@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e4.Thm_GlobalTheory_ArcSectionValue_section_value
 -- name    : GlobalTheory.ArcSectionValue.section_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:36:57.66172+00:00
 -- url     : https://prove2.me/theorems/62e47032-805b-5582-8e99-a7e94684adf6

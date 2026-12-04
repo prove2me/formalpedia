@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_50.Thm_GroundTheory_ProfCoh_compactTransport_compactToGlobal
 -- name    : GroundTheory.ProfCoh.compactTransport_compactToGlobal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:08.200406+00:00
 -- url     : https://prove2.me/theorems/0950dcae-72b2-59c7-9f5f-0f80e21f950b

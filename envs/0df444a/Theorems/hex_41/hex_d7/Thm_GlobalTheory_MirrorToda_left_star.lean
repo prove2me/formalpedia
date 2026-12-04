@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_GlobalTheory_MirrorToda_left_star
 -- name    : GlobalTheory.MirrorToda.left_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:39.461672+00:00
 -- url     : https://prove2.me/theorems/41d7aa69-a743-519e-a30e-1d34c8c04279

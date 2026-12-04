@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ef.Thm_GlobalTheory_QLog_IntAdd_eq_zero_of_cob1_eq_zero
 -- name    : GlobalTheory.QLog.IntAdd.eq_zero_of_cob1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:30:04.302134+00:00
 -- url     : https://prove2.me/theorems/e6ef0c11-9ea0-5029-8e3e-0f077666fa0c

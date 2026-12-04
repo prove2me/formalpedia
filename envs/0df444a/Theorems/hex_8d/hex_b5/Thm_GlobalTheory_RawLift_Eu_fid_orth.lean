@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b5.Thm_GlobalTheory_RawLift_Eu_fid_orth
 -- name    : GlobalTheory.RawLift.Eu.fid_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:26.029713+00:00
 -- url     : https://prove2.me/theorems/8db5eeb3-2c4d-50b5-9f90-7b9c11e3d9e5

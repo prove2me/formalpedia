@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d9.Thm_GlobalTheory_LamT_LocGen_stalk_of_isoMaps
 -- name    : GlobalTheory.LamT.LocGen.stalk_of_isoMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:15.257483+00:00
 -- url     : https://prove2.me/theorems/f2d967f7-0235-5d6e-b56a-c6e5e81594c5

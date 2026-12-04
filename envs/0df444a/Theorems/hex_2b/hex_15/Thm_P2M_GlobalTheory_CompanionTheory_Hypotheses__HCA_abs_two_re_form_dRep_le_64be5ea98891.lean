@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_15.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_abs_two_re_form_dRep_le_64be5ea98891
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_abs_two_re_form_dRep_le_64be5ea98891
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:04:47.553485+00:00
 -- url     : https://prove2.me/theorems/2b15981c-0722-5daa-91d6-467dfd05dcb4

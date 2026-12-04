@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e9.Thm_GlobalTheory_CompanionTheory_BKDim_finrank_H1fV
 -- name    : GlobalTheory.CompanionTheory.BKDim.finrank_H1fV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:55:03.913515+00:00
 -- url     : https://prove2.me/theorems/f7e90f20-9d3c-5739-b562-ec9314322e14

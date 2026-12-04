@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f5.Thm_GlobalTheory_Orb_hasQuotInt_tensor
 -- name    : GlobalTheory.Orb.hasQuotInt_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:06.108264+00:00
 -- url     : https://prove2.me/theorems/88f5e75a-a5ab-59e8-bcb5-17c81154a7af

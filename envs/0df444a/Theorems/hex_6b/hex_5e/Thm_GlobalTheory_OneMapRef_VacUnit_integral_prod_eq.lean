@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_GlobalTheory_OneMapRef_VacUnit_integral_prod_eq
 -- name    : GlobalTheory.OneMapRef.VacUnit.integral_prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:57.067794+00:00
 -- url     : https://prove2.me/theorems/6b5e7550-3caf-5c29-ab73-1e093ca32b48

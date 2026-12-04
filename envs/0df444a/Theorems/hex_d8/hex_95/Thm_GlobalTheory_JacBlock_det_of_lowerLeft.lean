@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_95.Thm_GlobalTheory_JacBlock_det_of_lowerLeft
 -- name    : GlobalTheory.JacBlock.det_of_lowerLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:05.109119+00:00
 -- url     : https://prove2.me/theorems/d89504d2-d1a1-50c1-98a2-db51dc988131

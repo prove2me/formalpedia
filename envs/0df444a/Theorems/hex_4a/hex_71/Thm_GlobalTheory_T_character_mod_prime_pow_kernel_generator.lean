@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_71.Thm_GlobalTheory_T_character_mod_prime_pow_kernel_generator
 -- name    : GlobalTheory.T.character_mod_prime_pow_kernel_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:55.579037+00:00
 -- url     : https://prove2.me/theorems/4a718ab0-72b8-5e2f-8ff4-389b2d7987ee

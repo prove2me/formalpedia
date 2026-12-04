@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_90.Thm_GlobalTheory_Mem_GroupLoc_Crt_g_not_mem_sq
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.g_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:37.142999+00:00
 -- url     : https://prove2.me/theorems/8a908461-37d4-5615-b79b-eb1cdbca8827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmP_exists_om
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmP.exists_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:20.393701+00:00
 -- url     : https://prove2.me/theorems/5192c9cf-96f5-56a5-b347-9d79a031fa20

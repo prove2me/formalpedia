@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_dc.Thm_GlobalTheory_RemoveBlock_low_below
 -- name    : GlobalTheory.RemoveBlock.low_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:00.034989+00:00
 -- url     : https://prove2.me/theorems/b2dc8651-117c-5d60-acdd-4b29c769e0a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8d.Thm_PositivityTheory_ThKEst_W_evI_add
 -- name    : PositivityTheory.ThKEst.W.evI_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:24:32.166607+00:00
 -- url     : https://prove2.me/theorems/868d3390-fa36-5f3d-b1a8-ca766e836009

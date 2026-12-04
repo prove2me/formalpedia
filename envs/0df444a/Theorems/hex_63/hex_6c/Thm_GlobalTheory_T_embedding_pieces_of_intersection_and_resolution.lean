@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6c.Thm_GlobalTheory_T_embedding_pieces_of_intersection_and_resolution
 -- name    : GlobalTheory.T.embedding_pieces_of_intersection_and_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:30.692363+00:00
 -- url     : https://prove2.me/theorems/636c86bd-a93b-59fb-97f7-9e8a5f4d9f65

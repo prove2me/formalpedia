@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a2.Thm_GlobalTheory_DegCnt_omSum_sameDat_le
 -- name    : GlobalTheory.DegCnt.omSum_sameDat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:46:38.392031+00:00
 -- url     : https://prove2.me/theorems/e9a256d6-07cd-5796-9e36-ae327ccee778

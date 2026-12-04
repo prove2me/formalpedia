@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b8.Thm_GlobalTheory_RigPullExp_val_rigT
 -- name    : GlobalTheory.RigPullExp.val_rigT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:24.970737+00:00
 -- url     : https://prove2.me/theorems/f3b8a699-cf1b-5533-af05-07a5d443cd3b

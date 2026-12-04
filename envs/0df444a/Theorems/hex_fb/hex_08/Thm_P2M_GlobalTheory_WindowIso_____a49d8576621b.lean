@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_08.Thm_P2M_GlobalTheory_WindowIso_____a49d8576621b
 -- name    : P2M_GlobalTheory_WindowIso_____a49d8576621b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:11.421562+00:00
 -- url     : https://prove2.me/theorems/fb08ac6a-8280-5845-a316-5f8684b3a381

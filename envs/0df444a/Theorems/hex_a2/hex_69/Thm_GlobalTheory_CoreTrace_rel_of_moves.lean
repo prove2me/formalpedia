@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_69.Thm_GlobalTheory_CoreTrace_rel_of_moves
 -- name    : GlobalTheory.CoreTrace.rel_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:00.617079+00:00
 -- url     : https://prove2.me/theorems/a2695624-cc10-586a-9c12-bcdb77b9a4ce

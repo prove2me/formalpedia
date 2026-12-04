@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5f.Thm_GlobalTheory_PMon_Ram_upperRamificationGroup_one_eq_top_of_exponent
 -- name    : GlobalTheory.PMon.Ram.upperRamificationGroup_one_eq_top_of_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:46.541847+00:00
 -- url     : https://prove2.me/theorems/465f4a9d-478c-5610-85df-94572aff3f4d

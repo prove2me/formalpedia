@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_42.Thm_GroundTheory_Arith_SchemeCoh_exists_mem_basicOpen_of_not_mem_closedFibre
 -- name    : GroundTheory.Arith.SchemeCoh.exists_mem_basicOpen_of_not_mem_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:35.614479+00:00
 -- url     : https://prove2.me/theorems/5b429ec4-a0e0-54e9-8f2f-9d615668d0eb

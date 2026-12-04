@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_29.Thm_GlobalTheory_PsiOp_psi_single
 -- name    : GlobalTheory.PsiOp.psi_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:11.085736+00:00
 -- url     : https://prove2.me/theorems/0f29e06b-854f-5082-ba60-0187464203a3

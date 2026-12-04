@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bc.Thm_GlobalTheory_PlaceComponent_mat_ext_ext_map
 -- name    : GlobalTheory.PlaceComponent.mat_ext_ext_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:38.732483+00:00
 -- url     : https://prove2.me/theorems/d5bcca87-b0ec-554f-b562-bbcfd9700932

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7c.Thm_GlobalTheory_NL_CompD_coords_surj
 -- name    : GlobalTheory.NL.CompD.coords_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:22.479662+00:00
 -- url     : https://prove2.me/theorems/bf7c339c-477d-50ac-b34c-80c8f37adc28

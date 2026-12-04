@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c8.Thm_GlobalTheory_BaseVacuum_prod_blk_inter
 -- name    : GlobalTheory.BaseVacuum.prod_blk_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:59:09.720476+00:00
 -- url     : https://prove2.me/theorems/24c8fee8-c5a7-5f56-9d6b-394a2771ae5b

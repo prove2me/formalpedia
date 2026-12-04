@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d9.Thm_GlobalTheory_EtC_OneCoh_dies_on_etale_with_point
 -- name    : GlobalTheory.EtC.OneCoh.dies_on_etale_with_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:04.301275+00:00
 -- url     : https://prove2.me/theorems/a3d94056-593d-54e9-a8f9-58e10118e227

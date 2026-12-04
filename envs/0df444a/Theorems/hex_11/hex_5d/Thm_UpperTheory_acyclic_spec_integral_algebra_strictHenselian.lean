@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5d.Thm_UpperTheory_acyclic_spec_integral_algebra_strictHenselian
 -- name    : UpperTheory.acyclic_spec_integral_algebra_strictHenselian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:56:34.562936+00:00
 -- url     : https://prove2.me/theorems/115d603c-4124-5a3c-9fbb-07dc806e3201

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b5.Thm_Gp91_GlobalTheory_BesselNorm_norm_integral
 -- name    : Gp91.GlobalTheory.BesselNorm.norm_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:05:10.800208+00:00
 -- url     : https://prove2.me/theorems/e6b5ab0e-dc88-50ae-a2a3-63a854d6c9dc

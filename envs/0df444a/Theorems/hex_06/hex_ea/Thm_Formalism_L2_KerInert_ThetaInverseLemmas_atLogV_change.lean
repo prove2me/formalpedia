@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ea.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_atLogV_change
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.atLogV_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:14.289561+00:00
 -- url     : https://prove2.me/theorems/06eadefc-3cd4-563c-b18e-56c48eb6b33e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_82.Thm_GlobalTheory_PSer_lamsum
 -- name    : GlobalTheory.PSer.lamsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:57.93183+00:00
 -- url     : https://prove2.me/theorems/9982b612-ad97-5fa1-ad87-62308ecadab4

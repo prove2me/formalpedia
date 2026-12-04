@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_76.Thm_GlobalTheory_Mem_Col2_IdxEx_LocMatch_red_conj
 -- name    : GlobalTheory.Mem.Col2.IdxEx.LocMatch.red_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:48.364682+00:00
 -- url     : https://prove2.me/theorems/29767347-a7a8-5e1b-90d7-c1211d81ecd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_78.Thm_GlobalTheory_LowerHeckeCount_preLat_inv_le
 -- name    : GlobalTheory.LowerHeckeCount.preLat_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:54.889946+00:00
 -- url     : https://prove2.me/theorems/5a783a84-ed39-5a28-a187-eb8ecafa1782

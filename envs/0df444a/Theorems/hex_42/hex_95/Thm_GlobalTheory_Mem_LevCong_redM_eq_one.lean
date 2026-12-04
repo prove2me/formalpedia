@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_95.Thm_GlobalTheory_Mem_LevCong_redM_eq_one
 -- name    : GlobalTheory.Mem.LevCong.redM_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:04.406192+00:00
 -- url     : https://prove2.me/theorems/42953858-2765-5193-bf72-765d5c273813

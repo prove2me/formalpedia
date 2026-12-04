@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_db.Thm_PositivityTheory_ThKEnd_Cusp_LocB_move
 -- name    : PositivityTheory.ThKEnd.Cusp.LocB.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:20.33151+00:00
 -- url     : https://prove2.me/theorems/22db9d49-6abf-5ef3-9050-f9769765f1df

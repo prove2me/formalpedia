@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_Formalism_MainNotions_N_Ln17_PCutBoundRep_RepVV_iter
 -- name    : Formalism.MainNotions.N.Ln17.PCutBoundRep.RepVV_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:32:18.496016+00:00
 -- url     : https://prove2.me/theorems/03d8ac7a-6645-507d-ac7b-21228d0a65f4

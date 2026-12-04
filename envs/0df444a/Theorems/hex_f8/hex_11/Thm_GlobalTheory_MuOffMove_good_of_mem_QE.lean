@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_GlobalTheory_MuOffMove_good_of_mem_QE
 -- name    : GlobalTheory.MuOffMove.good_of_mem_QE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:25.649411+00:00
 -- url     : https://prove2.me/theorems/f811d538-d968-59c5-88b4-325c171e880d

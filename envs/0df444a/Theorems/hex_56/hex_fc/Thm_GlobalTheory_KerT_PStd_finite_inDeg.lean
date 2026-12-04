@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fc.Thm_GlobalTheory_KerT_PStd_finite_inDeg
 -- name    : GlobalTheory.KerT.PStd.finite_inDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:21.205348+00:00
 -- url     : https://prove2.me/theorems/56fca59d-a661-5df8-9877-f217d079d83a

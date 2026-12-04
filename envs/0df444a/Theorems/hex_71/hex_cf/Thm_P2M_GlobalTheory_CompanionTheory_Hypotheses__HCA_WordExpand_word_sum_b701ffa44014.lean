@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cf.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_sum_b701ffa44014
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_sum_b701ffa44014
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:04:07.088477+00:00
 -- url     : https://prove2.me/theorems/71cfa6f5-b9ab-5270-b9dd-f1e11bf26113

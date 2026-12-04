@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_Mem_R3_Dat_muOf_res
 -- name    : GlobalTheory.Mem.R3.Dat.muOf_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:15:48.474974+00:00
 -- url     : https://prove2.me/theorems/f4e231d4-f6d6-5eb4-af92-ed8fb3d05ddc

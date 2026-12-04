@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_cb.Thm_GlobalTheory_DatumJets_HidaSetting_typePrimeBadPrimesLevelsHypotheses_proof
 -- name    : GlobalTheory.DatumJets.HidaSetting.typePrimeBadPrimesLevelsHypotheses_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:34.557692+00:00
 -- url     : https://prove2.me/theorems/f3cb6fad-7fe1-5f90-b46f-ca898bab0ba2

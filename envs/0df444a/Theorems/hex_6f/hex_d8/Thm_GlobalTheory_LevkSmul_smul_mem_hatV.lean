@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d8.Thm_GlobalTheory_LevkSmul_smul_mem_hatV
 -- name    : GlobalTheory.LevkSmul.smul_mem_hatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:06.140488+00:00
 -- url     : https://prove2.me/theorems/6fd868c3-0284-51db-b1e9-532fa2762989

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cd.Thm_GlobalTheory_LogResCurv_pshOff_of_isPsh
 -- name    : GlobalTheory.LogResCurv.pshOff_of_isPsh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:06.823912+00:00
 -- url     : https://prove2.me/theorems/8dcd3eae-df9c-5b52-8812-940edae28631

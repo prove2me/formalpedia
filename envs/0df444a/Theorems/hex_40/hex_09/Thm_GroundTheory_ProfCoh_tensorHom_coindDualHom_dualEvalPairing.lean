@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_09.Thm_GroundTheory_ProfCoh_tensorHom_coindDualHom_dualEvalPairing
 -- name    : GroundTheory.ProfCoh.tensorHom_coindDualHom_dualEvalPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:47:58.417803+00:00
 -- url     : https://prove2.me/theorems/40095e45-3dbe-5e64-ba47-c5d635bd257e

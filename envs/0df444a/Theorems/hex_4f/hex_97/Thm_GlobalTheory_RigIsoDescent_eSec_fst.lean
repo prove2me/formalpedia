@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_97.Thm_GlobalTheory_RigIsoDescent_eSec_fst
 -- name    : GlobalTheory.RigIsoDescent.eSec_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:42.629533+00:00
 -- url     : https://prove2.me/theorems/4f97e320-8077-5584-8057-2cf9628ee702

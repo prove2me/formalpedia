@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e0.Thm_GlobalTheory_Published_PolarizedPairModel_polarizedPair_line_iff
 -- name    : GlobalTheory.Published.PolarizedPairModel.polarizedPair_line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:50.566699+00:00
 -- url     : https://prove2.me/theorems/4be0f67e-8d90-5aab-87e8-ca41dfc34f72

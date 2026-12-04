@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7f.Thm_PositivityTheory_ThKCT_SchI_taylor
 -- name    : PositivityTheory.ThKCT.SchI.taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:49:55.302156+00:00
 -- url     : https://prove2.me/theorems/497f4206-db3c-5c00-8d48-180bb6de44f4

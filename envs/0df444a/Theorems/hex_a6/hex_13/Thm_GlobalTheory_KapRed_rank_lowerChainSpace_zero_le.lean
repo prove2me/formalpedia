@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_GlobalTheory_KapRed_rank_lowerChainSpace_zero_le
 -- name    : GlobalTheory.KapRed.rank_lowerChainSpace_zero_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:43.717224+00:00
 -- url     : https://prove2.me/theorems/a613c449-923f-580b-967e-1017e9deb249

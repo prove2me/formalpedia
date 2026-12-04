@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_18.Thm_GlobalTheory_QPosCompare_tw_map_sub
 -- name    : GlobalTheory.QPosCompare.tw_map_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:33.86891+00:00
 -- url     : https://prove2.me/theorems/c118c839-0338-598b-8287-30c3625f02c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_48.Thm_GlobalTheory_KerT_UK_sum_ite_unique
 -- name    : GlobalTheory.KerT.UK.sum_ite_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:41.846489+00:00
 -- url     : https://prove2.me/theorems/be489e40-b5c2-52d2-adff-59d4fe13c1f2

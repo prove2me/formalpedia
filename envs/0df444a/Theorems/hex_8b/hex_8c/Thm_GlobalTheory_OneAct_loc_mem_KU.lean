@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8c.Thm_GlobalTheory_OneAct_loc_mem_KU
 -- name    : GlobalTheory.OneAct.loc_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:04.681608+00:00
 -- url     : https://prove2.me/theorems/8b8c80ee-0add-5c46-8128-9a5031eebc8b

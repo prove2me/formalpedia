@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9a.Thm_GlobalTheory_SecTensor_isLocalizedModule_chartLoc
 -- name    : GlobalTheory.SecTensor.isLocalizedModule_chartLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:40:59.736201+00:00
 -- url     : https://prove2.me/theorems/c69aac11-97d1-59cf-8ab0-970da526d545

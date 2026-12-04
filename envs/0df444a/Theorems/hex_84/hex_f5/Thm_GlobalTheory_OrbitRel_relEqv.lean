@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f5.Thm_GlobalTheory_OrbitRel_relEqv
 -- name    : GlobalTheory.OrbitRel.relEqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:14.88648+00:00
 -- url     : https://prove2.me/theorems/84f599d0-74a4-5f58-8d1f-f9bf91d9ed3e

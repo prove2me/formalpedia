@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_56.Thm_GlobalTheory_LeviCut_RankTwoProof_coef_succ_mul
 -- name    : GlobalTheory.LeviCut.RankTwoProof.coef_succ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:17.128866+00:00
 -- url     : https://prove2.me/theorems/d956a2af-d746-547d-abb4-539d31769ec2

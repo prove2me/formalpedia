@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_40.Thm_GlobalTheory_LabLaws_natDegree_lab_le
 -- name    : GlobalTheory.LabLaws.natDegree_lab_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.858382+00:00
 -- url     : https://prove2.me/theorems/cc40b972-f253-534e-a9f6-b7c10e59611d

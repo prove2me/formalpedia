@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_be.Thm_GlobalTheory_Mem_Col2_TC_ChiOffQ_cutL_mem
 -- name    : GlobalTheory.Mem.Col2.TC.ChiOffQ.cutL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:16:55.985306+00:00
 -- url     : https://prove2.me/theorems/96bea332-3a3d-5129-9d95-a67153fc3540

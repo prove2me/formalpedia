@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_GlobalTheory_RankOneReduction_eq_unit_mul_pow
 -- name    : GlobalTheory.RankOneReduction.eq_unit_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:19.175494+00:00
 -- url     : https://prove2.me/theorems/d20475d4-25ff-50ab-9549-39dc5f195bd7

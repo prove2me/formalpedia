@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4e.Thm_GlobalTheory_PSer_acris_cancel
 -- name    : GlobalTheory.PSer.acris_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:13.482204+00:00
 -- url     : https://prove2.me/theorems/ff4ed5f4-8dfa-545e-a01c-dbf9e0a75116

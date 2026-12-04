@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_48.Thm_GlobalTheory_PowJets_exists_position_basis
 -- name    : GlobalTheory.PowJets.exists_position_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:19.282943+00:00
 -- url     : https://prove2.me/theorems/6648b569-afbe-5cb3-9e9a-8a046ab8216a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e3.Thm_GlobalTheory_RowsOrb_Uniq_hnd
 -- name    : GlobalTheory.RowsOrb.Uniq.hnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:11.767758+00:00
 -- url     : https://prove2.me/theorems/dae346b4-6739-515c-825f-ef6626a05dec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_af.Thm_P2M_Formalism_BasicNotions_Examples__NZ_lenLoc_self_502529d966fb
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_lenLoc_self_502529d966fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:32.86524+00:00
 -- url     : https://prove2.me/theorems/90af9047-d1e7-5c7d-8795-b3e3eda28662

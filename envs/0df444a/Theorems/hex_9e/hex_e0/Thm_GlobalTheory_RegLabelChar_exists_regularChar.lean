@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e0.Thm_GlobalTheory_RegLabelChar_exists_regularChar
 -- name    : GlobalTheory.RegLabelChar.exists_regularChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:25.527465+00:00
 -- url     : https://prove2.me/theorems/9ee062d0-ace7-5583-8af1-56635d9d63e4

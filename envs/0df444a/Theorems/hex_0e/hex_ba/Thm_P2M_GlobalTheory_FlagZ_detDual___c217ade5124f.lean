@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ba.Thm_P2M_GlobalTheory_FlagZ_detDual___c217ade5124f
 -- name    : P2M_GlobalTheory_FlagZ_detDual___c217ade5124f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:27:49.255484+00:00
 -- url     : https://prove2.me/theorems/0eba1b71-3aa8-5609-ad83-63f12b3024ed

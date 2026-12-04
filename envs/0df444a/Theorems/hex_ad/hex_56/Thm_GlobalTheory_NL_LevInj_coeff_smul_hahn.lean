@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_56.Thm_GlobalTheory_NL_LevInj_coeff_smul_hahn
 -- name    : GlobalTheory.NL.LevInj.coeff_smul_hahn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:18.217426+00:00
 -- url     : https://prove2.me/theorems/ad56e401-04eb-50f2-86d2-464d2e65e3f2

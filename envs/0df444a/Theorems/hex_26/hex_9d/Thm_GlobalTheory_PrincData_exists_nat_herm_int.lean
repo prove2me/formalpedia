@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9d.Thm_GlobalTheory_PrincData_exists_nat_herm_int
 -- name    : GlobalTheory.PrincData.exists_nat_herm_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:25:23.406508+00:00
 -- url     : https://prove2.me/theorems/269dabfd-cb67-5cd3-a20e-bbb166d53237

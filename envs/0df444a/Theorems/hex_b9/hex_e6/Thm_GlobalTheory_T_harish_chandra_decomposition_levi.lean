@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e6.Thm_GlobalTheory_T_harish_chandra_decomposition_levi
 -- name    : GlobalTheory.T.harish_chandra_decomposition_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:20.999246+00:00
 -- url     : https://prove2.me/theorems/b9e62910-94ac-5b68-a69d-ec2f12da7b48

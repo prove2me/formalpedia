@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7c.Thm_CombOpt_MatroidPolytope_matchingIndep_isMatroid
 -- name    : CombOpt.MatroidPolytope.matchingIndep_isMatroid
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:09:49.05124+00:00
 -- url     : https://prove2.me/theorems/f07c3214-3430-481c-9055-154229c3032c

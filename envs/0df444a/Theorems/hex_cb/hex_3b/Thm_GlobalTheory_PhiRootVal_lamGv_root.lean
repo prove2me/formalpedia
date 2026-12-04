@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_GlobalTheory_PhiRootVal_lamGv_root
 -- name    : GlobalTheory.PhiRootVal.lamGv_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:23.235755+00:00
 -- url     : https://prove2.me/theorems/cb3b315a-1854-5919-8b45-30c349391cdb

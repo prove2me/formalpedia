@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1a.Thm_GroundTheory_ProfCoh_smulSubrepProj_smulSubrepIncl
 -- name    : GroundTheory.ProfCoh.smulSubrepProj_smulSubrepIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:37.375622+00:00
 -- url     : https://prove2.me/theorems/db1a3b7c-129c-5c24-8ec1-632bab12308f

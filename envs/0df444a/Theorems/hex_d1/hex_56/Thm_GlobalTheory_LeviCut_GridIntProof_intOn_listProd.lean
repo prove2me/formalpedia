@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_56.Thm_GlobalTheory_LeviCut_GridIntProof_intOn_listProd
 -- name    : GlobalTheory.LeviCut.GridIntProof.intOn_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:18.527864+00:00
 -- url     : https://prove2.me/theorems/d156897b-0ac3-5e7e-a468-7b0ff9e86689

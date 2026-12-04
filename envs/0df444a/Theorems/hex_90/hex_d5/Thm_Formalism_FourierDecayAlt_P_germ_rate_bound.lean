@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d5.Thm_Formalism_FourierDecayAlt_P_germ_rate_bound
 -- name    : Formalism.FourierDecayAlt.P.germ_rate_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:45.246851+00:00
 -- url     : https://prove2.me/theorems/90d558fb-8661-597e-9dc4-eec3ce6dcb45

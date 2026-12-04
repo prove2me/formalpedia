@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_56.Thm_GlobalTheory_PsCo_PcEF_exists_type
 -- name    : GlobalTheory.PsCo.PcEF.exists_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:06.939685+00:00
 -- url     : https://prove2.me/theorems/a1561429-aedc-52ad-acda-f7f257af026d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_98.Thm_GlobalTheory_IrrSplitSub_cong_conj
 -- name    : GlobalTheory.IrrSplitSub.cong_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:41.236356+00:00
 -- url     : https://prove2.me/theorems/7c98038a-687b-5fce-afe5-642290f255ba

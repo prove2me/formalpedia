@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9e.Thm_GlobalTheory_VacLoc_det_int
 -- name    : GlobalTheory.VacLoc.det_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:44:54.776597+00:00
 -- url     : https://prove2.me/theorems/289e5f9b-4610-5062-aefe-45fc1cf877e7

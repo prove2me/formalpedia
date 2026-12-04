@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5e.Thm_GlobalTheory_PMon_toMatrix_repOf
 -- name    : GlobalTheory.PMon.toMatrix_repOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:30.212905+00:00
 -- url     : https://prove2.me/theorems/8d5ebaa8-9d9b-5aaa-b5d2-03d21e974bfc

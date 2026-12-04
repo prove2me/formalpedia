@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_46.Thm_GlobalTheory_LatticeDescent_functional_of_tmul
 -- name    : GlobalTheory.LatticeDescent.functional_of_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:12.342957+00:00
 -- url     : https://prove2.me/theorems/0c469122-d6aa-529c-8f0c-bcd734221758

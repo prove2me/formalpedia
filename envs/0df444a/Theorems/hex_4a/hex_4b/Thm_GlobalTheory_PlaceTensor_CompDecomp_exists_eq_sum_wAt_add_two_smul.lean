@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4b.Thm_GlobalTheory_PlaceTensor_CompDecomp_exists_eq_sum_wAt_add_two_smul
 -- name    : GlobalTheory.PlaceTensor.CompDecomp.exists_eq_sum_wAt_add_two_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:04.94189+00:00
 -- url     : https://prove2.me/theorems/4a4b1099-0ee5-5458-90e8-6253db374b99

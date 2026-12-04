@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_62.Thm_GroundTheory_PAdicHodge_APFData_relNorm_eq_prod
 -- name    : GroundTheory.PAdicHodge.APFData.relNorm_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:53.614757+00:00
 -- url     : https://prove2.me/theorems/db620faf-7097-5c3b-b789-d37fe62cd8cb

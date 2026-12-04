@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_55.Thm_Formalism_L2_KerInert_ModelP_integral_add
 -- name    : Formalism.L2.KerInert.ModelP.integral_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:31:51.644411+00:00
 -- url     : https://prove2.me/theorems/4055c78a-1d8f-5d0a-bb2c-978ab041a077

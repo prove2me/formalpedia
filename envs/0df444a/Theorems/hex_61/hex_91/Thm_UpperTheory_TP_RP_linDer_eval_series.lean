@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_91.Thm_UpperTheory_TP_RP_linDer_eval_series
 -- name    : UpperTheory.TP.RP.linDer_eval_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:27.869407+00:00
 -- url     : https://prove2.me/theorems/61911933-5d2f-5a3b-8fb0-5cbf3ece1129

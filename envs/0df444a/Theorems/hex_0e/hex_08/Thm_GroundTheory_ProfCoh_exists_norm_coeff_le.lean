@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_08.Thm_GroundTheory_ProfCoh_exists_norm_coeff_le
 -- name    : GroundTheory.ProfCoh.exists_norm_coeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:23.299684+00:00
 -- url     : https://prove2.me/theorems/0e08e7bb-3ddb-5b9d-bd17-8603cb4dbf6d

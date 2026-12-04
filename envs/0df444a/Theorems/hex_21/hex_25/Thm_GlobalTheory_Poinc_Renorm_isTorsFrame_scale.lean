@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_25.Thm_GlobalTheory_Poinc_Renorm_isTorsFrame_scale
 -- name    : GlobalTheory.Poinc.Renorm.isTorsFrame_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:18.956633+00:00
 -- url     : https://prove2.me/theorems/2125da53-9bcf-5222-91d4-32fda7a5812c

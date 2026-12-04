@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1b.Thm_GlobalTheory_NL_RightExactKs_not_isUnit_l
 -- name    : GlobalTheory.NL.RightExactKs.not_isUnit_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:00.69434+00:00
 -- url     : https://prove2.me/theorems/991b591a-d0b9-518c-b1f2-1793b229b336

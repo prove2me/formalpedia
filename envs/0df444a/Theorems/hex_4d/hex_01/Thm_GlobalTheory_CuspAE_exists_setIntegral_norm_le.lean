@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_01.Thm_GlobalTheory_CuspAE_exists_setIntegral_norm_le
 -- name    : GlobalTheory.CuspAE.exists_setIntegral_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:22:47.755594+00:00
 -- url     : https://prove2.me/theorems/4d017145-043d-5baf-a3f9-b91de0650e5b

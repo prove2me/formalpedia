@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6a.Thm_GlobalTheory_Mass_MaxGenus_norm_onto
 -- name    : GlobalTheory.Mass.MaxGenus.norm_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:49.961138+00:00
 -- url     : https://prove2.me/theorems/346adbf3-c22f-5ad5-82e7-e2c53b69e544

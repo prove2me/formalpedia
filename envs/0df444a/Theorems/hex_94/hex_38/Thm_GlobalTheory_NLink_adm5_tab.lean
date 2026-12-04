@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_38.Thm_GlobalTheory_NLink_adm5_tab
 -- name    : GlobalTheory.NLink.adm5_tab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:22.854922+00:00
 -- url     : https://prove2.me/theorems/94381462-3517-5a28-93fa-dcec6f4be011

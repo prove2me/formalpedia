@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_01.Thm_P2M_GroundTheory_Global_pushPt_redU_liftPt__b751d2d46cad
 -- name    : P2M_GroundTheory_Global_pushPt_redU_liftPt__b751d2d46cad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:51:27.899653+00:00
 -- url     : https://prove2.me/theorems/bb01eaba-6420-50c4-ad7d-4388d8b0e42e

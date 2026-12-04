@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_82.Thm_GlobalTheory_UnipFrame_exists_unitary_frame_dual
 -- name    : GlobalTheory.UnipFrame.exists_unitary_frame_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:40:47.022377+00:00
 -- url     : https://prove2.me/theorems/39828abe-29dd-5500-a5cf-16dc742144c8

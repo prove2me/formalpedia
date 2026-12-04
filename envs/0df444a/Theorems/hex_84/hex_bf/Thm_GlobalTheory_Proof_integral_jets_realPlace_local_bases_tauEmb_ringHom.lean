@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_bf.Thm_GlobalTheory_Proof_integral_jets_realPlace_local_bases_tauEmb_ringHom
 -- name    : GlobalTheory.Proof.integral_jets_realPlace_local_bases.tauEmb_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:44.497802+00:00
 -- url     : https://prove2.me/theorems/84bf7a69-1d99-55eb-b8f2-885f7d8ce9e8

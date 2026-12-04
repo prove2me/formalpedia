@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_64.Thm_GroundTheory_ProfCoh_mem_sUnitsOf_of_pow_mem
 -- name    : GroundTheory.ProfCoh.mem_sUnitsOf_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:24.887623+00:00
 -- url     : https://prove2.me/theorems/b4647ef6-f075-5107-8341-8ddc89e2878f

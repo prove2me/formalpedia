@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1f.Thm_GlobalTheory_RawLift_FamSum_mem_GfC_of_fid
 -- name    : GlobalTheory.RawLift.FamSum.mem_GfC_of_fid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:46.597481+00:00
 -- url     : https://prove2.me/theorems/0c1ff00f-02b4-5394-8b45-e1ac99f1d1ad

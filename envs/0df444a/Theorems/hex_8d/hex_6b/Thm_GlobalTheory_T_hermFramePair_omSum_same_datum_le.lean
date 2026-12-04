@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6b.Thm_GlobalTheory_T_hermFramePair_omSum_same_datum_le
 -- name    : GlobalTheory.T.hermFramePair_omSum_same_datum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:38:54.740515+00:00
 -- url     : https://prove2.me/theorems/8d6b9d89-14a8-564f-8c6c-2b4138e9aa87

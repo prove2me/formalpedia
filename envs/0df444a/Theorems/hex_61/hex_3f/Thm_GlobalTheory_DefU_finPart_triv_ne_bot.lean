@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3f.Thm_GlobalTheory_DefU_finPart_triv_ne_bot
 -- name    : GlobalTheory.DefU.finPart_triv_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:32.691114+00:00
 -- url     : https://prove2.me/theorems/613fa220-c332-579a-87bb-d221721a6ba9

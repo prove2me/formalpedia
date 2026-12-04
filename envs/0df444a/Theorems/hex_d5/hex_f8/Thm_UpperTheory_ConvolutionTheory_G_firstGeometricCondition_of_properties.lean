@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_d5.hex_f8.Thm_UpperTheory_ConvolutionTheory_G_firstGeometricCondition_of_properties
+-- name    : UpperTheory.ConvolutionTheory.G.firstGeometricCondition_of_properties
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-04T12:28:26.211151+00:00
+-- url     : https://prove2.me/theorems/d5f82a4b-796e-50e7-a239-26bf803d8382
+-- title:
+--   G: first Geometric Condition of properties
+-- statement:
+--   The G construction uses the first Geometric Condition of properties property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/LocalGroupAnalysis/FirstGeometricConditionOfProperties.lean#L177-L195
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/LocalGroupAnalysis/FirstGeometricConditionOfProperties.lean#L177-L195
+
+import Definitions.hex_b6.hex_d7.Def_Development_WeilBound_RepresentationTheoryGL_TwistedFactors_SelmerRankBounds_EllipticityFromProductFormula
+import Definitions.hex_82.hex_5c.Def_GroundTheory_GlobalFields_IdeleGroups_GaloisOnAdeles_Action
+import Definitions.hex_c8.hex_1b.Def_GroundTheory_GlobalFields_IdeleGroups_GaloisOnAdeles_Places
+import Definitions.hex_0f.hex_0c.Def_Development_AutomorphicArithmetic_AdelicQuotients_OneLeHeightOffAndSubmultiplicative
+import Definitions.hex_f1.hex_52.Def_Development_AutomorphicArithmetic_AdelicQuotients_EqOneOfSmulPlaceEqOfCompletionMapSurjective
+import Definitions.hex_b7.hex_4d.Def_Development_AutomorphicArithmetic_AdelicQuotients_NormCoeffZeroDvdCharpolyLeInfinitePlace
+import Definitions.hex_de.hex_62.Def_Development_AutomorphicArithmetic_AdelicQuotients_NormCoeffZeroDvdCharpolyLeAdicCompletion
+import Definitions.hex_de.hex_d2.Def_Development_AutomorphicArithmetic_AdelicQuotients_OneLeMulHeightConstHeightOffPowOfSmallAtPlace
+import Definitions.hex_9f.hex_df.Def_Development_AutomorphicArithmetic_AdelicQuotients_NormCoeffZeroFactorCharpolyIwahoriDiagPowLe
+import Definitions.hex_65.hex_b6.Def_Development_AutomorphicArithmetic_AdelicQuotients_NormAlgebraMapBaseLeOneOfPlacesOver
+import Definitions.hex_4c.hex_e0.Def_Development_AutomorphicArithmetic_AdelicQuotients_TwNormConjDiagonalEqConjNormGL
+import Definitions.hex_1e.hex_7f.Def_Development_AutomorphicArithmetic_AdelicQuotients_CharpolyLocalAdelicConjDiagonalEq
+import Definitions.hex_48.hex_f3.Def_Development_AutomorphicArithmetic_AdelicQuotients_HeightOffMapGLGalAd
+import Definitions.hex_27.hex_ee.Def_Development_AutomorphicArithmetic_AdelicQuotients_FinAtMapGLGalAdMemIwahori
+import Definitions.hex_46.hex_ac.Def_Development_AutomorphicArithmetic_Foundations_Convolution_LocalGroupAnalysis_FirstGeometricConditionOfProperties
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Polynomial
+open GroundTheory.Automorphic GroundTheory.Automorphic.Reduction GroundTheory.Global GroundTheory.Global.SemiLocal GroundTheory.Global.AdeleBaseChange
+open PositivityTheory.Rg.Tf.Core PositivityTheory.Rg.Tf.Loc PositivityTheory.Rg.Tf.Geo
+open scoped NumberField.AdeleRing
+
+theorem UpperTheory.ConvolutionTheory.G.firstGeometricCondition_of_properties :
+    A1 → N5 → EllipticityFromProductFormula := by sorry

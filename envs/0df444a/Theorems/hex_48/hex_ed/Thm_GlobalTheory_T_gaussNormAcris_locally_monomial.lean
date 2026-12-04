@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ed.Thm_GlobalTheory_T_gaussNormAcris_locally_monomial
 -- name    : GlobalTheory.T.gaussNormAcris_locally_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:35:22.35637+00:00
 -- url     : https://prove2.me/theorems/48ededba-6140-505c-b236-1ad892a1d9c1

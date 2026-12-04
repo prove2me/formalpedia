@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_97.Thm_GlobalTheory_ReframeCompare_tanLin_of_combLinear
 -- name    : GlobalTheory.ReframeCompare.tanLin_of_combLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:52.66448+00:00
 -- url     : https://prove2.me/theorems/1397365e-91d6-5eb6-b065-326b75e663ed

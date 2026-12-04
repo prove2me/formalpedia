@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d3.Thm_GlobalTheory_PDivGroup_IdemSplit_bcMap_toLinearMap
 -- name    : GlobalTheory.PDivGroup.IdemSplit.bcMap_toLinearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:53.951625+00:00
 -- url     : https://prove2.me/theorems/93d35a3c-9f07-5920-bc23-7e4b477129b2

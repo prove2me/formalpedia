@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d4.Thm_GlobalTheory_PDiv_omega_finite_projective
 -- name    : GlobalTheory.PDiv.omega_finite_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T14:18:29.261266+00:00
 -- url     : https://prove2.me/theorems/37d4efb4-a411-49c7-afa1-6edab7f762d1

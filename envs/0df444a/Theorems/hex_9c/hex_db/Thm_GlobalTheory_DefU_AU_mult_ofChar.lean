@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_db.Thm_GlobalTheory_DefU_AU_mult_ofChar
 -- name    : GlobalTheory.DefU.AU.mult_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:10.974775+00:00
 -- url     : https://prove2.me/theorems/9cdbdef8-9839-58ae-a007-069713a571c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_51.Thm_GlobalTheory_AbsInert_absEv_inert
 -- name    : GlobalTheory.AbsInert.absEv_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:04:02.399936+00:00
 -- url     : https://prove2.me/theorems/db514429-6deb-5344-be56-06fe2f4ae8ed

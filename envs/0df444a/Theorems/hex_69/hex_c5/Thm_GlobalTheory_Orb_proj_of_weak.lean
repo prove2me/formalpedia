@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c5.Thm_GlobalTheory_Orb_proj_of_weak
 -- name    : GlobalTheory.Orb.proj_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:02.510762+00:00
 -- url     : https://prove2.me/theorems/69c591b9-6863-5bdc-bbe0-c6bb39ab6a0e

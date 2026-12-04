@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cc.Thm_GlobalTheory_Mem_LiftTheta_smul_bC
 -- name    : GlobalTheory.Mem.LiftTheta.smul_bC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:40.539204+00:00
 -- url     : https://prove2.me/theorems/d9cc03db-180c-5eba-b038-f38a45e25d10

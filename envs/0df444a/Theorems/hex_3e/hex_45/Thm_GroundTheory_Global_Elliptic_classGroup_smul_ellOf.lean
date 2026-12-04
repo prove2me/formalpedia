@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_45.Thm_GroundTheory_Global_Elliptic_classGroup_smul_ellOf
 -- name    : GroundTheory.Global.Elliptic.classGroup_smul_ellOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:47:01.741475+00:00
 -- url     : https://prove2.me/theorems/3e459bcc-a156-51ae-9008-60c780b6fa06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_53.Thm_Formalism_L2_SG_LsDatumB_rowsDatum_at
 -- name    : Formalism.L2.SG.LsDatumB.rowsDatum_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:15:34.983391+00:00
 -- url     : https://prove2.me/theorems/b7536e86-172a-59e2-a12f-30d9cbed3ebe

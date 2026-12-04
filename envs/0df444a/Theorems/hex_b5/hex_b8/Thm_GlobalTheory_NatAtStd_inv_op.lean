@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b8.Thm_GlobalTheory_NatAtStd_inv_op
 -- name    : GlobalTheory.NatAtStd.inv_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:18.225062+00:00
 -- url     : https://prove2.me/theorems/b5b8d893-78dd-54c0-a88f-ac491a42f733

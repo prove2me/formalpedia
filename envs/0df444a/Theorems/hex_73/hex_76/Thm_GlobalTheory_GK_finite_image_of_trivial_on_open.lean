@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_76.Thm_GlobalTheory_GK_finite_image_of_trivial_on_open
 -- name    : GlobalTheory.GK.finite_image_of_trivial_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:52.007848+00:00
 -- url     : https://prove2.me/theorems/7376f136-d7cc-5f2c-8177-c812ad1de2f9

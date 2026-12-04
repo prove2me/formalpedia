@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_86.Thm_GlobalTheory_LowRow_exists_covol_lowC
 -- name    : GlobalTheory.LowRow.exists_covol_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:06.389874+00:00
 -- url     : https://prove2.me/theorems/cf86bcde-152c-5018-bfe3-8447ccc58696

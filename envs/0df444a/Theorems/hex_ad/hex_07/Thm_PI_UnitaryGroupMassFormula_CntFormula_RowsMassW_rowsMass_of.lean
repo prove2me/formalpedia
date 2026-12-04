@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_07.Thm_PI_UnitaryGroupMassFormula_CntFormula_RowsMassW_rowsMass_of
 -- name    : PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.rowsMass_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:30:19.273008+00:00
 -- url     : https://prove2.me/theorems/ad0792a9-015a-5175-8702-1a102e5261e2

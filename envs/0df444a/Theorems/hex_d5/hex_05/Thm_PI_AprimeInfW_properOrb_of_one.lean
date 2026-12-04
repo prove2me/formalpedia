@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_05.Thm_PI_AprimeInfW_properOrb_of_one
 -- name    : PI.AprimeInfW.properOrb_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:30:45.546276+00:00
 -- url     : https://prove2.me/theorems/d5050ee8-79de-5a7e-a66c-973e8eab608c

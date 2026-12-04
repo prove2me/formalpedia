@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b7.Thm_GlobalTheory_PlacePair_comap_eq_iff
 -- name    : GlobalTheory.PlacePair.comap_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:51:28.100263+00:00
 -- url     : https://prove2.me/theorems/71b72519-d803-5310-a8c9-a6a61145caf8

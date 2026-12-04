@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_df.Thm_GlobalTheory_InertLocInj_loc_injective
 -- name    : GlobalTheory.InertLocInj.loc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:35.947487+00:00
 -- url     : https://prove2.me/theorems/fddf6c60-707c-50e3-ac73-2f3ec4050f15

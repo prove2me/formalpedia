@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_be.Thm_GlobalTheory_LeviOriginMargin_coeff_blk
 -- name    : GlobalTheory.LeviOriginMargin.coeff_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:32.001629+00:00
 -- url     : https://prove2.me/theorems/c0bee557-6009-55a5-8464-5032051f9e88

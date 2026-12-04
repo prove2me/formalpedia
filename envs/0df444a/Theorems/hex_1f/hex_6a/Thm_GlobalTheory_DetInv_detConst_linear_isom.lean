@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_GlobalTheory_DetInv_detConst_linear_isom
 -- name    : GlobalTheory.DetInv.detConst_linear_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:37:02.598799+00:00
 -- url     : https://prove2.me/theorems/1f6a81c3-9624-5f52-915c-09390d19b6b7

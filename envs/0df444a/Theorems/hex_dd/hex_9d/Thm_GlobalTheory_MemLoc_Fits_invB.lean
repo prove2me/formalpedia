@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9d.Thm_GlobalTheory_MemLoc_Fits_invB
 -- name    : GlobalTheory.MemLoc.Fits.invB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:05:44.848524+00:00
 -- url     : https://prove2.me/theorems/dd9de7a5-ea1b-5f80-81f9-f251c7af2112

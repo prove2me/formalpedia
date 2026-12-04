@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_23.Thm_GroundTheory_PAdicHodge_ACris_gal_smul_plus_def
 -- name    : GroundTheory.PAdicHodge.ACris.gal_smul_plus_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:45:23.495671+00:00
 -- url     : https://prove2.me/theorems/fe23b5ed-4573-592e-a786-a19984654c34

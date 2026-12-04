@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_55.Thm_GlobalTheory_T_open_evaluation_surjective
 -- name    : GlobalTheory.T.open_evaluation_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:05.351708+00:00
 -- url     : https://prove2.me/theorems/7855e6fe-8702-5966-be01-0976665f9a65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7b.Thm_GlobalTheory_LevelIndex_mul_inv_mem_UJ
 -- name    : GlobalTheory.LevelIndex.mul_inv_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:32:17.514522+00:00
 -- url     : https://prove2.me/theorems/597bece6-6817-5dca-b3e8-efb2c45b7209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9a.Thm_GlobalTheory_RayTopGalois_isGalois_of_isRayField_top
 -- name    : GlobalTheory.RayTopGalois.isGalois_of_isRayField_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:27:09.059603+00:00
 -- url     : https://prove2.me/theorems/889a807e-2cd6-5834-82b1-26c74115bc3e

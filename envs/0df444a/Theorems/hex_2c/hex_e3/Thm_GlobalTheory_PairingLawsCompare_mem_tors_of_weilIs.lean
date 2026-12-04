@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e3.Thm_GlobalTheory_PairingLawsCompare_mem_tors_of_weilIs
 -- name    : GlobalTheory.PairingLawsCompare.mem_tors_of_weilIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:16.026009+00:00
 -- url     : https://prove2.me/theorems/2ce3f5c3-9fe7-5103-9559-056d4a67e6cb

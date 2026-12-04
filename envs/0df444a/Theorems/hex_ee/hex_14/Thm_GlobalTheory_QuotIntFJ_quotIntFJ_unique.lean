@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_14.Thm_GlobalTheory_QuotIntFJ_quotIntFJ_unique
 -- name    : GlobalTheory.QuotIntFJ.quotIntFJ_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T19:12:45.149548+00:00
 -- url     : https://prove2.me/theorems/ee14995e-bb30-4deb-b4a0-60267d478a93

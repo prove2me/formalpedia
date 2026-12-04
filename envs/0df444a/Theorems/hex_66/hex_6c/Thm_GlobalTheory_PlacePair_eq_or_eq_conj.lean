@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6c.Thm_GlobalTheory_PlacePair_eq_or_eq_conj
 -- name    : GlobalTheory.PlacePair.eq_or_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:05.400116+00:00
 -- url     : https://prove2.me/theorems/666c8820-e97b-5186-a3c5-a84b623c86f3

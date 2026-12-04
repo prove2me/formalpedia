@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_56.Thm_GlobalTheory_AAUnitAway_locP_AA_and_primes_ne
 -- name    : GlobalTheory.AAUnitAway.locP_AA_and_primes_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:16:47.917148+00:00
 -- url     : https://prove2.me/theorems/7b56136e-db8c-5a82-aefe-ee8ddcfb0a24

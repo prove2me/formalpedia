@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d8.Thm_GlobalTheory_PsCo_PcEF_WeylCompactTorusIdentity_alg
 -- name    : GlobalTheory.PsCo.PcEF.WeylCompactTorusIdentity.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:29.424963+00:00
 -- url     : https://prove2.me/theorems/42d8c8e0-33d6-5050-bd68-161c4661b49c

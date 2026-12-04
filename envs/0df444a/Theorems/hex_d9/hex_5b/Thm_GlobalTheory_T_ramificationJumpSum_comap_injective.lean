@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5b.Thm_GlobalTheory_T_ramificationJumpSum_comap_injective
 -- name    : GlobalTheory.T.ramificationJumpSum_comap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:29.644483+00:00
 -- url     : https://prove2.me/theorems/d95b2136-8782-5584-b7c4-070f0f61471e

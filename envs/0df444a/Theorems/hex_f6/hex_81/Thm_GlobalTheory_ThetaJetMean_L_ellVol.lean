@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_81.Thm_GlobalTheory_ThetaJetMean_L_ellVol
 -- name    : GlobalTheory.ThetaJetMean.L_ellVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:58:03.418022+00:00
 -- url     : https://prove2.me/theorems/f68178a3-b564-52c2-9067-ee7ab67af051

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_51.Thm_GlobalTheory_QuadSignLocal_ncard_primesOver
 -- name    : GlobalTheory.QuadSignLocal.ncard_primesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:34:02.593796+00:00
 -- url     : https://prove2.me/theorems/f651b4a0-ccf9-5b12-87d0-4cdafdc958af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fd.Thm_P2M_PositivityTheory_SiegelWeilFormula_KFock_loc_add__e70dd8f92efc
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KFock_loc_add__e70dd8f92efc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:21:20.770518+00:00
 -- url     : https://prove2.me/theorems/fffd0f3c-b76f-59d8-8c5a-8f5cd0895cbf

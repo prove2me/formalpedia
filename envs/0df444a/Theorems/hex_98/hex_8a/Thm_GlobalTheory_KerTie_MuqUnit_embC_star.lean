@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_GlobalTheory_KerTie_MuqUnit_embC_star
 -- name    : GlobalTheory.KerTie.MuqUnit.embC_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:33:15.154092+00:00
 -- url     : https://prove2.me/theorems/988af9ce-c9d6-513b-8f11-dde59cbad2b3

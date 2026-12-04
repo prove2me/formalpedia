@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_GlobalTheory_Ker_LevMove_Rat_toAf_mem
 -- name    : GlobalTheory.Ker.LevMove.Rat.toAf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:31.514494+00:00
 -- url     : https://prove2.me/theorems/b3839db5-1c47-50b1-8ba7-b99deea17ecf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0d.Thm_GlobalTheory_MonoJet_lam_hYY
 -- name    : GlobalTheory.MonoJet.lam_hYY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:16.89116+00:00
 -- url     : https://prove2.me/theorems/0b0d56e5-4add-535e-b1fe-198ad5d29c50

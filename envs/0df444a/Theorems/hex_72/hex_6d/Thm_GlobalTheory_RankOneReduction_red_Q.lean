@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6d.Thm_GlobalTheory_RankOneReduction_red_Q
 -- name    : GlobalTheory.RankOneReduction.red_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:08.092599+00:00
 -- url     : https://prove2.me/theorems/726ddaca-2a68-5604-b770-d3cb3895fb42

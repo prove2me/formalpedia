@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_GlobalTheory_NL_IoXQ_teich_pow
 -- name    : GlobalTheory.NL.IoXQ.teich_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:38.765153+00:00
 -- url     : https://prove2.me/theorems/159d2e1e-fbc1-58f2-98c1-5f707df3fb85

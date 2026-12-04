@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b5.Thm_GlobalTheory_Phase_ChangePt_move_at_point
 -- name    : GlobalTheory.Phase.ChangePt.move_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:21:21.731485+00:00
 -- url     : https://prove2.me/theorems/30b5b404-3ace-52a1-897f-7dd2b245a4f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_84.Thm_GroundTheory_Global_artinL_neg
 -- name    : GroundTheory.Global.artinL_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:48:17.362949+00:00
 -- url     : https://prove2.me/theorems/37840918-7853-52e7-ac19-d5129031d09e

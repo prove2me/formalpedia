@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_GlobalTheory_PositionRel_isPC_comm_KC
 -- name    : GlobalTheory.PositionRel.isPC_comm_KC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:05.220983+00:00
 -- url     : https://prove2.me/theorems/b5ca68f9-dea0-5112-bc26-36b31863c8f3

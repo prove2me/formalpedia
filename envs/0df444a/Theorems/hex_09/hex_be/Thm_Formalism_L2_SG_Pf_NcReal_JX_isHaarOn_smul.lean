@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_be.Thm_Formalism_L2_SG_Pf_NcReal_JX_isHaarOn_smul
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.isHaarOn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:36:02.805245+00:00
 -- url     : https://prove2.me/theorems/09be65fd-96c6-5ea4-bc70-31cfc175f296

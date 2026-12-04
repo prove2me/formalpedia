@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c3.Thm_GlobalTheory_PullExpField_sval_comb
 -- name    : GlobalTheory.PullExpField.sval_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:09.750588+00:00
 -- url     : https://prove2.me/theorems/5cc35b91-ee75-53dc-a314-8f72ceea1238

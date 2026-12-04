@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ed.Thm_GlobalTheory_SwapRule_norm_swap
 -- name    : GlobalTheory.SwapRule.norm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:09.739697+00:00
 -- url     : https://prove2.me/theorems/91eda3a8-a5bc-5e39-898e-db4ffb7fdc3a

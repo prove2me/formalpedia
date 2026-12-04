@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d6.Thm_GlobalTheory_Proof_normLineDecompositionsOfBaseSpace_proof_star_eq_conj
 -- name    : GlobalTheory.Proof.normLineDecompositionsOfBaseSpace_proof.star_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:56.444648+00:00
 -- url     : https://prove2.me/theorems/ddd65209-6bbe-56d8-8871-19b4955f04c9

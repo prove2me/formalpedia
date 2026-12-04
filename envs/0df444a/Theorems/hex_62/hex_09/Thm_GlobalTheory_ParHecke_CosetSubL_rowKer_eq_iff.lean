@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_09.Thm_GlobalTheory_ParHecke_CosetSubL_rowKer_eq_iff
 -- name    : GlobalTheory.ParHecke.CosetSubL.rowKer_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:43.993798+00:00
 -- url     : https://prove2.me/theorems/6209ed6c-2e5b-5b25-b102-ae5b8ece1ab6

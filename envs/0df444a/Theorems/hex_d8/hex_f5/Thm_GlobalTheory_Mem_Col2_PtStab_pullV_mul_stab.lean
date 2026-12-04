@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f5.Thm_GlobalTheory_Mem_Col2_PtStab_pullV_mul_stab
 -- name    : GlobalTheory.Mem.Col2.PtStab.pullV_mul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:07.409551+00:00
 -- url     : https://prove2.me/theorems/d8f5a697-90f4-5cb8-90af-cf10c15183e5

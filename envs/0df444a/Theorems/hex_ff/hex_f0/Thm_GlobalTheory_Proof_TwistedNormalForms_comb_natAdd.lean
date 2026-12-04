@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f0.Thm_GlobalTheory_Proof_TwistedNormalForms_comb_natAdd
 -- name    : GlobalTheory.Proof.TwistedNormalForms.comb_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:26.639695+00:00
 -- url     : https://prove2.me/theorems/fff0c8b0-0d14-533d-8e6f-d9a5c75dc631

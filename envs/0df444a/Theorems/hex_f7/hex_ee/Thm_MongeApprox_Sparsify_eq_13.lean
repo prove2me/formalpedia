@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ee.Thm_MongeApprox_Sparsify_eq_13
 -- name    : MongeApprox.Sparsify.eq_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:02:01.729206+00:00
 -- url     : https://prove2.me/theorems/f7eee6c1-5cf9-4246-b1eb-1381b6618a6a

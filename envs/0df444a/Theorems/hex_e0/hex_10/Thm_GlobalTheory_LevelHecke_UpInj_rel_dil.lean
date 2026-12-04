@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_10.Thm_GlobalTheory_LevelHecke_UpInj_rel_dil
 -- name    : GlobalTheory.LevelHecke.UpInj.rel_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:51.212649+00:00
 -- url     : https://prove2.me/theorems/e0106b20-7790-5efe-8621-8d4ef5d82473

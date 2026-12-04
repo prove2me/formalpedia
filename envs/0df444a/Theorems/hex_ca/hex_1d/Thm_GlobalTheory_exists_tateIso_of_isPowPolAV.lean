@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1d.Thm_GlobalTheory_exists_tateIso_of_isPowPolAV
 -- name    : GlobalTheory.exists_tateIso_of_isPowPolAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:32.379317+00:00
 -- url     : https://prove2.me/theorems/ca1d65fd-f3d4-527e-8788-0b55dfbfaf3f

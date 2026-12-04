@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_dd.Thm_GlobalTheory_LevCore_dict_transport
 -- name    : GlobalTheory.LevCore.dict_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:17:40.1892+00:00
 -- url     : https://prove2.me/theorems/7fdda7f8-7cc7-578d-9649-9b2e9dcc5aed

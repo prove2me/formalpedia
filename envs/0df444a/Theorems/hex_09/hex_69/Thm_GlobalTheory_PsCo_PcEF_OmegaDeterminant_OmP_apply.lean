@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_PsCo_PcEF_OmegaDeterminant_OmP_apply
 -- name    : GlobalTheory.PsCo.PcEF.OmegaDeterminant.OmP_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:31.8975+00:00
 -- url     : https://prove2.me/theorems/0969b267-e83a-5032-8117-68b8cf5003b1

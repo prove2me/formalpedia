@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_66.Thm_GlobalTheory_LazardHomog_homogCoc_red_cob
 -- name    : GlobalTheory.LazardHomog.homogCoc_red_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:51.880677+00:00
 -- url     : https://prove2.me/theorems/9b66a991-5d3a-5c27-a087-a3f2ad77e2f7

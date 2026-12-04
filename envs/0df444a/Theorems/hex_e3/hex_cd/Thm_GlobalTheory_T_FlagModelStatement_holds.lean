@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cd.Thm_GlobalTheory_T_FlagModelStatement_holds
 -- name    : GlobalTheory.T.FlagModelStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:18:56.099159+00:00
 -- url     : https://prove2.me/theorems/e3cdf0b9-ec80-5f58-834f-e23851ec51cf

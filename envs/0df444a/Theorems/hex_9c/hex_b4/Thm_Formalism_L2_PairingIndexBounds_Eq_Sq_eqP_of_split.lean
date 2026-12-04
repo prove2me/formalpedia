@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b4.Thm_Formalism_L2_PairingIndexBounds_Eq_Sq_eqP_of_split
 -- name    : Formalism.L2.PairingIndexBounds.Eq.Sq.eqP_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:27:27.885736+00:00
 -- url     : https://prove2.me/theorems/9cb4d1ef-723a-5ef0-9c81-e14cf0846532

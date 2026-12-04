@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_42.Thm_GlobalTheory_ArchRec_DerFock_exists_dRho_ptAt
 -- name    : GlobalTheory.ArchRec.DerFock.exists_dRho_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:27:31.936792+00:00
 -- url     : https://prove2.me/theorems/c142808c-e2c2-57df-94d8-1ab107d48849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_27.Thm_GlobalTheory_RowsFinMult_card_le_of_pointwise
 -- name    : GlobalTheory.RowsFinMult.card_le_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:20.563658+00:00
 -- url     : https://prove2.me/theorems/ba279811-f144-547c-9e86-9658530eaaab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_97.Thm_GlobalTheory_InertDifferentGen_mem_dual_one_iff
 -- name    : GlobalTheory.InertDifferentGen.mem_dual_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:24.43002+00:00
 -- url     : https://prove2.me/theorems/02977526-f8d5-5a58-9b6b-74fdc1c1da9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f5.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_letter_pre
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_letter_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:31:28.532141+00:00
 -- url     : https://prove2.me/theorems/cff5c246-1091-5d75-8c6e-c7159e117257

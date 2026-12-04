@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2b.Thm_GlobalTheory_CompanionTheory_Relay_geometric_to_tangent_power_free
 -- name    : GlobalTheory.CompanionTheory.Relay.geometric_to_tangent_power_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:20:31.928593+00:00
 -- url     : https://prove2.me/theorems/8f2b6148-6d3f-59e7-8541-b93cef9344b1

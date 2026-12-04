@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bf.Thm_GlobalTheory_Mem_Col2_TypeLev_fst_std
 -- name    : GlobalTheory.Mem.Col2.TypeLev.fst_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:51.717977+00:00
 -- url     : https://prove2.me/theorems/14bfca03-fb36-5e8c-9f08-df035e2bc284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8b.Thm_GlobalTheory_LevelProduct_one_int
 -- name    : GlobalTheory.LevelProduct.one_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:09.280489+00:00
 -- url     : https://prove2.me/theorems/4d8b09d8-09af-55e1-9793-51310ae3cfec

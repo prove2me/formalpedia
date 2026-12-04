@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e1.Thm_GlobalTheory_NFrameTri_exists_coef
 -- name    : GlobalTheory.NFrameTri.exists_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:27.540579+00:00
 -- url     : https://prove2.me/theorems/8de128bf-1229-5b30-bfb1-333cffd7ac60

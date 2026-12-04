@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2b.Thm_GlobalTheory_PsCo_Pc3_stEB
 -- name    : GlobalTheory.PsCo.Pc3.stEB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:20:50.554699+00:00
 -- url     : https://prove2.me/theorems/072bf61f-f9ad-50aa-b7c1-63a614521a44

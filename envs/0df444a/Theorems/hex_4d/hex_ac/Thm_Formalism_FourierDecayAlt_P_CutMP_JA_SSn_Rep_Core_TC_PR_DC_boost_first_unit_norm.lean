@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ac.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_DC_boost_first_unit_norm
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.DC.boost_first_unit_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:21.436855+00:00
 -- url     : https://prove2.me/theorems/4daccb1c-a6b9-507e-ba23-44a4955c7acb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6d.Thm_UpperTheory_GalS_RelW_char
 -- name    : UpperTheory.GalS.RelW.char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:19:09.238563+00:00
 -- url     : https://prove2.me/theorems/b96d14ea-8dac-5809-a6e7-3d408e59d9b3

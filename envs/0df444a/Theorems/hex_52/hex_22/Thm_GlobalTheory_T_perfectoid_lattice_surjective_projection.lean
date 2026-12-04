@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_22.Thm_GlobalTheory_T_perfectoid_lattice_surjective_projection
 -- name    : GlobalTheory.T.perfectoid_lattice_surjective_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:01.17311+00:00
 -- url     : https://prove2.me/theorems/52223e69-c7da-5f03-a86e-c98450c86f91

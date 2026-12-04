@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6d.Thm_GlobalTheory_WeilPartsF_mem_GfCF_of_suppAt
 -- name    : GlobalTheory.WeilPartsF.mem_GfCF_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:21:58.826165+00:00
 -- url     : https://prove2.me/theorems/956d7016-c156-5664-8c3b-eb9196abfd41

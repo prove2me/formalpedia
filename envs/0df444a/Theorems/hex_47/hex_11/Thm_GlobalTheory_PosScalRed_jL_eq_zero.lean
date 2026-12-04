@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_11.Thm_GlobalTheory_PosScalRed_jL_eq_zero
 -- name    : GlobalTheory.PosScalRed.jL_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:21.383791+00:00
 -- url     : https://prove2.me/theorems/4711bd81-d8b3-5566-937b-46c4c45b01c4

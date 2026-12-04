@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fc.Thm_GlobalTheory_PositionRel_comm_word
 -- name    : GlobalTheory.PositionRel.comm_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:44:04.075536+00:00
 -- url     : https://prove2.me/theorems/f8fc3af2-507a-5100-9fc5-05b20bfc7f11

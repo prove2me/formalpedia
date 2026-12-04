@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4f.Thm_GlobalTheory_RadCov_layer_covolume
 -- name    : GlobalTheory.RadCov.layer_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:06:29.644487+00:00
 -- url     : https://prove2.me/theorems/c94ff62f-3627-549c-b482-15aaa853f06b

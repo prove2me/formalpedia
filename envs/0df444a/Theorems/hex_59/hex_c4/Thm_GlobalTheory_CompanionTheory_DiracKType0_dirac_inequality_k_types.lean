@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_GlobalTheory_CompanionTheory_DiracKType0_dirac_inequality_k_types
 -- name    : GlobalTheory.CompanionTheory.DiracKType0.dirac_inequality_k_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T18:51:06.309931+00:00
 -- url     : https://prove2.me/theorems/59c4ce0f-dd6e-5f08-ab0a-068de1470cd3

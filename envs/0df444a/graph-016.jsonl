@@ -34395,8 +34395,8 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.basicOpen_awayToSection_isLocalizationElem", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveSpaceChart", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.basicOpen_awayToSection_isLocalizationElem", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.basicOpen_awayToSection_isLocalizationElem", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjSpaceHom", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.comp_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.comp_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.comp_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.comp_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_apply", "child": "GroundTheory.Arith.SchemeCoh.ProjTwist.val_add", "via": ["solution"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_apply", "child": "GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection", "via": ["solution"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_apply", "child": "GroundTheory.Arith.SchemeCoh.ProjTwist.val_neg", "via": ["solution"]}
@@ -34409,10 +34409,10 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_comp", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.corr_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.eq_fromOfGlobalSections", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.fromOfGlobalSections_eq_of_twist", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.hom_ext", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.hom_ext", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjHom.isUnit_of_basicOpen_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
@@ -34536,9 +34536,9 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.coeff_toLaurent_expHom", "child": "GroundTheory.Arith.SchemeCoh.ProjSpace.expHom_injective", "via": ["solution"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.coeff_toLaurent_expHom", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.coeff_toLaurent_expHom", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjSpace", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveSpaceChart", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjSpaceHom", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveSpaceChart", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.eq_fromOfGlobalSections_of_preimage_eq_top", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjSpaceHom", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.exists_closedImmersion_stdOpen", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.exists_closedImmersion_stdOpen", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveSpaceChart", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.exists_closedImmersion_stdOpen", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ChowLocal", "via": ["solution", "statement"]}
@@ -55842,8 +55842,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_algebraMap", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_incA", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_incA", "child": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_tmul", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_incA", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
@@ -55935,8 +55935,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_basis_isIntegral", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.finEquiv_mem_of_mem_intAE", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
@@ -76551,9 +76551,9 @@
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory.PAdicHodge.WittTilt.toB_algebraMap", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory_PAdicHodge_BCrisNewtonLift", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_toB_mul", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}

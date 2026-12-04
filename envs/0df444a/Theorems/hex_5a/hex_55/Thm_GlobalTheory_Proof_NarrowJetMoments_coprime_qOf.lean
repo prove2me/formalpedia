@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_55.Thm_GlobalTheory_Proof_NarrowJetMoments_coprime_qOf
 -- name    : GlobalTheory.Proof.NarrowJetMoments.coprime_qOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:41.945376+00:00
 -- url     : https://prove2.me/theorems/5a5531b5-6836-5643-a626-b1a9ab1a937b

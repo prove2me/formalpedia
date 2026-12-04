@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_92.Thm_GroundTheory_GroupCoh_eqToHom_tateMap_apply
 -- name    : GroundTheory.GroupCoh.eqToHom_tateMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:50.923534+00:00
 -- url     : https://prove2.me/theorems/c492242b-0542-5f0f-a4a4-a50ff6c85489

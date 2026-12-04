@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_82.Thm_GlobalTheory_PendOf_SecProof_typeV_le_typeSum
 -- name    : GlobalTheory.PendOf.SecProof.typeV_le_typeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:31.57191+00:00
 -- url     : https://prove2.me/theorems/ed820541-f967-5544-a9f7-87cde35fd601

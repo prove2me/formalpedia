@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dd.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_e_rat
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.e_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:45:11.741403+00:00
 -- url     : https://prove2.me/theorems/73dd64ba-57e2-5188-baae-39ded2f4c4a6

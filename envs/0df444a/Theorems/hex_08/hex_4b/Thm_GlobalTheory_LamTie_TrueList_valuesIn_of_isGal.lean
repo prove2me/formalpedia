@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4b.Thm_GlobalTheory_LamTie_TrueList_valuesIn_of_isGal
 -- name    : GlobalTheory.LamTie.TrueList.valuesIn_of_isGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:16.422574+00:00
 -- url     : https://prove2.me/theorems/084bc6e9-64b8-5c85-bed8-5c4b76303a51

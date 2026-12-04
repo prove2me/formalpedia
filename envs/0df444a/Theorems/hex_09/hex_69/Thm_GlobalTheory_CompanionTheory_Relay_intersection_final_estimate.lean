@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_CompanionTheory_Relay_intersection_final_estimate
 -- name    : GlobalTheory.CompanionTheory.Relay.intersection_final_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:31:39.810607+00:00
 -- url     : https://prove2.me/theorems/0969fbd0-55f5-5427-8247-dfb42278830a

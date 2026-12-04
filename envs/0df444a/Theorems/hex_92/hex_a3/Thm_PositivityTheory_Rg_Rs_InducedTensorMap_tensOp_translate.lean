@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a3.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_tensOp_translate
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.tensOp_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:30.107318+00:00
 -- url     : https://prove2.me/theorems/92a3c768-6160-5e62-b2da-151ff5d2a51c

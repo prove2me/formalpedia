@@ -1,0 +1,75 @@
+-- Prove2me | Theorems.hex_f2.hex_59.Thm_GlobalTheory_UnifPower_main
+-- name    : GlobalTheory.UnifPower.main
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T13:07:14.590656+00:00
+-- url     : https://prove2.me/theorems/f25989e1-0e83-582a-a41a-b2cf19ec1449
+-- title:
+--   Unif Power: main
+-- statement:
+--   The Unif Power construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/RingsOfIntegers/FinrankOfExpBij.lean#L182-L215
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/RingsOfIntegers/FinrankOfExpBij.lean#L182-L215
+
+import Mathlib
+import Definitions.hex_d4.hex_33.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne
+import Definitions.hex_c0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf
+import Definitions.hex_46.hex_50.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam
+import Definitions.hex_1a.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain
+import Definitions.hex_5e.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf
+import Definitions.hex_46.hex_84.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation
+import Definitions.hex_87.hex_44.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem
+import Definitions.hex_da.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsRepresentativesModNsmul
+import Definitions.hex_ed.hex_91.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsBoxPullGen
+import Definitions.hex_d6.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_RankAndGOfIsPowDeg
+import Definitions.hex_15.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_UniformisationPowerWithoutExpansionStatement
+import Definitions.hex_22.hex_14.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_SecScalBoxSecGPre
+import Definitions.hex_11.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IsBoxSecKOfPull
+import Definitions.hex_92.hex_77.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ImportsBis
+import Definitions.hex_6d.hex_87.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_CrossEq
+import Definitions.hex_24.hex_97.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_BoxFamLinearIndependent
+import Definitions.hex_9e.hex_85.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralFamilyOfStrictMin
+import Definitions.hex_64.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_HasBasisOfBasis
+import Definitions.hex_50.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTwistBasisOffPrime
+import Definitions.hex_d5.hex_77.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_FinrankOfExpBij
+import Theorems.hex_c5.hex_02.Thm_GlobalTheory_BoxExpansion_main
+import Theorems.hex_1f.hex_08.Thm_GlobalTheory_BoxFamIndep_main
+import Theorems.hex_95.hex_8f.Thm_GlobalTheory_BoxFamScalar_main
+import Theorems.hex_15.hex_bc.Thm_GlobalTheory_ExpFun_main
+import Theorems.hex_51.hex_7f.Thm_GlobalTheory_ExpInt_main
+import Theorems.hex_7b.hex_97.Thm_GlobalTheory_ExpUniq_main
+import Theorems.hex_e6.hex_e5.Thm_GlobalTheory_ExpandsBoxPre_main
+import Theorems.hex_e1.hex_1b.Thm_GlobalTheory_ExpandsFracLinear_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_50.hex_e4.Thm_GlobalTheory_GenericBoxSpan_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_b7.hex_7c.Thm_GlobalTheory_PowKernel_main
+import Theorems.hex_97.hex_53.Thm_GlobalTheory_PowMap_main
+import Theorems.hex_9e.hex_96.Thm_GlobalTheory_PowTorusCoord_main
+import Theorems.hex_15.hex_ae.Thm_GlobalTheory_PowUnif_main
+import Theorems.hex_5a.hex_f8.Thm_GlobalTheory_PowerThickIso_main
+import Theorems.hex_e0.hex_91.Thm_GlobalTheory_PsiEvenBox_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.DVR
+attribute [local instance] Over.cartesianMonoidalCategory
+open scoped CategoryTheory.Obj
+open GlobalTheory GlobalTheory.UnifPower
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor
+variable {V : Type} [CommRing V] [IsDomain V] [IsDiscreteValuationRing V] (D : DegData V (maximalIdeal V))
+
+theorem GlobalTheory.UnifPower.main : Laws → UUStatement → ∀ (V : Type) [CommRing V] [IsDomain V] [IsDiscreteValuationRing V],
+    UnifPowSt3 (I := maximalIdeal V) := by sorry

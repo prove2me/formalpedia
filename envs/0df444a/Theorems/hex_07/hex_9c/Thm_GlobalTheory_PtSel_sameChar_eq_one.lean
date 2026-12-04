@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9c.Thm_GlobalTheory_PtSel_sameChar_eq_one
 -- name    : GlobalTheory.PtSel.sameChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:12.512758+00:00
 -- url     : https://prove2.me/theorems/079c9a7e-775f-541a-9220-2b9935fc79e0

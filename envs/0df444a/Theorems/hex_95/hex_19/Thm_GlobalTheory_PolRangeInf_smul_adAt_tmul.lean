@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_GlobalTheory_PolRangeInf_smul_adAt_tmul
 -- name    : GlobalTheory.PolRangeInf.smul_adAt_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:33.993574+00:00
 -- url     : https://prove2.me/theorems/9519540a-2499-52a3-a2e8-904fa126325c

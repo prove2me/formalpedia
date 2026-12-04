@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_second_shift_geometry_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.second_shift_geometry_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:20.133381+00:00
 -- url     : https://prove2.me/theorems/cf07dd82-46bf-5773-a67b-e80deb26e5fc

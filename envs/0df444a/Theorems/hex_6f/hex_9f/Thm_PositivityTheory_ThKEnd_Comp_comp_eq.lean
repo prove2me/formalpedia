@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9f.Thm_PositivityTheory_ThKEnd_Comp_comp_eq
 -- name    : PositivityTheory.ThKEnd.Comp.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:33:02.419273+00:00
 -- url     : https://prove2.me/theorems/6f9f3610-d693-584c-bb20-0b128bf4c74a

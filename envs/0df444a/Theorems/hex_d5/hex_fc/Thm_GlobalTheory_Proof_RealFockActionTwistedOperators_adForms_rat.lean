@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fc.Thm_GlobalTheory_Proof_RealFockActionTwistedOperators_adForms_rat
 -- name    : GlobalTheory.Proof.RealFockActionTwistedOperators.adForms_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:14.224389+00:00
 -- url     : https://prove2.me/theorems/d5fc4ae0-4332-547e-b760-0df6a76d8877

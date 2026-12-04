@@ -12465,7 +12465,7 @@
 {"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_deltaClass", "via": ["statement"]}
 {"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_evalTuples", "via": ["statement"]}
 {"parent": "ShamirLLR.eq_2", "child": "ShamirLLR_insec", "via": ["statement"]}
-{"parent": "ShamirLLR.imported_lemma_2_2", "child": "ShamirLLR_gowersU3", "via": ["statement"]}
+{"parent": "ShamirLLR.imported_lemma_2_2", "child": "ShamirLLR_gowersU3", "via": ["solution", "statement"]}
 {"parent": "ShamirLLR.imported_theorem_4_3", "child": "LSSNil", "via": ["statement"]}
 {"parent": "ShamirLLR.imported_theorem_4_3", "child": "ShamirLLR_gowersU3", "via": ["statement"]}
 {"parent": "ShamirLLR.imported_theorem_4_3", "child": "ShamirLLR_nilCoords", "via": ["statement"]}
@@ -22240,7 +22240,7 @@
 {"parent": "SkutellaCQP.RelDates.lemma_3_2", "child": "SkutellaCQP_RelDates_Setting", "via": ["statement"]}
 {"parent": "SkutellaCQP.RelDates.lemma_3_3", "child": "SkutellaCQP_RelDates_Setting", "via": ["statement"]}
 {"parent": "SkutellaCQP.RelDates.lemma_3_5", "child": "SkutellaCQP_RelDates_Setting", "via": ["statement"]}
-{"parent": "SkutellaCQP.RelDates.schedOf_feasible", "child": "SkutellaCQP_RelDates_Setting", "via": ["statement"]}
+{"parent": "SkutellaCQP.RelDates.schedOf_feasible", "child": "SkutellaCQP_RelDates_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.RelDates.slot_start_bound", "child": "SkutellaCQP_RelDates_Setting", "via": ["statement"]}
 {"parent": "SkutellaCQP.RelDates.two_approximation_core", "child": "SkutellaCQP_RelDates_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.RelDates.zqp_slotInd", "child": "SkutellaCQP_RelDates_Setting", "via": ["solution", "statement"]}
@@ -26493,7 +26493,7 @@
 {"parent": "SoftmaxAttnFD.lemma_6_5", "child": "SoftmaxAttnFD_perturbedFamily", "via": ["statement"]}
 {"parent": "SoftmaxAttnFD.lemma_6_7", "child": "SoftmaxAttnFD_CanonicalCells", "via": ["statement"]}
 {"parent": "SoftmaxAttnFD.lemma_6_9", "child": "SoftmaxAttnFD_CanonicalCells", "via": ["statement"]}
-{"parent": "SoftmaxAttnFD.lemma_7_2", "child": "SoftmaxAttnFD_CanonicalCells", "via": ["statement"]}
+{"parent": "SoftmaxAttnFD.lemma_7_2", "child": "SoftmaxAttnFD_CanonicalCells", "via": ["solution", "statement"]}
 {"parent": "SoftmaxAttnFD.proposition_5_1", "child": "SoftmaxAttnFD_BatchMaxima", "via": ["statement"]}
 {"parent": "SoftmaxAttnFD.proposition_5_1", "child": "SoftmaxAttnFD_F", "via": ["statement"]}
 {"parent": "SoftmaxAttnFD.proposition_5_1", "child": "SoftmaxAttnFD_Machine", "via": ["statement"]}
@@ -33892,7 +33892,7 @@
 {"parent": "SparseLowFactors.BoundedDeg.corollary_3_6", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.corollary_3_6", "child": "SparseLowFactors_BoundedDeg_Sparse", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_17", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["solution", "statement"]}
-{"parent": "SparseLowFactors.BoundedDeg.lemma_2_20", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["statement"]}
+{"parent": "SparseLowFactors.BoundedDeg.lemma_2_20", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["solution", "statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_23", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_24", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_26", "child": "SparseLowFactors_BoundedDeg_PowerSeriesRoots", "via": ["statement"]}
@@ -47516,7 +47516,7 @@
 {"parent": "StableFees.UserGain.deviation_profitable", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.expected_gain_le", "child": "StableFees_UserGain_Model", "via": ["statement"]}
 {"parent": "StableFees.UserGain.expected_spacing_tendsto_zero", "child": "StableFees_UserGain_Model", "via": ["statement"]}
-{"parent": "StableFees.UserGain.gain_le_spacing", "child": "StableFees_UserGain_Model", "via": ["statement"]}
+{"parent": "StableFees.UserGain.gain_le_spacing", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.no_gain_below", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.result_3", "child": "StableFees_UserGain_Model", "via": ["statement"]}
 {"parent": "StableFees.UserGain.slot_price", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
@@ -52292,7 +52292,7 @@
 {"parent": "StochGradTrack.Const.linear_system", "child": "StochGradTrack_Const_Model", "via": ["statement"]}
 {"parent": "StochGradTrack.Const.linear_system_iterated", "child": "StochGradTrack_Const_Matrix", "via": ["statement"]}
 {"parent": "StochGradTrack.Const.linear_system_iterated", "child": "StochGradTrack_Const_Model", "via": ["statement"]}
-{"parent": "StochGradTrack.Const.spectral_radius_lt_one", "child": "StochGradTrack_Const_Matrix", "via": ["statement"]}
+{"parent": "StochGradTrack.Const.spectral_radius_lt_one", "child": "StochGradTrack_Const_Matrix", "via": ["solution", "statement"]}
 {"parent": "StochGradTrack.Const.theorem_1", "child": "StochGradTrack_Const_Matrix", "via": ["statement"]}
 {"parent": "StochGradTrack.Const.theorem_1", "child": "StochGradTrack_Const_Model", "via": ["statement"]}
 {"parent": "StochGradTrack.Const.tracking_identity", "child": "StochGradTrack_Const_Model", "via": ["solution", "statement"]}
@@ -70506,7 +70506,7 @@
 {"parent": "SymThrWires.Main.lemma_4_3", "child": "HighDimProb_QuadraticForms_OperatorNorm", "via": ["statement"]}
 {"parent": "SymThrWires.Main.lemma_4_3", "child": "SymThrWires_Main_Sampling", "via": ["statement"]}
 {"parent": "SymThrWires.Main.lemma_5_1", "child": "SymThrWires_Main_Sampling", "via": ["statement"]}
-{"parent": "SymThrWires.Main.lemma_6_1", "child": "SymThrWires_Main_Masks", "via": ["statement"]}
+{"parent": "SymThrWires.Main.lemma_6_1", "child": "SymThrWires_Main_Masks", "via": ["solution", "statement"]}
 {"parent": "SymThrWires.Main.lemma_E_5", "child": "SymThrWires_Main_Tomography", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_6_4", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Branching", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.Supplement.lemma_6_5", "child": "SymmetricDepthHierarchy_ConstantDepth_Supplement_Branching", "via": ["solution", "statement"]}
@@ -87446,16 +87446,16 @@
 {"parent": "TemporalVoter.corollary_3_6", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
 {"parent": "TemporalVoter.lemma_2_4", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter.lemma_2_8", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
-{"parent": "TemporalVoter.lemma_3_5", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
+{"parent": "TemporalVoter.lemma_3_5", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter.lemma_3_7", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
 {"parent": "TemporalVoter.lemma_3_8", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
 {"parent": "TemporalVoter.main_theorem_1", "child": "TemporalVoter_temporalConductance", "via": ["statement"]}
 {"parent": "TemporalVoter.main_theorem_1", "child": "TemporalVoter_voterLaw", "via": ["statement"]}
 {"parent": "TemporalVoter.theorem_1_3", "child": "TemporalVoter_temporalConductance", "via": ["statement"]}
 {"parent": "TemporalVoter.theorem_1_3", "child": "TemporalVoter_voterLaw", "via": ["statement"]}
-{"parent": "TemporalVoter.theorem_1_3_claim", "child": "TemporalVoter_TwoOpinionBound", "via": ["statement"]}
-{"parent": "TemporalVoter.theorem_1_3_claim", "child": "TemporalVoter_metaphaseIndex", "via": ["statement"]}
-{"parent": "TemporalVoter.theorem_3_1", "child": "TemporalVoter_TwoOpinionBound", "via": ["statement"]}
+{"parent": "TemporalVoter.theorem_1_3_claim", "child": "TemporalVoter_TwoOpinionBound", "via": ["solution", "statement"]}
+{"parent": "TemporalVoter.theorem_1_3_claim", "child": "TemporalVoter_metaphaseIndex", "via": ["solution", "statement"]}
+{"parent": "TemporalVoter.theorem_3_1", "child": "TemporalVoter_TwoOpinionBound", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter_Supplement_windowAvgCond", "child": "TemporalVoter_temporalConductance", "via": ["statement"]}
 {"parent": "TemporalVoter_TemporalGraph", "child": "SpectralSparsify_Decomp_cutEdges", "via": ["statement"]}
 {"parent": "TemporalVoter_TwoOpinionBound", "child": "TemporalVoter_minoritySet", "via": ["statement"]}

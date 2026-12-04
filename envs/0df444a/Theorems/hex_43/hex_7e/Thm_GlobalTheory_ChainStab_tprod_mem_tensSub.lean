@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_GlobalTheory_ChainStab_tprod_mem_tensSub
 -- name    : GlobalTheory.ChainStab.tprod_mem_tensSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:51.359688+00:00
 -- url     : https://prove2.me/theorems/437e3679-562a-5666-a128-ef99703842bd

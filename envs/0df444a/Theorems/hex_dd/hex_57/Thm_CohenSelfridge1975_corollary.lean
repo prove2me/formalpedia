@@ -5,7 +5,7 @@
 -- created : 2026-12-01T12:42:38.512304+00:00
 -- url     : https://prove2.me/theorems/dd571c0d-844e-56e2-a0e8-28fd9089df2d
 -- title:
---   Cohen–Selfridge: $47867742232066880047611079$ is prime and avoids $2^n\pm p$
+--   Cohen and Selfridge: 47867742232066880047611079 is prime and avoids 2^n ± p
 -- statement:
 --   Let $N=47867742232066880047611079$. Then $N$ is prime, and for every $n\ge0$ and every prime $p$,
 --   $$N\ne 2^n+p,\qquad N+2^n\ne p,\qquad N+p\ne 2^n .$$

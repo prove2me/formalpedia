@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_GlobalTheory_ZH_PreSec_eq_zero_of_valR
 -- name    : GlobalTheory.ZH.PreSec.eq_zero_of_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:39.422892+00:00
 -- url     : https://prove2.me/theorems/ac642ca5-68bd-5e1a-b48f-8c3a25edebeb

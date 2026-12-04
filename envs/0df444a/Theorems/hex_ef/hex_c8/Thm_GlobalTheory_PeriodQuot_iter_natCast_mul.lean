@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c8.Thm_GlobalTheory_PeriodQuot_iter_natCast_mul
 -- name    : GlobalTheory.PeriodQuot.iter_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:09.123671+00:00
 -- url     : https://prove2.me/theorems/efc8e281-4372-562e-abf1-bf67939ab4ee

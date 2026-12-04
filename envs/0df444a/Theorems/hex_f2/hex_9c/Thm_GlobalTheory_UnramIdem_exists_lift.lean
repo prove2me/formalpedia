@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9c.Thm_GlobalTheory_UnramIdem_exists_lift
 -- name    : GlobalTheory.UnramIdem.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:15:14.460994+00:00
 -- url     : https://prove2.me/theorems/f29cbccc-60b0-5c97-a3b0-886bba06ced4

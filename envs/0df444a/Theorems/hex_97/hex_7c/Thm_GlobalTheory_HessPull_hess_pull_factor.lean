@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7c.Thm_GlobalTheory_HessPull_hess_pull_factor
 -- name    : GlobalTheory.HessPull.hess_pull_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:35.948225+00:00
 -- url     : https://prove2.me/theorems/977c9d93-9a72-523b-ab58-e8420c9bdc0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a2.Thm_GlobalTheory_BCT_KapMul_map_fromBlocks_zero
 -- name    : GlobalTheory.BCT.KapMul.map_fromBlocks_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:54.543073+00:00
 -- url     : https://prove2.me/theorems/07a24f18-c6b9-5d62-a678-3d3a68daf3e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7f.Thm_UpperTheory_V_InvT_revGL_mul_invT_unip
 -- name    : UpperTheory.V.InvT.revGL_mul_invT_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:51:43.494609+00:00
 -- url     : https://prove2.me/theorems/b77f0826-2dc0-5ccc-8a22-2357bd91b1c1

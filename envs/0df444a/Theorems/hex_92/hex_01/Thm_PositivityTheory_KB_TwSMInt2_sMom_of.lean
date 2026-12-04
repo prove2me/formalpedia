@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_01.Thm_PositivityTheory_KB_TwSMInt2_sMom_of
 -- name    : PositivityTheory.KB.TwSMInt2.sMom_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:50:30.833305+00:00
 -- url     : https://prove2.me/theorems/9201083a-34c5-5cc1-952e-bdadbaff2970

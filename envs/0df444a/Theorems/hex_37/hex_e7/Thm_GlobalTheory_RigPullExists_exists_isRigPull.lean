@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e7.Thm_GlobalTheory_RigPullExists_exists_isRigPull
 -- name    : GlobalTheory.RigPullExists.exists_isRigPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:09.081643+00:00
 -- url     : https://prove2.me/theorems/37e77fa8-495b-59e6-9fd7-175e1db4f4d1

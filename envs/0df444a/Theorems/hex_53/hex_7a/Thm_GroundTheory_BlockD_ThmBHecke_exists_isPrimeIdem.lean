@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7a.Thm_GroundTheory_BlockD_ThmBHecke_exists_isPrimeIdem
 -- name    : GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:55:39.535821+00:00
 -- url     : https://prove2.me/theorems/537aafa1-203f-511c-a490-9c0f156e5987

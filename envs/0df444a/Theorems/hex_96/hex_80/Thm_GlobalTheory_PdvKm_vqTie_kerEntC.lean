@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_80.Thm_GlobalTheory_PdvKm_vqTie_kerEntC
 -- name    : GlobalTheory.PdvKm.vqTie_kerEntC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:33.408884+00:00
 -- url     : https://prove2.me/theorems/9680899d-e758-53cf-830b-4e6891e17324

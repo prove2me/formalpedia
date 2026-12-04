@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_aa.Thm_GlobalTheory_PerfdLat_FirstLattice_exact_seq
 -- name    : GlobalTheory.PerfdLat.FirstLattice.exact_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:42:16.463335+00:00
 -- url     : https://prove2.me/theorems/9daad3c3-1143-5862-a4a6-6c42f24a3da5

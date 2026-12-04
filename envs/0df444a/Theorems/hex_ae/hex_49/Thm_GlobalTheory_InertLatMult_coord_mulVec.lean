@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_49.Thm_GlobalTheory_InertLatMult_coord_mulVec
 -- name    : GlobalTheory.InertLatMult.coord_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:27.643569+00:00
 -- url     : https://prove2.me/theorems/ae49e9e1-945d-5224-8394-585767debe48

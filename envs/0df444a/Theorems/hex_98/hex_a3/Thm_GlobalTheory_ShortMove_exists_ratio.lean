@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a3.Thm_GlobalTheory_ShortMove_exists_ratio
 -- name    : GlobalTheory.ShortMove.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:28:26.741144+00:00
 -- url     : https://prove2.me/theorems/98a37137-2fd5-579a-a768-a64a18bf50b8

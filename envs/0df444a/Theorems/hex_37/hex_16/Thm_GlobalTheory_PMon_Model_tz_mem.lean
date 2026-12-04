@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_16.Thm_GlobalTheory_PMon_Model_tz_mem
 -- name    : GlobalTheory.PMon.Model.tz_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:38.582357+00:00
 -- url     : https://prove2.me/theorems/3716f2e6-9abd-5d59-945e-c03e6151bc60

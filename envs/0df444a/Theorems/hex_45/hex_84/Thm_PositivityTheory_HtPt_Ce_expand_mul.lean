@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_84.Thm_PositivityTheory_HtPt_Ce_expand_mul
 -- name    : PositivityTheory.HtPt.Ce.expand_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:42.316994+00:00
 -- url     : https://prove2.me/theorems/45846aa4-0f07-5771-8a3c-1e106f8b1d78

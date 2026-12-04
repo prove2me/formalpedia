@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2f.Thm_GlobalTheory_NLink_BBSize_blk_arith
 -- name    : GlobalTheory.NLink.BBSize.blk_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:25.794503+00:00
 -- url     : https://prove2.me/theorems/ae2fdfe8-863c-57bd-8863-76d1bb6626f4

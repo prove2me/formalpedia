@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_35.Thm_GlobalTheory_Mem_Col2_CurveLat_not_isIntegral_half
 -- name    : GlobalTheory.Mem.Col2.CurveLat.not_isIntegral_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:16:57.714509+00:00
 -- url     : https://prove2.me/theorems/7335ecb4-78ee-58da-ac58-7971587975ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_23.Thm_PositivityTheory_SiegelWeilFormula_kunf_exists_of_frame
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.exists_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:16.977555+00:00
 -- url     : https://prove2.me/theorems/1223c720-ae3c-507b-9e53-9364add252cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c9.Thm_GlobalTheory_Mem_SJ_relMat_self_on
 -- name    : GlobalTheory.Mem.SJ.relMat_self_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:25.906483+00:00
 -- url     : https://prove2.me/theorems/b1c99e66-c450-546c-a277-69b351127c3d

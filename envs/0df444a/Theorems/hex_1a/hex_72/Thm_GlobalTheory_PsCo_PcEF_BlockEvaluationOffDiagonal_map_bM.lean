@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_72.Thm_GlobalTheory_PsCo_PcEF_BlockEvaluationOffDiagonal_map_bM
 -- name    : GlobalTheory.PsCo.PcEF.BlockEvaluationOffDiagonal.map_bM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:11:41.327745+00:00
 -- url     : https://prove2.me/theorems/1a721f0b-4f39-5d4b-b336-ffd5efaf5b68

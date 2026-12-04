@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_89.Thm_GlobalTheory_Published_GlobalArtinReciprocity_principalIdealSt
 -- name    : GlobalTheory.Published.GlobalArtinReciprocity.principalIdealSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:36:25.217683+00:00
 -- url     : https://prove2.me/theorems/1c89a3ca-3634-5d1a-a9e7-7915cd9277c7

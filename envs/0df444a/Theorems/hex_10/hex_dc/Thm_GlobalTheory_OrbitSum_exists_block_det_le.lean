@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_dc.Thm_GlobalTheory_OrbitSum_exists_block_det_le
 -- name    : GlobalTheory.OrbitSum.exists_block_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:26.305321+00:00
 -- url     : https://prove2.me/theorems/10dc5bba-f0c6-570e-974c-701d177ca9c2

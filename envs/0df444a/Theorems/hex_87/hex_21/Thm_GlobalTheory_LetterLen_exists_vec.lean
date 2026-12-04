@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_21.Thm_GlobalTheory_LetterLen_exists_vec
 -- name    : GlobalTheory.LetterLen.exists_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:22.770984+00:00
 -- url     : https://prove2.me/theorems/8721335b-b8fa-5802-b895-7a5f53a3cd9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_cc.Thm_GlobalTheory_T_nonempty_chain_arc_witness_universal_family
 -- name    : GlobalTheory.T.nonempty_chain_arc_witness_universal_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:20.354125+00:00
 -- url     : https://prove2.me/theorems/a8cc9fc0-b89b-5891-88a9-4bed359303f1

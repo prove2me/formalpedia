@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_32.Thm_GlobalTheory_PMon_weilRes_of_basis
 -- name    : GlobalTheory.PMon.weilRes_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:59.813766+00:00
 -- url     : https://prove2.me/theorems/4f32dd2f-4baf-5b00-934f-818fbcb3700e

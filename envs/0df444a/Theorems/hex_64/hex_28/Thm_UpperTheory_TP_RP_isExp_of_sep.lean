@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_28.Thm_UpperTheory_TP_RP_isExp_of_sep
 -- name    : UpperTheory.TP.RP.isExp_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:10.511495+00:00
 -- url     : https://prove2.me/theorems/6428ff92-f70d-5f5c-81ca-a8e07af1bc15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bb.Thm_GlobalTheory_LiftCentral_form_swap_skew
 -- name    : GlobalTheory.LiftCentral.form_swap_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:32.362667+00:00
 -- url     : https://prove2.me/theorems/acbbafdd-ad4d-5450-9db4-e0ed0d421376

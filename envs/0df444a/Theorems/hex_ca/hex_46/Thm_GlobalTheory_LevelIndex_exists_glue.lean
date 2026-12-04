@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_46.Thm_GlobalTheory_LevelIndex_exists_glue
 -- name    : GlobalTheory.LevelIndex.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:46.706493+00:00
 -- url     : https://prove2.me/theorems/ca465aef-d8ea-5b28-b391-d9eba9b5a349

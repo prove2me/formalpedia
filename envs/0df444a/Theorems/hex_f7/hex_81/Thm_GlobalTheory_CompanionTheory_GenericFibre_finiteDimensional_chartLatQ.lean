@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GlobalTheory_CompanionTheory_GenericFibre_finiteDimensional_chartLatQ
 -- name    : GlobalTheory.CompanionTheory.GenericFibre.finiteDimensional_chartLatQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T12:57:28.460841+00:00
 -- url     : https://prove2.me/theorems/f781a3a0-e049-57fb-81b4-e4d612224a37

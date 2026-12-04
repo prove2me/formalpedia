@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_31.Thm_P2M_Formalism_BasicNotions_Examples__TwB_phiL_coe_9032425860c5
 -- name    : P2M_Formalism_BasicNotions_Examples__TwB_phiL_coe_9032425860c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:33.522694+00:00
 -- url     : https://prove2.me/theorems/8831daad-ebe0-5191-a6f3-6ccca90ac2f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_eb.Thm_GlobalTheory_HoweR_unitOn_not
 -- name    : GlobalTheory.HoweR.unitOn_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:14.083326+00:00
 -- url     : https://prove2.me/theorems/0cebfa13-f998-561c-aff2-15770dfb6141

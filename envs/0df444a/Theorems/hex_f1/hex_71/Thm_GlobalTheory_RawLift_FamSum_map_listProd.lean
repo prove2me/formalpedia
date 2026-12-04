@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_71.Thm_GlobalTheory_RawLift_FamSum_map_listProd
 -- name    : GlobalTheory.RawLift.FamSum.map_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:09:11.249484+00:00
 -- url     : https://prove2.me/theorems/f171b25e-7354-5bf2-916b-5540ee48e1ef

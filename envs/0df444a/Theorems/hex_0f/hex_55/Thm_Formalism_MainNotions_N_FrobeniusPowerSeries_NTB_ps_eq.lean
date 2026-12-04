@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_55.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_NTB_ps_eq
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.ps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:24:25.676447+00:00
 -- url     : https://prove2.me/theorems/0f5518a3-bc85-5ae3-b22a-983c0c92eeac

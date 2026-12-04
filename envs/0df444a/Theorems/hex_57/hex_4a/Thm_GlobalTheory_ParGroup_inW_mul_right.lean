@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4a.Thm_GlobalTheory_ParGroup_inW_mul_right
 -- name    : GlobalTheory.ParGroup.inW_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:20.756752+00:00
 -- url     : https://prove2.me/theorems/574a6fee-2f5e-5e83-8e36-23fb834234df

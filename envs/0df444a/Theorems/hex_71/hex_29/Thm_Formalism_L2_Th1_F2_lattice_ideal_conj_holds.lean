@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_29.Thm_Formalism_L2_Th1_F2_lattice_ideal_conj_holds
 -- name    : Formalism.L2.Th1.F2.lattice_ideal_conj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:45:31.234784+00:00
 -- url     : https://prove2.me/theorems/71296884-1d1d-5e68-a0b8-9bf2acbb3d1e

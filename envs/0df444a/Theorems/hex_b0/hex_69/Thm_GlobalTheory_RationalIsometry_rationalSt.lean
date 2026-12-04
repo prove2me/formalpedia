@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_69.Thm_GlobalTheory_RationalIsometry_rationalSt
 -- name    : GlobalTheory.RationalIsometry.rationalSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:02.647404+00:00
 -- url     : https://prove2.me/theorems/b0690824-34b5-551d-b0b9-796214cd5ecd

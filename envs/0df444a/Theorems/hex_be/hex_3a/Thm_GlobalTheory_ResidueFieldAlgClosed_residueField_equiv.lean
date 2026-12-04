@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3a.Thm_GlobalTheory_ResidueFieldAlgClosed_residueField_equiv
 -- name    : GlobalTheory.ResidueFieldAlgClosed.residueField_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:21.501061+00:00
 -- url     : https://prove2.me/theorems/be3a3232-d368-55fc-9117-1d25d92e9528

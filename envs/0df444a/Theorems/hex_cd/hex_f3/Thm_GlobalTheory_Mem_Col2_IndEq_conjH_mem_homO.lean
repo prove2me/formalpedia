@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f3.Thm_GlobalTheory_Mem_Col2_IndEq_conjH_mem_homO
 -- name    : GlobalTheory.Mem.Col2.IndEq.conjH_mem_homO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:14.454585+00:00
 -- url     : https://prove2.me/theorems/cdf32de2-4c23-50c2-8a20-18afa49048dc

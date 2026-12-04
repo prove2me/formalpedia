@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_69.Thm_GlobalTheory_Proof_RealFockActionTwistedOperators_form_rat
 -- name    : GlobalTheory.Proof.RealFockActionTwistedOperators.form_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:58.692477+00:00
 -- url     : https://prove2.me/theorems/50693f00-cb30-580c-836e-81ebe24c1bbb

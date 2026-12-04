@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c7.Thm_GlobalTheory_QLog_Chart_ev_res_counit
 -- name    : GlobalTheory.QLog.Chart.ev_res_counit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:24.218726+00:00
 -- url     : https://prove2.me/theorems/e2c7e467-bdcf-5398-9804-0af96a958897

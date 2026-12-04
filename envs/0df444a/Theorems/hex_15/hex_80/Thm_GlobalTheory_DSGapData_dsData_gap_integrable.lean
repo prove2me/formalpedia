@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_80.Thm_GlobalTheory_DSGapData_dsData_gap_integrable
 -- name    : GlobalTheory.DSGapData.dsData_gap_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:22.218182+00:00
 -- url     : https://prove2.me/theorems/1580a63d-a7a7-5ae9-9b5e-cf3ffd645465

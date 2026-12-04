@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_UpperTheory_V_Z_Sym_Glob_sg_sigma
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:55.180588+00:00
 -- url     : https://prove2.me/theorems/a8a63ac4-8a66-5478-989d-079bc0804f13

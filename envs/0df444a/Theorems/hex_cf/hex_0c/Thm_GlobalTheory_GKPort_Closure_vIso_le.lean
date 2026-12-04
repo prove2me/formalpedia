@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_GlobalTheory_GKPort_Closure_vIso_le
 -- name    : GlobalTheory.GKPort.Closure.vIso_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:48.909992+00:00
 -- url     : https://prove2.me/theorems/cf0c185c-15ce-5118-a7c6-0ac8d3dde4bb

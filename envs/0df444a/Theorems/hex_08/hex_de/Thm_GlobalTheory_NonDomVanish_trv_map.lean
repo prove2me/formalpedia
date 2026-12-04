@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_de.Thm_GlobalTheory_NonDomVanish_trv_map
 -- name    : GlobalTheory.NonDomVanish.trv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:35:00.008748+00:00
 -- url     : https://prove2.me/theorems/08de818f-7faf-5737-aad7-2179ade9d9f2

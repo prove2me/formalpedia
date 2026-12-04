@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_25.Thm_GlobalTheory_Mem_LevStd_levU_prod_glevH
 -- name    : GlobalTheory.Mem.LevStd.levU_prod_glevH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:38.693353+00:00
 -- url     : https://prove2.me/theorems/f225fdff-0613-5baa-8132-7ab8fe1d6dc5

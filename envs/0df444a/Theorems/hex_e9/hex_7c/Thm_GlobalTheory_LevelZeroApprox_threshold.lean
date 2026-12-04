@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7c.Thm_GlobalTheory_LevelZeroApprox_threshold
 -- name    : GlobalTheory.LevelZeroApprox.threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:05.888987+00:00
 -- url     : https://prove2.me/theorems/e97cc8ec-7162-5f64-b34e-284c6ab9f138

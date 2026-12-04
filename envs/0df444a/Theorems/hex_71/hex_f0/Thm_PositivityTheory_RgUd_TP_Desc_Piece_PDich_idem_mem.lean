@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f0.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_idem_mem
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:49:51.595318+00:00
 -- url     : https://prove2.me/theorems/71f01f5b-7138-5ae3-8b4c-96268bbde202

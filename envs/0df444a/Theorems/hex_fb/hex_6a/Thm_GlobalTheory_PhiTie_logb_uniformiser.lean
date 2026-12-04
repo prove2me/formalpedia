@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6a.Thm_GlobalTheory_PhiTie_logb_uniformiser
 -- name    : GlobalTheory.PhiTie.logb_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:04.050587+00:00
 -- url     : https://prove2.me/theorems/fb6a47a4-8e1c-5339-8e2d-8e7cd79e6733

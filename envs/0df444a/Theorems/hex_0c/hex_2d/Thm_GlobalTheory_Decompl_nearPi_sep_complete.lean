@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2d.Thm_GlobalTheory_Decompl_nearPi_sep_complete
 -- name    : GlobalTheory.Decompl.nearPi_sep_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:11:02.741223+00:00
 -- url     : https://prove2.me/theorems/0c2db4a5-5ffe-5493-8b56-387b79fbff7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7d.Thm_GlobalTheory_Mem_NatEqui_chiFac_ne_zero
 -- name    : GlobalTheory.Mem.NatEqui.chiFac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:40:31.066881+00:00
 -- url     : https://prove2.me/theorems/527d59d7-ed71-5468-80ba-16951d0b4979

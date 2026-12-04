@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_65.Thm_GroundTheory_ProfCoh_transportLocal_pi_cup
 -- name    : GroundTheory.ProfCoh.transportLocal_pi_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:50.430636+00:00
 -- url     : https://prove2.me/theorems/6c654ce8-93b8-58f2-8a2a-30192dd7fa3f

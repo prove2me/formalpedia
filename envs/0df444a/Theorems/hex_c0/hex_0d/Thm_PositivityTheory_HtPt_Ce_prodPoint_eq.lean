@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0d.Thm_PositivityTheory_HtPt_Ce_prodPoint_eq
 -- name    : PositivityTheory.HtPt.Ce.prodPoint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:41.403075+00:00
 -- url     : https://prove2.me/theorems/c00d98e5-b88b-5e55-99ea-93cb09f67663

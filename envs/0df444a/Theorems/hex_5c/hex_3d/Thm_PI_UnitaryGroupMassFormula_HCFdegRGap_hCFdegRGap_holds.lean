@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3d.Thm_PI_UnitaryGroupMassFormula_HCFdegRGap_hCFdegRGap_holds
 -- name    : PI.UnitaryGroupMassFormula.HCFdegRGap.hCFdegRGap_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:46:17.104868+00:00
 -- url     : https://prove2.me/theorems/5c3de00f-9177-57bc-81be-07cfff4f0309

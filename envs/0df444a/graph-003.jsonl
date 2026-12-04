@@ -49395,7 +49395,7 @@
 {"parent": "CerfCloning_Isotropic_Model", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
 {"parent": "CerfCloning_Isotropic_Model", "child": "QAlgorithms_Defs_QuditChannelFidelities", "via": ["statement"]}
 {"parent": "CerfCloning_Isotropic_Model", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "CertDRO.Conc.cost_bound", "child": "CertDRO_Conc_model", "via": ["statement"]}
+{"parent": "CertDRO.Conc.cost_bound", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.cover_implication", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.deviation_lipschitz", "child": "CertDRO_Conc_model", "via": ["statement"]}
 {"parent": "CertDRO.Conc.eq_16_transport_lipschitz", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
@@ -54148,8 +54148,8 @@
 {"parent": "ChenPairedDomination.Interval.lemma_9", "child": "ChenPairedDomination_Interval_PrefixData", "via": ["solution", "statement"]}
 {"parent": "ChenPairedDomination.Interval.observation_5", "child": "ChenPairedDomination_Interval_PrefixData", "via": ["solution", "statement"]}
 {"parent": "ChenPairedDomination.Interval.observation_6", "child": "ChenPairedDomination_Interval_PrefixData", "via": ["solution", "statement"]}
-{"parent": "ChenPairedDomination.Interval.theorem_10", "child": "ChenPairedDomination_Interval_MPDI", "via": ["statement"]}
-{"parent": "ChenPairedDomination.Interval.theorem_10", "child": "ChenPairedDomination_Interval_PrefixData", "via": ["statement"]}
+{"parent": "ChenPairedDomination.Interval.theorem_10", "child": "ChenPairedDomination_Interval_MPDI", "via": ["solution", "statement"]}
+{"parent": "ChenPairedDomination.Interval.theorem_10", "child": "ChenPairedDomination_Interval_PrefixData", "via": ["solution", "statement"]}
 {"parent": "ChenPairedDomination_Interval_MPDI", "child": "ChenPairedDomination_Interval_AdjacencyList", "via": ["statement"]}
 {"parent": "ChenPairedDomination_Interval_OrderedRepresentation", "child": "AppliedComb_Graphs_IsIntervalGraph", "via": ["statement"]}
 {"parent": "ChenPairedDomination_Interval_PrefixData", "child": "ChenPairedDomination_Interval_OrderedRepresentation", "via": ["statement"]}

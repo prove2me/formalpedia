@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_94.Thm_GlobalTheory_PMon_Twist_twist_val
 -- name    : GlobalTheory.PMon.Twist.twist_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:45.580155+00:00
 -- url     : https://prove2.me/theorems/5a9470ef-6815-54bd-895a-5d5231b19b64

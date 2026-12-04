@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9f.Thm_GlobalTheory_T_exists_flagDomainData_principalCongruenceLevel
 -- name    : GlobalTheory.T.exists_flagDomainData_principalCongruenceLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:36.069155+00:00
 -- url     : https://prove2.me/theorems/029fa585-9e8c-5525-8104-432766c60f85

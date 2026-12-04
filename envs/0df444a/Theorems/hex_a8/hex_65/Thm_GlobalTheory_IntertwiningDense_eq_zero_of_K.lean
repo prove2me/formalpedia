@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_65.Thm_GlobalTheory_IntertwiningDense_eq_zero_of_K
 -- name    : GlobalTheory.IntertwiningDense.eq_zero_of_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:32.197915+00:00
 -- url     : https://prove2.me/theorems/a8656e85-b91f-5d5e-8afe-76b499c3740f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_64.Thm_GlobalTheory_QhtUnip_incM_basQ_col
 -- name    : GlobalTheory.QhtUnip.incM_basQ_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:47.563094+00:00
 -- url     : https://prove2.me/theorems/d664f6f7-750e-582d-98dc-66d4968572b9

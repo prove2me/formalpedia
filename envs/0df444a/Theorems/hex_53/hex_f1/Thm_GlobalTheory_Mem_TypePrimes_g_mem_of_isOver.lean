@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f1.Thm_GlobalTheory_Mem_TypePrimes_g_mem_of_isOver
 -- name    : GlobalTheory.Mem.TypePrimes.g_mem_of_isOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:00.091112+00:00
 -- url     : https://prove2.me/theorems/53f1ccf9-d052-59f6-8169-ab2df15591ae

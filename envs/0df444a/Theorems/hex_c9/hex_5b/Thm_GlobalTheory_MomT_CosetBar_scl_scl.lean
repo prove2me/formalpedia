@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5b.Thm_GlobalTheory_MomT_CosetBar_scl_scl
 -- name    : GlobalTheory.MomT.CosetBar.scl_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:25.43767+00:00
 -- url     : https://prove2.me/theorems/c95ba6b6-c799-525d-838c-9eb9fbad712c

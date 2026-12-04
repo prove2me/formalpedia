@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_60.Thm_GlobalTheory_TraceLevel_levOp_id_apply
 -- name    : GlobalTheory.TraceLevel.levOp_id_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:24:25.085882+00:00
 -- url     : https://prove2.me/theorems/086079ba-cd79-5da0-b7eb-2f7b1b372318

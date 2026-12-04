@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7b.Thm_GlobalTheory_LeviProj_exists_proj_of_closed
 -- name    : GlobalTheory.LeviProj.exists_proj_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:14.304341+00:00
 -- url     : https://prove2.me/theorems/a77ba9e1-9ffe-5e1a-b083-286e053a76ba

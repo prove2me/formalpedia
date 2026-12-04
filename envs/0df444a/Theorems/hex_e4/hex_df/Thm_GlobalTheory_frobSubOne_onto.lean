@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_df.Thm_GlobalTheory_frobSubOne_onto
 -- name    : GlobalTheory.frobSubOne_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:32.450732+00:00
 -- url     : https://prove2.me/theorems/e4df3a7a-bf11-50eb-88e0-c30c2ab770c3

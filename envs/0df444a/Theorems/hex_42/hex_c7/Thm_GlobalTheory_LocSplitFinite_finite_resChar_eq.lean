@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c7.Thm_GlobalTheory_LocSplitFinite_finite_resChar_eq
 -- name    : GlobalTheory.LocSplitFinite.finite_resChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:36.087789+00:00
 -- url     : https://prove2.me/theorems/42c7b9ea-6e5c-5044-a1e1-808d75957f46

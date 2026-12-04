@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_GlobalTheory_Published_HeckeFEModel_exists_exponents
 -- name    : GlobalTheory.Published.HeckeFEModel.exists_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:19:18.007055+00:00
 -- url     : https://prove2.me/theorems/88ef819c-344a-5959-88af-88218a9a98a7

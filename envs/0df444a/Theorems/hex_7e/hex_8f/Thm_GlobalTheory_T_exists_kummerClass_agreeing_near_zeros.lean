@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_GlobalTheory_T_exists_kummerClass_agreeing_near_zeros
 -- name    : GlobalTheory.T.exists_kummerClass_agreeing_near_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:52:03.661613+00:00
 -- url     : https://prove2.me/theorems/7e8fcbe1-a093-5437-a045-fbe141ba9007

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8a.Thm_GlobalTheory_CovDom_measure_Gm_image
 -- name    : GlobalTheory.CovDom.measure_Gm_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:27:35.013394+00:00
 -- url     : https://prove2.me/theorems/128a5155-3d1d-55d9-a669-cfb75eba69f4

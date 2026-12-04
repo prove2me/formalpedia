@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_torsion_defined_over_numberField
 -- name    : GlobalTheory.CompanionTheory.Ar.torsion_defined_over_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:04.447127+00:00
 -- url     : https://prove2.me/theorems/e8dc1372-b400-5a21-a1ff-da4f0f122365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f2.Thm_Formalism_L2_SG_Pf_ScalKindPf_kind_eq
 -- name    : Formalism.L2.SG.Pf.ScalKindPf.kind_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:22:00.930099+00:00
 -- url     : https://prove2.me/theorems/aef206ec-8bbe-5530-95ea-14030be5fcd0

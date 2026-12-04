@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ef.Thm_GlobalTheory_JetBlock_fock_mul_det
 -- name    : GlobalTheory.JetBlock.fock_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:55.488593+00:00
 -- url     : https://prove2.me/theorems/9aefc450-734c-5ed8-a67b-984cf0a44020

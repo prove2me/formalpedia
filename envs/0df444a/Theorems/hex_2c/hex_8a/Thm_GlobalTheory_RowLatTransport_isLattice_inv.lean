@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8a.Thm_GlobalTheory_RowLatTransport_isLattice_inv
 -- name    : GlobalTheory.RowLatTransport.isLattice_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:11.799541+00:00
 -- url     : https://prove2.me/theorems/2c8a9111-ce3a-5a0f-b7a4-66d455a26c91

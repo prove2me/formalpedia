@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ce.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_BrLK_Kn_le_BrKer
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.BrLK_Kn_le_BrKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:47:10.742135+00:00
 -- url     : https://prove2.me/theorems/bacead39-335e-5414-960d-fb5d9e183ea9

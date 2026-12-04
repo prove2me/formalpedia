@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ec.Thm_QAlgorithms_Papers_Independent_Intakenext100_P08_euclideanBall_volumeEstimate
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P08.euclideanBall_volumeEstimate
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:00:00.176335+00:00
 -- url     : https://prove2.me/theorems/6cec97cd-6c3b-4747-a1cb-d31a914d1ee1

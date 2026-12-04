@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1b.Thm_PositivityTheory_HtPt_Ce_exists_frBC
 -- name    : PositivityTheory.HtPt.Ce.exists_frBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:20.300481+00:00
 -- url     : https://prove2.me/theorems/391bd848-da19-52d0-babe-f8cfae15615a

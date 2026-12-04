@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_GlobalTheory_InertLoc_exists_chart_cm
 -- name    : GlobalTheory.InertLoc.exists_chart_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:31.894044+00:00
 -- url     : https://prove2.me/theorems/a8a65687-1eeb-5131-ae7c-a819e6eab3c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d4.Thm_GlobalTheory_QLog_Chart_counit_ev
 -- name    : GlobalTheory.QLog.Chart.counit_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:16.677358+00:00
 -- url     : https://prove2.me/theorems/23d4061e-9f07-58f8-bcb2-b333ca442ac8

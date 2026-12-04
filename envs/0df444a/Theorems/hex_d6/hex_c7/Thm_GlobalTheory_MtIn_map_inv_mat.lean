@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c7.Thm_GlobalTheory_MtIn_map_inv_mat
 -- name    : GlobalTheory.MtIn.map_inv_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:19.213752+00:00
 -- url     : https://prove2.me/theorems/d6c7cd85-7361-52a7-a988-8e46392304a8

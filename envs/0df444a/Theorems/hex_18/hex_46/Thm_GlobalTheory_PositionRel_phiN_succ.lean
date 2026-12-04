@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_46.Thm_GlobalTheory_PositionRel_phiN_succ
 -- name    : GlobalTheory.PositionRel.phiN_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:10.020896+00:00
 -- url     : https://prove2.me/theorems/18468021-237f-5334-ae94-43f97cf40a6f

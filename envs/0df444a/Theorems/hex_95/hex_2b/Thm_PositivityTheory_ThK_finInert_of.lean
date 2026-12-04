@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2b.Thm_PositivityTheory_ThK_finInert_of
 -- name    : PositivityTheory.ThK.finInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:20.314803+00:00
 -- url     : https://prove2.me/theorems/952b838a-581c-58e4-95fa-81f1fd874a68

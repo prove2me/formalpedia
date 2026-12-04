@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_95.Thm_GlobalTheory_Mem_Col2_ClsZero_cl_eq_iff
 -- name    : GlobalTheory.Mem.Col2.ClsZero.cl_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:27.116662+00:00
 -- url     : https://prove2.me/theorems/bf95206f-33c2-59de-86d2-898226d6809d

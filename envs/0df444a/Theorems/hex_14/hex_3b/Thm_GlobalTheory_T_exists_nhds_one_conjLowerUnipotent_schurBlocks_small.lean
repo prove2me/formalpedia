@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3b.Thm_GlobalTheory_T_exists_nhds_one_conjLowerUnipotent_schurBlocks_small
 -- name    : GlobalTheory.T.exists_nhds_one_conjLowerUnipotent_schurBlocks_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:01.369483+00:00
 -- url     : https://prove2.me/theorems/143b7428-4197-5f0c-965b-e3985729cf69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_98.Thm_GroundTheory_ProfCoh_CompactGroupDualityHypotheses_exists_devissage
 -- name    : GroundTheory.ProfCoh.CompactGroupDualityHypotheses.exists_devissage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:02:13.70962+00:00
 -- url     : https://prove2.me/theorems/5a98592e-de63-5d73-a76f-d1cf99565795

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fc.Thm_PositivityTheory_HtPt_Ce_alg_iso
 -- name    : PositivityTheory.HtPt.Ce.alg_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:44.31565+00:00
 -- url     : https://prove2.me/theorems/5cfc496b-4706-5628-9dc5-357d6339ab10

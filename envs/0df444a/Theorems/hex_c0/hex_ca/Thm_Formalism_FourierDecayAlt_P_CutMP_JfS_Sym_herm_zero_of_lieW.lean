@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_herm_zero_of_lieW
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.herm_zero_of_lieW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:07:21.931951+00:00
 -- url     : https://prove2.me/theorems/c0ca4b0f-e397-582c-984f-c7a574e61068

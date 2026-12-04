@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_13.Thm_GlobalTheory_OneMapAllCompare_guards_iff
 -- name    : GlobalTheory.OneMapAllCompare.guards_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:34.692308+00:00
 -- url     : https://prove2.me/theorems/ac132a38-34c4-599e-9b5e-dbd189f0970c

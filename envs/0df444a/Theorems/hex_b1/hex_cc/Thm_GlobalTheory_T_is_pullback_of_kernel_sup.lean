@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cc.Thm_GlobalTheory_T_is_pullback_of_kernel_sup
 -- name    : GlobalTheory.T.is_pullback_of_kernel_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:14.726512+00:00
 -- url     : https://prove2.me/theorems/b1cc870b-8a59-595a-867e-5c0a4cd91f6d

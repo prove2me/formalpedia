@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9a.Thm_GlobalTheory_LowerHeckeCount_relIndex_preLat_inv_ne_zero
 -- name    : GlobalTheory.LowerHeckeCount.relIndex_preLat_inv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:18.649037+00:00
 -- url     : https://prove2.me/theorems/bc9a783e-9e9f-58a3-916e-8f146f7d419f

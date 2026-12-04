@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_PositivityTheory_Lord_completed_zeta_continued_eq
 -- name    : PositivityTheory.Lord.completed_zeta_continued_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:48.329919+00:00
 -- url     : https://prove2.me/theorems/c2603be1-9074-53bb-ac8c-d7ea01513828

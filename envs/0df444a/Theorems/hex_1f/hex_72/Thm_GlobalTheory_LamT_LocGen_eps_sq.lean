@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_72.Thm_GlobalTheory_LamT_LocGen_eps_sq
 -- name    : GlobalTheory.LamT.LocGen.eps_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:17.080628+00:00
 -- url     : https://prove2.me/theorems/1f72a4a3-29cb-5635-b023-de7739e38f70

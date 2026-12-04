@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_16.Thm_GlobalTheory_PMon_Extract_extract
 -- name    : GlobalTheory.PMon.Extract.extract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:33.407706+00:00
 -- url     : https://prove2.me/theorems/ba166fe5-03f0-5c29-982c-947126898df9

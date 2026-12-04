@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_66.Thm_GlobalTheory_OneMapRef_zR_renum
 -- name    : GlobalTheory.OneMapRef.zR_renum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:57.847486+00:00
 -- url     : https://prove2.me/theorems/6b66b886-0449-53f2-9572-cd7ed715df1a

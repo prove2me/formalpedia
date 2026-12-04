@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_56.Thm_GlobalTheory_LocOver_form_ext_left
 -- name    : GlobalTheory.LocOver.form_ext_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:27.79448+00:00
 -- url     : https://prove2.me/theorems/6d566728-a188-5923-942c-7740d3962a2a

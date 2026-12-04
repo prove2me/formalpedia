@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_46.Thm_GlobalTheory_VacuumFockLaws_fockScale_ne
 -- name    : GlobalTheory.VacuumFockLaws.fockScale_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:40.667511+00:00
 -- url     : https://prove2.me/theorems/0a4643cd-f889-5ea9-8f5e-2ad4cabcb442

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fb.Thm_GlobalTheory_Reg_FrameShift_integer_nonneg
 -- name    : GlobalTheory.Reg.FrameShift.integer_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:24.648625+00:00
 -- url     : https://prove2.me/theorems/31fb5de0-6a4d-551e-b77c-9fc98d26e97a

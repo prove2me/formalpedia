@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c5.Thm_GlobalTheory_DownLift_SplitRel_rel_extend
 -- name    : GlobalTheory.DownLift.SplitRel.rel_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:48:36.212646+00:00
 -- url     : https://prove2.me/theorems/62c5b5d1-3371-5f93-bd1f-40d2bf92fc4e

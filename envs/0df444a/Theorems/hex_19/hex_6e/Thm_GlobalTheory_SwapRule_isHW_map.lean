@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6e.Thm_GlobalTheory_SwapRule_isHW_map
 -- name    : GlobalTheory.SwapRule.isHW_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:53:45.591486+00:00
 -- url     : https://prove2.me/theorems/196e8e1b-7f3f-5de4-aa4e-114bab445b77

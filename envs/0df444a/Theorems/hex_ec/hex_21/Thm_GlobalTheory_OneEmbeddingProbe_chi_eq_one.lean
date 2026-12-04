@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_21.Thm_GlobalTheory_OneEmbeddingProbe_chi_eq_one
 -- name    : GlobalTheory.OneEmbeddingProbe.chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:21:35.292453+00:00
 -- url     : https://prove2.me/theorems/ec21f732-8644-578e-bc24-ee0cce0fce39

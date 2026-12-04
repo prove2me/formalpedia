@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_12.Thm_GroundTheory_PAdicHodge_WAEval_iotaTildeFun_tildeMap
 -- name    : GroundTheory.PAdicHodge.WAEval.iotaTildeFun_tildeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:08:50.696371+00:00
 -- url     : https://prove2.me/theorems/f912446d-2909-5e31-8f38-4c8137057cf4

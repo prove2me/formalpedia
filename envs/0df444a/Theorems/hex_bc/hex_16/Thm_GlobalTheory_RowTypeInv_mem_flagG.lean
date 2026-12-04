@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_16.Thm_GlobalTheory_RowTypeInv_mem_flagG
 -- name    : GlobalTheory.RowTypeInv.mem_flagG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:05:56.054225+00:00
 -- url     : https://prove2.me/theorems/bc16711b-fab6-59f9-9a8e-0fb093fa4871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e1.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_infinitePlaceBound_iff
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.infinitePlaceBound_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:49:17.509251+00:00
 -- url     : https://prove2.me/theorems/27e1e414-14b1-582e-8b06-16c44fb7e3c1

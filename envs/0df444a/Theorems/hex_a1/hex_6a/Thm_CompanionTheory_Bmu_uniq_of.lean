@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6a.Thm_CompanionTheory_Bmu_uniq_of
 -- name    : CompanionTheory.Bmu.uniq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:16:16.205252+00:00
 -- url     : https://prove2.me/theorems/a16a709a-c912-58e9-9679-a0502cc87d70

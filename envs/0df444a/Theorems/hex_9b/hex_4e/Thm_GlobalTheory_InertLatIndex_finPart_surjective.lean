@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_GlobalTheory_InertLatIndex_finPart_surjective
 -- name    : GlobalTheory.InertLatIndex.finPart_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:14.290693+00:00
 -- url     : https://prove2.me/theorems/9b4e48ee-9bfa-5607-b4aa-71cf3b80de88

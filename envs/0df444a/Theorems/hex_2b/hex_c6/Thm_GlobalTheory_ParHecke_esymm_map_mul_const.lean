@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c6.Thm_GlobalTheory_ParHecke_esymm_map_mul_const
 -- name    : GlobalTheory.ParHecke.esymm_map_mul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:07.244562+00:00
 -- url     : https://prove2.me/theorems/2bc66888-e528-5272-b4f4-09591c31e818

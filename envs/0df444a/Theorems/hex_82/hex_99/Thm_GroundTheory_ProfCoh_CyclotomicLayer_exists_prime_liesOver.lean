@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_99.Thm_GroundTheory_ProfCoh_CyclotomicLayer_exists_prime_liesOver
 -- name    : GroundTheory.ProfCoh.CyclotomicLayer.exists_prime_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:04.276651+00:00
 -- url     : https://prove2.me/theorems/82994218-fc92-5492-9aff-208ff39e6469

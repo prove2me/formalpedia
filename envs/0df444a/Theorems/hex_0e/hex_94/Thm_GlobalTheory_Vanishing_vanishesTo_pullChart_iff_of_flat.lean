@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_94.Thm_GlobalTheory_Vanishing_vanishesTo_pullChart_iff_of_flat
 -- name    : GlobalTheory.Vanishing.vanishesTo_pullChart_iff_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:46.706065+00:00
 -- url     : https://prove2.me/theorems/0e945f03-0735-5a52-97d1-14d59242f954

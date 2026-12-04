@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7b.Thm_GlobalTheory_Mem_SymFrameRed_scal_of_vec
 -- name    : GlobalTheory.Mem.SymFrameRed.scal_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:07.187899+00:00
 -- url     : https://prove2.me/theorems/ad7b5830-30a9-5055-9af0-499b29162d81

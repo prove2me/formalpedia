@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bc.Thm_TemporalVoter_lemma_3_8
 -- name    : TemporalVoter.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:14:16.162241+00:00
 -- url     : https://prove2.me/theorems/a6bcc308-c994-44aa-99aa-e8738b2859b6

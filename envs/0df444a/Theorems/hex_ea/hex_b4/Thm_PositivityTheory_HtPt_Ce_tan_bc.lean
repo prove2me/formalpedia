@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b4.Thm_PositivityTheory_HtPt_Ce_tan_bc
 -- name    : PositivityTheory.HtPt.Ce.tan_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:49.104625+00:00
 -- url     : https://prove2.me/theorems/eab405aa-320f-5e48-b7cd-9d504e18535a

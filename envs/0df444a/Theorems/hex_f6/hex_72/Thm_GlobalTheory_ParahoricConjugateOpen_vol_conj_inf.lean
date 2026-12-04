@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_72.Thm_GlobalTheory_ParahoricConjugateOpen_vol_conj_inf
 -- name    : GlobalTheory.ParahoricConjugateOpen.vol_conj_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:12:56.114275+00:00
 -- url     : https://prove2.me/theorems/f672d5a3-e6df-5e30-b8c1-a697a8a562e6

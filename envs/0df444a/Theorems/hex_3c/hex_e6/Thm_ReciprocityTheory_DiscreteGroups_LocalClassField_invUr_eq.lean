@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e6.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_invUr_eq
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.invUr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:31.553+00:00
 -- url     : https://prove2.me/theorems/3ce67806-1328-5064-8c31-24ecdfe36f54

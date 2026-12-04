@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4e.Thm_GlobalTheory_T_exists_lifts_of_norm_le_one_alt
 -- name    : GlobalTheory.T.exists_lifts_of_norm_le_one_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:49:45.133391+00:00
 -- url     : https://prove2.me/theorems/b04e343a-1ba8-5db2-bade-1c1e39f33aa0

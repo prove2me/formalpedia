@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8c.Thm_GlobalTheory_BSP_TopBasis_coeff_facts
 -- name    : GlobalTheory.BSP.TopBasis.coeff_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:45.465722+00:00
 -- url     : https://prove2.me/theorems/7c8ccf61-7168-57e0-bf9d-5120082c62fe

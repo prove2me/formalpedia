@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_da.Thm_GlobalTheory_InvFormBdd_norm_eval_le
 -- name    : GlobalTheory.InvFormBdd.norm_eval_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:11.59748+00:00
 -- url     : https://prove2.me/theorems/8edad77f-6a8d-511d-8beb-5ee7c86221b6

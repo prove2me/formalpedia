@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d2.Thm_Formalism_FourierDecayAlt_P_CutSE_rd_decay
 -- name    : Formalism.FourierDecayAlt.P.CutSE.rd_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:22:16.73923+00:00
 -- url     : https://prove2.me/theorems/32d209ac-ad04-5929-acd1-07cd855f450a

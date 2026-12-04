@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ea.Thm_GlobalTheory_RigPullExp_surj_GF
 -- name    : GlobalTheory.RigPullExp.surj_GF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:33.777086+00:00
 -- url     : https://prove2.me/theorems/82eaa2b3-c42f-505c-a4d3-20ccfd6db03f

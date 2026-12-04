@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_51.Thm_P2M_GlobalTheory_CompanionTheory_Pins_SameDesign_symm__73572160ef79
 -- name    : P2M_GlobalTheory_CompanionTheory_Pins_SameDesign_symm__73572160ef79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:34.341386+00:00
 -- url     : https://prove2.me/theorems/9251746f-9d14-5d86-940a-05abd204d0ee

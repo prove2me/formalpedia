@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6c.Thm_GlobalTheory_Mass_MaxGenus_extForm_symm
 -- name    : GlobalTheory.Mass.MaxGenus.extForm_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:41.085579+00:00
 -- url     : https://prove2.me/theorems/266ce262-3e30-5b1f-9868-c1737c5a5ff3

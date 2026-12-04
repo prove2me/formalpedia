@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_85.Thm_GlobalTheory_WachRankOne_rankOne_of_senOp
 -- name    : GlobalTheory.WachRankOne.rankOne_of_senOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:23:36.09867+00:00
 -- url     : https://prove2.me/theorems/1f85da5c-10b7-4798-b8e7-36478f73c3a1

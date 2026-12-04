@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f7.Thm_GlobalTheory_T_lineBundleIntersectionNumber_groundFieldChange
 -- name    : GlobalTheory.T.lineBundleIntersectionNumber_groundFieldChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:40.812193+00:00
 -- url     : https://prove2.me/theorems/fbf7c9dc-c55b-5050-954d-151fc3c2968d

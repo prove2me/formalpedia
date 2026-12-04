@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_41.Thm_GlobalTheory_Mem_HostFrames_signFrame_W_of_one_le_of_le
 -- name    : GlobalTheory.Mem.HostFrames.signFrame_W_of_one_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:21.626587+00:00
 -- url     : https://prove2.me/theorems/85411434-3e1b-5852-b43c-ef1285543647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_99.Thm_GlobalTheory_Mem_R3_RowsLvl_mmap_eq_zero
 -- name    : GlobalTheory.Mem.R3.RowsLvl.mmap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:31.495482+00:00
 -- url     : https://prove2.me/theorems/33997cad-d647-57c6-b5af-94ae194d4bfc

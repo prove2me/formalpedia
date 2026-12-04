@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_36.Thm_GlobalTheory_UnitaryContainsType_permMat_mul
 -- name    : GlobalTheory.UnitaryContainsType.permMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:53.631124+00:00
 -- url     : https://prove2.me/theorems/f5365b04-5c20-5565-bf11-215f77284423

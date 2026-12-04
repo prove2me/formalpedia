@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e2.Thm_GlobalTheory_CompanionTheory_BKDim_bkARightExact_of_core
 -- name    : GlobalTheory.CompanionTheory.BKDim.bkARightExact_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:50:23.6011+00:00
 -- url     : https://prove2.me/theorems/d7e2d1e8-530c-516b-85d5-5cb220d4b810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9b.Thm_GlobalTheory_LKCx_Regroup_phi_spec
 -- name    : GlobalTheory.LKCx.Regroup.phi_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:23:23.295433+00:00
 -- url     : https://prove2.me/theorems/ff9bfce2-7f84-5482-a630-663b27c5ac47

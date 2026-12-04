@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_58.Thm_GlobalTheory_RawLift_Eu_chosenFinitePlaceIdempotent_spec
 -- name    : GlobalTheory.RawLift.Eu.chosenFinitePlaceIdempotent_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:14.956485+00:00
 -- url     : https://prove2.me/theorems/3e58522c-e186-546d-8648-3edbab6a6643

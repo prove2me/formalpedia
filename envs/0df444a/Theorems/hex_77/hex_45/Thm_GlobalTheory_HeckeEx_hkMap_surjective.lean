@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_45.Thm_GlobalTheory_HeckeEx_hkMap_surjective
 -- name    : GlobalTheory.HeckeEx.hkMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:51.049254+00:00
 -- url     : https://prove2.me/theorems/77451b09-cea3-5d04-ac83-3c6f01d2e781

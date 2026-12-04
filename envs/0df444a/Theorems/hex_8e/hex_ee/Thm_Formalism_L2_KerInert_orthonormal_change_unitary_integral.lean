@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ee.Thm_Formalism_L2_KerInert_orthonormal_change_unitary_integral
 -- name    : Formalism.L2.KerInert.orthonormal_change_unitary_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:50.074486+00:00
 -- url     : https://prove2.me/theorems/8eeeb848-0558-5e37-a4f0-f48f9e300e92

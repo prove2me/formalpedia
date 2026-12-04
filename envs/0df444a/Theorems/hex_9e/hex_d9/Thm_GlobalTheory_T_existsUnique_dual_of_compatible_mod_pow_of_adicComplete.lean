@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d9.Thm_GlobalTheory_T_existsUnique_dual_of_compatible_mod_pow_of_adicComplete
 -- name    : GlobalTheory.T.existsUnique_dual_of_compatible_mod_pow_of_adicComplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:46.361784+00:00
 -- url     : https://prove2.me/theorems/9ed9b367-8d52-58a6-9013-170cf443e36a

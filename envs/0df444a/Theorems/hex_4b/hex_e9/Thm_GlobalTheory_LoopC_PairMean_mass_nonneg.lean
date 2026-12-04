@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e9.Thm_GlobalTheory_LoopC_PairMean_mass_nonneg
 -- name    : GlobalTheory.LoopC.PairMean.mass_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:35.084931+00:00
 -- url     : https://prove2.me/theorems/4be960e2-1c9e-5ff0-9ab3-5bceae0b87ce

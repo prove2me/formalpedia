@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cb.Thm_GlobalTheory_PrismS_IoDescent_exists_const
 -- name    : GlobalTheory.PrismS.IoDescent.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:14.159134+00:00
 -- url     : https://prove2.me/theorems/7acb148e-c116-5cdf-9dc5-0c388a723e7b

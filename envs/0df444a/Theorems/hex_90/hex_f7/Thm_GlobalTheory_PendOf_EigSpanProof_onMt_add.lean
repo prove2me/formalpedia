@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f7.Thm_GlobalTheory_PendOf_EigSpanProof_onMt_add
 -- name    : GlobalTheory.PendOf.EigSpanProof.onMt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:44.511272+00:00
 -- url     : https://prove2.me/theorems/90f74ec6-340d-5e37-9411-9111c107cc62

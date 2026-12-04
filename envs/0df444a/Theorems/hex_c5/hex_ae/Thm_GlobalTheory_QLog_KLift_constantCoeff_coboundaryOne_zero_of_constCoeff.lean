@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ae.Thm_GlobalTheory_QLog_KLift_constantCoeff_coboundaryOne_zero_of_constCoeff
 -- name    : GlobalTheory.QLog.KLift.constantCoeff_coboundaryOne_zero_of_constCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:14.302801+00:00
 -- url     : https://prove2.me/theorems/c5aedf0f-6251-5c1b-92a3-038648e23ce8

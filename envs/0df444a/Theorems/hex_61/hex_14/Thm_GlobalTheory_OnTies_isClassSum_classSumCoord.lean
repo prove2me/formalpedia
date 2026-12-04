@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_14.Thm_GlobalTheory_OnTies_isClassSum_classSumCoord
 -- name    : GlobalTheory.OnTies.isClassSum_classSumCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:37.790455+00:00
 -- url     : https://prove2.me/theorems/611450e2-d9ee-5c0d-abdc-4a755ceb5d98

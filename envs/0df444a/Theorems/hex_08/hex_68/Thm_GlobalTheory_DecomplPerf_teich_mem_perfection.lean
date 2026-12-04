@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_68.Thm_GlobalTheory_DecomplPerf_teich_mem_perfection
 -- name    : GlobalTheory.DecomplPerf.teich_mem_perfection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:49.242716+00:00
 -- url     : https://prove2.me/theorems/0868751c-b679-5d7b-9d6d-6daeacba042e

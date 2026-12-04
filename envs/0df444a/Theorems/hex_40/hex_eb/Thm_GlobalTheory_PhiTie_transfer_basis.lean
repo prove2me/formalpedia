@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_GlobalTheory_PhiTie_transfer_basis
 -- name    : GlobalTheory.PhiTie.transfer_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:22.950715+00:00
 -- url     : https://prove2.me/theorems/40ebb363-68e3-53ca-8a7d-f14575b0c91f

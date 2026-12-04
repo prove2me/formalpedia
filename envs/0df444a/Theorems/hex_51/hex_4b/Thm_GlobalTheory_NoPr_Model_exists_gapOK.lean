@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4b.Thm_GlobalTheory_NoPr_Model_exists_gapOK
 -- name    : GlobalTheory.NoPr.Model.exists_gapOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:46.031906+00:00
 -- url     : https://prove2.me/theorems/514bfd3d-7e9b-579b-b691-c1c0bb36f7ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_82.Thm_GlobalTheory_OneFormTest_model_of_pres
 -- name    : GlobalTheory.OneFormTest.model_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:48.779483+00:00
 -- url     : https://prove2.me/theorems/858234f4-1627-5351-8f11-a72878bbd981

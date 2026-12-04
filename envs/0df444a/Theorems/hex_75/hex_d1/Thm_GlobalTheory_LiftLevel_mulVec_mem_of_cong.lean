@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d1.Thm_GlobalTheory_LiftLevel_mulVec_mem_of_cong
 -- name    : GlobalTheory.LiftLevel.mulVec_mem_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:37.025488+00:00
 -- url     : https://prove2.me/theorems/75d1564b-f8ec-5ced-a099-b284a6e236bf

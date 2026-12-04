@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_73.Thm_GlobalTheory_OneMapAll_adForms_ext
 -- name    : GlobalTheory.OneMapAll.adForms_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:07.453597+00:00
 -- url     : https://prove2.me/theorems/6073cd10-877a-56ca-ad70-9dbf6c108747

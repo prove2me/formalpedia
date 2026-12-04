@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_16.Thm_GlobalTheory_T_thetaFunction_eq_unitSmul_of_diagonalCoefficient_eq
 -- name    : GlobalTheory.T.thetaFunction_eq_unitSmul_of_diagonalCoefficient_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:06.426192+00:00
 -- url     : https://prove2.me/theorems/d516e5e4-cdab-55c6-9781-bffec618a7fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_Formalism_FourierDecayAlt_P_Qx6_lvlA
 -- name    : Formalism.FourierDecayAlt.P.Qx6.lvlA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:14.714436+00:00
 -- url     : https://prove2.me/theorems/fb71b52f-a16f-571e-b367-c1507d8f6989

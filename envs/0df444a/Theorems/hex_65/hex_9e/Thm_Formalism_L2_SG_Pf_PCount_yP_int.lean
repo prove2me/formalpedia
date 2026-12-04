@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9e.Thm_Formalism_L2_SG_Pf_PCount_yP_int
 -- name    : Formalism.L2.SG.Pf.PCount.yP_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:25.887435+00:00
 -- url     : https://prove2.me/theorems/659ebd90-e1e3-553a-a808-df14e2013c3c

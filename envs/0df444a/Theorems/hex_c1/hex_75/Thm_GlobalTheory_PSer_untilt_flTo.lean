@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_75.Thm_GlobalTheory_PSer_untilt_flTo
 -- name    : GlobalTheory.PSer.untilt_flTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:42.171487+00:00
 -- url     : https://prove2.me/theorems/c1753bf1-402d-51f9-ad28-126661632ec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_76.Thm_GlobalTheory_RowEvalHH_mult_props
 -- name    : GlobalTheory.RowEvalHH.mult_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:12.574481+00:00
 -- url     : https://prove2.me/theorems/a676b536-6d6c-5562-96c5-374f47dd2541

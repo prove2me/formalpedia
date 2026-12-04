@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_P2M_GroundTheory_ProfCoh_tateCompactDualityMap___886d2086827d
 -- name    : P2M_GroundTheory_ProfCoh_tateCompactDualityMap___886d2086827d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:27.287561+00:00
 -- url     : https://prove2.me/theorems/66a40653-7268-5a0b-ad6d-cdbff2cc0e22

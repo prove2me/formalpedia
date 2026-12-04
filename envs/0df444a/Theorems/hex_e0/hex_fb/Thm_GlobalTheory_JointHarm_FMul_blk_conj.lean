@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fb.Thm_GlobalTheory_JointHarm_FMul_blk_conj
 -- name    : GlobalTheory.JointHarm.FMul.blk_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:21.804086+00:00
 -- url     : https://prove2.me/theorems/e0fb327d-f1ae-57f8-8705-5700da9e42c1

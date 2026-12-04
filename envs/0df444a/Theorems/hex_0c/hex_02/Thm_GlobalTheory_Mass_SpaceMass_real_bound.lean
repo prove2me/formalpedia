@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_02.Thm_GlobalTheory_Mass_SpaceMass_real_bound
 -- name    : GlobalTheory.Mass.SpaceMass.real_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:09.897084+00:00
 -- url     : https://prove2.me/theorems/0c029a5a-42ba-564f-ad38-27b4f846741d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b0.Thm_GlobalTheory_LatVacSign_symplOH_smul_norm
 -- name    : GlobalTheory.LatVacSign.symplOH_smul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:16.212484+00:00
 -- url     : https://prove2.me/theorems/d6b0f344-44ec-517d-89cc-b7e4da327985

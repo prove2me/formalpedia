@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7a.Thm_GroundTheory_Global_differentiableOn_artinLogL
 -- name    : GroundTheory.Global.differentiableOn_artinLogL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:52.291717+00:00
 -- url     : https://prove2.me/theorems/157a3bdd-c32e-570a-a606-7dce359afdcf

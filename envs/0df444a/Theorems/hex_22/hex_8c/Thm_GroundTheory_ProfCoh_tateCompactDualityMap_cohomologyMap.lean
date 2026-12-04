@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_GroundTheory_ProfCoh_tateCompactDualityMap_cohomologyMap
 -- name    : GroundTheory.ProfCoh.tateCompactDualityMap_cohomologyMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:25.294924+00:00
 -- url     : https://prove2.me/theorems/228cf8d5-8dbe-5670-8793-8823eb52d21a

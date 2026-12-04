@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_18.Thm_GlobalTheory_T_continuous_linearMap_pi_of_continuous_coord
 -- name    : GlobalTheory.T.continuous_linearMap_pi_of_continuous_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:41.536716+00:00
 -- url     : https://prove2.me/theorems/e0187f9d-0693-592c-b726-be6ba3f3d7de

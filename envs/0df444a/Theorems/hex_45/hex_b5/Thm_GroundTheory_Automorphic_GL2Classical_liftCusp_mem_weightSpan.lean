@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b5.Thm_GroundTheory_Automorphic_GL2Classical_liftCusp_mem_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.liftCusp_mem_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:14:41.718565+00:00
 -- url     : https://prove2.me/theorems/45b5b7b1-4f9c-5c25-a09d-9fd4040dfce5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_21.Thm_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_continuous_nr
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.UnitaryGroupBasics.continuous_nr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:57.105969+00:00
 -- url     : https://prove2.me/theorems/d9217d54-5dbd-5465-b17c-2c2091aee110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_af.Thm_GlobalTheory_T_ainfCocycleSolution_teichmullerEpsilonRoot_pow
 -- name    : GlobalTheory.T.ainfCocycleSolution_teichmullerEpsilonRoot_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:50.040021+00:00
 -- url     : https://prove2.me/theorems/97afa876-1d48-5d2c-b731-384399065be5

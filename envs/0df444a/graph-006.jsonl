@@ -56200,7 +56200,7 @@
 {"parent": "DyckAlgebra.thetaPre_generator", "child": "RequestProject_Aqt_ThetaDescent", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.claim_7_9", "child": "DynApproxIdx_Main_Periodic", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.claim_7_9", "child": "PMEdits_Main_Strings", "via": ["statement"]}
-{"parent": "DynApproxIdx.Main.fact_7_6", "child": "PMEdits_Main_Strings", "via": ["statement"]}
+{"parent": "DynApproxIdx.Main.fact_7_6", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_7_7", "child": "DynApproxIdx_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_7_7", "child": "PMEdits_Main_Strings", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.fact_8_3", "child": "DynApproxIdx_Main_RangeReport", "via": ["statement"]}
@@ -85420,7 +85420,7 @@
 {"parent": "EllipsoidFitting.eq_2_5", "child": "EllipsoidFitting_matA", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.lemma_2_17", "child": "EllipsoidFitting_matA", "via": ["statement"]}
 {"parent": "EllipsoidFitting.lemma_2_17", "child": "EllipsoidFitting_pointLaw", "via": ["statement"]}
-{"parent": "EllipsoidFitting.lemma_2_18", "child": "EllipsoidFitting_scalarR", "via": ["statement"]}
+{"parent": "EllipsoidFitting.lemma_2_18", "child": "EllipsoidFitting_scalarR", "via": ["solution", "statement"]}
 {"parent": "EllipsoidFitting.lemma_4_14", "child": "EllipsoidFitting_pointLaw", "via": ["statement"]}
 {"parent": "EllipsoidFitting.lemma_4_14", "child": "EllipsoidFitting_scalarR", "via": ["statement"]}
 {"parent": "EllipsoidFitting.proposition_2_3", "child": "EllipsoidFitting_primalIter", "via": ["statement"]}

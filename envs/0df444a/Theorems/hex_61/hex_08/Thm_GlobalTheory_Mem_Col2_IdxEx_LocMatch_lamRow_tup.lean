@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_Mem_Col2_IdxEx_LocMatch_lamRow_tup
 -- name    : GlobalTheory.Mem.Col2.IdxEx.LocMatch.lamRow_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:41.674656+00:00
 -- url     : https://prove2.me/theorems/610809dc-6148-5c00-ae33-6d92c5f983b2

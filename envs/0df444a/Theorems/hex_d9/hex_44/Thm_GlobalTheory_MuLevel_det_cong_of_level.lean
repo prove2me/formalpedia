@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_44.Thm_GlobalTheory_MuLevel_det_cong_of_level
 -- name    : GlobalTheory.MuLevel.det_cong_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:33.366315+00:00
 -- url     : https://prove2.me/theorems/d944aff3-db73-5ccd-b613-211f56df60a7

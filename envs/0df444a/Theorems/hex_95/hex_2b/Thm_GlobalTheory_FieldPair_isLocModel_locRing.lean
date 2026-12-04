@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2b.Thm_GlobalTheory_FieldPair_isLocModel_locRing
 -- name    : GlobalTheory.FieldPair.isLocModel_locRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:12:07.270836+00:00
 -- url     : https://prove2.me/theorems/952b7fc3-710a-5ba4-a946-abf692d24fc7

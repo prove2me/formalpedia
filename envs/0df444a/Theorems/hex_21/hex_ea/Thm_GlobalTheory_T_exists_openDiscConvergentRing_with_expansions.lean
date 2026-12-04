@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ea.Thm_GlobalTheory_T_exists_openDiscConvergentRing_with_expansions
 -- name    : GlobalTheory.T.exists_openDiscConvergentRing_with_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:00.04407+00:00
 -- url     : https://prove2.me/theorems/21eac25a-bcec-5bb5-8cfe-f34d82d8c37e

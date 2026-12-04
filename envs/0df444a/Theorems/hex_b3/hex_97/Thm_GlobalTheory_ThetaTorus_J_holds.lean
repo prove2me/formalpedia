@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_97.Thm_GlobalTheory_ThetaTorus_J_holds
 -- name    : GlobalTheory.ThetaTorus.J_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:48.364438+00:00
 -- url     : https://prove2.me/theorems/b3979cfa-828d-53a7-8f60-e05dc3522039

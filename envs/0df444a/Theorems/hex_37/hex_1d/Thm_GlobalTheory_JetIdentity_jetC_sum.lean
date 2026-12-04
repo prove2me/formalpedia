@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1d.Thm_GlobalTheory_JetIdentity_jetC_sum
 -- name    : GlobalTheory.JetIdentity.jetC_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:04.562811+00:00
 -- url     : https://prove2.me/theorems/371df3f9-5872-5fbe-abc9-e0b1f9f67d6a

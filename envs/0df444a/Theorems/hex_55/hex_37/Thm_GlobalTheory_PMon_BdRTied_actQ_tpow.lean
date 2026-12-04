@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_37.Thm_GlobalTheory_PMon_BdRTied_actQ_tpow
 -- name    : GlobalTheory.PMon.BdRTied.actQ_tpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:48.463723+00:00
 -- url     : https://prove2.me/theorems/5537411e-c167-502a-9b76-4bcdd36728ec

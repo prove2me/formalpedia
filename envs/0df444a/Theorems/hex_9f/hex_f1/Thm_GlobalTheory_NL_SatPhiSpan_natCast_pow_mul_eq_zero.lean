@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f1.Thm_GlobalTheory_NL_SatPhiSpan_natCast_pow_mul_eq_zero
 -- name    : GlobalTheory.NL.SatPhiSpan.natCast_pow_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:04.060746+00:00
 -- url     : https://prove2.me/theorems/9ff1a64f-08b6-5184-a7f5-d95999689f3a

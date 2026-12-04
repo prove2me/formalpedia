@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_59.Thm_GlobalTheory_CompanionTheory_Ar_Giv_embeddingPieces_of_resK
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.embeddingPieces_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:11:54.436279+00:00
 -- url     : https://prove2.me/theorems/8e59a83b-be98-5cff-bb6d-d7577d5003fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8b.Thm_GlobalTheory_LetterLen_le_sq_of_log
 -- name    : GlobalTheory.LetterLen.le_sq_of_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:24.21908+00:00
 -- url     : https://prove2.me/theorems/f98b54a0-974d-59e8-8ad6-1b79a3f41e64

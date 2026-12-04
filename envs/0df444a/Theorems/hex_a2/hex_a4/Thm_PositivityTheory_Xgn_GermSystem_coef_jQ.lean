@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a4.Thm_PositivityTheory_Xgn_GermSystem_coef_jQ
 -- name    : PositivityTheory.Xgn.GermSystem.coef_jQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:45.454381+00:00
 -- url     : https://prove2.me/theorems/a2a43af4-9629-52a7-8251-e517ca44348c

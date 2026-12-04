@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_be.Thm_Formalism_FourierDecayAlt_P_exists_normalized_tower
 -- name    : Formalism.FourierDecayAlt.P.exists_normalized_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:43:58.403536+00:00
 -- url     : https://prove2.me/theorems/1fbe0d39-212c-52bf-b448-92df08206b29

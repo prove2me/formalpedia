@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2f.Thm_GlobalTheory_Chain_ParOfNodeGap_chainPar_of_nodeGap
 -- name    : GlobalTheory.Chain.ParOfNodeGap.chainPar_of_nodeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:23:54.483154+00:00
 -- url     : https://prove2.me/theorems/c82f0629-4c16-5440-874c-c20b60c3df4e

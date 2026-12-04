@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_61.Thm_GlobalTheory_PeriodTransport_sd_lat
 -- name    : GlobalTheory.PeriodTransport.sd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:36:53.728195+00:00
 -- url     : https://prove2.me/theorems/1961be3e-1404-5817-93da-2bad20674001

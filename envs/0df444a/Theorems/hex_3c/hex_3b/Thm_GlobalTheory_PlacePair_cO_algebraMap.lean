@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3b.Thm_GlobalTheory_PlacePair_cO_algebraMap
 -- name    : GlobalTheory.PlacePair.cO_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:27.463609+00:00
 -- url     : https://prove2.me/theorems/3c3b67c0-1f7f-5982-a2e4-8bc5ca0b4ad3

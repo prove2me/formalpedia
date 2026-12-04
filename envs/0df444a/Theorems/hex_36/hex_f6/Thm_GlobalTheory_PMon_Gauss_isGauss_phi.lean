@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f6.Thm_GlobalTheory_PMon_Gauss_isGauss_phi
 -- name    : GlobalTheory.PMon.Gauss.isGauss_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:21.593654+00:00
 -- url     : https://prove2.me/theorems/36f6dfa1-eb58-585a-a6e2-fa99a98084fd

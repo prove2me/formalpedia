@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9b.Thm_GlobalTheory_LogResCurv_mInt_nonpos_off
 -- name    : GlobalTheory.LogResCurv.mInt_nonpos_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:21.222584+00:00
 -- url     : https://prove2.me/theorems/9f9bdc0d-5a65-5b0e-aa27-9c038a0fff85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_77.Thm_GlobalTheory_QLog_div_coeff
 -- name    : GlobalTheory.QLog.div_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:29.202581+00:00
 -- url     : https://prove2.me/theorems/cb7746a6-0f70-5239-9088-6076a3645d29

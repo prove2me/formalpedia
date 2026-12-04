@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_41.Thm_Formalism_IndefR_Fock_IoExist_ioPiExists_of
 -- name    : Formalism.IndefR.Fock.IoExist.ioPiExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:51.213396+00:00
 -- url     : https://prove2.me/theorems/6841411f-bd86-5976-ad91-61c9277b8f12

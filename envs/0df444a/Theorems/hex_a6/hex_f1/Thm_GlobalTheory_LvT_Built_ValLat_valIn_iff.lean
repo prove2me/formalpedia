@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f1.Thm_GlobalTheory_LvT_Built_ValLat_valIn_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.valIn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:23.895281+00:00
 -- url     : https://prove2.me/theorems/a6f12363-aa96-596d-8bfd-7ad2da796d64

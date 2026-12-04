@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0f.Thm_GlobalTheory_T_cyclotomic_integers_eq_witt_zeta_sub_one
 -- name    : GlobalTheory.T.cyclotomic_integers_eq_witt_zeta_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:19.760098+00:00
 -- url     : https://prove2.me/theorems/4d0fcf59-455a-5403-bdac-6fb750b033bf

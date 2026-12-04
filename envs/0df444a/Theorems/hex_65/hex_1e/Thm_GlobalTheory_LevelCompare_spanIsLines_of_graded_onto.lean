@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1e.Thm_GlobalTheory_LevelCompare_spanIsLines_of_graded_onto
 -- name    : GlobalTheory.LevelCompare.spanIsLines_of_graded_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:21.318596+00:00
 -- url     : https://prove2.me/theorems/651eaef4-98da-5119-9a99-e625b1a4d3a9

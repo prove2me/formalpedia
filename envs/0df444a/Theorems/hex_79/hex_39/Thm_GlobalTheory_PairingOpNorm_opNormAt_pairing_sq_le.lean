@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_39.Thm_GlobalTheory_PairingOpNorm_opNormAt_pairing_sq_le
 -- name    : GlobalTheory.PairingOpNorm.opNormAt_pairing_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:46.635876+00:00
 -- url     : https://prove2.me/theorems/7939ec32-fcde-5e10-bcc0-39102a930fb9

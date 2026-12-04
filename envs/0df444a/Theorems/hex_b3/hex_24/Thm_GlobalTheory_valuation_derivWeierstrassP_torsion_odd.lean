@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_24.Thm_GlobalTheory_valuation_derivWeierstrassP_torsion_odd
 -- name    : GlobalTheory.valuation_derivWeierstrassP_torsion_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:39:26.285684+00:00
 -- url     : https://prove2.me/theorems/b324543d-d3e5-517c-930b-1e9779850df3

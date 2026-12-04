@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_UpperTheory_V_Ws_X1_defEx
 -- name    : UpperTheory.V.Ws.X1.defEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:04:39.548864+00:00
 -- url     : https://prove2.me/theorems/45b2fd0a-7335-50ba-a4b0-5d8d068bf662

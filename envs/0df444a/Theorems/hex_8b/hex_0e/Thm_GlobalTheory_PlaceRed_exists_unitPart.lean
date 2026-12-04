@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0e.Thm_GlobalTheory_PlaceRed_exists_unitPart
 -- name    : GlobalTheory.PlaceRed.exists_unitPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:30.422222+00:00
 -- url     : https://prove2.me/theorems/8b0e497c-849c-59f6-b5c3-56a0ca38c380

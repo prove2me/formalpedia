@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4b.Thm_GlobalTheory_SerLocal_inePol_twist
 -- name    : GlobalTheory.SerLocal.inePol_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:33.049489+00:00
 -- url     : https://prove2.me/theorems/eb4bb197-e860-577b-b42c-d3df781a01c9

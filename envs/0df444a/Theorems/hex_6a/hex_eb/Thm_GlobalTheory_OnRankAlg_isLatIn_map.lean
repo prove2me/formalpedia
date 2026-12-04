@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_eb.Thm_GlobalTheory_OnRankAlg_isLatIn_map
 -- name    : GlobalTheory.OnRankAlg.isLatIn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:21:42.822764+00:00
 -- url     : https://prove2.me/theorems/6aeb6587-f131-5b9d-8163-aa662a8c3e6c

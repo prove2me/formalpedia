@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c7.Thm_GlobalTheory_LevelIndex_prod_over
 -- name    : GlobalTheory.LevelIndex.prod_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:41.595586+00:00
 -- url     : https://prove2.me/theorems/b2c7831b-c56d-52d4-88dd-f10a72f0e292

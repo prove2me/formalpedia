@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fd.Thm_GlobalTheory_T_subst_formalGroupLawNatMultiple_eq_coboundary_sum
 -- name    : GlobalTheory.T.subst_formalGroupLawNatMultiple_eq_coboundary_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:49.413505+00:00
 -- url     : https://prove2.me/theorems/76fd5152-03f3-5ef5-8121-58fe2c0db440

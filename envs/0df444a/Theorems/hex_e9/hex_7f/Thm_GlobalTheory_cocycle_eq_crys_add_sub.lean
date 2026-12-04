@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7f.Thm_GlobalTheory_cocycle_eq_crys_add_sub
 -- name    : GlobalTheory.cocycle_eq_crys_add_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:26.928981+00:00
 -- url     : https://prove2.me/theorems/e97f01f9-db8e-5576-9d28-01acc442a34a

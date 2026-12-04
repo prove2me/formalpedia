@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5e.Thm_GlobalTheory_PolUnitary_dual_coeff_mul
 -- name    : GlobalTheory.PolUnitary.dual_coeff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:37:53.923298+00:00
 -- url     : https://prove2.me/theorems/3b5eaff8-18f5-59e1-8caa-cf52cde11196

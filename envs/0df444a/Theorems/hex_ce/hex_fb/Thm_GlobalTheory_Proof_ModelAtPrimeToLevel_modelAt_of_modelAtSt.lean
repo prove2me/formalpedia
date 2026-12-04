@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fb.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAt_of_modelAtSt
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAt_of_modelAtSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:13.021342+00:00
 -- url     : https://prove2.me/theorems/cefb1bde-0cd4-5c8a-8f58-9048b153da85

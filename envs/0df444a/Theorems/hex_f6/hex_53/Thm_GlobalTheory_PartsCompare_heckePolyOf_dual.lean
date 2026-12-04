@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_53.Thm_GlobalTheory_PartsCompare_heckePolyOf_dual
 -- name    : GlobalTheory.PartsCompare.heckePolyOf_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:08.258618+00:00
 -- url     : https://prove2.me/theorems/f6534b40-e00e-5daf-95f4-04132c40db66

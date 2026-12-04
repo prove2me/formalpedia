@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2a.Thm_GlobalTheory_LetterLen_isPull_scale
 -- name    : GlobalTheory.LetterLen.isPull_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:23.287522+00:00
 -- url     : https://prove2.me/theorems/7e2a5cfe-af8d-5b02-9d0a-0ca3f516287c

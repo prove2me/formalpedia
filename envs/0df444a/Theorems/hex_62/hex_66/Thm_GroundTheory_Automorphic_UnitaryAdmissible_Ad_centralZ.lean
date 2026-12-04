@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_66.Thm_GroundTheory_Automorphic_UnitaryAdmissible_Ad_centralZ
 -- name    : GroundTheory.Automorphic.UnitaryAdmissible.Ad_centralZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:46.14993+00:00
 -- url     : https://prove2.me/theorems/6266b54f-7364-5c82-ae8a-9da2baace92b

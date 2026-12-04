@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_16.Thm_GlobalTheory_LocOver_SameDC_perp_map_iff
 -- name    : GlobalTheory.LocOver.SameDC.perp_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:16.783694+00:00
 -- url     : https://prove2.me/theorems/de16fd47-b97b-520e-b8a4-d59977ed93e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_GlobalTheory_PowUnif_even_level
 -- name    : GlobalTheory.PowUnif.even_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:19.555977+00:00
 -- url     : https://prove2.me/theorems/656bf95a-832c-5ebf-878f-f3d2b8b144b7

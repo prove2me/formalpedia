@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4e.Thm_GlobalTheory_WittHighPow_high_pow_coeff_mem_span_pow
 -- name    : GlobalTheory.WittHighPow.high_pow_coeff_mem_span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:48:12.062891+00:00
 -- url     : https://prove2.me/theorems/094e04ea-630b-5f0d-a342-4da08c73ddab

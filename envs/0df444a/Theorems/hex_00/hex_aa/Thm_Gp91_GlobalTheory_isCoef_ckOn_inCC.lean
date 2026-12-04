@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_aa.Thm_Gp91_GlobalTheory_isCoef_ckOn_inCC
 -- name    : Gp91.GlobalTheory.isCoef_ckOn_inCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:05:05.411171+00:00
 -- url     : https://prove2.me/theorems/00aa43df-4966-56f8-803b-05ab502721d9

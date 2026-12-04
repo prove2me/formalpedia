@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_47.Thm_P2M_GroundTheory_Heights__Heights_Inter_PointsAbsMeasurable_absFibreSum_ae_d939da8e7004
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PointsAbsMeasurable_absFibreSum_ae_d939da8e7004
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:47:50.726492+00:00
 -- url     : https://prove2.me/theorems/3d4739ca-2dcb-53fc-acad-1ee875b72e8f

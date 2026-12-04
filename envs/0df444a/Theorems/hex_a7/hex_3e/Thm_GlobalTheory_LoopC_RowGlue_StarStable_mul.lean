@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3e.Thm_GlobalTheory_LoopC_RowGlue_StarStable_mul
 -- name    : GlobalTheory.LoopC.RowGlue.StarStable.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:31.290533+00:00
 -- url     : https://prove2.me/theorems/a73e4001-b442-5d09-8c94-3116c39b4a86

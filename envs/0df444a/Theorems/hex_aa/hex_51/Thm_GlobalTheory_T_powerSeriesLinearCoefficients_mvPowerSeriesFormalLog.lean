@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_51.Thm_GlobalTheory_T_powerSeriesLinearCoefficients_mvPowerSeriesFormalLog
 -- name    : GlobalTheory.T.powerSeriesLinearCoefficients_mvPowerSeriesFormalLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:59.032719+00:00
 -- url     : https://prove2.me/theorems/aa511497-a51e-5dd6-a33f-65591a3fd7fb

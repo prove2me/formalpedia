@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_37.Thm_GlobalTheory_Mass_RowMean_inv_card_stab
 -- name    : GlobalTheory.Mass.RowMean.inv_card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:16.869197+00:00
 -- url     : https://prove2.me/theorems/1c37d2ca-8f69-58e6-94c7-a1f38680b265

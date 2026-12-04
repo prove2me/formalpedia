@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_18.Thm_GlobalTheory_PMon_Gauss_gC_basic_values
 -- name    : GlobalTheory.PMon.Gauss.gC_basic_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:48:32.897358+00:00
 -- url     : https://prove2.me/theorems/0718ecf6-9b88-5f3d-a89e-506b461fea3c

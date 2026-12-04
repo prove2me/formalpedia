@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_cf.Thm_GlobalTheory_PsCo_Pc3_Polar_map_low
 -- name    : GlobalTheory.PsCo.Pc3.Polar.map_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:50.498638+00:00
 -- url     : https://prove2.me/theorems/9bcfa112-06a6-505e-b634-aa95cc2621dc

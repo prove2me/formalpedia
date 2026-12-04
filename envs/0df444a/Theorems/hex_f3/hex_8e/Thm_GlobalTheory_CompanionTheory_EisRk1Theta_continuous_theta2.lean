@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8e.Thm_GlobalTheory_CompanionTheory_EisRk1Theta_continuous_theta2
 -- name    : GlobalTheory.CompanionTheory.EisRk1Theta.continuous_theta2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:53:32.531311+00:00
 -- url     : https://prove2.me/theorems/f38ec063-93e5-5125-b2a6-83e9ed82b721

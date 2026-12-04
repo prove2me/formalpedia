@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c5.Thm_PositivityTheory_ThKCT_ctFub_of
 -- name    : PositivityTheory.ThKCT.ctFub_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:12:44.070433+00:00
 -- url     : https://prove2.me/theorems/fec5fd93-6b7b-5d50-a8ee-8158473e36b0

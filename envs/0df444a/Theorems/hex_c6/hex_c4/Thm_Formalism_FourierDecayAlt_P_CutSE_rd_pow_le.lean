@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c4.Thm_Formalism_FourierDecayAlt_P_CutSE_rd_pow_le
 -- name    : Formalism.FourierDecayAlt.P.CutSE.rd_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:54.978204+00:00
 -- url     : https://prove2.me/theorems/c6c432b6-e757-5c62-a205-7227e38645d4

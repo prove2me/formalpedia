@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cc.Thm_GlobalTheory_InertHeckeLin_heckeFunI_bilinear
 -- name    : GlobalTheory.InertHeckeLin.heckeFunI_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:55.870488+00:00
 -- url     : https://prove2.me/theorems/e8cc157c-2ad0-5374-886c-c38cb90da3b2

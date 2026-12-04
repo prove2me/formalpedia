@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6c.Thm_GroundTheory_Global_Elliptic_IsAnalyticUniformization_comp_mul
 -- name    : GroundTheory.Global.Elliptic.IsAnalyticUniformization.comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:34.854439+00:00
 -- url     : https://prove2.me/theorems/fc6cecf5-8a7f-5b53-996d-60218e2c22de

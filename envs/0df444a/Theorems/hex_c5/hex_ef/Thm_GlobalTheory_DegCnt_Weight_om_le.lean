@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ef.Thm_GlobalTheory_DegCnt_Weight_om_le
 -- name    : GlobalTheory.DegCnt.Weight.om_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:46:31.960896+00:00
 -- url     : https://prove2.me/theorems/c5efb349-83c1-5851-82d3-2f101bcebe1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_87.Thm_GlobalTheory_GKPort_Closure_le_iSup_vIso
 -- name    : GlobalTheory.GKPort.Closure.le_iSup_vIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:53.984263+00:00
 -- url     : https://prove2.me/theorems/ca87a7db-5c02-571c-8661-8f950a591134

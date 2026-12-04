@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1c.Thm_Formalism_L2_SG_Pf_MassDataX_densP_nonneg
 -- name    : Formalism.L2.SG.Pf.MassDataX.densP_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:25.086549+00:00
 -- url     : https://prove2.me/theorems/341c5bb4-da7f-5c99-af7a-087ed97c3b43

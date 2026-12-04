@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6d.Thm_GlobalTheory_Mem_SJ_iota_sharp_side
 -- name    : GlobalTheory.Mem.SJ.iota_sharp_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:16:29.701484+00:00
 -- url     : https://prove2.me/theorems/9e6dd3eb-73a6-575c-8594-54ad9fa44046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4c.Thm_GlobalTheory_PeriodBorelQ_natPer_move_q
 -- name    : GlobalTheory.PeriodBorelQ.natPer_move_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:04.260159+00:00
 -- url     : https://prove2.me/theorems/c44c7e40-98ed-55a7-b036-fb9f3f161a21

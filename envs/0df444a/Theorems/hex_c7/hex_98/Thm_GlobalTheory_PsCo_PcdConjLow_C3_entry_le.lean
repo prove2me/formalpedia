@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_98.Thm_GlobalTheory_PsCo_PcdConjLow_C3_entry_le
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:46.124652+00:00
 -- url     : https://prove2.me/theorems/c7988222-c4a5-5eae-bbb3-dbba65cd2474

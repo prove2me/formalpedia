@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a4.Thm_GroundTheory_ProfCoh_coe_coprimeTwistEquiv
 -- name    : GroundTheory.ProfCoh.coe_coprimeTwistEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:27.41688+00:00
 -- url     : https://prove2.me/theorems/2da4e90f-fc1c-5d56-a5b9-17c8191f1699

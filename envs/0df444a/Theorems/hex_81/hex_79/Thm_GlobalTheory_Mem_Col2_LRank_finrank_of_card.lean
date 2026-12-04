@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_79.Thm_GlobalTheory_Mem_Col2_LRank_finrank_of_card
 -- name    : GlobalTheory.Mem.Col2.LRank.finrank_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:06.07499+00:00
 -- url     : https://prove2.me/theorems/81797829-8fb7-58aa-8554-021a64059773

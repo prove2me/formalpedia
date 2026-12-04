@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2b.Thm_GroundTheory_ProfCoh_levelCochains_comp
 -- name    : GroundTheory.ProfCoh.levelCochains_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:04:41.005463+00:00
 -- url     : https://prove2.me/theorems/592ba152-7c34-569b-995c-9a0c8c64f9be

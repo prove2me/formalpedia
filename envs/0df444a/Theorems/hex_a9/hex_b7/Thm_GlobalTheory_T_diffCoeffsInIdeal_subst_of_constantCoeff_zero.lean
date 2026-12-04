@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b7.Thm_GlobalTheory_T_diffCoeffsInIdeal_subst_of_constantCoeff_zero
 -- name    : GlobalTheory.T.diffCoeffsInIdeal_subst_of_constantCoeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:15.829599+00:00
 -- url     : https://prove2.me/theorems/a9b73fda-4335-5338-adbe-695e73a66905

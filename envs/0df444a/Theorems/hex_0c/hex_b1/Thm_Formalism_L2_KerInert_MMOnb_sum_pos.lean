@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b1.Thm_Formalism_L2_KerInert_MMOnb_sum_pos
 -- name    : Formalism.L2.KerInert.MMOnb.sum_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:16.782617+00:00
 -- url     : https://prove2.me/theorems/0cb12cbf-a96c-584e-add6-f0a81d4099bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dc.Thm_GlobalTheory_LogU_isLogJ_add
 -- name    : GlobalTheory.LogU.isLogJ_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:47.711964+00:00
 -- url     : https://prove2.me/theorems/08dcb161-03ee-5394-8f45-b1a4cff178a7

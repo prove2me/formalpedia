@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_MomT_Heis_contDiff_Wx
 -- name    : GlobalTheory.MomT.Heis.contDiff_Wx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:52.033355+00:00
 -- url     : https://prove2.me/theorems/abb5b295-fc17-51f5-8e31-b7f3d186eb4a

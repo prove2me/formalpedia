@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_T_extension_block_periodMatrix_semistable
 -- name    : GlobalTheory.T.extension_block_periodMatrix_semistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:36.559476+00:00
 -- url     : https://prove2.me/theorems/530cb5cb-0438-59d7-9515-471704113737

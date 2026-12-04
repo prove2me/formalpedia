@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_31.Thm_GlobalTheory_LeftEndJacquet_isIrreducible_of_injective
 -- name    : GlobalTheory.LeftEndJacquet.isIrreducible_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:36.291349+00:00
 -- url     : https://prove2.me/theorems/99317224-4e56-5090-8618-dea3c5b192cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_04.Thm_GlobalTheory_ConjLt_cpt_sg_lt_one
 -- name    : GlobalTheory.ConjLt.cpt_sg_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:05.8171+00:00
 -- url     : https://prove2.me/theorems/8004ae31-c742-54b6-8c71-cac1cfcfdcb5

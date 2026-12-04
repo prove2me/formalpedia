@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8a.Thm_GlobalTheory_NonDomVanish_isUnit_det_weylTwoBlockMatrix
 -- name    : GlobalTheory.NonDomVanish.isUnit_det_weylTwoBlockMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:33.906595+00:00
 -- url     : https://prove2.me/theorems/8a8a2ac8-6194-5f9f-967c-a7af1132ff5e

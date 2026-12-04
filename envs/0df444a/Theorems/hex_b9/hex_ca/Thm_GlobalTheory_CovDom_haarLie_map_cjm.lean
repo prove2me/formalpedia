@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ca.Thm_GlobalTheory_CovDom_haarLie_map_cjm
 -- name    : GlobalTheory.CovDom.haarLie_map_cjm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:19:45.375044+00:00
 -- url     : https://prove2.me/theorems/b9ca2de0-dc09-5168-b41b-7091973c2cda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_97.Thm_Formalism_L2_SG_Pf_PCount_intGenP_holds
 -- name    : Formalism.L2.SG.Pf.PCount.intGenP_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:15:52.432208+00:00
 -- url     : https://prove2.me/theorems/a9970215-a638-56e8-b2eb-b63ee5131456

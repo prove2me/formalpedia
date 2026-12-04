@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_62.Thm_GlobalTheory_ArcDeriv_deriv_sumsAt
 -- name    : GlobalTheory.ArcDeriv.deriv_sumsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:04:50.32049+00:00
 -- url     : https://prove2.me/theorems/7662d987-9d55-5bfb-b213-0a9a9d41cf02

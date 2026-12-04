@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_ringKrullDim_bot_of_isEmpty_a350a27755f3
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Inter_ringKrullDim_bot_of_isEmpty_a350a27755f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:35.297414+00:00
 -- url     : https://prove2.me/theorems/50502167-a88c-5313-ae51-cad01ef2247e

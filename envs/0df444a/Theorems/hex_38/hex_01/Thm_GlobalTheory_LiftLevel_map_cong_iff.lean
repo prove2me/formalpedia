@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_01.Thm_GlobalTheory_LiftLevel_map_cong_iff
 -- name    : GlobalTheory.LiftLevel.map_cong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:40.759888+00:00
 -- url     : https://prove2.me/theorems/3801f236-fc0b-50d6-9af6-7118a8fd824a

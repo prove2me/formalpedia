@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ac.Thm_GlobalTheory_T_exists_reduced_cartierDivisor_of_snc_closed
 -- name    : GlobalTheory.T.exists_reduced_cartierDivisor_of_snc_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:30:38.123315+00:00
 -- url     : https://prove2.me/theorems/63ac4e9d-1b70-55a3-9e4a-2d2d61b3b514

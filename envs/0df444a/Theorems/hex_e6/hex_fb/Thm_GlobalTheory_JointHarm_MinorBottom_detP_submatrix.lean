@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_GlobalTheory_JointHarm_MinorBottom_detP_submatrix
 -- name    : GlobalTheory.JointHarm.MinorBottom.detP_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:29.062565+00:00
 -- url     : https://prove2.me/theorems/e6fb14a8-cd87-5301-b4af-eea2d294b900

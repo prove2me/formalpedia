@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e6.Thm_GlobalTheory_PMon_coboundary_block_zero
 -- name    : GlobalTheory.PMon.coboundary_block_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:43.646639+00:00
 -- url     : https://prove2.me/theorems/34e62d36-fa2f-5d95-83df-5d3b85d861b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b1.Thm_PositivityTheory_Rg_Rs_C3_Rap_restrictAtPoint_holds
 -- name    : PositivityTheory.Rg.Rs.C3.Rap.restrictAtPoint_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:37.414864+00:00
 -- url     : https://prove2.me/theorems/bbb1bc6e-fd66-5874-9f64-3029bdf3b6f5

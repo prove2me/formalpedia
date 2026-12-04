@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b4.Thm_GlobalTheory_Proof_WeightSequenceEntries_conclusion_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.conclusion_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:54.533782+00:00
 -- url     : https://prove2.me/theorems/3db49b32-b3a8-5aad-ba6c-f06b8518fa6e

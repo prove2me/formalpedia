@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_19.Thm_GlobalTheory_InnerClassSum_norm_levFn
 -- name    : GlobalTheory.InnerClassSum.norm_levFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:03.537481+00:00
 -- url     : https://prove2.me/theorems/d419a0d2-5076-54bc-89c5-b52698feccac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_Formalism_L2_Forms_iXm_mulVec_injective
 -- name    : Formalism.L2.Forms.iXm_mulVec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:16:38.486707+00:00
 -- url     : https://prove2.me/theorems/8a75729b-1a02-5e04-830b-66de39fb2426

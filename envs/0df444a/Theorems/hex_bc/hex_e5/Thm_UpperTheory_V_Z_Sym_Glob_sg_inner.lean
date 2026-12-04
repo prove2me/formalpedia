@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e5.Thm_UpperTheory_V_Z_Sym_Glob_sg_inner
 -- name    : UpperTheory.V.Z.Sym.Glob.sg_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:42:39.41889+00:00
 -- url     : https://prove2.me/theorems/bce58292-2aab-5475-b720-8c83a95bbf55

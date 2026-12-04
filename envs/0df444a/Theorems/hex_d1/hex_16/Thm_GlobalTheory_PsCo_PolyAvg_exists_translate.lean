@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_16.Thm_GlobalTheory_PsCo_PolyAvg_exists_translate
 -- name    : GlobalTheory.PsCo.PolyAvg.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:14.978585+00:00
 -- url     : https://prove2.me/theorems/d1166592-f374-5a88-8780-bbe07880b6bb

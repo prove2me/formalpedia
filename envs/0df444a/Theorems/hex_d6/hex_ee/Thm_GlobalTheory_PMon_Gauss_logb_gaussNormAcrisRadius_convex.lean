@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ee.Thm_GlobalTheory_PMon_Gauss_logb_gaussNormAcrisRadius_convex
 -- name    : GlobalTheory.PMon.Gauss.logb_gaussNormAcrisRadius_convex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:54.347406+00:00
 -- url     : https://prove2.me/theorems/d6eee3c6-69b4-5dd1-817e-9bcd0088bb4e

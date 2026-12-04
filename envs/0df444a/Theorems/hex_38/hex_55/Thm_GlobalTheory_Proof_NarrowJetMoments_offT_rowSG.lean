@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_55.Thm_GlobalTheory_Proof_NarrowJetMoments_offT_rowSG
 -- name    : GlobalTheory.Proof.NarrowJetMoments.offT_rowSG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:07.057255+00:00
 -- url     : https://prove2.me/theorems/3855ea8c-441a-56a2-bc90-87e2600393d1

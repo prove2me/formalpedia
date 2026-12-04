@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_39.Thm_GroundTheory_GroupCoh_topBack_rightUnitor
 -- name    : GroundTheory.GroupCoh.topBack_rightUnitor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:17.843292+00:00
 -- url     : https://prove2.me/theorems/fd39e878-6561-55b9-95c0-474d6a646eb0

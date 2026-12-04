@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c3.Thm_GlobalTheory_CompanionTheory_LinAlg_finiteDimensional_of_roots_of_eigenspaces
 -- name    : GlobalTheory.CompanionTheory.LinAlg.finiteDimensional_of_roots_of_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:28.811523+00:00
 -- url     : https://prove2.me/theorems/60c391c9-7a3d-537f-8202-0b2928beb5ba

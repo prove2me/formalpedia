@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_46.Thm_GlobalTheory_KerWtStep_half_cast
 -- name    : GlobalTheory.KerWtStep.half_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:42.942769+00:00
 -- url     : https://prove2.me/theorems/2a460751-ab45-5bfa-9076-4e1fa8a15a01

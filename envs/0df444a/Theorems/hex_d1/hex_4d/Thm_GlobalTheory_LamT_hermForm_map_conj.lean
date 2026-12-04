@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_GlobalTheory_LamT_hermForm_map_conj
 -- name    : GlobalTheory.LamT.hermForm_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:37.076503+00:00
 -- url     : https://prove2.me/theorems/d14dd7a6-0ca7-521f-9bfb-45f255259464

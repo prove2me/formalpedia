@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e0.Thm_GlobalTheory_LowRowFock_embTop_injective
 -- name    : GlobalTheory.LowRowFock.embTop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:33.148994+00:00
 -- url     : https://prove2.me/theorems/3ee0d143-c035-5586-8c47-4dcaf88dce31

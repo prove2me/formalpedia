@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7f.Thm_GlobalTheory_OneAct_mem_range_of_int
 -- name    : GlobalTheory.OneAct.mem_range_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:06.73333+00:00
 -- url     : https://prove2.me/theorems/667f22be-6c2e-536b-a3b0-7f101220d7a3

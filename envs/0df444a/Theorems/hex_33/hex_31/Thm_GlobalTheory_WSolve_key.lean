@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_31.Thm_GlobalTheory_WSolve_key
 -- name    : GlobalTheory.WSolve.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:20:27.485696+00:00
 -- url     : https://prove2.me/theorems/3331f95d-f2a9-5de9-9d80-1a42ef5f6561

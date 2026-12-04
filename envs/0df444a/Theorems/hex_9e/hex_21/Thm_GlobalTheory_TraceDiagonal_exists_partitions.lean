@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_21.Thm_GlobalTheory_TraceDiagonal_exists_partitions
 -- name    : GlobalTheory.TraceDiagonal.exists_partitions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:09.80901+00:00
 -- url     : https://prove2.me/theorems/9e2184a6-56ad-54dd-a1af-c43ee2cf9c2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_PositionRel_isKC_comm_PC
 -- name    : GlobalTheory.PositionRel.isKC_comm_PC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:05.054949+00:00
 -- url     : https://prove2.me/theorems/ccea268d-dc5c-5e36-aade-a9c93d253ae1

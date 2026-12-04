@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_13.Thm_GlobalTheory_T_dualLattice_restrictScalars_traceForm
 -- name    : GlobalTheory.T.dualLattice_restrictScalars_traceForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:56.162863+00:00
 -- url     : https://prove2.me/theorems/50130451-242c-5437-9f9e-8629d7944e78

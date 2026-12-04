@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e5.Thm_GlobalTheory_RealLift_SpLie_exists_sp_rightAct
 -- name    : GlobalTheory.RealLift.SpLie.exists_sp_rightAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:01:31.654573+00:00
 -- url     : https://prove2.me/theorems/a6e5589b-eb25-5e7f-b9da-2a964c4177fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a6.Thm_GlobalTheory_FixedAtSplit_fixed_ne_bot_of_fixed_vector
 -- name    : GlobalTheory.FixedAtSplit.fixed_ne_bot_of_fixed_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:44.697686+00:00
 -- url     : https://prove2.me/theorems/0fa66297-c362-57a3-a3a9-13963a2bcdf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_aa.Thm_GlobalTheory_Mem_Col2_PiDiv_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.Mem.Col2.PiDiv.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:07:16.203893+00:00
 -- url     : https://prove2.me/theorems/a9aa04c9-ba3a-550e-b807-4345d2b1bac8

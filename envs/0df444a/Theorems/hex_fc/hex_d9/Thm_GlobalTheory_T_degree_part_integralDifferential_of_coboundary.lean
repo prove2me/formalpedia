@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d9.Thm_GlobalTheory_T_degree_part_integralDifferential_of_coboundary
 -- name    : GlobalTheory.T.degree_part_integralDifferential_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:57:56.951759+00:00
 -- url     : https://prove2.me/theorems/fcd96129-7708-57ce-aac2-ff22c14c5401

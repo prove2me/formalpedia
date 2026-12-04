@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_91.Thm_GlobalTheory_CharMinor_exists_minor_le
 -- name    : GlobalTheory.CharMinor.exists_minor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:16:38.307216+00:00
 -- url     : https://prove2.me/theorems/2a91dd8e-9284-582e-9fd7-2cc0b55ac0bb

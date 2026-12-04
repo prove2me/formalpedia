@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4c.Thm_GroundTheory_PAdicHodge_untiltGalEquiv_galoisTiltEquiv
 -- name    : GroundTheory.PAdicHodge.untiltGalEquiv_galoisTiltEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:02.150584+00:00
 -- url     : https://prove2.me/theorems/604c511f-8594-5087-a704-46f8e3211a3a

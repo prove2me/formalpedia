@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0f.Thm_GlobalTheory_MomT_CosetSum_size
 -- name    : GlobalTheory.MomT.CosetSum.size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:56.289518+00:00
 -- url     : https://prove2.me/theorems/330f5454-fc82-5097-a19a-222c9e48c85a

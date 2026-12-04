@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2e.Thm_GlobalTheory_SobFrame_dRep_conj_inv
 -- name    : GlobalTheory.SobFrame.dRep_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:34:30.392664+00:00
 -- url     : https://prove2.me/theorems/6a2e7094-50ef-54da-8dd1-32a588a763b4

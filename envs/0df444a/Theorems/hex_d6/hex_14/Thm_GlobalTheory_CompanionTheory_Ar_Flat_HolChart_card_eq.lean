@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HolChart_card_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HolChart.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:12.163392+00:00
 -- url     : https://prove2.me/theorems/d6142557-fc26-560b-a7ec-9c8c4411f423

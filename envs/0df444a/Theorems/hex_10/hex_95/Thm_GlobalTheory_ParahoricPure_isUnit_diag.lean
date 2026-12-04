@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_95.Thm_GlobalTheory_ParahoricPure_isUnit_diag
 -- name    : GlobalTheory.ParahoricPure.isUnit_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:05.668495+00:00
 -- url     : https://prove2.me/theorems/109519dc-4be9-50c5-91f6-255f28c4e5ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_eb.Thm_GlobalTheory_MomT_ChiUnit_map_mem_Qbar
 -- name    : GlobalTheory.MomT.ChiUnit.map_mem_Qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:24.380854+00:00
 -- url     : https://prove2.me/theorems/57eb52d1-9212-5c57-b6c8-4c364dc9d69a

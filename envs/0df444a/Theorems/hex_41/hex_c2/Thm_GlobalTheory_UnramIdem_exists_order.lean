@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c2.Thm_GlobalTheory_UnramIdem_exists_order
 -- name    : GlobalTheory.UnramIdem.exists_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:21.671015+00:00
 -- url     : https://prove2.me/theorems/41c2a12d-31db-5369-8ea1-ed82b306e037

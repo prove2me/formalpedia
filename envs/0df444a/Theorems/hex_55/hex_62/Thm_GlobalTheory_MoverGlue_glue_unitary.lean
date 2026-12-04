@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_62.Thm_GlobalTheory_MoverGlue_glue_unitary
 -- name    : GlobalTheory.MoverGlue.glue_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:16.894004+00:00
 -- url     : https://prove2.me/theorems/556218e9-ecce-5510-8285-df56e8d5e618

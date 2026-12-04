@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0e.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Ann_annihilator_eq_8e73483581b2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Ann_annihilator_eq_8e73483581b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:10:50.261658+00:00
 -- url     : https://prove2.me/theorems/280ebd81-3fed-55fc-a381-2c9a16bb7de8

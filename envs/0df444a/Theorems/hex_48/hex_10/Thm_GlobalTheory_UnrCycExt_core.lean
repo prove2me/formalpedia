@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_10.Thm_GlobalTheory_UnrCycExt_core
 -- name    : GlobalTheory.UnrCycExt.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:41:21.266002+00:00
 -- url     : https://prove2.me/theorems/4810f3bd-9372-55da-9873-5cd79a7a19b7

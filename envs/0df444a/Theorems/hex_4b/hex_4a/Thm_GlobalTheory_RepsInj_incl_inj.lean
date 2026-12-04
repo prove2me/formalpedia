@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4a.Thm_GlobalTheory_RepsInj_incl_inj
 -- name    : GlobalTheory.RepsInj.incl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:04.027886+00:00
 -- url     : https://prove2.me/theorems/4b4aea9f-fcb9-5c2d-a3b9-49b57d9ac322

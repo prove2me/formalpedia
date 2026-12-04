@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_PendOf_LabIneAll_charpoly_pow_of_prod
 -- name    : GlobalTheory.PendOf.LabIneAll.charpoly_pow_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:07.551825+00:00
 -- url     : https://prove2.me/theorems/7e9fe877-6565-5142-8657-97b9c86519c2

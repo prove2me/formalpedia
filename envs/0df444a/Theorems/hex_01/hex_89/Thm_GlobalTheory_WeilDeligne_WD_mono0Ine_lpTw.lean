@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_89.Thm_GlobalTheory_WeilDeligne_WD_mono0Ine_lpTw
 -- name    : GlobalTheory.WeilDeligne.WD.mono0Ine_lpTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:47.378491+00:00
 -- url     : https://prove2.me/theorems/0189c0c3-e94b-52fb-b4fe-c41690d02c40

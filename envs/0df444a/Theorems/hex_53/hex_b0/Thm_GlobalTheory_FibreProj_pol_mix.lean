@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b0.Thm_GlobalTheory_FibreProj_pol_mix
 -- name    : GlobalTheory.FibreProj.pol_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:14.401576+00:00
 -- url     : https://prove2.me/theorems/53b03405-f410-55ca-b942-4c6e3fd52df6

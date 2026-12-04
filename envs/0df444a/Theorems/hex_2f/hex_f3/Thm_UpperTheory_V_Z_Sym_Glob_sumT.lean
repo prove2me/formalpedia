@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_UpperTheory_V_Z_Sym_Glob_sumT
 -- name    : UpperTheory.V.Z.Sym.Glob.sumT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:06.619489+00:00
 -- url     : https://prove2.me/theorems/2ff33a7c-1a3c-576c-b177-1df728992614

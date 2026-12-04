@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_unit_eq_one_of_axes
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.FibUnit.unit_eq_one_of_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:17:02.531405+00:00
 -- url     : https://prove2.me/theorems/441ae050-5487-5bda-9617-d2a2985c2a68

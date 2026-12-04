@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_57.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_dRep_realSum_ad94d0ae6d6b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_dRep_realSum_ad94d0ae6d6b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:06:01.767682+00:00
 -- url     : https://prove2.me/theorems/9d57021b-f28a-5a79-8d09-426ce1ae2ef0

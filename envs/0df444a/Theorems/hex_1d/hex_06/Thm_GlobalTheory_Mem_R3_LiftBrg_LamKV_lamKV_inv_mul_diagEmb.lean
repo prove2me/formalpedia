@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_06.Thm_GlobalTheory_Mem_R3_LiftBrg_LamKV_lamKV_inv_mul_diagEmb
 -- name    : GlobalTheory.Mem.R3.LiftBrg.LamKV.lamKV_inv_mul_diagEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:27.873698+00:00
 -- url     : https://prove2.me/theorems/1d062392-86d3-5a77-adf0-c2f8203072b4

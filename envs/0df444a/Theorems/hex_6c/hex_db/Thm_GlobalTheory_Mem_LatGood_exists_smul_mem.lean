@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_db.Thm_GlobalTheory_Mem_LatGood_exists_smul_mem
 -- name    : GlobalTheory.Mem.LatGood.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:27.761582+00:00
 -- url     : https://prove2.me/theorems/6cdb44ea-5e17-5c59-bd2b-07f52f2ea285

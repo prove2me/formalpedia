@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ff.Thm_GlobalTheory_PSer_tm_pow_dvd
 -- name    : GlobalTheory.PSer.tm_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:54.241584+00:00
 -- url     : https://prove2.me/theorems/a7ff89f2-0f76-5d2c-9ab6-880c20286751

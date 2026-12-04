@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_28.Thm_GlobalTheory_Mem_SingleQ_preimage_rowsH
 -- name    : GlobalTheory.Mem.SingleQ.preimage_rowsH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:26.724575+00:00
 -- url     : https://prove2.me/theorems/1928f63e-eb93-533e-980e-7142da6d9a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_49.Thm_GlobalTheory_CovFund_isFund_image
 -- name    : GlobalTheory.CovFund.isFund_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:41.587311+00:00
 -- url     : https://prove2.me/theorems/eb49af93-0b28-5587-b6d7-b060042efa41

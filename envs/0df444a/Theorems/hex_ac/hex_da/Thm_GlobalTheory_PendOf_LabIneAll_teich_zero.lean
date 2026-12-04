@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_da.Thm_GlobalTheory_PendOf_LabIneAll_teich_zero
 -- name    : GlobalTheory.PendOf.LabIneAll.teich_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:26.948494+00:00
 -- url     : https://prove2.me/theorems/acdaac8c-529b-5e31-b4cc-6c4318cc4dcb

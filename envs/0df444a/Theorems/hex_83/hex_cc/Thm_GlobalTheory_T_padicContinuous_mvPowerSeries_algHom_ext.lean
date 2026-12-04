@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cc.Thm_GlobalTheory_T_padicContinuous_mvPowerSeries_algHom_ext
 -- name    : GlobalTheory.T.padicContinuous_mvPowerSeries_algHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:39:57.654412+00:00
 -- url     : https://prove2.me/theorems/83cc5583-67a5-50d5-b79d-3e17dfaa1dfa

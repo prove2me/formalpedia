@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5f.Thm_GlobalTheory_T_exists_addition_morphism_thetaFamily_near_goodPrime
 -- name    : GlobalTheory.T.exists_addition_morphism_thetaFamily_near_goodPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:28.124323+00:00
 -- url     : https://prove2.me/theorems/be5f917b-f074-57c6-9e16-f46c0eecca51

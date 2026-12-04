@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b4.Thm_Formalism_MainNotions_N_Ln03_Pf_lamSpan_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lamSpan_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:06:07.903819+00:00
 -- url     : https://prove2.me/theorems/edb4852d-ae67-52c5-902b-d05e4d32cdd3

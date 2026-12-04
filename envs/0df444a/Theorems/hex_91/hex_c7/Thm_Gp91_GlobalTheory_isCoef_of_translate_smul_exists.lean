@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c7.Thm_Gp91_GlobalTheory_isCoef_of_translate_smul_exists
 -- name    : Gp91.GlobalTheory.isCoef_of_translate_smul_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:03:31.672798+00:00
 -- url     : https://prove2.me/theorems/91c71de3-93c5-5f7b-b898-0dea0bb8f6bb

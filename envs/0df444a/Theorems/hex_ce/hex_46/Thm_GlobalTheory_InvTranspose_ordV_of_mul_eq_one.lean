@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_GlobalTheory_InvTranspose_ordV_of_mul_eq_one
 -- name    : GlobalTheory.InvTranspose.ordV_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:32.677178+00:00
 -- url     : https://prove2.me/theorems/ce462e59-4d8a-5739-8306-cb9b67faad3f

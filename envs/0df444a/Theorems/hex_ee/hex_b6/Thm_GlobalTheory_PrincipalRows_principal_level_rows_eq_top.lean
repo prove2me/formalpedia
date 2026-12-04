@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b6.Thm_GlobalTheory_PrincipalRows_principal_level_rows_eq_top
 -- name    : GlobalTheory.PrincipalRows.principal_level_rows_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:07.133867+00:00
 -- url     : https://prove2.me/theorems/eeb6bde3-06a0-5de1-8b9a-f2a5f9a8dd86

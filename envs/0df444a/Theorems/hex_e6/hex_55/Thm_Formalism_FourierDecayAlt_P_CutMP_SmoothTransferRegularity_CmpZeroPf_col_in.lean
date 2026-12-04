@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_55.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_CmpZeroPf_col_in
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.CmpZeroPf.col_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:19:23.837193+00:00
 -- url     : https://prove2.me/theorems/e655402c-1396-5290-8271-799ecfcc75b7

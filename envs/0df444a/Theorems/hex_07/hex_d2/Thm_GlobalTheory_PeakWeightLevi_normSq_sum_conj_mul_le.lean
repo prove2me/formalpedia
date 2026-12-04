@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d2.Thm_GlobalTheory_PeakWeightLevi_normSq_sum_conj_mul_le
 -- name    : GlobalTheory.PeakWeightLevi.normSq_sum_conj_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:45.296482+00:00
 -- url     : https://prove2.me/theorems/07d2c899-970e-5561-a4f7-a57100461801

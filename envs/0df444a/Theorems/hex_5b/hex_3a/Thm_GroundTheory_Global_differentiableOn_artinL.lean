@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3a.Thm_GroundTheory_Global_differentiableOn_artinL
 -- name    : GroundTheory.Global.differentiableOn_artinL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:53.051725+00:00
 -- url     : https://prove2.me/theorems/5b3a6407-82f0-5393-a305-cca3cc51d5b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7d.Thm_GlobalTheory_AboveL_comap_eq_of_placeOver
 -- name    : GlobalTheory.AboveL.comap_eq_of_placeOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:22:40.234585+00:00
 -- url     : https://prove2.me/theorems/f67dd390-2ad0-5965-94eb-0c35099a353d

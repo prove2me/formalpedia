@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_02.Thm_PositivityTheory_SiegelWeilFormula_Khead_meromorphicOn_of_weak
 -- name    : PositivityTheory.SiegelWeilFormula.Khead.meromorphicOn_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:22.241411+00:00
 -- url     : https://prove2.me/theorems/8802f521-a7b6-5745-b80d-b7cd7b438dac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f6.Thm_P2M_GlobalTheory_HWL_IoComm_incl_io___11faba794f6e
 -- name    : P2M_GlobalTheory_HWL_IoComm_incl_io___11faba794f6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:34.096594+00:00
 -- url     : https://prove2.me/theorems/1bf6bc42-ad64-5368-a36e-9d2afb7fc55a

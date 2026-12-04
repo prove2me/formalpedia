@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5b.Thm_GlobalTheory_LiftLaw_swap_cmap
 -- name    : GlobalTheory.LiftLaw.swap_cmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:55.330843+00:00
 -- url     : https://prove2.me/theorems/225bccfd-e021-5d67-8479-0866802991a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ea.Thm_GlobalTheory_RegLabelChar_pow_congr
 -- name    : GlobalTheory.RegLabelChar.pow_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:01:26.132202+00:00
 -- url     : https://prove2.me/theorems/49ea15a6-1a41-5be0-bdfc-5e753675a650

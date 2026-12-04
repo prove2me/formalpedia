@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fb.Thm_GlobalTheory_UnramSpan_fg_part
 -- name    : GlobalTheory.UnramSpan.fg_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:17.325004+00:00
 -- url     : https://prove2.me/theorems/87fb7441-8758-52cf-be78-dc86b563c9d7

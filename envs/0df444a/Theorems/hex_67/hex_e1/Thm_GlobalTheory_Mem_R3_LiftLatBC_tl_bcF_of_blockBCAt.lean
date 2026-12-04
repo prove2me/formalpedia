@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e1.Thm_GlobalTheory_Mem_R3_LiftLatBC_tl_bcF_of_blockBCAt
 -- name    : GlobalTheory.Mem.R3.LiftLatBC.tl_bcF_of_blockBCAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:40.059212+00:00
 -- url     : https://prove2.me/theorems/67e1584b-626e-53d4-a6ad-99a99b4052fa

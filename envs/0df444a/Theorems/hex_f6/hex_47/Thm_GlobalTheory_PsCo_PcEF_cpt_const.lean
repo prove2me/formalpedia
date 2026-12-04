@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_47.Thm_GlobalTheory_PsCo_PcEF_cpt_const
 -- name    : GlobalTheory.PsCo.PcEF.cpt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:40.482012+00:00
 -- url     : https://prove2.me/theorems/f647fbc8-1a78-506f-a8f8-02c350196e33

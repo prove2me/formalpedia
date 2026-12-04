@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_aa.Thm_GlobalTheory_LamSize_one_le_dE_field
 -- name    : GlobalTheory.LamSize.one_le_dE_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:42.466552+00:00
 -- url     : https://prove2.me/theorems/7caa138a-3294-5f66-8f20-897dedb53093

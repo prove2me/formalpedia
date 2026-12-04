@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_78.Thm_PI_AprimeInfW_orbRep_of_witt
 -- name    : PI.AprimeInfW.orbRep_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:03.14149+00:00
 -- url     : https://prove2.me/theorems/8c787c0b-2c09-540a-8e33-13315287acdd

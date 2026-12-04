@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1b.Thm_PositivityTheory_ThKEst_W_incM_piW
 -- name    : PositivityTheory.ThKEst.W.incM_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:11.458132+00:00
 -- url     : https://prove2.me/theorems/f61b52ca-71b4-5d92-9e1d-2521a1c0f02b

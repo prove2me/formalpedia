@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ee.Thm_LocalDOvS_SUS_eq_2
 -- name    : LocalDOvS.SUS.eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:25:23.13199+00:00
 -- url     : https://prove2.me/theorems/5beec681-4dad-450b-b2c5-dfad947ed6e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cc.Thm_Formalism_RepresentationBoundsCohomology_SF_sf_steps
 -- name    : Formalism.RepresentationBoundsCohomology.SF.sf_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:34:50.112588+00:00
 -- url     : https://prove2.me/theorems/6ecc8f44-7219-59b1-9f15-d506932e6f91

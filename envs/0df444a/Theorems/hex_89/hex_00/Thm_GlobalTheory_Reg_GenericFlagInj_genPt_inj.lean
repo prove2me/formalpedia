@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_00.Thm_GlobalTheory_Reg_GenericFlagInj_genPt_inj
 -- name    : GlobalTheory.Reg.GenericFlagInj.genPt_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:57.66855+00:00
 -- url     : https://prove2.me/theorems/8900f228-132e-58be-bfe7-152bff237ead

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_97.Thm_GlobalTheory_LeftEndJacquet_scalar_comm
 -- name    : GlobalTheory.LeftEndJacquet.scalar_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:13.090665+00:00
 -- url     : https://prove2.me/theorems/f897d879-4e7c-5bba-8a43-0afdb9d0f369

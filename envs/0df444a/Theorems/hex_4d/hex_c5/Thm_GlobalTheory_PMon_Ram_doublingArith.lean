@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_GlobalTheory_PMon_Ram_doublingArith
 -- name    : GlobalTheory.PMon.Ram.doublingArith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:34.613258+00:00
 -- url     : https://prove2.me/theorems/4dc52bc5-a957-5259-ac45-91009ab830f5

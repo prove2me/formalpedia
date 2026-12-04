@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5f.Thm_GlobalTheory_CompanionTheory_CMMirror_isHt_neg
 -- name    : GlobalTheory.CompanionTheory.CMMirror.isHt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:56.886855+00:00
 -- url     : https://prove2.me/theorems/cb5f5118-fc29-5e1f-8210-5ceffee020e5

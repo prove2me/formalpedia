@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e1.Thm_GlobalTheory_QhtUnip_BasisUnit_isUnit_det_basQ
 -- name    : GlobalTheory.QhtUnip.BasisUnit.isUnit_det_basQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:04.736872+00:00
 -- url     : https://prove2.me/theorems/8ae1171d-2672-5042-bb69-c453945b7e3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e4.Thm_GlobalTheory_HeckeValueId_core
 -- name    : GlobalTheory.HeckeValueId.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:38:48.497093+00:00
 -- url     : https://prove2.me/theorems/9be451d3-52de-5375-94d1-4322121d5e6d

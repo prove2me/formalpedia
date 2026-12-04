@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_13.Thm_P2M_GlobalTheory_T_coeff_subst_eq_zero_of_degree_lt__9c6a194a806b
 -- name    : P2M_GlobalTheory_T_coeff_subst_eq_zero_of_degree_lt__9c6a194a806b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:58.626795+00:00
 -- url     : https://prove2.me/theorems/8a1371fd-d073-57a1-871a-e3c609d12126

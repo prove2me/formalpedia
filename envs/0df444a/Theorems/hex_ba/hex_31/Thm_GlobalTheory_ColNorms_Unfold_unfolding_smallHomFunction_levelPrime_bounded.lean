@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_31.Thm_GlobalTheory_ColNorms_Unfold_unfolding_smallHomFunction_levelPrime_bounded
 -- name    : GlobalTheory.ColNorms.Unfold.unfolding_smallHomFunction_levelPrime_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:49:10.773058+00:00
 -- url     : https://prove2.me/theorems/ba3116e0-4a0e-59ff-8189-7c265b6f606a

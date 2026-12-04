@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ff.Thm_GlobalTheory_RawLift_CoefLeft_aesm_of_theta
 -- name    : GlobalTheory.RawLift.CoefLeft.aesm_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:19.931843+00:00
 -- url     : https://prove2.me/theorems/12ffd663-9927-5baa-9018-b6e69fde032a

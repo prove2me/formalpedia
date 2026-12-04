@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ed.Thm_GlobalTheory_PlaceComponent_mt_gAt
 -- name    : GlobalTheory.PlaceComponent.mt_gAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:38:33.62308+00:00
 -- url     : https://prove2.me/theorems/7aed8398-9ad0-5065-b106-2599dca492ff

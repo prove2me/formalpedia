@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_18.Thm_GlobalTheory_Models_RankZeroFamily_isIso_of_no_two_torsion
 -- name    : GlobalTheory.Models.RankZeroFamily.isIso_of_no_two_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:01.641483+00:00
 -- url     : https://prove2.me/theorems/d7182cc0-3000-579b-ab9e-ac6acf1c3348

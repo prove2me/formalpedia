@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0b.Thm_GlobalTheory_TripleLocal_tripleAtt_of_isTripleWith
 -- name    : GlobalTheory.TripleLocal.tripleAtt_of_isTripleWith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:32.134075+00:00
 -- url     : https://prove2.me/theorems/920ba1fa-8432-52f2-9865-94bc05111db1

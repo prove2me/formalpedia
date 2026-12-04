@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_66.Thm_UpperTheory_GalS_tm_char
 -- name    : UpperTheory.GalS.tm_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:39.147108+00:00
 -- url     : https://prove2.me/theorems/0566b10f-33dc-5e43-8b97-5d71b46eae1c

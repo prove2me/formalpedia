@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_58.Thm_GlobalTheory_LoopC_RowGlue_mem_span_sumS
 -- name    : GlobalTheory.LoopC.RowGlue.mem_span_sumS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:57.912481+00:00
 -- url     : https://prove2.me/theorems/27586b00-e335-501d-88cc-e9f74bf60a21

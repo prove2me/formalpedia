@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_75.Thm_GlobalTheory_T_exists_residueHom_zmod_at_typePlace
 -- name    : GlobalTheory.T.exists_residueHom_zmod_at_typePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:26.358963+00:00
 -- url     : https://prove2.me/theorems/457562c3-453f-5f3b-b03b-005619ecd584

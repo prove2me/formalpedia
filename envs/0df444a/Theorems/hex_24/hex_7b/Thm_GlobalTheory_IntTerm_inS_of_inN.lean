@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_7b.Thm_GlobalTheory_IntTerm_inS_of_inN
 -- name    : GlobalTheory.IntTerm.inS_of_inN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:49.858719+00:00
 -- url     : https://prove2.me/theorems/247bdbe0-ecb4-52af-a51a-d508b63d1df9

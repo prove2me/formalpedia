@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_06.Thm_AvgCaseTI_proposition_2_2
 -- name    : AvgCaseTI.proposition_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:42:05.295033+00:00
 -- url     : https://prove2.me/theorems/4806634d-cd19-4ead-bef9-9f3da058b044

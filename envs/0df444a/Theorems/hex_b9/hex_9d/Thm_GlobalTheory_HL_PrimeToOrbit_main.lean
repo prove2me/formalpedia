@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9d.Thm_GlobalTheory_HL_PrimeToOrbit_main
 -- name    : GlobalTheory.HL.PrimeToOrbit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:04:04.524309+00:00
 -- url     : https://prove2.me/theorems/b99d3ba2-593d-5b6c-af28-69b923cdd990

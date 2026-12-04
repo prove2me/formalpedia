@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1b.Thm_PI_UnitaryGroupMassFormula_HCFdegRGap_fdeg_cd_gap
 -- name    : PI.UnitaryGroupMassFormula.HCFdegRGap.fdeg_cd_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:12.454075+00:00
 -- url     : https://prove2.me/theorems/b51bff76-ada3-5177-a21b-19aec385dbb5

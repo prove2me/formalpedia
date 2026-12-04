@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_RootGram_norm_against_root_metrics
 -- name    : GlobalTheory.CompanionTheory.Ar.RootGram.norm_against_root_metrics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:50:51.304918+00:00
 -- url     : https://prove2.me/theorems/a9339174-d576-5060-aa44-3411011a8cd0

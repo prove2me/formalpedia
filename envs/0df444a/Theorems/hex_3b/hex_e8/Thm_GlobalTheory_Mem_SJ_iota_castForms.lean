@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_GlobalTheory_Mem_SJ_iota_castForms
 -- name    : GlobalTheory.Mem.SJ.iota_castForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:07.233875+00:00
 -- url     : https://prove2.me/theorems/3be81bc1-6f74-5ee9-8456-624bf7f0ff2c

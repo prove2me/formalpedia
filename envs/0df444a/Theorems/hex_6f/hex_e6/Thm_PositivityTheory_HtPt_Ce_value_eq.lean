@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e6.Thm_PositivityTheory_HtPt_Ce_value_eq
 -- name    : PositivityTheory.HtPt.Ce.value_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:44:21.530746+00:00
 -- url     : https://prove2.me/theorems/6fe67121-1ff8-5c81-8d29-f5f6a3e13916

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bc.Thm_GlobalTheory_Mem_R3_DTheta_mem_CCP_cast
 -- name    : GlobalTheory.Mem.R3.DTheta.mem_CCP_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:12.298553+00:00
 -- url     : https://prove2.me/theorems/b8bc2100-292a-507c-b70a-4099d3ca0edd

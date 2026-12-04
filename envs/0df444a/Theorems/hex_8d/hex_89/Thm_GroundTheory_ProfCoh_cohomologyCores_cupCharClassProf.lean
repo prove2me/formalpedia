@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_89.Thm_GroundTheory_ProfCoh_cohomologyCores_cupCharClassProf
 -- name    : GroundTheory.ProfCoh.cohomologyCores_cupCharClassProf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:46.001236+00:00
 -- url     : https://prove2.me/theorems/8d89552c-2d08-5597-95ca-a4ac2268a5a0

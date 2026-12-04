@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_62.Thm_GlobalTheory_ParHeckeSupp_det_lower_diagT
 -- name    : GlobalTheory.ParHeckeSupp.det_lower_diagT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:19.191988+00:00
 -- url     : https://prove2.me/theorems/fd624370-bea4-5014-9b89-060315340d7d

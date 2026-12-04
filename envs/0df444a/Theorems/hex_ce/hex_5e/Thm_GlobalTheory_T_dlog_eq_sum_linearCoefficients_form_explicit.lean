@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5e.Thm_GlobalTheory_T_dlog_eq_sum_linearCoefficients_form_explicit
 -- name    : GlobalTheory.T.dlog_eq_sum_linearCoefficients_form_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:45.375488+00:00
 -- url     : https://prove2.me/theorems/ce5e6ae9-7f9e-558f-b14e-96c31b65bc4d

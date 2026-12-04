@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_49.Thm_GlobalTheory_OneFormTest_model_jX
 -- name    : GlobalTheory.OneFormTest.model_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:11.094288+00:00
 -- url     : https://prove2.me/theorems/65497a47-7f5f-562f-9d58-31923565b557

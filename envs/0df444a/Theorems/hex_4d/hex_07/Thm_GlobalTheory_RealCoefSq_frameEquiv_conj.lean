@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_07.Thm_GlobalTheory_RealCoefSq_frameEquiv_conj
 -- name    : GlobalTheory.RealCoefSq.frameEquiv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:40.543753+00:00
 -- url     : https://prove2.me/theorems/4d078360-e605-508a-b617-895f99774073

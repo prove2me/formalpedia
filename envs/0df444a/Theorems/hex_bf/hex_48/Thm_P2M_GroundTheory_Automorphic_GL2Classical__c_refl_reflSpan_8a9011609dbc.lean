@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_refl_reflSpan_8a9011609dbc
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_refl_reflSpan_8a9011609dbc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:13:20.95749+00:00
 -- url     : https://prove2.me/theorems/bf48b0eb-ab90-5059-8154-72c0a9de8c7a

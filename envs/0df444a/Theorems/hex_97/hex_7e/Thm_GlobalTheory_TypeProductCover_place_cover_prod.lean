@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7e.Thm_GlobalTheory_TypeProductCover_place_cover_prod
 -- name    : GlobalTheory.TypeProductCover.place_cover_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:05.254927+00:00
 -- url     : https://prove2.me/theorems/977e030c-8132-52fb-a095-6c569bf1ef76

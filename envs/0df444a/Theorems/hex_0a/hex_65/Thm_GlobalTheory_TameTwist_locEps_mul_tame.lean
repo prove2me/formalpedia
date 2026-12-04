@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_65.Thm_GlobalTheory_TameTwist_locEps_mul_tame
 -- name    : GlobalTheory.TameTwist.locEps_mul_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:28:12.105801+00:00
 -- url     : https://prove2.me/theorems/0a650d12-db08-5c2c-8db3-216d2d863c99

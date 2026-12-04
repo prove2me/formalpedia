@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GlobalTheory_RealInd_Stages_stageFun_law
 -- name    : GlobalTheory.RealInd.Stages.stageFun_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:21.261397+00:00
 -- url     : https://prove2.me/theorems/68610c62-2179-57b1-a9b2-73bfa67876c0

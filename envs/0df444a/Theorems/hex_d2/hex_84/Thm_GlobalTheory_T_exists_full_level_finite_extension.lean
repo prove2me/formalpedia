@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_84.Thm_GlobalTheory_T_exists_full_level_finite_extension
 -- name    : GlobalTheory.T.exists_full_level_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:43.518209+00:00
 -- url     : https://prove2.me/theorems/d284a39c-3bc7-53a6-a393-d4955ec1d12e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e7.Thm_GlobalTheory_MRepsPick_exists_rep_of_bounds
 -- name    : GlobalTheory.MRepsPick.exists_rep_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:42.257722+00:00
 -- url     : https://prove2.me/theorems/64e7981c-c8ed-5711-90ea-69a7c066381a

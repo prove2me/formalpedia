@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4b.Thm_GlobalTheory_RowTest_ChainVec_rowForm_Th
 -- name    : GlobalTheory.RowTest.ChainVec.rowForm_Th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:28:05.011274+00:00
 -- url     : https://prove2.me/theorems/ef4bb5dc-c4b9-5d10-9758-c899c740c16f

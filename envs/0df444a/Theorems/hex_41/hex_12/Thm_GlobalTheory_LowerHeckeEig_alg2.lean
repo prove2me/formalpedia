@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_12.Thm_GlobalTheory_LowerHeckeEig_alg2
 -- name    : GlobalTheory.LowerHeckeEig.alg2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:13.944573+00:00
 -- url     : https://prove2.me/theorems/41128d3b-b667-567a-bc4c-93e2ca692cea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7b.Thm_GlobalTheory_PlaceTensor_SplitProduct_idem_mul_inl
 -- name    : GlobalTheory.PlaceTensor.SplitProduct.idem_mul_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:19.142649+00:00
 -- url     : https://prove2.me/theorems/797b988b-8c6d-51c2-9cd5-26e61f834bc6

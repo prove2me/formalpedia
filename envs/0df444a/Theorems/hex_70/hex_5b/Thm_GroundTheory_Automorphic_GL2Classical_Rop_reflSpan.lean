@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5b.Thm_GroundTheory_Automorphic_GL2Classical_Rop_reflSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.Rop_reflSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:14:13.639057+00:00
 -- url     : https://prove2.me/theorems/705befaf-18df-5dac-bd0a-19fd419b057b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ae.Thm_GlobalTheory_OneEmbeddingProbe_meas_of_aut
 -- name    : GlobalTheory.OneEmbeddingProbe.meas_of_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:47.916327+00:00
 -- url     : https://prove2.me/theorems/ccae191a-adbb-5e9a-9e5d-387379a70518

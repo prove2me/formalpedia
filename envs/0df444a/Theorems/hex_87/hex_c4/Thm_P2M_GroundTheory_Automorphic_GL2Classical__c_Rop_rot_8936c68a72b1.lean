@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c4.Thm_P2M_GroundTheory_Automorphic_GL2Classical__c_Rop_rot_8936c68a72b1
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical__c_Rop_rot_8936c68a72b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:15:29.608602+00:00
 -- url     : https://prove2.me/theorems/87c424e5-e4c4-5f30-b32f-461ac8db858c

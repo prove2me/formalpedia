@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_dd.Thm_GlobalTheory_QhtUnip_HeightBound_exists_common
 -- name    : GlobalTheory.QhtUnip.HeightBound.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:58.87148+00:00
 -- url     : https://prove2.me/theorems/80dd323a-4e42-5ac1-aef2-dff576c30ff9

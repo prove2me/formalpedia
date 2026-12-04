@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_Formalism_L2_KerInert_MMOnb_hYY_one
 -- name    : Formalism.L2.KerInert.MMOnb.hYY_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:53.657634+00:00
 -- url     : https://prove2.me/theorems/ba22fe9b-27bd-57c5-a7fe-96f5f522c724

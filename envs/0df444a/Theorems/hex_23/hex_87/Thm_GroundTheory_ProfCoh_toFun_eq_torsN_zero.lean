@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_87.Thm_GroundTheory_ProfCoh_toFun_eq_torsN_zero
 -- name    : GroundTheory.ProfCoh.toFun_eq_torsN_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:45.549925+00:00
 -- url     : https://prove2.me/theorems/2387e4aa-8cc8-5ecb-a1df-acd1c28ff048

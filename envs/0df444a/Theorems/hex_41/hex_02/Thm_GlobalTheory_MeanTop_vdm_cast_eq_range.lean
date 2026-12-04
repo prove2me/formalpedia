@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_02.Thm_GlobalTheory_MeanTop_vdm_cast_eq_range
 -- name    : GlobalTheory.MeanTop.vdm_cast_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:32.001427+00:00
 -- url     : https://prove2.me/theorems/410290b0-7d74-502e-b952-5e0683a9340a

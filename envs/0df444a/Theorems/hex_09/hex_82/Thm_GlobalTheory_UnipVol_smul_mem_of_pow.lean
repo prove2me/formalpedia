@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_82.Thm_GlobalTheory_UnipVol_smul_mem_of_pow
 -- name    : GlobalTheory.UnipVol.smul_mem_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:12.288236+00:00
 -- url     : https://prove2.me/theorems/0982fc59-3751-560c-874f-9083a1c4e9c2

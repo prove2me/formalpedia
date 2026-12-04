@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b5.Thm_GlobalTheory_Mem_SmallSub_mem_GinfC_of_cong
 -- name    : GlobalTheory.Mem.SmallSub.mem_GinfC_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:14:15.108883+00:00
 -- url     : https://prove2.me/theorems/35b57ee2-b227-5e57-8065-c6a6acab7d18

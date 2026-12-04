@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_48.Thm_GlobalTheory_T_isUnramifiedAtPlaceIdempotent_of_heckeChar_unramified_above
 -- name    : GlobalTheory.T.isUnramifiedAtPlaceIdempotent_of_heckeChar_unramified_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:58:18.311149+00:00
 -- url     : https://prove2.me/theorems/e548a026-f4b1-5d9e-9b96-01753e2674ac

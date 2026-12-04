@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2c.Thm_P2M_GlobalTheory_NL_IoXQ__A_pow_one_add_cbca485dbc53
 -- name    : P2M_GlobalTheory_NL_IoXQ__A_pow_one_add_cbca485dbc53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:35:02.417161+00:00
 -- url     : https://prove2.me/theorems/252c63e6-0111-53ff-9fb0-cc6a58e17c04

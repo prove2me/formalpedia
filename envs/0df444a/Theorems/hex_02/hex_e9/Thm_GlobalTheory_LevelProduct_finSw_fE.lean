@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e9.Thm_GlobalTheory_LevelProduct_finSw_fE
 -- name    : GlobalTheory.LevelProduct.finSw_fE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:52.173118+00:00
 -- url     : https://prove2.me/theorems/02e9684f-4378-5eed-8d11-3b91c560721b

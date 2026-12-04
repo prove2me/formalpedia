@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_PositiveMeans_exists_half
 -- name    : GlobalTheory.PositiveMeans.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:42.308508+00:00
 -- url     : https://prove2.me/theorems/dcae8d5b-e12c-5a0c-b4eb-e3e0c162ed44

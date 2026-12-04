@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2a.Thm_GlobalTheory_ParabolicDatum_omegaQ_parabolic
 -- name    : GlobalTheory.ParabolicDatum.omegaQ_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:13.356671+00:00
 -- url     : https://prove2.me/theorems/df2ab2c1-8555-53a3-80f5-a98ba0eb221c

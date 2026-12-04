@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_70.Thm_PositivityTheory_ThKEnd_Two_sigSplit_of
 -- name    : PositivityTheory.ThKEnd.Two.sigSplit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:22.193679+00:00
 -- url     : https://prove2.me/theorems/2270467a-beba-53c1-8c28-eaa9340a4f6e

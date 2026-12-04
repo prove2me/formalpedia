@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bb.Thm_GlobalTheory_VacuumFockLaws_multiIndex_induction
 -- name    : GlobalTheory.VacuumFockLaws.multiIndex_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:36.3876+00:00
 -- url     : https://prove2.me/theorems/1dbb599b-ddd6-5db6-ac06-2b4bc3859cf5

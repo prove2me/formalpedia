@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8d.Thm_GlobalTheory_ThetaSpan_exists_pow_smul_of_mem_span
 -- name    : GlobalTheory.ThetaSpan.exists_pow_smul_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:42.511152+00:00
 -- url     : https://prove2.me/theorems/f58d5cbd-6413-5373-875f-de2037bcf76a

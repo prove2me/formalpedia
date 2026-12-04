@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b4.Thm_GlobalTheory_MomT_Move_op_add
 -- name    : GlobalTheory.MomT.Move.op_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:20.403528+00:00
 -- url     : https://prove2.me/theorems/83b419f1-aff0-5241-abbd-0012cf2f72fc

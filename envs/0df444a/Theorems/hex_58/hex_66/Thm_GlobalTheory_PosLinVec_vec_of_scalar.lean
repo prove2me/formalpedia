@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_GlobalTheory_PosLinVec_vec_of_scalar
 -- name    : GlobalTheory.PosLinVec.vec_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:31:05.035636+00:00
 -- url     : https://prove2.me/theorems/5866eadc-1952-5189-870b-2dd34166d332

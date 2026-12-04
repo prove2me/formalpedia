@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ed.Thm_GlobalTheory_LowRowAnti_aMi_anti
 -- name    : GlobalTheory.LowRowAnti.aMi_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:11.703407+00:00
 -- url     : https://prove2.me/theorems/dfedc2b3-e31c-5252-812c-384da6db827f

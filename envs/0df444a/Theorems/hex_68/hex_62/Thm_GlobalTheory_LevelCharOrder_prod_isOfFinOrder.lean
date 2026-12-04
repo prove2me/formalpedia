@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_62.Thm_GlobalTheory_LevelCharOrder_prod_isOfFinOrder
 -- name    : GlobalTheory.LevelCharOrder.prod_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:10.996609+00:00
 -- url     : https://prove2.me/theorems/6862da5b-b2db-5160-b151-aa6f05c7e63a

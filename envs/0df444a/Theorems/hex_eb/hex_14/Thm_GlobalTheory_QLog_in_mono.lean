@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_14.Thm_GlobalTheory_QLog_in_mono
 -- name    : GlobalTheory.QLog.in_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:19.253774+00:00
 -- url     : https://prove2.me/theorems/eb144c69-aeab-51e8-9263-682b31357532

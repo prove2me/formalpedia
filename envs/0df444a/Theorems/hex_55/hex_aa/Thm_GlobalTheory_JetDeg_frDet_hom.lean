@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_aa.Thm_GlobalTheory_JetDeg_frDet_hom
 -- name    : GlobalTheory.JetDeg.frDet_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:07.202031+00:00
 -- url     : https://prove2.me/theorems/55aa6b84-b841-56d9-9a91-b73225faf32d

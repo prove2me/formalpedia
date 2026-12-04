@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_94.Thm_GlobalTheory_Mem_Col2_TC_rep_L_lattice
 -- name    : GlobalTheory.Mem.Col2.TC.rep_L_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:16:11.403541+00:00
 -- url     : https://prove2.me/theorems/26940e4e-a4ed-5eb5-baa2-218f645b4c61

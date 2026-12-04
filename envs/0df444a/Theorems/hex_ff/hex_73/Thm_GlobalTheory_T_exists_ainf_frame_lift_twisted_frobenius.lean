@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_73.Thm_GlobalTheory_T_exists_ainf_frame_lift_twisted_frobenius
 -- name    : GlobalTheory.T.exists_ainf_frame_lift_twisted_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:19.055548+00:00
 -- url     : https://prove2.me/theorems/ff736449-a34b-5b1f-ba6c-b8f81ae013bc

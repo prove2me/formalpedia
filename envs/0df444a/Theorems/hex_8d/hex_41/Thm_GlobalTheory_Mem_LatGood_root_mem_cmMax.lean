@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_41.Thm_GlobalTheory_Mem_LatGood_root_mem_cmMax
 -- name    : GlobalTheory.Mem.LatGood.root_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:32.845662+00:00
 -- url     : https://prove2.me/theorems/8d41a2ec-094a-55c4-a6c3-3f14b7044e58

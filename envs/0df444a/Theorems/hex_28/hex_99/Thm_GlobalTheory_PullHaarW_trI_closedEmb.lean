@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_99.Thm_GlobalTheory_PullHaarW_trI_closedEmb
 -- name    : GlobalTheory.PullHaarW.trI_closedEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:32.716873+00:00
 -- url     : https://prove2.me/theorems/28991afd-f632-57ef-b431-c5722c897a3e

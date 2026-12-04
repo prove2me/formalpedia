@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_66.Thm_GlobalTheory_PELU_fineAt_of_isBC
 -- name    : GlobalTheory.PELU.fineAt_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:46:36.186841+00:00
 -- url     : https://prove2.me/theorems/ea666a0b-615a-5791-999b-cb16ff03f082

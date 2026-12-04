@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_88.Thm_GlobalTheory_UnipFrame_prF_of_inW
 -- name    : GlobalTheory.UnipFrame.prF_of_inW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:18.016839+00:00
 -- url     : https://prove2.me/theorems/fe88b47e-a330-590c-af27-95d2c3d41022

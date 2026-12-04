@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_89.Thm_GlobalTheory_PMon_Gauss_gC_zero_of_lt_one
 -- name    : GlobalTheory.PMon.Gauss.gC_zero_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:43.132642+00:00
 -- url     : https://prove2.me/theorems/f28957bc-e205-58bd-b898-d034d6f2aaf4

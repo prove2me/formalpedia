@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1a.Thm_GroundTheory_ProfCoh_kummerModNHom_cohomologyConj
 -- name    : GroundTheory.ProfCoh.kummerModNHom_cohomologyConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:20.715698+00:00
 -- url     : https://prove2.me/theorems/3c1a2c30-f5ae-5ea1-bdd1-f53e69c8af78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ed.Thm_GlobalTheory_OnCoord_sign_at_base_place_eq_embedding
 -- name    : GlobalTheory.OnCoord.sign_at_base_place_eq_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:45.427365+00:00
 -- url     : https://prove2.me/theorems/49edb093-fd63-5793-9e34-50ffa5dd9fb7

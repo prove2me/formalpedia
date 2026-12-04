@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fc.Thm_GlobalTheory_PairingLawZeroCounterexample_exists_order_two
 -- name    : GlobalTheory.PairingLawZeroCounterexample.exists_order_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:25:54.197345+00:00
 -- url     : https://prove2.me/theorems/4cfca922-1e75-53c7-a16b-7abfa726f48d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0c.Thm_GlobalTheory_Mem_exists_base_two_words
 -- name    : GlobalTheory.Mem.exists_base_two_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:30:30.744598+00:00
 -- url     : https://prove2.me/theorems/fa0c0413-ec0b-5355-aeb7-7187d31e48ca

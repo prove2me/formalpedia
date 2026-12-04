@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_55.Thm_GlobalTheory_WinLift_eigen_eq_of_frame_eq
 -- name    : GlobalTheory.WinLift.eigen_eq_of_frame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:35.863971+00:00
 -- url     : https://prove2.me/theorems/f65541ce-f303-5717-b06f-5723d25a940a

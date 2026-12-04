@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_GlobalTheory_evalPoly_eq
 -- name    : GlobalTheory.evalPoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:45.209643+00:00
 -- url     : https://prove2.me/theorems/afc38e5c-69f5-5b2c-b885-ed4168dec830

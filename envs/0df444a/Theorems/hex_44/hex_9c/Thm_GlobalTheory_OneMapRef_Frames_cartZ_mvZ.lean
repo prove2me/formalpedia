@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_GlobalTheory_OneMapRef_Frames_cartZ_mvZ
 -- name    : GlobalTheory.OneMapRef.Frames.cartZ_mvZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:53.62258+00:00
 -- url     : https://prove2.me/theorems/449c38e3-ee94-5ca1-867d-9428668aa682

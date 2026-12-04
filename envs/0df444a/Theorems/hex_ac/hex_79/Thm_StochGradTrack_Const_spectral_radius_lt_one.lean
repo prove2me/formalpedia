@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_79.Thm_StochGradTrack_Const_spectral_radius_lt_one
 -- name    : StochGradTrack.Const.spectral_radius_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:44:37.28021+00:00
 -- url     : https://prove2.me/theorems/ac79c911-90a4-4058-8f43-6c5156c84928

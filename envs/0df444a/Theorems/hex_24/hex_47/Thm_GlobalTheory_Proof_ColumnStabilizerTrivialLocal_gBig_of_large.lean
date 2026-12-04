@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_47.Thm_GlobalTheory_Proof_ColumnStabilizerTrivialLocal_gBig_of_large
 -- name    : GlobalTheory.Proof.ColumnStabilizerTrivialLocal.gBig_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:49:10.526488+00:00
 -- url     : https://prove2.me/theorems/24479639-db5f-5297-b737-6288d24cbffc

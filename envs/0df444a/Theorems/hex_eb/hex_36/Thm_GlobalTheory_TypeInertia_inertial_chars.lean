@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_36.Thm_GlobalTheory_TypeInertia_inertial_chars
 -- name    : GlobalTheory.TypeInertia.inertial_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:11:00.85313+00:00
 -- url     : https://prove2.me/theorems/eb363102-5d52-5c31-bdd8-7e6ea9155df7

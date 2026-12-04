@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_50.Thm_GlobalTheory_Mass_CyclicDisc_up_smul
 -- name    : GlobalTheory.Mass.CyclicDisc.up_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:48.221738+00:00
 -- url     : https://prove2.me/theorems/bd505160-e552-5dab-a68c-fa9b0d876342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_74.Thm_GlobalTheory_ReadingNorm_normSq_eq
 -- name    : GlobalTheory.ReadingNorm.normSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:16.675619+00:00
 -- url     : https://prove2.me/theorems/0d74d28e-e5e0-5089-81a2-3e6f6315ebd3

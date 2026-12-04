@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6e.Thm_GlobalTheory_Mass_CyclicGenus_equiv_of_cyc
 -- name    : GlobalTheory.Mass.CyclicGenus.equiv_of_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:52.926736+00:00
 -- url     : https://prove2.me/theorems/e26e6e89-93a1-535b-abaa-0eec1840a36b

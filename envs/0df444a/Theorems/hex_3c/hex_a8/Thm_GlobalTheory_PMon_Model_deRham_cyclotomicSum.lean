@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a8.Thm_GlobalTheory_PMon_Model_deRham_cyclotomicSum
 -- name    : GlobalTheory.PMon.Model.deRham_cyclotomicSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:21.342103+00:00
 -- url     : https://prove2.me/theorems/3ca835e7-2fee-5e37-934a-0ed8cfbb120e

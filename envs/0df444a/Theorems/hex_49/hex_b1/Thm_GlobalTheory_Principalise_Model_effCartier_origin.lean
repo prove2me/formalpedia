@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b1.Thm_GlobalTheory_Principalise_Model_effCartier_origin
 -- name    : GlobalTheory.Principalise.Model.effCartier_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:41.193241+00:00
 -- url     : https://prove2.me/theorems/49b16a4c-d5ea-5a62-ab8a-5d2207b6d00a

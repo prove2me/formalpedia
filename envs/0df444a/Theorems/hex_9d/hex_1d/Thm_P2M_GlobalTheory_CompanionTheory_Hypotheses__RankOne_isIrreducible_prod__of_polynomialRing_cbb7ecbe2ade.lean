@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_isIrreducible_prod__of_polynomialRing_cbb7ecbe2ade
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_isIrreducible_prod__of_polynomialRing_cbb7ecbe2ade
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:14.568049+00:00
 -- url     : https://prove2.me/theorems/9d1d140f-2644-5892-a714-f30eddfd6fe0

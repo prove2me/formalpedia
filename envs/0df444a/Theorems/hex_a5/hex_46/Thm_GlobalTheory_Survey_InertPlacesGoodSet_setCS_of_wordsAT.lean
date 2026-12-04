@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_46.Thm_GlobalTheory_Survey_InertPlacesGoodSet_setCS_of_wordsAT
 -- name    : GlobalTheory.Survey.InertPlacesGoodSet.setCS_of_wordsAT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:18:06.636664+00:00
 -- url     : https://prove2.me/theorems/a5467ecb-7eb9-5b30-ad73-2f0605620135

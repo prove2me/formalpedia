@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_93.Thm_GlobalTheory_OEndDegree_eff_sum
 -- name    : GlobalTheory.OEndDegree.eff_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:16.571574+00:00
 -- url     : https://prove2.me/theorems/8793ee7c-1776-5c9f-a424-496dce4259b3

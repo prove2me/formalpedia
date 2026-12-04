@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a1.Thm_GlobalTheory_LamTie_AuxiliaryPrimeFunction_expAt_succ
 -- name    : GlobalTheory.LamTie.AuxiliaryPrimeFunction.expAt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:44.951601+00:00
 -- url     : https://prove2.me/theorems/16a1e242-13af-5fa1-ac4c-4b7afb8be34e

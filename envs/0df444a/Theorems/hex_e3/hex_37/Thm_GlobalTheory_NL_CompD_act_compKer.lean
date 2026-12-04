@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_37.Thm_GlobalTheory_NL_CompD_act_compKer
 -- name    : GlobalTheory.NL.CompD.act_compKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:23.466684+00:00
 -- url     : https://prove2.me/theorems/e337a3c2-657f-571f-8d06-cfa621186e72

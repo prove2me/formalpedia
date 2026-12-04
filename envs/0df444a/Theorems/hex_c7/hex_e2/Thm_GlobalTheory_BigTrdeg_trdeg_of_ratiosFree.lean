@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e2.Thm_GlobalTheory_BigTrdeg_trdeg_of_ratiosFree
 -- name    : GlobalTheory.BigTrdeg.trdeg_of_ratiosFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:31:37.821935+00:00
 -- url     : https://prove2.me/theorems/c7e298b0-7b51-5475-9c97-876455ffbd3d

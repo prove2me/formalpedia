@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c0.Thm_UpperTheory_Gal_W2_locTan_of
 -- name    : UpperTheory.Gal.W2.locTan_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:00.025483+00:00
 -- url     : https://prove2.me/theorems/ebc06224-ab2f-5065-8039-2b79c5a1e75d

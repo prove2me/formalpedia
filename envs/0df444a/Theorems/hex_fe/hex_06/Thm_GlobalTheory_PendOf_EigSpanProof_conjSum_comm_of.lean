@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_06.Thm_GlobalTheory_PendOf_EigSpanProof_conjSum_comm_of
 -- name    : GlobalTheory.PendOf.EigSpanProof.conjSum_comm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:40.784584+00:00
 -- url     : https://prove2.me/theorems/fe065bee-80fd-581b-ae60-d63f7622667b

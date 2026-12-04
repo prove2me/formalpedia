@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c9.Thm_UpperTheory_V_Z_Sym_Glob_sideG
 -- name    : UpperTheory.V.Z.Sym.Glob.sideG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:15.000485+00:00
 -- url     : https://prove2.me/theorems/2fc9d423-2f1b-5312-8f76-3858ac2814e6

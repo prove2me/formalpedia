@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3c.Thm_GlobalTheory_ExpStep_main
 -- name    : GlobalTheory.ExpStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:02.544614+00:00
 -- url     : https://prove2.me/theorems/2f3c8cf0-72c8-5d3b-a921-16391c6407d0

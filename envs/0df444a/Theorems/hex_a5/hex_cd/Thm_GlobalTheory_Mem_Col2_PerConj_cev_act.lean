@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cd.Thm_GlobalTheory_Mem_Col2_PerConj_cev_act
 -- name    : GlobalTheory.Mem.Col2.PerConj.cev_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:53.224577+00:00
 -- url     : https://prove2.me/theorems/a5cdd990-e8ee-55f8-9565-fe09108ab2de

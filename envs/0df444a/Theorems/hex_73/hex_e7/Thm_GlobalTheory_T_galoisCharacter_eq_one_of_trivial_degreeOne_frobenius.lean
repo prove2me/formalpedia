@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e7.Thm_GlobalTheory_T_galoisCharacter_eq_one_of_trivial_degreeOne_frobenius
 -- name    : GlobalTheory.T.galoisCharacter_eq_one_of_trivial_degreeOne_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:37.108729+00:00
 -- url     : https://prove2.me/theorems/73e75889-8120-535b-a1f6-6a4e9d522687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e6.Thm_GroundTheory_Global_IdeleClassLimit_isReal_comap_fixedSubfield
 -- name    : GroundTheory.Global.IdeleClassLimit.isReal_comap_fixedSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:29.351695+00:00
 -- url     : https://prove2.me/theorems/4ae60136-0da1-5be0-9ebc-eaca8a4b3a0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3d.Thm_GlobalTheory_MuConj_mem_divs_of_mem
 -- name    : GlobalTheory.MuConj.mem_divs_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:03.91146+00:00
 -- url     : https://prove2.me/theorems/fd3df615-7b14-509f-a8ca-30cc88f1e004

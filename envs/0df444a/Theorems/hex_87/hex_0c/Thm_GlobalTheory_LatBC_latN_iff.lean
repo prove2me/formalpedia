@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0c.Thm_GlobalTheory_LatBC_latN_iff
 -- name    : GlobalTheory.LatBC.latN_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:07:16.490073+00:00
 -- url     : https://prove2.me/theorems/870c6330-a944-5463-b0a5-c75f87e0d143

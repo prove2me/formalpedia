@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bd.Thm_GlobalTheory_OrbitCount_lrel_refl
 -- name    : GlobalTheory.OrbitCount.lrel_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:43.015723+00:00
 -- url     : https://prove2.me/theorems/adbd52b4-1701-5b1b-8150-70c164585786

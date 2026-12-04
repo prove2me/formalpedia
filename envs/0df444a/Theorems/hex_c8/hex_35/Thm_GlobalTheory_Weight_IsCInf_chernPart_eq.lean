@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_GlobalTheory_Weight_IsCInf_chernPart_eq
 -- name    : GlobalTheory.Weight.IsCInf.chernPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:33:03.604839+00:00
 -- url     : https://prove2.me/theorems/c835d900-621d-568a-b90b-b875890e471a

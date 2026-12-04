@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_71.Thm_GlobalTheory_T_semistablePeriodRing_galois_invariants_iff_const
 -- name    : GlobalTheory.T.semistablePeriodRing_galois_invariants_iff_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:44.932596+00:00
 -- url     : https://prove2.me/theorems/4a71ba35-f748-5443-b6b7-d272dd3cee6c

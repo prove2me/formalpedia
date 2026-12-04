@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_04.Thm_GlobalTheory_KerT_UK_exists_dn_of_up
 -- name    : GlobalTheory.KerT.UK.exists_dn_of_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:16.392494+00:00
 -- url     : https://prove2.me/theorems/9e04c629-b7a3-576f-8d6a-40c121bb2c45

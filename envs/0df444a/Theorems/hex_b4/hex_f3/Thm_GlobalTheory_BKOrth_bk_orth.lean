@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f3.Thm_GlobalTheory_BKOrth_bk_orth
 -- name    : GlobalTheory.BKOrth.bk_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:56:06.38957+00:00
 -- url     : https://prove2.me/theorems/b4f338cb-f14c-55e6-a5a0-3a7f62e31d3d

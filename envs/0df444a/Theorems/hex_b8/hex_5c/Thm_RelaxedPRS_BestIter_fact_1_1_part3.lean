@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5c.Thm_RelaxedPRS_BestIter_fact_1_1_part3
 -- name    : RelaxedPRS.BestIter.fact_1_1_part3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:22:17.346023+00:00
 -- url     : https://prove2.me/theorems/b85c4d69-3fc2-4842-a2d8-93d587a3b223

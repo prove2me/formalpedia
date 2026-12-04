@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_LevelHecke_UpInj_rel_fun
 -- name    : GlobalTheory.LevelHecke.UpInj.rel_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:21.649538+00:00
 -- url     : https://prove2.me/theorems/e962c577-f5bc-5a9f-a4cb-cf0abe599903

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_PB_Top_coefficients
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.Top.coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:22.370828+00:00
 -- url     : https://prove2.me/theorems/5f9a884a-a745-5bd0-8d9a-32d47295c995

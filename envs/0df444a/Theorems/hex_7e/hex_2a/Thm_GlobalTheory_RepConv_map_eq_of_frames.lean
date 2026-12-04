@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2a.Thm_GlobalTheory_RepConv_map_eq_of_frames
 -- name    : GlobalTheory.RepConv.map_eq_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:24:53.482517+00:00
 -- url     : https://prove2.me/theorems/7e2a5920-6cc9-5785-bd63-fc8db840a968

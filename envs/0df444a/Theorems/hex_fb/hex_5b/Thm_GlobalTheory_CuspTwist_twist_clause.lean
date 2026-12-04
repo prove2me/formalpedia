@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5b.Thm_GlobalTheory_CuspTwist_twist_clause
 -- name    : GlobalTheory.CuspTwist.twist_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:31.303176+00:00
 -- url     : https://prove2.me/theorems/fb5b1dde-ddc5-5eac-b2e0-49c5362d53b0

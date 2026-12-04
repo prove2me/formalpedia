@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_Conj_germAt_exists_of_isLocalRing
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.germAt_exists_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:11:51.564809+00:00
 -- url     : https://prove2.me/theorems/aa053d7d-9121-52de-9863-09d64d52219e

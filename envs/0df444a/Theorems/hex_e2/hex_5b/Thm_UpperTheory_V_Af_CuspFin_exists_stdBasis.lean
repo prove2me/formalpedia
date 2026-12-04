@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5b.Thm_UpperTheory_V_Af_CuspFin_exists_stdBasis
 -- name    : UpperTheory.V.Af.CuspFin.exists_stdBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:35.31823+00:00
 -- url     : https://prove2.me/theorems/e25b954d-de95-5a0d-88b2-05475e5373e0

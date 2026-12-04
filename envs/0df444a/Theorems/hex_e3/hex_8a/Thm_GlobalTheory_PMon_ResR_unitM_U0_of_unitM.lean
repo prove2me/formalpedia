@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8a.Thm_GlobalTheory_PMon_ResR_unitM_U0_of_unitM
 -- name    : GlobalTheory.PMon.ResR.unitM_U0_of_unitM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:05.765585+00:00
 -- url     : https://prove2.me/theorems/e38a872e-5bc1-55ca-8b51-329bc81ca7ee

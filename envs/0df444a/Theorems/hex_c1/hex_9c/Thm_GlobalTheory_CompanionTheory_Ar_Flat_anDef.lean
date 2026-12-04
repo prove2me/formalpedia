@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_anDef
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.anDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:39.305417+00:00
 -- url     : https://prove2.me/theorems/c19c9198-168e-5a36-b50f-2cf392b031e9

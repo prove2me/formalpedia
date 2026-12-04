@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_98.Thm_GlobalTheory_LevModel_orbit_open_scalar
 -- name    : GlobalTheory.LevModel.orbit_open_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:46.375414+00:00
 -- url     : https://prove2.me/theorems/9b9889f6-dbb7-5ed5-9dde-a393cffa23ec

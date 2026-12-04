@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6f.Thm_GlobalTheory_LocBasisSnoc_blk_mul
 -- name    : GlobalTheory.LocBasisSnoc.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:29.51418+00:00
 -- url     : https://prove2.me/theorems/6d6fe488-aced-528a-a0b9-78894c914f91

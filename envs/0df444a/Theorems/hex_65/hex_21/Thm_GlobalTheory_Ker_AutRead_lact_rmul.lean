@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_21.Thm_GlobalTheory_Ker_AutRead_lact_rmul
 -- name    : GlobalTheory.Ker.AutRead.lact_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:21.362497+00:00
 -- url     : https://prove2.me/theorems/65212a53-13b6-56fb-964c-2f9c18fbd5be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a7.Thm_GlobalTheory_Published_ComplexSeries_exists_unit
 -- name    : GlobalTheory.Published.ComplexSeries.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:16.573419+00:00
 -- url     : https://prove2.me/theorems/4ea7f103-4c8b-5d12-b78e-d097eb7d7e45

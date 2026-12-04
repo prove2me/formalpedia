@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_75.Thm_GlobalTheory_PMon_no_fil_zero_neg_slope
 -- name    : GlobalTheory.PMon.no_fil_zero_neg_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:43.216352+00:00
 -- url     : https://prove2.me/theorems/7d75c810-9087-5659-8843-18da0f7af8f7

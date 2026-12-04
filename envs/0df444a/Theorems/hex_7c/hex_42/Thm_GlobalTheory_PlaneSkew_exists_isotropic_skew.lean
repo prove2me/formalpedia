@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_GlobalTheory_PlaneSkew_exists_isotropic_skew
 -- name    : GlobalTheory.PlaneSkew.exists_isotropic_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:09.489871+00:00
 -- url     : https://prove2.me/theorems/7c429336-0da7-50a5-8e12-ee0fc5cdd531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cf.Thm_GlobalTheory_SumHecke_half_fin_iso
 -- name    : GlobalTheory.SumHecke.half_fin_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:12.825455+00:00
 -- url     : https://prove2.me/theorems/38cfedd9-5bcc-5eb2-9af3-304042dfe7ad

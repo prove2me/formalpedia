@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_58.Thm_PositivityTheory_KCo_Mod_model
 -- name    : PositivityTheory.KCo.Mod.model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:45:54.312224+00:00
 -- url     : https://prove2.me/theorems/955854dc-1f90-5ec1-83e7-6003c42b38bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7c.Thm_PositivityTheory_Xgf_pure_type_lattices_orthogonal
 -- name    : PositivityTheory.Xgf.pure_type_lattices_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:34.690613+00:00
 -- url     : https://prove2.me/theorems/fc7c30a5-b80c-53c8-aeac-a535c47e2635

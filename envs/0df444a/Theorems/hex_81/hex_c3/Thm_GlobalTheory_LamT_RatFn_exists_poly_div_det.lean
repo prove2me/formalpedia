@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c3.Thm_GlobalTheory_LamT_RatFn_exists_poly_div_det
 -- name    : GlobalTheory.LamT.RatFn.exists_poly_div_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:25.599507+00:00
 -- url     : https://prove2.me/theorems/81c3c629-7ef1-5167-9a67-3f605dc63d51

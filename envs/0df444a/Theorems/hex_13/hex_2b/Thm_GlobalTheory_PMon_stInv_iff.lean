@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2b.Thm_GlobalTheory_PMon_stInv_iff
 -- name    : GlobalTheory.PMon.stInv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:32.042237+00:00
 -- url     : https://prove2.me/theorems/132b37d5-635b-5241-a86b-e4d1c655c827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_almostIsom_of_growth_6aa90fcf590f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Growth_almostIsom_of_growth_6aa90fcf590f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:04:32.374488+00:00
 -- url     : https://prove2.me/theorems/483f052f-4204-53fa-873f-18cc038c59e9

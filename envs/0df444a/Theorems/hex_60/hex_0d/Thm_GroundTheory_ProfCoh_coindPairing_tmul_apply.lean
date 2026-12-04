@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0d.Thm_GroundTheory_ProfCoh_coindPairing_tmul_apply
 -- name    : GroundTheory.ProfCoh.coindPairing_tmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:43:15.698583+00:00
 -- url     : https://prove2.me/theorems/600d88d0-7148-593f-846f-b5e05da9e8a5

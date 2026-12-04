@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bb.Thm_GlobalTheory_WdTrace_exists_charPol_trace
 -- name    : GlobalTheory.WdTrace.exists_charPol_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:20:20.814317+00:00
 -- url     : https://prove2.me/theorems/c0bbd0c5-619b-54af-9e34-dfc6fcc13b8c

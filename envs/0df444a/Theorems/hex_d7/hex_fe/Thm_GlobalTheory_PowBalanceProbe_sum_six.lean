@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fe.Thm_GlobalTheory_PowBalanceProbe_sum_six
 -- name    : GlobalTheory.PowBalanceProbe.sum_six
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:51.312612+00:00
 -- url     : https://prove2.me/theorems/d7fead04-698f-5dd2-8957-192474e01a00

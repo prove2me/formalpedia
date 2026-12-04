@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ca.Thm_GlobalTheory_DownLift_SplitRel_likeOff_dropPl
 -- name    : GlobalTheory.DownLift.SplitRel.likeOff_dropPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:43:26.330247+00:00
 -- url     : https://prove2.me/theorems/67caf44b-acab-5f08-a6ed-6f626e4b348b

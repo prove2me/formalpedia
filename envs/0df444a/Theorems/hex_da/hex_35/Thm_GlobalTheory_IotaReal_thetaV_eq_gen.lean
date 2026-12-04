@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_35.Thm_GlobalTheory_IotaReal_thetaV_eq_gen
 -- name    : GlobalTheory.IotaReal.thetaV_eq_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:34.57975+00:00
 -- url     : https://prove2.me/theorems/da350a3f-f3bc-53f7-93b5-70344b76e640

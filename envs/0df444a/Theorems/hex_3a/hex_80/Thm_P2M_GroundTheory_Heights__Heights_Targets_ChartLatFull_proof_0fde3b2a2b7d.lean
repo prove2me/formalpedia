@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_80.Thm_P2M_GroundTheory_Heights__Heights_Targets_ChartLatFull_proof_0fde3b2a2b7d
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ChartLatFull_proof_0fde3b2a2b7d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:48:37.445971+00:00
 -- url     : https://prove2.me/theorems/3a80ab42-77b9-53e6-a66f-b6fadc3a5fa9

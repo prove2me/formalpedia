@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b4.Thm_GlobalTheory_RawLift_Small_exists_under
 -- name    : GlobalTheory.RawLift.Small.exists_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:00.265893+00:00
 -- url     : https://prove2.me/theorems/15b4226d-e518-5353-86d0-2c35a362c45c

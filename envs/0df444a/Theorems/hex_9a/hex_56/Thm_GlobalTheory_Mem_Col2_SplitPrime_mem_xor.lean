@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_56.Thm_GlobalTheory_Mem_Col2_SplitPrime_mem_xor
 -- name    : GlobalTheory.Mem.Col2.SplitPrime.mem_xor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:24.747584+00:00
 -- url     : https://prove2.me/theorems/9a568cc9-5100-5788-ad07-19ffb6391a7f

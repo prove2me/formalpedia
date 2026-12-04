@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6f.Thm_GlobalTheory_Mem_Col2_ChartLevel_act_one
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.act_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:19.946286+00:00
 -- url     : https://prove2.me/theorems/1a6f698b-ae61-5c56-9e62-d12b4c326d79

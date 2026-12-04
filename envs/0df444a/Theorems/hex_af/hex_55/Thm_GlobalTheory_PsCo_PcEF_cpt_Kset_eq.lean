@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_55.Thm_GlobalTheory_PsCo_PcEF_cpt_Kset_eq
 -- name    : GlobalTheory.PsCo.PcEF.cpt_Kset_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:25.676872+00:00
 -- url     : https://prove2.me/theorems/af55225c-a36a-5c45-911a-6536ec3cb756

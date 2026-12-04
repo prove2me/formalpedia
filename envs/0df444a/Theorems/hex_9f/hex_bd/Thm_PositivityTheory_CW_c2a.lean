@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bd.Thm_PositivityTheory_CW_c2a
 -- name    : PositivityTheory.CW.c2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:40.300151+00:00
 -- url     : https://prove2.me/theorems/9fbd86ff-efb9-5378-9c0b-483fa4dd71ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dd.Thm_GlobalTheory_WeilDetermined_exists_scalar
 -- name    : GlobalTheory.WeilDetermined.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:12.871685+00:00
 -- url     : https://prove2.me/theorems/3bdd1605-c3cb-5fe0-a641-391361674e6d

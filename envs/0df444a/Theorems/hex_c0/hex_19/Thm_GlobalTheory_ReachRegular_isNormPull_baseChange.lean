@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_GlobalTheory_ReachRegular_isNormPull_baseChange
 -- name    : GlobalTheory.ReachRegular.isNormPull_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:32.398056+00:00
 -- url     : https://prove2.me/theorems/c0194ac1-6c06-53bd-a2bd-cfa4f2f3b711

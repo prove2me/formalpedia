@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c9.Thm_GlobalTheory_RowLev_isUnit_det_af
 -- name    : GlobalTheory.RowLev.isUnit_det_af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:29.321887+00:00
 -- url     : https://prove2.me/theorems/0dc909d4-0ee8-5241-b98c-1742a0003662

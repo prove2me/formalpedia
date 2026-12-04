@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_18.Thm_GlobalTheory_SlopeRec_le_maxLift
 -- name    : GlobalTheory.SlopeRec.le_maxLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:38.303623+00:00
 -- url     : https://prove2.me/theorems/f51852f9-ef0d-5086-9b2a-2e797ff51b19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6c.Thm_GlobalTheory_Per_LetterJumps_card_jumps_letter
 -- name    : GlobalTheory.Per.LetterJumps.card_jumps_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:18.722461+00:00
 -- url     : https://prove2.me/theorems/186ce430-fc2b-5438-aa16-536c7f88c1a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d8.Thm_GlobalTheory_T_exists_semistable_period_matrix_of_isSemistable
 -- name    : GlobalTheory.T.exists_semistable_period_matrix_of_isSemistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:09:45.19259+00:00
 -- url     : https://prove2.me/theorems/39d81188-595f-5721-bb00-ef74faa2a876

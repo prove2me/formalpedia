@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1a.Thm_GroundTheory_ProfCoh_IdeleLimit_toClassLimit_smul
 -- name    : GroundTheory.ProfCoh.IdeleLimit.toClassLimit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:24.494669+00:00
 -- url     : https://prove2.me/theorems/fe1ab368-aff0-5699-a355-e651378c228f

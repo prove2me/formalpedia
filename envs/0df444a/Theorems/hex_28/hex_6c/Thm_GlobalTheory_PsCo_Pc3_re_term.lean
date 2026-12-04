@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6c.Thm_GlobalTheory_PsCo_Pc3_re_term
 -- name    : GlobalTheory.PsCo.Pc3.re_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:02.393925+00:00
 -- url     : https://prove2.me/theorems/286c2752-abd7-5f2f-86c9-2e28c6a4b5c4

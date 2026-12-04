@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_54.Thm_GlobalTheory_GrowthComplete_IsCauchy_hasDerivAt
 -- name    : GlobalTheory.GrowthComplete.IsCauchy.hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:25:22.326673+00:00
 -- url     : https://prove2.me/theorems/e5548e9f-3128-5a76-b323-a834f4ab02a4

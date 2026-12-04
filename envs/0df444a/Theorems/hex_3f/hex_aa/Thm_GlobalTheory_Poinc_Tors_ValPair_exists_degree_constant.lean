@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_aa.Thm_GlobalTheory_Poinc_Tors_ValPair_exists_degree_constant
 -- name    : GlobalTheory.Poinc.Tors.ValPair.exists_degree_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:38:20.139943+00:00
 -- url     : https://prove2.me/theorems/3faa558d-d406-5cb7-837a-a024c66c74c2

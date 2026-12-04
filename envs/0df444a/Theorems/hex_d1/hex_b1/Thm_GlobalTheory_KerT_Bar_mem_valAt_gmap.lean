@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b1.Thm_GlobalTheory_KerT_Bar_mem_valAt_gmap
 -- name    : GlobalTheory.KerT.Bar.mem_valAt_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:11.504552+00:00
 -- url     : https://prove2.me/theorems/d1b154f3-0a80-5b62-965f-91d4b85a3f66

@@ -98984,36 +98984,36 @@
 {"parent": "RectangleTilingsForwardUnaryParkingCharge", "child": "RectangleTilingsMachineRecodingTiming", "via": ["statement"]}
 {"parent": "RectangleTilingsForwardUnaryParkingCharge", "child": "RectangleTilingsStageJoins", "via": ["statement"]}
 {"parent": "RectangleTilingsForwardUnaryParkingCharge", "child": "RectangleTilingsBoxSubdivision", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPuncturedBackground", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCommonTransportBlocks", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsProjectedRodExterior", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCharges", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStationaryArrayHold", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsLaneSeparation", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStreamBalance", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPositiveFootprintPlacement", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsRunAllocation", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPlacedArrayCharge", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStationaryCollarExports", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsSparseRegularEndpointCuts", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsForeignGridAttachment", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsAttachExteriorCharts", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayBoundaryJoins", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayGeometry", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsOpenCornerAbsorption", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsDirectionalCapSlices", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "ContinuousRectangleTilings20261201", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsLiteralArrayStages", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsColumnCollarPlacement", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsMultiplesTiling", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsRegionCharge", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPrefixOutputArrays", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsAuxiliaryPrimitiveBoundary", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStageJoins", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCapCollarPrimitives", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsDirectionalGeometry", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsBoxSubdivision", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayCharge", "via": ["statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPuncturedBackground", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCommonTransportBlocks", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsProjectedRodExterior", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCharges", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStationaryArrayHold", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsLaneSeparation", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStreamBalance", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPositiveFootprintPlacement", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsRunAllocation", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPlacedArrayCharge", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStationaryCollarExports", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsSparseRegularEndpointCuts", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsForeignGridAttachment", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsAttachExteriorCharts", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayBoundaryJoins", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayGeometry", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsOpenCornerAbsorption", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsDirectionalCapSlices", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "ContinuousRectangleTilings20261201", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsLiteralArrayStages", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsColumnCollarPlacement", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsMultiplesTiling", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsRegionCharge", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsPrefixOutputArrays", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsAuxiliaryPrimitiveBoundary", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsStageJoins", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsCapCollarPrimitives", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsDirectionalGeometry", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsBoxSubdivision", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_upperCapArrayCollars_four", "child": "RectangleTilingsArrayCharge", "via": ["solution", "statement"]}
 {"parent": "RectangleTilingsPositiveSpineCollectorPhase", "child": "RectangleTilingsPhaseMovieFirstProjection", "via": ["statement"]}
 {"parent": "RectangleTilingsPositiveSpineCollectorPhase", "child": "RectangleTilingsRecodingGroupClips", "via": ["statement"]}
 {"parent": "RectangleTilingsPositiveSpineCollectorPhase", "child": "RectangleTilingsPeriodicMovieClip", "via": ["statement"]}
@@ -99753,15 +99753,15 @@
 {"parent": "RectangleTilingsNativeFreeCornerWindow", "child": "RectangleTilingsAttachExteriorCharts", "via": ["statement"]}
 {"parent": "RectangleTilingsNativeFreeCornerWindow", "child": "RectangleTilingsRoutedPhysicalFillerFloors", "via": ["statement"]}
 {"parent": "RectangleTilingsNativeFreeCornerWindow", "child": "RectangleTilingsCentralReceiverExterior", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNetworkExteriorDetours", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsDirectionalGeometry", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsPrivateWires", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "ContinuousRectangleTilings20261201", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsCohortCommonExterior", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNativeTrackGridChart", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsBoxSubdivision", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNativeCoreDeliveryChart", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsAttachExteriorCharts", "via": ["statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNetworkExteriorDetours", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsDirectionalGeometry", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsPrivateWires", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "ContinuousRectangleTilings20261201", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsCohortCommonExterior", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNativeTrackGridChart", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsBoxSubdivision", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsNativeCoreDeliveryChart", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.exists_wideMarkedExteriorGrid_free_axis", "child": "RectangleTilingsAttachExteriorCharts", "via": ["solution", "statement"]}
 {"parent": "RectangleTilingsRealizedMovieRoomBank", "child": "RectangleTilingsActualMovieBank", "via": ["statement"]}
 {"parent": "RectangleTilingsRealizedMovieRoomBank", "child": "RectangleTilingsSharedMovieEndpointGrid", "via": ["statement"]}
 {"parent": "RectangleTilingsRealizedMovieRoomBank", "child": "ContinuousRectangleTilings20261201", "via": ["statement"]}
@@ -99910,21 +99910,21 @@
 {"parent": "RectangleTilingsRoutedPhysicalFiller", "child": "RectangleTilingsDirectionalGeometry", "via": ["statement"]}
 {"parent": "RectangleTilingsRoutedPhysicalFiller", "child": "RectangleTilingsAxisBands", "via": ["statement"]}
 {"parent": "RectangleTilingsRoutedPhysicalFiller", "child": "RectangleTilingsBoxSubdivision", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsPositiveExteriorFaceHoles", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsDirectionalGeometry", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsAttachExteriorCharts", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsOppositeReceiverFrame", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsCharges", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "ContinuousRectangleTilings20261201", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsMultiplesTiling", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsRegionCharge", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFiniteChargeCatalogue", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsPhysicalWindowOutlet", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFatFaceFrames", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFatComplexRouting", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsAxisBands", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsBoxSubdivision", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsCentralReceiverExterior", "via": ["statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsPositiveExteriorFaceHoles", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsDirectionalGeometry", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsAttachExteriorCharts", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsOppositeReceiverFrame", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsCharges", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "ContinuousRectangleTilings20261201", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsMultiplesTiling", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsRegionCharge", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFiniteChargeCatalogue", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsPhysicalWindowOutlet", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFatFaceFrames", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsFatComplexRouting", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsAxisBands", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsBoxSubdivision", "via": ["solution", "statement"]}
+{"parent": "ContinuousRectangleTilings.TwoAxisCondition.exists_positivePhysicalWindowOutlet_three", "child": "RectangleTilingsCentralReceiverExterior", "via": ["solution", "statement"]}
 {"parent": "ContinuousRectangleTilings.exists_uniform_outerCapAuxiliaryCover", "child": "RectangleTilingsPuncturedBackground", "via": ["solution", "statement"]}
 {"parent": "ContinuousRectangleTilings.exists_uniform_outerCapAuxiliaryCover", "child": "RectangleTilingsBoundedMacroHoleFiller", "via": ["solution", "statement"]}
 {"parent": "ContinuousRectangleTilings.exists_uniform_outerCapAuxiliaryCover", "child": "RectangleTilingsCohortUpperChart", "via": ["solution", "statement"]}

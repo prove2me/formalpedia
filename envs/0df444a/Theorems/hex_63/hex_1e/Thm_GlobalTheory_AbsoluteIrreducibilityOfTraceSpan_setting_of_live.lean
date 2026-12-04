@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1e.Thm_GlobalTheory_AbsoluteIrreducibilityOfTraceSpan_setting_of_live
 -- name    : GlobalTheory.AbsoluteIrreducibilityOfTraceSpan.setting_of_live
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:48:59.531184+00:00
 -- url     : https://prove2.me/theorems/631e3cfa-e971-53e5-8bcc-03f3cd7e0e68

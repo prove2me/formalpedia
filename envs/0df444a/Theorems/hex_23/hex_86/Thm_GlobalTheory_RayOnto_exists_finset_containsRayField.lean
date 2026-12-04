@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_86.Thm_GlobalTheory_RayOnto_exists_finset_containsRayField
 -- name    : GlobalTheory.RayOnto.exists_finset_containsRayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:09:09.097777+00:00
 -- url     : https://prove2.me/theorems/23860f8e-77fd-5bde-91d8-3972948e1ad4

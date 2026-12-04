@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_54.Thm_GlobalTheory_MeanGenus_card_fibre_orbit
 -- name    : GlobalTheory.MeanGenus.card_fibre_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:51.831926+00:00
 -- url     : https://prove2.me/theorems/9a54b473-24a8-5dcd-9837-fb164f684a5d

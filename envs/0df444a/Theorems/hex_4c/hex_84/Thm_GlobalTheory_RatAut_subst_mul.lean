@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_84.Thm_GlobalTheory_RatAut_subst_mul
 -- name    : GlobalTheory.RatAut.subst_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:46.712785+00:00
 -- url     : https://prove2.me/theorems/4c8492be-2bcc-5aa9-9869-03a93e120210

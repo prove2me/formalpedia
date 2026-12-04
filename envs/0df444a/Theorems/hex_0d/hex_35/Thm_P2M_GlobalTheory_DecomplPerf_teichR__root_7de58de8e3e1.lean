@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_35.Thm_P2M_GlobalTheory_DecomplPerf_teichR__root_7de58de8e3e1
 -- name    : P2M_GlobalTheory_DecomplPerf_teichR__root_7de58de8e3e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:43:42.168484+00:00
 -- url     : https://prove2.me/theorems/0d35cee7-39e3-5f25-b5f7-4486fde3d1f7

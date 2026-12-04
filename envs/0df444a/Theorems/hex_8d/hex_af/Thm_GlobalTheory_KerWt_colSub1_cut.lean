@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_af.Thm_GlobalTheory_KerWt_colSub1_cut
 -- name    : GlobalTheory.KerWt.colSub1_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:36.959581+00:00
 -- url     : https://prove2.me/theorems/8daf5ba2-4793-5ac1-8d4d-2557bfc5217f

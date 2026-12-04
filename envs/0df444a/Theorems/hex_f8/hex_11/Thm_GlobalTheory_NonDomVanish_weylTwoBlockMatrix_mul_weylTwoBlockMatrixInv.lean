@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_GlobalTheory_NonDomVanish_weylTwoBlockMatrix_mul_weylTwoBlockMatrixInv
 -- name    : GlobalTheory.NonDomVanish.weylTwoBlockMatrix_mul_weylTwoBlockMatrixInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:36.415793+00:00
 -- url     : https://prove2.me/theorems/f811f5e5-73c8-5bf7-a643-000fe96f83ee

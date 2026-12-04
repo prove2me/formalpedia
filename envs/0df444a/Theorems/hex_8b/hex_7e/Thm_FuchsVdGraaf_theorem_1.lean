@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7e.Thm_FuchsVdGraaf_theorem_1
 -- name    : FuchsVdGraaf.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T03:17:15.722543+00:00
 -- url     : https://prove2.me/theorems/8b7e57b8-4be8-4154-ac58-a6064069978c

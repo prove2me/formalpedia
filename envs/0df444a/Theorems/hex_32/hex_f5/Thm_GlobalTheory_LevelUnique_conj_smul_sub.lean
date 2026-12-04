@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f5.Thm_GlobalTheory_LevelUnique_conj_smul_sub
 -- name    : GlobalTheory.LevelUnique.conj_smul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:21.527984+00:00
 -- url     : https://prove2.me/theorems/32f54666-75d1-5d69-b7c8-983b302a5c61

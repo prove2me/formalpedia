@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_85.Thm_GlobalTheory_Mem_HD_RamBoth_exists_intCast_cong
 -- name    : GlobalTheory.Mem.HD.RamBoth.exists_intCast_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:52.26479+00:00
 -- url     : https://prove2.me/theorems/c185202c-26d6-54ed-93f8-0705a3ef1145

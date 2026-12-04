@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1a.Thm_GlobalTheory_LevelUnique_sub_eq_nsmul
 -- name    : GlobalTheory.LevelUnique.sub_eq_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:40.439479+00:00
 -- url     : https://prove2.me/theorems/7b1ac9e7-ce0e-5e84-a57a-87b210012da0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_GlobalTheory_T_auxiliaryPrimePlaces_nonempty
 -- name    : GlobalTheory.T.auxiliaryPrimePlaces_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:10:53.238367+00:00
 -- url     : https://prove2.me/theorems/417f394e-5b88-52c5-a231-3291aac25af3

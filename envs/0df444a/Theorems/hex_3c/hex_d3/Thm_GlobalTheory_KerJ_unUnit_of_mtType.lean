@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d3.Thm_GlobalTheory_KerJ_unUnit_of_mtType
 -- name    : GlobalTheory.KerJ.unUnit_of_mtType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:52.257132+00:00
 -- url     : https://prove2.me/theorems/3cd3ee6c-678e-5cfd-87e1-df70faa7a82c

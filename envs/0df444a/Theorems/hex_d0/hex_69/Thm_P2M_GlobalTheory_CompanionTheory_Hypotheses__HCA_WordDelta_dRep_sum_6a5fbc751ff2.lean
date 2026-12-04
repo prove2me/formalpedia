@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_69.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_dRep_sum_6a5fbc751ff2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_dRep_sum_6a5fbc751ff2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:05:24.222592+00:00
 -- url     : https://prove2.me/theorems/d06906c1-d15d-5a87-b05c-c21316e05749

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_66.Thm_GlobalTheory_CompanionTheory_Ar_PB_FibN_fibre_integral_normal
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FibN.fibre_integral_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:20:16.552246+00:00
 -- url     : https://prove2.me/theorems/74666cd6-4d14-5e11-9ba1-7aed74e79f5d

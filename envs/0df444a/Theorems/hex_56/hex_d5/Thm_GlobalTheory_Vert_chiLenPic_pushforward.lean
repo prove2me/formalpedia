@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d5.Thm_GlobalTheory_Vert_chiLenPic_pushforward
 -- name    : GlobalTheory.Vert.chiLenPic_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:24.360942+00:00
 -- url     : https://prove2.me/theorems/56d535c4-f289-5d34-803a-d46e36d024dc

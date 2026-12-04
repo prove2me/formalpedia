@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4b.Thm_ReciprocityTheory_ChartRestriction_G_Geo_poincareLelong_of_hironaka
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.poincareLelong_of_hironaka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:32.913507+00:00
 -- url     : https://prove2.me/theorems/d64b737a-74dc-55e7-a365-d17694be8318

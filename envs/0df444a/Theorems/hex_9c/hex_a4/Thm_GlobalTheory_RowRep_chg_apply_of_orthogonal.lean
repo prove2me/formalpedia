@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a4.Thm_GlobalTheory_RowRep_chg_apply_of_orthogonal
 -- name    : GlobalTheory.RowRep.chg_apply_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:39.306799+00:00
 -- url     : https://prove2.me/theorems/9ca44f5c-e9aa-5740-be12-0a643808c680

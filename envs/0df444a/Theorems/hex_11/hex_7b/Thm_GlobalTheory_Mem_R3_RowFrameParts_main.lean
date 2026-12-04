@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_GlobalTheory_Mem_R3_RowFrameParts_main
 -- name    : GlobalTheory.Mem.R3.RowFrameParts.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:06.653489+00:00
 -- url     : https://prove2.me/theorems/117b8429-3f45-5e13-b2f0-6f66a2adc864

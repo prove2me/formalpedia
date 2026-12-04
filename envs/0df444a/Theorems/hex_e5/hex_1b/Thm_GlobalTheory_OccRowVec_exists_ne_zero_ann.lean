@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1b.Thm_GlobalTheory_OccRowVec_exists_ne_zero_ann
 -- name    : GlobalTheory.OccRowVec.exists_ne_zero_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:16.406481+00:00
 -- url     : https://prove2.me/theorems/e51bfa54-1968-546d-b27e-c69bb9f595e6

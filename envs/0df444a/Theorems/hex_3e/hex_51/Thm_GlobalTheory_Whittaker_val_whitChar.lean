@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_51.Thm_GlobalTheory_Whittaker_val_whitChar
 -- name    : GlobalTheory.Whittaker.val_whitChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:08:56.166073+00:00
 -- url     : https://prove2.me/theorems/3e5175d4-c163-5e6f-995d-539ca77a3ba6

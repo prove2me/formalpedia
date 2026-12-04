@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_33.Thm_UpperTheory_V_X_galCount
 -- name    : UpperTheory.V.X.galCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:19.007481+00:00
 -- url     : https://prove2.me/theorems/53339361-17a1-5938-b185-156c57ea2706

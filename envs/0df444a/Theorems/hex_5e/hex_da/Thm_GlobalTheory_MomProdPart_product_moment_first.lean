@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_da.Thm_GlobalTheory_MomProdPart_product_moment_first
 -- name    : GlobalTheory.MomProdPart.product_moment_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:11:29.018154+00:00
 -- url     : https://prove2.me/theorems/5edadaa8-64fa-5fa8-95d3-7744e2cacc5e

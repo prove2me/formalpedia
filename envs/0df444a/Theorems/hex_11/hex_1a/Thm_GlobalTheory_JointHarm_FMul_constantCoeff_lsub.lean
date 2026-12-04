@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1a.Thm_GlobalTheory_JointHarm_FMul_constantCoeff_lsub
 -- name    : GlobalTheory.JointHarm.FMul.constantCoeff_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:29.86147+00:00
 -- url     : https://prove2.me/theorems/111a2ebb-53d3-587d-995b-016a35390ca9

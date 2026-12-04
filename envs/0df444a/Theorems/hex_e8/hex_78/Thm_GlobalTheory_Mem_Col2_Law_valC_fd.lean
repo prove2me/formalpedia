@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_78.Thm_GlobalTheory_Mem_Col2_Law_valC_fd
 -- name    : GlobalTheory.Mem.Col2.Law.valC_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:28.44458+00:00
 -- url     : https://prove2.me/theorems/e878ee42-d2ab-583f-ae88-a047d25088ea

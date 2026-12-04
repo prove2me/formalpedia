@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4a.Thm_GlobalTheory_TorsionIso_torsion_clause
 -- name    : GlobalTheory.TorsionIso.torsion_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:13:08.048511+00:00
 -- url     : https://prove2.me/theorems/8d4a8aa2-4aaa-5450-a5ff-e52de971ec49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b7.Thm_GroundTheory_Automorphic_GJGlobal_exists_bound_tsum
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_bound_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:19:09.09448+00:00
 -- url     : https://prove2.me/theorems/68b7fe78-f7c9-5393-b292-dd1765ffe51b

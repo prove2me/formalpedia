@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8c.Thm_GlobalTheory_FlagMod_FlagCover_eq_of_val_eq
 -- name    : GlobalTheory.FlagMod.FlagCover.eq_of_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:55.144628+00:00
 -- url     : https://prove2.me/theorems/8d8c27e5-f52e-582d-a612-750e6cbe520c

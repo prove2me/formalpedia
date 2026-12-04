@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_30.Thm_GlobalTheory_PsCo_PcEF_modeMatrixDet_eq_adjointDet
 -- name    : GlobalTheory.PsCo.PcEF.modeMatrixDet_eq_adjointDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:34.219481+00:00
 -- url     : https://prove2.me/theorems/51304da4-2592-5a7f-95e0-85029be639a7

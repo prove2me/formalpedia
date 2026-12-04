@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3f.Thm_QH_pair_share
 -- name    : QH.pair_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:30:54.911487+00:00
 -- url     : https://prove2.me/theorems/fc3f0980-ae89-5052-b763-f9317bb40e53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_95.Thm_GlobalTheory_ReadingNorm_norm_phiJ
 -- name    : GlobalTheory.ReadingNorm.norm_phiJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:50.63233+00:00
 -- url     : https://prove2.me/theorems/80950fb7-7c6e-5f1a-bbd6-ab27157fdc55

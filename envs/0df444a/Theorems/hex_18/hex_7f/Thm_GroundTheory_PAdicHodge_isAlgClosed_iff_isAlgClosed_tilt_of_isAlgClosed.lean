@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7f.Thm_GroundTheory_PAdicHodge_isAlgClosed_iff_isAlgClosed_tilt_of_isAlgClosed
 -- name    : GroundTheory.PAdicHodge.isAlgClosed_iff_isAlgClosed_tilt_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:28.44848+00:00
 -- url     : https://prove2.me/theorems/187f4194-832a-55e5-9c9f-3d548d0d3831

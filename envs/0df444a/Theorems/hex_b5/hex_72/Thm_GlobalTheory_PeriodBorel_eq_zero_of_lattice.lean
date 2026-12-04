@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_72.Thm_GlobalTheory_PeriodBorel_eq_zero_of_lattice
 -- name    : GlobalTheory.PeriodBorel.eq_zero_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:47:52.62979+00:00
 -- url     : https://prove2.me/theorems/b5725177-d03d-5556-973c-80f66095e876

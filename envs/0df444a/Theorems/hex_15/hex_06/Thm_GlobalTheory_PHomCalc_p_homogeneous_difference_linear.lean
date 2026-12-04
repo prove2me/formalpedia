@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_06.Thm_GlobalTheory_PHomCalc_p_homogeneous_difference_linear
 -- name    : GlobalTheory.PHomCalc.p_homogeneous_difference_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:23.79548+00:00
 -- url     : https://prove2.me/theorems/1506d8d7-33f6-5259-adf6-6c02ee24a30d

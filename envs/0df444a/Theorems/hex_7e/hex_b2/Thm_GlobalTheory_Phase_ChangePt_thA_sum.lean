@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b2.Thm_GlobalTheory_Phase_ChangePt_thA_sum
 -- name    : GlobalTheory.Phase.ChangePt.thA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:14.174054+00:00
 -- url     : https://prove2.me/theorems/7eb2853e-0e7e-5ccc-97ae-7c92ec0ba0cb

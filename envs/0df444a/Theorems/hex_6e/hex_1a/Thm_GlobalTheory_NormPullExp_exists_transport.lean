@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1a.Thm_GlobalTheory_NormPullExp_exists_transport
 -- name    : GlobalTheory.NormPullExp.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:09.482277+00:00
 -- url     : https://prove2.me/theorems/6e1a559e-6a46-5bd9-9c4b-1937a5b7c43f

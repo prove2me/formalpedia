@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ef.Thm_GlobalTheory_CuspTwist_algebraMap_det_eq_pow
 -- name    : GlobalTheory.CuspTwist.algebraMap_det_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:26.142983+00:00
 -- url     : https://prove2.me/theorems/68efc868-75f6-581a-858b-c9b6da99602b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fe.Thm_GlobalTheory_intertwiner_group_of_EB
 -- name    : GlobalTheory.intertwiner_group_of_EB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:34:53.936657+00:00
 -- url     : https://prove2.me/theorems/83fee253-fae4-5646-bc12-0bd96335fe68

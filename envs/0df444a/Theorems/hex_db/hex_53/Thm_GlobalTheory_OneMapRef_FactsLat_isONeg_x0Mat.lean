@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_53.Thm_GlobalTheory_OneMapRef_FactsLat_isONeg_x0Mat
 -- name    : GlobalTheory.OneMapRef.FactsLat.isONeg_x0Mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:23:05.975083+00:00
 -- url     : https://prove2.me/theorems/db5387b2-011d-57c9-b5e5-8ecb92a29c97

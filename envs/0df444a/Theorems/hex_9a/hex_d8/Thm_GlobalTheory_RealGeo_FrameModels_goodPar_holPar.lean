@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d8.Thm_GlobalTheory_RealGeo_FrameModels_goodPar_holPar
 -- name    : GlobalTheory.RealGeo.FrameModels.goodPar_holPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:39.620569+00:00
 -- url     : https://prove2.me/theorems/9ad88216-cabc-5897-940d-ed2b10362987

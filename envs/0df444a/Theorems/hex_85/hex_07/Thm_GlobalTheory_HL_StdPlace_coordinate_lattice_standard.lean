@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_07.Thm_GlobalTheory_HL_StdPlace_coordinate_lattice_standard
 -- name    : GlobalTheory.HL.StdPlace.coordinate_lattice_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:11:08.633148+00:00
 -- url     : https://prove2.me/theorems/8507bb92-6c05-4ca9-877f-9566bb24ddaf

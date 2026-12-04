@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c4.Thm_GlobalTheory_ParRead_blk_parts
 -- name    : GlobalTheory.ParRead.blk_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:16.689515+00:00
 -- url     : https://prove2.me/theorems/2cc453cb-ef72-58da-965e-9fe8e63130d4

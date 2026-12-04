@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_18.Thm_GlobalTheory_TempClose_rankOneUnitary
 -- name    : GlobalTheory.TempClose.rankOneUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:23:32.396819+00:00
 -- url     : https://prove2.me/theorems/c4184889-a7a8-5cad-abdf-bdb8917691c9

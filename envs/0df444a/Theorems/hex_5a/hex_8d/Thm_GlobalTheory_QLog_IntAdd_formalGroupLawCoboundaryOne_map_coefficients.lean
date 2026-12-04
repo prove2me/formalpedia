@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8d.Thm_GlobalTheory_QLog_IntAdd_formalGroupLawCoboundaryOne_map_coefficients
 -- name    : GlobalTheory.QLog.IntAdd.formalGroupLawCoboundaryOne_map_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:05.337462+00:00
 -- url     : https://prove2.me/theorems/5a8d3824-6b6f-5b33-b9f9-2e2192fb13a4

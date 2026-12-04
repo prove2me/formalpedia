@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_78.Thm_GlobalTheory_ProperCurve_exists_hom
 -- name    : GlobalTheory.ProperCurve.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:15.914007+00:00
 -- url     : https://prove2.me/theorems/c37859bb-4bb9-5917-b1ab-d1f7980e5478

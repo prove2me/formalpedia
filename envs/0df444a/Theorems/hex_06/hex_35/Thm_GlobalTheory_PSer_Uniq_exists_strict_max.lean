@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_GlobalTheory_PSer_Uniq_exists_strict_max
 -- name    : GlobalTheory.PSer.Uniq.exists_strict_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:10.413943+00:00
 -- url     : https://prove2.me/theorems/063504d3-7c16-5a6e-86ea-d4aa7b03653d

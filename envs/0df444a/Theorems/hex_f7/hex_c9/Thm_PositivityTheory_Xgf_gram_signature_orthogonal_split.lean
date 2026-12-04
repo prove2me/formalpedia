@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c9.Thm_PositivityTheory_Xgf_gram_signature_orthogonal_split
 -- name    : PositivityTheory.Xgf.gram_signature_orthogonal_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:15:50.798486+00:00
 -- url     : https://prove2.me/theorems/f7c988fa-c593-5d71-8ebb-d715a7bf3b6b

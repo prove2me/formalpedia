@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5e.Thm_GlobalTheory_TiltInvariants_exists_root
 -- name    : GlobalTheory.TiltInvariants.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:44.402958+00:00
 -- url     : https://prove2.me/theorems/aa5e8061-9a51-5219-9ea0-12e2e7336c69

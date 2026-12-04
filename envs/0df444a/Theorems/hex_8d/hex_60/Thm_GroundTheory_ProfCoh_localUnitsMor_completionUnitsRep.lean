@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_60.Thm_GroundTheory_ProfCoh_localUnitsMor_completionUnitsRep
 -- name    : GroundTheory.ProfCoh.localUnitsMor_completionUnitsRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:13.114877+00:00
 -- url     : https://prove2.me/theorems/8d606b3b-3141-5b68-be62-e2a40f08f23d

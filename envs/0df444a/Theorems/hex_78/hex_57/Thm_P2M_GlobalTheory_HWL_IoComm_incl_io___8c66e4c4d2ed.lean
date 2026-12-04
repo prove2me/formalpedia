@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_57.Thm_P2M_GlobalTheory_HWL_IoComm_incl_io___8c66e4c4d2ed
 -- name    : P2M_GlobalTheory_HWL_IoComm_incl_io___8c66e4c4d2ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:23.892188+00:00
 -- url     : https://prove2.me/theorems/785723c1-861a-5ed0-ad21-74a3bc52f64b

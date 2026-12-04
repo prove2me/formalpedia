@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_86.Thm_Formalism_L2_KerInert_MMOnb_trace_rat_mul
 -- name    : Formalism.L2.KerInert.MMOnb.trace_rat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:53.921759+00:00
 -- url     : https://prove2.me/theorems/5b86165b-e9f7-5d6e-9f05-a8d34a2e35eb

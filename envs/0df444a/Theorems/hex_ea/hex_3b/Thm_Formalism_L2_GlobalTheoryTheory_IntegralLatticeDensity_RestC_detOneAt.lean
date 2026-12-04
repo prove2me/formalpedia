@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestC_detOneAt
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestC.detOneAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:14:33.067475+00:00
 -- url     : https://prove2.me/theorems/ea3b8c74-cda2-5267-bfd0-041dae13e580

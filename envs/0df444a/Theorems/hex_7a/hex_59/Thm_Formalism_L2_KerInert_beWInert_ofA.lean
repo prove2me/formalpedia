@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_59.Thm_Formalism_L2_KerInert_beWInert_ofA
 -- name    : Formalism.L2.KerInert.beWInert_ofA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:30:59.123784+00:00
 -- url     : https://prove2.me/theorems/7a59b5fe-cae0-536a-ae55-4e75f106a05f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_be.Thm_GlobalTheory_UnitaryBC_embU_commute
 -- name    : GlobalTheory.UnitaryBC.embU_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:39.443131+00:00
 -- url     : https://prove2.me/theorems/d2bec66b-559b-5390-9da9-b0106e324553

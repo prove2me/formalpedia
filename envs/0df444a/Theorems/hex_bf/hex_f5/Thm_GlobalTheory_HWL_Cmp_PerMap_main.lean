@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f5.Thm_GlobalTheory_HWL_Cmp_PerMap_main
 -- name    : GlobalTheory.HWL.Cmp.PerMap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:53:22.795848+00:00
 -- url     : https://prove2.me/theorems/bff53f9f-cbcf-51b7-b9a8-069076460334

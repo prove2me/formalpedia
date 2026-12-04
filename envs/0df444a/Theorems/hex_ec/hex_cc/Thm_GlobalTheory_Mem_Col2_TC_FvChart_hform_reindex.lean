@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cc.Thm_GlobalTheory_Mem_Col2_TC_FvChart_hform_reindex
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.hform_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:52.845483+00:00
 -- url     : https://prove2.me/theorems/ecccbe37-41df-533f-aef7-1eb860d48201

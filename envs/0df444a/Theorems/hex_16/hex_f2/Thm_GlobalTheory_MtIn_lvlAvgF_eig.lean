@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f2.Thm_GlobalTheory_MtIn_lvlAvgF_eig
 -- name    : GlobalTheory.MtIn.lvlAvgF_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:15.173387+00:00
 -- url     : https://prove2.me/theorems/16f2774f-5151-5812-8cbb-4e4d7aded99e

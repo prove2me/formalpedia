@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_13.Thm_GlobalTheory_T_sum_intNumL_classList_eq_of_isSymmetric
 -- name    : GlobalTheory.T.sum_intNumL_classList_eq_of_isSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:50.504659+00:00
 -- url     : https://prove2.me/theorems/d0132f10-7ad7-54eb-b949-9ca46fd35b56

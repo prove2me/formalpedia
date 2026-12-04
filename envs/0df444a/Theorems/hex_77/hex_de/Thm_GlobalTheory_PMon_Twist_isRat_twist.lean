@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_de.Thm_GlobalTheory_PMon_Twist_isRat_twist
 -- name    : GlobalTheory.PMon.Twist.isRat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:48:35.076558+00:00
 -- url     : https://prove2.me/theorems/77de0d6b-de7d-5f5f-92f0-83dee81c8014

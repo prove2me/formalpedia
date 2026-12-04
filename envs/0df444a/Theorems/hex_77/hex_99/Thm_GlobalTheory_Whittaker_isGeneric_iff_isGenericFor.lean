@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_99.Thm_GlobalTheory_Whittaker_isGeneric_iff_isGenericFor
 -- name    : GlobalTheory.Whittaker.isGeneric_iff_isGenericFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:22.892068+00:00
 -- url     : https://prove2.me/theorems/77996f27-2123-5bae-9323-b1a6e3f47cbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_P2M_Formalism_L2_KerInert_ModelP_integral_iff__b23616f2d781
 -- name    : P2M_Formalism_L2_KerInert_ModelP_integral_iff__b23616f2d781
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:50.230379+00:00
 -- url     : https://prove2.me/theorems/9ea34472-236e-5d8f-91b6-8c31b0d85eec

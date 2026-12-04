@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_db.Thm_Formalism_L2_PairingIndexBounds_Eq_J_eqP_of_paths
 -- name    : Formalism.L2.PairingIndexBounds.Eq.J.eqP_of_paths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:09:17.020695+00:00
 -- url     : https://prove2.me/theorems/dfdbb4e5-45ae-5017-8da3-37c0a3169552

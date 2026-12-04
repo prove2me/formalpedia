@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e9.Thm_GlobalTheory_SymCocycleMV_sub_isRel
 -- name    : GlobalTheory.SymCocycleMV.sub_isRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:19.381967+00:00
 -- url     : https://prove2.me/theorems/a7e988bc-9128-52d4-9596-3e635a680bbb

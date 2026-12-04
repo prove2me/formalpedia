@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3d.Thm_GlobalTheory_PolRangeInf_exists_at_inf_values
 -- name    : GlobalTheory.PolRangeInf.exists_at_inf_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:24:31.809803+00:00
 -- url     : https://prove2.me/theorems/8b3d9922-6ef1-561c-99dc-060b546d5948

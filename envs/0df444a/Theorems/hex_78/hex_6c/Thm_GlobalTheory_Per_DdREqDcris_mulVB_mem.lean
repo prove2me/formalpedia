@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6c.Thm_GlobalTheory_Per_DdREqDcris_mulVB_mem
 -- name    : GlobalTheory.Per.DdREqDcris.mulVB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:57.167938+00:00
 -- url     : https://prove2.me/theorems/786c3379-1d2f-551c-a818-2da4d9e903bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fe.Thm_GlobalTheory_Mem_Fld_IsRayField_isRayFieldIn_restrictScalars
 -- name    : GlobalTheory.Mem.Fld.IsRayField.isRayFieldIn_restrictScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:27.97569+00:00
 -- url     : https://prove2.me/theorems/9ffe27cd-d97b-50ea-8380-dda1d4cb3be6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d6.Thm_GlobalTheory_Mean4O_ProjEx_tieAr
 -- name    : GlobalTheory.Mean4O.ProjEx.tieAr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:56:27.737981+00:00
 -- url     : https://prove2.me/theorems/22d64cb9-98f9-54d5-8c47-e327be3663a5

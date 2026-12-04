@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d0.Thm_UpperTheory_V_InvT_map_revGL
 -- name    : UpperTheory.V.InvT.map_revGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:51:59.109576+00:00
 -- url     : https://prove2.me/theorems/96d053f7-3c23-54ed-b38e-27a5005ef39c

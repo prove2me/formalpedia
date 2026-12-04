@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FrGauge_FibUnit_exists_descent
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FrGauge.FibUnit.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:16:57.170547+00:00
 -- url     : https://prove2.me/theorems/f19c66e3-47c8-5040-acfc-7a38e0fd1b6b

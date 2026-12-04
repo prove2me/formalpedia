@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1f.Thm_GlobalTheory_IntegralGerm_exists_value
 -- name    : GlobalTheory.IntegralGerm.exists_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:43.543478+00:00
 -- url     : https://prove2.me/theorems/5c1feb38-a7a4-5a9b-bef7-452c73713e01

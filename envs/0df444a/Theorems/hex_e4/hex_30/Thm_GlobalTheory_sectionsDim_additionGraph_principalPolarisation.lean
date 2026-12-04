@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GlobalTheory_sectionsDim_additionGraph_principalPolarisation
 -- name    : GlobalTheory.sectionsDim_additionGraph_principalPolarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:34.25819+00:00
 -- url     : https://prove2.me/theorems/e4307a48-d510-5edf-b616-c496425517aa

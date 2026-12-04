@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e8.Thm_GlobalTheory_Poinc_Tors_LiesOverExt_exists_frm_pull
 -- name    : GlobalTheory.Poinc.Tors.LiesOverExt.exists_frm_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:32.600494+00:00
 -- url     : https://prove2.me/theorems/5ae81c93-9dd7-5d31-a973-a1680bd18532

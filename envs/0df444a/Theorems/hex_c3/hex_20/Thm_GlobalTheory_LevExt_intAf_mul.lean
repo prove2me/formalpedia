@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_20.Thm_GlobalTheory_LevExt_intAf_mul
 -- name    : GlobalTheory.LevExt.intAf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:11.293489+00:00
 -- url     : https://prove2.me/theorems/c320bd9d-16e8-5b2c-9198-0c1d7f378a7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e7.Thm_GlobalTheory_InnerSteps_exp_chrStep
 -- name    : GlobalTheory.InnerSteps.exp_chrStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:58.129242+00:00
 -- url     : https://prove2.me/theorems/2ce77f32-eba7-5ead-a649-85b69a0e3007

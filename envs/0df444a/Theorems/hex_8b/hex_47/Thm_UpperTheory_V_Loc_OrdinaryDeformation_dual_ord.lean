@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_47.Thm_UpperTheory_V_Loc_OrdinaryDeformation_dual_ord
 -- name    : UpperTheory.V.Loc.OrdinaryDeformation.dual_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:08.649515+00:00
 -- url     : https://prove2.me/theorems/8b47e872-5b8c-5e82-bcc7-42788f12720e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1a.Thm_GlobalTheory_T_Ahat_mul_and_R0_mul_mem_nfSpan_hats
 -- name    : GlobalTheory.T.Ahat_mul_and_R0_mul_mem_nfSpan_hats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:23.07049+00:00
 -- url     : https://prove2.me/theorems/501aec08-d3d3-52a9-8a1a-d4e6bc521a3f

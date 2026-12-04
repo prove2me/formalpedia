@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d0.Thm_GlobalTheory_PointConditions_isSSRep_rhoChiK
 -- name    : GlobalTheory.PointConditions.isSSRep_rhoChiK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:22.715202+00:00
 -- url     : https://prove2.me/theorems/48d0d735-f648-5987-a714-3cdece63cb15

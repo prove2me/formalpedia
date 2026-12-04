@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f8.Thm_GlobalTheory_NatSmulMemOfSpan_exists_nat_mul_eq_coe
 -- name    : GlobalTheory.NatSmulMemOfSpan.exists_nat_mul_eq_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:27.141266+00:00
 -- url     : https://prove2.me/theorems/ebf8f232-1972-5e02-b356-5a4391a80c18

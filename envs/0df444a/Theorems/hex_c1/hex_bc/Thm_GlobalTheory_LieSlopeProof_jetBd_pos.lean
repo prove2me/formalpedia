@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bc.Thm_GlobalTheory_LieSlopeProof_jetBd_pos
 -- name    : GlobalTheory.LieSlopeProof.jetBd_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:38.876555+00:00
 -- url     : https://prove2.me/theorems/c1bcec29-b799-5934-be79-bd7907899008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_05.Thm_GlobalTheory_teichmuller_distinguished_span_closed
 -- name    : GlobalTheory.teichmuller_distinguished_span_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:42:33.577097+00:00
 -- url     : https://prove2.me/theorems/580554c5-f24d-503d-beaa-9169f5c409ab

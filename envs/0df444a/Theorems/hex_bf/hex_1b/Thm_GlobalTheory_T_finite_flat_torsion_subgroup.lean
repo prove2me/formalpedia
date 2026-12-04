@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1b.Thm_GlobalTheory_T_finite_flat_torsion_subgroup
 -- name    : GlobalTheory.T.finite_flat_torsion_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:38.820582+00:00
 -- url     : https://prove2.me/theorems/bf1bfcdc-9ba4-54fd-bccf-4d28985050a4

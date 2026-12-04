@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_13.Thm_GlobalTheory_Orb_isSmoothRealFam_one
 -- name    : GlobalTheory.Orb.isSmoothRealFam_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:10.550328+00:00
 -- url     : https://prove2.me/theorems/6d139dbd-25b7-592a-ae3b-182f3d81d209

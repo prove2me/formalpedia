@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1e.Thm_PositivityTheory_SiegelWeilFormula_Ald_blk_fromRows
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.blk_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:23:25.728484+00:00
 -- url     : https://prove2.me/theorems/0e1e713c-d4c3-55e0-9cc8-458ab7850863

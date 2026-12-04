@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a0.Thm_GlobalTheory_RankOneMatrix_colCond_of_R1cond
 -- name    : GlobalTheory.RankOneMatrix.colCond_of_R1cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:49.050063+00:00
 -- url     : https://prove2.me/theorems/70a0d773-291f-5fc4-9a85-e09b6d31b436

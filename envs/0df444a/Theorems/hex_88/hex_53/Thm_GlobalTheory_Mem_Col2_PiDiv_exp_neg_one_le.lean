@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_53.Thm_GlobalTheory_Mem_Col2_PiDiv_exp_neg_one_le
 -- name    : GlobalTheory.Mem.Col2.PiDiv.exp_neg_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:45.177872+00:00
 -- url     : https://prove2.me/theorems/88536642-6cd4-581b-bbed-0690030be107

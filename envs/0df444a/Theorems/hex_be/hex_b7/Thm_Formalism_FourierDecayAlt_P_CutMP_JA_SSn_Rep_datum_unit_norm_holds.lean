@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_datum_unit_norm_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.datum_unit_norm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:42.647256+00:00
 -- url     : https://prove2.me/theorems/beb75887-d8c7-5f1b-8a57-cda4343c364c

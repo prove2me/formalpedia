@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e9.Thm_PositivityTheory_ThKG_CayleyTransformDarboux_exists_unit
 -- name    : PositivityTheory.ThKG.CayleyTransformDarboux.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:42:15.787149+00:00
 -- url     : https://prove2.me/theorems/f1e962f7-814f-55af-ac9c-b9c7dbd995f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_53.Thm_P2M_GlobalTheory_DivSub_eval_trunc__eq_sum_9728b44d5963
 -- name    : P2M_GlobalTheory_DivSub_eval_trunc__eq_sum_9728b44d5963
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:41.534794+00:00
 -- url     : https://prove2.me/theorems/9053a57e-1792-5e65-aff5-87435f1fc50d

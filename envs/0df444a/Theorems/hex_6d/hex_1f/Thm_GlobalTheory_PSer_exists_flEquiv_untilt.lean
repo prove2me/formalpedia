@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1f.Thm_GlobalTheory_PSer_exists_flEquiv_untilt
 -- name    : GlobalTheory.PSer.exists_flEquiv_untilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:02.643632+00:00
 -- url     : https://prove2.me/theorems/6d1fb394-5cbc-5ff6-a2fa-e4aa01968493

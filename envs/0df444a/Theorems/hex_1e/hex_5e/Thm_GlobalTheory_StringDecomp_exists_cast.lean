@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5e.Thm_GlobalTheory_StringDecomp_exists_cast
 -- name    : GlobalTheory.StringDecomp.exists_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:55.51063+00:00
 -- url     : https://prove2.me/theorems/1e5eda27-6560-521e-873b-a3816d729b69

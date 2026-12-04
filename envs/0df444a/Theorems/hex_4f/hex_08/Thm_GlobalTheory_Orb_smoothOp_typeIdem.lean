@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_08.Thm_GlobalTheory_Orb_smoothOp_typeIdem
 -- name    : GlobalTheory.Orb.smoothOp_typeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:21:00.481577+00:00
 -- url     : https://prove2.me/theorems/4f08ec8c-2362-5057-a96f-43c05d98e90b

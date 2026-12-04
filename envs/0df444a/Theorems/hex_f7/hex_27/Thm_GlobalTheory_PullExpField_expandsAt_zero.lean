@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_27.Thm_GlobalTheory_PullExpField_expandsAt_zero
 -- name    : GlobalTheory.PullExpField.expandsAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:06.915225+00:00
 -- url     : https://prove2.me/theorems/f72746a6-ff9b-5b51-91ed-d37468d64527

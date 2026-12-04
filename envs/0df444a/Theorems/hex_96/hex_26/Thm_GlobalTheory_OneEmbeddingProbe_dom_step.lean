@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_26.Thm_GlobalTheory_OneEmbeddingProbe_dom_step
 -- name    : GlobalTheory.OneEmbeddingProbe.dom_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:23.922615+00:00
 -- url     : https://prove2.me/theorems/96269620-cc97-55b5-93ea-13226a0a81d0

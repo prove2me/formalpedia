@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1e.Thm_GlobalTheory_Mem_Th_Realises_exists_realisesE
 -- name    : GlobalTheory.Mem.Th.Realises.exists_realisesE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:21:18.688825+00:00
 -- url     : https://prove2.me/theorems/0b1e2f6a-7483-5c2e-828d-0cb384092bec

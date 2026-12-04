@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_GroundTheory_Global_Elliptic_homConstSet_of_smul
 -- name    : GroundTheory.Global.Elliptic.homConstSet_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:44:06.127728+00:00
 -- url     : https://prove2.me/theorems/d3942898-d81f-5d3f-bd22-56fad780272d

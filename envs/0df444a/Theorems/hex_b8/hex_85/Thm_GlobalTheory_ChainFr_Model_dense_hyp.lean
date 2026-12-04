@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_85.Thm_GlobalTheory_ChainFr_Model_dense_hyp
 -- name    : GlobalTheory.ChainFr.Model.dense_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:22:48.370409+00:00
 -- url     : https://prove2.me/theorems/b885b8de-92ff-5f75-a1d7-b8e12fab13b8

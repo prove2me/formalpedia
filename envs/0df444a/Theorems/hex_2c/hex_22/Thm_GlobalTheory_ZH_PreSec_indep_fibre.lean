@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_22.Thm_GlobalTheory_ZH_PreSec_indep_fibre
 -- name    : GlobalTheory.ZH.PreSec.indep_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:33.09309+00:00
 -- url     : https://prove2.me/theorems/2c2259eb-1d9c-5719-aa16-fe5dbdfaba76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_73.Thm_GlobalTheory_PMon_Twist_unitM_scal
 -- name    : GlobalTheory.PMon.Twist.unitM_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:45.071488+00:00
 -- url     : https://prove2.me/theorems/4873830b-554d-5e7f-ad87-717ae6e585c4

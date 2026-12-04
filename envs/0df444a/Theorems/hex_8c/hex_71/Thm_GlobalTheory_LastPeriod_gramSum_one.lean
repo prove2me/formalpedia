@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_71.Thm_GlobalTheory_LastPeriod_gramSum_one
 -- name    : GlobalTheory.LastPeriod.gramSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:54.411564+00:00
 -- url     : https://prove2.me/theorems/8c7139be-7ed6-51e2-816e-1711e0f2e06f

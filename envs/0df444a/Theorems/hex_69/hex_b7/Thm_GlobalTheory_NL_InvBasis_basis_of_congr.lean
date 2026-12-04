@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b7.Thm_GlobalTheory_NL_InvBasis_basis_of_congr
 -- name    : GlobalTheory.NL.InvBasis.basis_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:19.178943+00:00
 -- url     : https://prove2.me/theorems/69b7f129-6c8d-5ef8-b540-f3de9971e05b

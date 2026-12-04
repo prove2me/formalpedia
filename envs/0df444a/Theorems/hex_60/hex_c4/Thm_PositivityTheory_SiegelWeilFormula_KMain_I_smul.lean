@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c4.Thm_PositivityTheory_SiegelWeilFormula_KMain_I_smul
 -- name    : PositivityTheory.SiegelWeilFormula.KMain.I_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:11.195064+00:00
 -- url     : https://prove2.me/theorems/60c4556c-df10-551a-bb0c-d9e87bb776f2

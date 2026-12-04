@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ab.Thm_GlobalTheory_KerLaw_onV_leftE
 -- name    : GlobalTheory.KerLaw.onV_leftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:41.184793+00:00
 -- url     : https://prove2.me/theorems/ebab3043-8ab1-58f7-a48b-3fbf20d4ebee

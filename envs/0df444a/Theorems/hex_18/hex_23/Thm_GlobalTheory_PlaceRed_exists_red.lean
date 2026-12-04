@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_23.Thm_GlobalTheory_PlaceRed_exists_red
 -- name    : GlobalTheory.PlaceRed.exists_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:31:38.787811+00:00
 -- url     : https://prove2.me/theorems/1823b19f-6fb5-5e75-80a2-8f79aa32eed8

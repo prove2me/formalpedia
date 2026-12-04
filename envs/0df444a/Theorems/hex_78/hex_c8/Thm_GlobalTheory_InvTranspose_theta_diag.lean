@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c8.Thm_GlobalTheory_InvTranspose_theta_diag
 -- name    : GlobalTheory.InvTranspose.theta_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:04.81715+00:00
 -- url     : https://prove2.me/theorems/78c85fc1-2884-5e2a-a760-9b7c078ac05c

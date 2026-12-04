@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_85.Thm_GlobalTheory_RealCompare_comb_comb
 -- name    : GlobalTheory.RealCompare.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:21.762478+00:00
 -- url     : https://prove2.me/theorems/2e858001-ab8e-5fb8-ae9c-4df291d88d6b

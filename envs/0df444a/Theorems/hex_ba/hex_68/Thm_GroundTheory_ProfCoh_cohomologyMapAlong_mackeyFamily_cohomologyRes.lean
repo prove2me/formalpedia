@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_68.Thm_GroundTheory_ProfCoh_cohomologyMapAlong_mackeyFamily_cohomologyRes
 -- name    : GroundTheory.ProfCoh.cohomologyMapAlong_mackeyFamily_cohomologyRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:42:55.6614+00:00
 -- url     : https://prove2.me/theorems/ba68ebc4-1bc2-54dc-8d69-0767d3cc3f49

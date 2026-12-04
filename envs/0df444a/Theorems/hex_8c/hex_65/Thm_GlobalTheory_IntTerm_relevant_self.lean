@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_65.Thm_GlobalTheory_IntTerm_relevant_self
 -- name    : GlobalTheory.IntTerm.relevant_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:57.812245+00:00
 -- url     : https://prove2.me/theorems/8c65fd00-b315-5c2a-bd66-a1c4dbb49360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_be.Thm_GlobalTheory_LeafCompare_div_step
 -- name    : GlobalTheory.LeafCompare.div_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:27.732942+00:00
 -- url     : https://prove2.me/theorems/bebe3706-4a66-5651-a1d4-a70edfed7eab

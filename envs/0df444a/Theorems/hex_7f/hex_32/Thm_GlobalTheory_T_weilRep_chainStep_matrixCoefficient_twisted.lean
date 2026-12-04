@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_T_weilRep_chainStep_matrixCoefficient_twisted
 -- name    : GlobalTheory.T.weilRep_chainStep_matrixCoefficient_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:53:27.224993+00:00
 -- url     : https://prove2.me/theorems/7f3234fb-fd9f-5f38-9634-aebf01803acb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_29.Thm_GlobalTheory_UnramCharUnique_isEtaConj_unique
 -- name    : GlobalTheory.UnramCharUnique.isEtaConj_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:25:58.602155+00:00
 -- url     : https://prove2.me/theorems/3f298899-bd5f-5085-b2d5-68acb4dd7674

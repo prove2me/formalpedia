@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_40.Thm_GlobalTheory_T_exists_integrationOverCyclesHom
 -- name    : GlobalTheory.T.exists_integrationOverCyclesHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T17:07:09.043136+00:00
 -- url     : https://prove2.me/theorems/85401451-1d35-588d-8b1a-bb1f681ccfcb

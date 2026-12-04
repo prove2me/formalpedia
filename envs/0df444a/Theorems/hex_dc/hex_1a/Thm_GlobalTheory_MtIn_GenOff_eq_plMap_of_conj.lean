@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1a.Thm_GlobalTheory_MtIn_GenOff_eq_plMap_of_conj
 -- name    : GlobalTheory.MtIn.GenOff.eq_plMap_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:21:30.627256+00:00
 -- url     : https://prove2.me/theorems/dc1a3873-2f71-578c-a381-7a022b9a7090

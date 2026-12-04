@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_15.Thm_GlobalTheory_Mem_R3_LiftBrg_brgStdV_of_readsStd_one
 -- name    : GlobalTheory.Mem.R3.LiftBrg.brgStdV_of_readsStd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:49.131884+00:00
 -- url     : https://prove2.me/theorems/45159d18-9113-5743-8a04-88beac1b6755

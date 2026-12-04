@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3c.Thm_GlobalTheory_QLog_ChartMul_ev_subst_nmul
 -- name    : GlobalTheory.QLog.ChartMul.ev_subst_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:03.098015+00:00
 -- url     : https://prove2.me/theorems/b23cc5d9-720e-5a7b-8815-53b066a9213d

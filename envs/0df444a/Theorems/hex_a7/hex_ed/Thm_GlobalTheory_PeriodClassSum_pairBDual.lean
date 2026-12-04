@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_GlobalTheory_PeriodClassSum_pairBDual
 -- name    : GlobalTheory.PeriodClassSum.pairBDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:22.249743+00:00
 -- url     : https://prove2.me/theorems/a7edaa19-c0d2-5585-903b-4bb0dee69e4c

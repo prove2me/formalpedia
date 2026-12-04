@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_87.Thm_Gp91_GlobalTheory_T_exists_lowest_kFinite_vector_discreteSeries
 -- name    : Gp91.GlobalTheory.T.exists_lowest_kFinite_vector_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:25:49.654362+00:00
 -- url     : https://prove2.me/theorems/b2874d23-3e19-51dc-8584-36d6cbea071e

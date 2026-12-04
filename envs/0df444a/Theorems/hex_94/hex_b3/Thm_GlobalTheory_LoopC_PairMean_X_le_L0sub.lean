@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b3.Thm_GlobalTheory_LoopC_PairMean_X_le_L0sub
 -- name    : GlobalTheory.LoopC.PairMean.X_le_L0sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:18.177379+00:00
 -- url     : https://prove2.me/theorems/94b3c226-355c-5e5a-a789-cd4c03bd93bd

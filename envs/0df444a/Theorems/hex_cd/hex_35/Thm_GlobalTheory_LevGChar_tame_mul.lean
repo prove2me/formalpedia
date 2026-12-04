@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_35.Thm_GlobalTheory_LevGChar_tame_mul
 -- name    : GlobalTheory.LevGChar.tame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:31.997054+00:00
 -- url     : https://prove2.me/theorems/cd35d3b7-c17e-5b83-b719-c61110ad3121

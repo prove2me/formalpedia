@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_84.Thm_GlobalTheory_T_twistedDualSizeWord_long_orbit_small_prime
 -- name    : GlobalTheory.T.twistedDualSizeWord_long_orbit_small_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:53:30.81513+00:00
 -- url     : https://prove2.me/theorems/9584aa1f-0eb9-5c81-b31d-f75b501e6cf3

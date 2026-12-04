@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_39.Thm_GlobalTheory_PcrisTwist_le_iSup_eig
 -- name    : GlobalTheory.PcrisTwist.le_iSup_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:17.856345+00:00
 -- url     : https://prove2.me/theorems/e5392157-8c52-5a84-a7d6-7e8d743f43ff

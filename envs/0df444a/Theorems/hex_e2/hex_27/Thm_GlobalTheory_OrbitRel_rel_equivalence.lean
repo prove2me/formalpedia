@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_27.Thm_GlobalTheory_OrbitRel_rel_equivalence
 -- name    : GlobalTheory.OrbitRel.rel_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:02.451943+00:00
 -- url     : https://prove2.me/theorems/e22771b9-0ed7-57c4-b9cf-2efd757edc1a

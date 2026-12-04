@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_GlobalTheory_Mem_FramePos_majAt_XQ_ne_zero
 -- name    : GlobalTheory.Mem.FramePos.majAt_XQ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:34.735849+00:00
 -- url     : https://prove2.me/theorems/4ec4d562-a60e-5e0b-9c4d-17839f68103b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_56.Thm_GlobalTheory_T_adjoin_unitaryGroup_hermitian_local_eq_top
 -- name    : GlobalTheory.T.adjoin_unitaryGroup_hermitian_local_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:51:37.287848+00:00
 -- url     : https://prove2.me/theorems/fd5650f4-70c2-589e-b19f-391fafc62578

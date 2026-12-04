@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_17.Thm_GlobalTheory_Vert_chiLenPic_eq_zero_of_isZero
 -- name    : GlobalTheory.Vert.chiLenPic_eq_zero_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:17.468756+00:00
 -- url     : https://prove2.me/theorems/29175da7-a4fd-547f-bf92-775ad7e87c5a

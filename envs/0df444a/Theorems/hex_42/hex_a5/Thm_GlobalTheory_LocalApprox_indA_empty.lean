@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a5.Thm_GlobalTheory_LocalApprox_indA_empty
 -- name    : GlobalTheory.LocalApprox.indA_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:01.714655+00:00
 -- url     : https://prove2.me/theorems/42a58c20-7d3f-5fb0-ab2d-406a1f7f9651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d9.Thm_GlobalTheory_MomT_FromComb_pow_smul_goodLifts
 -- name    : GlobalTheory.MomT.FromComb.pow_smul_goodLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:33.452034+00:00
 -- url     : https://prove2.me/theorems/81d957ce-e76a-5567-b00e-48bfc22ac5df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_de.Thm_GlobalTheory_Mem_ColAd_exists_frame
 -- name    : GlobalTheory.Mem.ColAd.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:57.391481+00:00
 -- url     : https://prove2.me/theorems/23de211b-d8ac-5434-8f83-f95341a19881

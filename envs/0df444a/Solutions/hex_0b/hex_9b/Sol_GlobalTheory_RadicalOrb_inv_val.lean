@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.RadicalOrb.inv_val
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T10:30:18.849971+00:00
+-- url     : https://prove2.me/submissions/8110da46-b577-4854-b30d-2c57385b4a4d
+
+import Mathlib
+import Definitions.hex_e8.hex_35.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_StandardMaximalParabolic
+import Definitions.hex_47.hex_9b.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_AdjointRadical
+import Definitions.hex_66.hex_52.Def_Development_AbelianVarietyTheory_Definitions_Foundations_MeasurePreservingRmulQuotMeas
+import Definitions.hex_4f.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsMulCommutativeCentRealUJ
+import Definitions.hex_24.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_T2SpaceOfNonarchimedeanLocalField
+import Definitions.hex_7d.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_QuotientIntegralEqZeroOfNormalisedCosetIntegralsStatement
+import Definitions.hex_84.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeightedOrbitalIntegralGLZeroOfRadicalIntegrals
+import Theorems.hex_8f.hex_7c.Thm_GlobalTheory_RadicalOrb_mul_mul_eq_zero
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory GlobalTheory.Orb GlobalTheory.AutomorphicL2Unitary GlobalTheory.SplitWeil
+open GlobalTheory GlobalTheory.RadicalOrb
+variable {k : Type} [Field k] {r : ℕ}
+namespace GlobalTheory.RadicalOrb
+theorem _root_.solution {ε : Matrix (Fin r) (Fin r) k} (hε : ε * ε = ε) {N : Subgroup (GL (Fin r) k)}
+    (hN : ∀ g, g ∈ N ↔ ε * (g.1 - 1) * (1 - ε) = g.1 - 1) {n : GL (Fin r) k} (hn : n ∈ N) :
+    (n⁻¹).1 = 1 - (n.1 - 1) := by
+  have hX := (hN n).1 hn
+  have h := mul_mul_eq_zero (A := 1) hε hX hX (by rw [one_mul, mul_one])
+  refine Units.inv_eq_of_mul_eq_one_right ?_
+  calc n.1 * (1 - (n.1 - 1)) = 1 - (n.1 - 1) * 1 * (n.1 - 1) := by noncomm_ring
+    _ = 1 := by rw [h, sub_zero]
+end GlobalTheory.RadicalOrb

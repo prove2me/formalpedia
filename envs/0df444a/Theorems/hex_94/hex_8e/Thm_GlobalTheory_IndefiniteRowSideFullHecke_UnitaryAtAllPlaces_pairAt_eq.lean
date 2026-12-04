@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnitaryAtAllPlaces_pairAt_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.UnitaryAtAllPlaces.pairAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:43.79734+00:00
 -- url     : https://prove2.me/theorems/948e42d0-3b08-5cb8-97f5-b0c1be9bc4ef

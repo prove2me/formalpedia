@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_43.Thm_GlobalTheory_Mem_Col2_AdComp_adAt_eps_mul_of_ne
 -- name    : GlobalTheory.Mem.Col2.AdComp.adAt_eps_mul_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:18.19448+00:00
 -- url     : https://prove2.me/theorems/0843c74f-c795-5180-bb63-ef8f12ba8766

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d5.Thm_GlobalTheory_PMon_Gauss_Lead_lead
 -- name    : GlobalTheory.PMon.Gauss.Lead.lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:19:36.38048+00:00
 -- url     : https://prove2.me/theorems/0ed57385-edd8-54c3-add7-4720aca58067

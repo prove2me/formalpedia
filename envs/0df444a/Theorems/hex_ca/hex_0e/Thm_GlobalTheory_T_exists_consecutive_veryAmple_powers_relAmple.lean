@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0e.Thm_GlobalTheory_T_exists_consecutive_veryAmple_powers_relAmple
 -- name    : GlobalTheory.T.exists_consecutive_veryAmple_powers_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:38:45.87769+00:00
 -- url     : https://prove2.me/theorems/ca0e6f35-fa7a-5ecf-a4ed-21948681128e

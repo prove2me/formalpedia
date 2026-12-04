@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_de.Thm_ReciprocityTheory_ChartRestriction_L1_jUnram
 -- name    : ReciprocityTheory.ChartRestriction.L1.jUnram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:06:42.893093+00:00
 -- url     : https://prove2.me/theorems/99de5f82-d171-445f-bb81-12fa31ead4fe

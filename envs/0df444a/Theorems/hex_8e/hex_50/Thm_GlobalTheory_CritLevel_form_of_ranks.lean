@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_50.Thm_GlobalTheory_CritLevel_form_of_ranks
 -- name    : GlobalTheory.CritLevel.form_of_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:20:39.896012+00:00
 -- url     : https://prove2.me/theorems/8e505157-45b1-5063-9bad-c0ad8912d1ac

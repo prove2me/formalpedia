@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0c.Thm_GlobalTheory_LeviCut_StepScalarProof_phi_adjF_pow
 -- name    : GlobalTheory.LeviCut.StepScalarProof.phi_adjF_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:40.163641+00:00
 -- url     : https://prove2.me/theorems/6c0c6d36-b67f-5f9b-9875-1217f5457d55

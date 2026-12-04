@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ff.Thm_GlobalTheory_MulLawTest_mulA_two_ne_id
 -- name    : GlobalTheory.MulLawTest.mulA_two_ne_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:25.620563+00:00
 -- url     : https://prove2.me/theorems/26ff2132-5e41-56b2-bb1d-b5739080986f

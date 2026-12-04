@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7e.Thm_GlobalTheory_NL_LevInj_conv_X_pow
 -- name    : GlobalTheory.NL.LevInj.conv_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:48.380986+00:00
 -- url     : https://prove2.me/theorems/0c7e2fc8-0cfd-59da-8ba4-818648dce4db

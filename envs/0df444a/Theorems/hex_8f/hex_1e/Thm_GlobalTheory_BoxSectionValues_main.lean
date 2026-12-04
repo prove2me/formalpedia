@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_GlobalTheory_BoxSectionValues_main
 -- name    : GlobalTheory.BoxSectionValues.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:54:18.724145+00:00
 -- url     : https://prove2.me/theorems/8f1eec04-dd0a-5996-93e1-573492fcaadd

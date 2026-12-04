@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a1.Thm_GlobalTheory_EtC_contCone_bc_affine
 -- name    : GlobalTheory.EtC.contCone_bc_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:42:00.238068+00:00
 -- url     : https://prove2.me/theorems/28a1a0f1-4614-5ed2-bddc-2e727d4d21e7

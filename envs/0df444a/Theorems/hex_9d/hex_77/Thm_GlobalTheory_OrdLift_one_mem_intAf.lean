@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_77.Thm_GlobalTheory_OrdLift_one_mem_intAf
 -- name    : GlobalTheory.OrdLift.one_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:53.121174+00:00
 -- url     : https://prove2.me/theorems/9d77f9dd-189b-58cc-b456-806d252be0e0

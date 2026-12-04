@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ef.Thm_GlobalTheory_PsCo_PcdSFB_diag_int_det
 -- name    : GlobalTheory.PsCo.PcdSFB.diag_int_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:57.158117+00:00
 -- url     : https://prove2.me/theorems/87ef7258-aba5-5a38-8c2c-ca6f5cd6c80c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e9.Thm_GlobalTheory_PadicUnfold_Period_periodXX1_add_smul
 -- name    : GlobalTheory.PadicUnfold.Period.periodXX1_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:12.457494+00:00
 -- url     : https://prove2.me/theorems/c5e95869-9c30-5e6d-9121-9689fc44cfe7

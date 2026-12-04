@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_64.Thm_GlobalTheory_OrbQuotProd_stG_closed
 -- name    : GlobalTheory.OrbQuotProd.stG_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:07.613645+00:00
 -- url     : https://prove2.me/theorems/b7648e44-001e-5dad-8b6e-75a2d7fc05c2

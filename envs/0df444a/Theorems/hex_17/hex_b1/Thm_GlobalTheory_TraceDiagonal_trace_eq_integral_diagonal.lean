@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b1.Thm_GlobalTheory_TraceDiagonal_trace_eq_integral_diagonal
 -- name    : GlobalTheory.TraceDiagonal.trace_eq_integral_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:26:17.238713+00:00
 -- url     : https://prove2.me/theorems/17b13ce2-7576-5429-81e6-3de98c8b7786

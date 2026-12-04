@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f6.Thm_P2M_GlobalTheory_TwistLabel_teich_zero__627f051f7f2d
 -- name    : P2M_GlobalTheory_TwistLabel_teich_zero__627f051f7f2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:44:23.70249+00:00
 -- url     : https://prove2.me/theorems/93f6d978-ec36-53cf-bc09-7207371d6efe

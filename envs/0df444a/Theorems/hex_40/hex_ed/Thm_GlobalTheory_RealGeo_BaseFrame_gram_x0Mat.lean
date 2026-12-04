@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ed.Thm_GlobalTheory_RealGeo_BaseFrame_gram_x0Mat
 -- name    : GlobalTheory.RealGeo.BaseFrame.gram_x0Mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:22.38125+00:00
 -- url     : https://prove2.me/theorems/40ed423b-1a3d-5713-96b8-b88516caf6f9

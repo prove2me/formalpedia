@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_17.Thm_GlobalTheory_T_cuspRep_dual_iso_of_common_represented_functional
 -- name    : GlobalTheory.T.cuspRep_dual_iso_of_common_represented_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:55.174264+00:00
 -- url     : https://prove2.me/theorems/ba17b140-52f8-55b6-af71-2843bf148388

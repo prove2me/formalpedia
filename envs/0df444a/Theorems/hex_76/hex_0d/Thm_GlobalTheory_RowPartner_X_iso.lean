@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0d.Thm_GlobalTheory_RowPartner_X_iso
 -- name    : GlobalTheory.RowPartner.X_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:52.052478+00:00
 -- url     : https://prove2.me/theorems/760d969d-beef-5cfc-a972-688142b2105f

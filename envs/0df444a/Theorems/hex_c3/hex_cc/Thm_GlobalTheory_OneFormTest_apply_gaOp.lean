@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cc.Thm_GlobalTheory_OneFormTest_apply_gaOp
 -- name    : GlobalTheory.OneFormTest.apply_gaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:36.397866+00:00
 -- url     : https://prove2.me/theorems/c3cc1968-afa5-56b6-8944-28332d775a8f

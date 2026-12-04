@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_15.Thm_UpperTheory_isCrystalline_triangular_iff_mem_finiteCocycles_of_charData
 -- name    : UpperTheory.isCrystalline_triangular_iff_mem_finiteCocycles_of_charData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:00.453872+00:00
 -- url     : https://prove2.me/theorems/ab15929b-0c60-5abe-acf7-73f6fb5b3f77

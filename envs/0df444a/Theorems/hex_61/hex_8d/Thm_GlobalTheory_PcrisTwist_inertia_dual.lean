@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8d.Thm_GlobalTheory_PcrisTwist_inertia_dual
 -- name    : GlobalTheory.PcrisTwist.inertia_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:25.860996+00:00
 -- url     : https://prove2.me/theorems/618d7c71-3231-5d59-94b8-50266718966c

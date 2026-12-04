@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_76.Thm_GlobalTheory_PeriodClassSum_card_stab_inv
 -- name    : GlobalTheory.PeriodClassSum.card_stab_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:03.090247+00:00
 -- url     : https://prove2.me/theorems/5f76cebc-472a-5a83-b279-f683def53808

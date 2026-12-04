@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f3.Thm_GlobalTheory_KapRedII_isMultiplicityInner_smul_measure
 -- name    : GlobalTheory.KapRedII.isMultiplicityInner_smul_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:32.715257+00:00
 -- url     : https://prove2.me/theorems/3af31d1c-e32e-576c-a00f-167ff52191cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_19.Thm_Formalism_FourierDecayAlt_P_CutSE_seven_derivatives_preserve_compact
 -- name    : Formalism.FourierDecayAlt.P.CutSE.seven_derivatives_preserve_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:41.845543+00:00
 -- url     : https://prove2.me/theorems/2e19822f-0da3-581a-a4c0-d564cc1d5791

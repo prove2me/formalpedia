@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_61.Thm_GlobalTheory_InertHeckeLift_ext_mul
 -- name    : GlobalTheory.InertHeckeLift.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:55:14.372481+00:00
 -- url     : https://prove2.me/theorems/d36172c6-cc9c-523f-86ab-fc769bd2e8c9

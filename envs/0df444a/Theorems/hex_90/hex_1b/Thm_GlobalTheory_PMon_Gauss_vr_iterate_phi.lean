@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1b.Thm_GlobalTheory_PMon_Gauss_vr_iterate_phi
 -- name    : GlobalTheory.PMon.Gauss.vr_iterate_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:51.60506+00:00
 -- url     : https://prove2.me/theorems/901bd6a2-3fbb-51ff-8e12-a068c3110ff9

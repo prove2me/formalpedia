@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fe.Thm_GlobalTheory_LevelUnram_absNorm_span_invol
 -- name    : GlobalTheory.LevelUnram.absNorm_span_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:53.803113+00:00
 -- url     : https://prove2.me/theorems/f1feef3c-4975-57e9-b3ef-f559a98eb00f

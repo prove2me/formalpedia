@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_29.Thm_GlobalTheory_T_hermitianTerm_splits_unimodular_complement
 -- name    : GlobalTheory.T.hermitianTerm_splits_unimodular_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:50:55.499154+00:00
 -- url     : https://prove2.me/theorems/25296e5b-f46e-5c1d-a9f8-26c21916cd33

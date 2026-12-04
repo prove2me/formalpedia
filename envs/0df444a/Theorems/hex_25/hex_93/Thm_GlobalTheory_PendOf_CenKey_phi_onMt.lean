@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_93.Thm_GlobalTheory_PendOf_CenKey_phi_onMt
 -- name    : GlobalTheory.PendOf.CenKey.phi_onMt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:09.706482+00:00
 -- url     : https://prove2.me/theorems/2593de1c-4930-5b33-bd73-721e983d4a7b

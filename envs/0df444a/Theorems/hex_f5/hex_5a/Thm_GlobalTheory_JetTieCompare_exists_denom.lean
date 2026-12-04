@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5a.Thm_GlobalTheory_JetTieCompare_exists_denom
 -- name    : GlobalTheory.JetTieCompare.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:47.42298+00:00
 -- url     : https://prove2.me/theorems/f55ae716-d75c-5a98-bf08-af35f60e46e4

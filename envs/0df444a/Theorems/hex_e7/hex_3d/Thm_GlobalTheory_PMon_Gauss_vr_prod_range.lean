@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3d.Thm_GlobalTheory_PMon_Gauss_vr_prod_range
 -- name    : GlobalTheory.PMon.Gauss.vr_prod_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:50.691616+00:00
 -- url     : https://prove2.me/theorems/e73d6b34-cef8-5a46-999d-ab2dc765e064

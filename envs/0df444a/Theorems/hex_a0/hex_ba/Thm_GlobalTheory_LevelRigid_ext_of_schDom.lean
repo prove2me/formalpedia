@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ba.Thm_GlobalTheory_LevelRigid_ext_of_schDom
 -- name    : GlobalTheory.LevelRigid.ext_of_schDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:24.353901+00:00
 -- url     : https://prove2.me/theorems/a0bae97a-a880-5f26-957d-f277a86b4209

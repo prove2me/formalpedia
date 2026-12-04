@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_79.Thm_PositivityTheory_ThKCT_schInt
 -- name    : PositivityTheory.ThKCT.schInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:36:15.151027+00:00
 -- url     : https://prove2.me/theorems/32798799-d762-5510-9de2-8fb42d538dc9

@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.Mem.Col2.ClsZero.stepZero_preferred_iff_canonicalRep
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T10:22:07.320101+00:00
+-- url     : https://prove2.me/submissions/d69f6ad1-a764-447c-aa60-b62d75f04305
+
+import Mathlib
+import Definitions.hex_7a.hex_e4.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LatAtLattice
+import Definitions.hex_32.hex_01.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepZeroClassesBijectiveSameDeco
+import Theorems.hex_79.hex_b3.Thm_GlobalTheory_Mem_Col2_ClsZero_eps_eq
+import Theorems.hex_1e.hex_f1.Thm_GlobalTheory_Mem_Col2_ClsZero_levelTypePrimes_stepZero_eq_colLev
+import Theorems.hex_47.hex_a2.Thm_GlobalTheory_GalTheta_IsTr_trans
+import Theorems.hex_f0.hex_54.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_hm
+import Theorems.hex_30.hex_d3.Thm_GlobalTheory_Mem_Col2_topLev_pref_ne
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Col Formalism.L2.DIV Formalism.L2.Ker GlobalTheory.Mem.Chr
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Col2.ClsZero
+attribute [local instance] starE
+variable {B : Base} {X : PreX B.toPre} {I : TC B X}
+namespace GlobalTheory.Mem.Col2.ClsZero
+theorem _root_.solution (h : I.Ok) (u : B.Word) (a : I.ι) (b : Idx I.sel (I.tup a) (I.idx a) 0)
+    (p : PtAt B.R I.sel (I.tup a) (I.cst a) u 0) :
+    I.pref u a 0 b p ↔ p.1.1.deco = canon (colLev I.Ch 0) p.1.1.deco := by
+  have hm := B.R.two_le_m
+  have e := eps_eq (ST := (B.primes X).vT u) (colLev I.Ch 0) _ _ (levelTypePrimes_stepZero_eq_colLev h a b)
+    (levQAt I.sel (I.tup a) (I.idx a) (I.Tp a) 0 b) p
+  constructor
+  · intro hp
+    exact Eq.trans (hp.1 rfl) e
+  · intro hp
+    exact ⟨fun _ => hp.trans e.symm, fun e' => absurd e' (by omega),
+      topLev_pref_ne I.Ch I.sel (I.tup a) (I.cst a) I.Ps u (by omega) _⟩
+end GlobalTheory.Mem.Col2.ClsZero

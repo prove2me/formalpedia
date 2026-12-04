@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2d.Thm_GlobalTheory_GeomConnFn_geometricallyConnected_of_algClosed_in_functionField
 -- name    : GlobalTheory.GeomConnFn.geometricallyConnected_of_algClosed_in_functionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:28:59.816577+00:00
 -- url     : https://prove2.me/theorems/d02d1ff9-9791-59a3-acb4-94a1998520e8

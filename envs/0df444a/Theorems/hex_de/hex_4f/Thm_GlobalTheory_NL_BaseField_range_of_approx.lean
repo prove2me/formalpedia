@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4f.Thm_GlobalTheory_NL_BaseField_range_of_approx
 -- name    : GlobalTheory.NL.BaseField.range_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:32.53076+00:00
 -- url     : https://prove2.me/theorems/de4f4254-d267-5edf-9be2-a04b23042611

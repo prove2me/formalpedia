@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ae.Thm_GlobalTheory_Reg_cusp_eq_zero_of_generic_values
 -- name    : GlobalTheory.Reg.cusp_eq_zero_of_generic_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:23.975589+00:00
 -- url     : https://prove2.me/theorems/30aea0fd-b076-5905-ba81-814931b0675f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f7.Thm_GroundTheory_ProfCoh_infDecompRestrict_infLocalDecompHom
 -- name    : GroundTheory.ProfCoh.infDecompRestrict_infLocalDecompHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:40.44266+00:00
 -- url     : https://prove2.me/theorems/ddf79333-23c9-535e-8e64-65c6ee39c6ff

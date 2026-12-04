@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_bc.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_cc_integral_mul_eq
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_cc_integral_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:50:04.177058+00:00
 -- url     : https://prove2.me/theorems/34bc53f8-d84e-5a82-a5a5-447af5549a74

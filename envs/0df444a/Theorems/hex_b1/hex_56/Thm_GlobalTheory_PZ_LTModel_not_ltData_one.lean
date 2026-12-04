@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_56.Thm_GlobalTheory_PZ_LTModel_not_ltData_one
 -- name    : GlobalTheory.PZ.LTModel.not_ltData_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:18.945536+00:00
 -- url     : https://prove2.me/theorems/b1564411-59a0-5357-afe6-f06b48004b98

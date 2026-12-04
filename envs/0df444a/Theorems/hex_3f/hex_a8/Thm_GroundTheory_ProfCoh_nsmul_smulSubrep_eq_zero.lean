@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a8.Thm_GroundTheory_ProfCoh_nsmul_smulSubrep_eq_zero
 -- name    : GroundTheory.ProfCoh.nsmul_smulSubrep_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:19.665837+00:00
 -- url     : https://prove2.me/theorems/3fa84856-046a-5b91-a696-942d068115c9

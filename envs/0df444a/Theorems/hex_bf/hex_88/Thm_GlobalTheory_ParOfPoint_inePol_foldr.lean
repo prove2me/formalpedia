@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_88.Thm_GlobalTheory_ParOfPoint_inePol_foldr
 -- name    : GlobalTheory.ParOfPoint.inePol_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:40.02666+00:00
 -- url     : https://prove2.me/theorems/bf885702-02dd-512f-83b0-12a858388d93

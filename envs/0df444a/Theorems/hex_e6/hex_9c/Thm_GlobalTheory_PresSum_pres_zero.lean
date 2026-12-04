@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9c.Thm_GlobalTheory_PresSum_pres_zero
 -- name    : GlobalTheory.PresSum.pres_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:30.556485+00:00
 -- url     : https://prove2.me/theorems/e69cd3c8-995a-5987-94ce-d416257894a1

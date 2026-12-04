@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e4.Thm_GlobalTheory_SummandDual_xdual
 -- name    : GlobalTheory.SummandDual.xdual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:16:07.261333+00:00
 -- url     : https://prove2.me/theorems/94e47cc0-3706-55e2-a3a6-e7572b2f480b

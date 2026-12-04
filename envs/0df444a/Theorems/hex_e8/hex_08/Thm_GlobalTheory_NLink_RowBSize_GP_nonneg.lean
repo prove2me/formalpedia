@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_08.Thm_GlobalTheory_NLink_RowBSize_GP_nonneg
 -- name    : GlobalTheory.NLink.RowBSize.GP_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:35.77528+00:00
 -- url     : https://prove2.me/theorems/e80811be-35c9-5915-8142-4f3a5b5e34e0

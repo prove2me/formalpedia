@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c8.Thm_GlobalTheory_BCT_KapMul_exists_charpoly_eq
 -- name    : GlobalTheory.BCT.KapMul.exists_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:53.856752+00:00
 -- url     : https://prove2.me/theorems/32c84dbb-2c31-59cb-b206-c4547bdeb912

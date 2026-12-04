@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_af.Thm_GlobalTheory_HWL_EtMod_gRW_mul
 -- name    : GlobalTheory.HWL.EtMod.gRW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:38.533738+00:00
 -- url     : https://prove2.me/theorems/d5af3341-d330-50f9-8b06-d140ad6df997

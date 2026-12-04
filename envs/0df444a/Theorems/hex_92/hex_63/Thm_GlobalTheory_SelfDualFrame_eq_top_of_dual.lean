@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_63.Thm_GlobalTheory_SelfDualFrame_eq_top_of_dual
 -- name    : GlobalTheory.SelfDualFrame.eq_top_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:39:34.509615+00:00
 -- url     : https://prove2.me/theorems/92635d45-9a17-5fe7-8fec-396c39a9e8ad

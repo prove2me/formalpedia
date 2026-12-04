@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_95.Thm_GlobalTheory_CovDom_cjwE_mp
 -- name    : GlobalTheory.CovDom.cjwE_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:46.991867+00:00
 -- url     : https://prove2.me/theorems/7f9511b2-4dad-5667-8319-5ae8a319ce2a

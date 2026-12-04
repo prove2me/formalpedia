@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1d.Thm_GlobalTheory_DegAsm_sum_weights_per_datum
 -- name    : GlobalTheory.DegAsm.sum_weights_per_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:45:37.96919+00:00
 -- url     : https://prove2.me/theorems/c21d56a3-c097-5023-aff8-8b1dd99fc742

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e4.Thm_GlobalTheory_DivTransfer_divAt_cj_iff
 -- name    : GlobalTheory.DivTransfer.divAt_cj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:42:39.612487+00:00
 -- url     : https://prove2.me/theorems/6de49c28-96f4-5b13-9489-5380ade6f39f

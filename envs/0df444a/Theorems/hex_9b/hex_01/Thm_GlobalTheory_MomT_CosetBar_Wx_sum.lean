@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_01.Thm_GlobalTheory_MomT_CosetBar_Wx_sum
 -- name    : GlobalTheory.MomT.CosetBar.Wx_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:40.560649+00:00
 -- url     : https://prove2.me/theorems/9b016c6f-e0f0-5b08-9c18-a95816185a63

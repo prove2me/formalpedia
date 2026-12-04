@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b0.Thm_GlobalTheory_PeriodBorel_natPer_move
 -- name    : GlobalTheory.PeriodBorel.natPer_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:47:56.515478+00:00
 -- url     : https://prove2.me/theorems/a5b02dca-60ed-59ba-9607-210a4ec00490

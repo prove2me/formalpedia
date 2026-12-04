@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_58.Thm_GlobalTheory_FiniteData_exists_finite_data
 -- name    : GlobalTheory.FiniteData.exists_finite_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:36.36451+00:00
 -- url     : https://prove2.me/theorems/fa58fe7b-068d-52ae-8be4-777ec95085c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2b.Thm_GlobalTheory_QLog_ValEx_term_mem
 -- name    : GlobalTheory.QLog.ValEx.term_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:56.249863+00:00
 -- url     : https://prove2.me/theorems/042bc55a-b3a6-5e07-9186-8e8078360380

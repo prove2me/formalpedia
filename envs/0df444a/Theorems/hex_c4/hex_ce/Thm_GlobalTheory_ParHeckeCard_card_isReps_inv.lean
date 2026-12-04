@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ce.Thm_GlobalTheory_ParHeckeCard_card_isReps_inv
 -- name    : GlobalTheory.ParHeckeCard.card_isReps_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:19.076569+00:00
 -- url     : https://prove2.me/theorems/c4cec6c6-ee34-5866-b557-e8ae3303272e

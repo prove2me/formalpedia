@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7f.Thm_GlobalTheory_ParahoricTopo_isOpen_isCompact_parJ
 -- name    : GlobalTheory.ParahoricTopo.isOpen_isCompact_parJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:42.936814+00:00
 -- url     : https://prove2.me/theorems/a57f4524-3d63-5036-8c5b-8543395fa0d3

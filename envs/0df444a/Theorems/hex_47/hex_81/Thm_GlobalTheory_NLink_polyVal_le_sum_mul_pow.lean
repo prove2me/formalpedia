@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_81.Thm_GlobalTheory_NLink_polyVal_le_sum_mul_pow
 -- name    : GlobalTheory.NLink.polyVal_le_sum_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:33:59.973569+00:00
 -- url     : https://prove2.me/theorems/4781fb4f-9c0f-5aa1-ad55-78ce83180271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_69.Thm_GlobalTheory_MirrorToda_gauge_bar
 -- name    : GlobalTheory.MirrorToda.gauge_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:58.020489+00:00
 -- url     : https://prove2.me/theorems/af69b405-05ba-5284-ba99-d7e14e03387e

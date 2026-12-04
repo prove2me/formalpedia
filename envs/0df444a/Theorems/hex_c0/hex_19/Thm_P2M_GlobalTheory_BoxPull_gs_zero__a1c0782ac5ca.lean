@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_19.Thm_P2M_GlobalTheory_BoxPull_gs_zero__a1c0782ac5ca
 -- name    : P2M_GlobalTheory_BoxPull_gs_zero__a1c0782ac5ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:27.198483+00:00
 -- url     : https://prove2.me/theorems/c0190b2b-861d-5bb7-9d63-5df63da4978d

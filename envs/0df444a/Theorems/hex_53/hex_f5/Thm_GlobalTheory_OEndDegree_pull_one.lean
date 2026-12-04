@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f5.Thm_GlobalTheory_OEndDegree_pull_one
 -- name    : GlobalTheory.OEndDegree.pull_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:14.470336+00:00
 -- url     : https://prove2.me/theorems/53f5b92e-36c5-5c8b-bcf9-9e91ac226e8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_60.Thm_GlobalTheory_NoBase_mem_span_short
 -- name    : GlobalTheory.NoBase.mem_span_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:10.081004+00:00
 -- url     : https://prove2.me/theorems/a3607272-154b-52f5-993f-2c0ef232af9e

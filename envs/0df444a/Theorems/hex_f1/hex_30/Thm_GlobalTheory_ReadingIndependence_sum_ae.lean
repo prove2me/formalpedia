@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_30.Thm_GlobalTheory_ReadingIndependence_sum_ae
 -- name    : GlobalTheory.ReadingIndependence.sum_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:40.245726+00:00
 -- url     : https://prove2.me/theorems/f13095d2-3b43-558a-84b4-9a24cee1fd0f

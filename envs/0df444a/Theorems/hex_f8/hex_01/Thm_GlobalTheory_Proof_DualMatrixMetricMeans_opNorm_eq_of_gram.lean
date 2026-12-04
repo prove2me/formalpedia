@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_01.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_opNorm_eq_of_gram
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.opNorm_eq_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:40.792127+00:00
 -- url     : https://prove2.me/theorems/f8018ea6-5b2b-5cde-a0e8-9bac12afafdb

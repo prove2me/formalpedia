@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_82.Thm_GlobalTheory_LatLevEq_exists_integral_conj
 -- name    : GlobalTheory.LatLevEq.exists_integral_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:24.490581+00:00
 -- url     : https://prove2.me/theorems/94824cc4-5175-554f-9165-4acbc2c26ee0

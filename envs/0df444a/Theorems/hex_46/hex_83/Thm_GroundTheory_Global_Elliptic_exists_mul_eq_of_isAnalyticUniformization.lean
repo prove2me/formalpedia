@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_83.Thm_GroundTheory_Global_Elliptic_exists_mul_eq_of_isAnalyticUniformization
 -- name    : GroundTheory.Global.Elliptic.exists_mul_eq_of_isAnalyticUniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:42:46.470479+00:00
 -- url     : https://prove2.me/theorems/4683ad5d-0fbe-539e-9f93-7fee74f96a60

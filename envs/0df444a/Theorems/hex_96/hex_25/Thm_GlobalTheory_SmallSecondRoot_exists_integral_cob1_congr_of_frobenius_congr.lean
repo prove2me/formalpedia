@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_25.Thm_GlobalTheory_SmallSecondRoot_exists_integral_cob1_congr_of_frobenius_congr
 -- name    : GlobalTheory.SmallSecondRoot.exists_integral_cob1_congr_of_frobenius_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:44:29.042637+00:00
 -- url     : https://prove2.me/theorems/9625acac-5c09-5670-82d8-d2631bed4626

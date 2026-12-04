@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_03.Thm_GlobalTheory_PairingOpNorm_bilin_bound
 -- name    : GlobalTheory.PairingOpNorm.bilin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:54.201636+00:00
 -- url     : https://prove2.me/theorems/cf0337d9-8f08-58c9-9781-5fb5447c25e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d3.Thm_GlobalTheory_LiftCong_move_mem_of_entries
 -- name    : GlobalTheory.LiftCong.move_mem_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:41.593117+00:00
 -- url     : https://prove2.me/theorems/cdd39afe-6c86-5957-b54b-b30a14b0f8e8

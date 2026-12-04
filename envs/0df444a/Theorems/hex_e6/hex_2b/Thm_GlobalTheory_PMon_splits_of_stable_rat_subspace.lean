@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2b.Thm_GlobalTheory_PMon_splits_of_stable_rat_subspace
 -- name    : GlobalTheory.PMon.splits_of_stable_rat_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:37.707496+00:00
 -- url     : https://prove2.me/theorems/e62bccb5-1fd5-554b-89a5-8f6695440817

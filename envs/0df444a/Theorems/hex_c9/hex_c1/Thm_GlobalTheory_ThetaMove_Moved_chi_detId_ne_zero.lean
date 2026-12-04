@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c1.Thm_GlobalTheory_ThetaMove_Moved_chi_detId_ne_zero
 -- name    : GlobalTheory.ThetaMove.Moved.chi_detId_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:41:18.523154+00:00
 -- url     : https://prove2.me/theorems/c9c1770c-f9aa-5788-a6b5-9f00c1bf9ab2

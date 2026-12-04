@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c5.Thm_GlobalTheory_T_pullAl_linear_combination
 -- name    : GlobalTheory.T.pullAl_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:30:27.163046+00:00
 -- url     : https://prove2.me/theorems/04c5e4be-4c1e-5fee-adbd-d58f0f3390a7

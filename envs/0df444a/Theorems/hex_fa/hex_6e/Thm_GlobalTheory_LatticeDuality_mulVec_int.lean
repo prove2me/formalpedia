@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6e.Thm_GlobalTheory_LatticeDuality_mulVec_int
 -- name    : GlobalTheory.LatticeDuality.mulVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:27.192002+00:00
 -- url     : https://prove2.me/theorems/fa6e3231-7630-5c6f-9623-3fe5ac28d7dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f0.Thm_GlobalTheory_NormUnitInert_Arith_cancel_coe
 -- name    : GlobalTheory.NormUnitInert.Arith.cancel_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:07.780043+00:00
 -- url     : https://prove2.me/theorems/f0f051a4-daab-5358-b71c-3838f6f06e03

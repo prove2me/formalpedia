@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_Formalism_L2_KerInert_MMOnb_coeK_nat
 -- name    : Formalism.L2.KerInert.MMOnb.coeK_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:25:47.198889+00:00
 -- url     : https://prove2.me/theorems/dd5f2415-1e73-5d12-83a7-60ff4e967640

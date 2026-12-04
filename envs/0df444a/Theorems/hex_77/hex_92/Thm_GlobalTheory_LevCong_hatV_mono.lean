@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_92.Thm_GlobalTheory_LevCong_hatV_mono
 -- name    : GlobalTheory.LevCong.hatV_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:00.64635+00:00
 -- url     : https://prove2.me/theorems/77925af8-668c-5e6a-8b8c-d563d1c8ec60

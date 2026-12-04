@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7f.Thm_GlobalTheory_PlaneSkewBasis_exists_isSplitBasis_plane_of_indep
 -- name    : GlobalTheory.PlaneSkewBasis.exists_isSplitBasis_plane_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:23.920478+00:00
 -- url     : https://prove2.me/theorems/d17f0810-f23a-5bfa-89b8-c7807feefe17

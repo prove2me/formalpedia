@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_SncBdry_exists_bdryChart_at
 -- name    : GlobalTheory.CompanionTheory.Ar.SncBdry.exists_bdryChart_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:38.238657+00:00
 -- url     : https://prove2.me/theorems/98625d42-63b8-5e48-9b5b-1e2cdbbdd147

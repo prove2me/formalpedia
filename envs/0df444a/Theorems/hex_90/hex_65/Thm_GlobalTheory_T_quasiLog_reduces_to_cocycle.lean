@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_65.Thm_GlobalTheory_T_quasiLog_reduces_to_cocycle
 -- name    : GlobalTheory.T.quasiLog_reduces_to_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:11:03.671478+00:00
 -- url     : https://prove2.me/theorems/906547ab-fa4f-539d-9450-bcf9d81b36a9

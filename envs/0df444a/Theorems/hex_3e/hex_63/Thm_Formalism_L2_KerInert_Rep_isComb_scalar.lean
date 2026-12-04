@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_63.Thm_Formalism_L2_KerInert_Rep_isComb_scalar
 -- name    : Formalism.L2.KerInert.Rep.isComb_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:17:11.555524+00:00
 -- url     : https://prove2.me/theorems/3e63ae41-50a7-5d4f-a360-ff5a1f4ae857

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fe.Thm_GlobalTheory_RankOneReduction_span_unit_pow
 -- name    : GlobalTheory.RankOneReduction.span_unit_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:29.164656+00:00
 -- url     : https://prove2.me/theorems/4cfecb39-a9a5-5e55-a6f7-3707f62cd069

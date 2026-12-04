@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c5.Thm_GlobalTheory_LevRead_wchar_genScal
 -- name    : GlobalTheory.LevRead.wchar_genScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:19.396559+00:00
 -- url     : https://prove2.me/theorems/09c5196c-8f93-5f19-8c42-15df1968998f

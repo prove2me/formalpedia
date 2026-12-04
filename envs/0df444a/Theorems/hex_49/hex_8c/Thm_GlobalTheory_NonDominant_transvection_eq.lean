@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8c.Thm_GlobalTheory_NonDominant_transvection_eq
 -- name    : GlobalTheory.NonDominant.transvection_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:12.561572+00:00
 -- url     : https://prove2.me/theorems/498c4464-303c-57c6-81fd-665af9229dd8

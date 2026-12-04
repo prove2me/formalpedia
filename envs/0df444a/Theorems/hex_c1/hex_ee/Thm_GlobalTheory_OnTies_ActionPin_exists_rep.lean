@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ee.Thm_GlobalTheory_OnTies_ActionPin_exists_rep
 -- name    : GlobalTheory.OnTies.ActionPin.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:53:54.15148+00:00
 -- url     : https://prove2.me/theorems/c1ee64c2-968f-5d2a-bf16-311bb6e1be71

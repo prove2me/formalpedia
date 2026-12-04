@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_42.Thm_GlobalTheory_NL_SatPhiSpan_mem_span_of_smul_mem
 -- name    : GlobalTheory.NL.SatPhiSpan.mem_span_of_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:00.979868+00:00
 -- url     : https://prove2.me/theorems/1742042a-6e60-55fd-bf69-bedbaa10e860

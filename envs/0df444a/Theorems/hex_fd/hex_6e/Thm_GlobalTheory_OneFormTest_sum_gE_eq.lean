@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6e.Thm_GlobalTheory_OneFormTest_sum_gE_eq
 -- name    : GlobalTheory.OneFormTest.sum_gE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:49.975484+00:00
 -- url     : https://prove2.me/theorems/fd6e9ad8-ea67-503e-964a-033cb40b9d54

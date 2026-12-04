@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_93.Thm_ChenPairedDomination_Interval_theorem_10
 -- name    : ChenPairedDomination.Interval.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-31T01:27:09.015999+00:00
 -- url     : https://prove2.me/theorems/47933156-80b9-4eae-81c7-f3890cf46bbd

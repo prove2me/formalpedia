@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cd.Thm_GlobalTheory_QuotTransport_jm_mul_self
 -- name    : GlobalTheory.QuotTransport.jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:56:54.402482+00:00
 -- url     : https://prove2.me/theorems/61cd9f4c-c8e6-5b52-ad82-eeee513b94c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_GlobalTheory_RawLift_Eu_localCosetFamilyRepresentativeProd_trivial_eq_one
 -- name    : GlobalTheory.RawLift.Eu.localCosetFamilyRepresentativeProd_trivial_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:03.040461+00:00
 -- url     : https://prove2.me/theorems/6f6389af-097a-50df-a937-db623877b7d0

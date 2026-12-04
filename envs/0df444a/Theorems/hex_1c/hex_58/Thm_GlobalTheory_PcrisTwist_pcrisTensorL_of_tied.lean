@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_58.Thm_GlobalTheory_PcrisTwist_pcrisTensorL_of_tied
 -- name    : GlobalTheory.PcrisTwist.pcrisTensorL_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:42.609234+00:00
 -- url     : https://prove2.me/theorems/1c58eb5a-8b7f-548b-9ba4-fca1a8f89791

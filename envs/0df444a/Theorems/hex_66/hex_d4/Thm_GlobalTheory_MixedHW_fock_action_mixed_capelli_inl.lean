@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d4.Thm_GlobalTheory_MixedHW_fock_action_mixed_capelli_inl
 -- name    : GlobalTheory.MixedHW.fock_action_mixed_capelli_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:24.317486+00:00
 -- url     : https://prove2.me/theorems/66d420f5-a0a4-50c3-8926-8e7b0c43d3f7

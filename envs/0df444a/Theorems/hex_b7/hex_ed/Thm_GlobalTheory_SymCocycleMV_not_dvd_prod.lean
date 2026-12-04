@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ed.Thm_GlobalTheory_SymCocycleMV_not_dvd_prod
 -- name    : GlobalTheory.SymCocycleMV.not_dvd_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:10.17149+00:00
 -- url     : https://prove2.me/theorems/b7edbd66-f10d-51a8-90a8-41ecc09b00da

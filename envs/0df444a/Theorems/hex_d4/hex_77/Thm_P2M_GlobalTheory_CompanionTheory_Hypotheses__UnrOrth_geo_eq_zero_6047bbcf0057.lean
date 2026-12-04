@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_77.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_geo_eq_zero_6047bbcf0057
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_geo_eq_zero_6047bbcf0057
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:24.821051+00:00
 -- url     : https://prove2.me/theorems/d47729a0-0a19-51cb-bd0f-96a05e5ec318

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e6.Thm_GlobalTheory_Mean4O_TieArOn_exists_family
 -- name    : GlobalTheory.Mean4O.TieArOn.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:56:25.599698+00:00
 -- url     : https://prove2.me/theorems/04e67385-8db1-5009-883a-6ce32e82447e

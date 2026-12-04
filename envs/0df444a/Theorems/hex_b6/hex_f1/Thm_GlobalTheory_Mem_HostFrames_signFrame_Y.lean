@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f1.Thm_GlobalTheory_Mem_HostFrames_signFrame_Y
 -- name    : GlobalTheory.Mem.HostFrames.signFrame_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:15.475747+00:00
 -- url     : https://prove2.me/theorems/b6f1ce3b-afa4-50f6-916d-b451a13d930c

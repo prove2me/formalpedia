@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9b.Thm_GlobalTheory_QLog_dIn_top_formalLog_map
 -- name    : GlobalTheory.QLog.dIn_top_formalLog_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:01.311479+00:00
 -- url     : https://prove2.me/theorems/309b0bd5-86ca-5058-be57-8549d67bf91e

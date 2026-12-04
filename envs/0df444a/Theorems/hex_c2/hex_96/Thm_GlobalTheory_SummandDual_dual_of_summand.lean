@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_96.Thm_GlobalTheory_SummandDual_dual_of_summand
 -- name    : GlobalTheory.SummandDual.dual_of_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:16:15.583162+00:00
 -- url     : https://prove2.me/theorems/c2969000-5876-5dd6-821a-40b4f07837a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_37.Thm_GlobalTheory_OnCoord_inner_jV
 -- name    : GlobalTheory.OnCoord.inner_jV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:22.784424+00:00
 -- url     : https://prove2.me/theorems/8e370557-1331-569b-ab87-98096f922bb0

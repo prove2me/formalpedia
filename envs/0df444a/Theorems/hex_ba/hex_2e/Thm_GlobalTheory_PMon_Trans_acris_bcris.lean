@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_GlobalTheory_PMon_Trans_acris_bcris
 -- name    : GlobalTheory.PMon.Trans.acris_bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:32:25.27647+00:00
 -- url     : https://prove2.me/theorems/ba2e08e5-b148-5cff-8c54-bc959678401b

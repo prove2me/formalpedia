@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_15.Thm_GlobalTheory_IndexCount_two_le_absNorm
 -- name    : GlobalTheory.IndexCount.two_le_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:11:22.107717+00:00
 -- url     : https://prove2.me/theorems/52155a72-9345-5a75-8b2a-f1c6e6651145

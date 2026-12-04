@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_40.Thm_GlobalTheory_LevelZeroApprox_ckOn_sub
 -- name    : GlobalTheory.LevelZeroApprox.ckOn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:14.44576+00:00
 -- url     : https://prove2.me/theorems/1140161d-4d99-5d37-bdd9-58506baab10b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_26.Thm_GlobalTheory_Proof_latticeJetsIntegral_iff_integralFrames_jetAt_linAt_list
 -- name    : GlobalTheory.Proof.latticeJetsIntegral_iff_integralFrames.jetAt_linAt_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:55.160571+00:00
 -- url     : https://prove2.me/theorems/b426f7aa-358c-5068-901f-0ee84861796c

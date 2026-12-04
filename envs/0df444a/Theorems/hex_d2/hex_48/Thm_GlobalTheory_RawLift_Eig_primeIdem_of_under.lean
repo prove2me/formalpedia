@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_48.Thm_GlobalTheory_RawLift_Eig_primeIdem_of_under
 -- name    : GlobalTheory.RawLift.Eig.primeIdem_of_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:10.123548+00:00
 -- url     : https://prove2.me/theorems/d248dedb-0a0a-5558-86d7-2097930587d3

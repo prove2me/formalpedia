@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ea.Thm_GlobalTheory_ArchRec_SideAt_phi_diagonal
 -- name    : GlobalTheory.ArchRec.SideAt.phi_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:46.498518+00:00
 -- url     : https://prove2.me/theorems/66ea0e89-5a71-59aa-a2bc-9f75d2f0f8a1

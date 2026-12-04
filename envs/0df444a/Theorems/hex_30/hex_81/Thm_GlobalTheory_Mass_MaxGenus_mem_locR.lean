@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_81.Thm_GlobalTheory_Mass_MaxGenus_mem_locR
 -- name    : GlobalTheory.Mass.MaxGenus.mem_locR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:47.893312+00:00
 -- url     : https://prove2.me/theorems/30811119-bd06-5497-8c92-47de47c2a660

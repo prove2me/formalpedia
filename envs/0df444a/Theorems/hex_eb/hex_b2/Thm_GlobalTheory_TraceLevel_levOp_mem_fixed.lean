@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b2.Thm_GlobalTheory_TraceLevel_levOp_mem_fixed
 -- name    : GlobalTheory.TraceLevel.levOp_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:26:37.952475+00:00
 -- url     : https://prove2.me/theorems/ebb2827b-b054-52a3-8c00-49106218a4f8

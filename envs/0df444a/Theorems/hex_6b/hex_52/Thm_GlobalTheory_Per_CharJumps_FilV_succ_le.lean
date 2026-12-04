@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_52.Thm_GlobalTheory_Per_CharJumps_FilV_succ_le
 -- name    : GlobalTheory.Per.CharJumps.FilV_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:53.298127+00:00
 -- url     : https://prove2.me/theorems/6b52833c-51a0-52f8-aebe-1a989aae07de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cf.Thm_GlobalTheory_T_exists_fockPolynomialIso_unitaryPair
 -- name    : GlobalTheory.T.exists_fockPolynomialIso_unitaryPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:22:54.246516+00:00
 -- url     : https://prove2.me/theorems/edcfee30-690d-5146-acbb-d38f97fa26d1

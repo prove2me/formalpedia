@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_00.Thm_GlobalTheory_PlaneSU_planeFacts_hE_conj
 -- name    : GlobalTheory.PlaneSU.planeFacts_hE_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:16.803585+00:00
 -- url     : https://prove2.me/theorems/e7008dab-2db6-5cfe-b002-97ff08028100

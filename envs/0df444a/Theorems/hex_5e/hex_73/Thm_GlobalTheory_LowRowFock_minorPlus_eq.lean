@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_73.Thm_GlobalTheory_LowRowFock_minorPlus_eq
 -- name    : GlobalTheory.LowRowFock.minorPlus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:50.590591+00:00
 -- url     : https://prove2.me/theorems/5e73dff1-bb3a-5490-8b65-9b10a6103efe

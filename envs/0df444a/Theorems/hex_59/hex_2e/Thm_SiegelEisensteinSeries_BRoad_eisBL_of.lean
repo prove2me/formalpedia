@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_59.hex_2e.Thm_SiegelEisensteinSeries_BRoad_eisBL_of
+-- name    : SiegelEisensteinSeries.BRoad.eisBL_of
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-04T12:18:35.592651+00:00
+-- url     : https://prove2.me/theorems/592e3d7c-0999-5d6f-b06e-c3fdf64c93e5
+-- title:
+--   BRoad: eis BL of
+-- statement:
+--   The BRoad construction uses the eis BL of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/EisensteinSeriesG2/SiegelGrowthForms/IsGrowFormEvAt.lean#L28-L67
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/EisensteinSeriesG2/SiegelGrowthForms/IsGrowFormEvAt.lean#L28-L67
+
+import Definitions.hex_cf.hex_7f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_EisensteinSeriesG2_SiegelGrowthForms_SiegelMult
+import Definitions.hex_85.hex_a5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinHalfHoldsStatement
+import Mathlib
+import Definitions.hex_3d.hex_22.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFactorisationHolomorphic
+import Definitions.hex_46.hex_c2.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_EisensteinSeriesG2_SiegelGrowthForms_IsGrowFormEvAt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open SiegelEisensteinSeries SiegelEisensteinSeries.BRoad
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl
+
+theorem SiegelEisensteinSeries.BRoad.eisBL_of (hH : SiegelEisensteinSeries.EisHalf) (hM : SiegelMult) (hF : OneVarFactor) : EisBL := by sorry

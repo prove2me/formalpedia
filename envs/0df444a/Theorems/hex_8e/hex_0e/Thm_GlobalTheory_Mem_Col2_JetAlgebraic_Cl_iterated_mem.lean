@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0e.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_Cl_iterated_mem
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.Cl.iterated_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:24.037613+00:00
 -- url     : https://prove2.me/theorems/8e0eddcd-0969-5d29-a3e4-50484263667f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5e.Thm_Formalism_MainNotions_UnusedSlot80_LevC_good_smul
 -- name    : Formalism.MainNotions.UnusedSlot80.LevC.good_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:33:51.754712+00:00
 -- url     : https://prove2.me/theorems/7b5ecdd7-2d93-50d0-86a8-2a05b574ac3d

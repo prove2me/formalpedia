@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_be.Thm_GlobalTheory_PMon_FrameEquiv_matD_mem
 -- name    : GlobalTheory.PMon.FrameEquiv.matD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:21:10.346822+00:00
 -- url     : https://prove2.me/theorems/44be819f-66f5-58d6-9506-4e72456649d3

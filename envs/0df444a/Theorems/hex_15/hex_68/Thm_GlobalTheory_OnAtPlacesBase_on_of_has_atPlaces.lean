@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_68.Thm_GlobalTheory_OnAtPlacesBase_on_of_has_atPlaces
 -- name    : GlobalTheory.OnAtPlacesBase.on_of_has_atPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:48:30.689644+00:00
 -- url     : https://prove2.me/theorems/1568d769-8ca0-5fb1-a36d-c7ea677f2eae

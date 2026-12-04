@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a4.Thm_Formalism_L2_KerInert_RepFrame_linFrame_subGen
 -- name    : Formalism.L2.KerInert.RepFrame.linFrame_subGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:00:14.528707+00:00
 -- url     : https://prove2.me/theorems/d8a4791b-88ce-5432-a3b1-16aecc55ef4c

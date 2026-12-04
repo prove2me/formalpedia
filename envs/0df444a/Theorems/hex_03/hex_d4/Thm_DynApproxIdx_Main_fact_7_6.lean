@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d4.Thm_DynApproxIdx_Main_fact_7_6
 -- name    : DynApproxIdx.Main.fact_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:51:22.308879+00:00
 -- url     : https://prove2.me/theorems/03d4b499-ce62-4a28-a92c-001d2940e42d

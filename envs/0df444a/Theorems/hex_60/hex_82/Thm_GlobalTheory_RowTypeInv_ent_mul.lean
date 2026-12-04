@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_82.Thm_GlobalTheory_RowTypeInv_ent_mul
 -- name    : GlobalTheory.RowTypeInv.ent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:30.942404+00:00
 -- url     : https://prove2.me/theorems/608253a2-cd0a-508d-923e-2d3f1406e7f0

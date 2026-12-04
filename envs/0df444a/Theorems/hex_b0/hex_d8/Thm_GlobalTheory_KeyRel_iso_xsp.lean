@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d8.Thm_GlobalTheory_KeyRel_iso_xsp
 -- name    : GlobalTheory.KeyRel.iso_xsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:51.818481+00:00
 -- url     : https://prove2.me/theorems/b0d8b2a5-a12d-5e09-a8b3-7f07ccb36baf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c2.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_HasModelPush_hasModel
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.HasModelPush.hasModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:44.975967+00:00
 -- url     : https://prove2.me/theorems/b5c2c376-bbec-5146-807b-33e084a72252

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0e.Thm_GlobalTheory_Mem_Col2_TC_GLev0_norm_additiveCharacter_typePrime_eq_one
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.norm_additiveCharacter_typePrime_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:16:54.347319+00:00
 -- url     : https://prove2.me/theorems/680edc15-917a-583d-8d84-2d570fc2db02

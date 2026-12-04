@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bc.Thm_GlobalTheory_Mem_GroupLoc_Crt_toInt_smul
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.toInt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:57.4496+00:00
 -- url     : https://prove2.me/theorems/12bc7a0f-295f-5d94-83b2-a784338c8109

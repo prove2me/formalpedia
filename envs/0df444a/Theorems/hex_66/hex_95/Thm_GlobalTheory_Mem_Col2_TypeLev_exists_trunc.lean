@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_95.Thm_GlobalTheory_Mem_Col2_TypeLev_exists_trunc
 -- name    : GlobalTheory.Mem.Col2.TypeLev.exists_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:50.823906+00:00
 -- url     : https://prove2.me/theorems/6695f3c2-0857-519e-9629-25d615bdbc37

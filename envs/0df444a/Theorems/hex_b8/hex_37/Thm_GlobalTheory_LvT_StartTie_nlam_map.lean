@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_37.Thm_GlobalTheory_LvT_StartTie_nlam_map
 -- name    : GlobalTheory.LvT.StartTie.nlam_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:11.636323+00:00
 -- url     : https://prove2.me/theorems/b8374a3c-4eb9-5577-bbf1-596d3a905967

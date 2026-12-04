@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_18.Thm_PositivityTheory_ThKF_Unit_fockFirstAction_matrixUnit_eq
 -- name    : PositivityTheory.ThKF.Unit.fockFirstAction_matrixUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:29:40.246566+00:00
 -- url     : https://prove2.me/theorems/1418fee0-e474-51fc-967e-04a2250de902

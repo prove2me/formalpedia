@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b2.Thm_GlobalTheory_WeakClosed_compactSpace_oTop
 -- name    : GlobalTheory.WeakClosed.compactSpace_oTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:41.703986+00:00
 -- url     : https://prove2.me/theorems/1eb24be1-7368-5452-9c34-f3193cf8ca9a

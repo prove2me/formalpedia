@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f4.Thm_GlobalTheory_T_sum_over_data_term_count_eq_lattice_mass
 -- name    : GlobalTheory.T.sum_over_data_term_count_eq_lattice_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:48:18.39989+00:00
 -- url     : https://prove2.me/theorems/83f4c70a-61aa-45d0-a5ca-fffbee734d32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c7.Thm_GlobalTheory_OneMapRef_FactsLat_arr_injective
 -- name    : GlobalTheory.OneMapRef.FactsLat.arr_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:15.014708+00:00
 -- url     : https://prove2.me/theorems/55c7cca6-96d1-5d50-a6a1-412496567097

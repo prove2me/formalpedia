@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d8.Thm_GlobalTheory_PMon_Gauss_exists_zmod_of_pow_eq_self
 -- name    : GlobalTheory.PMon.Gauss.exists_zmod_of_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:18.141641+00:00
 -- url     : https://prove2.me/theorems/22d80d2a-784f-538f-94c1-f608f44da4b2

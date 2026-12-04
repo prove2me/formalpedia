@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_18.Thm_GlobalTheory_RealInhabitant_exists_finite_level
 -- name    : GlobalTheory.RealInhabitant.exists_finite_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:01.352482+00:00
 -- url     : https://prove2.me/theorems/03185292-dd11-58cf-8fda-d42ad321f17c

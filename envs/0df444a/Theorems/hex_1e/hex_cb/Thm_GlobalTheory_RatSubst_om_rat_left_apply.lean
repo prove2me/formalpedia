@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_cb.Thm_GlobalTheory_RatSubst_om_rat_left_apply
 -- name    : GlobalTheory.RatSubst.om_rat_left_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:25.87059+00:00
 -- url     : https://prove2.me/theorems/1ecb3bc1-e8d6-55f1-9103-b307da543ffa

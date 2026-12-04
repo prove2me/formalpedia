@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_GlobalTheory_ThK_Dbl_Split_doubling
 -- name    : GlobalTheory.ThK.Dbl.Split.doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:53.420672+00:00
 -- url     : https://prove2.me/theorems/156f091e-553d-5422-84eb-0ccb9a383349

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_de.Thm_GlobalTheory_NoFixOne_omE_pp
 -- name    : GlobalTheory.NoFixOne.omE_pp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:30.438226+00:00
 -- url     : https://prove2.me/theorems/bade8302-8a0e-5029-8a62-b9899e952a86

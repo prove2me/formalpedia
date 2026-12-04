@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ce.Thm_GlobalTheory_T_restrictsToQuadraticSignPow_idelic_restriction
 -- name    : GlobalTheory.T.restrictsToQuadraticSignPow_idelic_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:47.061563+00:00
 -- url     : https://prove2.me/theorems/c0ce984f-013d-5d86-96e3-449615f1f7bd

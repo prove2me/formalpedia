@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_71.Thm_GlobalTheory_NL_SatPhiSpan_phi_mem_span
 -- name    : GlobalTheory.NL.SatPhiSpan.phi_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:08.101217+00:00
 -- url     : https://prove2.me/theorems/5f714f0e-2aa7-57a0-8d92-009ffc2c225c

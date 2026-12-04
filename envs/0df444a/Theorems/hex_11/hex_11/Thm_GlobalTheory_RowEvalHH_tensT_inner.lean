@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_11.Thm_GlobalTheory_RowEvalHH_tensT_inner
 -- name    : GlobalTheory.RowEvalHH.tensT_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:53.290654+00:00
 -- url     : https://prove2.me/theorems/11114a4e-d292-52c5-afc3-fa756ef61d08

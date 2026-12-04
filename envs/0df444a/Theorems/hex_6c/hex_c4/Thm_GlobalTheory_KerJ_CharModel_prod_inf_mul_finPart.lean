@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c4.Thm_GlobalTheory_KerJ_CharModel_prod_inf_mul_finPart
 -- name    : GlobalTheory.KerJ.CharModel.prod_inf_mul_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:44.82054+00:00
 -- url     : https://prove2.me/theorems/6cc44c5d-868e-5134-84e4-3666eed1711a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f0.Thm_GlobalTheory_RankOneReduction_free_rank_one
 -- name    : GlobalTheory.RankOneReduction.free_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:26.232575+00:00
 -- url     : https://prove2.me/theorems/a2f08680-53ca-5c61-be83-abef54c4dd6b

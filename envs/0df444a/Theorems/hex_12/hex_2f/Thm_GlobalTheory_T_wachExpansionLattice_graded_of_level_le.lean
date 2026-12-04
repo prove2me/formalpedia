@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2f.Thm_GlobalTheory_T_wachExpansionLattice_graded_of_level_le
 -- name    : GlobalTheory.T.wachExpansionLattice_graded_of_level_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T14:02:10.815149+00:00
 -- url     : https://prove2.me/theorems/122f65c8-efcf-5307-a2a7-0d44aa61319d

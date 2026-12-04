@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2c.Thm_GlobalTheory_T_exists_eq_sum_weilComponents_add_two_smul_lattice
 -- name    : GlobalTheory.T.exists_eq_sum_weilComponents_add_two_smul_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:16:32.945594+00:00
 -- url     : https://prove2.me/theorems/4b2c520d-a78f-5342-a143-3fcc7777935b

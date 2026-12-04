@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1f.Thm_GlobalTheory_T_isLattice_sublatticePullbackAlongEmbedding
 -- name    : GlobalTheory.T.isLattice_sublatticePullbackAlongEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:43:28.515082+00:00
 -- url     : https://prove2.me/theorems/f91fcbf5-b310-55c4-a27d-bd59a79f35af

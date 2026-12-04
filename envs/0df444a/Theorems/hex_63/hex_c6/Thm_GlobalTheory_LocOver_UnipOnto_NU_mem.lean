@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_GlobalTheory_LocOver_UnipOnto_NU_mem
 -- name    : GlobalTheory.LocOver.UnipOnto.NU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:31.984185+00:00
 -- url     : https://prove2.me/theorems/63c651e2-907b-54b5-890c-740d2fc27b07

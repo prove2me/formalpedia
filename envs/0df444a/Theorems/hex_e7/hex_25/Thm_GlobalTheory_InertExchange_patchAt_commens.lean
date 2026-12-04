@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_25.Thm_GlobalTheory_InertExchange_patchAt_commens
 -- name    : GlobalTheory.InertExchange.patchAt_commens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:01.453974+00:00
 -- url     : https://prove2.me/theorems/e7257b15-688f-501e-ae09-6f5245d04442

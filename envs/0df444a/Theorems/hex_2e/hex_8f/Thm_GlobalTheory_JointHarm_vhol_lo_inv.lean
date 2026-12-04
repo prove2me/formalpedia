@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8f.Thm_GlobalTheory_JointHarm_vhol_lo_inv
 -- name    : GlobalTheory.JointHarm.vhol_lo_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:27.602088+00:00
 -- url     : https://prove2.me/theorems/2e8f593b-876d-5540-a66c-9c9bf31d7f46

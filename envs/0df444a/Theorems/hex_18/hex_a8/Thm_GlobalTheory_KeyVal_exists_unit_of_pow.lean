@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a8.Thm_GlobalTheory_KeyVal_exists_unit_of_pow
 -- name    : GlobalTheory.KeyVal.exists_unit_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:22.245945+00:00
 -- url     : https://prove2.me/theorems/18a8161a-c346-5946-8b23-801465d2549b

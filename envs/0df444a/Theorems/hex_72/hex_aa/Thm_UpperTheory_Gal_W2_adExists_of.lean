@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_aa.Thm_UpperTheory_Gal_W2_adExists_of
 -- name    : UpperTheory.Gal.W2.adExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:52.312619+00:00
 -- url     : https://prove2.me/theorems/72aa52bd-0b36-54d2-a16b-e4e2d7d4d2a4

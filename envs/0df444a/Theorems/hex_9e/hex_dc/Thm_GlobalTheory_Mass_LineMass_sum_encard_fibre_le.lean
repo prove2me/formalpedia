@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_dc.Thm_GlobalTheory_Mass_LineMass_sum_encard_fibre_le
 -- name    : GlobalTheory.Mass.LineMass.sum_encard_fibre_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:23.200334+00:00
 -- url     : https://prove2.me/theorems/9edc3e59-e4db-59c4-914b-cbde923cebb1

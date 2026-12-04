@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5d.Thm_GlobalTheory_PullbackComparison_sf_nuL
 -- name    : GlobalTheory.PullbackComparison.sf_nuL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:53.588504+00:00
 -- url     : https://prove2.me/theorems/ba5dcdc0-4367-52ec-9487-d425145b7694

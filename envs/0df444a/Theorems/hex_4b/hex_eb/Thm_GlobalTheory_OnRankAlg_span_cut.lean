@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_eb.Thm_GlobalTheory_OnRankAlg_span_cut
 -- name    : GlobalTheory.OnRankAlg.span_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:47:25.177009+00:00
 -- url     : https://prove2.me/theorems/4bebeb4c-5379-53a6-b5ce-3fa97943d07c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_01.Thm_GlobalTheory_RowSupport_rowSub_scal
 -- name    : GlobalTheory.RowSupport.rowSub_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:45.383584+00:00
 -- url     : https://prove2.me/theorems/a0014aec-f00e-510d-bdcb-20a662618a92

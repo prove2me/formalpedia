@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_GlobalTheory_Proof_mem_integralGLAtPrime_of_congruent_one_mod_pow_glint_of_cong
 -- name    : GlobalTheory.Proof.mem_integralGLAtPrime_of_congruent_one_mod_pow.glint_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:08.192533+00:00
 -- url     : https://prove2.me/theorems/abe89699-1532-5805-8131-ac2f83ca1136

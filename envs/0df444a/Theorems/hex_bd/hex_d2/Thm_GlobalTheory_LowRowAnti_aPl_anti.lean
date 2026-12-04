@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d2.Thm_GlobalTheory_LowRowAnti_aPl_anti
 -- name    : GlobalTheory.LowRowAnti.aPl_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:12.507483+00:00
 -- url     : https://prove2.me/theorems/bdd29af0-67ba-5382-971a-794a933ce5d8

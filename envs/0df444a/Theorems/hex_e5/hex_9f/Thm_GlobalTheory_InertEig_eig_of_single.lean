@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_InertEig_eig_of_single
 -- name    : GlobalTheory.InertEig.eig_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:53.24057+00:00
 -- url     : https://prove2.me/theorems/e59ff497-cb32-5b8b-866f-3604f12738e8

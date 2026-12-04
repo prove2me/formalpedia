@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5a.Thm_GlobalTheory_MomT_CosetSum_norm_le_of_dvd
 -- name    : GlobalTheory.MomT.CosetSum.norm_le_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:37.628247+00:00
 -- url     : https://prove2.me/theorems/e55a8003-8a43-59b7-a503-6faf10ffede0

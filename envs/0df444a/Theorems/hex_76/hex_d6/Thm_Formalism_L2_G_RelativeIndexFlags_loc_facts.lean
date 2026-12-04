@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d6.Thm_Formalism_L2_G_RelativeIndexFlags_loc_facts
 -- name    : Formalism.L2.G.RelativeIndexFlags.loc_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:54:04.50786+00:00
 -- url     : https://prove2.me/theorems/76d6c17b-ad65-5614-8a81-ac5b795be4cb

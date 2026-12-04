@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_95.Thm_GlobalTheory_Models_RankZeroFamily_siegClause
 -- name    : GlobalTheory.Models.RankZeroFamily.siegClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:01.465321+00:00
 -- url     : https://prove2.me/theorems/7e95364b-3b00-5b45-8a74-23e8d7de8983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_GlobalTheory_Mem_R3_reFace_scal
 -- name    : GlobalTheory.Mem.R3.reFace_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:34.423458+00:00
 -- url     : https://prove2.me/theorems/ea5e7969-14da-5d38-b995-5c2a72521407

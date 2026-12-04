@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_11.Thm_GlobalTheory_NL_QuoFree_coe_poly_eq_sum
 -- name    : GlobalTheory.NL.QuoFree.coe_poly_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:27.704648+00:00
 -- url     : https://prove2.me/theorems/5211b4f7-e23d-5b74-995f-c46e03874dfe

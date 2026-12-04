@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7f.Thm_GlobalTheory_ConjLt_lt_one_le_exp
 -- name    : GlobalTheory.ConjLt.lt_one_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:26:39.454546+00:00
 -- url     : https://prove2.me/theorems/967f1d63-af31-5fdf-9956-05dfbfedb111

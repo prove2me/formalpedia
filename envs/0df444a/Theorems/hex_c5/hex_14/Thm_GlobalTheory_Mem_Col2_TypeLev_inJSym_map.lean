@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_14.Thm_GlobalTheory_Mem_Col2_TypeLev_inJSym_map
 -- name    : GlobalTheory.Mem.Col2.TypeLev.inJSym_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:46.39098+00:00
 -- url     : https://prove2.me/theorems/c5143acf-d1a6-5a3b-8e80-0144a3e511d0
