@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6d.Thm_RoughSurfaceScattering_helmholtz_circle_mean_flux
 -- name    : RoughSurfaceScattering.helmholtz_circle_mean_flux
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T05:58:02.601608+00:00
 -- url     : https://prove2.me/theorems/556d6e77-1d19-5b7d-a6f7-766f1eb09f34

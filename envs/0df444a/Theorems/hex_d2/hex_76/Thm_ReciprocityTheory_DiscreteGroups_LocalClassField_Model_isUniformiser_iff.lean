@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_76.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_Model_isUniformiser_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.Model.isUniformiser_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:47:48.180584+00:00
 -- url     : https://prove2.me/theorems/d2768468-beb0-5896-9141-13642a504ed5

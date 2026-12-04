@@ -24448,12 +24448,12 @@
 {"parent": "FunctorialResolution.Blowup.affineBlowupChart_comp_toSpec", "child": "FunctorialResolution.Blowup.reesGenerator_mem_reesGrading", "via": ["solution"]}
 {"parent": "FunctorialResolution.Blowup.affineBlowup_eq_proj", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.affineBlowup_eq_proj", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.affineBlowup_hom_ext", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.algebraMap_chart_apply", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.algebraMap_chart_apply", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.algebraMap_chart_eq_chartRingHom", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
@@ -24697,18 +24697,18 @@
 {"parent": "FunctorialResolution.Blowup.map_mem_nonZeroDivisors_of_iso", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.map_mem_nonZeroDivisors_of_iso", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.map_mem_nonZeroDivisors_of_iso", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
-{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq", "child": "Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.reesAlgebraLift_algebraMap", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.reesAlgebraLift_algebraMap", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupUniversalLift", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.Blowup.reesAlgebraLift_algebraMap", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
@@ -29017,14 +29017,14 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_of_chartSectionsRingHom_sub_mem", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_of_chartSectionsRingHom_sub_mem", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_of_chartSectionsRingHom_sub_mem", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.comp_fst_comp_eq_comp_snd_comp_sigmaOpensDesc", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_AlgebraicPreliminaries_DisjointUnionOfOpens", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.comp_fst_comp_eq_comp_snd_comp_sigmaOpensDesc", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_AlgebraicPreliminaries_DisjointUnionOfOpensPullback", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.compactSpace_pullback_sigmaOpensDesc", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_AlgebraicPreliminaries_DisjointUnionOfOpens", "via": ["solution", "statement"]}
@@ -29805,14 +29805,14 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_affine_etale_cover_pullback_sigmaOpensDesc", "child": "FunctorialResolution.EmbeddedResolution.compactSpace_pullback_sigmaOpensDesc", "via": ["solution"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_affine_etale_cover_pullback_sigmaOpensDesc", "child": "FunctorialResolution.EmbeddedResolution.exists_affine_etale_cover_of_isReduced", "via": ["solution"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_affine_etale_cover_pullback_sigmaOpensDesc", "child": "FunctorialResolution.EmbeddedResolution.isReduced_pullback_sigmaOpensDesc", "via": ["solution"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReduction_BlowupChartCongruence", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowup", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupCartier", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_AffineBlowupChartPreimages", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_ReesGrading", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_etaleChart", "child": "AlgebraicGeometry.Scheme.exists_isAffineOpen_mem", "via": ["solution"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_etaleChart", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleChartExistence", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.exists_etaleChart", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings", "via": ["solution", "statement"]}

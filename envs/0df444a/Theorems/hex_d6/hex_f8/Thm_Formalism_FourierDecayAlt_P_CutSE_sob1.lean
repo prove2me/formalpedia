@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_d6.hex_f8.Thm_Formalism_FourierDecayAlt_P_CutSE_sob1
+-- name    : Formalism.FourierDecayAlt.P.CutSE.sob1
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T10:09:27.23561+00:00
+-- url     : https://prove2.me/theorems/d6f8c820-3e67-50e5-93c7-53ffb7084ad4
+-- title:
+--   Cut SE: sob1
+-- statement:
+--   The Cut SE construction uses the sob1 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/SpectralSobolevSecondOrder.lean#L9-L76
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/SpectralSobolevSecondOrder.lean#L9-L76
+
+import Definitions.hex_df.hex_2a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSEJSliceCut
+import Definitions.hex_25.hex_03.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SpectralSobolevSecondOrder
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology Set
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+
+theorem Formalism.FourierDecayAlt.P.CutSE.sob1 {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E] {a b : ℝ} (hab : a < b) {φ φ' : ℝ → E}
+    (hd : ∀ x ∈ Icc a b, HasDerivAt φ (φ' x) x) (hc : ContinuousOn φ' (Icc a b))
+    {x : ℝ} (hx : x ∈ Icc a b) :
+    ‖φ x‖ ^ 2 ≤ 2 / (b - a) * (∫ y in Icc a b, ‖φ y‖ ^ 2) + 8 * (b - a) * ∫ y in Icc a b, ‖φ' y‖ ^ 2 := by sorry

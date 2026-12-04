@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_df.Thm_GlobalTheory_BKReal_PiSys_isUnit_inclW_teich
 -- name    : GlobalTheory.BKReal.PiSys.isUnit_inclW_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:56.985003+00:00
 -- url     : https://prove2.me/theorems/82df53bd-a95d-52c2-ac27-cec3915888b5

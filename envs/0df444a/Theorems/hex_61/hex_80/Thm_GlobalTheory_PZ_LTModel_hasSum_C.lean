@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_80.Thm_GlobalTheory_PZ_LTModel_hasSum_C
 -- name    : GlobalTheory.PZ.LTModel.hasSum_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:10.074204+00:00
 -- url     : https://prove2.me/theorems/61807cf9-e585-5ce9-80c4-1400d4067a79

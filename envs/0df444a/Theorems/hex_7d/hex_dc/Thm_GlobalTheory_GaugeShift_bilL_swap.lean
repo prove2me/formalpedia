@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_dc.Thm_GlobalTheory_GaugeShift_bilL_swap
 -- name    : GlobalTheory.GaugeShift.bilL_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:01:42.899433+00:00
 -- url     : https://prove2.me/theorems/7ddca407-a68a-5c1a-9119-618399f96715

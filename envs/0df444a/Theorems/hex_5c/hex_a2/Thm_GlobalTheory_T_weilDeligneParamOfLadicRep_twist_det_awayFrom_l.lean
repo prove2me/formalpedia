@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a2.Thm_GlobalTheory_T_weilDeligneParamOfLadicRep_twist_det_awayFrom_l
 -- name    : GlobalTheory.T.weilDeligneParamOfLadicRep_twist_det_awayFrom_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:13:01.431717+00:00
 -- url     : https://prove2.me/theorems/5ca2f584-c57e-58aa-84af-e47df66f7482

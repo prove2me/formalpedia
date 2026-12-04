@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5c.Thm_GlobalTheory_DegAsm_isDat_datOf
 -- name    : GlobalTheory.DegAsm.isDat_datOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:03:17.301045+00:00
 -- url     : https://prove2.me/theorems/415ce0a0-6eb7-5bcf-b04e-db357a3d4cae

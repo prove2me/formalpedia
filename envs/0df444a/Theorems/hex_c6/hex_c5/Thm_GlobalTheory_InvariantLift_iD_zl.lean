@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c5.Thm_GlobalTheory_InvariantLift_iD_zl
 -- name    : GlobalTheory.InvariantLift.iD_zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:16.630688+00:00
 -- url     : https://prove2.me/theorems/c6c51359-6b50-54e1-96e8-3b9df34ef6d1

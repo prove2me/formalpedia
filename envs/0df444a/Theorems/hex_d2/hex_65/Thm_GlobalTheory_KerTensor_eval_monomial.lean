@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_65.Thm_GlobalTheory_KerTensor_eval_monomial
 -- name    : GlobalTheory.KerTensor.eval_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:35.127122+00:00
 -- url     : https://prove2.me/theorems/d2658cda-a33d-52b9-a631-86a4df93696c

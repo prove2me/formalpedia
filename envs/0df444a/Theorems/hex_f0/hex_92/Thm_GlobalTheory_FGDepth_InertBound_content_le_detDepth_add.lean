@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_92.Thm_GlobalTheory_FGDepth_InertBound_content_le_detDepth_add
 -- name    : GlobalTheory.FGDepth.InertBound.content_le_detDepth_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:59:18.574275+00:00
 -- url     : https://prove2.me/theorems/f0928df2-c54d-5d31-9a1b-af8820bb4013

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ce.Thm_GlobalTheory_TripleLocal_frobMatch_rho
 -- name    : GlobalTheory.TripleLocal.frobMatch_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:00.789509+00:00
 -- url     : https://prove2.me/theorems/2bce4d1d-6cf3-59bd-9d2e-0f8fd460d22c

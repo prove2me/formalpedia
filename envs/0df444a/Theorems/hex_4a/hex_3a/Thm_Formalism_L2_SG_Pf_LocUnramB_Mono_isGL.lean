@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3a.Thm_Formalism_L2_SG_Pf_LocUnramB_Mono_isGL
 -- name    : Formalism.L2.SG.Pf.LocUnramB.Mono.isGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:00.773377+00:00
 -- url     : https://prove2.me/theorems/4a3ad499-7fcd-5896-80fd-cceb060666c8

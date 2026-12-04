@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4c.Thm_Formalism_L2_SG_Pf_PCount_zzpSgn_orb
 -- name    : Formalism.L2.SG.Pf.PCount.zzpSgn_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:25:15.558088+00:00
 -- url     : https://prove2.me/theorems/964ca5fd-237a-5cf8-886d-30149ac1b5fa

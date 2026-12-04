@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d2.Thm_Formalism_L2_SG_Pf_FibPart_repIn_termOf
 -- name    : Formalism.L2.SG.Pf.FibPart.repIn_termOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:18.44217+00:00
 -- url     : https://prove2.me/theorems/38d205fd-5483-5fcd-b1af-26aba2cd08f5

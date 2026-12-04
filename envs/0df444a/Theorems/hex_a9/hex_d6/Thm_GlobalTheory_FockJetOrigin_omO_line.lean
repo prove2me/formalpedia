@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d6.Thm_GlobalTheory_FockJetOrigin_omO_line
 -- name    : GlobalTheory.FockJetOrigin.omO_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:06.227363+00:00
 -- url     : https://prove2.me/theorems/a9d6ee58-b165-5974-b91f-66bb5b313b39

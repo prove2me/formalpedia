@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_54.Thm_GlobalTheory_GoodCuspPoint_cuspidal_of_good_labels
 -- name    : GlobalTheory.GoodCuspPoint.cuspidal_of_good_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:10.910225+00:00
 -- url     : https://prove2.me/theorems/db54a1b7-ce61-5e19-a871-05b15a4ababc

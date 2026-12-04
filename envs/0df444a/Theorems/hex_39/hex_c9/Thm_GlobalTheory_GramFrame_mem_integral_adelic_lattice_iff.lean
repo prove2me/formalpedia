@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c9.Thm_GlobalTheory_GramFrame_mem_integral_adelic_lattice_iff
 -- name    : GlobalTheory.GramFrame.mem_integral_adelic_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:45.842579+00:00
 -- url     : https://prove2.me/theorems/39c93a43-5941-55f6-8900-5d26f35d37a9

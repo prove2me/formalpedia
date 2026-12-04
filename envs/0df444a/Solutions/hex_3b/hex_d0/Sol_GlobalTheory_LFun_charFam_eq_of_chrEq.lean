@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.LFun.charFam_eq_of_chrEq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T08:44:33.109569+00:00
+-- url     : https://prove2.me/submissions/b9958f5d-2b6b-4b5a-b418-9d57744066ef
+
+import Mathlib
+import Definitions.hex_30.hex_4a.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksDefs
+import Definitions.hex_4a.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NotIsSplitOfIsInertAt
+import Definitions.hex_59.hex_27.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAdeleRingTensorEquivInfiniteProdFinite
+import Definitions.hex_e4.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ContinuousSymmFinite
+import Definitions.hex_e1.hex_de.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsLocalNonnormOfNonsquareAdicCompletion
+import Definitions.hex_b8.hex_70.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinitePlaceIdempotentBaseChangeAdeles
+import Definitions.hex_da.hex_84.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsProdInfMulFinPart
+import Definitions.hex_c1.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnderEqIffConjPl
+import Definitions.hex_33.hex_19.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemNormGroupIffEverywhereNorm
+import Definitions.hex_c1.hex_35.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_RamificationIdxEqOneOfIsSquare
+import Theorems.hex_c9.hex_86.Thm_GlobalTheory_LFun_unrAt_iff_of_chrEq
+import Theorems.hex_a5.hex_03.Thm_GlobalTheory_LFun_val_eq_of_chrEq
+import Theorems.hex_a7.hex_97.Thm_Formalism_L2_Host_unif_spec
+import Theorems.hex_f3.hex_23.Thm_GlobalTheory_LFun_heckeFam_of_not_unrAt
+import Theorems.hex_02.hex_26.Thm_GlobalTheory_LFun_heckeFam_of_unrAt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.LFun
+open scoped TensorProduct
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open Formalism.UG (IsInertAt)
+open Formalism.MainNotions.SchurIrreducible (IsSplit IsUnram)
+open Formalism.L2.Host (HChar IsUnitAt IsUnifAt atFin unif unif_spec aboveF upF)
+open Neutral.B1 (finiteSingle localIdele)
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.L2.Theta Formalism.IndefR.Links Formalism.L2.JoinChr
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {c : (AE D)ˣ →* Circle}
+variable {χ : HChar D.host.E}
+namespace GlobalTheory.LFun
+theorem _root_.solution (h : ChrEq c χ) : charFam c = heckeFam χ := funext fun w => by
+  by_cases hu : χ.UnrAt w
+  · rw [charFam_of_unrAt ((unrAt_iff_of_chrEq h w).2 hu), heckeFam_of_unrAt hu, val_eq_of_chrEq h]
+  · rw [heckeFam_of_not_unrAt hu]
+    exact if_neg (mt (unrAt_iff_of_chrEq h w).1 hu)
+end GlobalTheory.LFun

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_23.Thm_Formalism_L2_SG_Pf_PCount_det_add_corner
 -- name    : Formalism.L2.SG.Pf.PCount.det_add_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:15:31.891729+00:00
 -- url     : https://prove2.me/theorems/bd232f78-392c-55a5-a707-35d04b3c0362

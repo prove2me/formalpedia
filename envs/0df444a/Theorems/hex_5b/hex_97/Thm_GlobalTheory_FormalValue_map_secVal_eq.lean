@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_97.Thm_GlobalTheory_FormalValue_map_secVal_eq
 -- name    : GlobalTheory.FormalValue.map_secVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:15:02.131032+00:00
 -- url     : https://prove2.me/theorems/5b972d03-c2ea-5f5b-b07d-8614b529395c

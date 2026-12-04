@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0f.Thm_GlobalTheory_Reg_extendByZero_const_mul
 -- name    : GlobalTheory.Reg.extendByZero_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:59.598518+00:00
 -- url     : https://prove2.me/theorems/e80f4dfb-a9a0-5291-92b5-6eecedb63af7

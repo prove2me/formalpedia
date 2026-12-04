@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b6.Thm_GlobalTheory_FrameTransfer_exists_int
 -- name    : GlobalTheory.FrameTransfer.exists_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:20.741081+00:00
 -- url     : https://prove2.me/theorems/44b6cd5f-42bb-5e08-94c3-7647288a0a5b

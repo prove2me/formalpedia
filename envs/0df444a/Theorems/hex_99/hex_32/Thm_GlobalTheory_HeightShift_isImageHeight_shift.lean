@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_32.Thm_GlobalTheory_HeightShift_isImageHeight_shift
 -- name    : GlobalTheory.HeightShift.isImageHeight_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:37:20.217454+00:00
 -- url     : https://prove2.me/theorems/993221f4-ad84-58fd-ac20-2bf516f07581

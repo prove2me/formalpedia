@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f8.Thm_GlobalTheory_InertConv_eq_of_coset
 -- name    : GlobalTheory.InertConv.eq_of_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:21.94839+00:00
 -- url     : https://prove2.me/theorems/f7f810e7-9e34-5831-a426-a1b294f35e1d

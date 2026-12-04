@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_08.Thm_GlobalTheory_T_endomorphism_torusExtension_period_of_adjoint
 -- name    : GlobalTheory.T.endomorphism_torusExtension_period_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:43.863831+00:00
 -- url     : https://prove2.me/theorems/d8089ac2-322a-50d9-830e-eb7c7bbf37d4

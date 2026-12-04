@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_wirtinger_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_wirtinger_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:49.653059+00:00
 -- url     : https://prove2.me/theorems/7ce1e43e-f022-574b-acb1-4a5dfed90c84

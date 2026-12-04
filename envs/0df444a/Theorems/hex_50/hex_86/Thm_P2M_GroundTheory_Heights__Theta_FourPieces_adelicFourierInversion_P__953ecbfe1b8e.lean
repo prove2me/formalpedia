@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_86.Thm_P2M_GroundTheory_Heights__Theta_FourPieces_adelicFourierInversion_P__953ecbfe1b8e
 -- name    : P2M_GroundTheory_Heights__Theta_FourPieces_adelicFourierInversion_P__953ecbfe1b8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:38.953723+00:00
 -- url     : https://prove2.me/theorems/5086a011-ea94-5dd7-933f-d79aefee84c0

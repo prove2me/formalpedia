@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_UpperTheory_V_Ws_Lat_tcEx
 -- name    : UpperTheory.V.Ws.Lat.tcEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:17.960379+00:00
 -- url     : https://prove2.me/theorems/c246af34-610b-5cad-a925-01c8b4dedcf0

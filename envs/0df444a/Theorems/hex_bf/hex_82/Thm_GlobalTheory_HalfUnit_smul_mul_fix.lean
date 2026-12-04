@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_82.Thm_GlobalTheory_HalfUnit_smul_mul_fix
 -- name    : GlobalTheory.HalfUnit.smul_mul_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:15:19.941633+00:00
 -- url     : https://prove2.me/theorems/bf8266ed-7f66-5224-b223-aab745a8371b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d1.Thm_GlobalTheory_T_pelTrivialisation_isUnit_on_abelianLocus
 -- name    : GlobalTheory.T.pelTrivialisation_isUnit_on_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:11.806235+00:00
 -- url     : https://prove2.me/theorems/dcd1cec1-b03e-5fcc-90ca-e955244226d7

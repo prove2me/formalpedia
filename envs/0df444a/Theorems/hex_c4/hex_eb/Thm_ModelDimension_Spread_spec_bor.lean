@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_eb.Thm_ModelDimension_Spread_spec_bor
 -- name    : ModelDimension.Spread.spec_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:54:23.966277+00:00
 -- url     : https://prove2.me/theorems/c4ebee4a-5c9e-5e51-9b22-b0ac09497325

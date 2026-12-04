@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_96.Thm_Formalism_L2_SG_Pf_PCount_leadM_mul
 -- name    : Formalism.L2.SG.Pf.PCount.leadM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:43:02.448902+00:00
 -- url     : https://prove2.me/theorems/06960c15-f7ed-5a88-a848-dfbf9a605841

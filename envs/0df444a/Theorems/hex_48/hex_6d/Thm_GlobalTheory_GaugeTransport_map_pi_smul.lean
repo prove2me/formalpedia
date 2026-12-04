@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6d.Thm_GlobalTheory_GaugeTransport_map_pi_smul
 -- name    : GlobalTheory.GaugeTransport.map_pi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:37.562594+00:00
 -- url     : https://prove2.me/theorems/486d13a3-dfd0-53d9-9c89-7a4a6983d549

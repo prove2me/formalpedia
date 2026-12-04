@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_14.Thm_PositivityTheory_RgJS_LocalizationEmbedding_schur_conj
 -- name    : PositivityTheory.RgJS.LocalizationEmbedding.schur_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:26:27.273087+00:00
 -- url     : https://prove2.me/theorems/cd145519-31b3-5372-a892-0e53db943174

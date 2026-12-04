@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_dc.Thm_Formalism_L2_SG_Pf_PCount_clsOf_map
 -- name    : Formalism.L2.SG.Pf.PCount.clsOf_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:22.215945+00:00
 -- url     : https://prove2.me/theorems/3ddc17ac-a5e1-5519-9b0e-2e78bc4a554e

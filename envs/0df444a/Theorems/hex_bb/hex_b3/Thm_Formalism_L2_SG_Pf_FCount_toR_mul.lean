@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b3.Thm_Formalism_L2_SG_Pf_FCount_toR_mul
 -- name    : Formalism.L2.SG.Pf.FCount.toR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:33.414607+00:00
 -- url     : https://prove2.me/theorems/bbb364cc-26cb-564d-ab41-7f6acf64eb1a

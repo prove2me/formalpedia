@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ea.Thm_GlobalTheory_CompanionTheory_Conc_diffStepU
 -- name    : GlobalTheory.CompanionTheory.Conc.diffStepU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:42.692535+00:00
 -- url     : https://prove2.me/theorems/65ea4b5f-b77d-57cc-b944-01502cd4c1b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_18.Thm_Formalism_RepresentationBoundsCohomology_SF_galois_theorem_third_forms
 -- name    : Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:35:21.588797+00:00
 -- url     : https://prove2.me/theorems/e8186aaa-d2b9-58ab-b304-c56e5b33b3fd

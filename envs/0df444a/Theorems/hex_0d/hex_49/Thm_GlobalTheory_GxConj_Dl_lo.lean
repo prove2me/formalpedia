@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_49.Thm_GlobalTheory_GxConj_Dl_lo
 -- name    : GlobalTheory.GxConj.Dl_lo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:04:17.076005+00:00
 -- url     : https://prove2.me/theorems/0d49cda8-bad1-5c83-9e7a-722fa35a78b4

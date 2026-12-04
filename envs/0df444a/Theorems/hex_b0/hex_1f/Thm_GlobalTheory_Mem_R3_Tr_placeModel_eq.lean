@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1f.Thm_GlobalTheory_Mem_R3_Tr_placeModel_eq
 -- name    : GlobalTheory.Mem.R3.Tr.placeModel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:56.986387+00:00
 -- url     : https://prove2.me/theorems/b01fcc31-3a14-5b0c-8b19-9a6c83e0da7d

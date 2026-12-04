@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_82.Thm_GroundTheory_PAdicHodge_PhiModule_subquotMap_eq_zero
 -- name    : GroundTheory.PAdicHodge.PhiModule.subquotMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:46.342389+00:00
 -- url     : https://prove2.me/theorems/878215c8-4bb8-5c0b-87ee-381a3a109ed2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_12.Thm_GroundTheory_Global_HeckeCharacter_rootNumber_mul_rootNumber_inv
 -- name    : GroundTheory.Global.HeckeCharacter.rootNumber_mul_rootNumber_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:12.449828+00:00
 -- url     : https://prove2.me/theorems/72122ee9-193e-5716-84e2-664864946615

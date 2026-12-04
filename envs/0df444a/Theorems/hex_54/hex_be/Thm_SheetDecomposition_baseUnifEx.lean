@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_be.Thm_SheetDecomposition_baseUnifEx
 -- name    : SheetDecomposition.baseUnifEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:18:50.331927+00:00
 -- url     : https://prove2.me/theorems/54be26fa-0d6d-542d-a8c3-28d344b113d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Unimod_exists_compare
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Unimod.exists_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:20:22.124666+00:00
 -- url     : https://prove2.me/theorems/c0a846cb-4694-5b1c-a226-171dca15bd64

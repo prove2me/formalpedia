@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_83.Thm_LefebvreLemmas_geo_weitzenbock_inequality
 -- name    : LefebvreLemmas.geo_weitzenbock_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:34.979311+00:00
 -- url     : https://prove2.me/theorems/8383f798-7c56-5d5d-b137-b9801d6ddd86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0e.Thm_LefebvreLemmas_alg_one_sub_mul_isUnit_comm
 -- name    : LefebvreLemmas.alg_one_sub_mul_isUnit_comm
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.483728+00:00
 -- url     : https://prove2.me/theorems/b30e8ca3-f423-5a9e-b16c-8b94819b0c98

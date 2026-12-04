@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d0.Thm_GlobalTheory_ProperFinite_isFiniteQC_pushforward
 -- name    : GlobalTheory.ProperFinite.isFiniteQC_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:22.451861+00:00
 -- url     : https://prove2.me/theorems/53d09a11-e2d9-5486-9dd6-35cf20998fb4

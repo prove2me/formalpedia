@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_38.Thm_GroundTheory_Global_differentiable_sub_one_mul_continuedDedekindZeta
 -- name    : GroundTheory.Global.differentiable_sub_one_mul_continuedDedekindZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:29:06.750639+00:00
 -- url     : https://prove2.me/theorems/f3384567-107e-57f8-af30-2966f7236a3b

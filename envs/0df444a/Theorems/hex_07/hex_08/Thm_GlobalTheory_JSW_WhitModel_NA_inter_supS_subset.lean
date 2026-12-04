@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_08.Thm_GlobalTheory_JSW_WhitModel_NA_inter_supS_subset
 -- name    : GlobalTheory.JSW.WhitModel.NA_inter_supS_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:05:00.469156+00:00
 -- url     : https://prove2.me/theorems/0708d6e6-bb3d-58eb-94da-ebe06ac54c70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fe.Thm_GlobalTheory_Katz_SmallDeriv_pderiv_right_formalGroupLawCoboundaryOne
 -- name    : GlobalTheory.Katz.SmallDeriv.pderiv_right_formalGroupLawCoboundaryOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:25:44.097604+00:00
 -- url     : https://prove2.me/theorems/c1fe9ca2-4373-5715-afd0-b975c34702a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4c.Thm_GlobalTheory_exists_kFin_orthogonal_of_ne_kFinVec
 -- name    : GlobalTheory.exists_kFin_orthogonal_of_ne_kFinVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:53.11518+00:00
 -- url     : https://prove2.me/theorems/4d4cb379-0c69-5b92-9388-9c2e8159750d

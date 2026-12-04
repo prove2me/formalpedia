@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2b.Thm_Formalism_L2_SG_Pf_ThSomePf_blkMod_unitL
 -- name    : Formalism.L2.SG.Pf.ThSomePf.blkMod_unitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:14.971709+00:00
 -- url     : https://prove2.me/theorems/412bffeb-7aec-51bb-ada1-4ff52e3cbcfa

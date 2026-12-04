@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_30.Thm_FunctorialResolution_EmbeddedResolution_comp_eq_on_chart_of_mul_eq_of_agree
 -- name    : FunctorialResolution.EmbeddedResolution.comp_eq_on_chart_of_mul_eq_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T13:25:01.559401+00:00
 -- url     : https://prove2.me/theorems/e3301cc1-f11c-4b1f-8f10-c327ccd1426d

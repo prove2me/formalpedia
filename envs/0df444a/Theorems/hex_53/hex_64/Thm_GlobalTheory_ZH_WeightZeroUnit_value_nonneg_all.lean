@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_64.Thm_GlobalTheory_ZH_WeightZeroUnit_value_nonneg_all
 -- name    : GlobalTheory.ZH.WeightZeroUnit.value_nonneg_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:01.913222+00:00
 -- url     : https://prove2.me/theorems/5364c460-5c4e-555b-a7cd-6fb12de904de

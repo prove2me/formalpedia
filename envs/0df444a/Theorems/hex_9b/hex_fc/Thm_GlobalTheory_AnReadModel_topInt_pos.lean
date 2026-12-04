@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fc.Thm_GlobalTheory_AnReadModel_topInt_pos
 -- name    : GlobalTheory.AnReadModel.topInt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:07.861362+00:00
 -- url     : https://prove2.me/theorems/9bfca7ec-efc5-511f-bc48-8bfa559f7a0c

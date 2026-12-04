@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_GlobalTheory_AlgClosedDescent_endo_descent
 -- name    : GlobalTheory.AlgClosedDescent.endo_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:35:38.43776+00:00
 -- url     : https://prove2.me/theorems/ec9c9074-21c4-5620-9e2f-e9f77205a88e

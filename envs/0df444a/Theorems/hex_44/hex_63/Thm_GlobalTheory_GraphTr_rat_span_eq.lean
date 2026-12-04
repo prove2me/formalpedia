@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_63.Thm_GlobalTheory_GraphTr_rat_span_eq
 -- name    : GlobalTheory.GraphTr.rat_span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:02:55.254105+00:00
 -- url     : https://prove2.me/theorems/44638e52-96fe-567b-9e2b-5c32dc54453d

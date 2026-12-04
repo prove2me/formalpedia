@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_42.Thm_GlobalTheory_QLog_BFrame_one_add_pow
 -- name    : GlobalTheory.QLog.BFrame.one_add_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:11.396048+00:00
 -- url     : https://prove2.me/theorems/5e423d71-449a-5e28-8989-72cc637d9396

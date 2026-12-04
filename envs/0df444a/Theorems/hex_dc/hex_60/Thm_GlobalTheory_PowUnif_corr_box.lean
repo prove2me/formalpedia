@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_60.Thm_GlobalTheory_PowUnif_corr_box
 -- name    : GlobalTheory.PowUnif.corr_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:55:50.004911+00:00
 -- url     : https://prove2.me/theorems/dc60a820-d84f-5608-88f4-fea3e4769950

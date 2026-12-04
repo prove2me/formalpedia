@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bc.Thm_GlobalTheory_Mem_R3_Tr_weilDatum_eq
 -- name    : GlobalTheory.Mem.R3.Tr.weilDatum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:08.299575+00:00
 -- url     : https://prove2.me/theorems/afbc9aa4-fb86-50df-b40b-227a12f180a1

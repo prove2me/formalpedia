@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3e.Thm_GlobalTheory_VB_IsVB_isFiniteQC
 -- name    : GlobalTheory.VB.IsVB.isFiniteQC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:13.593927+00:00
 -- url     : https://prove2.me/theorems/483e48b3-e16a-5b49-b926-ea243c0874c3

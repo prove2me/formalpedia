@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_P2M_GlobalTheory_FrameNorm_Comparison__ptNorm_eq_pnorm_290131729cca
 -- name    : P2M_GlobalTheory_FrameNorm_Comparison__ptNorm_eq_pnorm_290131729cca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:46:25.861913+00:00
 -- url     : https://prove2.me/theorems/307db555-ea23-5645-aaa3-32eb83d0e37e

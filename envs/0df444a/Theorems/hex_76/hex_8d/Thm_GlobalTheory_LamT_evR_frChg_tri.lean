@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8d.Thm_GlobalTheory_LamT_evR_frChg_tri
 -- name    : GlobalTheory.LamT.evR_frChg_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:29:05.369098+00:00
 -- url     : https://prove2.me/theorems/768d5ea9-52af-5cfb-8d7e-2aad782b3a73

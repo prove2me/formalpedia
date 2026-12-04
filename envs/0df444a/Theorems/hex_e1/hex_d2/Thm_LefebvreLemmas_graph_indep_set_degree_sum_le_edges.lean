@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d2.Thm_LefebvreLemmas_graph_indep_set_degree_sum_le_edges
 -- name    : LefebvreLemmas.graph_indep_set_degree_sum_le_edges
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.92048+00:00
 -- url     : https://prove2.me/theorems/e1d266c0-b0e3-5d6b-b95d-d0e2f0cdc87a

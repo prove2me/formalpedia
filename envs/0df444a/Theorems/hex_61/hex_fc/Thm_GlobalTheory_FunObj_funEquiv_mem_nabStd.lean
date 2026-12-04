@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fc.Thm_GlobalTheory_FunObj_funEquiv_mem_nabStd
 -- name    : GlobalTheory.FunObj.funEquiv_mem_nabStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:48:30.876479+00:00
 -- url     : https://prove2.me/theorems/61fc8971-e7d9-5c83-985c-4bc17831e334

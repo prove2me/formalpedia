@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5c.Thm_GlobalTheory_HeckeEx_QFin_isUStab_of_inL
 -- name    : GlobalTheory.HeckeEx.QFin.isUStab_of_inL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:18:08.720982+00:00
 -- url     : https://prove2.me/theorems/9c5c11a5-311e-5962-aa9d-db0a030954e0

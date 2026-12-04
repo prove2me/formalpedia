@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4a.Thm_GlobalTheory_IntegralBox_eq_zero_of_generic
 -- name    : GlobalTheory.IntegralBox.eq_zero_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:31.810479+00:00
 -- url     : https://prove2.me/theorems/2e4a81e4-1b16-59ef-a224-84e9c1f76c10

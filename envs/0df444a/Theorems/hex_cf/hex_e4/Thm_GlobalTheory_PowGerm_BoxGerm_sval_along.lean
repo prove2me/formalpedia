@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e4.Thm_GlobalTheory_PowGerm_BoxGerm_sval_along
 -- name    : GlobalTheory.PowGerm.BoxGerm.sval_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:08:55.75604+00:00
 -- url     : https://prove2.me/theorems/cfe44010-ffc8-518a-927d-cf1e5271ad45

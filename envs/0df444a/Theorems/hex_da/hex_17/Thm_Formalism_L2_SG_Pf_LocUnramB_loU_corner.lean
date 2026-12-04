@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_17.Thm_Formalism_L2_SG_Pf_LocUnramB_loU_corner
 -- name    : Formalism.L2.SG.Pf.LocUnramB.loU_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:30:06.043328+00:00
 -- url     : https://prove2.me/theorems/da1758ed-1546-5ca5-ae38-d1f9d53feec0

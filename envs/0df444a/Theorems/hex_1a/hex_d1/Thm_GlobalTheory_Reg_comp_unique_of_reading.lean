@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d1.Thm_GlobalTheory_Reg_comp_unique_of_reading
 -- name    : GlobalTheory.Reg.comp_unique_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:27.595587+00:00
 -- url     : https://prove2.me/theorems/1ad1873c-f1b7-5b72-a8d9-f5959b581224

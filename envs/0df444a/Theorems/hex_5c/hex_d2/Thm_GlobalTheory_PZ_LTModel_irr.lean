@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d2.Thm_GlobalTheory_PZ_LTModel_irr
 -- name    : GlobalTheory.PZ.LTModel.irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:06.831485+00:00
 -- url     : https://prove2.me/theorems/5cd26889-4433-5a39-96aa-f9f3a23cd526

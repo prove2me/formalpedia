@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d8.Thm_GlobalTheory_PerRed_nfAll_zero
 -- name    : GlobalTheory.PerRed.nfAll_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:47.668218+00:00
 -- url     : https://prove2.me/theorems/6bd8736e-bb9c-5b31-a1f2-a2119bef14c3

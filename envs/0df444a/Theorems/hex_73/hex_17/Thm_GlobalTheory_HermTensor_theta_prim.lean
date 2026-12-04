@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_17.Thm_GlobalTheory_HermTensor_theta_prim
 -- name    : GlobalTheory.HermTensor.theta_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:12.912118+00:00
 -- url     : https://prove2.me/theorems/73175d9f-eed6-52ec-a837-dd670be7314d

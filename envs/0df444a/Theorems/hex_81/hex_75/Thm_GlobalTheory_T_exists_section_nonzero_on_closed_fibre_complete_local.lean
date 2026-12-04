@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_75.Thm_GlobalTheory_T_exists_section_nonzero_on_closed_fibre_complete_local
 -- name    : GlobalTheory.T.exists_section_nonzero_on_closed_fibre_complete_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:26.04387+00:00
 -- url     : https://prove2.me/theorems/8175cf63-7c48-5b92-ada2-4414254a40c0

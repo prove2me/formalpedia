@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5d.Thm_LefebvreLemmas_ineq_schur_deg_two
 -- name    : LefebvreLemmas.ineq_schur_deg_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:10.030209+00:00
 -- url     : https://prove2.me/theorems/ae5d7435-de1a-5b92-bf58-003b10f2aa50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a9.Thm_GlobalTheory_HeckeRational_labLL_mem_cmMax
 -- name    : GlobalTheory.HeckeRational.labLL_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:05.91899+00:00
 -- url     : https://prove2.me/theorems/9ca91ffa-bd2a-502c-8356-129381e04e41

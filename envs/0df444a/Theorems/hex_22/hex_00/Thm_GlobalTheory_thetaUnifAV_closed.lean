@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_00.Thm_GlobalTheory_thetaUnifAV_closed
 -- name    : GlobalTheory.thetaUnifAV_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:29:05.976801+00:00
 -- url     : https://prove2.me/theorems/2200a7b6-cb98-5027-8f08-5d2574c0c972

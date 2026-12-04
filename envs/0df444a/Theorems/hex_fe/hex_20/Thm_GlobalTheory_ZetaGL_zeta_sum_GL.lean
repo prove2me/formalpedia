@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_20.Thm_GlobalTheory_ZetaGL_zeta_sum_GL
 -- name    : GlobalTheory.ZetaGL.zeta_sum_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:02.454494+00:00
 -- url     : https://prove2.me/theorems/fe20e48c-08c5-5809-bc51-93cb6795d7b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_be.Thm_GlobalTheory_KernelSubgroup_exists_finite_subgroup_kernel
 -- name    : GlobalTheory.KernelSubgroup.exists_finite_subgroup_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:46:10.993806+00:00
 -- url     : https://prove2.me/theorems/8ebe09c4-2b46-55c5-96c0-adeaf232844e

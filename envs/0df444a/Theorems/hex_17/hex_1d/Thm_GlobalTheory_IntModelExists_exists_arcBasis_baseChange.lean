@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1d.Thm_GlobalTheory_IntModelExists_exists_arcBasis_baseChange
 -- name    : GlobalTheory.IntModelExists.exists_arcBasis_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:49.576567+00:00
 -- url     : https://prove2.me/theorems/171d7477-6b09-5e19-8864-c2d34d136cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cf.Thm_GlobalTheory_Mem_R3_DefLatBC_span_range
 -- name    : GlobalTheory.Mem.R3.DefLatBC.span_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:45.58717+00:00
 -- url     : https://prove2.me/theorems/ebcfee6c-09c2-58bf-8909-06278299545e

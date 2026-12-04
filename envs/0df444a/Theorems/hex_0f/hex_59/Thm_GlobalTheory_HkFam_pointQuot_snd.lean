@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_59.Thm_GlobalTheory_HkFam_pointQuot_snd
 -- name    : GlobalTheory.HkFam.pointQuot_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:48.418694+00:00
 -- url     : https://prove2.me/theorems/0f5944bc-cb66-530f-82a0-5b6ffab48a4f

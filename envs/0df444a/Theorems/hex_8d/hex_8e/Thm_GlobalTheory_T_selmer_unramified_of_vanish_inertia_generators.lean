@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8e.Thm_GlobalTheory_T_selmer_unramified_of_vanish_inertia_generators
 -- name    : GlobalTheory.T.selmer_unramified_of_vanish_inertia_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:28.024644+00:00
 -- url     : https://prove2.me/theorems/8d8ecd70-9971-5e89-9d72-e4d34f4f809f

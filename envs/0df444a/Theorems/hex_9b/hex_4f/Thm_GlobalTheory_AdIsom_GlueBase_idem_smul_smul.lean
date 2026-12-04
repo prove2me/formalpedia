@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4f.Thm_GlobalTheory_AdIsom_GlueBase_idem_smul_smul
 -- name    : GlobalTheory.AdIsom.GlueBase.idem_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:57.596863+00:00
 -- url     : https://prove2.me/theorems/9b4f159c-fab8-54ba-a30d-cd29018897a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1b.Thm_GlobalTheory_HeightDefinite_Generic_exists_frame
 -- name    : GlobalTheory.HeightDefinite.Generic.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:34.160586+00:00
 -- url     : https://prove2.me/theorems/df1bab4a-b739-5923-8960-291988681d48

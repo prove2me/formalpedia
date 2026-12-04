@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_24.Thm_GlobalTheory_HTBasis_exists_dR_frame
 -- name    : GlobalTheory.HTBasis.exists_dR_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:18.597656+00:00
 -- url     : https://prove2.me/theorems/d224fc95-e1ad-5ccc-86e0-714790471f2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_75.Thm_LefebvreLemmas_geo_rademacher_parallelogram
 -- name    : LefebvreLemmas.geo_rademacher_parallelogram
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:32.242541+00:00
 -- url     : https://prove2.me/theorems/3e75217d-8b3e-5d13-8f7d-dfb48740b901

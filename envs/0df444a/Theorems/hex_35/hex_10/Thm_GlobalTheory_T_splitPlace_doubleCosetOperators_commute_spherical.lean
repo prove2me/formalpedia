@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_10.Thm_GlobalTheory_T_splitPlace_doubleCosetOperators_commute_spherical
 -- name    : GlobalTheory.T.splitPlace_doubleCosetOperators_commute_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:00:09.790351+00:00
 -- url     : https://prove2.me/theorems/351040f8-92ba-5f8d-9377-17e057d2d54c

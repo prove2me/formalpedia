@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_60.Thm_GlobalTheory_HasValCong_prod_pow_sub_prod_pow
 -- name    : GlobalTheory.HasValCong.prod_pow_sub_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:17:17.222282+00:00
 -- url     : https://prove2.me/theorems/0560313d-ea87-5315-be43-b92be0c32f0f

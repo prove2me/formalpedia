@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7c.Thm_GlobalTheory_JSW_mk_sum_prod_hsymm_mul_prod_one_sub
 -- name    : GlobalTheory.JSW.mk_sum_prod_hsymm_mul_prod_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:38:02.948735+00:00
 -- url     : https://prove2.me/theorems/c77c94a3-0f35-5cf3-833e-192d93321750

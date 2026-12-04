@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d1.Thm_GlobalTheory_nonempty_level_of_isAlgClosed
 -- name    : GlobalTheory.nonempty_level_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:17:59.488159+00:00
 -- url     : https://prove2.me/theorems/eed1bd7a-6092-5321-a9a4-9ebd46b0421f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_27.Thm_GlobalTheory_IdxHom_ordE_chg
 -- name    : GlobalTheory.IdxHom.ordE_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:34.423723+00:00
 -- url     : https://prove2.me/theorems/4a27c345-c59b-5891-90b9-aef0941041b3

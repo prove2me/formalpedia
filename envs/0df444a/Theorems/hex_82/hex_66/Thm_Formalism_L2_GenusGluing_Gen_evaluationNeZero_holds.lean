@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_66.Thm_Formalism_L2_GenusGluing_Gen_evaluationNeZero_holds
 -- name    : Formalism.L2.GenusGluing.Gen.evaluationNeZero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:19.650489+00:00
 -- url     : https://prove2.me/theorems/82665be1-9640-5e38-8a2d-992e16153820

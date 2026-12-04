@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1b.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_SS_inv
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.SS_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:19.802487+00:00
 -- url     : https://prove2.me/theorems/871bccba-d841-512d-84d6-d3ff377a61d9

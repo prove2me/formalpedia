@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e1.Thm_GlobalTheory_LevelHecke_glE_mul
 -- name    : GlobalTheory.LevelHecke.glE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:50.026692+00:00
 -- url     : https://prove2.me/theorems/c6e1330b-aa52-5282-ae08-1eff7a6d6af0

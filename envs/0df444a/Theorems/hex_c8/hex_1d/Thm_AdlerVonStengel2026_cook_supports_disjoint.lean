@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1d.Thm_AdlerVonStengel2026_cook_supports_disjoint
 -- name    : AdlerVonStengel2026.cook_supports_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:38:40.321811+00:00
 -- url     : https://prove2.me/theorems/c81d1d7c-3482-50d7-9893-4319d2b99295

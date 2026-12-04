@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_aa.Thm_GlobalTheory_Mem_Th_mem_CuspS
 -- name    : GlobalTheory.Mem.Th.mem_CuspS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:35:23.978064+00:00
 -- url     : https://prove2.me/theorems/2faa88e3-0b05-51d4-89e5-283919dfa906

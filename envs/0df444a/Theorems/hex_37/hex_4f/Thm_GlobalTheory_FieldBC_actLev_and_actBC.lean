@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4f.Thm_GlobalTheory_FieldBC_actLev_and_actBC
 -- name    : GlobalTheory.FieldBC.actLev_and_actBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:03:36.414638+00:00
 -- url     : https://prove2.me/theorems/374f4fc9-208b-5292-bc85-8a2913f0a188

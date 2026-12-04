@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1e.Thm_LefebvreLemmas_alg_idempotent_sum_orthogonal
 -- name    : LefebvreLemmas.alg_idempotent_sum_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.653516+00:00
 -- url     : https://prove2.me/theorems/641eed9e-ed55-53f6-9d47-bdb33049a7e6

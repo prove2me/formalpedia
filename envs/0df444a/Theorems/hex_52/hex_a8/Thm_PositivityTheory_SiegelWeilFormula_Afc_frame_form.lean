@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a8.Thm_PositivityTheory_SiegelWeilFormula_Afc_frame_form
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.frame_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:12.959484+00:00
 -- url     : https://prove2.me/theorems/52a85e37-87c3-59bf-9272-8e5c3fc8c4e4

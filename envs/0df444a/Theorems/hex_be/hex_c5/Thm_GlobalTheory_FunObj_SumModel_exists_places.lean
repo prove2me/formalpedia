@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c5.Thm_GlobalTheory_FunObj_SumModel_exists_places
 -- name    : GlobalTheory.FunObj.SumModel.exists_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:53.85771+00:00
 -- url     : https://prove2.me/theorems/bec555d6-12f4-5511-be35-386598fa088c

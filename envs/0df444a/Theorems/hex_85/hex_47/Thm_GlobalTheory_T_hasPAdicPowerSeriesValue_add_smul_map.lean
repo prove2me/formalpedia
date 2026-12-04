@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_47.Thm_GlobalTheory_T_hasPAdicPowerSeriesValue_add_smul_map
 -- name    : GlobalTheory.T.hasPAdicPowerSeriesValue_add_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:02.157828+00:00
 -- url     : https://prove2.me/theorems/85479e9c-86df-56c4-ad56-1c7488f12bbd

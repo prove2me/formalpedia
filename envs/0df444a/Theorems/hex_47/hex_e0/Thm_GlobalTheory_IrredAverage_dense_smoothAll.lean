@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e0.Thm_GlobalTheory_IrredAverage_dense_smoothAll
 -- name    : GlobalTheory.IrredAverage.dense_smoothAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:30.457081+00:00
 -- url     : https://prove2.me/theorems/47e07337-6da0-5b8d-adcd-e6a52e890d06

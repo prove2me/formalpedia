@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_62.Thm_GlobalTheory_BKReal_gal_wA
 -- name    : GlobalTheory.BKReal.gal_wA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:18.069919+00:00
 -- url     : https://prove2.me/theorems/2062f86c-484a-59cf-8840-33e27cfec8eb

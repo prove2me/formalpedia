@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b7.Thm_GlobalTheory_OnCoord_jVx_sub
 -- name    : GlobalTheory.OnCoord.jVx_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:19:39.216716+00:00
 -- url     : https://prove2.me/theorems/33b71182-90c3-54a3-864e-19c65e281d24

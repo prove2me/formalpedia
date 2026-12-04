@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d3.Thm_GlobalTheory_OActFinEt_act_natCast
 -- name    : GlobalTheory.OActFinEt.act_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:03:07.475449+00:00
 -- url     : https://prove2.me/theorems/7ed3de1c-2b57-54b6-9c5b-d2fa25b900b9

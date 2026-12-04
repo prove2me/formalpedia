@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_db.Thm_UpperTheory_V_Ws_X1_slEx
 -- name    : UpperTheory.V.Ws.X1.slEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:07.75424+00:00
 -- url     : https://prove2.me/theorems/0adba88a-42b3-59ad-92cd-7cd149792543

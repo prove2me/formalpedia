@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4b.Thm_GlobalTheory_Hk3_FamModel_nb_congr
 -- name    : GlobalTheory.Hk3.FamModel.nb_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:31.828182+00:00
 -- url     : https://prove2.me/theorems/b24b6409-9550-5e6f-9c86-0d29191606b2

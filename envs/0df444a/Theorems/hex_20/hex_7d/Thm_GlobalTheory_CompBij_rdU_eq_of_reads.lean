@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7d.Thm_GlobalTheory_CompBij_rdU_eq_of_reads
 -- name    : GlobalTheory.CompBij.rdU_eq_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:15:56.845478+00:00
 -- url     : https://prove2.me/theorems/207d4afe-e981-5166-be88-dae2e1139421

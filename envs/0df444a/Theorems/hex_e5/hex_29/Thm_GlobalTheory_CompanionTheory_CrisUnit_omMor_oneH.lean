@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_29.Thm_GlobalTheory_CompanionTheory_CrisUnit_omMor_oneH
 -- name    : GlobalTheory.CompanionTheory.CrisUnit.omMor_oneH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:04.179653+00:00
 -- url     : https://prove2.me/theorems/e529e2c1-8c70-552e-b503-1c7bee550d7e

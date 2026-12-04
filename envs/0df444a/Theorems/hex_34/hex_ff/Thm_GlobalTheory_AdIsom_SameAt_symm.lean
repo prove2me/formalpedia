@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ff.Thm_GlobalTheory_AdIsom_SameAt_symm
 -- name    : GlobalTheory.AdIsom.SameAt.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:34.950906+00:00
 -- url     : https://prove2.me/theorems/34ffcc2f-42a0-545b-8abf-673063d9cd65

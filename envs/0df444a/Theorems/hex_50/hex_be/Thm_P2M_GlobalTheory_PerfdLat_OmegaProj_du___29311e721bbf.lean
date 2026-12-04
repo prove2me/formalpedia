@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_be.Thm_P2M_GlobalTheory_PerfdLat_OmegaProj_du___29311e721bbf
 -- name    : P2M_GlobalTheory_PerfdLat_OmegaProj_du___29311e721bbf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:23.056491+00:00
 -- url     : https://prove2.me/theorems/50beb57d-869f-52bb-8818-ec9feecbe23a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d8.Thm_GlobalTheory_Mem_Pre_level_split_E
 -- name    : GlobalTheory.Mem.Pre.level_split_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:57.355488+00:00
 -- url     : https://prove2.me/theorems/73d8bef5-35c3-5e74-9f8a-6d747fa812bf

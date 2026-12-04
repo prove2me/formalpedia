@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_84.Thm_Formalism_L2_KerInert_MMCoord_translate_theta_coordinates
 -- name    : Formalism.L2.KerInert.MMCoord.translate_theta_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:05.35467+00:00
 -- url     : https://prove2.me/theorems/0884cae5-dd8c-5ec7-94f6-b5930f99503a

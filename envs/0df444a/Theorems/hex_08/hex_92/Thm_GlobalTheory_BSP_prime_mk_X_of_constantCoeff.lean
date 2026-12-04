@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_92.Thm_GlobalTheory_BSP_prime_mk_X_of_constantCoeff
 -- name    : GlobalTheory.BSP.prime_mk_X_of_constantCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:29.591643+00:00
 -- url     : https://prove2.me/theorems/0892a2c6-4f59-5743-bdcc-af33ec73d75d

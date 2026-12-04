@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_98.Thm_GlobalTheory_T_shortThetaValue_complexPoint_eq_classicalTheta
 -- name    : GlobalTheory.T.shortThetaValue_complexPoint_eq_classicalTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:32.905311+00:00
 -- url     : https://prove2.me/theorems/d298ea74-9051-5f2a-9b06-cfdc299e7224

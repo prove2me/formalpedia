@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_44.Thm_GlobalTheory_NewPrimeUnr_vanish
 -- name    : GlobalTheory.NewPrimeUnr.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:07:36.057989+00:00
 -- url     : https://prove2.me/theorems/13441bbb-7ab6-5dae-aa78-f5377834d0cc

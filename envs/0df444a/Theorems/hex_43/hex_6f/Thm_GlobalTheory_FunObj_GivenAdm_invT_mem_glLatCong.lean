@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6f.Thm_GlobalTheory_FunObj_GivenAdm_invT_mem_glLatCong
 -- name    : GlobalTheory.FunObj.GivenAdm.invT_mem_glLatCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:17:27.5621+00:00
 -- url     : https://prove2.me/theorems/436fa429-501a-5d29-a3dd-ed8104976488

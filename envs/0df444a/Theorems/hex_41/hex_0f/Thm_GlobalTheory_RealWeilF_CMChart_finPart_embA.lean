@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0f.Thm_GlobalTheory_RealWeilF_CMChart_finPart_embA
 -- name    : GlobalTheory.RealWeilF.CMChart.finPart_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:17.422496+00:00
 -- url     : https://prove2.me/theorems/410f57a0-40d6-5fe2-b086-dbfd02cc9db7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_91.Thm_Formalism_L2_SG_Pf_VolPinAsm_coef_efr
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.coef_efr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:10.83332+00:00
 -- url     : https://prove2.me/theorems/a8918bfc-a968-5a01-932d-66d2f5704338

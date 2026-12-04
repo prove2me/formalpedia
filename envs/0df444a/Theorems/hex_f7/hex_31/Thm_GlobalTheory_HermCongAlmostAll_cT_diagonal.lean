@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_31.Thm_GlobalTheory_HermCongAlmostAll_cT_diagonal
 -- name    : GlobalTheory.HermCongAlmostAll.cT_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:37:21.942688+00:00
 -- url     : https://prove2.me/theorems/f7318155-017a-5a66-87e7-44e479a687ed

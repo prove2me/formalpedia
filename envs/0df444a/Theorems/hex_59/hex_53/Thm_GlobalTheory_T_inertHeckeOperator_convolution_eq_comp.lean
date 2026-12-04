@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_53.Thm_GlobalTheory_T_inertHeckeOperator_convolution_eq_comp
 -- name    : GlobalTheory.T.inertHeckeOperator_convolution_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:40.130637+00:00
 -- url     : https://prove2.me/theorems/59533eb9-5a7c-5d46-b25f-ebc1303467a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_00.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_span_locFam
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.span_locFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:09:12.996751+00:00
 -- url     : https://prove2.me/theorems/11009f2a-5375-5617-9486-97ba26972a29

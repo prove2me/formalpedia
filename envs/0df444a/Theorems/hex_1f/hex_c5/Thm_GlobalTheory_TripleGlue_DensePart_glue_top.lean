@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c5.Thm_GlobalTheory_TripleGlue_DensePart_glue_top
 -- name    : GlobalTheory.TripleGlue.DensePart.glue_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:43:04.653966+00:00
 -- url     : https://prove2.me/theorems/1fc5eb2c-358a-5f09-8ae4-134c90c96cb2

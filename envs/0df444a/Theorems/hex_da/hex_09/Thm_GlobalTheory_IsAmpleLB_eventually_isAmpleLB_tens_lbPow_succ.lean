@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_09.Thm_GlobalTheory_IsAmpleLB_eventually_isAmpleLB_tens_lbPow_succ
 -- name    : GlobalTheory.IsAmpleLB.eventually_isAmpleLB_tens_lbPow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:32.842156+00:00
 -- url     : https://prove2.me/theorems/da095e69-23c0-5b32-96c9-a89407d87bab

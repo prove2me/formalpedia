@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f2.Thm_GlobalTheory_JSW_SpanModel_mspan_ne_bot
 -- name    : GlobalTheory.JSW.SpanModel.mspan_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:44.26149+00:00
 -- url     : https://prove2.me/theorems/02f2f9cf-62c9-569e-a037-1401622e8311

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e1.Thm_GlobalTheory_T_exists_additive_weightPoints_of_torusTower
 -- name    : GlobalTheory.T.exists_additive_weightPoints_of_torusTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:07.17063+00:00
 -- url     : https://prove2.me/theorems/d5e13a12-afe2-529a-944b-eeea703b5092

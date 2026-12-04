@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b2.Thm_PositivityTheory_RgGu_NR_BoundB_modulus_scalar_block
 -- name    : PositivityTheory.RgGu.NR.BoundB.modulus_scalar_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:09:40.953495+00:00
 -- url     : https://prove2.me/theorems/29b20179-23c2-584c-9755-6d6b88c86b98

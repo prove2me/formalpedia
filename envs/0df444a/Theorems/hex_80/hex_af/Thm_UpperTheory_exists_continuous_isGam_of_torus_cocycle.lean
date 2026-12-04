@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_af.Thm_UpperTheory_exists_continuous_isGam_of_torus_cocycle
 -- name    : UpperTheory.exists_continuous_isGam_of_torus_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:44:09.388627+00:00
 -- url     : https://prove2.me/theorems/80af710d-b7f6-54f3-8750-57725215dca2

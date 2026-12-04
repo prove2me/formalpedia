@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_72.Thm_GlobalTheory_HTPlaceLeaf_place_eq
 -- name    : GlobalTheory.HTPlaceLeaf.place_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:13:28.196622+00:00
 -- url     : https://prove2.me/theorems/0a729ae5-db87-5287-b740-b84ef6714b6a

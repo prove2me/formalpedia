@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_19.Thm_P2M_GlobalTheory_JacFactor_exists_map_jac__a4c3b4c7594f
 -- name    : P2M_GlobalTheory_JacFactor_exists_map_jac__a4c3b4c7594f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:43.469723+00:00
 -- url     : https://prove2.me/theorems/1e19103c-7f34-5b0f-aa3d-132460e018f1

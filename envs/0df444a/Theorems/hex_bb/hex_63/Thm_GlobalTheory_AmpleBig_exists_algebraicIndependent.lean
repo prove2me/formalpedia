@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_GlobalTheory_AmpleBig_exists_algebraicIndependent
 -- name    : GlobalTheory.AmpleBig.exists_algebraicIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:44.272484+00:00
 -- url     : https://prove2.me/theorems/bb63e547-0763-5657-9c10-c891671133f2

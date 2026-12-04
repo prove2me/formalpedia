@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_80.Thm_GlobalTheory_T_pointwise_norm_section_eq_flagDomain_norm
 -- name    : GlobalTheory.T.pointwise_norm_section_eq_flagDomain_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:07:54.330459+00:00
 -- url     : https://prove2.me/theorems/838065b2-5e24-5a85-bbe0-bceccd44f2c1

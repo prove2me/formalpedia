@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_GlobalTheory_CommonReps_mem_twO_zero
 -- name    : GlobalTheory.CommonReps.mem_twO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:29.800936+00:00
 -- url     : https://prove2.me/theorems/4fbdec05-fabc-5987-a682-1bc636c6b99d

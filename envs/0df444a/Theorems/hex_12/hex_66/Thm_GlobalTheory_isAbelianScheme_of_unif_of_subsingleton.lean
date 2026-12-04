@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_66.Thm_GlobalTheory_isAbelianScheme_of_unif_of_subsingleton
 -- name    : GlobalTheory.isAbelianScheme_of_unif_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:10:34.575689+00:00
 -- url     : https://prove2.me/theorems/1266b9c5-bb51-5bbc-9267-8315b930a88a

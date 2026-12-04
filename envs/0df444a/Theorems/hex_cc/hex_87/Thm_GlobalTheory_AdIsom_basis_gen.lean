@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_GlobalTheory_AdIsom_basis_gen
 -- name    : GlobalTheory.AdIsom.basis_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:55.177371+00:00
 -- url     : https://prove2.me/theorems/cc87ce17-f551-5c3e-9940-0e7ed86138b9

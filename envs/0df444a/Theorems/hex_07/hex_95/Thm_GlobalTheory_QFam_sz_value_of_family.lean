@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_QFam_sz_value_of_family
 -- name    : GlobalTheory.QFam.sz_value_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:59:21.661035+00:00
 -- url     : https://prove2.me/theorems/07959feb-53cd-5c2f-8180-c6172ee65206

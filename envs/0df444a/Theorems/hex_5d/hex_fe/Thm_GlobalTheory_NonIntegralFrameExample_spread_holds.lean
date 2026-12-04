@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fe.Thm_GlobalTheory_NonIntegralFrameExample_spread_holds
 -- name    : GlobalTheory.NonIntegralFrameExample.spread_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:41:36.228881+00:00
 -- url     : https://prove2.me/theorems/5dfe5707-e6bf-59aa-935d-260cb693a0ea

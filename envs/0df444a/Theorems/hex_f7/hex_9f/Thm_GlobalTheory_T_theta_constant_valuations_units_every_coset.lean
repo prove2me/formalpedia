@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9f.Thm_GlobalTheory_T_theta_constant_valuations_units_every_coset
 -- name    : GlobalTheory.T.theta_constant_valuations_units_every_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:18:09.725163+00:00
 -- url     : https://prove2.me/theorems/f79f18f0-f7c3-5560-bf24-9c775f2d47b6

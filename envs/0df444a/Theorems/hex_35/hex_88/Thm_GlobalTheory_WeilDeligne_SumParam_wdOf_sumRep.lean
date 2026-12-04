@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_88.Thm_GlobalTheory_WeilDeligne_SumParam_wdOf_sumRep
 -- name    : GlobalTheory.WeilDeligne.SumParam.wdOf_sumRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:31.381097+00:00
 -- url     : https://prove2.me/theorems/358827c7-a5ac-5cfb-822c-bdfdb68f8394

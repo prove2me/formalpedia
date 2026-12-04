@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DefiniteUnitaryAction_pairAt_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DefiniteUnitaryAction.pairAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:14.167489+00:00
 -- url     : https://prove2.me/theorems/b82547f8-5c84-5b57-8e65-b88ebf5740b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7d.Thm_GlobalTheory_VolPoly_exists_homogeneous_vol
 -- name    : GlobalTheory.VolPoly.exists_homogeneous_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:50:59.479572+00:00
 -- url     : https://prove2.me/theorems/a77db4ad-9db9-5a02-8d70-ef632c32f30e

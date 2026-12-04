@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bb.Thm_GlobalTheory_LieEigenspaceFinrank_comb_iff
 -- name    : GlobalTheory.LieEigenspaceFinrank.comb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:31:26.148556+00:00
 -- url     : https://prove2.me/theorems/27bb14a6-802c-5a81-916b-e7792c2441e3

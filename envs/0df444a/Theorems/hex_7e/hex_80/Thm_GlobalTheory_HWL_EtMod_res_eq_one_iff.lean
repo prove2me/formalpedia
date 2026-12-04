@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_80.Thm_GlobalTheory_HWL_EtMod_res_eq_one_iff
 -- name    : GlobalTheory.HWL.EtMod.res_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:48:18.516858+00:00
 -- url     : https://prove2.me/theorems/7e80e919-a1d0-5de0-bcfb-214fae4bb0ae

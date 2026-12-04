@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4b.Thm_GlobalTheory_HeightCounting_FormsStep_formsExport_eq
 -- name    : GlobalTheory.HeightCounting.FormsStep.formsExport_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:45.644483+00:00
 -- url     : https://prove2.me/theorems/ed4b366c-5cb2-5f99-863d-a29f8e4c208a

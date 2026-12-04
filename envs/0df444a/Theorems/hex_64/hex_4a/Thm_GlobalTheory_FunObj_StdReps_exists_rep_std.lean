@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4a.Thm_GlobalTheory_FunObj_StdReps_exists_rep_std
 -- name    : GlobalTheory.FunObj.StdReps.exists_rep_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:01:04.830653+00:00
 -- url     : https://prove2.me/theorems/644a4a94-2826-5d3d-b575-043f8e2eb3fe

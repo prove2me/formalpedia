@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f0.Thm_GlobalTheory_PlaneCartan_map_star_mul
 -- name    : GlobalTheory.PlaneCartan.map_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:13.008272+00:00
 -- url     : https://prove2.me/theorems/36f0f3bc-fdc9-5f2e-9d5f-e14adca37170

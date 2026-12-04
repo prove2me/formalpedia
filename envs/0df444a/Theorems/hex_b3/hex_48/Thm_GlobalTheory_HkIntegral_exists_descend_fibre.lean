@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_48.Thm_GlobalTheory_HkIntegral_exists_descend_fibre
 -- name    : GlobalTheory.HkIntegral.exists_descend_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:19.429822+00:00
 -- url     : https://prove2.me/theorems/b3480a45-cbf0-5982-865f-4363bb371d01

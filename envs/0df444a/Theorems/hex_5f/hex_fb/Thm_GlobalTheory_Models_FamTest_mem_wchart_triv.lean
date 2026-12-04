@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fb.Thm_GlobalTheory_Models_FamTest_mem_wchart_triv
 -- name    : GlobalTheory.Models.FamTest.mem_wchart_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:05.60501+00:00
 -- url     : https://prove2.me/theorems/5ffb7b13-a0ac-5992-88f5-375f39161cf8

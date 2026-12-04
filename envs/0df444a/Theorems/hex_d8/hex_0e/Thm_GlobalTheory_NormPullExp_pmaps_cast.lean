@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0e.Thm_GlobalTheory_NormPullExp_pmaps_cast
 -- name    : GlobalTheory.NormPullExp.pmaps_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:30.614547+00:00
 -- url     : https://prove2.me/theorems/d80eaebe-878e-5a29-8aa7-b324826f378b

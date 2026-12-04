@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_GlobalTheory_NewPrimeRel_tame_rel
 -- name    : GlobalTheory.NewPrimeRel.tame_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:24.690266+00:00
 -- url     : https://prove2.me/theorems/2d850ea1-a192-5261-91db-3bdde8bae624

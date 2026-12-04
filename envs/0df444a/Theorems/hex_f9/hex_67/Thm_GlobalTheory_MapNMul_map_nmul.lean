@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_67.Thm_GlobalTheory_MapNMul_map_nmul
 -- name    : GlobalTheory.MapNMul.map_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:13:50.220458+00:00
 -- url     : https://prove2.me/theorems/f9678aef-1381-5829-8367-634d00cffcf8

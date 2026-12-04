@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c5.Thm_GlobalTheory_Core_Rk_kerIncl_of_tower
 -- name    : GlobalTheory.Core.Rk.kerIncl_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:25.911735+00:00
 -- url     : https://prove2.me/theorems/71c57845-2f15-5181-8b03-72eeffc59792

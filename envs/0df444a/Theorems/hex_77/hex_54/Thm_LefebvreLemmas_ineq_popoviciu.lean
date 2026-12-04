@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_54.Thm_LefebvreLemmas_ineq_popoviciu
 -- name    : LefebvreLemmas.ineq_popoviciu
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:05.605779+00:00
 -- url     : https://prove2.me/theorems/7754fe48-60a9-538c-b83d-5a586687459c

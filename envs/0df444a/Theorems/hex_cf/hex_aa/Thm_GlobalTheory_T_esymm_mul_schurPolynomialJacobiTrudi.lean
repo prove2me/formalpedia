@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_aa.Thm_GlobalTheory_T_esymm_mul_schurPolynomialJacobiTrudi
 -- name    : GlobalTheory.T.esymm_mul_schurPolynomialJacobiTrudi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:48.868479+00:00
 -- url     : https://prove2.me/theorems/cfaa7be9-9490-58fb-9f4b-aa098bc4a722

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b3.Thm_GlobalTheory_Mem_Th_mem_KfinS
 -- name    : GlobalTheory.Mem.Th.mem_KfinS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:35:33.635203+00:00
 -- url     : https://prove2.me/theorems/fcb3f082-0167-558e-84d6-9f526e8cc9bf

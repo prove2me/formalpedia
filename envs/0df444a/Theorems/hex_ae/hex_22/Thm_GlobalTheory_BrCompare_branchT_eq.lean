@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_22.Thm_GlobalTheory_BrCompare_branchT_eq
 -- name    : GlobalTheory.BrCompare.branchT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:37:19.680758+00:00
 -- url     : https://prove2.me/theorems/ae22af12-a1c1-5cc5-a65d-922d4bf7ac43

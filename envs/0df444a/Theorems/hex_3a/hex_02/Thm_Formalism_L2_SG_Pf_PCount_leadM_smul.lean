@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_02.Thm_Formalism_L2_SG_Pf_PCount_leadM_smul
 -- name    : Formalism.L2.SG.Pf.PCount.leadM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:19:22.009688+00:00
 -- url     : https://prove2.me/theorems/3a02ce0d-c8e9-5274-870e-eaf0b7e4709e

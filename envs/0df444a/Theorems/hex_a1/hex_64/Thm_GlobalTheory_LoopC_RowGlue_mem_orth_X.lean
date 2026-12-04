@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_64.Thm_GlobalTheory_LoopC_RowGlue_mem_orth_X
 -- name    : GlobalTheory.LoopC.RowGlue.mem_orth_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:40.29574+00:00
 -- url     : https://prove2.me/theorems/a16424f9-1fe0-540a-aa51-f552fda44251

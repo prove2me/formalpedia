@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_91.Thm_GlobalTheory_LocOver_ZStep_eichG_hR
 -- name    : GlobalTheory.LocOver.ZStep.eichG_hR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:07.96624+00:00
 -- url     : https://prove2.me/theorems/c3917c8e-8f89-4937-98be-a5c5eafda7f3

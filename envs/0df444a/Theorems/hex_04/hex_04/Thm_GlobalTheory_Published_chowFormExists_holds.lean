@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_04.Thm_GlobalTheory_Published_chowFormExists_holds
 -- name    : GlobalTheory.Published.chowFormExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:27.521234+00:00
 -- url     : https://prove2.me/theorems/0404183f-6571-5779-b67d-c937a17cb59e

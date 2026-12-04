@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9c.Thm_GlobalTheory_EtaleCompletionLift_existsUnique_lift_of_isEtaleCompletion
 -- name    : GlobalTheory.EtaleCompletionLift.existsUnique_lift_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:41:44.087336+00:00
 -- url     : https://prove2.me/theorems/d39c3ec2-a0db-5964-888f-332d6ff31664

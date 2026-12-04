@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b7.Thm_GlobalTheory_PMon_Ram_jumpSum_eq_sum_range
 -- name    : GlobalTheory.PMon.Ram.jumpSum_eq_sum_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:44.32317+00:00
 -- url     : https://prove2.me/theorems/a8b7ac2b-ab23-5cd9-9993-ff89bb6aa67c

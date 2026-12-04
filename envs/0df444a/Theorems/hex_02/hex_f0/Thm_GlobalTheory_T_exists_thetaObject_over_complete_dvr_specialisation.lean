@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f0.Thm_GlobalTheory_T_exists_thetaObject_over_complete_dvr_specialisation
 -- name    : GlobalTheory.T.exists_thetaObject_over_complete_dvr_specialisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:49.503151+00:00
 -- url     : https://prove2.me/theorems/02f0bce8-9bdc-5dc3-bc59-6b8969cef099

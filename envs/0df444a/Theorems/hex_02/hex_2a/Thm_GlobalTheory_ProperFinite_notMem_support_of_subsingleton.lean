@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2a.Thm_GlobalTheory_ProperFinite_notMem_support_of_subsingleton
 -- name    : GlobalTheory.ProperFinite.notMem_support_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:05.012481+00:00
 -- url     : https://prove2.me/theorems/022accea-92e2-58b8-bfb9-6e399241cb60

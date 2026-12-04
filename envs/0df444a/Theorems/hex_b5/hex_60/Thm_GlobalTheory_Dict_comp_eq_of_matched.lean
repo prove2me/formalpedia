@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_60.Thm_GlobalTheory_Dict_comp_eq_of_matched
 -- name    : GlobalTheory.Dict.comp_eq_of_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:04.654186+00:00
 -- url     : https://prove2.me/theorems/b560ed58-16cd-587c-bd9a-67c8c52896b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_PI_IwaMeasEx_Wau_Cpt_bound_K
 -- name    : PI.IwaMeasEx.Wau.Cpt.bound_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:35:42.895388+00:00
 -- url     : https://prove2.me/theorems/7d9f1ba3-2f63-5ef9-921c-d4fb6e518d3c

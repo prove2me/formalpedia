@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bf.Thm_GlobalTheory_PeakWeight_one_le_card
 -- name    : GlobalTheory.PeakWeight.one_le_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:43:02.925148+00:00
 -- url     : https://prove2.me/theorems/e5bfdc9d-0815-534f-8191-3c0e3e0f3e66

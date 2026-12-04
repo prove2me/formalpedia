@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_38.Thm_GlobalTheory_JetPoint_ptEval_subD
 -- name    : GlobalTheory.JetPoint.ptEval_subD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:53.170115+00:00
 -- url     : https://prove2.me/theorems/67382365-737d-5cfd-8938-01728abcaa18

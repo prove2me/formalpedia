@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3f.Thm_LefebvreLemmas_alg_trace_sq_le_card_mul_frobenius
 -- name    : LefebvreLemmas.alg_trace_sq_le_card_mul_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.63253+00:00
 -- url     : https://prove2.me/theorems/df3f3a51-7894-5511-8a70-2fed6b918ca6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f7.Thm_GlobalTheory_TwistAbove_twist_above
 -- name    : GlobalTheory.TwistAbove.twist_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:37:17.697224+00:00
 -- url     : https://prove2.me/theorems/61f7f99d-0e76-5fcc-b979-11d04ec25639

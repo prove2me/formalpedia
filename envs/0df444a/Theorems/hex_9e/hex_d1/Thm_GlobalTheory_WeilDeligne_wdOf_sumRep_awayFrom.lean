@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d1.Thm_GlobalTheory_WeilDeligne_wdOf_sumRep_awayFrom
 -- name    : GlobalTheory.WeilDeligne.wdOf_sumRep_awayFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:14.821733+00:00
 -- url     : https://prove2.me/theorems/9ed1b4da-bfed-5a7f-8a8f-2b549a38a54d

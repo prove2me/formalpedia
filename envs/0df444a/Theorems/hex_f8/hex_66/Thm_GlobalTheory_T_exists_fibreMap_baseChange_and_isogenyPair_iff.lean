@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_66.Thm_GlobalTheory_T_exists_fibreMap_baseChange_and_isogenyPair_iff
 -- name    : GlobalTheory.T.exists_fibreMap_baseChange_and_isogenyPair_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:30.709883+00:00
 -- url     : https://prove2.me/theorems/f86666a4-8809-5112-b74d-6fef2db3fdcb

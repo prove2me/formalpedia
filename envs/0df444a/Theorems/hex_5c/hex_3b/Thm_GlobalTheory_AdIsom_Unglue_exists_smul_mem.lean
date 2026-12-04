@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3b.Thm_GlobalTheory_AdIsom_Unglue_exists_smul_mem
 -- name    : GlobalTheory.AdIsom.Unglue.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:29.648074+00:00
 -- url     : https://prove2.me/theorems/5c3bff96-17c8-5382-a737-d8f33487fa71

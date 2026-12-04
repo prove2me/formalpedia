@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0e.Thm_GlobalTheory_IdNF_aaF_inv
 -- name    : GlobalTheory.IdNF.aaF_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:18.637635+00:00
 -- url     : https://prove2.me/theorems/880e5805-2bb3-5c55-a7c1-df09d7054e45

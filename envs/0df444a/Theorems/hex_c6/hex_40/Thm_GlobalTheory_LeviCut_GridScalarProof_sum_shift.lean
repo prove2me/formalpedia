@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_40.Thm_GlobalTheory_LeviCut_GridScalarProof_sum_shift
 -- name    : GlobalTheory.LeviCut.GridScalarProof.sum_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:29.43123+00:00
 -- url     : https://prove2.me/theorems/c640485a-f04f-5e50-94ff-4095f99b287e

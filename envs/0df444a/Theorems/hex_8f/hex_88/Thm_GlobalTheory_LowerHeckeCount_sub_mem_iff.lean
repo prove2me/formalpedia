@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_GlobalTheory_LowerHeckeCount_sub_mem_iff
 -- name    : GlobalTheory.LowerHeckeCount.sub_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:17.244565+00:00
 -- url     : https://prove2.me/theorems/8f88af97-6e7d-54ce-a6d0-f3e5c5362db4

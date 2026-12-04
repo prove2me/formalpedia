@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_11.Thm_GlobalTheory_FrameCongOpen_exists_open_cong
 -- name    : GlobalTheory.FrameCongOpen.exists_open_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:07:11.211993+00:00
 -- url     : https://prove2.me/theorems/8511ebb2-8fba-5121-862b-635efe5caa75

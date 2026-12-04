@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a8.Thm_GlobalTheory_QLog_KLift_swap_zero
 -- name    : GlobalTheory.QLog.KLift.swap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:02.851582+00:00
 -- url     : https://prove2.me/theorems/08a8cdb2-a18e-5936-9308-b7d15ab0b089

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_original_positive_clock_zero_vanishing_stochastic_envelope
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T06:50:20.085113+00:00
 -- url     : https://prove2.me/submissions/278bdd47-8dcb-49e0-930c-0119740f407b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_57.hex_03.Thm_AvramDividend_Classical_avram_p4_f4_original_gaussian_small_large_jump_stopped_components_zero_clock
 import Mathlib

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c2.Thm_GlobalTheory_CommonReps_smul_mem_twO_of
 -- name    : GlobalTheory.CommonReps.smul_mem_twO_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:55.563587+00:00
 -- url     : https://prove2.me/theorems/e3c21172-34e6-5b03-9e7a-2d84ce4bcfea

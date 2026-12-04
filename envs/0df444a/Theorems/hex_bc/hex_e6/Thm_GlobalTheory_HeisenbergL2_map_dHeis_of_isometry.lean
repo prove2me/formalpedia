@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_GlobalTheory_HeisenbergL2_map_dHeis_of_isometry
 -- name    : GlobalTheory.HeisenbergL2.map_dHeis_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:14.674651+00:00
 -- url     : https://prove2.me/theorems/bce65a28-7ab2-5e6a-ba03-8287489ae4f3

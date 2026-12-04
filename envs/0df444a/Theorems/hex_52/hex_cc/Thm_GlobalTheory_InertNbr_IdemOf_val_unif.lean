@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cc.Thm_GlobalTheory_InertNbr_IdemOf_val_unif
 -- name    : GlobalTheory.InertNbr.IdemOf.val_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:12.580808+00:00
 -- url     : https://prove2.me/theorems/52cc2eaa-a78c-558f-b71e-f3c05389fe90

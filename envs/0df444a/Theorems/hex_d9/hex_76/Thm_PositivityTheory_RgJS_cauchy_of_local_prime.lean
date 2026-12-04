@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_PositivityTheory_RgJS_cauchy_of_local_prime
 -- name    : PositivityTheory.RgJS.cauchy_of_local_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:20.624513+00:00
 -- url     : https://prove2.me/theorems/d97633a1-aff5-50c8-aa66-8cefba82abe8

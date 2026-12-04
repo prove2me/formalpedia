@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_91.Thm_GlobalTheory_FlagTan_val_frBor
 -- name    : GlobalTheory.FlagTan.val_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:44:59.090197+00:00
 -- url     : https://prove2.me/theorems/d791b62b-a5a9-5215-8a01-3b43a99ab32f

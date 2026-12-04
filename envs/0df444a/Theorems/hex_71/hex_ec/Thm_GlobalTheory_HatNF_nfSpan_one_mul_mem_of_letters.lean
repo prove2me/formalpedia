@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ec.Thm_GlobalTheory_HatNF_nfSpan_one_mul_mem_of_letters
 -- name    : GlobalTheory.HatNF.nfSpan_one_mul_mem_of_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:20:37.286916+00:00
 -- url     : https://prove2.me/theorems/71ec84e6-cf99-58cc-98fb-e6d9a3b0add4

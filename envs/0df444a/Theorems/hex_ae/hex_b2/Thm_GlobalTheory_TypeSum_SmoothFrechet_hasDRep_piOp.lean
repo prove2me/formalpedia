@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b2.Thm_GlobalTheory_TypeSum_SmoothFrechet_hasDRep_piOp
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.hasDRep_piOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:35.316622+00:00
 -- url     : https://prove2.me/theorems/aeb2dd62-8238-53b1-b39f-5401ed16689f

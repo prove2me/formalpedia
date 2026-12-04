@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_38.Thm_GlobalTheory_EtC_IntAcyc_acycF_of_isIntegral
 -- name    : GlobalTheory.EtC.IntAcyc.acycF_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:42:02.299575+00:00
 -- url     : https://prove2.me/theorems/b738a93f-10bd-5faf-9277-cde76e2bb0ba

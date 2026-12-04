@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8a.Thm_GroundTheory_Global_HeckeCharacter_tendsto_sub_mul_continuedLFunction_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.tendsto_sub_mul_continuedLFunction_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:59.720421+00:00
 -- url     : https://prove2.me/theorems/b08a5c82-3551-5405-91de-f3a7703092a6

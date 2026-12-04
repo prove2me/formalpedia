@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9f.Thm_GlobalTheory_ZH_TestVal_val_theta
 -- name    : GlobalTheory.ZH.TestVal.val_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:19:47.684161+00:00
 -- url     : https://prove2.me/theorems/029f8376-2ebe-5bb7-822b-a69c4c87e83f

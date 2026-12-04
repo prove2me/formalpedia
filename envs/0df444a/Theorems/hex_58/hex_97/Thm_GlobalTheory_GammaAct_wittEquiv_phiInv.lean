@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_97.Thm_GlobalTheory_GammaAct_wittEquiv_phiInv
 -- name    : GlobalTheory.GammaAct.wittEquiv_phiInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:56:54.96121+00:00
 -- url     : https://prove2.me/theorems/58977ccc-4f9c-5714-8fa5-20c9b7974e44

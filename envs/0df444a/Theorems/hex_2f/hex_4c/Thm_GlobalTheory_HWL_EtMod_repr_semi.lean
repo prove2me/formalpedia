@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4c.Thm_GlobalTheory_HWL_EtMod_repr_semi
 -- name    : GlobalTheory.HWL.EtMod.repr_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:51:02.30831+00:00
 -- url     : https://prove2.me/theorems/2f4ca106-cdfb-51d9-b209-1bb983e35670

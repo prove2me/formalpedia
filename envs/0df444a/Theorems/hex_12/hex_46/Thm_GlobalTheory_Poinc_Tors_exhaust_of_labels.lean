@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_46.Thm_GlobalTheory_Poinc_Tors_exhaust_of_labels
 -- name    : GlobalTheory.Poinc.Tors.exhaust_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:57:07.425321+00:00
 -- url     : https://prove2.me/theorems/1246619a-9a91-5ba5-bfd7-3598cd47e1e5

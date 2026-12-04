@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f9.Thm_GlobalTheory_AdIsom_inc_mem_iff
 -- name    : GlobalTheory.AdIsom.inc_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:51:14.149578+00:00
 -- url     : https://prove2.me/theorems/c2f93ad4-dcb8-59fa-8533-8f9b2c62e8bb

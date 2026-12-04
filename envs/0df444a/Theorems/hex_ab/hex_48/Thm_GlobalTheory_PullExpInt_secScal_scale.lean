@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_48.Thm_GlobalTheory_PullExpInt_secScal_scale
 -- name    : GlobalTheory.PullExpInt.secScal_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:42:59.253677+00:00
 -- url     : https://prove2.me/theorems/ab489ff2-4f1a-5d07-83c8-4c768a9df19a

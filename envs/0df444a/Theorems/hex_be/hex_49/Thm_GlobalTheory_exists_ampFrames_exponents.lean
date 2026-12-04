@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_49.Thm_GlobalTheory_exists_ampFrames_exponents
 -- name    : GlobalTheory.exists_ampFrames_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:13.520789+00:00
 -- url     : https://prove2.me/theorems/be491299-8b03-5d70-a82f-5c449b0911da

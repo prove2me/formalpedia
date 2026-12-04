@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c8.Thm_GlobalTheory_LatSplit_form_gen_span
 -- name    : GlobalTheory.LatSplit.form_gen_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:51.173483+00:00
 -- url     : https://prove2.me/theorems/08c807fb-3641-5828-a88c-4f91f7ed58b2

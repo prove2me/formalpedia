@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d6.Thm_GlobalTheory_HeckePointLaw_isEigAt_iff
 -- name    : GlobalTheory.HeckePointLaw.isEigAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:46.25408+00:00
 -- url     : https://prove2.me/theorems/55d664bd-8cae-55e2-8121-d755859281dd

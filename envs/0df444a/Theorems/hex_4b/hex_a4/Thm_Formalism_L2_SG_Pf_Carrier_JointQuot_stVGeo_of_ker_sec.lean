@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a4.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stVGeo_of_ker_sec
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stVGeo_of_ker_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:40:51.001392+00:00
 -- url     : https://prove2.me/theorems/4ba435df-e0c0-5730-b9e8-84601c77a2b3

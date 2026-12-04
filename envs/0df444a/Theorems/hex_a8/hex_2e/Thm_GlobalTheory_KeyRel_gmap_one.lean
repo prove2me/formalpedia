@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2e.Thm_GlobalTheory_KeyRel_gmap_one
 -- name    : GlobalTheory.KeyRel.gmap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:50.155579+00:00
 -- url     : https://prove2.me/theorems/a82e0754-5f0f-5138-9f83-a1f1492c69c9

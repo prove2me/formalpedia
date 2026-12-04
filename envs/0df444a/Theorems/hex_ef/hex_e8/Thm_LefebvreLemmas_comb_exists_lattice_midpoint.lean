@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e8.Thm_LefebvreLemmas_comb_exists_lattice_midpoint
 -- name    : LefebvreLemmas.comb_exists_lattice_midpoint
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.397708+00:00
 -- url     : https://prove2.me/theorems/efe85f99-600b-5e1b-a28d-82ef0f546b7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_28.Thm_GlobalTheory_conjTranspose_exp_mul_sign_mul_exp_submatrix_logDet_and_signature
 -- name    : GlobalTheory.conjTranspose_exp_mul_sign_mul_exp_submatrix_logDet_and_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:44:24.375962+00:00
 -- url     : https://prove2.me/theorems/3a28b99e-671e-4611-949f-0ebcf8235216

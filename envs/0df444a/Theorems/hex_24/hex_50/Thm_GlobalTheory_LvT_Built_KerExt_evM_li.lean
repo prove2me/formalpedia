@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_50.Thm_GlobalTheory_LvT_Built_KerExt_evM_li
 -- name    : GlobalTheory.LvT.Built.KerExt.evM_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:24.42157+00:00
 -- url     : https://prove2.me/theorems/2450c47a-c205-5629-bc52-e89683d50a0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e0.Thm_GlobalTheory_FamRep_tMap_affine
 -- name    : GlobalTheory.FamRep.tMap_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:49.169734+00:00
 -- url     : https://prove2.me/theorems/d3e0341b-1d0b-58d6-96d3-9d8700f5f3fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6d.Thm_GlobalTheory_SiegelNearby_exists_etale_sqrt
 -- name    : GlobalTheory.SiegelNearby.exists_etale_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:15:36.385705+00:00
 -- url     : https://prove2.me/theorems/2a6d2efe-c6f5-5882-a0d6-2a46b6d002a4

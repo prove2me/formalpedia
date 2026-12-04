@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c6.Thm_GlobalTheory_InvRatFun_eq_C_mul_of_fixed
 -- name    : GlobalTheory.InvRatFun.eq_C_mul_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:41.704636+00:00
 -- url     : https://prove2.me/theorems/0bc62593-8f06-59e7-af97-52d20de3d520

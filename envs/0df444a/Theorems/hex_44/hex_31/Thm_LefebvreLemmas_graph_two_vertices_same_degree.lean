@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_31.Thm_LefebvreLemmas_graph_two_vertices_same_degree
 -- name    : LefebvreLemmas.graph_two_vertices_same_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:43.684611+00:00
 -- url     : https://prove2.me/theorems/4431cf9c-95b3-515b-a436-99bfbb597b02

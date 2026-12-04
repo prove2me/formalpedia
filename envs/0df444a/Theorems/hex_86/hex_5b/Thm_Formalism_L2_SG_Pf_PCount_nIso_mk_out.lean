@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5b.Thm_Formalism_L2_SG_Pf_PCount_nIso_mk_out
 -- name    : Formalism.L2.SG.Pf.PCount.nIso_mk_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:35.639668+00:00
 -- url     : https://prove2.me/theorems/865b14fc-739f-5bad-a359-7d5c2fd1e4b3

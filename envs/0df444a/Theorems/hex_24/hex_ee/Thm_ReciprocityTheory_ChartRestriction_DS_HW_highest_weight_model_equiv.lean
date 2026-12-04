@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ee.Thm_ReciprocityTheory_ChartRestriction_DS_HW_highest_weight_model_equiv
 -- name    : ReciprocityTheory.ChartRestriction.DS.HW.highest_weight_model_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:00:06.066911+00:00
 -- url     : https://prove2.me/theorems/24ee1580-ae04-421c-a452-336304ae643f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_82.Thm_TaoFivePrimes_mawia_reciprocal_sum_bound
 -- name    : TaoFivePrimes.mawia_reciprocal_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-24T15:36:16.183128+00:00
 -- url     : https://prove2.me/theorems/a182289a-f875-49fa-b946-9402fe0a3503

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_aa.Thm_GlobalTheory_GeoActRoad_levelLiftsExist_gridVertexSpaces
 -- name    : GlobalTheory.GeoActRoad.levelLiftsExist_gridVertexSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:01:37.673851+00:00
 -- url     : https://prove2.me/theorems/6baa9d55-567f-5757-bcde-163b13da4c50

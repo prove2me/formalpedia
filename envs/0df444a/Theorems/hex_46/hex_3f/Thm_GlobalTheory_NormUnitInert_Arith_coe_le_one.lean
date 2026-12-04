@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3f.Thm_GlobalTheory_NormUnitInert_Arith_coe_le_one
 -- name    : GlobalTheory.NormUnitInert.Arith.coe_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:12.897481+00:00
 -- url     : https://prove2.me/theorems/463fe77f-7514-53a4-95b9-f0622a476cc6

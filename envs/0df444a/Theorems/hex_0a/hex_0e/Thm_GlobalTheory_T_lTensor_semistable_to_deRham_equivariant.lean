@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0e.Thm_GlobalTheory_T_lTensor_semistable_to_deRham_equivariant
 -- name    : GlobalTheory.T.lTensor_semistable_to_deRham_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:18.699494+00:00
 -- url     : https://prove2.me/theorems/0a0e02be-cbb6-52d3-a25f-76611078ab1f

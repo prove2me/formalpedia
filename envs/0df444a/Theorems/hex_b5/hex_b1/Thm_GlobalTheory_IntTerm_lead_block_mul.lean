@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_GlobalTheory_IntTerm_lead_block_mul
 -- name    : GlobalTheory.IntTerm.lead_block_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:34.470391+00:00
 -- url     : https://prove2.me/theorems/b5b1ad00-1d2f-5b39-83f6-c0d8845f2939

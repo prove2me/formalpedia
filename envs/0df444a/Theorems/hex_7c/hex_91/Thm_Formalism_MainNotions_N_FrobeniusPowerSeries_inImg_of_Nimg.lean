@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_inImg_of_Nimg
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.inImg_of_Nimg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T22:11:41.960366+00:00
 -- url     : https://prove2.me/theorems/7c91fe1d-4a4a-5152-9128-73c020039ef5

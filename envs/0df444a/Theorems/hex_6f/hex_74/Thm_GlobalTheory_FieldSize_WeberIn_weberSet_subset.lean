@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_74.Thm_GlobalTheory_FieldSize_WeberIn_weberSet_subset
 -- name    : GlobalTheory.FieldSize.WeberIn.weberSet_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:10:57.715149+00:00
 -- url     : https://prove2.me/theorems/6f74e1dc-80e6-5d77-bc60-bdb56567ada7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e7.Thm_GlobalTheory_FlagTan_existsUnique_isVert
 -- name    : GlobalTheory.FlagTan.existsUnique_isVert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:12:35.015241+00:00
 -- url     : https://prove2.me/theorems/23e7f6bc-de67-50f9-8892-c5771cc42140

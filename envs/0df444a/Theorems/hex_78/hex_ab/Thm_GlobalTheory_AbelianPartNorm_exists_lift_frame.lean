@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ab.Thm_GlobalTheory_AbelianPartNorm_exists_lift_frame
 -- name    : GlobalTheory.AbelianPartNorm.exists_lift_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:29:19.065927+00:00
 -- url     : https://prove2.me/theorems/78abd193-2a85-52e3-9221-fa964a5e3e67

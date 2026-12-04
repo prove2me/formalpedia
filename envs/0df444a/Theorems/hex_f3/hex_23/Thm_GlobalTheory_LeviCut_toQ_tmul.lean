@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_23.Thm_GlobalTheory_LeviCut_toQ_tmul
 -- name    : GlobalTheory.LeviCut.toQ_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:36:12.110208+00:00
 -- url     : https://prove2.me/theorems/f323c1a7-e9cf-5538-8888-71803a57627b

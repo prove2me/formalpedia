@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_24.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_comp
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:55.755732+00:00
 -- url     : https://prove2.me/theorems/89243e1b-f750-5011-a6e3-4984a54b3fd0

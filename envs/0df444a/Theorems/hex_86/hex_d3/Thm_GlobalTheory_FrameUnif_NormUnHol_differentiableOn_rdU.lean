@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d3.Thm_GlobalTheory_FrameUnif_NormUnHol_differentiableOn_rdU
 -- name    : GlobalTheory.FrameUnif.NormUnHol.differentiableOn_rdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:58.372916+00:00
 -- url     : https://prove2.me/theorems/86d3fe79-8ff0-5e7a-8291-96c1e4499392

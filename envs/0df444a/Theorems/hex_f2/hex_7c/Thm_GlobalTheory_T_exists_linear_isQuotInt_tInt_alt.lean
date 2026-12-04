@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7c.Thm_GlobalTheory_T_exists_linear_isQuotInt_tInt_alt
 -- name    : GlobalTheory.T.exists_linear_isQuotInt_tInt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T22:29:58.001966+00:00
 -- url     : https://prove2.me/theorems/f27cf484-78fb-442c-aa36-e1949017fdae

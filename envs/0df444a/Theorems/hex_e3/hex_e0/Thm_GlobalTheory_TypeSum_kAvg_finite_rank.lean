@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e0.Thm_GlobalTheory_TypeSum_kAvg_finite_rank
 -- name    : GlobalTheory.TypeSum.kAvg_finite_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:37.398154+00:00
 -- url     : https://prove2.me/theorems/e3e0b348-a9d5-5d10-89c2-f3e03949e525

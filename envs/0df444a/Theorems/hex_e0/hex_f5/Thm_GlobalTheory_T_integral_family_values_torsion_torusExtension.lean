@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_T_integral_family_values_torsion_torusExtension
 -- name    : GlobalTheory.T.integral_family_values_torsion_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:44.62203+00:00
 -- url     : https://prove2.me/theorems/e0f51b19-c092-52f6-b9c2-1aa0169c2e62

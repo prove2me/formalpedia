@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_AbQ_exists_act
 -- name    : GlobalTheory.CompanionTheory.Ar.AbQ.exists_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:09:40.842052+00:00
 -- url     : https://prove2.me/theorems/44425651-21ea-545b-8c40-1269b1b3fc98

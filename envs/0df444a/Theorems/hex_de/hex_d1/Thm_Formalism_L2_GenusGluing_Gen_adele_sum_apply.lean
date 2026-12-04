@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d1.Thm_Formalism_L2_GenusGluing_Gen_adele_sum_apply
 -- name    : Formalism.L2.GenusGluing.Gen.adele_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:28.448576+00:00
 -- url     : https://prove2.me/theorems/ded1ecc7-bfd3-5cd3-a3d5-50cc095187c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6f.Thm_GlobalTheory_FlagTan_der_dir
 -- name    : GlobalTheory.FlagTan.der_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:12:06.905602+00:00
 -- url     : https://prove2.me/theorems/d06ffe2b-c599-5aa4-a681-fd8c2fae9fad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_17.Thm_GlobalTheory_Hk3_FiniteHeis_heisO_comm_real
 -- name    : GlobalTheory.Hk3.FiniteHeis.heisO_comm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:47.937008+00:00
 -- url     : https://prove2.me/theorems/3217828c-2792-549e-9ce3-71d17cb9ef3e

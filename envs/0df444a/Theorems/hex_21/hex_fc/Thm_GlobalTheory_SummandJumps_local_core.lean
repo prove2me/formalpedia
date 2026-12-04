@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fc.Thm_GlobalTheory_SummandJumps_local_core
 -- name    : GlobalTheory.SummandJumps.local_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:45:18.205062+00:00
 -- url     : https://prove2.me/theorems/21fcf401-2e7c-54e0-ae6b-7bc52b2fbc16

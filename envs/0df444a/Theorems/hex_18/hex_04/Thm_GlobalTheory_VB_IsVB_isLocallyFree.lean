@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_04.Thm_GlobalTheory_VB_IsVB_isLocallyFree
 -- name    : GlobalTheory.VB.IsVB.isLocallyFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:23.120211+00:00
 -- url     : https://prove2.me/theorems/1804d630-b9e5-5bb9-a89e-da3dc9a584c4

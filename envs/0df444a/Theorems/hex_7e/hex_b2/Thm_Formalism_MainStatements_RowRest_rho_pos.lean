@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b2.Thm_Formalism_MainStatements_RowRest_rho_pos
 -- name    : Formalism.MainStatements.RowRest.rho_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:46.023847+00:00
 -- url     : https://prove2.me/theorems/7eb2745c-8c85-5670-9ec9-69962c196e08

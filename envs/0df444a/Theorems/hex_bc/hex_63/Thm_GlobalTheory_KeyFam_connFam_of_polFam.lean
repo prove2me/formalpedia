@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_63.Thm_GlobalTheory_KeyFam_connFam_of_polFam
 -- name    : GlobalTheory.KeyFam.connFam_of_polFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:54.526896+00:00
 -- url     : https://prove2.me/theorems/bc63719f-a381-5b73-a35e-882217d64c37

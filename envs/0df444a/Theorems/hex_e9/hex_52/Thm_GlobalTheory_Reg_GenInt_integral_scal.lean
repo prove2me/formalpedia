@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_52.Thm_GlobalTheory_Reg_GenInt_integral_scal
 -- name    : GlobalTheory.Reg.GenInt.integral_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:17.454612+00:00
 -- url     : https://prove2.me/theorems/e952273d-e2b7-57c8-8670-7bd54c024db6

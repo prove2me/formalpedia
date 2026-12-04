@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_76.Thm_GlobalTheory_QLog_ValEx_box_mono
 -- name    : GlobalTheory.QLog.ValEx.box_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:27.727055+00:00
 -- url     : https://prove2.me/theorems/017654d2-9552-588e-99f5-f01911d53d3a

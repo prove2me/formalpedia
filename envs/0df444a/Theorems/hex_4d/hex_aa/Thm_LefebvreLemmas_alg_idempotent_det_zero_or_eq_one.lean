@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_aa.Thm_LefebvreLemmas_alg_idempotent_det_zero_or_eq_one
 -- name    : LefebvreLemmas.alg_idempotent_det_zero_or_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.816802+00:00
 -- url     : https://prove2.me/theorems/4daae934-f35f-50ba-85e8-fcd4493474c3

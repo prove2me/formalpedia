@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_95.Thm_GlobalTheory_FieldSize_WeberTransport_weberIn_of_containsRayField
 -- name    : GlobalTheory.FieldSize.WeberTransport.weberIn_of_containsRayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:37:39.036514+00:00
 -- url     : https://prove2.me/theorems/b195012e-1076-5488-b101-beb69f483b9e

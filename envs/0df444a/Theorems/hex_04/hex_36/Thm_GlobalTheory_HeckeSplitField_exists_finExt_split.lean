@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_GlobalTheory_HeckeSplitField_exists_finExt_split
 -- name    : GlobalTheory.HeckeSplitField.exists_finExt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:56.375631+00:00
 -- url     : https://prove2.me/theorems/043656c2-bbfa-528a-8e0c-0ca633a729aa

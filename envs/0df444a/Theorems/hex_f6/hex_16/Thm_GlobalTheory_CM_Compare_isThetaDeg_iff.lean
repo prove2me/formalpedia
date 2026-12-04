@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_16.Thm_GlobalTheory_CM_Compare_isThetaDeg_iff
 -- name    : GlobalTheory.CM.Compare.isThetaDeg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:30:02.212327+00:00
 -- url     : https://prove2.me/theorems/f61685b7-c734-5b37-b455-c588af96c1b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d5.Thm_LefebvreLemmas_ineq_cyclic_le_sum_cubes
 -- name    : LefebvreLemmas.ineq_cyclic_le_sum_cubes
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:13.73094+00:00
 -- url     : https://prove2.me/theorems/04d5d6aa-d56e-5c90-a9f4-0a791bb74699

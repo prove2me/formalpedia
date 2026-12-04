@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a1.Thm_GlobalTheory_WeilDeligne_commute_map
 -- name    : GlobalTheory.WeilDeligne.commute_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:44:19.785952+00:00
 -- url     : https://prove2.me/theorems/76a12893-a5cf-5c11-9ff5-5c76a3fe1045

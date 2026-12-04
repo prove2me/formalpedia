@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c7.Thm_GlobalTheory_PMon_DRvec_blockDiag_mulVec
 -- name    : GlobalTheory.PMon.DRvec.blockDiag_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:59.561481+00:00
 -- url     : https://prove2.me/theorems/1bc79fee-795c-5b8e-8e5b-31ed2142c7c7

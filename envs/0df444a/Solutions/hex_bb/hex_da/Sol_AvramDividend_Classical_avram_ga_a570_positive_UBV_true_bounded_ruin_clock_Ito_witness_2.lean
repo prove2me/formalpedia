@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for AvramDividend.Classical.avram_ga_a570_positive_UBV_true_bounded_ruin_clock_Ito_witness
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-20T08:01:32.995709+00:00
 -- url     : https://prove2.me/submissions/fcda27b1-b56e-4358-ad94-4daec62d3d61
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_b9.hex_04.Thm_AvramDividend_Classical_avram_jump6_B_original_ruin_clipped_natural_clock_real_measurable

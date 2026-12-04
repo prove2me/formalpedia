@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ff.Thm_GlobalTheory_WeightPoint_rep_level_pull
 -- name    : GlobalTheory.WeightPoint.rep_level_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:39.437486+00:00
 -- url     : https://prove2.me/theorems/96ff22b0-2869-53d1-90ac-40617b21d7d7

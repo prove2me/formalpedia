@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_aa.Thm_AvramDividend_Classical_avram_wave8_22_original_admissible_BV_physical_HJB_stopped_full_expected_budget
 -- name    : AvramDividend.Classical.avram_wave8_22_original_admissible_BV_physical_HJB_stopped_full_expected_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-03T07:01:58.750735+00:00
 -- url     : https://prove2.me/theorems/69aa866a-2f9e-42fa-b090-89f5494d7e3d

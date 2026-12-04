@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6d.Thm_LefebvreLemmas_alg_two_by_two_sq_zero_iff
 -- name    : LefebvreLemmas.alg_two_by_two_sq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.809964+00:00
 -- url     : https://prove2.me/theorems/de6d268f-8d08-581d-a3dd-4603875a500c

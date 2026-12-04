@@ -8291,8 +8291,8 @@
 {"parent": "GlobalTheory.local_height_scaling", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.local_height_scaling", "child": "GlobalTheory.T.localModel_modulus_properties_on_units", "via": ["solution"]}
 {"parent": "GlobalTheory.local_height_scaling", "child": "GlobalTheory.det_gram_frame_generators", "via": ["solution"]}
-{"parent": "GlobalTheory.local_max_principle_int", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMaxPrincipleWeightedFiniteTypeInt", "via": ["statement"]}
-{"parent": "GlobalTheory.local_max_principle_int", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMaximumPrincipleWeightFiniteMvPolynomialStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.local_max_principle_int", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMaxPrincipleWeightedFiniteTypeInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.local_max_principle_int", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMaximumPrincipleWeightFiniteMvPolynomialStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.local_maximum_principle_weight_finite_mvPolynomial_algebra", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMaximumPrincipleWeightFiniteMvPolynomial", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.local_maximum_principle_weight_finite_mvPolynomial_algebra", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialEvalBoundOnCircleFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.local_norm_of_ideal_norm", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsEqTransposeMulMapOfIdempotent", "via": ["solution", "statement"]}
@@ -55840,8 +55840,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_algebraMap", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_algebraMap", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms_BaseChange", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_algebraMap", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt_of_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.adeleEquiv_incA", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
@@ -55899,8 +55899,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.cA_tmul", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.char_iff_exists", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.char_of_adeleEquiv_eq_idemAt", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
@@ -73526,12 +73526,12 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_AInfXi", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.powCoeff_of_gt", "child": "GroundTheory.PAdicHodge.ACris.natDegree_one_add_X_pow_sub_one_pow_le", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.powCoeff_of_gt", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.powCoeff_of_gt", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
@@ -76545,12 +76545,12 @@
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_eq_pow_mul_of_mem", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_gn_eq_monomial", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_gn_eq_monomial", "child": "GroundTheory_PAdicHodge_BCrisNewtonSlope", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.WittTilt.exists_lower_bound", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_ACrisBdRInj", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonApprox", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.WittTilt.exists_stable", "child": "GroundTheory_PAdicHodge_BCrisNewtonNorm", "via": ["statement"]}

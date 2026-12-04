@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2f.Thm_GlobalTheory_PstLaws_wdParameterAt_monodromy_zero_iff_potCrystalline
 -- name    : GlobalTheory.PstLaws.wdParameterAt_monodromy_zero_iff_potCrystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:17:08.880695+00:00
 -- url     : https://prove2.me/theorems/8e2f3763-71a8-54bc-9c4f-01191e88e3b6

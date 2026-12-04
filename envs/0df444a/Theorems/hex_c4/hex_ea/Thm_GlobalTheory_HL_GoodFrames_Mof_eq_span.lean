@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ea.Thm_GlobalTheory_HL_GoodFrames_Mof_eq_span
 -- name    : GlobalTheory.HL.GoodFrames.Mof_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:40.383087+00:00
 -- url     : https://prove2.me/theorems/c4eab166-6b06-5abe-8153-9cb5965111bb

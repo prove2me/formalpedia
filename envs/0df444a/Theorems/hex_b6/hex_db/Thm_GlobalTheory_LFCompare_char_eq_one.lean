@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_GlobalTheory_LFCompare_char_eq_one
 -- name    : GlobalTheory.LFCompare.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:36.502504+00:00
 -- url     : https://prove2.me/theorems/b6dbd15d-cd45-5138-8e37-edf9df2a49ab

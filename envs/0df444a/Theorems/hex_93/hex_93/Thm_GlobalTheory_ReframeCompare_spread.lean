@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_93.Thm_GlobalTheory_ReframeCompare_spread
 -- name    : GlobalTheory.ReframeCompare.spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:08:27.746679+00:00
 -- url     : https://prove2.me/theorems/9393b7d9-aef4-56ae-b1f7-7007ef87f651

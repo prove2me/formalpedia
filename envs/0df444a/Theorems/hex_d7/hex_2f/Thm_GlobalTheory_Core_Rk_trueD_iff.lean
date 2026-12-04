@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2f.Thm_GlobalTheory_Core_Rk_trueD_iff
 -- name    : GlobalTheory.Core.Rk.trueD_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:17.104937+00:00
 -- url     : https://prove2.me/theorems/d72ffb81-106d-595a-9e82-42c2d73273d5

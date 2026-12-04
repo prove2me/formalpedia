@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_10.Thm_UpperTheory_V_AlgebraTools_AnnihilatorQuotientFinite_denseBox
 -- name    : UpperTheory.V.AlgebraTools.AnnihilatorQuotientFinite.denseBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:41:00.906899+00:00
 -- url     : https://prove2.me/theorems/5d102b2b-44a9-567f-94fd-ecf4b4bd9583

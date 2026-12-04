@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_91.Thm_GlobalTheory_GaussPairing_hasFDerivAt_gaussMoment
 -- name    : GlobalTheory.GaussPairing.hasFDerivAt_gaussMoment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:06:29.02755+00:00
 -- url     : https://prove2.me/theorems/f591d045-39e9-5d18-b52a-529f9d8001e6

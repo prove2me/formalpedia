@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2a.Thm_GlobalTheory_ZH_WeightBound_wt_sep
 -- name    : GlobalTheory.ZH.WeightBound.wt_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:44:21.301845+00:00
 -- url     : https://prove2.me/theorems/692a1eba-94a1-5233-8645-4bed91f50d73

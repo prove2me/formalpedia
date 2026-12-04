@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_39.Thm_LefebvreLemmas_alg_abelian_odd_order_prod_eq_one
 -- name    : LefebvreLemmas.alg_abelian_odd_order_prod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:45.49948+00:00
 -- url     : https://prove2.me/theorems/7e393858-16de-5fb4-9cac-fd111bfa6e6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DownUpLambdaOperators_mem_typePlaces
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DownUpLambdaOperators.mem_typePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:51.039729+00:00
 -- url     : https://prove2.me/theorems/746e9e8a-7e3f-54c9-b93d-19c9f101f84c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_42.Thm_GlobalTheory_PZ_LTModel_lubinTateSeries_eq_of_coeff_one_eq
 -- name    : GlobalTheory.PZ.LTModel.lubinTateSeries_eq_of_coeff_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:16.205402+00:00
 -- url     : https://prove2.me/theorems/26423531-1e77-5092-8db7-344cfa0c3412

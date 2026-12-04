@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_GlobalTheory_HtMinPf_vec_sum
 -- name    : GlobalTheory.HtMinPf.vec_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:26.176921+00:00
 -- url     : https://prove2.me/theorems/2a7992ce-aa68-5943-92ed-c31852936a78

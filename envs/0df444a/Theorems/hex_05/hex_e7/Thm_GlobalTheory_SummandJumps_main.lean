@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e7.Thm_GlobalTheory_SummandJumps_main
 -- name    : GlobalTheory.SummandJumps.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:31.576744+00:00
 -- url     : https://prove2.me/theorems/05e7e455-2996-5dd6-94a1-56246c157e42

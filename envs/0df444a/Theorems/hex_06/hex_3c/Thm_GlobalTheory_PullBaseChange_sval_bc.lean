@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3c.Thm_GlobalTheory_PullBaseChange_sval_bc
 -- name    : GlobalTheory.PullBaseChange.sval_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:01.518579+00:00
 -- url     : https://prove2.me/theorems/063c3785-a3f9-5d28-856d-169246984de3

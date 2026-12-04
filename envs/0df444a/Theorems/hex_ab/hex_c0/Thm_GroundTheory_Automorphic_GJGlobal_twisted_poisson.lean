@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c0.Thm_GroundTheory_Automorphic_GJGlobal_twisted_poisson
 -- name    : GroundTheory.Automorphic.GJGlobal.twisted_poisson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:05.695163+00:00
 -- url     : https://prove2.me/theorems/abc04f63-198f-59f8-8cdd-4a759cd1f32a

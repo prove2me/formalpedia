@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_18.Thm_GlobalTheory_FramedBaseChange_bcEx_all
 -- name    : GlobalTheory.FramedBaseChange.bcEx_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:52:38.771451+00:00
 -- url     : https://prove2.me/theorems/ff189650-a4dd-5dd5-a193-0023c65aa334

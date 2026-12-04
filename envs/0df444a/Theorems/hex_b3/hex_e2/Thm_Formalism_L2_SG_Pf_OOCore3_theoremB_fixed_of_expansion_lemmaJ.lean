@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e2.Thm_Formalism_L2_SG_Pf_OOCore3_theoremB_fixed_of_expansion_lemmaJ
 -- name    : Formalism.L2.SG.Pf.OOCore3.theoremB_fixed_of_expansion_lemmaJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:57:04.635482+00:00
 -- url     : https://prove2.me/theorems/b3e2e736-ba99-51c4-9dbe-434794ec23d7

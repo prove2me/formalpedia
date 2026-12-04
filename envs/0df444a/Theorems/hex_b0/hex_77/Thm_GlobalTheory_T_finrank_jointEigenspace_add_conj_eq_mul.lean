@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_77.Thm_GlobalTheory_T_finrank_jointEigenspace_add_conj_eq_mul
 -- name    : GlobalTheory.T.finrank_jointEigenspace_add_conj_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:04.517687+00:00
 -- url     : https://prove2.me/theorems/b07796c4-f52a-5fca-a969-cc2a216e077f

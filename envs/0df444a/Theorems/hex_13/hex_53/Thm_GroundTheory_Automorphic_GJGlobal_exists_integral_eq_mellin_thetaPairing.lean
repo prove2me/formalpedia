@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_53.Thm_GroundTheory_Automorphic_GJGlobal_exists_integral_eq_mellin_thetaPairing
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_integral_eq_mellin_thetaPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:33.813013+00:00
 -- url     : https://prove2.me/theorems/13531e06-8262-5060-b9c9-f18322d08f03

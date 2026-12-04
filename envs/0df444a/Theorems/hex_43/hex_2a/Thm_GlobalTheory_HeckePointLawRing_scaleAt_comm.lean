@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2a.Thm_GlobalTheory_HeckePointLawRing_scaleAt_comm
 -- name    : GlobalTheory.HeckePointLawRing.scaleAt_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:28.620145+00:00
 -- url     : https://prove2.me/theorems/432a6380-f2aa-5c7b-8640-54a8fd1e94a1

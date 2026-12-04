@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_98.Thm_Formalism_L2_SG_Pf_FibPart_dcrel_of_n0rel
 -- name    : Formalism.L2.SG.Pf.FibPart.dcrel_of_n0rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:38.7326+00:00
 -- url     : https://prove2.me/theorems/4798809a-d822-582b-a0ca-0c541069d8e7

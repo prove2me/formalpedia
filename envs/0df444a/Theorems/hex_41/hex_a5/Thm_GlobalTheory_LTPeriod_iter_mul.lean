@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a5.Thm_GlobalTheory_LTPeriod_iter_mul
 -- name    : GlobalTheory.LTPeriod.iter_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:35.013399+00:00
 -- url     : https://prove2.me/theorems/41a5c3d6-ab5c-566d-b62a-880a6192c7c2

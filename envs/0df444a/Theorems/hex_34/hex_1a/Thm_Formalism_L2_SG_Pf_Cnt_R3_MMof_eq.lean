@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1a.Thm_Formalism_L2_SG_Pf_Cnt_R3_MMof_eq
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.MMof_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:31:08.987795+00:00
 -- url     : https://prove2.me/theorems/341abaf3-5dd8-5ccc-8928-7f26158c5be3

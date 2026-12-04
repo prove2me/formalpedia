@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ec.Thm_GlobalTheory_AdIsom_vA_mem_hat
 -- name    : GlobalTheory.AdIsom.vA_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:36:23.312493+00:00
 -- url     : https://prove2.me/theorems/e9ec4cba-4634-50ad-a3db-9170afff04a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7c.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_pvalForm_exists_oi
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.pvalForm_exists_oi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:10.635192+00:00
 -- url     : https://prove2.me/theorems/9f7cfd0a-7fd6-5cda-b071-78df19953f56

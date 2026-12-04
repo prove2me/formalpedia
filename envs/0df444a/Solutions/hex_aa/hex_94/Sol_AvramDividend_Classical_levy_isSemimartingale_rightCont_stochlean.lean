@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.levy_isSemimartingale_rightCont_stochlean
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T15:05:10.433418+00:00
 -- url     : https://prove2.me/submissions/2d28ed55-26e2-41e6-b29a-dc0acafdad49
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy
 import Definitions.hex_5a.hex_37.Def_StochLean_Probability_Process_Semimartingale_Basic_F001

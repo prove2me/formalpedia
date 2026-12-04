@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_de.Thm_GlobalTheory_CoverRoot_value_pow_eq_one
 -- name    : GlobalTheory.CoverRoot.value_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:20:20.372275+00:00
 -- url     : https://prove2.me/theorems/39de54b9-adc4-59b1-9da6-d08b89963800

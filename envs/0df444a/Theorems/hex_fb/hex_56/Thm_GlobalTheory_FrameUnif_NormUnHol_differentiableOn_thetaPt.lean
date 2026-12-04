@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_56.Thm_GlobalTheory_FrameUnif_NormUnHol_differentiableOn_thetaPt
 -- name    : GlobalTheory.FrameUnif.NormUnHol.differentiableOn_thetaPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:59:24.134784+00:00
 -- url     : https://prove2.me/theorems/fb565bfb-2590-505c-9199-5cecb2ff9f99

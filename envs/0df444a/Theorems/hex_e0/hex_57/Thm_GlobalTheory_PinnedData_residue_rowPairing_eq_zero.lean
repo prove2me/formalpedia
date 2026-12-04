@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_57.Thm_GlobalTheory_PinnedData_residue_rowPairing_eq_zero
 -- name    : GlobalTheory.PinnedData.residue_rowPairing_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:45.544865+00:00
 -- url     : https://prove2.me/theorems/e057980b-f9cf-539b-9f22-41bdb61d4d63

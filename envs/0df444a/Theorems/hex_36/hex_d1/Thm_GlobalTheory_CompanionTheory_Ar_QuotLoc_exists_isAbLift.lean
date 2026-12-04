@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d1.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_exists_isAbLift
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.exists_isAbLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:52:04.183598+00:00
 -- url     : https://prove2.me/theorems/36d142be-292f-5235-9dcb-9577b808c112

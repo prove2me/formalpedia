@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d5.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_base_lattice_le
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.CovolumeSpans.base_lattice_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:15:42.071608+00:00
 -- url     : https://prove2.me/theorems/abd51462-a91c-5945-aa70-061816ee9a5a

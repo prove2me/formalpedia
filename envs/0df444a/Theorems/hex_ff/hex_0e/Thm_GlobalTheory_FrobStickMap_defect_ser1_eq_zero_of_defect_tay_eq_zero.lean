@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0e.Thm_GlobalTheory_FrobStickMap_defect_ser1_eq_zero_of_defect_tay_eq_zero
 -- name    : GlobalTheory.FrobStickMap.defect_ser1_eq_zero_of_defect_tay_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:01:25.344622+00:00
 -- url     : https://prove2.me/theorems/ff0e7ac7-eb84-5be2-94f1-a9bf12e069c1

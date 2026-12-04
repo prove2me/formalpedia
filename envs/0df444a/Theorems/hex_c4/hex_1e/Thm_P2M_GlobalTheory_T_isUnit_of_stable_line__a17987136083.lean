@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1e.Thm_P2M_GlobalTheory_T_isUnit_of_stable_line__a17987136083
 -- name    : P2M_GlobalTheory_T_isUnit_of_stable_line__a17987136083
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:54.583478+00:00
 -- url     : https://prove2.me/theorems/c41e1667-1183-5f28-bd48-b5388752763f

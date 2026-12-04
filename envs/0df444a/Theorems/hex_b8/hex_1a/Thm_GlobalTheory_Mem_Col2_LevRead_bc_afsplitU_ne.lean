@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1a.Thm_GlobalTheory_Mem_Col2_LevRead_bc_afsplitU_ne
 -- name    : GlobalTheory.Mem.Col2.LevRead.bc_afsplitU_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:45.817489+00:00
 -- url     : https://prove2.me/theorems/b81afab0-e4cf-5485-ba77-31a515f1dd9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_01.Thm_ChachaPolyBoringssl_codeOk_poly_hash_ad_internal
 -- name    : ChachaPolyBoringssl.codeOk_poly_hash_ad_internal
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T01:05:24.074267+00:00
 -- url     : https://prove2.me/theorems/76012cef-3eea-59a0-b058-4a6f54175568

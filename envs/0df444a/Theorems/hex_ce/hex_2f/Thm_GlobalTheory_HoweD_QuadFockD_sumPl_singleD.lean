@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2f.Thm_GlobalTheory_HoweD_QuadFockD_sumPl_singleD
 -- name    : GlobalTheory.HoweD.QuadFockD.sumPl_singleD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:39.816402+00:00
 -- url     : https://prove2.me/theorems/ce2f7215-754b-5bb3-a9e6-507839953381

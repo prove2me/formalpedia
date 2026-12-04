@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_38.Thm_GlobalTheory_PMon_Ram_jumpSum_mono_of_le
 -- name    : GlobalTheory.PMon.Ram.jumpSum_mono_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:25.645534+00:00
 -- url     : https://prove2.me/theorems/443810dd-80bf-5da2-b381-979c93d3586a

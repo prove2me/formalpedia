@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_aa.Thm_GlobalTheory_JetCharScale_scaleVar_hom
 -- name    : GlobalTheory.JetCharScale.scaleVar_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:57.357991+00:00
 -- url     : https://prove2.me/theorems/d8aaf3af-7d47-51bf-bb79-d45afab74925

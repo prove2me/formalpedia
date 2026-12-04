@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_GlobalTheory_CM_FamCompare_hasPeriod_iff
 -- name    : GlobalTheory.CM.FamCompare.hasPeriod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:42:59.53892+00:00
 -- url     : https://prove2.me/theorems/daa3ba11-1048-5b19-b355-3a68b3b8803f

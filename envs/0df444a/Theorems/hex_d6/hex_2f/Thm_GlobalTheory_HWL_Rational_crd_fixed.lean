@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2f.Thm_GlobalTheory_HWL_Rational_crd_fixed
 -- name    : GlobalTheory.HWL.Rational.crd_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:29.098495+00:00
 -- url     : https://prove2.me/theorems/d62f97e1-b5d2-58f5-aa20-ba97dd963e52

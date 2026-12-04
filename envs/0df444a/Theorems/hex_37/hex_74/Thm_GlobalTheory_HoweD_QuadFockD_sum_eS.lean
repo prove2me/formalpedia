@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_74.Thm_GlobalTheory_HoweD_QuadFockD_sum_eS
 -- name    : GlobalTheory.HoweD.QuadFockD.sum_eS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:51.785213+00:00
 -- url     : https://prove2.me/theorems/3774a8ad-d66f-56bb-b4df-6ace27408f5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_84.Thm_GlobalTheory_FrameUnif_isUnf_built
 -- name    : GlobalTheory.FrameUnif.isUnf_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:09:15.706286+00:00
 -- url     : https://prove2.me/theorems/f784a2cd-ef06-5988-aa83-0e637b4683aa

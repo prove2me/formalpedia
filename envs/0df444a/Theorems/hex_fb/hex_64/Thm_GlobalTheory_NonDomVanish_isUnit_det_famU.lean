@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_64.Thm_GlobalTheory_NonDomVanish_isUnit_det_famU
 -- name    : GlobalTheory.NonDomVanish.isUnit_det_famU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:32.915486+00:00
 -- url     : https://prove2.me/theorems/fb6488f1-0ced-50f0-80e1-24eb4585d886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_79.Thm_GlobalTheory_SpreadGeneric_exists_spread
 -- name    : GlobalTheory.SpreadGeneric.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:56:46.822985+00:00
 -- url     : https://prove2.me/theorems/a779b2f4-6520-5568-b510-70d5bc2515ba

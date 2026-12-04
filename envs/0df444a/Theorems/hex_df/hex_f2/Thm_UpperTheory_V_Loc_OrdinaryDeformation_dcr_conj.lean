@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f2.Thm_UpperTheory_V_Loc_OrdinaryDeformation_dcr_conj
 -- name    : UpperTheory.V.Loc.OrdinaryDeformation.dcr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:01:29.950377+00:00
 -- url     : https://prove2.me/theorems/dff2facd-2c73-52d6-85b3-251e19998429

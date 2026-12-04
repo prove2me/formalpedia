@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_dd.Thm_GlobalTheory_LowerHeckeCount_dc_mulVec_mem
 -- name    : GlobalTheory.LowerHeckeCount.dc_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:50.319874+00:00
 -- url     : https://prove2.me/theorems/42dda68a-678d-55fb-bcb0-ecf6486995e3

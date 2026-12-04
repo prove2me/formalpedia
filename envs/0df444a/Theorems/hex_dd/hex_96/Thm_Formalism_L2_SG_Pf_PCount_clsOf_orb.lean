@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_96.Thm_Formalism_L2_SG_Pf_PCount_clsOf_orb
 -- name    : Formalism.L2.SG.Pf.PCount.clsOf_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:38:45.250662+00:00
 -- url     : https://prove2.me/theorems/dd9605f9-7c62-5793-bd04-41d7e323406d

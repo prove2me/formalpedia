@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e2.Thm_GlobalTheory_HolDict_TorusLaw_torCh_add
 -- name    : GlobalTheory.HolDict.TorusLaw.torCh_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:45:57.933402+00:00
 -- url     : https://prove2.me/theorems/06e207b9-e75d-5461-a414-b07a6ef07ea8

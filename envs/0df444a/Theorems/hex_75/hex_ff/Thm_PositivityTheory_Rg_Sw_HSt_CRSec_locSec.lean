@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_PositivityTheory_Rg_Sw_HSt_CRSec_locSec
 -- name    : PositivityTheory.Rg.Sw.HSt.CRSec.locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:20:25.458996+00:00
 -- url     : https://prove2.me/theorems/75ffbb35-07e3-5dcc-9d26-7111846ba3ef

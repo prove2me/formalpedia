@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_99.Thm_GlobalTheory_CompanionTheory_PairMult_COU_bd_supp
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.bd_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:03:57.166573+00:00
 -- url     : https://prove2.me/theorems/3599c7be-c777-5422-921b-f84048cc54d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_23.Thm_Formalism_FourierDecayAlt_P5_HerD_isWaveJ_jf
 -- name    : Formalism.FourierDecayAlt.P5.HerD.isWaveJ_jf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:58.477065+00:00
 -- url     : https://prove2.me/theorems/d32379cb-b56b-5cc0-85e3-93b06645eaf4

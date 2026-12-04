@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bf.Thm_GlobalTheory_HeckeLocCont_continuous_unitsMap
 -- name    : GlobalTheory.HeckeLocCont.continuous_unitsMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:46.308754+00:00
 -- url     : https://prove2.me/theorems/f9bf3511-1710-5e53-bf49-5812fd63a5a9

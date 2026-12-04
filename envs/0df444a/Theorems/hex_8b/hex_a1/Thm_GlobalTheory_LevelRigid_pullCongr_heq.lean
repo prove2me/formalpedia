@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a1.Thm_GlobalTheory_LevelRigid_pullCongr_heq
 -- name    : GlobalTheory.LevelRigid.pullCongr_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:16.042631+00:00
 -- url     : https://prove2.me/theorems/8ba16669-7d2b-5f58-9b1f-d7b661648625

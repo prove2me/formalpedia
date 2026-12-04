@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2f.Thm_GlobalTheory_RowGood_levelChoiceData_eq_withLevel_trivial
 -- name    : GlobalTheory.RowGood.levelChoiceData_eq_withLevel_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:30.427235+00:00
 -- url     : https://prove2.me/theorems/b72f2751-1688-5bc4-8b35-fb4f1238154a

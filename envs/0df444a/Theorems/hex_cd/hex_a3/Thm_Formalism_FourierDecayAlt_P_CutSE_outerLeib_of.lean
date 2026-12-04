@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a3.Thm_Formalism_FourierDecayAlt_P_CutSE_outerLeib_of
 -- name    : Formalism.FourierDecayAlt.P.CutSE.outerLeib_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:33.370245+00:00
 -- url     : https://prove2.me/theorems/cda301d8-e766-5807-94d6-cc5ce6d7fc0f

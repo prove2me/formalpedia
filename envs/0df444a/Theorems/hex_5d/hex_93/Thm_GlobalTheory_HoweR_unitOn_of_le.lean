@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_93.Thm_GlobalTheory_HoweR_unitOn_of_le
 -- name    : GlobalTheory.HoweR.unitOn_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:58.429497+00:00
 -- url     : https://prove2.me/theorems/5d93a3fc-9bc0-5a33-9259-b292764600f7

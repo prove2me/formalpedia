@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6a.Thm_DualFramesAlt_eigenRingInvariants_E_core
 -- name    : DualFramesAlt.eigenRingInvariants.E_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:24:42.366644+00:00
 -- url     : https://prove2.me/theorems/c96acf56-2bfb-5086-a2e6-c8804ca572a2

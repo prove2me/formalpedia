@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_80.Thm_LefebvreLemmas_comb_exists_dvd_pair_of_card_gt
 -- name    : LefebvreLemmas.comb_exists_dvd_pair_of_card_gt
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.71473+00:00
 -- url     : https://prove2.me/theorems/dc80eb8c-18b8-53ac-9e13-b52f2830d86d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a0.Thm_Formalism_L2_SG_Pf_Cnt_mmChar_of
 -- name    : Formalism.L2.SG.Pf.Cnt.mmChar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:13:23.438631+00:00
 -- url     : https://prove2.me/theorems/a5a09a43-449e-5d86-9a76-01a37fe09f36

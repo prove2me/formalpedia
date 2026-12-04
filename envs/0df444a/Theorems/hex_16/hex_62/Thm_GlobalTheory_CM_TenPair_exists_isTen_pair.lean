@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_62.Thm_GlobalTheory_CM_TenPair_exists_isTen_pair
 -- name    : GlobalTheory.CM.TenPair.exists_isTen_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:57:43.851245+00:00
 -- url     : https://prove2.me/theorems/166254b4-ad66-5f40-a9ff-0eb1ced509cd

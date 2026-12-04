@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_32.Thm_LefebvreLemmas_graph_matching_card_le_vertex_cover
 -- name    : LefebvreLemmas.graph_matching_card_le_vertex_cover
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.73508+00:00
 -- url     : https://prove2.me/theorems/b6326dc5-cfe6-54c2-8001-5de726e753e5

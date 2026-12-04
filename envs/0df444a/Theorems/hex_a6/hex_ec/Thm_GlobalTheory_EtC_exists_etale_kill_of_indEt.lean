@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ec.Thm_GlobalTheory_EtC_exists_etale_kill_of_indEt
 -- name    : GlobalTheory.EtC.exists_etale_kill_of_indEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:44:50.947586+00:00
 -- url     : https://prove2.me/theorems/a6ecd3ba-b007-5650-bcd4-f85d13b29238

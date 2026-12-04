@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_81.Thm_GlobalTheory_HolDict_TransvGroup_skew_of_mem
 -- name    : GlobalTheory.HolDict.TransvGroup.skew_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:07.856265+00:00
 -- url     : https://prove2.me/theorems/d081da20-7e01-5703-829f-aed7c290ff94

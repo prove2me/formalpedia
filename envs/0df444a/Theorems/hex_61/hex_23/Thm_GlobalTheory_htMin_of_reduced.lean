@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_23.Thm_GlobalTheory_htMin_of_reduced
 -- name    : GlobalTheory.htMin_of_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:36:00.596238+00:00
 -- url     : https://prove2.me/theorems/61235759-eccc-5179-9f4e-06e85a24cccd

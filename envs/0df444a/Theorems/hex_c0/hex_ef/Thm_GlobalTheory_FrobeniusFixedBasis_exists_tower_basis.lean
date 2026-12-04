@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ef.Thm_GlobalTheory_FrobeniusFixedBasis_exists_tower_basis
 -- name    : GlobalTheory.FrobeniusFixedBasis.exists_tower_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:53:07.650107+00:00
 -- url     : https://prove2.me/theorems/c0ef2254-503d-510e-9b10-90109dccca31

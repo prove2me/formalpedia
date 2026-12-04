@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_00.Thm_GlobalTheory_PadicUnfold_Dv_pow
 -- name    : GlobalTheory.PadicUnfold.Dv.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:04.924073+00:00
 -- url     : https://prove2.me/theorems/7900a176-e33e-5191-848a-e80077b93cbb

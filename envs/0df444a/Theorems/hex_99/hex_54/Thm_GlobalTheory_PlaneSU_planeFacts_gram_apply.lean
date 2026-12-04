@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_54.Thm_GlobalTheory_PlaneSU_planeFacts_gram_apply
 -- name    : GlobalTheory.PlaneSU.planeFacts_gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:06.838101+00:00
 -- url     : https://prove2.me/theorems/9954b9d1-0b60-581e-8cf6-98f980efa491

@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.Vanishing.flat_of_isPullback
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T09:30:06.208482+00:00
+-- url     : https://prove2.me/submissions/242d52af-e005-4bc5-adc7-658d9c7bf98c
+
+import Mathlib
+import Definitions.hex_ab.hex_35.Def_Development_AbelianVarietyTheory_Definitions_Divisors_QuasiRegularAlongOfEtale
+import Definitions.hex_e6.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageOfIsPullback
+import Definitions.hex_48.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VanishesToPullChartIffOfFlat
+import Theorems.hex_f6.hex_ff.Thm_GlobalTheory_DiffVanish_map
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_f5.hex_4a.Thm_ReciprocityTheory_AnForm_R_ds_stalkId_eq_map
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Vanishing
+open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open ReciprocityTheory.ChartRestriction.G.DVR.FlatBC (algX isPushout_sections)
+open ReciprocityTheory.AnForm.R (ds_stalkId_eq_map)
+open ReciprocityTheory.AnForm.R.FinalTheorems (stalkId)
+open GlobalTheory.LB GlobalTheory.CechPic GlobalTheory.TangentOrigin
+open GlobalTheory.Adelic (cutIdeal)
+open H0
+variable {k k' : Type} [CommRing k] [CommRing k'] {Y Y' T : Scheme.{0}} {φ : Y' ⟶ Y}
+variable {p : Y ⟶ Sp k} {p' : Y' ⟶ Sp k'} {σ : k →+* k'} {B : LB Y} {B' : LB Y'} {O : Y.Opens}
+  {I : Y.IdealSheafData} {I' : Y'.IdealSheafData} {n : ℕ}
+  (hI : ∀ z, stalkId I' z = (stalkId I (φ z)).map (φ.stalkMap z).hom)
+namespace GlobalTheory.Vanishing
+theorem _root_.solution {E E' : Type} [Field E] [Field E'] {σ : E →+* E'} {p : Y ⟶ Sp E}
+    {p' : Y' ⟶ Sp E'} (H : IsPullback φ p' p (spMap σ)) : Flat φ :=
+  MorphismProperty.of_isPullback (P := @Flat) H.flip inferInstance
+end GlobalTheory.Vanishing

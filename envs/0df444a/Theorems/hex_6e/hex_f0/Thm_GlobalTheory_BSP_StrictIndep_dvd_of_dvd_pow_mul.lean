@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f0.Thm_GlobalTheory_BSP_StrictIndep_dvd_of_dvd_pow_mul
 -- name    : GlobalTheory.BSP.StrictIndep.dvd_of_dvd_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:01.983489+00:00
 -- url     : https://prove2.me/theorems/6ef03bba-b10e-5912-bfd2-cec535296036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_88.Thm_GlobalTheory_NMulEndo_subst_nmul_zero
 -- name    : GlobalTheory.NMulEndo.subst_nmul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:15.308395+00:00
 -- url     : https://prove2.me/theorems/4688d0c7-ac92-59e4-a760-f6549f6bf892

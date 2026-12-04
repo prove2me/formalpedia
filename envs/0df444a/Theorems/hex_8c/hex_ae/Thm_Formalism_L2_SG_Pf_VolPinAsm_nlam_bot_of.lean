@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ae.Thm_Formalism_L2_SG_Pf_VolPinAsm_nlam_bot_of
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.nlam_bot_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:27.080326+00:00
 -- url     : https://prove2.me/theorems/8cae082f-7412-51d0-970a-d47daf2aa8b1

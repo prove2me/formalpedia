@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_76.Thm_GlobalTheory_T_siegelFamily_standard_level_points_same_component
 -- name    : GlobalTheory.T.siegelFamily_standard_level_points_same_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:34.793676+00:00
 -- url     : https://prove2.me/theorems/c2766f7f-b5a9-54c2-ade0-f1e4d858dc50

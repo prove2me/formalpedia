@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d9.Thm_GlobalTheory_FunObj_low_lt_a
 -- name    : GlobalTheory.FunObj.low_lt_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:58:13.82215+00:00
 -- url     : https://prove2.me/theorems/90d9e0a7-bf98-57f3-a11e-74ccb739ee60

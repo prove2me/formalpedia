@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_35.Thm_GlobalTheory_FreeCoh_free_and_tensIso
 -- name    : GlobalTheory.FreeCoh.free_and_tensIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:54:04.079424+00:00
 -- url     : https://prove2.me/theorems/33358e6c-41be-4b4b-80f9-b96a64ec89f7

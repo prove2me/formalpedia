@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_64.Thm_CompanionTheory_RgExh_Hk_forward_simple_module
 -- name    : CompanionTheory.RgExh.Hk.forward_simple_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:14.759496+00:00
 -- url     : https://prove2.me/theorems/5764dc95-6ff9-5032-bcd8-f36f3df37f06

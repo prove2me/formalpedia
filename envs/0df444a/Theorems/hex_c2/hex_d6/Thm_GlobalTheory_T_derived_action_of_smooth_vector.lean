@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d6.Thm_GlobalTheory_T_derived_action_of_smooth_vector
 -- name    : GlobalTheory.T.derived_action_of_smooth_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:11:11.503039+00:00
 -- url     : https://prove2.me/theorems/c2d6e345-2059-586e-ae35-a703a3ad4461

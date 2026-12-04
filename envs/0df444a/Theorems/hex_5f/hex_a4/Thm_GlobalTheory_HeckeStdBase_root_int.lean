@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a4.Thm_GlobalTheory_HeckeStdBase_root_int
 -- name    : GlobalTheory.HeckeStdBase.root_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:57.066031+00:00
 -- url     : https://prove2.me/theorems/5fa4de82-2ff0-5c6d-b2ca-c1ad7a22debc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6e.Thm_GlobalTheory_FlatLine_lineDeg_descent
 -- name    : GlobalTheory.FlatLine.lineDeg_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:08.81071+00:00
 -- url     : https://prove2.me/theorems/536ea2ba-f35d-5f17-9421-f4616e45fd53

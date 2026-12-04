@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8b.Thm_UpperTheory_V_FieldIso_hasSat_pullSub
 -- name    : UpperTheory.V.FieldIso.hasSat_pullSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:10.691233+00:00
 -- url     : https://prove2.me/theorems/be8b2f55-026e-5391-a516-42bef2b57cac

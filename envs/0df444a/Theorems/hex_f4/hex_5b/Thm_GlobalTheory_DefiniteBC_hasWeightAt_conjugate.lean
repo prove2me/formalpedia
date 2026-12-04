@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5b.Thm_GlobalTheory_DefiniteBC_hasWeightAt_conjugate
 -- name    : GlobalTheory.DefiniteBC.hasWeightAt_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:33:51.310738+00:00
 -- url     : https://prove2.me/theorems/f45b27de-4311-58b1-bb87-22ff87dbefd5

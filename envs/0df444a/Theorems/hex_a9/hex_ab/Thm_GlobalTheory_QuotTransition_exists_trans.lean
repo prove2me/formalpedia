@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ab.Thm_GlobalTheory_QuotTransition_exists_trans
 -- name    : GlobalTheory.QuotTransition.exists_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:33:39.988678+00:00
 -- url     : https://prove2.me/theorems/a9abc986-e89e-54b4-bc72-99ee285d29ff

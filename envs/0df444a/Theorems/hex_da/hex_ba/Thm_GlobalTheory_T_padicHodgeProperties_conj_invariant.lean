@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ba.Thm_GlobalTheory_T_padicHodgeProperties_conj_invariant
 -- name    : GlobalTheory.T.padicHodgeProperties_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:36:39.509887+00:00
 -- url     : https://prove2.me/theorems/daba6d4a-9d7c-5b78-b479-f658376d9493

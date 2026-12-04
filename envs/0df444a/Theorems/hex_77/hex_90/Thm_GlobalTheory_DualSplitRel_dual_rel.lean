@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_90.Thm_GlobalTheory_DualSplitRel_dual_rel
 -- name    : GlobalTheory.DualSplitRel.dual_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:42:58.506592+00:00
 -- url     : https://prove2.me/theorems/7790752d-204c-574a-ad31-eb7117befaf4

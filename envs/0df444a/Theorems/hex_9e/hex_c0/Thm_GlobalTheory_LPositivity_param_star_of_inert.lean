@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c0.Thm_GlobalTheory_LPositivity_param_star_of_inert
 -- name    : GlobalTheory.LPositivity.param_star_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:40:10.116986+00:00
 -- url     : https://prove2.me/theorems/9ec063f9-7554-5bdf-a41a-b3b337a32329

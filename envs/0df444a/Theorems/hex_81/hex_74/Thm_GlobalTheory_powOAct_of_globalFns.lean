@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_74.Thm_GlobalTheory_powOAct_of_globalFns
 -- name    : GlobalTheory.powOAct_of_globalFns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:48:36.122711+00:00
 -- url     : https://prove2.me/theorems/817450dd-904e-5820-a5dc-40692c9819c8

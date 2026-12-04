@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_80.Thm_GlobalTheory_CoverCharacter_psi_unique
 -- name    : GlobalTheory.CoverCharacter.psi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:28:22.401942+00:00
 -- url     : https://prove2.me/theorems/1780ca00-2926-5f4e-9e9c-ff1322f575c8

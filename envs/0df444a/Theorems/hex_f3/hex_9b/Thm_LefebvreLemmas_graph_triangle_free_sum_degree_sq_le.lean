@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9b.Thm_LefebvreLemmas_graph_triangle_free_sum_degree_sq_le
 -- name    : LefebvreLemmas.graph_triangle_free_sum_degree_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:45.20649+00:00
 -- url     : https://prove2.me/theorems/f39b8183-de2f-5e27-9d93-ca564b131247

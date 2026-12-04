@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_18.Thm_GlobalTheory_BadReductionLattice_nontrivial_of_not_range_subset_abLocus
 -- name    : GlobalTheory.BadReductionLattice.nontrivial_of_not_range_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:43:47.149047+00:00
 -- url     : https://prove2.me/theorems/6018d778-1dd9-568c-8880-68c60c094750

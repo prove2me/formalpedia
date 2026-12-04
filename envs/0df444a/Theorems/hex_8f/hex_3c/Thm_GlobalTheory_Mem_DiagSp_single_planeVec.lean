@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3c.Thm_GlobalTheory_Mem_DiagSp_single_planeVec
 -- name    : GlobalTheory.Mem.DiagSp.single_planeVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:30.327481+00:00
 -- url     : https://prove2.me/theorems/8f3ca935-6668-5b49-9f39-3069ddbb1f2c

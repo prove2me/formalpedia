@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ea.Thm_GlobalTheory_HatNF_MulRelActual_exists_mkP
 -- name    : GlobalTheory.HatNF.MulRelActual.exists_mkP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:29.553911+00:00
 -- url     : https://prove2.me/theorems/9deaac32-c4f7-525d-a35c-dadb49323f37

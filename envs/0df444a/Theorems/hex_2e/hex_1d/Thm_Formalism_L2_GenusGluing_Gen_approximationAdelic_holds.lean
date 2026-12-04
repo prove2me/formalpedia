@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1d.Thm_Formalism_L2_GenusGluing_Gen_approximationAdelic_holds
 -- name    : Formalism.L2.GenusGluing.Gen.approximationAdelic_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:56.69276+00:00
 -- url     : https://prove2.me/theorems/2e1da29f-8aaa-52e0-ad13-bfb0d69bf76e

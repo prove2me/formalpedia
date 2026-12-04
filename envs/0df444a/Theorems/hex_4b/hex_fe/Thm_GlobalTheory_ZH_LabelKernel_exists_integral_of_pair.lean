@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fe.Thm_GlobalTheory_ZH_LabelKernel_exists_integral_of_pair
 -- name    : GlobalTheory.ZH.LabelKernel.exists_integral_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:29.888306+00:00
 -- url     : https://prove2.me/theorems/4bfe8357-8145-5d87-9b96-04c6e3449e1d

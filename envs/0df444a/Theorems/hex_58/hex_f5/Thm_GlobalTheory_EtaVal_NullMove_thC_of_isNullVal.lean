@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f5.Thm_GlobalTheory_EtaVal_NullMove_thC_of_isNullVal
 -- name    : GlobalTheory.EtaVal.NullMove.thC_of_isNullVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:45:08.815278+00:00
 -- url     : https://prove2.me/theorems/58f51d0a-f90a-53c8-8e93-e145dfb35d6d

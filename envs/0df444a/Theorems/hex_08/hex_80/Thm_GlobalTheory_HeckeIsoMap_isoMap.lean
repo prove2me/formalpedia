@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_80.Thm_GlobalTheory_HeckeIsoMap_isoMap
 -- name    : GlobalTheory.HeckeIsoMap.isoMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:49.798818+00:00
 -- url     : https://prove2.me/theorems/0880b696-0b26-507e-831a-f77c38b5d87f

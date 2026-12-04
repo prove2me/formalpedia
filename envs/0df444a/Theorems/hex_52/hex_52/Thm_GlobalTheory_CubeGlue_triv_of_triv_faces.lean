@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_GlobalTheory_CubeGlue_triv_of_triv_faces
 -- name    : GlobalTheory.CubeGlue.triv_of_triv_faces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:46:10.994886+00:00
 -- url     : https://prove2.me/theorems/5252ea65-b25d-5797-a26a-94edb35e333f

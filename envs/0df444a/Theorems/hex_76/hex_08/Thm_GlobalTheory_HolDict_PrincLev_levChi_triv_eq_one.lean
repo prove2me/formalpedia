@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_08.Thm_GlobalTheory_HolDict_PrincLev_levChi_triv_eq_one
 -- name    : GlobalTheory.HolDict.PrincLev.levChi_triv_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:21.801188+00:00
 -- url     : https://prove2.me/theorems/76089242-0ce3-5d77-acbf-dfee38696475

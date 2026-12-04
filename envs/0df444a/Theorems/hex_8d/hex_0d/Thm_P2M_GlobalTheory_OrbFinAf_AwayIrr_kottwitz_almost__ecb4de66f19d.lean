@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0d.Thm_P2M_GlobalTheory_OrbFinAf_AwayIrr_kottwitz_almost__ecb4de66f19d
 -- name    : P2M_GlobalTheory_OrbFinAf_AwayIrr_kottwitz_almost__ecb4de66f19d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:29:53.090179+00:00
 -- url     : https://prove2.me/theorems/8d0d0b80-cd97-587f-b9a4-cb4458094028

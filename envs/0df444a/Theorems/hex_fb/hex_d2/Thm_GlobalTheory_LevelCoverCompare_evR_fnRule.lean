@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d2.Thm_GlobalTheory_LevelCoverCompare_evR_fnRule
 -- name    : GlobalTheory.LevelCoverCompare.evR_fnRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:18.629886+00:00
 -- url     : https://prove2.me/theorems/fbd2cbeb-e2b1-5430-a1f2-404b806c7d1a

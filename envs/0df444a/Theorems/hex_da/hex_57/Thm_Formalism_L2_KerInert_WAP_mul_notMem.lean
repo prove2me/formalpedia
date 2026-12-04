@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_57.Thm_Formalism_L2_KerInert_WAP_mul_notMem
 -- name    : Formalism.L2.KerInert.WAP.mul_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:25.517488+00:00
 -- url     : https://prove2.me/theorems/da57b54d-1d2f-5318-90b9-3321f438ff69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fc.Thm_Formalism_L2_SG_Pf_MassDataX_frameVolAt_of
 -- name    : Formalism.L2.SG.Pf.MassDataX.frameVolAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:35:52.786414+00:00
 -- url     : https://prove2.me/theorems/7dfcaeea-3a72-59e3-8a60-75ea39fb61c3

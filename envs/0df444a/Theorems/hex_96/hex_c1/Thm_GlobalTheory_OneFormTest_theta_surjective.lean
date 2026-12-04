@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c1.Thm_GlobalTheory_OneFormTest_theta_surjective
 -- name    : GlobalTheory.OneFormTest.theta_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:50.246479+00:00
 -- url     : https://prove2.me/theorems/96c1f28b-3507-5a15-99ae-3be8bf418252

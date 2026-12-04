@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5e.Thm_GlobalTheory_UU_RelModel_acts_iff_qkToAk
 -- name    : GlobalTheory.UU.RelModel.acts_iff_qkToAk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:00:17.924357+00:00
 -- url     : https://prove2.me/theorems/675e2c44-b4f3-53e0-b305-18519c70405b

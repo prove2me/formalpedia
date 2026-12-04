@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_87.Thm_GlobalTheory_Hk3_IntWittMod_indepMod_sub
 -- name    : GlobalTheory.Hk3.IntWittMod.indepMod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:15.700488+00:00
 -- url     : https://prove2.me/theorems/df87ef9b-eab9-5ef2-adbd-c608459bcc88

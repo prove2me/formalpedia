@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a5.Thm_UpperTheory_V_Ws_Ch_curve
 -- name    : UpperTheory.V.Ws.Ch.curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:29:45.73048+00:00
 -- url     : https://prove2.me/theorems/42a593a1-9d68-51ca-b162-ed116d776945

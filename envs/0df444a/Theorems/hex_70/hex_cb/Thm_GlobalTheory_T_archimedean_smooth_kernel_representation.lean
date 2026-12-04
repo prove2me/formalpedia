@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cb.Thm_GlobalTheory_T_archimedean_smooth_kernel_representation
 -- name    : GlobalTheory.T.archimedean_smooth_kernel_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:59:36.291096+00:00
 -- url     : https://prove2.me/theorems/70cb54e9-3a37-5062-8a0b-972051357548

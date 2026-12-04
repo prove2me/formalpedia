@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for RoughSurfaceScattering.helmholtz_weak_continuous_regular
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T05:39:58.473303+00:00
 -- url     : https://prove2.me/submissions/205e26aa-98a7-4a22-8d7f-46f9adee4688
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

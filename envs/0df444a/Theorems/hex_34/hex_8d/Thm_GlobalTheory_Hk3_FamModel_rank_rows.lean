@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8d.Thm_GlobalTheory_Hk3_FamModel_rank_rows
 -- name    : GlobalTheory.Hk3.FamModel.rank_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:28:05.389899+00:00
 -- url     : https://prove2.me/theorems/348de83c-898b-5e33-b9b5-058465ac0ebd

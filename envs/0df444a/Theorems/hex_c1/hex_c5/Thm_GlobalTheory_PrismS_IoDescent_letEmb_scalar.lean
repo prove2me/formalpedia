@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c5.Thm_GlobalTheory_PrismS_IoDescent_letEmb_scalar
 -- name    : GlobalTheory.PrismS.IoDescent.letEmb_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:35.831612+00:00
 -- url     : https://prove2.me/theorems/c1c573d0-1095-59d1-b56c-bc8c57adf976

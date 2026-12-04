@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f8.Thm_GlobalTheory_CompanionTheory_UGeo_gap
 -- name    : GlobalTheory.CompanionTheory.UGeo.gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:08:48.903411+00:00
 -- url     : https://prove2.me/theorems/daf81bb8-743d-5f5f-8a14-f981032d5815

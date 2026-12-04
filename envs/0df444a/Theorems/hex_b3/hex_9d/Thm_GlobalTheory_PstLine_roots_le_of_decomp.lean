@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_GlobalTheory_PstLine_roots_le_of_decomp
 -- name    : GlobalTheory.PstLine.roots_le_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:05.045151+00:00
 -- url     : https://prove2.me/theorems/b39d409c-08e2-54db-8f77-00635bb942e4

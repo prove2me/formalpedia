@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3c.Thm_GlobalTheory_LocalApprox_continuous_intFam
 -- name    : GlobalTheory.LocalApprox.continuous_intFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:41.455181+00:00
 -- url     : https://prove2.me/theorems/b33cf420-b97c-50c3-a004-35335d7ece28

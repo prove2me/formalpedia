@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d6.Thm_GlobalTheory_CM_LieBaseChange_deg_eq_of_isPolFibre
 -- name    : GlobalTheory.CM.LieBaseChange.deg_eq_of_isPolFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:37:23.089101+00:00
 -- url     : https://prove2.me/theorems/73d60d2d-79e0-50c4-b3f9-7950725d87f6

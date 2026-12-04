@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0a.Thm_GlobalTheory_T_existsUnique_framedPoint_move_universalTriple
 -- name    : GlobalTheory.T.existsUnique_framedPoint_move_universalTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:43:46.469099+00:00
 -- url     : https://prove2.me/theorems/290a68a0-b43b-5944-a077-aad5c1a0f4d2

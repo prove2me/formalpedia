@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fc.Thm_GlobalTheory_HatNF_kappa_commute_of_qq
 -- name    : GlobalTheory.HatNF.kappa_commute_of_qq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:20:53.767309+00:00
 -- url     : https://prove2.me/theorems/57fcf508-7465-5ed4-b056-7c5dfb1abd50

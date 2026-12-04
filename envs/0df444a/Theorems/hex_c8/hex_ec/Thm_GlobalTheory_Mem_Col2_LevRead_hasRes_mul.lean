@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ec.Thm_GlobalTheory_Mem_Col2_LevRead_hasRes_mul
 -- name    : GlobalTheory.Mem.Col2.LevRead.hasRes_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:42.98956+00:00
 -- url     : https://prove2.me/theorems/c8ec3aa6-6708-56c2-898a-ebf2ee882279

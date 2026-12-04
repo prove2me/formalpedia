@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a4.Thm_Formalism_L2_Col_squarePk_isLattice
 -- name    : Formalism.L2.Col.squarePk_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:57:52.094242+00:00
 -- url     : https://prove2.me/theorems/a2a41561-cb81-5b7b-a067-dc724ef67e1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b9.Thm_GlobalTheory_Pst_IsJumpsAt_count_eq
 -- name    : GlobalTheory.Pst.IsJumpsAt.count_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:13:30.762088+00:00
 -- url     : https://prove2.me/theorems/31b9d47c-a62e-5734-b2bf-b406bc828bd1

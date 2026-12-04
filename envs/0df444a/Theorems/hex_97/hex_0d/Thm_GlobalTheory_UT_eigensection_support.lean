@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0d.Thm_GlobalTheory_UT_eigensection_support
 -- name    : GlobalTheory.UT.eigensection_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:30.977389+00:00
 -- url     : https://prove2.me/theorems/970d1ebb-2431-53c9-a03f-a4d59374990a

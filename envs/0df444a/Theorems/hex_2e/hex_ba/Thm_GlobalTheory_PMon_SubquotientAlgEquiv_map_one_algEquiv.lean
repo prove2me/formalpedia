@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ba.Thm_GlobalTheory_PMon_SubquotientAlgEquiv_map_one_algEquiv
 -- name    : GlobalTheory.PMon.SubquotientAlgEquiv.map_one_algEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:33.103682+00:00
 -- url     : https://prove2.me/theorems/2ebaed31-a901-516e-ab04-954a7998f0cc

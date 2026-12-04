@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_29.Thm_GlobalTheory_HkIntegral_PullScalar_exists_toFibre
 -- name    : GlobalTheory.HkIntegral.PullScalar.exists_toFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:41.849508+00:00
 -- url     : https://prove2.me/theorems/b0299b1d-9ab8-55a2-83de-3f10f915982f

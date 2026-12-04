@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4b.Thm_GlobalTheory_OrthExt_hT_orth_left
 -- name    : GlobalTheory.OrthExt.hT_orth_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:25.478606+00:00
 -- url     : https://prove2.me/theorems/bb4bba99-df51-54e7-82e5-a79b6fbcbd03

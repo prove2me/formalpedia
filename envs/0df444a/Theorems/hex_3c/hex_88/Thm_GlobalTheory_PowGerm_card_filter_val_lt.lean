@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_88.Thm_GlobalTheory_PowGerm_card_filter_val_lt
 -- name    : GlobalTheory.PowGerm.card_filter_val_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:07.210318+00:00
 -- url     : https://prove2.me/theorems/3c88116e-c471-5179-b2a3-ae9a1ad561e7

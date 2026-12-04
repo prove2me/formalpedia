@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_Formalism_L2_SG_Pf_TupGlobApprox_lat_sq
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.lat_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:44.128482+00:00
 -- url     : https://prove2.me/theorems/22ac03d9-3c5d-5eaa-8054-0450e12520a5

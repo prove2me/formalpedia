@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_58.Thm_GlobalTheory_Hk3_DualHecke_comp_C_mul_X_dualPoly
 -- name    : GlobalTheory.Hk3.DualHecke.comp_C_mul_X_dualPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:23.69495+00:00
 -- url     : https://prove2.me/theorems/2758fcba-f5e9-599f-b399-c56ce100f2ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_76.Thm_GlobalTheory_PowUnif_square_res
 -- name    : GlobalTheory.PowUnif.square_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:14.842478+00:00
 -- url     : https://prove2.me/theorems/0a76de45-1a16-5c20-a843-162a931b4af7

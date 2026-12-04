@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_86.Thm_GlobalTheory_Mem_Col2_PerLaw_til_deco
 -- name    : GlobalTheory.Mem.Col2.PerLaw.til_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:33.160494+00:00
 -- url     : https://prove2.me/theorems/f7868dd2-40bf-5e7a-84b5-bef2030cfa4c

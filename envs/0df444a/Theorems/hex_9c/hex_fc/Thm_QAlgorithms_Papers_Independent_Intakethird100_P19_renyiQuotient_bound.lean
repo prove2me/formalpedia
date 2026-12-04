@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P19_renyiQuotient_bound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P19.renyiQuotient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:46:26.080838+00:00
 -- url     : https://prove2.me/theorems/9cfc553a-dbc0-450c-afcd-342fe8907b8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b2.Thm_GlobalTheory_HermTensor_lam_theta_iso
 -- name    : GlobalTheory.HermTensor.lam_theta_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:38:36.75644+00:00
 -- url     : https://prove2.me/theorems/39b2d3a5-286e-59d8-94f5-6f01088a47fe

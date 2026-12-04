@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_38.Thm_GlobalTheory_LocOver_TermLat_h_right_sum
 -- name    : GlobalTheory.LocOver.TermLat.h_right_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:26.91749+00:00
 -- url     : https://prove2.me/theorems/77387416-83d7-5253-a0c7-63db848f493f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5c.Thm_GlobalTheory_T_formalGroupLaw_chart_finiteHeight_specialFibre
 -- name    : GlobalTheory.T.formalGroupLaw_chart_finiteHeight_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:51.337478+00:00
 -- url     : https://prove2.me/theorems/115cddc5-2f16-5d00-bf31-679c5899cf78

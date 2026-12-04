@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ab.Thm_GlobalTheory_PMon_frobeniusSemistablePow_unramifiedToBst
 -- name    : GlobalTheory.PMon.frobeniusSemistablePow_unramifiedToBst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:25.156957+00:00
 -- url     : https://prove2.me/theorems/14abcdb2-6955-5415-8088-2b417e36792c

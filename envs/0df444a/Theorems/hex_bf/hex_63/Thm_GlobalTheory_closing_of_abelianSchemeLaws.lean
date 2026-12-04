@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_63.Thm_GlobalTheory_closing_of_abelianSchemeLaws
 -- name    : GlobalTheory.closing_of_abelianSchemeLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:23:21.501718+00:00
 -- url     : https://prove2.me/theorems/bf63afe8-8bfa-593d-8c30-6be82d9a0052

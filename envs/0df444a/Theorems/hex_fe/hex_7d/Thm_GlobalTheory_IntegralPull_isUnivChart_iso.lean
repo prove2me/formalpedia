@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7d.Thm_GlobalTheory_IntegralPull_isUnivChart_iso
 -- name    : GlobalTheory.IntegralPull.isUnivChart_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:13.536981+00:00
 -- url     : https://prove2.me/theorems/fe7dca75-af8e-5a07-9dc7-13c93c2dc24b

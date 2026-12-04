@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1f.Thm_GlobalTheory_HeckeNormal_eq_smul_of_normal
 -- name    : GlobalTheory.HeckeNormal.eq_smul_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:15.368754+00:00
 -- url     : https://prove2.me/theorems/291f765d-4307-5f64-b6fa-c1c2143a261d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7d.Thm_Formalism_L2_SG_Pf_FCount_sgnP_last
 -- name    : Formalism.L2.SG.Pf.FCount.sgnP_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:24.010481+00:00
 -- url     : https://prove2.me/theorems/2c7d05bd-00dd-5bcc-8df5-fbd9aea9ede6

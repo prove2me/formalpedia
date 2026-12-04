@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_39.Thm_GlobalTheory_T_keyInvariant_eq_of_independent_generic_tuples
 -- name    : GlobalTheory.T.keyInvariant_eq_of_independent_generic_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:38.089608+00:00
 -- url     : https://prove2.me/theorems/ac393b8b-ef00-5aec-aeb5-52ed93feedbd

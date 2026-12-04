@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6a.Thm_GlobalTheory_BSP_ProjDescent_induction
 -- name    : GlobalTheory.BSP.ProjDescent.induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:23:51.661916+00:00
 -- url     : https://prove2.me/theorems/2d6ac6ae-e1c9-5daa-9ac0-7e7c435dd336

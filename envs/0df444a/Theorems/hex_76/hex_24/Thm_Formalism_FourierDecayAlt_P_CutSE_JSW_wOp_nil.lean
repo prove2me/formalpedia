@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_24.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_wOp_nil
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.wOp_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:21:09.104531+00:00
 -- url     : https://prove2.me/theorems/7624fe35-17f1-5972-8d06-051d2f153a75

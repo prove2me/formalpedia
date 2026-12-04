@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ab.Thm_GlobalTheory_HodgeFin_finiteType_sec
 -- name    : GlobalTheory.HodgeFin.finiteType_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:25:50.928453+00:00
 -- url     : https://prove2.me/theorems/47ab932e-7a6b-5d33-8ee5-30a6d6daf722

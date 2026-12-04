@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_12.Thm_GlobalTheory_IntTate_sp_repr
 -- name    : GlobalTheory.IntTate.sp_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:32.913508+00:00
 -- url     : https://prove2.me/theorems/5c12569b-4229-52a9-a6e3-51aee50fe820

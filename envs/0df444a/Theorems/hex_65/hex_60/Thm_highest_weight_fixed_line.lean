@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_60.Thm_highest_weight_fixed_line
 -- name    : highest_weight_fixed_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:25:00.00335+00:00
 -- url     : https://prove2.me/theorems/65607398-f718-58dd-be72-96ed6750f558

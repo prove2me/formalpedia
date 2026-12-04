@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3d.Thm_GlobalTheory_Div_pairing_definite_base_vanish_of_miStar2
 -- name    : GlobalTheory.Div.pairing_definite_base_vanish_of_miStar2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:51.504487+00:00
 -- url     : https://prove2.me/theorems/343d6edf-294d-5f9b-85dc-7bcac76c3dca

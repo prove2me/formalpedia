@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c4.Thm_AdlerVonStengel2026_zero_game
 -- name    : AdlerVonStengel2026.zero_game
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:39:39.195399+00:00
 -- url     : https://prove2.me/theorems/fdc43530-ebb6-5d98-b91d-7a58ea224285

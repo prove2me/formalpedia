@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_83.Thm_GlobalTheory_T_etaleCohomology_twisted_filtered_colimit_continuity
 -- name    : GlobalTheory.T.etaleCohomology_twisted_filtered_colimit_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:16:45.658261+00:00
 -- url     : https://prove2.me/theorems/80831b29-e9ea-5ab9-ab7a-a7b8a651881b

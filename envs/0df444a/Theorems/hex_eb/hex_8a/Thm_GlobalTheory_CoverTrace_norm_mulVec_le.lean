@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8a.Thm_GlobalTheory_CoverTrace_norm_mulVec_le
 -- name    : GlobalTheory.CoverTrace.norm_mulVec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:26.120042+00:00
 -- url     : https://prove2.me/theorems/eb8ab280-4b52-5bb6-abb2-9d6bcb6ba969

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_be.Thm_GlobalTheory_TwistIndex_exists_leafTW1_of_twGoodAt
 -- name    : GlobalTheory.TwistIndex.exists_leafTW1_of_twGoodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:47:44.060776+00:00
 -- url     : https://prove2.me/theorems/a2be7770-c133-59d8-97b4-c99362dbbea1

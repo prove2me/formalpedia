@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_38.Thm_GlobalTheory_LiftLevel_InfMem_bar_surj
 -- name    : GlobalTheory.LiftLevel.InfMem.bar_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:35.717733+00:00
 -- url     : https://prove2.me/theorems/9638dbfe-41ff-5a22-8d11-8bf4567b39f7

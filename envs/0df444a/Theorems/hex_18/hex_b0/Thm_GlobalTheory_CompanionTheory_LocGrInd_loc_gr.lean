@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b0.Thm_GlobalTheory_CompanionTheory_LocGrInd_loc_gr
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.loc_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:42.511253+00:00
 -- url     : https://prove2.me/theorems/18b08c02-8923-5ec0-bd53-af0a6de4d19c

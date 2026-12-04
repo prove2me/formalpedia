@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_53.Thm_GlobalTheory_ZM_NearBuild_nearC_of_grpFam
 -- name    : GlobalTheory.ZM.NearBuild.nearC_of_grpFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:54:14.622528+00:00
 -- url     : https://prove2.me/theorems/39537f7b-ed67-5343-8bd9-853aed14061d

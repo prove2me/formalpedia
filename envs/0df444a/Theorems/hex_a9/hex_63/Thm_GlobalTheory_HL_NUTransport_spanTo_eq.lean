@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_63.Thm_GlobalTheory_HL_NUTransport_spanTo_eq
 -- name    : GlobalTheory.HL.NUTransport.spanTo_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:18:25.560543+00:00
 -- url     : https://prove2.me/theorems/a963e26c-3ef3-5455-8119-5865be06f1bf

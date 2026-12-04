@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_80.Thm_CrystallineSemistableComparison_Pb_Mid_phiA_succ
 -- name    : CrystallineSemistableComparison.Pb.Mid.phiA_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:07.445486+00:00
 -- url     : https://prove2.me/theorems/3380616b-83b8-5816-b2a1-1b8d663aea22

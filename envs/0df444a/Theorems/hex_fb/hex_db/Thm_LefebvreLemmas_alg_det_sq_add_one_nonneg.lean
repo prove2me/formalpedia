@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_db.Thm_LefebvreLemmas_alg_det_sq_add_one_nonneg
 -- name    : LefebvreLemmas.alg_det_sq_add_one_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.656716+00:00
 -- url     : https://prove2.me/theorems/fbdb580b-2319-5ee2-bf1f-fee503530036

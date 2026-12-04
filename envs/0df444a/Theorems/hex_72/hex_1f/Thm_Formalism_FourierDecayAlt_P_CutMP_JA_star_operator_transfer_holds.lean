@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1f.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_star_operator_transfer_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.star_operator_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:20.92037+00:00
 -- url     : https://prove2.me/theorems/721f0974-a21e-58eb-8ad5-78c4558a2062

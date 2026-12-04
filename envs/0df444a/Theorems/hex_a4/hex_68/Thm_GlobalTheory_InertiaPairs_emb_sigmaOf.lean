@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_68.Thm_GlobalTheory_InertiaPairs_emb_sigmaOf
 -- name    : GlobalTheory.InertiaPairs.emb_sigmaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:05.587596+00:00
 -- url     : https://prove2.me/theorems/a468fb4e-a903-556b-a5e8-49c4becd87c5

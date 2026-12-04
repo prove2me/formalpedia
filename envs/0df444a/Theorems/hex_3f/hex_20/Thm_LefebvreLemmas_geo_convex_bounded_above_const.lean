@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_20.Thm_LefebvreLemmas_geo_convex_bounded_above_const
 -- name    : LefebvreLemmas.geo_convex_bounded_above_const
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:59.486603+00:00
 -- url     : https://prove2.me/theorems/3f202275-5d9b-5eae-8360-4b860f67eb8d

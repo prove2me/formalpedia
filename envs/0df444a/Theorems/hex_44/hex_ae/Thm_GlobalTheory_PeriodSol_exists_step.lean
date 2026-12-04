@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ae.Thm_GlobalTheory_PeriodSol_exists_step
 -- name    : GlobalTheory.PeriodSol.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:32:42.771669+00:00
 -- url     : https://prove2.me/theorems/44aeac79-a9b7-51b6-b4f6-5275c834f764

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6f.Thm_MartOT_Opt_theorem_4_18
 -- name    : MartOT.Opt.theorem_4_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:19:44.219957+00:00
 -- url     : https://prove2.me/theorems/676fef3c-8140-4234-8cc6-e9a3c4bd2c81

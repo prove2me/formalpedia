@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_06.Thm_Formalism_L2_KerInert_WAP_cT_sig
 -- name    : Formalism.L2.KerInert.WAP.cT_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:26.146664+00:00
 -- url     : https://prove2.me/theorems/fd06c98c-05c6-517a-8900-900c699e8134

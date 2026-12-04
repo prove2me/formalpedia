@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_af.Thm_Formalism_L2_KerInert_WAP_tau_int
 -- name    : Formalism.L2.KerInert.WAP.tau_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:55:53.483475+00:00
 -- url     : https://prove2.me/theorems/2dafaf53-1d37-520c-9226-654b97d3fe28

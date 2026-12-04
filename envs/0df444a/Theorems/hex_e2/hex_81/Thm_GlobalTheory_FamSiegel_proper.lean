@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_81.Thm_GlobalTheory_FamSiegel_proper
 -- name    : GlobalTheory.FamSiegel.proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:05:04.753678+00:00
 -- url     : https://prove2.me/theorems/e2811350-b3de-52a1-b23b-43eeda1e771c

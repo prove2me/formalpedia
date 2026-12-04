@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f2.Thm_GlobalTheory_ValRing_valRingModel
 -- name    : GlobalTheory.ValRing.valRingModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:19:19.279315+00:00
 -- url     : https://prove2.me/theorems/2ff21181-9e67-55da-b7b6-c99a993cd341

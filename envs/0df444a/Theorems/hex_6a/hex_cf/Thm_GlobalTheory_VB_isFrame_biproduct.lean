@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cf.Thm_GlobalTheory_VB_isFrame_biproduct
 -- name    : GlobalTheory.VB.isFrame_biproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:29:27.836377+00:00
 -- url     : https://prove2.me/theorems/6acf2066-7318-5628-967c-3ca5f0b7b419

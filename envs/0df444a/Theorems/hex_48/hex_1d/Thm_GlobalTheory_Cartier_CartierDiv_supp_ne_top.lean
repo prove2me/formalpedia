@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1d.Thm_GlobalTheory_Cartier_CartierDiv_supp_ne_top
 -- name    : GlobalTheory.Cartier.CartierDiv.supp_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:28:16.654491+00:00
 -- url     : https://prove2.me/theorems/481d60a3-4f0e-5dd9-b725-17f1a33e47a2

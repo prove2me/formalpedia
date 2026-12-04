@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c7.Thm_GlobalTheory_WeilDeligne_IsFrobSS_tensor
 -- name    : GlobalTheory.WeilDeligne.IsFrobSS.tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:38:03.967485+00:00
 -- url     : https://prove2.me/theorems/c5c77381-170e-502c-9758-6787728ba678

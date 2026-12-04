@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_15.Thm_GroundTheory_Global_CyclotomicSymbol_ideleSymbol_diagonal_apply_of_pow_eq_one
 -- name    : GroundTheory.Global.CyclotomicSymbol.ideleSymbol_diagonal_apply_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:44.04948+00:00
 -- url     : https://prove2.me/theorems/8015d08a-ae4a-5c05-8617-75ca07f60031

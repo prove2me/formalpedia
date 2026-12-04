@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_37.Thm_GlobalTheory_FiniteRingMultiplication_eventually_princ
 -- name    : GlobalTheory.FiniteRingMultiplication.eventually_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:03:18.386089+00:00
 -- url     : https://prove2.me/theorems/be373eb8-8c3f-5a55-adc6-8540c87a10cc

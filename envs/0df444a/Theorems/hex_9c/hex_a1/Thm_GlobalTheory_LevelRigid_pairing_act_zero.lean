@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a1.Thm_GlobalTheory_LevelRigid_pairing_act_zero
 -- name    : GlobalTheory.LevelRigid.pairing_act_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:52.472972+00:00
 -- url     : https://prove2.me/theorems/9ca14d42-c9d1-5e35-a016-8aac7f794e7b

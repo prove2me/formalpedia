@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_49.Thm_GlobalTheory_MulVarSpan_lineSign_sq
 -- name    : GlobalTheory.MulVarSpan.lineSign_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:33.090582+00:00
 -- url     : https://prove2.me/theorems/7a49f2a0-e60e-5bd4-9d2d-e5e08b8fa735

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cd.Thm_GlobalTheory_LPositivity_lConvPos
 -- name    : GlobalTheory.LPositivity.lConvPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:40:09.672396+00:00
 -- url     : https://prove2.me/theorems/b9cdf438-f069-5ed2-92e4-ee6573272a0e

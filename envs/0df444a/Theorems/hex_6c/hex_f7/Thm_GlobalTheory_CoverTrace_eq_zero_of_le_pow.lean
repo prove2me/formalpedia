@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f7.Thm_GlobalTheory_CoverTrace_eq_zero_of_le_pow
 -- name    : GlobalTheory.CoverTrace.eq_zero_of_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:27.368387+00:00
 -- url     : https://prove2.me/theorems/6cf7cfc2-9b23-58a9-bbfc-835a4cb28362

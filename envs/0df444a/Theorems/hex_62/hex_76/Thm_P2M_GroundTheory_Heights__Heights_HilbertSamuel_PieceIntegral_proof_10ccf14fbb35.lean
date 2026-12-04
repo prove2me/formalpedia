@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_76.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PieceIntegral_proof_10ccf14fbb35
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_PieceIntegral_proof_10ccf14fbb35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:04:34.062146+00:00
 -- url     : https://prove2.me/theorems/6276fae0-432c-5dbe-adc4-3dce5319a473

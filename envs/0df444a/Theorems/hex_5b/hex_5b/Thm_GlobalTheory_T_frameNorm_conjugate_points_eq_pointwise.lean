@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5b.Thm_GlobalTheory_T_frameNorm_conjugate_points_eq_pointwise
 -- name    : GlobalTheory.T.frameNorm_conjugate_points_eq_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:04:08.271896+00:00
 -- url     : https://prove2.me/theorems/5b5b8484-f0da-581f-b401-8b5303bf4eb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_21.Thm_GlobalTheory_Pst_EnlargeCoeff_charpoly_wdRho_eq
 -- name    : GlobalTheory.Pst.EnlargeCoeff.charpoly_wdRho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:34:23.46222+00:00
 -- url     : https://prove2.me/theorems/e121c75b-3495-515f-96b0-0f7727c0ab54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d1.Thm_GlobalTheory_FunObj_GivenAdm_exists_types
 -- name    : GlobalTheory.FunObj.GivenAdm.exists_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:15:20.408831+00:00
 -- url     : https://prove2.me/theorems/f9d117c2-7646-5f75-8873-ba615e640463

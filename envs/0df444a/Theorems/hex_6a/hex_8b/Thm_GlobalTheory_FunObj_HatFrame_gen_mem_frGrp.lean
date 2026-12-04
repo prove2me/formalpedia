@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8b.Thm_GlobalTheory_FunObj_HatFrame_gen_mem_frGrp
 -- name    : GlobalTheory.FunObj.HatFrame.gen_mem_frGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:58.393633+00:00
 -- url     : https://prove2.me/theorems/6a8b5c61-2bf3-584b-848b-6ca8526708e8

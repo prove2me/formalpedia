@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_63.Thm_GlobalTheory_T_gluedQuotientMap_finite_flat_surjective
 -- name    : GlobalTheory.T.gluedQuotientMap_finite_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:23.016767+00:00
 -- url     : https://prove2.me/theorems/9563101e-c7b5-5bcd-be67-d7529bab4b13

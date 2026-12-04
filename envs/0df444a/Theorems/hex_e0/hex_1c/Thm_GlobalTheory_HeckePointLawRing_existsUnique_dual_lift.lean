@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1c.Thm_GlobalTheory_HeckePointLawRing_existsUnique_dual_lift
 -- name    : GlobalTheory.HeckePointLawRing.existsUnique_dual_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:46:18.932091+00:00
 -- url     : https://prove2.me/theorems/e01ceec5-423f-5f19-a61f-2c603a62d330

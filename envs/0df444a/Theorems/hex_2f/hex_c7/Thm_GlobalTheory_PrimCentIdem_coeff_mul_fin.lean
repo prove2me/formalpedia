@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c7.Thm_GlobalTheory_PrimCentIdem_coeff_mul_fin
 -- name    : GlobalTheory.PrimCentIdem.coeff_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:38:03.112797+00:00
 -- url     : https://prove2.me/theorems/2fc7e0f2-e820-5bf4-8772-5255f00533bb

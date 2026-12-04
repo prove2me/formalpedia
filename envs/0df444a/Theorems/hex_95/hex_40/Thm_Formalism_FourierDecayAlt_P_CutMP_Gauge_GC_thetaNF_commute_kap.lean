@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_40.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_thetaNF_commute_kap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.thetaNF_commute_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:49.280407+00:00
 -- url     : https://prove2.me/theorems/9540ff7a-763e-5ff5-aa02-7b9c82831be9

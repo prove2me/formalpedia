@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c5.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemO_memOAlt
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemO.memOAlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:29.478965+00:00
 -- url     : https://prove2.me/theorems/61c5e155-977f-5329-b6c9-1bdeda917da0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_86.Thm_GlobalTheory_HatNF_GenPlus_plus_hats_pass_generators
 -- name    : GlobalTheory.HatNF.GenPlus.plus_hats_pass_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:13:56.99048+00:00
 -- url     : https://prove2.me/theorems/fb861e8e-cac3-55ef-9738-1e264a7c1e79

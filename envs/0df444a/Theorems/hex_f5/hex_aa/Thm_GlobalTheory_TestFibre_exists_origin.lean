@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_aa.Thm_GlobalTheory_TestFibre_exists_origin
 -- name    : GlobalTheory.TestFibre.exists_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:07:39.341259+00:00
 -- url     : https://prove2.me/theorems/f5aa585a-bef2-55a2-8cdd-5798dacf6e44

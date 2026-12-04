@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_GlobalTheory_QLog_ValEx_psum_eq
 -- name    : GlobalTheory.QLog.ValEx.psum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:40.147405+00:00
 -- url     : https://prove2.me/theorems/a2905240-224b-5a34-9029-bec63b178e92

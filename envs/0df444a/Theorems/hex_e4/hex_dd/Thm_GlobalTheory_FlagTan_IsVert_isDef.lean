@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_dd.Thm_GlobalTheory_FlagTan_IsVert_isDef
 -- name    : GlobalTheory.FlagTan.IsVert.isDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:12:35.21015+00:00
 -- url     : https://prove2.me/theorems/e4dd19ce-c9b3-59a4-9cba-bcb6943b4b92

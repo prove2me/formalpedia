@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_00.Thm_GlobalTheory_JetAlg_descent
 -- name    : GlobalTheory.JetAlg.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:46.972591+00:00
 -- url     : https://prove2.me/theorems/de00a460-ba7c-5b1f-94f4-a9c3251eb2a8

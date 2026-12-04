@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Rec_allWt_eq_zero_of_generic
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.allWt_eq_zero_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:28.974793+00:00
 -- url     : https://prove2.me/theorems/d6fc3bb4-997c-56dc-a295-42426a78ba33

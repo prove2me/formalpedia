@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a4.Thm_GlobalTheory_T_highestWeightAt_conjugate_embedding_rev_neg
 -- name    : GlobalTheory.T.highestWeightAt_conjugate_embedding_rev_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:54:27.142254+00:00
 -- url     : https://prove2.me/theorems/d7a43aa9-a225-5cda-b9df-aa0214b98478

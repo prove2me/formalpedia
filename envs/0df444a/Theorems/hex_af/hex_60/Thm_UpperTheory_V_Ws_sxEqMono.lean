@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_60.Thm_UpperTheory_V_Ws_sxEqMono
 -- name    : UpperTheory.V.Ws.sxEqMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:01.842849+00:00
 -- url     : https://prove2.me/theorems/af606193-86e7-50f0-8e60-e5fcb031cc93

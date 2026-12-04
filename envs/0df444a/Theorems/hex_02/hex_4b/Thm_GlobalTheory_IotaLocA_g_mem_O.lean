@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4b.Thm_GlobalTheory_IotaLocA_g_mem_O
 -- name    : GlobalTheory.IotaLocA.g_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:38.603732+00:00
 -- url     : https://prove2.me/theorems/024b61f9-4048-56b7-9b00-9dbe2f1b6fa3

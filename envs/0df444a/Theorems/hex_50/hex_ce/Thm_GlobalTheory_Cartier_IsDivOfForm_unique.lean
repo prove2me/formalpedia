@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ce.Thm_GlobalTheory_Cartier_IsDivOfForm_unique
 -- name    : GlobalTheory.Cartier.IsDivOfForm.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:56.53931+00:00
 -- url     : https://prove2.me/theorems/50ce70fc-d5b9-5b52-8666-762345d4d04b

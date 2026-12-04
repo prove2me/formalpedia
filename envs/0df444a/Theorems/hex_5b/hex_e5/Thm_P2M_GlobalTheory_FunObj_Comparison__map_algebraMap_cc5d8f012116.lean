@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e5.Thm_P2M_GlobalTheory_FunObj_Comparison__map_algebraMap_cc5d8f012116
 -- name    : P2M_GlobalTheory_FunObj_Comparison__map_algebraMap_cc5d8f012116
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:41:14.304274+00:00
 -- url     : https://prove2.me/theorems/5be57c12-b2f0-568d-bb01-c4640629d71c

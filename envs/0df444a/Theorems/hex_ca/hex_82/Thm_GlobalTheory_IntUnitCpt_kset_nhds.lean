@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_82.Thm_GlobalTheory_IntUnitCpt_kset_nhds
 -- name    : GlobalTheory.IntUnitCpt.kset_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:52.792589+00:00
 -- url     : https://prove2.me/theorems/ca82c865-384f-5e44-910a-1029a4f55c50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_81.Thm_Formalism_L2_SG_Pf_LocUnramB_pSt_lt
 -- name    : Formalism.L2.SG.Pf.LocUnramB.pSt_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:53.013485+00:00
 -- url     : https://prove2.me/theorems/ba8186cd-48c3-5ef3-bd57-5dda3b7bbfaa

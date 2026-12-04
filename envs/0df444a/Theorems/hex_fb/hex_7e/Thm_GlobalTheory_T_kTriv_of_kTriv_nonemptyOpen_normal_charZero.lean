@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7e.Thm_GlobalTheory_T_kTriv_of_kTriv_nonemptyOpen_normal_charZero
 -- name    : GlobalTheory.T.kTriv_of_kTriv_nonemptyOpen_normal_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:31.697747+00:00
 -- url     : https://prove2.me/theorems/fb7ec31d-5eb3-5df6-b926-343f55e8d1ec

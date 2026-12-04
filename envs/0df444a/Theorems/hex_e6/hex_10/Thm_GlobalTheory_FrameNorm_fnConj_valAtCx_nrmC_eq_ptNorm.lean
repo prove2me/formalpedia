@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_10.Thm_GlobalTheory_FrameNorm_fnConj_valAtCx_nrmC_eq_ptNorm
 -- name    : GlobalTheory.FrameNorm.fnConj_valAtCx_nrmC_eq_ptNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:55:20.344483+00:00
 -- url     : https://prove2.me/theorems/e6107757-1089-5a5e-80f4-a6f7bf6cfdd8

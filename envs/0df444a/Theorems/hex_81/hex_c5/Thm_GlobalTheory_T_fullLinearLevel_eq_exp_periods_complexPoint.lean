@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_GlobalTheory_T_fullLinearLevel_eq_exp_periods_complexPoint
 -- name    : GlobalTheory.T.fullLinearLevel_eq_exp_periods_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:58:00.350216+00:00
 -- url     : https://prove2.me/theorems/81c5ed7e-bd61-50f8-ba41-daaad4d28991

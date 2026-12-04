@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c5.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScalarCharacterTwist_ordE_pow
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScalarCharacterTwist.ordE_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:59.757212+00:00
 -- url     : https://prove2.me/theorems/9ec5e1dd-9f65-52f7-af04-2d610aa7cbc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e5.Thm_GlobalTheory_OneMapRefCompare_adC_eq_phi
 -- name    : GlobalTheory.OneMapRefCompare.adC_eq_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:48.059115+00:00
 -- url     : https://prove2.me/theorems/d5e50818-1a5d-5250-8c9e-a0703bc7f083

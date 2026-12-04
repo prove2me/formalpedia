@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_64.Thm_GlobalTheory_T_model_points_eq_of_same_degeneration_data
 -- name    : GlobalTheory.T.model_points_eq_of_same_degeneration_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:22:09.309155+00:00
 -- url     : https://prove2.me/theorems/d0645994-33f9-531e-b45e-076092e3c05b

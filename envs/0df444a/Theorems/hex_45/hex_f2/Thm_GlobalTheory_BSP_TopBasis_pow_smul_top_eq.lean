@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f2.Thm_GlobalTheory_BSP_TopBasis_pow_smul_top_eq
 -- name    : GlobalTheory.BSP.TopBasis.pow_smul_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:28.291676+00:00
 -- url     : https://prove2.me/theorems/45f2ea11-1b0c-5a45-8ab8-5fc6c94ec6f2

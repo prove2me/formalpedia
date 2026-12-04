@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b0.Thm_Formalism_L2_KerInert_IntTens_torsB
 -- name    : Formalism.L2.KerInert.IntTens.torsB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:36:40.533405+00:00
 -- url     : https://prove2.me/theorems/1db095bb-c94b-5557-aeb1-fd0c568a3059

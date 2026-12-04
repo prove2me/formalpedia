@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_94.Thm_PI_AprimeInfWitt_witt_R
 -- name    : PI.AprimeInfWitt.witt_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:46.468482+00:00
 -- url     : https://prove2.me/theorems/9794dd00-9cc7-5e39-a503-621a21f8d482

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_GlobalTheory_PlaneSU_cT_add
 -- name    : GlobalTheory.PlaneSU.cT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:23.012367+00:00
 -- url     : https://prove2.me/theorems/bf5468c7-b03d-5e89-8a27-f5e0c7cd096f

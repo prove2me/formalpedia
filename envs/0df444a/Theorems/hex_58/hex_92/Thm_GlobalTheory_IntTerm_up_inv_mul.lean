@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_92.Thm_GlobalTheory_IntTerm_up_inv_mul
 -- name    : GlobalTheory.IntTerm.up_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:56.422482+00:00
 -- url     : https://prove2.me/theorems/589272b0-6dbb-525e-96db-cdb6d5d5ba92

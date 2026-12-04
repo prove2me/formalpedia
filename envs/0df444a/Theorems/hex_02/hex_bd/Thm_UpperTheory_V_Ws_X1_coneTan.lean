@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_UpperTheory_V_Ws_X1_coneTan
 -- name    : UpperTheory.V.Ws.X1.coneTan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:32.194741+00:00
 -- url     : https://prove2.me/theorems/02bd3f99-cf1c-5b0a-ab64-ccc249032ba7

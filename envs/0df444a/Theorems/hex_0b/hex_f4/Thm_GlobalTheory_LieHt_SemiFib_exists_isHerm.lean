@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f4.Thm_GlobalTheory_LieHt_SemiFib_exists_isHerm
 -- name    : GlobalTheory.LieHt.SemiFib.exists_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:45.819011+00:00
 -- url     : https://prove2.me/theorems/0bf455d3-e1ef-5935-bc2d-6c86c2e3f9d6

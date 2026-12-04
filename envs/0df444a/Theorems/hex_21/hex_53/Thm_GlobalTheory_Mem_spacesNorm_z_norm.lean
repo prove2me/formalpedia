@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_53.Thm_GlobalTheory_Mem_spacesNorm_z_norm
 -- name    : GlobalTheory.Mem.spacesNorm_z_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:34:52.593028+00:00
 -- url     : https://prove2.me/theorems/21538b18-928f-58db-8645-01e025fa7d30

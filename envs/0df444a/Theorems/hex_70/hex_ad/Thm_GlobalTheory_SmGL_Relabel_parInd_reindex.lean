@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ad.Thm_GlobalTheory_SmGL_Relabel_parInd_reindex
 -- name    : GlobalTheory.SmGL.Relabel.parInd_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:48:28.485584+00:00
 -- url     : https://prove2.me/theorems/70ad21ed-762b-5c37-bc5c-9434707a8698

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c1.Thm_PositivityTheory_Exh_peelGoodP
 -- name    : PositivityTheory.Exh.peelGoodP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:59.781858+00:00
 -- url     : https://prove2.me/theorems/37c16cd0-fbf3-52b4-8b73-1f91830e03b0

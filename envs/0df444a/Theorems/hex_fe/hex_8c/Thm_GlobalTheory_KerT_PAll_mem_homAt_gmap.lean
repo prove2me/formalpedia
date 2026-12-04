@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8c.Thm_GlobalTheory_KerT_PAll_mem_homAt_gmap
 -- name    : GlobalTheory.KerT.PAll.mem_homAt_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:27:52.486744+00:00
 -- url     : https://prove2.me/theorems/fe8c4a95-f8cd-50a8-954d-73e61f81431e

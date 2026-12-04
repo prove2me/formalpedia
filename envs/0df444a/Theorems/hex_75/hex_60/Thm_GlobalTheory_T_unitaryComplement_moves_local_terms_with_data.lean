@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_60.Thm_GlobalTheory_T_unitaryComplement_moves_local_terms_with_data
 -- name    : GlobalTheory.T.unitaryComplement_moves_local_terms_with_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:05:23.963073+00:00
 -- url     : https://prove2.me/theorems/75606276-1873-49a4-9914-abba9a93c6ff

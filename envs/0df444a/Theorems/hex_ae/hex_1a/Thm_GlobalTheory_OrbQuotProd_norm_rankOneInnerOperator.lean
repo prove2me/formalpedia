@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1a.Thm_GlobalTheory_OrbQuotProd_norm_rankOneInnerOperator
 -- name    : GlobalTheory.OrbQuotProd.norm_rankOneInnerOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:13.878477+00:00
 -- url     : https://prove2.me/theorems/ae1ac688-582d-541e-8fd4-2285e7332a26

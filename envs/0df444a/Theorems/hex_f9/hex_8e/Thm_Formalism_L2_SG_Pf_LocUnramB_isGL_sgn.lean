@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8e.Thm_Formalism_L2_SG_Pf_LocUnramB_isGL_sgn
 -- name    : Formalism.L2.SG.Pf.LocUnramB.isGL_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:34.620816+00:00
 -- url     : https://prove2.me/theorems/f98e21d6-8e44-5b65-845f-358c880bae7a

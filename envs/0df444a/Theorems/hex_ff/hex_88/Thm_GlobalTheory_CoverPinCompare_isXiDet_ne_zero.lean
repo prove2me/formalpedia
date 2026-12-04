@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_88.Thm_GlobalTheory_CoverPinCompare_isXiDet_ne_zero
 -- name    : GlobalTheory.CoverPinCompare.isXiDet_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:25:25.78429+00:00
 -- url     : https://prove2.me/theorems/ff880cbe-7d37-5403-9b48-03b6cf191966

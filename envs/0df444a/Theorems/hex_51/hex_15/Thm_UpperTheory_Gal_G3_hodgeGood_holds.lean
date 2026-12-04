@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_15.Thm_UpperTheory_Gal_G3_hodgeGood_holds
 -- name    : UpperTheory.Gal.G3.hodgeGood_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:49:41.477217+00:00
 -- url     : https://prove2.me/theorems/51156e84-60ae-5e1f-a9af-7668bae2f0ca

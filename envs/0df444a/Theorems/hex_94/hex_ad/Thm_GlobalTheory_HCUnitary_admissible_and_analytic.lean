@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ad.Thm_GlobalTheory_HCUnitary_admissible_and_analytic
 -- name    : GlobalTheory.HCUnitary.admissible_and_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:00.393704+00:00
 -- url     : https://prove2.me/theorems/94ad25e5-3e3e-5873-a6fb-338ac53cc2df

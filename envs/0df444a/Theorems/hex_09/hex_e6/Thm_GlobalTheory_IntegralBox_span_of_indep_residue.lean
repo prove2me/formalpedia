@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e6.Thm_GlobalTheory_IntegralBox_span_of_indep_residue
 -- name    : GlobalTheory.IntegralBox.span_of_indep_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:53:57.998063+00:00
 -- url     : https://prove2.me/theorems/09e68b8e-388c-52a6-af1f-51a1886957f2

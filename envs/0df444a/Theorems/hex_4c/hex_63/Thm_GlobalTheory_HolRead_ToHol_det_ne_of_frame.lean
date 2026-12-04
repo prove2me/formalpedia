@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_63.Thm_GlobalTheory_HolRead_ToHol_det_ne_of_frame
 -- name    : GlobalTheory.HolRead.ToHol.det_ne_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:52:24.68254+00:00
 -- url     : https://prove2.me/theorems/4c637a02-fe12-5eee-be4b-f54f42bda692

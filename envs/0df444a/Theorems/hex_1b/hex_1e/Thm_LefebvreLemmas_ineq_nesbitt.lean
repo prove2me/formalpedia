@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1e.Thm_LefebvreLemmas_ineq_nesbitt
 -- name    : LefebvreLemmas.ineq_nesbitt
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:01.689015+00:00
 -- url     : https://prove2.me/theorems/1b1eafd0-36fe-525e-bbb6-356780f7d7e0

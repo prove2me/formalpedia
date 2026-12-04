@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d5.Thm_GlobalTheory_LoopC_GluingNum_comap_jz_inl
 -- name    : GlobalTheory.LoopC.GluingNum.comap_jz_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:53.033945+00:00
 -- url     : https://prove2.me/theorems/85d50cde-136a-5004-b5d4-938bd80cc3b1

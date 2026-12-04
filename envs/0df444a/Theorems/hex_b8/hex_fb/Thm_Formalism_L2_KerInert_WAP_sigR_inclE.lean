@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fb.Thm_Formalism_L2_KerInert_WAP_sigR_inclE
 -- name    : Formalism.L2.KerInert.WAP.sigR_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:55:53.145598+00:00
 -- url     : https://prove2.me/theorems/b8fb4e75-b23b-5657-a718-1294355d8edd

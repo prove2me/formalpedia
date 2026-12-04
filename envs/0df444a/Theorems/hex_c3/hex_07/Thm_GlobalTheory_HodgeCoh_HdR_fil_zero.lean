@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_07.Thm_GlobalTheory_HodgeCoh_HdR_fil_zero
 -- name    : GlobalTheory.HodgeCoh.HdR.fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:13:18.840458+00:00
 -- url     : https://prove2.me/theorems/c30751f0-4b2f-5716-9758-3d7736bcd853

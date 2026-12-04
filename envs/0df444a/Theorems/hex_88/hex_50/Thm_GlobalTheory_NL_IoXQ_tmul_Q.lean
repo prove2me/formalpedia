@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_50.Thm_GlobalTheory_NL_IoXQ_tmul_Q
 -- name    : GlobalTheory.NL.IoXQ.tmul_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:32.334481+00:00
 -- url     : https://prove2.me/theorems/8850e848-6c42-5035-aeae-ebbdd8526393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_00.Thm_GlobalTheory_IoInj_mem_jac_of_pow
 -- name    : GlobalTheory.IoInj.mem_jac_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:30.360566+00:00
 -- url     : https://prove2.me/theorems/5c00498e-2172-5db2-bbfc-285509aaf233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d6.Thm_P2M_GlobalTheory_FunObj_Comparison__lowZero_a_678b5a502d8b
 -- name    : P2M_GlobalTheory_FunObj_Comparison__lowZero_a_678b5a502d8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:35:55.459858+00:00
 -- url     : https://prove2.me/theorems/8ad6ae4e-c2f6-5c9b-a126-feeac6ff0c5f

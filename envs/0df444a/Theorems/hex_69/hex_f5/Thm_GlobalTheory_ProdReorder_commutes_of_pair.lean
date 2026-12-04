@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f5.Thm_GlobalTheory_ProdReorder_commutes_of_pair
 -- name    : GlobalTheory.ProdReorder.commutes_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:31:05.549299+00:00
 -- url     : https://prove2.me/theorems/69f56ae0-662d-52c2-b48e-99fdca47ecc7

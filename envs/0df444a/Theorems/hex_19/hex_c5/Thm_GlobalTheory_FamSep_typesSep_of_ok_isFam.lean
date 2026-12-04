@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c5.Thm_GlobalTheory_FamSep_typesSep_of_ok_isFam
 -- name    : GlobalTheory.FamSep.typesSep_of_ok_isFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:45:30.349548+00:00
 -- url     : https://prove2.me/theorems/19c58551-7300-5edb-a426-6ecf89eb0059

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_63.Thm_GlobalTheory_Published_harishChandraAnalyticity_of_admissible_of_analytic
 -- name    : GlobalTheory.Published.harishChandraAnalyticity_of_admissible_of_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:39.673156+00:00
 -- url     : https://prove2.me/theorems/69630b85-d8f8-58af-9c72-bd209b360320

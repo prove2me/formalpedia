@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_83.Thm_GlobalTheory_Dict_shortValAt_eq_thP
 -- name    : GlobalTheory.Dict.shortValAt_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:46:48.770638+00:00
 -- url     : https://prove2.me/theorems/3c83094f-7149-5c2e-829f-9742e6273a0b

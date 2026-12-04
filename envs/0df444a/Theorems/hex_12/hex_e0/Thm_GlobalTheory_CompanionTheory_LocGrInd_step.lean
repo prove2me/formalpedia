@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e0.Thm_GlobalTheory_CompanionTheory_LocGrInd_step
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:37.795046+00:00
 -- url     : https://prove2.me/theorems/12e0fb62-4dbe-5ac4-8b73-390d49e47c17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_90.Thm_PositivityTheory_RSHS_LocalComponentTwist_levi_equiv
 -- name    : PositivityTheory.RSHS.LocalComponentTwist.levi_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:16.542435+00:00
 -- url     : https://prove2.me/theorems/4b90ff1f-d23f-5c0c-96e3-4788fbe08c48

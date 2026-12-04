@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_93.Thm_GlobalTheory_PlaceInt_exists_isExt_and_trans
 -- name    : GlobalTheory.PlaceInt.exists_isExt_and_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:32.845336+00:00
 -- url     : https://prove2.me/theorems/f193f10f-82a7-580b-bbae-bc41d8e17839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_17.Thm_GlobalTheory_RepsInj_cT_map_inclR
 -- name    : GlobalTheory.RepsInj.cT_map_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:56:27.773388+00:00
 -- url     : https://prove2.me/theorems/f9173c0c-3543-51fa-ba02-166e8190dae9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_12.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_ode_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_ode_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:47.561407+00:00
 -- url     : https://prove2.me/theorems/c7124590-c41b-5012-a260-c006f4424fbf

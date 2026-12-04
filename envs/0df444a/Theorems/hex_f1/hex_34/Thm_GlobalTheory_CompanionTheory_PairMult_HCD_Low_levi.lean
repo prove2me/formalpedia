@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_34.Thm_GlobalTheory_CompanionTheory_PairMult_HCD_Low_levi
 -- name    : GlobalTheory.CompanionTheory.PairMult.HCD.Low.levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:14:52.667394+00:00
 -- url     : https://prove2.me/theorems/f134e18c-54c9-5aa5-bf2f-1c820fd68906

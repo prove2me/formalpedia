@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c8.Thm_GlobalTheory_SumRepAdd_exists_place
 -- name    : GlobalTheory.SumRepAdd.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:38.755691+00:00
 -- url     : https://prove2.me/theorems/2fc8be0a-3af8-5b12-b7e0-61dd5341b629

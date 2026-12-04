@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_70.Thm_GlobalTheory_UT_PsiPull_exists_pull_val
 -- name    : GlobalTheory.UT.PsiPull.exists_pull_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:41:23.741922+00:00
 -- url     : https://prove2.me/theorems/8c70f32e-55d3-5bab-a19e-dc07ae5f8305

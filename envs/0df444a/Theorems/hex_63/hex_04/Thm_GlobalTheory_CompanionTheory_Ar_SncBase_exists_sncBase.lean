@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_04.Thm_GlobalTheory_CompanionTheory_Ar_SncBase_exists_sncBase
 -- name    : GlobalTheory.CompanionTheory.Ar.SncBase.exists_sncBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:38.38662+00:00
 -- url     : https://prove2.me/theorems/6304b692-2a43-5e8a-adc1-4effddceb670

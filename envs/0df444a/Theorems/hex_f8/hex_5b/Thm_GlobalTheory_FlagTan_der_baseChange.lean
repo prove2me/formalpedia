@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5b.Thm_GlobalTheory_FlagTan_der_baseChange
 -- name    : GlobalTheory.FlagTan.der_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:03.828211+00:00
 -- url     : https://prove2.me/theorems/f85b8f29-adf3-570d-96e7-a426e6db5763

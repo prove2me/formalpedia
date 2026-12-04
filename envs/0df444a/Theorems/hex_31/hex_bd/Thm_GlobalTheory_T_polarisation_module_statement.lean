@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bd.Thm_GlobalTheory_T_polarisation_module_statement
 -- name    : GlobalTheory.T.polarisation_module_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:10:31.244851+00:00
 -- url     : https://prove2.me/theorems/31bd5c5e-37ba-5165-8c53-c9a0152d7526

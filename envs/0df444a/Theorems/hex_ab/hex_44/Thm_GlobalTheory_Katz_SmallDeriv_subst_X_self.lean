@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_44.Thm_GlobalTheory_Katz_SmallDeriv_subst_X_self
 -- name    : GlobalTheory.Katz.SmallDeriv.subst_X_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:35.261641+00:00
 -- url     : https://prove2.me/theorems/ab440f60-b890-5df4-90bd-0a2c1e7a5d0c

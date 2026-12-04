@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_19.Thm_GlobalTheory_Models_AdmBound_main
 -- name    : GlobalTheory.Models.AdmBound.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:52:29.703845+00:00
 -- url     : https://prove2.me/theorems/2019f4c2-0116-50f5-985f-8bcfce0bcc4e

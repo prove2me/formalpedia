@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cf.Thm_GlobalTheory_Cartier_toPic_principal
 -- name    : GlobalTheory.Cartier.toPic_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:12.503934+00:00
 -- url     : https://prove2.me/theorems/42cf3694-1079-501b-9a22-bc2d7026a4a2

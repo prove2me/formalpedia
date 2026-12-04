@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_62.Thm_GlobalTheory_KeyRuleUnique_rule_unique
 -- name    : GlobalTheory.KeyRuleUnique.rule_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:05:44.05239+00:00
 -- url     : https://prove2.me/theorems/06620376-517c-55bc-8174-df9db2e2e677

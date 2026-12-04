@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_GlobalTheory_HCChar_characterRegularity_of_finiteLength
 -- name    : GlobalTheory.HCChar.characterRegularity_of_finiteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:14.774505+00:00
 -- url     : https://prove2.me/theorems/2c2d38b5-76f2-5b8e-a810-b17b0c386ca5

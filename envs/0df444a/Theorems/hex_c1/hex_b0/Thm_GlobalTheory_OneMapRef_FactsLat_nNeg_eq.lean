@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b0.Thm_GlobalTheory_OneMapRef_FactsLat_nNeg_eq
 -- name    : GlobalTheory.OneMapRef.FactsLat.nNeg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:07.58627+00:00
 -- url     : https://prove2.me/theorems/c1b037b9-9d68-5ca5-8144-7b994d0c6d9a

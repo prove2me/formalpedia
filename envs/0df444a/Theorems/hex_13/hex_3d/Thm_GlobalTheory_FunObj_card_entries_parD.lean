@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3d.Thm_GlobalTheory_FunObj_card_entries_parD
 -- name    : GlobalTheory.FunObj.card_entries_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:01:30.653428+00:00
 -- url     : https://prove2.me/theorems/133d1597-9a0f-5afa-a838-382e7f83859e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_78.Thm_GlobalTheory_JSW_SpanModel_colU_of_le
 -- name    : GlobalTheory.JSW.SpanModel.colU_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:50:50.465198+00:00
 -- url     : https://prove2.me/theorems/4978e369-368c-51d0-85a5-ee6ef44f42e3

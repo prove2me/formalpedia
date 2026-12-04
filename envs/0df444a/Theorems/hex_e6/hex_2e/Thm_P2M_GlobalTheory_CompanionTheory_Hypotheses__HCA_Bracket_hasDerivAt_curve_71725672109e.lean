@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2e.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_hasDerivAt_curve_71725672109e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_hasDerivAt_curve_71725672109e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:33.937336+00:00
 -- url     : https://prove2.me/theorems/e62e52d7-4517-5bbf-aa5e-4f57ff598cfb

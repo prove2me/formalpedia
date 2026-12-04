@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5b.Thm_GlobalTheory_HolRead_ToHol_bchar_shift
 -- name    : GlobalTheory.HolRead.ToHol.bchar_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:21.470862+00:00
 -- url     : https://prove2.me/theorems/015b7a88-5615-5a24-ba70-645eaab8df9a

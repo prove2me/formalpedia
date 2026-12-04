@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e1.Thm_GlobalTheory_SphScalar_spherical_scalar
 -- name    : GlobalTheory.SphScalar.spherical_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:03.512379+00:00
 -- url     : https://prove2.me/theorems/b4e1841c-4612-5e03-80c0-9bd1c520b4e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fc.Thm_GlobalTheory_AdIsom_isSelfDualC_lat
 -- name    : GlobalTheory.AdIsom.isSelfDualC_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:31:25.369973+00:00
 -- url     : https://prove2.me/theorems/e0fcf056-23ef-574b-8095-8aa96518b5e7

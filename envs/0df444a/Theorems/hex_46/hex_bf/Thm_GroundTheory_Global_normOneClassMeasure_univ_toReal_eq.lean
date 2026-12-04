@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bf.Thm_GroundTheory_Global_normOneClassMeasure_univ_toReal_eq
 -- name    : GroundTheory.Global.normOneClassMeasure_univ_toReal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:16:37.551007+00:00
 -- url     : https://prove2.me/theorems/46bfbac3-6205-5a60-bc52-fc2f1e33bcc3

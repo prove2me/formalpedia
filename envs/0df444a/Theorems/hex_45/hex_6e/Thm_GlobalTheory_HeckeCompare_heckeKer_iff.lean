@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6e.Thm_GlobalTheory_HeckeCompare_heckeKer_iff
 -- name    : GlobalTheory.HeckeCompare.heckeKer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:19.863386+00:00
 -- url     : https://prove2.me/theorems/456ed3b1-62b1-58f2-b959-2bf9749224a2

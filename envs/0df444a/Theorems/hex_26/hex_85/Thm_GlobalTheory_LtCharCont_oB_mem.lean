@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_85.Thm_GlobalTheory_LtCharCont_oB_mem
 -- name    : GlobalTheory.LtCharCont.oB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:50:43.079978+00:00
 -- url     : https://prove2.me/theorems/2685f005-8b1c-553e-867b-17e361e61edf

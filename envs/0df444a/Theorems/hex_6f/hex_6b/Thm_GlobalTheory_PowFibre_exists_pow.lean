@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6b.Thm_GlobalTheory_PowFibre_exists_pow
 -- name    : GlobalTheory.PowFibre.exists_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:38.383838+00:00
 -- url     : https://prove2.me/theorems/6f6b42eb-9cea-55c8-b29d-e7ef8ca38679

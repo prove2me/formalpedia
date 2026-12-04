@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_FlagTan_fromTest_of_isLocalRing
 -- name    : GlobalTheory.FlagTan.fromTest_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:43:33.849917+00:00
 -- url     : https://prove2.me/theorems/17bb96d8-71ab-5e56-b752-0c71b4d37702

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8f.Thm_P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799
 -- name    : P2M_PositivityTheory_ThKF0_Chr_TA__b2603c126799
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:35.459546+00:00
 -- url     : https://prove2.me/theorems/308f9049-8cf3-5149-bd90-645d6f3fb61d

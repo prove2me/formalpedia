@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2d.Thm_GlobalTheory_Pst_QuotLine_enl_isPst
 -- name    : GlobalTheory.Pst.QuotLine.enl_isPst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:03:01.97787+00:00
 -- url     : https://prove2.me/theorems/042da27f-d730-538e-b4a3-63b50e92471f

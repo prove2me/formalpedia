@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bc.Thm_GlobalTheory_CM_LieSpanBaseChange_exists_genFib_baseChange
 -- name    : GlobalTheory.CM.LieSpanBaseChange.exists_genFib_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:13:20.196791+00:00
 -- url     : https://prove2.me/theorems/a9bc49bb-6b40-5c66-92e9-a9400a8de35e

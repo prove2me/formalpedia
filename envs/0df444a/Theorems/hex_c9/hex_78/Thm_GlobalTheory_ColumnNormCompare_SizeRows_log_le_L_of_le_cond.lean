@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_78.Thm_GlobalTheory_ColumnNormCompare_SizeRows_log_le_L_of_le_cond
 -- name    : GlobalTheory.ColumnNormCompare.SizeRows.log_le_L_of_le_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:00.702332+00:00
 -- url     : https://prove2.me/theorems/c978d1da-32e0-5e03-8d20-4072f8222a82

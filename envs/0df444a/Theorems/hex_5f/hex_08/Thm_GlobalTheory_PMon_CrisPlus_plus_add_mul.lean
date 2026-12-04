@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_08.Thm_GlobalTheory_PMon_CrisPlus_plus_add_mul
 -- name    : GlobalTheory.PMon.CrisPlus.plus_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:29.590115+00:00
 -- url     : https://prove2.me/theorems/5f089f9d-eaf5-5cee-be90-7375db1592d9

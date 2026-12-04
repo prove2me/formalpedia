@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e7.Thm_GlobalTheory_SatInd_heckeFunI_indepDatum
 -- name    : GlobalTheory.SatInd.heckeFunI_indepDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:21:27.407907+00:00
 -- url     : https://prove2.me/theorems/28e7ea17-7c22-5cc3-9ec4-3345a34500b4

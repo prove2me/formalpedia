@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_09.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_matLat_pow_ca7ef4ab78a0
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_matLat_pow_ca7ef4ab78a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:12.408587+00:00
 -- url     : https://prove2.me/theorems/d6095e61-f511-5861-9df2-b40e4c98522a

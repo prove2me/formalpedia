@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_08.Thm_GlobalTheory_T_psiUnitOn_abelian_locus_uniformisation
 -- name    : GlobalTheory.T.psiUnitOn_abelian_locus_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:22:32.894997+00:00
 -- url     : https://prove2.me/theorems/9c08cbe2-6b97-509b-81fb-46e627b94859

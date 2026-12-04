@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bd.Thm_GlobalTheory_Pst_UnitLetter_toA_stRep
 -- name    : GlobalTheory.Pst.UnitLetter.toA_stRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:03.527499+00:00
 -- url     : https://prove2.me/theorems/a1bdce4e-00df-5ee8-9ef1-71c797a575d3

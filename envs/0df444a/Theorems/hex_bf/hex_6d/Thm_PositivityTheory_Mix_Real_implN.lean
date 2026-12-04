@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6d.Thm_PositivityTheory_Mix_Real_implN
 -- name    : PositivityTheory.Mix.Real.implN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:21:24.402243+00:00
 -- url     : https://prove2.me/theorems/bf6d3508-cb0c-5b80-b9d0-9ee765273588

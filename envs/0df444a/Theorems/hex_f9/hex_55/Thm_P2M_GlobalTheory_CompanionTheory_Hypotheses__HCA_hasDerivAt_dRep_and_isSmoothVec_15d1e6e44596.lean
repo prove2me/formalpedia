@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_hasDerivAt_dRep_and_isSmoothVec_15d1e6e44596
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_hasDerivAt_dRep_and_isSmoothVec_15d1e6e44596
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:44:40.674272+00:00
 -- url     : https://prove2.me/theorems/f95569b2-5799-5713-aca8-ee7b44656220

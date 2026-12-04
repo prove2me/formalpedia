@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ed.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_DU_prWv_fix
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.DU.prWv_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:32.704902+00:00
 -- url     : https://prove2.me/theorems/5bedddfe-3401-543e-94b0-46ff7f20a061

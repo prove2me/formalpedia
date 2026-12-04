@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8c.Thm_Formalism_L2_SG_Pf_ProdConvCut2_prodConvAll_holds
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.prodConvAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:00:30.452484+00:00
 -- url     : https://prove2.me/theorems/f78c4bb8-9f0e-5175-b38e-acfd7b51a140

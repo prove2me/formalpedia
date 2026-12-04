@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7b.Thm_GlobalTheory_Katz_LawMonoid_constantCoeff_bivariateSeriesSubstPair
 -- name    : GlobalTheory.Katz.LawMonoid.constantCoeff_bivariateSeriesSubstPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:14.709869+00:00
 -- url     : https://prove2.me/theorems/0f7bbd2a-d136-5292-acb2-b432b9c716f4

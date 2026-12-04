@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_54.Thm_GlobalTheory_familyUnif_fibre_theta
 -- name    : GlobalTheory.familyUnif_fibre_theta
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:07:50.883353+00:00
 -- url     : https://prove2.me/theorems/4c541b44-ca23-4968-a71f-028c136bc40f

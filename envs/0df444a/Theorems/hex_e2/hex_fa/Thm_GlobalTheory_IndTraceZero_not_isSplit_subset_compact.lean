@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_GlobalTheory_IndTraceZero_not_isSplit_subset_compact
 -- name    : GlobalTheory.IndTraceZero.not_isSplit_subset_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:02.928307+00:00
 -- url     : https://prove2.me/theorems/e2fa68ac-0db2-5630-94db-0c41577151c3

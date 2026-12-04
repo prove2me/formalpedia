@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8e.Thm_GlobalTheory_PowUnif_rel_box
 -- name    : GlobalTheory.PowUnif.rel_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:55:48.929982+00:00
 -- url     : https://prove2.me/theorems/658e7bcf-3fcc-566d-82a9-7a117ffb32f0

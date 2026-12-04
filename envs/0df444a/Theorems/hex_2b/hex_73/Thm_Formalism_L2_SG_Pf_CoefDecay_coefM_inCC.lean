@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_73.Thm_Formalism_L2_SG_Pf_CoefDecay_coefM_inCC
 -- name    : Formalism.L2.SG.Pf.CoefDecay.coefM_inCC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:15:02.791023+00:00
 -- url     : https://prove2.me/theorems/2b7383ec-abdb-5921-be56-9c6b11d5f343

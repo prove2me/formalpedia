@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0d.Thm_Formalism_L2_SG_Pf_AllRowsEtOne_Ehat_eq
 -- name    : Formalism.L2.SG.Pf.AllRowsEtOne.Ehat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:22:08.409496+00:00
 -- url     : https://prove2.me/theorems/bb0daa48-2c89-519b-84c7-337b2529e782

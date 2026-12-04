@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f6.Thm_GlobalTheory_TorsionRank_finrank_eq_card
 -- name    : GlobalTheory.TorsionRank.finrank_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:48.276781+00:00
 -- url     : https://prove2.me/theorems/39f6389a-abaf-50fa-80d8-76c4832c8a57

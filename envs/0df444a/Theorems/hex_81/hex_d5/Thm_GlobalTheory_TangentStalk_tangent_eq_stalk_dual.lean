@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d5.Thm_GlobalTheory_TangentStalk_tangent_eq_stalk_dual
 -- name    : GlobalTheory.TangentStalk.tangent_eq_stalk_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:36.686599+00:00
 -- url     : https://prove2.me/theorems/81d5da53-e66a-5008-84fd-98f582d211d0

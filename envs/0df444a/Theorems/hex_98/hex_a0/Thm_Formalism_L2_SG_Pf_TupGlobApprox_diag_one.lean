@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a0.Thm_Formalism_L2_SG_Pf_TupGlobApprox_diag_one
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.diag_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:45.092365+00:00
 -- url     : https://prove2.me/theorems/98a0067a-12fe-5b01-84b2-703d30d86993

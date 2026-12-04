@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fc.Thm_GlobalTheory_Mem_R3_Tr_pairSetup_eq
 -- name    : GlobalTheory.Mem.R3.Tr.pairSetup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:38.075642+00:00
 -- url     : https://prove2.me/theorems/20fc12f4-26e8-538a-ba18-721bcea9a2cf

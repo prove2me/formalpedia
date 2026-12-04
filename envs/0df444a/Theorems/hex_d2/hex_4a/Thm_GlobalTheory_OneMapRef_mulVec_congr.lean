@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4a.Thm_GlobalTheory_OneMapRef_mulVec_congr
 -- name    : GlobalTheory.OneMapRef.mulVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:05.216681+00:00
 -- url     : https://prove2.me/theorems/d24a7f7a-4b6d-5065-9cf3-513f427bf407

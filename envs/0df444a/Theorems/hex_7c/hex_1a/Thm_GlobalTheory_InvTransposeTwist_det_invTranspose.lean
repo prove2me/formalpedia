@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1a.Thm_GlobalTheory_InvTransposeTwist_det_invTranspose
 -- name    : GlobalTheory.InvTransposeTwist.det_invTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:27.777913+00:00
 -- url     : https://prove2.me/theorems/7c1a3c0f-4c24-5e51-8f56-2874493847b9

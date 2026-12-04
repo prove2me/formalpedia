@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a4.Thm_GlobalTheory_forms_rat
 -- name    : GlobalTheory.forms_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:07.866155+00:00
 -- url     : https://prove2.me/theorems/72a4f28c-02b1-5caf-a61a-580d2f7da6d3

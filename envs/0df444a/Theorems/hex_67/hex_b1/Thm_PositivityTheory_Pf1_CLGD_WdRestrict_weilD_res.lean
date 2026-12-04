@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b1.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_weilD_res
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.weilD_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:20.957091+00:00
 -- url     : https://prove2.me/theorems/67b13e9b-a744-5c46-99e2-c9b878a9b850

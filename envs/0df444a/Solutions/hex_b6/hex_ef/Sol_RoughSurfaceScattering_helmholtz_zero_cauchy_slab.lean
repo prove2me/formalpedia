@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.helmholtz_zero_cauchy_slab
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T23:00:22.212671+00:00
 -- url     : https://prove2.me/submissions/83a0fbc9-93b3-4e9f-91a9-0d598c8fd977
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

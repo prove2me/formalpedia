@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_46.Thm_GlobalTheory_XiFun_exists_sec_char_val
 -- name    : GlobalTheory.XiFun.exists_sec_char_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:30.380579+00:00
 -- url     : https://prove2.me/theorems/85466598-6a4c-5438-bcc3-d3bc66a5d53a

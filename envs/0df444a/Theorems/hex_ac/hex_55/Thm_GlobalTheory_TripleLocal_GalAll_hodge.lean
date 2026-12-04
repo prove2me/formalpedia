@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_55.Thm_GlobalTheory_TripleLocal_GalAll_hodge
 -- name    : GlobalTheory.TripleLocal.GalAll.hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:39:38.519493+00:00
 -- url     : https://prove2.me/theorems/ac5504d8-37fa-5d4b-9a71-c8f86634fab5

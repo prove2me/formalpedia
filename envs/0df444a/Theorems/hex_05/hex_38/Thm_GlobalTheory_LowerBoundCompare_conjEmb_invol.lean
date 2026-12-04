@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_38.Thm_GlobalTheory_LowerBoundCompare_conjEmb_invol
 -- name    : GlobalTheory.LowerBoundCompare.conjEmb_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:37.623314+00:00
 -- url     : https://prove2.me/theorems/0538d201-0437-5c35-bb02-c8bd322a01b2

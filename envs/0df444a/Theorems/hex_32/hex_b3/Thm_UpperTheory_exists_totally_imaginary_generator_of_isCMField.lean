@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b3.Thm_UpperTheory_exists_totally_imaginary_generator_of_isCMField
 -- name    : UpperTheory.exists_totally_imaginary_generator_of_isCMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:41:51.406468+00:00
 -- url     : https://prove2.me/theorems/32b3c243-c07e-50e2-8609-af9080afb684

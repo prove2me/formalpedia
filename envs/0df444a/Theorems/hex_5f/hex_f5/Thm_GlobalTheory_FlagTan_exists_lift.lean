@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f5.Thm_GlobalTheory_FlagTan_exists_lift
 -- name    : GlobalTheory.FlagTan.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:04:30.546553+00:00
 -- url     : https://prove2.me/theorems/5ff5a108-4f5e-5db6-9a39-48e3079761b3

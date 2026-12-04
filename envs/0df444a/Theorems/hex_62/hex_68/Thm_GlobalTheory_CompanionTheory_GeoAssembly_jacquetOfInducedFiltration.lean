@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_68.Thm_GlobalTheory_CompanionTheory_GeoAssembly_jacquetOfInducedFiltration
 -- name    : GlobalTheory.CompanionTheory.GeoAssembly.jacquetOfInducedFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:17:41.148929+00:00
 -- url     : https://prove2.me/theorems/6268a36a-8130-5b67-9fd6-710d05edc3de

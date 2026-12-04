@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ed.Thm_P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087
 -- name    : P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:43:44.632904+00:00
 -- url     : https://prove2.me/theorems/7ced1d70-80e8-475f-b314-1052a95be283

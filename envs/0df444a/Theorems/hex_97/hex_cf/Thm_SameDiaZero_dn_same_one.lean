@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cf.Thm_SameDiaZero_dn_same_one
 -- name    : SameDiaZero.dn_same_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:30:35.894651+00:00
 -- url     : https://prove2.me/theorems/97cfa2ae-0389-5714-9ce3-6c6e22ef6833

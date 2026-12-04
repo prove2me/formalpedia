@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2e.Thm_GlobalTheory_PerfdLat_OmegaProj_sum_coord_mul
 -- name    : GlobalTheory.PerfdLat.OmegaProj.sum_coord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:06:45.512121+00:00
 -- url     : https://prove2.me/theorems/c92e556d-df86-5d7b-a80d-84c75dbc0c4a

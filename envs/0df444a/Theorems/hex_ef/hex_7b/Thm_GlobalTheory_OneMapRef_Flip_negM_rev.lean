@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_7b.Thm_GlobalTheory_OneMapRef_Flip_negM_rev
 -- name    : GlobalTheory.OneMapRef.Flip.negM_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:24.717747+00:00
 -- url     : https://prove2.me/theorems/ef7ba8a5-f953-505a-85a8-fa1e539ecd20

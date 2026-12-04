@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9d.Thm_Formalism_L2_KerInert_RepFrame_subst_hypLin_thOrth
 -- name    : Formalism.L2.KerInert.RepFrame.subst_hypLin_thOrth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:48.945524+00:00
 -- url     : https://prove2.me/theorems/959d04f4-4d27-5e13-8339-9f0dfe2bac52

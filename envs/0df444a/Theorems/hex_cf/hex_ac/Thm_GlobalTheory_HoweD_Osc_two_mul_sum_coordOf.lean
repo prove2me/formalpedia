@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ac.Thm_GlobalTheory_HoweD_Osc_two_mul_sum_coordOf
 -- name    : GlobalTheory.HoweD.Osc.two_mul_sum_coordOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:01.29162+00:00
 -- url     : https://prove2.me/theorems/cfac37d9-96ed-5a3d-ab8b-41f3870dab4d

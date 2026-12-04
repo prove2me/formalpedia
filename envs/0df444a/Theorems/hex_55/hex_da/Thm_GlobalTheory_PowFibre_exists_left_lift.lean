@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_da.Thm_GlobalTheory_PowFibre_exists_left_lift
 -- name    : GlobalTheory.PowFibre.exists_left_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:01.156574+00:00
 -- url     : https://prove2.me/theorems/55dab4ca-e4be-542e-8424-f34dfd4ede88

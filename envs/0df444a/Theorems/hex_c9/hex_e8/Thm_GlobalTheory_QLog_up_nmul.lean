@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_GlobalTheory_QLog_up_nmul
 -- name    : GlobalTheory.QLog.up_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:17:51.471297+00:00
 -- url     : https://prove2.me/theorems/c9e8d80c-af8a-5575-b1e9-10662a7bb8d8

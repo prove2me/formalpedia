@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f7.Thm_GlobalTheory_Cartier_CartierDiv_Eff_mem_supp_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.Eff.mem_supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:53.727479+00:00
 -- url     : https://prove2.me/theorems/31f70c6e-2f8f-52cd-b374-57e41422d977

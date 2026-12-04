@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f6.Thm_GlobalTheory_PsCo_PcEF_VandermondeCompactNoncompactSplit_wden_eq
 -- name    : GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.wden_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:29.519482+00:00
 -- url     : https://prove2.me/theorems/1ff6346e-392b-52e9-838a-d8b54d3919eb

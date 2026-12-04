@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a6.Thm_GlobalTheory_Dict_ShortPt_shortRule_value
 -- name    : GlobalTheory.Dict.ShortPt.shortRule_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:34:48.806162+00:00
 -- url     : https://prove2.me/theorems/56a675f5-6925-5528-82f1-66f1396f5ce4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3c.Thm_GlobalTheory_Cartier_Presents_vanishesAt_rat_iff
 -- name    : GlobalTheory.Cartier.Presents.vanishesAt_rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:28:23.253732+00:00
 -- url     : https://prove2.me/theorems/823ca7ec-8a42-572f-a0bc-aa069f4a4a4a

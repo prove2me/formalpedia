@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_3a.Thm_GlobalTheory_InertLoc_Chart_pi_eq_of_finPart
 -- name    : GlobalTheory.InertLoc.Chart.pi_eq_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:36.168529+00:00
 -- url     : https://prove2.me/theorems/743a931e-ce34-5497-a548-a58ea8cdf056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_98.Thm_GlobalTheory_HatNF_jf_mulG
 -- name    : GlobalTheory.HatNF.jf_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:16:43.382745+00:00
 -- url     : https://prove2.me/theorems/8298f1c8-fc30-56d1-8818-cd57ff326e80

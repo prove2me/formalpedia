@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_KFinSmoothModel_exists_smooth_ext
 -- name    : GlobalTheory.KFinSmoothModel.exists_smooth_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:21.510716+00:00
 -- url     : https://prove2.me/theorems/69d45df0-f790-5397-999a-6faa8e390761

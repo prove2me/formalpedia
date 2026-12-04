@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fb.Thm_LefebvreLemmas_comb_sum_choose_mul_choose_eq_choose_mul_two_pow
 -- name    : LefebvreLemmas.comb_sum_choose_mul_choose_eq_choose_mul_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.508246+00:00
 -- url     : https://prove2.me/theorems/eefbe379-1da0-5e22-a0dc-497a976f50ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f4.Thm_GlobalTheory_AdIsom_cjA_mem_iff
 -- name    : GlobalTheory.AdIsom.cjA_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:26.536751+00:00
 -- url     : https://prove2.me/theorems/03f470f3-2a88-5409-8930-96941bab3ed3

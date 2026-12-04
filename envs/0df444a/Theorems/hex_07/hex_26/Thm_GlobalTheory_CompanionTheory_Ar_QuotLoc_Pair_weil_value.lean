@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Pair_weil_value
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Pair.weil_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:52:34.80898+00:00
 -- url     : https://prove2.me/theorems/072606ba-9ed2-5e0c-ba3f-a50a66e76c90

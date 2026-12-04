@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ed.Thm_Formalism_L2_S_Pv_PeriodG_periodContG_at
 -- name    : Formalism.L2.S.Pv.PeriodG.periodContG_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:14:35.9365+00:00
 -- url     : https://prove2.me/theorems/cded2675-ba50-5a81-8857-7cfe86830f90

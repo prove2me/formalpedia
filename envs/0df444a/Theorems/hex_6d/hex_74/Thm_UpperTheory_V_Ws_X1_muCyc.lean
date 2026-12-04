@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_74.Thm_UpperTheory_V_Ws_X1_muCyc
 -- name    : UpperTheory.V.Ws.X1.muCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:54.240491+00:00
 -- url     : https://prove2.me/theorems/6d7419b6-44f7-52eb-bb9b-b2d742b40ebd

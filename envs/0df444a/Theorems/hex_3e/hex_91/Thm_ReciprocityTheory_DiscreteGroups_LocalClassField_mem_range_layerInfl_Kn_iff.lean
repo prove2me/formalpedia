@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_91.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_mem_range_layerInfl_Kn_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.mem_range_layerInfl_Kn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:25:26.690679+00:00
 -- url     : https://prove2.me/theorems/3e914c48-bb04-5f94-a6ce-2b5410dfa90d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_69.Thm_GlobalTheory_CharVal_charValAtT
 -- name    : GlobalTheory.CharVal.charValAtT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:10:39.137806+00:00
 -- url     : https://prove2.me/theorems/cb69ee17-2e4d-5e4f-91a1-5ff667849b55

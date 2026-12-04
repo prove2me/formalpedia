@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6d.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_Hd_thetaCIntegrand_inv
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.Hd.thetaCIntegrand_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:08.97835+00:00
 -- url     : https://prove2.me/theorems/796dea65-9ea0-5144-bc90-e7a50b1225a0

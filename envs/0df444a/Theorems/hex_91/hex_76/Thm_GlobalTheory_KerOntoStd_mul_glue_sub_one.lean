@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_76.Thm_GlobalTheory_KerOntoStd_mul_glue_sub_one
 -- name    : GlobalTheory.KerOntoStd.mul_glue_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:20:53.413006+00:00
 -- url     : https://prove2.me/theorems/91766f64-745a-5bb8-9ae2-bd7fa2a90cf2

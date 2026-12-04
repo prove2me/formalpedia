@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.SnMass.Inhab.single_int
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T08:12:32.425948+00:00
+-- url     : https://prove2.me/submissions/3038dd1f-cb8a-4c8d-a961-c5e86cb3e1c1
+
+import Mathlib
+import Definitions.hex_09.hex_0d.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_MemConfTOfDetNeZero
+import Definitions.hex_d6.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsUnitaryAdelicVolumeMeasure
+import Definitions.hex_ac.hex_68.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FundamentalDomainUnitaryAdelicExistsMeasureEq
+import Definitions.hex_bc.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniqueIsStdChar
+import Definitions.hex_00.hex_d9.Def_Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_OneAddZeta21PowSevenAddPowFourteenEqZero
+import Definitions.hex_16.hex_2d.Def_Formalism_FormalDegreeBessel_FinalG
+import Definitions.hex_c0.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_SpanEqTopOfSelfDual
+import Definitions.hex_8d.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteVolumeAdelicUnitaryQuotient
+import Definitions.hex_77.hex_99.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumPlacesEqTrace
+import Theorems.hex_8e.hex_f6.Thm_GlobalTheory_SnMass_Inhab_single_same
+import Theorems.hex_70.hex_fd.Thm_GlobalTheory_SnMass_Inhab_single_ne
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.QuantumDeterminants GlobalTheory.SgAlg GlobalTheory.SgGlob
+open Formalism.MainNotions.S (IsHaarOn)
+open scoped TensorProduct ENNReal nonZeroDivisors
+open GlobalTheory GlobalTheory.SnMass GlobalTheory.SnMass.Inhab
+variable {F : Type} [Field F] [NumberField F]
+namespace GlobalTheory.SnMass.Inhab
+theorem _root_.solution (v : HeightOneSpectrum (𝓞 F)) (y : Fv F v) :
+    (∀ w, singleV F v y w ∈ w.adicCompletionIntegers F) ↔ y ∈ v.adicCompletionIntegers F := by
+  refine ⟨fun h => single_same v y ▸ h v, fun h w => ?_⟩
+  by_cases hw : w = v
+  · subst hw; rwa [single_same]
+  · rw [single_ne v _ hw]; exact zero_mem _
+end GlobalTheory.SnMass.Inhab

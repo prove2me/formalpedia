@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_08.Thm_GlobalTheory_IntegralBox_exists_tensor_pow
 -- name    : GlobalTheory.IntegralBox.exists_tensor_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:16.394142+00:00
 -- url     : https://prove2.me/theorems/f108d890-8e87-5c07-8d9b-46f8d7f7f823

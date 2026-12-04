@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4b.Thm_GlobalTheory_InertHomLattice_compW_liftFin
 -- name    : GlobalTheory.InertHomLattice.compW_liftFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:04.504591+00:00
 -- url     : https://prove2.me/theorems/794b4784-0ef8-506b-aa0e-118b2b112092

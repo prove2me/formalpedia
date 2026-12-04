@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_33.Thm_GlobalTheory_FundEq_measure_eq_tsum
 -- name    : GlobalTheory.FundEq.measure_eq_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:33.135528+00:00
 -- url     : https://prove2.me/theorems/46332b0e-2f18-5898-951a-5dd09c28cc72

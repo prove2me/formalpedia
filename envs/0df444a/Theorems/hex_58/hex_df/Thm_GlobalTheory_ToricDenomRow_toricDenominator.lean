@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_df.Thm_GlobalTheory_ToricDenomRow_toricDenominator
 -- name    : GlobalTheory.ToricDenomRow.toricDenominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:45.042161+00:00
 -- url     : https://prove2.me/theorems/58dfbe1b-199d-5913-a615-a3bdce08536d

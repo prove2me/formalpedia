@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_93.Thm_GlobalTheory_IdxHom_crd_surjective
 -- name    : GlobalTheory.IdxHom.crd_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:31.622484+00:00
 -- url     : https://prove2.me/theorems/dd9383f0-5986-5ba9-81ea-8480766b44a0

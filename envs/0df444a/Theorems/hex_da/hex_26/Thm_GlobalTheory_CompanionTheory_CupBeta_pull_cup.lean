@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_26.Thm_GlobalTheory_CompanionTheory_CupBeta_pull_cup
 -- name    : GlobalTheory.CompanionTheory.CupBeta.pull_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:03.945218+00:00
 -- url     : https://prove2.me/theorems/da269552-4931-54f1-b8d9-95ac1848cd67

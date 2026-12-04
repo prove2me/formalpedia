@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_LefebvreLemmas_graph_common_neighbor_of_degree_sum
 -- name    : LefebvreLemmas.graph_common_neighbor_of_degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:47.056391+00:00
 -- url     : https://prove2.me/theorems/faec3c34-4fcc-5e1c-8780-4f2af385122c

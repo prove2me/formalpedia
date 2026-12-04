@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fb.Thm_GlobalTheory_ArcGenBound_gen_ratio_bounded
 -- name    : GlobalTheory.ArcGenBound.gen_ratio_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:59:07.913012+00:00
 -- url     : https://prove2.me/theorems/9efb255c-e556-5b57-851b-a7215a56ab2b

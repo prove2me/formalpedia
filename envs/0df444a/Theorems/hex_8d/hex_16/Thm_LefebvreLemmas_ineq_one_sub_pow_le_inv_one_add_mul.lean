@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_16.Thm_LefebvreLemmas_ineq_one_sub_pow_le_inv_one_add_mul
 -- name    : LefebvreLemmas.ineq_one_sub_pow_le_inv_one_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:08.27806+00:00
 -- url     : https://prove2.me/theorems/8d160836-9c45-5d18-b2c9-08810c6fc535

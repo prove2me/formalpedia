@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_Formalism_FourierDecayAlt_P_CutBP_posAt_of_cpt
 -- name    : Formalism.FourierDecayAlt.P.CutBP.posAt_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:27.432147+00:00
 -- url     : https://prove2.me/theorems/5ebddec9-a549-5798-b9b2-524e7d381d18

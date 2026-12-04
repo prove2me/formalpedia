@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ae.Thm_GlobalTheory_CharVal_locProd_unit
 -- name    : GlobalTheory.CharVal.locProd_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:27:15.334912+00:00
 -- url     : https://prove2.me/theorems/66aeebc2-645d-520f-a0b1-0eadb1721649

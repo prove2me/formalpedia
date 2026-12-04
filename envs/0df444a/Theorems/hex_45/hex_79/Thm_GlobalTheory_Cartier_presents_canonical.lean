@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_79.Thm_GlobalTheory_Cartier_presents_canonical
 -- name    : GlobalTheory.Cartier.presents_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:19.654478+00:00
 -- url     : https://prove2.me/theorems/4579c35c-1e35-5aaa-9b09-34434526e421

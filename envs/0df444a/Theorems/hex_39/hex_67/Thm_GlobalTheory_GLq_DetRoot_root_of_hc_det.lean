@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_67.Thm_GlobalTheory_GLq_DetRoot_root_of_hc_det
 -- name    : GlobalTheory.GLq.DetRoot.root_of_hc_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:53.200207+00:00
 -- url     : https://prove2.me/theorems/39673de3-0dba-5fd2-a4c9-82002575dfe7

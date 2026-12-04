@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_91.Thm_GlobalTheory_GO_SplitGlue_exists_glue
 -- name    : GlobalTheory.GO.SplitGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:56:37.966716+00:00
 -- url     : https://prove2.me/theorems/cd91b7d3-501b-5a55-852b-945047c840c7

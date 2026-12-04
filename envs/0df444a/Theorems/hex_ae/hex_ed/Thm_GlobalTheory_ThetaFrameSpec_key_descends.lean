@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ed.Thm_GlobalTheory_ThetaFrameSpec_key_descends
 -- name    : GlobalTheory.ThetaFrameSpec.key_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:03.380625+00:00
 -- url     : https://prove2.me/theorems/aeed2c25-aff8-5d12-9ca5-fc3f53b122ff

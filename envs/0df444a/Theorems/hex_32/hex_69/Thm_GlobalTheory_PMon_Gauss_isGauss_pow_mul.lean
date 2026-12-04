@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_69.Thm_GlobalTheory_PMon_Gauss_isGauss_pow_mul
 -- name    : GlobalTheory.PMon.Gauss.isGauss_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:53.508695+00:00
 -- url     : https://prove2.me/theorems/3269d71d-e8ad-5317-82e4-34f70e284437

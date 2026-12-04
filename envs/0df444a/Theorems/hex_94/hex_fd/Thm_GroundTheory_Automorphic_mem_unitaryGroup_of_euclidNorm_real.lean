@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_GroundTheory_Automorphic_mem_unitaryGroup_of_euclidNorm_real
 -- name    : GroundTheory.Automorphic.mem_unitaryGroup_of_euclidNorm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:24.343999+00:00
 -- url     : https://prove2.me/theorems/94fdf801-0c6f-554e-bfdc-ee83792a290c

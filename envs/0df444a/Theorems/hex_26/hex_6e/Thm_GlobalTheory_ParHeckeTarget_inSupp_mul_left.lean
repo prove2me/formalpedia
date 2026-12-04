@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6e.Thm_GlobalTheory_ParHeckeTarget_inSupp_mul_left
 -- name    : GlobalTheory.ParHeckeTarget.inSupp_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:05.20253+00:00
 -- url     : https://prove2.me/theorems/266e7822-82e0-5053-8660-111e9f95b09b

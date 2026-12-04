@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f2.Thm_GroundTheory_Global_tendsto_sub_one_mul_continuedDedekindZeta
 -- name    : GroundTheory.Global.tendsto_sub_one_mul_continuedDedekindZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:29:01.193041+00:00
 -- url     : https://prove2.me/theorems/5bf2e2a4-94c7-5e6b-ba96-538be3912630

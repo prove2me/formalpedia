@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4d.Thm_GlobalTheory_VB_IsVB_rank_unique
 -- name    : GlobalTheory.VB.IsVB.rank_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:48:08.315493+00:00
 -- url     : https://prove2.me/theorems/144d7fb0-9353-5ece-b4a4-573a18051df4

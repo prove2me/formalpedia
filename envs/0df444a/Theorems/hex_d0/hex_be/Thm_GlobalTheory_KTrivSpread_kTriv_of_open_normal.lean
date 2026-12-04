@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_be.Thm_GlobalTheory_KTrivSpread_kTriv_of_open_normal
 -- name    : GlobalTheory.KTrivSpread.kTriv_of_open_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:07:23.765719+00:00
 -- url     : https://prove2.me/theorems/d0be8b91-faf3-5b30-b837-6c46e9b44c47

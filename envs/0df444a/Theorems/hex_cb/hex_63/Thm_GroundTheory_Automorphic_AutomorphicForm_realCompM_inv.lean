@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_63.Thm_GroundTheory_Automorphic_AutomorphicForm_realCompM_inv
 -- name    : GroundTheory.Automorphic.AutomorphicForm.realCompM_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:54:12.049236+00:00
 -- url     : https://prove2.me/theorems/cb635afd-9a94-5c58-a28f-2d5def7372c4

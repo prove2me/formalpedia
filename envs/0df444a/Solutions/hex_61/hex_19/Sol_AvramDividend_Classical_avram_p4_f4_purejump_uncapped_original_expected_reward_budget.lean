@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_purejump_uncapped_original_expected_reward_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T08:22:49.941328+00:00
 -- url     : https://prove2.me/submissions/b8e4ef22-ffd7-48ff-9e2e-b8fa1257ddf7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_fa.hex_70.Thm_AvramDividend_Classical_avram_p4_f5_original_stopped_fatou_localisation_certificate

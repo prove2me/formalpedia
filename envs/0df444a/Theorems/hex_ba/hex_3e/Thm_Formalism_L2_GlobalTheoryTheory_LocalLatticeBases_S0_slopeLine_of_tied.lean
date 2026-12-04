@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3e.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slopeLine_of_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slopeLine_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:02.61916+00:00
 -- url     : https://prove2.me/theorems/ba3eccfe-ee0c-5c05-ab6e-b9d499751f93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d5.Thm_GlobalTheory_FrameTransport_heckeOperator_eq_heckeAlgebraAction
 -- name    : GlobalTheory.FrameTransport.heckeOperator_eq_heckeAlgebraAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:58:01.010785+00:00
 -- url     : https://prove2.me/theorems/73d50ba6-dc70-587c-b2d7-21ff424b1126

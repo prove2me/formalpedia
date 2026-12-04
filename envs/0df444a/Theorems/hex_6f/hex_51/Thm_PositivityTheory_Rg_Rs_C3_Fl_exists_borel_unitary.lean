@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_51.Thm_PositivityTheory_Rg_Rs_C3_Fl_exists_borel_unitary
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.exists_borel_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:25.709131+00:00
 -- url     : https://prove2.me/theorems/6f51a936-4724-56e8-bc1d-0b6120c1c004

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_59.Thm_LefebvreLemmas_comb_four_mul_card_edgeFinset_le_sq_of_two_coloring
 -- name    : LefebvreLemmas.comb_four_mul_card_edgeFinset_le_sq_of_two_coloring
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.009065+00:00
 -- url     : https://prove2.me/theorems/645992db-2740-5e45-bd19-105dc0f509cd

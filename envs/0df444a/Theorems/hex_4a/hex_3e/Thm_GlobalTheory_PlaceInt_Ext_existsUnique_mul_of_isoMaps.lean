@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3e.Thm_GlobalTheory_PlaceInt_Ext_existsUnique_mul_of_isoMaps
 -- name    : GlobalTheory.PlaceInt.Ext.existsUnique_mul_of_isoMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:41.066481+00:00
 -- url     : https://prove2.me/theorems/4a3e0513-ad64-59f2-a2a5-30cc15aeef0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_77.Thm_GlobalTheory_HeisenbergL2_toLp_heisS_sub_le
 -- name    : GlobalTheory.HeisenbergL2.toLp_heisS_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:36:48.734319+00:00
 -- url     : https://prove2.me/theorems/5077971b-c0c8-5bc5-b1e5-95e35d825c8a

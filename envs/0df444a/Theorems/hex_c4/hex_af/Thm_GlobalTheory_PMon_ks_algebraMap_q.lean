@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_af.Thm_GlobalTheory_PMon_ks_algebraMap_q
 -- name    : GlobalTheory.PMon.ks_algebraMap_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:23.56648+00:00
 -- url     : https://prove2.me/theorems/c4af170b-a98a-536a-8ad6-6005d740a054

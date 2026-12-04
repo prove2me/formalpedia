@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_aa.Thm_GlobalTheory_T_theta_uniformisation_complex_abelian_varieties
 -- name    : GlobalTheory.T.theta_uniformisation_complex_abelian_varieties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:42:45.217212+00:00
 -- url     : https://prove2.me/theorems/a8aa86fc-ed7f-5159-a795-13fd758b66fe

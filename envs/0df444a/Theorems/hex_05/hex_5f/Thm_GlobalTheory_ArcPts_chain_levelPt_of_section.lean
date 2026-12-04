@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5f.Thm_GlobalTheory_ArcPts_chain_levelPt_of_section
 -- name    : GlobalTheory.ArcPts.chain_levelPt_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:35:44.632715+00:00
 -- url     : https://prove2.me/theorems/055f0194-4278-5262-9f94-6b3319d37f52

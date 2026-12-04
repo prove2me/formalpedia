@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1a.Thm_GlobalTheory_T_exists_integralFramedPoint_baseChange_cdvr_transitive
 -- name    : GlobalTheory.T.exists_integralFramedPoint_baseChange_cdvr_transitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:21:48.001639+00:00
 -- url     : https://prove2.me/theorems/ad1aa6ed-3e0c-547d-a274-677e0155666b

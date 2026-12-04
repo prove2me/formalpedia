@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3f.Thm_GlobalTheory_Pst_Test_wdPst_cycRep_ne_trivWD
 -- name    : GlobalTheory.Pst.Test.wdPst_cycRep_ne_trivWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:56.23351+00:00
 -- url     : https://prove2.me/theorems/e43fbe61-15e6-5940-a093-6f261ff93699

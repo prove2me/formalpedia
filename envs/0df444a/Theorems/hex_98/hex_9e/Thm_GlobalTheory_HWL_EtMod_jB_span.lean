@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9e.Thm_GlobalTheory_HWL_EtMod_jB_span
 -- name    : GlobalTheory.HWL.EtMod.jB_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:35.597486+00:00
 -- url     : https://prove2.me/theorems/989e94cf-8632-5c3a-a778-6cad59360ea6

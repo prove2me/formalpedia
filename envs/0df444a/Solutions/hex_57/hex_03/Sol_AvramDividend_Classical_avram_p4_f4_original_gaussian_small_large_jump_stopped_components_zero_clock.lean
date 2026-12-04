@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_original_gaussian_small_large_jump_stopped_components_zero_clock
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T06:57:55.735249+00:00
 -- url     : https://prove2.me/submissions/e5259e3f-baf1-46b9-aa6f-38d2e21074bd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e6.hex_a1.Thm_AvramDividend_Classical_avram_p4_f4_original_stopped_terminal_integrable_natural_clock
 import Theorems.hex_f3.hex_69.Thm_AvramDividend_Classical_avram_p4_f4_original_components_given_terminal_l1

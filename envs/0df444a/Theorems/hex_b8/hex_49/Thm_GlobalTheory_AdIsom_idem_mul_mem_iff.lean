@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_49.Thm_GlobalTheory_AdIsom_idem_mul_mem_iff
 -- name    : GlobalTheory.AdIsom.idem_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:36:09.151489+00:00
 -- url     : https://prove2.me/theorems/b8492b08-04f5-5dab-a543-db3f60ec0f91

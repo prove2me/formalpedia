@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8b.Thm_GlobalTheory_ReadingIndependence_jInjRd_of_laws
 -- name    : GlobalTheory.ReadingIndependence.jInjRd_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:39.473575+00:00
 -- url     : https://prove2.me/theorems/a08bb0cb-65e0-596a-8625-54431c4a6c9e

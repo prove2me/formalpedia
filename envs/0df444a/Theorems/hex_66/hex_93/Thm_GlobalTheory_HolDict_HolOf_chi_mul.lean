@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_GlobalTheory_HolDict_HolOf_chi_mul
 -- name    : GlobalTheory.HolDict.HolOf.chi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:48:57.847246+00:00
 -- url     : https://prove2.me/theorems/66937330-6887-5dc4-a814-7554a04e04d4

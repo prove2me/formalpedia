@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5d.Thm_GlobalTheory_Hk3_HoweG_exists_span_fin_of_fg
 -- name    : GlobalTheory.Hk3.HoweG.exists_span_fin_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:57.496383+00:00
 -- url     : https://prove2.me/theorems/735d53ad-e6ca-5d15-be79-4adc4ed194ad

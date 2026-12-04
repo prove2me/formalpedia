@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_69.Thm_GlobalTheory_AlgLawsCompare_fromTest_of_same_point
 -- name    : GlobalTheory.AlgLawsCompare.fromTest_of_same_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:34:18.233625+00:00
 -- url     : https://prove2.me/theorems/bf6975af-941c-5d0e-b6e9-a1a1cf3c4ef2

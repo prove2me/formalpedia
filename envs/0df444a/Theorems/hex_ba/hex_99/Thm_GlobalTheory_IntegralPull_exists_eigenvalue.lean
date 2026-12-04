@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_99.Thm_GlobalTheory_IntegralPull_exists_eigenvalue
 -- name    : GlobalTheory.IntegralPull.exists_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:21.512707+00:00
 -- url     : https://prove2.me/theorems/ba997eb2-13ce-556d-8d6a-c8e67e0ce5c0

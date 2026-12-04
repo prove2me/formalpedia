@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2e.Thm_GlobalTheory_Cartier_CartierDiv_generatesAt_zero_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.generatesAt_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:25.400613+00:00
 -- url     : https://prove2.me/theorems/9d2e369a-12bc-56fa-9940-536d8c2833cc

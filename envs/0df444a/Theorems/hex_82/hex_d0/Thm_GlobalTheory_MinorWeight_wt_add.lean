@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d0.Thm_GlobalTheory_MinorWeight_wt_add
 -- name    : GlobalTheory.MinorWeight.wt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:20.568787+00:00
 -- url     : https://prove2.me/theorems/82d0a0e0-399c-5415-927b-d07e0bbceb26

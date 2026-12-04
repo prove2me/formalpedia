@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6f.Thm_GlobalTheory_KChar_norm_eq_one_of_compact
 -- name    : GlobalTheory.KChar.norm_eq_one_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:30.171411+00:00
 -- url     : https://prove2.me/theorems/e16f54ca-3598-54d8-8758-81aca28e920f

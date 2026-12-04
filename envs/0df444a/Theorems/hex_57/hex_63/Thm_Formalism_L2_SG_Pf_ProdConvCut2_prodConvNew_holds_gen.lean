@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_63.Thm_Formalism_L2_SG_Pf_ProdConvCut2_prodConvNew_holds_gen
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.prodConvNew_holds_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:42:51.630463+00:00
 -- url     : https://prove2.me/theorems/5763a8bf-1a71-5260-a761-e6eb5b1054ee

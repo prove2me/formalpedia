@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_02.Thm_GlobalTheory_HerrClassMaps_herr_eq
 -- name    : GlobalTheory.HerrClassMaps.herr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:19.627104+00:00
 -- url     : https://prove2.me/theorems/7d020df2-5ad0-5ac1-bf1e-41a59cacdbaf

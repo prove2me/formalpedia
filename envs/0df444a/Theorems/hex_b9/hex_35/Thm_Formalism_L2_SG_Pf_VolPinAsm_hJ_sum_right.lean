@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_35.Thm_Formalism_L2_SG_Pf_VolPinAsm_hJ_sum_right
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.hJ_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:20.983649+00:00
 -- url     : https://prove2.me/theorems/b935a4e5-759c-5588-a384-f8a3b71a4edd

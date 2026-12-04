@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_43.Thm_GlobalTheory_T_exists_cmEllipticCurve_integers_with_period
 -- name    : GlobalTheory.T.exists_cmEllipticCurve_integers_with_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:03:04.738313+00:00
 -- url     : https://prove2.me/theorems/e6437778-c9eb-5e84-bf40-19fe67d3407d

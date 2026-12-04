@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0f.Thm_GlobalTheory_CoefModel_exists_coefAt_of_posDef
 -- name    : GlobalTheory.CoefModel.exists_coefAt_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:13:35.751855+00:00
 -- url     : https://prove2.me/theorems/710f73f2-742d-5171-9c91-1c8e2678554d

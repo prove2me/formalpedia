@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_31.Thm_GlobalTheory_KerLaw_brk_eq
 -- name    : GlobalTheory.KerLaw.brk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:22.820371+00:00
 -- url     : https://prove2.me/theorems/e231dccc-6e32-56e0-84f9-0f2844a01f83

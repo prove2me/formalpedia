@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ba.Thm_GlobalTheory_Hk3_ResWitt_sigK_invol
 -- name    : GlobalTheory.Hk3.ResWitt.sigK_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:03.937484+00:00
 -- url     : https://prove2.me/theorems/8dba76ed-1906-5edd-89bc-1abc7caee177

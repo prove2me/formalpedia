@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f8.Thm_GlobalTheory_T_residualSelmerBound_of_auxiliaryPrimes_odd
 -- name    : GlobalTheory.T.residualSelmerBound_of_auxiliaryPrimes_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:45.689851+00:00
 -- url     : https://prove2.me/theorems/3ef8dd87-ee8f-5bbc-8202-e2f86f97fc30

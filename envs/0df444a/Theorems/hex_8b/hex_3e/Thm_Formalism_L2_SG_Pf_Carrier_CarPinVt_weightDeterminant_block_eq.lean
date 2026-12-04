@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3e.Thm_Formalism_L2_SG_Pf_Carrier_CarPinVt_weightDeterminant_block_eq
 -- name    : Formalism.L2.SG.Pf.Carrier.CarPinVt.weightDeterminant_block_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:01:42.728283+00:00
 -- url     : https://prove2.me/theorems/8b3e6e8e-d098-5ead-abcf-d713d4b90686

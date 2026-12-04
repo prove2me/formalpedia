@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_Mem_ReadTwist_trivOn
 -- name    : GlobalTheory.Mem.ReadTwist.trivOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:38.661762+00:00
 -- url     : https://prove2.me/theorems/9421e977-22e7-5de6-ab4c-0e34e47e01e7

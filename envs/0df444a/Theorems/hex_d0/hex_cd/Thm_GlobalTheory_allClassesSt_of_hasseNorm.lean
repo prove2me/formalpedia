@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_cd.Thm_GlobalTheory_allClassesSt_of_hasseNorm
 -- name    : GlobalTheory.allClassesSt_of_hasseNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:37:28.692199+00:00
 -- url     : https://prove2.me/theorems/d0cdef60-9b1c-5917-bfdb-01d445c5f05e

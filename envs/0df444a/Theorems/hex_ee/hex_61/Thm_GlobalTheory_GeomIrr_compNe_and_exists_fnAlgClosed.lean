@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_61.Thm_GlobalTheory_GeomIrr_compNe_and_exists_fnAlgClosed
 -- name    : GlobalTheory.GeomIrr.compNe_and_exists_fnAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:41.472499+00:00
 -- url     : https://prove2.me/theorems/ee61a88b-50f0-57cc-bf60-23dbe3450562

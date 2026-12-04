@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_16.Thm_LefebvreLemmas_ineq_bernoulli_second_order
 -- name    : LefebvreLemmas.ineq_bernoulli_second_order
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:52.443484+00:00
 -- url     : https://prove2.me/theorems/1116539d-db6c-585e-91bd-0994052ddd05

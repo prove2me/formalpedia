@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_65.Thm_GlobalTheory_PullHaarW_trI_eq
 -- name    : GlobalTheory.PullHaarW.trI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:28.667209+00:00
 -- url     : https://prove2.me/theorems/7e658523-4ab5-55d8-94d5-ef96fa35178e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1c.Thm_GlobalTheory_PerfdLat_FrobQuot_Rel_base_inv
 -- name    : GlobalTheory.PerfdLat.FrobQuot.Rel.base_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:30:25.544746+00:00
 -- url     : https://prove2.me/theorems/041cb369-9724-59c9-8d06-263c495398ab

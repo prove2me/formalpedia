@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a2.Thm_GlobalTheory_UPel_exists_obj_ofHost
 -- name    : GlobalTheory.UPel.exists_obj_ofHost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:48:55.96325+00:00
 -- url     : https://prove2.me/theorems/f1a2ceac-8a89-5f45-ac67-4a4a669bbd48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_GlobalTheory_PeakOrbit_rank_pos
 -- name    : GlobalTheory.PeakOrbit.rank_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:56.106647+00:00
 -- url     : https://prove2.me/theorems/3e53056a-ba14-531a-892a-c3cdb43ea2f4

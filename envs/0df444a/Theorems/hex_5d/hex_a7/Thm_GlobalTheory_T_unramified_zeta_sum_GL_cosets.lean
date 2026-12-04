@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a7.Thm_GlobalTheory_T_unramified_zeta_sum_GL_cosets
 -- name    : GlobalTheory.T.unramified_zeta_sum_GL_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:38.240061+00:00
 -- url     : https://prove2.me/theorems/5da7ef29-bed7-5dd3-ba97-a1e953a25274

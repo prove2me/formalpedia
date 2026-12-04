@@ -1,0 +1,66 @@
+-- Prove2me | Theorems.hex_9c.hex_88.Thm_GlobalTheory_HolomorphicArc_main
+-- name    : GlobalTheory.HolomorphicArc.main
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-04T10:18:29.083484+00:00
+-- url     : https://prove2.me/theorems/9c88be10-fa6d-56b0-914b-b5b5e7c23bee
+-- title:
+--   Holomorphic Arc: main
+-- statement:
+--   The Holomorphic Arc construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/HolomorphicDegenerationArcOfUniformisation.lean#L29-L68
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaShiftProofs/HolomorphicDegenerationArcOfUniformisation.lean#L29-L68
+
+import Mathlib
+import Definitions.hex_79.hex_e5.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasArcDataIff
+import Definitions.hex_3c.hex_ea.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt
+import Definitions.hex_c4.hex_2a.Def_Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IdealPart
+import Definitions.hex_4f.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsHolToHalfPlaneMono
+import Definitions.hex_09.hex_17.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ChainLevelPtOfSection
+import Definitions.hex_da.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NonemptyChainArcWitnessUniversalFamilyStatement
+import Definitions.hex_b1.hex_00.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmpCongrOfExEq
+import Definitions.hex_e8.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsIsFactor
+import Definitions.hex_27.hex_77.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_SpecPtsIsFibAt
+import Definitions.hex_60.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_GermsSpecStatement
+import Definitions.hex_c2.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CardQkOfTateIsoQ
+import Definitions.hex_f5.hex_62.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_MemThetaShiftZero
+import Definitions.hex_84.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsLatticeVectorRepAndShift
+import Definitions.hex_8c.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsRingHomLift
+import Definitions.hex_43.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsHolToCompClm
+import Definitions.hex_b8.hex_06.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointsFramesEq
+import Definitions.hex_46.hex_70.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqZeroOfRationalPoints
+import Definitions.hex_a7.hex_73.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_SpecPtsNonempty
+import Definitions.hex_54.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_HolomorphicDegenerationArcOfUniformisation
+import Theorems.hex_63.hex_95.Thm_GlobalTheory_ConstFamValues_main
+import Theorems.hex_bb.hex_7a.Thm_GlobalTheory_ConstFrame_main
+import Theorems.hex_47.hex_df.Thm_GlobalTheory_ConstSpan_main
+import Theorems.hex_7b.hex_ce.Thm_GlobalTheory_ConstTanAlg_main
+import Theorems.hex_a5.hex_8b.Thm_GlobalTheory_ConstTanExp_main
+import Theorems.hex_85.hex_1b.Thm_GlobalTheory_ConstTanFormal_main
+import Theorems.hex_ec.hex_19.Thm_GlobalTheory_ConstTanRed_main
+import Theorems.hex_86.hex_06.Thm_GlobalTheory_ConstTerm_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_e2.hex_d9.Thm_GlobalTheory_GenericPoints_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_0a.hex_09.Thm_GlobalTheory_NilpotentLift_main
+import Theorems.hex_c2.hex_0c.Thm_GlobalTheory_RigIso_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.ArcPts
+open scoped CategoryTheory.Obj LaurentSeries PowerSeries
+open GlobalTheory GlobalTheory.HolomorphicArc
+
+theorem GlobalTheory.HolomorphicArc.main : ReciprocityTheory.ChartRestriction.G.Out.Laws → ReciprocityTheory.ChartRestriction.G.Out.Laws2 → ReciprocityTheory.ChartRestriction.G.Geo.Tor.ThetaUnifAV →
+    ReciprocityTheory.ChartRestriction.G.Geo.Tor.ToroidalArchimedeanCondition := by sorry

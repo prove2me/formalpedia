@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d8.Thm_GlobalTheory_HL_sumData_nT_eq_mass
 -- name    : GlobalTheory.HL.sumData_nT_eq_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:41:36.041307+00:00
 -- url     : https://prove2.me/theorems/e9d86ab0-a8ec-53a5-97f6-bf3a53f4fbb3

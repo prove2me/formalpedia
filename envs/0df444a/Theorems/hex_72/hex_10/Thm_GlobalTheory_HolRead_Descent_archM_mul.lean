@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_10.Thm_GlobalTheory_HolRead_Descent_archM_mul
 -- name    : GlobalTheory.HolRead.Descent.archM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:45.491966+00:00
 -- url     : https://prove2.me/theorems/72108e18-2a97-52a1-b0bd-dd0c04685196

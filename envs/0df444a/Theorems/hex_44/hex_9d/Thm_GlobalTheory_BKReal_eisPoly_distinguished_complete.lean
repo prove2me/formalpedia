@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9d.Thm_GlobalTheory_BKReal_eisPoly_distinguished_complete
 -- name    : GlobalTheory.BKReal.eisPoly_distinguished_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:39.845494+00:00
 -- url     : https://prove2.me/theorems/449d8a22-ee4d-5542-8a89-bfdc4f58220a

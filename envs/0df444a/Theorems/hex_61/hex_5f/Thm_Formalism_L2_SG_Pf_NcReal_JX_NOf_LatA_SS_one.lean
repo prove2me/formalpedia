@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5f.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_SS_one
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.SS_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:51:04.85772+00:00
 -- url     : https://prove2.me/theorems/615f0f11-76ce-51ad-a828-7143fa661f0c

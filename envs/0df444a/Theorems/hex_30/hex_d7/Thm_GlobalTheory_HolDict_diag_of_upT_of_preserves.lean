@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d7.Thm_GlobalTheory_HolDict_diag_of_upT_of_preserves
 -- name    : GlobalTheory.HolDict.diag_of_upT_of_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:20.670013+00:00
 -- url     : https://prove2.me/theorems/30d7af4a-2883-515c-b02a-d03d9b34a9e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1b.Thm_Formalism_L2_GenusGluing_Gen_exists_star_ne
 -- name    : Formalism.L2.GenusGluing.Gen.exists_star_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:07.317798+00:00
 -- url     : https://prove2.me/theorems/e21b30d3-37f5-51bb-90af-48f876d07c26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_80.Thm_GlobalTheory_OnePlaceRead_constantCoeff_padicLogSeries_unramified_eq_zero
 -- name    : GlobalTheory.OnePlaceRead.constantCoeff_padicLogSeries_unramified_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:40.018481+00:00
 -- url     : https://prove2.me/theorems/0280946e-30d2-51f6-84e5-e9cb887cde7b

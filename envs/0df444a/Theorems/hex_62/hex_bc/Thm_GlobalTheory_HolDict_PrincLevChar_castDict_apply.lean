@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bc.Thm_GlobalTheory_HolDict_PrincLevChar_castDict_apply
 -- name    : GlobalTheory.HolDict.PrincLevChar.castDict_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:56.835119+00:00
 -- url     : https://prove2.me/theorems/62bc2167-d014-5112-ad5c-be7edb7157a0

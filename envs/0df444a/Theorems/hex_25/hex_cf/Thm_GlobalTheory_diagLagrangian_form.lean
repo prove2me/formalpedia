@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cf.Thm_GlobalTheory_diagLagrangian_form
 -- name    : GlobalTheory.diagLagrangian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:17:48.867413+00:00
 -- url     : https://prove2.me/theorems/25cfda61-63fc-58f4-a8e9-dc22865fb780

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ac.Thm_GlobalTheory_PsCo_PcdConjLow_C3_sg_sq
 -- name    : GlobalTheory.PsCo.PcdConjLow.C3.sg_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:54.729394+00:00
 -- url     : https://prove2.me/theorems/96ac415c-f0bb-54ac-96b7-b4eec8d4ae9a

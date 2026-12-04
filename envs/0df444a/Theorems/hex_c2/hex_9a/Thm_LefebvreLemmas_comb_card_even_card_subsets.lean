@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9a.Thm_LefebvreLemmas_comb_card_even_card_subsets
 -- name    : LefebvreLemmas.comb_card_even_card_subsets
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.082645+00:00
 -- url     : https://prove2.me/theorems/c29a20f8-84b6-55c5-b483-049ef11db7f6

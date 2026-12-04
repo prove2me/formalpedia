@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4c.Thm_GlobalTheory_SecFieldCompare_isBC_iff_isBCTest
 -- name    : GlobalTheory.SecFieldCompare.isBC_iff_isBCTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:32:08.655491+00:00
 -- url     : https://prove2.me/theorems/4c4c3031-6208-58bd-813f-c6054c6102e4

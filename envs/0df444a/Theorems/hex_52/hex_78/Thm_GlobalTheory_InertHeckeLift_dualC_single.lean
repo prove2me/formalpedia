@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_78.Thm_GlobalTheory_InertHeckeLift_dualC_single
 -- name    : GlobalTheory.InertHeckeLift.dualC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:55:13.861657+00:00
 -- url     : https://prove2.me/theorems/5278e26a-4c83-5e3d-8d8a-001596dde8e2

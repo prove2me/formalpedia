@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3d.Thm_GlobalTheory_HeckeLocN_trX_hT
 -- name    : GlobalTheory.HeckeLocN.trX_hT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:48.573646+00:00
 -- url     : https://prove2.me/theorems/2a3d5579-ea71-5867-8823-3276248da574

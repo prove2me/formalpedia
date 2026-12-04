@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cc.Thm_GlobalTheory_PrismS_phi_X
 -- name    : GlobalTheory.PrismS.phi_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:21.35548+00:00
 -- url     : https://prove2.me/theorems/beccea5b-9d2c-5fe0-b2d9-7d40cfaa23ec

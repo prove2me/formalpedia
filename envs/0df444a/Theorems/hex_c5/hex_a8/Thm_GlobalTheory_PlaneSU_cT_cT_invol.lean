@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a8.Thm_GlobalTheory_PlaneSU_cT_cT_invol
 -- name    : GlobalTheory.PlaneSU.cT_cT_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:28.42527+00:00
 -- url     : https://prove2.me/theorems/c5a8d27e-d94f-535a-9145-d7ad320e0d42

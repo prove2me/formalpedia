@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_GlobalTheory_TupleCover_exists_xi
 -- name    : GlobalTheory.TupleCover.exists_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:55.940095+00:00
 -- url     : https://prove2.me/theorems/3d912563-5fcd-5fa9-91c0-5599b849e41d

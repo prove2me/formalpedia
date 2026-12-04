@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WeightedChainData_cpy_self
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.WeightedChainData.cpy_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:28.958477+00:00
 -- url     : https://prove2.me/theorems/b12ea602-df15-5288-89b1-4490414015da

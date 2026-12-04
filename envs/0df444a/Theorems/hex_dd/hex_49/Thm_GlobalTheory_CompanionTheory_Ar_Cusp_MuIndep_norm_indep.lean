@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_49.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_MuIndep_norm_indep
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.MuIndep.norm_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:22:44.304296+00:00
 -- url     : https://prove2.me/theorems/dd49e029-1e6c-5d59-8b4f-f7e63847061f

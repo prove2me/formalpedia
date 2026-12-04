@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_54.Thm_Formalism_L2_SG_BesselDiscreteSeries_decInf
 -- name    : Formalism.L2.SG.BesselDiscreteSeries.decInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:14:35.964084+00:00
 -- url     : https://prove2.me/theorems/ae5433b6-0212-5f87-b65a-82ebe3f4defb

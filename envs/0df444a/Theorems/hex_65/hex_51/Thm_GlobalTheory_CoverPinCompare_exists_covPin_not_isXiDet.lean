@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_GlobalTheory_CoverPinCompare_exists_covPin_not_isXiDet
 -- name    : GlobalTheory.CoverPinCompare.exists_covPin_not_isXiDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:27:14.87227+00:00
 -- url     : https://prove2.me/theorems/65516af7-5cb0-5f60-9b55-5fb651515acb

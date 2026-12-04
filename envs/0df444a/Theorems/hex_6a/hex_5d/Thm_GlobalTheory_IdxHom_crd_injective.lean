@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5d.Thm_GlobalTheory_IdxHom_crd_injective
 -- name    : GlobalTheory.IdxHom.crd_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:31.61469+00:00
 -- url     : https://prove2.me/theorems/6a5d2746-e4d2-5bdb-b1f6-dc2dd78c44ad

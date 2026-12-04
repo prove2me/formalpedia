@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_77.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_colValOfTiedS_of_rest
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.colValOfTiedS_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:17:58.477575+00:00
 -- url     : https://prove2.me/theorems/1a7777bc-eb8d-50bd-bc0f-433e05ba9bbd

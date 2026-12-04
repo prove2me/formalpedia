@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_37.Thm_GlobalTheory_WeilDeligne_TwistAway_isFrobSS_tensor_line
 -- name    : GlobalTheory.WeilDeligne.TwistAway.isFrobSS_tensor_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:38.172695+00:00
 -- url     : https://prove2.me/theorems/6137f34b-a840-5a9f-ac0f-68e67db3d31e

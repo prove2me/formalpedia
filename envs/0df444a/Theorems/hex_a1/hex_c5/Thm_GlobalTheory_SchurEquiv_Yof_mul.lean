@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c5.Thm_GlobalTheory_SchurEquiv_Yof_mul
 -- name    : GlobalTheory.SchurEquiv.Yof_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:36:10.30446+00:00
 -- url     : https://prove2.me/theorems/a1c5e3d8-6cb2-50af-942f-afc3365fa3e8

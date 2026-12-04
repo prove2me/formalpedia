@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ff.Thm_GlobalTheory_RhoSum_rho_one_eq
 -- name    : GlobalTheory.RhoSum.rho_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:19.713785+00:00
 -- url     : https://prove2.me/theorems/2bff1d9b-2f81-5597-bbad-fa80a0500b0b

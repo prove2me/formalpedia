@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a9.Thm_GroundTheory_Global_HeckeCharacter_exists_tendsto_normalizedLFunction
 -- name    : GroundTheory.Global.HeckeCharacter.exists_tendsto_normalizedLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:59.866696+00:00
 -- url     : https://prove2.me/theorems/21a9f089-814e-5337-b748-dec188497d95

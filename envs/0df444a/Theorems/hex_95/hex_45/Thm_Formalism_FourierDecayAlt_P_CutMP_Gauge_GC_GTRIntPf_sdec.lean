@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_45.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_GTRIntPf_sdec
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.GTRIntPf.sdec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:18.081833+00:00
 -- url     : https://prove2.me/theorems/95454cca-ff96-5b5a-9cef-feeddc70079e

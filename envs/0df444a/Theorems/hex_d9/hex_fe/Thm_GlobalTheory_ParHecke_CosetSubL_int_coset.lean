@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fe.Thm_GlobalTheory_ParHecke_CosetSubL_int_coset
 -- name    : GlobalTheory.ParHecke.CosetSubL.int_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:55:36.623371+00:00
 -- url     : https://prove2.me/theorems/d9fe0c6c-cd62-5981-ab70-0c487f328f4b

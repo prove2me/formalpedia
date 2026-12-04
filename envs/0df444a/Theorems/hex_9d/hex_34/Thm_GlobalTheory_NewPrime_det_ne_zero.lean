@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_NewPrime_det_ne_zero
 -- name    : GlobalTheory.NewPrime.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:19:04.362591+00:00
 -- url     : https://prove2.me/theorems/9d34c8a1-6af5-587f-993e-5386b8f22ac1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5b.Thm_GlobalTheory_PMon_Trans_tm_sub_one_ne_zero_pt
 -- name    : GlobalTheory.PMon.Trans.tm_sub_one_ne_zero_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:55.044319+00:00
 -- url     : https://prove2.me/theorems/f75b0732-ee81-5d7c-954c-7ac3c7933261

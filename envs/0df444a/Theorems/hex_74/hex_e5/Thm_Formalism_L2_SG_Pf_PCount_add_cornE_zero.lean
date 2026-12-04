@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e5.Thm_Formalism_L2_SG_Pf_PCount_add_cornE_zero
 -- name    : Formalism.L2.SG.Pf.PCount.add_cornE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:13.769564+00:00
 -- url     : https://prove2.me/theorems/74e515f4-69ef-53ab-987c-83bcb9c5c4e7

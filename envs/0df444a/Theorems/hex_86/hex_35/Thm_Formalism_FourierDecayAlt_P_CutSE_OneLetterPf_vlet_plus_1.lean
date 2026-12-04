@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_vlet_plus_1
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.vlet_plus_1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:16:43.16748+00:00
 -- url     : https://prove2.me/theorems/8635dc31-1a8c-594d-b5e4-9fab02bde9fb

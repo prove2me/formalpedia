@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1c.Thm_GlobalTheory_PMon_tz_one
 -- name    : GlobalTheory.PMon.tz_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:38.917063+00:00
 -- url     : https://prove2.me/theorems/111c94be-1000-5bdd-9f40-11c5285a035f

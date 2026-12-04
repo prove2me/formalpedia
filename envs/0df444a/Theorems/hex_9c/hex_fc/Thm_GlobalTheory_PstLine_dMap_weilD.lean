@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fc.Thm_GlobalTheory_PstLine_dMap_weilD
 -- name    : GlobalTheory.PstLine.dMap_weilD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:34:56.861295+00:00
 -- url     : https://prove2.me/theorems/9cfca9b8-8bff-5c1b-b746-54caa5f24360

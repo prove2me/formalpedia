@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fe.Thm_GlobalTheory_AdIsom_exists_orth
 -- name    : GlobalTheory.AdIsom.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:02.884108+00:00
 -- url     : https://prove2.me/theorems/a9fea3f9-aeeb-5d1b-be3d-5779401fe4bf

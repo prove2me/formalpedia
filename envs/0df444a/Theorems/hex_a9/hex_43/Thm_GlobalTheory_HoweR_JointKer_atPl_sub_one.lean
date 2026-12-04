@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_43.Thm_GlobalTheory_HoweR_JointKer_atPl_sub_one
 -- name    : GlobalTheory.HoweR.JointKer.atPl_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:54.570089+00:00
 -- url     : https://prove2.me/theorems/a9436518-ace9-5e3a-be44-6dcfd61118b1

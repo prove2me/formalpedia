@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_IdNF_line_le
 -- name    : GlobalTheory.IdNF.line_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:39:56.408483+00:00
 -- url     : https://prove2.me/theorems/8fb11e72-0fde-5519-ab40-4c2940e30475

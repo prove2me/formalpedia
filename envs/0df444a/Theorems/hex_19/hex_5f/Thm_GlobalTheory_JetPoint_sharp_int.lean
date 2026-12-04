@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5f.Thm_GlobalTheory_JetPoint_sharp_int
 -- name    : GlobalTheory.JetPoint.sharp_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:53.456857+00:00
 -- url     : https://prove2.me/theorems/195f7808-ab75-5db7-8b7f-6da44c51c6c6

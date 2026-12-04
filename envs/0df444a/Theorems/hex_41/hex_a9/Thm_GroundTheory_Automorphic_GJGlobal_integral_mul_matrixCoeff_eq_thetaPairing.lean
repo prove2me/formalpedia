@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a9.Thm_GroundTheory_Automorphic_GJGlobal_integral_mul_matrixCoeff_eq_thetaPairing
 -- name    : GroundTheory.Automorphic.GJGlobal.integral_mul_matrixCoeff_eq_thetaPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:52.815061+00:00
 -- url     : https://prove2.me/theorems/41a9c4a8-2024-57f3-be4d-13c4d91a66d1

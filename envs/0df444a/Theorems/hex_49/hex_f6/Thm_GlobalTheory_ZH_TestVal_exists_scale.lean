@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f6.Thm_GlobalTheory_ZH_TestVal_exists_scale
 -- name    : GlobalTheory.ZH.TestVal.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:23:31.978811+00:00
 -- url     : https://prove2.me/theorems/49f607c7-9151-568d-bbd0-04b9419f42e9

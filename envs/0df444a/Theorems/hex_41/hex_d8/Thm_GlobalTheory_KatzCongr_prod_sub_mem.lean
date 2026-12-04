@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d8.Thm_GlobalTheory_KatzCongr_prod_sub_mem
 -- name    : GlobalTheory.KatzCongr.prod_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:25:52.353855+00:00
 -- url     : https://prove2.me/theorems/41d8379f-6088-5d49-97f9-0415c7ab90bf

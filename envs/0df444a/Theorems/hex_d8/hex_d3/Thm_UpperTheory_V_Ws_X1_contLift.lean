@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d3.Thm_UpperTheory_V_Ws_X1_contLift
 -- name    : UpperTheory.V.Ws.X1.contLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:16.742324+00:00
 -- url     : https://prove2.me/theorems/d8d3342e-3656-57e3-94dc-56d0e04756ca

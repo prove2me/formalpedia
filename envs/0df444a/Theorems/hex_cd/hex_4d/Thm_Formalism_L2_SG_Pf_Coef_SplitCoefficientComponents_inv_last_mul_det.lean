@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4d.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_inv_last_mul_det
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.inv_last_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:43.960532+00:00
 -- url     : https://prove2.me/theorems/cd4def3f-a55c-5fde-99d9-e0829f06d764

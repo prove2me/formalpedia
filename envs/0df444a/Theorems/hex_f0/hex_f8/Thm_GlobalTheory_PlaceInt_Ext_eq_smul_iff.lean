@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f8.Thm_GlobalTheory_PlaceInt_Ext_eq_smul_iff
 -- name    : GlobalTheory.PlaceInt.Ext.eq_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:41.438775+00:00
 -- url     : https://prove2.me/theorems/f0f837f8-2dca-5258-a0fe-00b23ceaf8f6

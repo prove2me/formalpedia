@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4c.Thm_GlobalTheory_PeriodTransport_matT_mulVec
 -- name    : GlobalTheory.PeriodTransport.matT_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:18.785767+00:00
 -- url     : https://prove2.me/theorems/9d4c99d0-42f0-5534-8a7d-e03fe0c3731c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6b.Thm_LefebvreLemmas_geo_sum_inversions_perm
 -- name    : LefebvreLemmas.geo_sum_inversions_perm
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:04.603727+00:00
 -- url     : https://prove2.me/theorems/566b1b3b-27dc-55b6-bc5e-c3a9a4139d4e

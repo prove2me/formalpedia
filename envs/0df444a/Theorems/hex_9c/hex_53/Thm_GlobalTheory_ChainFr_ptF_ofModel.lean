@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_9c.hex_53.Thm_GlobalTheory_ChainFr_ptF_ofModel
+-- name    : GlobalTheory.ChainFr.ptF_ofModel
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-04T09:16:42.732711+00:00
+-- url     : https://prove2.me/theorems/9c539960-8351-5338-8238-7fcf4299899b
+-- title:
+--   Chain Fr: pt F of Model
+-- statement:
+--   The Chain Fr construction uses the pt F of Model property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsVacFOfIsVacVec.lean#L110-L112
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsVacFOfIsVacVec.lean#L110-L112
+
+import Mathlib
+import Definitions.hex_6b.hex_2d.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RaisingLoweringOperators
+import Definitions.hex_19.hex_8b.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_LoweredSignatureVanishing
+import Definitions.hex_1e.hex_28.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq
+import Definitions.hex_9c.hex_88.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum MeasureTheory NumberField Matrix
+open GlobalTheory.Chain GlobalTheory.Size GlobalTheory.IndefiniteRowSideFullHecke.RaisingLoweringOperators
+open scoped ENNReal
+open GlobalTheory GlobalTheory.ChainFr
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+
+theorem GlobalTheory.ChainFr.ptF_ofModel {V W : HSp D} {S S' : D.what₂.Tau → SPar} (ψ : AddChar (AF D.host.F) ℂ) (θ : InfFam D)
+    (M : DSModel V S) (M' : DSModel W S') (f : WO V W → ℂ) :
+    ptF ψ θ (Fr.ofModel M) (Fr.ofModel M') f = ptOf ψ θ M M' f := by sorry

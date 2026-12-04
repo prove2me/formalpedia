@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_20.Thm_GlobalTheory_ZH_SecValue_exists_unit_value
 -- name    : GlobalTheory.ZH.SecValue.exists_unit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:56.308947+00:00
 -- url     : https://prove2.me/theorems/ab208754-5b49-5f3f-97cf-8e1c821d834b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_92.Thm_GlobalTheory_PMon_unr_of_finite_inertia
 -- name    : GlobalTheory.PMon.unr_of_finite_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:18.346697+00:00
 -- url     : https://prove2.me/theorems/a69282a5-74ed-5d32-b997-74f1b642e540

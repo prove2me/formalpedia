@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0e.Thm_GlobalTheory_HolDict_flowInv_herm
 -- name    : GlobalTheory.HolDict.flowInv_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:02.465802+00:00
 -- url     : https://prove2.me/theorems/600e9a0d-d18d-53c7-8eeb-ebe0a65a02b3

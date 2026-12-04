@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3a.Thm_GlobalTheory_CompanionTheory_ConeLocal_LExact_rep_xdt
 -- name    : GlobalTheory.CompanionTheory.ConeLocal.LExact.rep_xdt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:31:59.224513+00:00
 -- url     : https://prove2.me/theorems/c33aab19-88f5-5a40-b1b9-86a20ff56333

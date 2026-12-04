@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_16.Thm_GlobalTheory_PMon_iota_injective
 -- name    : GlobalTheory.PMon.iota_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:14.718493+00:00
 -- url     : https://prove2.me/theorems/e7163242-2342-5f03-8cbb-abe492a82056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c0.Thm_GlobalTheory_Mem_ChiIdeal_ordSub_conj_eq_neg
 -- name    : GlobalTheory.Mem.ChiIdeal.ordSub_conj_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:53.107124+00:00
 -- url     : https://prove2.me/theorems/7ac01fc6-16d4-5ea1-aa52-b76821886ec6

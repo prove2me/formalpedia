@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_Conj_ModelNefness_unitAt_int_of_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.ModelNefness.unitAt_int_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:01.075652+00:00
 -- url     : https://prove2.me/theorems/4d738aa6-1c59-5e4f-956d-bda6a2ea7283

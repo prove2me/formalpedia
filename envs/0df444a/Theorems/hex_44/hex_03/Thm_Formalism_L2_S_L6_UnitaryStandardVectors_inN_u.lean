@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_03.Thm_Formalism_L2_S_L6_UnitaryStandardVectors_inN_u
 -- name    : Formalism.L2.S.L6.UnitaryStandardVectors.inN_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:20:21.22448+00:00
 -- url     : https://prove2.me/theorems/4403e886-8060-5e70-8069-46b17ecf6e37

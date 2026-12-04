@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a2.Thm_GlobalTheory_LieImageBC_dual_eps
 -- name    : GlobalTheory.LieImageBC.dual_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:48.891486+00:00
 -- url     : https://prove2.me/theorems/00a24896-a74d-56e9-892a-9b4fe8e676eb

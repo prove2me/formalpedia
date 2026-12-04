@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ba.Thm_GlobalTheory_WeilDeligne_inePol_wdOf
 -- name    : GlobalTheory.WeilDeligne.inePol_wdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:41.815161+00:00
 -- url     : https://prove2.me/theorems/36baa3bc-aba2-5aa9-bccf-5fe7dcea2bba

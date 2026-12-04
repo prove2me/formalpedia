@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_67.Thm_GlobalTheory_HolDict_TransvGroup_anti_eq
 -- name    : GlobalTheory.HolDict.TransvGroup.anti_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:04.885309+00:00
 -- url     : https://prove2.me/theorems/7b67c49e-4a11-58c9-8259-774572eb32fb

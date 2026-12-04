@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_07.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_second_shift_entry_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.second_shift_entry_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:54.250133+00:00
 -- url     : https://prove2.me/theorems/9207aece-c372-5c6c-84dc-fa4104fa47a1

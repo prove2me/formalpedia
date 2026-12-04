@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_GlobalTheory_PsiPrim_traceFormTwistIso_of_primitive_lineBundle
 -- name    : GlobalTheory.PsiPrim.traceFormTwistIso_of_primitive_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:11:51.663987+00:00
 -- url     : https://prove2.me/theorems/006b487c-7eca-538a-8dd2-9c43039056b2

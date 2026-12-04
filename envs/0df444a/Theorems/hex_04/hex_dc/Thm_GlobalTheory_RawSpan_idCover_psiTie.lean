@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dc.Thm_GlobalTheory_RawSpan_idCover_psiTie
 -- name    : GlobalTheory.RawSpan.idCover_psiTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:02:16.044047+00:00
 -- url     : https://prove2.me/theorems/04dcc7b1-63e0-5160-9216-dc75e05b1195

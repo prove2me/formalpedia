@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FibreAtPeriod_fibreLatVec_of_period
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FibreAtPeriod.fibreLatVec_of_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:15.901384+00:00
 -- url     : https://prove2.me/theorems/de54f1ed-1e00-50c3-a2a8-5c297267380d

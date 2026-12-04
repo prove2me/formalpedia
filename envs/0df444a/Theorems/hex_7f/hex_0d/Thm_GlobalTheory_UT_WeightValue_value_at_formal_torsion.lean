@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0d.Thm_GlobalTheory_UT_WeightValue_value_at_formal_torsion
 -- name    : GlobalTheory.UT.WeightValue.value_at_formal_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:40.218365+00:00
 -- url     : https://prove2.me/theorems/7f0d5247-6ef4-50d1-8cf4-51e8f73a106a

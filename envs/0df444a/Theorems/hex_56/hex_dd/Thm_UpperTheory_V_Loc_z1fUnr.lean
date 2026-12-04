@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dd.Thm_UpperTheory_V_Loc_z1fUnr
 -- name    : UpperTheory.V.Loc.z1fUnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:05:08.422478+00:00
 -- url     : https://prove2.me/theorems/56dd5298-cefa-5299-9376-1b0140091f3a

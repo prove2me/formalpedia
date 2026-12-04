@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fd.Thm_GlobalTheory_HolRead_SecWt_aMi_cast
 -- name    : GlobalTheory.HolRead.SecWt.aMi_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:24.460993+00:00
 -- url     : https://prove2.me/theorems/65fd888e-3345-55bf-bc55-8dd8b58b665f

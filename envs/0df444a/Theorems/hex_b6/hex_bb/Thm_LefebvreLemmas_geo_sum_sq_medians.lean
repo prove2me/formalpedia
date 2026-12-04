@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bb.Thm_LefebvreLemmas_geo_sum_sq_medians
 -- name    : LefebvreLemmas.geo_sum_sq_medians
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:12.231972+00:00
 -- url     : https://prove2.me/theorems/b6bb6596-d1dd-5015-9c47-dda36590a83f

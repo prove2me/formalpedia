@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_27.Thm_GlobalTheory_BrCompare_pair_gen
 -- name    : GlobalTheory.BrCompare.pair_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:36:38.78079+00:00
 -- url     : https://prove2.me/theorems/2b27f3bd-c25d-5c30-a2c2-e89be1a6ddfb

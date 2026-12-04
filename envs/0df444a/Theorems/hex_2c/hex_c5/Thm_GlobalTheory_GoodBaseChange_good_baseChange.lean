@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_GlobalTheory_GoodBaseChange_good_baseChange
 -- name    : GlobalTheory.GoodBaseChange.good_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:22.485487+00:00
 -- url     : https://prove2.me/theorems/2cc55ff9-3e08-5900-8b32-ab27612d9136

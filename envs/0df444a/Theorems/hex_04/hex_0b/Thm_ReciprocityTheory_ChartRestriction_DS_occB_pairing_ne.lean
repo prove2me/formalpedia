@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0b.Thm_ReciprocityTheory_ChartRestriction_DS_occB_pairing_ne
 -- name    : ReciprocityTheory.ChartRestriction.DS.occB_pairing_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:05:13.792165+00:00
 -- url     : https://prove2.me/theorems/040b372b-7972-581d-9207-4f2db873b22f

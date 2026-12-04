@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0a.Thm_GlobalTheory_QLog_Chart_exists_dual_lift_lin
 -- name    : GlobalTheory.QLog.Chart.exists_dual_lift_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:43.049786+00:00
 -- url     : https://prove2.me/theorems/450a28d8-b62b-5297-9b93-92624111c5d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c4.Thm_GlobalTheory_ReframeCompare_reFrame_iff_integral
 -- name    : GlobalTheory.ReframeCompare.reFrame_iff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:25.596209+00:00
 -- url     : https://prove2.me/theorems/16c4f83e-725d-565e-8993-bee295026dd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c9.Thm_GlobalTheory_T_uniformisationAt_correspond_of_cartesian
 -- name    : GlobalTheory.T.uniformisationAt_correspond_of_cartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:57:43.795116+00:00
 -- url     : https://prove2.me/theorems/7cc96319-40d6-55c2-bdb5-5865f9e63a65

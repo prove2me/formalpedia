@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c8.Thm_GlobalTheory_PMon_blockDiagonal_map_mulVec
 -- name    : GlobalTheory.PMon.blockDiagonal_map_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:44.466983+00:00
 -- url     : https://prove2.me/theorems/21c81710-7e6b-5f60-b800-e7ce4f3f72a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e5.Thm_GlobalTheory_T_memKernelOfLineBundle_baseChange_representable
 -- name    : GlobalTheory.T.memKernelOfLineBundle_baseChange_representable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:54.775186+00:00
 -- url     : https://prove2.me/theorems/10e5389e-f73a-5a50-97a4-fc066a6bf7e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_57.Thm_GlobalTheory_Mem_Th_Realises_afTiedSm
 -- name    : GlobalTheory.Mem.Th.Realises.afTiedSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:35:57.219093+00:00
 -- url     : https://prove2.me/theorems/89574c03-f586-55f5-83c4-ca09c90e762b

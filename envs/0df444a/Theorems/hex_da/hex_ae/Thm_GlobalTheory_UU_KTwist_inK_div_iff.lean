@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_GlobalTheory_UU_KTwist_inK_div_iff
 -- name    : GlobalTheory.UU.KTwist.inK_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:44.666957+00:00
 -- url     : https://prove2.me/theorems/daaeec66-a670-56bb-93c3-8046b4095a10

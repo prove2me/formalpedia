@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_T_differentiableOn_natural_rule_holomorphic_frames
 -- name    : GlobalTheory.T.differentiableOn_natural_rule_holomorphic_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:39:24.284734+00:00
 -- url     : https://prove2.me/theorems/fa9059d9-8bbf-53e6-878f-107eb22e6798

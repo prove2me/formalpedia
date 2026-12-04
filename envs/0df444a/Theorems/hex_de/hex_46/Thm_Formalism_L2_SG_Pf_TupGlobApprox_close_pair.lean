@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_46.Thm_Formalism_L2_SG_Pf_TupGlobApprox_close_pair
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.close_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:25:48.556904+00:00
 -- url     : https://prove2.me/theorems/de46b6e1-ab80-5397-9694-42146b2df58f

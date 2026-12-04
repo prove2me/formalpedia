@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_GlobalTheory_KJInf_VnStable_lft_frDet
 -- name    : GlobalTheory.KJInf.VnStable.lft_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:47.395298+00:00
 -- url     : https://prove2.me/theorems/295da03a-468a-50fb-b5d9-40aa881206e5

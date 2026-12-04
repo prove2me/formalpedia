@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_aa.Thm_Formalism_L2_KerInert_combination_fact
 -- name    : Formalism.L2.KerInert.combination_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:15:14.069774+00:00
 -- url     : https://prove2.me/theorems/dfaa3a5f-2b35-53c9-ae5a-f37db2a3bcd8

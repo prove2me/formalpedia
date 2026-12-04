@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_61.Thm_LefebvreLemmas_comb_four_mul_sum_card_inter
 -- name    : LefebvreLemmas.comb_four_mul_sum_card_inter
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:24.895486+00:00
 -- url     : https://prove2.me/theorems/c361b060-f39d-5abf-ae6d-5afa5bf75a79

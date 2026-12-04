@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_41.Thm_GlobalTheory_LamT_existsUnique_isDiff_and_linear
 -- name    : GlobalTheory.LamT.existsUnique_isDiff_and_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:29.963701+00:00
 -- url     : https://prove2.me/theorems/a241b5a0-d10d-5aee-ab7f-396ba02ff573

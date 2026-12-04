@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for CompanionTheory.DiscreteSeriesGap.GapInv.dsUnique_dec
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T08:38:42.074482+00:00
+-- url     : https://prove2.me/submissions/614b7480-999a-424f-8ae4-3dbd2a194e52
+
+import Mathlib
+import Definitions.hex_4d.hex_49.Def_Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition
+import Definitions.hex_40.hex_b9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesUpqUniqueOfClassification_2cc76c1c64bb9e36
+import Definitions.hex_bc.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_MembershipProofs_DiscreteSeriesUpqUnique
+import Definitions.hex_d2.hex_e3.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_LowKTypeMultiplicityOneFock
+import Definitions.hex_df.hex_74.Def_Formalism_SharpRestriction_CuspSpanNormBounds_HCFiniteKMultiplicityGapped
+import Definitions.hex_80.hex_e1.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_FinalClosed
+import Definitions.hex_70.hex_98.Def_CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_DiscreteSeriesSU_GapInv
+import Theorems.hex_5c.hex_ac.Thm_GlobalTheory_CompanionTheory_Front_discreteSeriesUpqUnique
+import Theorems.hex_b5.hex_58.Thm_GlobalTheory_Published_discreteSeriesUpqUnique_iff
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.DiscreteSeriesGap CompanionTheory.DiscreteSeriesGap.GapInv
+namespace CompanionTheory.DiscreteSeriesGap.GapInv
+theorem _root_.solution : GlobalTheory.Dec.DSUnique :=
+  GlobalTheory.Published.discreteSeriesUpqUnique_iff.1 GlobalTheory.CompanionTheory.Front.discreteSeriesUpqUnique
+end CompanionTheory.DiscreteSeriesGap.GapInv

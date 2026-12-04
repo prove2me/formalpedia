@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d1.Thm_GlobalTheory_DatUniq_isOpen_locus
 -- name    : GlobalTheory.DatUniq.isOpen_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:29:41.269575+00:00
 -- url     : https://prove2.me/theorems/85d13d2c-1985-599d-aac4-363ae0509b0b

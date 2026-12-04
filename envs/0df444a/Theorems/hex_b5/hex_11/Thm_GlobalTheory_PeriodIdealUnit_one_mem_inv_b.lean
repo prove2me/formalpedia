@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_11.Thm_GlobalTheory_PeriodIdealUnit_one_mem_inv_b
 -- name    : GlobalTheory.PeriodIdealUnit.one_mem_inv_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:31:42.56267+00:00
 -- url     : https://prove2.me/theorems/b511e53b-4bba-539c-aa80-e09707600f38

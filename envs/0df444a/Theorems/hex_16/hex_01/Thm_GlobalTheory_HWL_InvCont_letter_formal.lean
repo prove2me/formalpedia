@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_01.Thm_GlobalTheory_HWL_InvCont_letter_formal
 -- name    : GlobalTheory.HWL.InvCont.letter_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:33.212394+00:00
 -- url     : https://prove2.me/theorems/16019159-c297-56f5-9493-6730e51338ac

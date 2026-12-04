@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d5.Thm_GroundTheory_ProfCoh_nonempty_zmod_addEquiv_rootsOfUnity
 -- name    : GroundTheory.ProfCoh.nonempty_zmod_addEquiv_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:49:15.749074+00:00
 -- url     : https://prove2.me/theorems/15d52c83-3984-5695-8ae0-08769cb45da8

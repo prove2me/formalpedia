@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_17.Thm_GlobalTheory_HolDict_FdDom_map_mem_UH
 -- name    : GlobalTheory.HolDict.FdDom.map_mem_UH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:03.340224+00:00
 -- url     : https://prove2.me/theorems/5b171552-a334-590d-bc85-72713fc7f176

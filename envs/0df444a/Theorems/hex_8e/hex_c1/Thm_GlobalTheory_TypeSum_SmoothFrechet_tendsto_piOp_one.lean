@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c1.Thm_GlobalTheory_TypeSum_SmoothFrechet_tendsto_piOp_one
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.tendsto_piOp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:32.64149+00:00
 -- url     : https://prove2.me/theorems/8ec1d25b-bbce-5bf9-9526-6461561c2471

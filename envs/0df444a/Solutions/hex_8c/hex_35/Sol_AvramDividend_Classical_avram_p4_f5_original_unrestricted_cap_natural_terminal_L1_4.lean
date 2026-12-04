@@ -1,10 +1,8 @@
 -- Prove2me | solution 4 for AvramDividend.Classical.avram_p4_f5_original_unrestricted_cap_natural_terminal_L1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-19T09:17:53.422577+00:00
 -- url     : https://prove2.me/submissions/f01597fe-550c-4ac9-a2df-c73ffdd3e76a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

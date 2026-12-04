@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d8.Thm_GroundTheory_Global_summable_artinTerm
 -- name    : GroundTheory.Global.summable_artinTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:45:46.08728+00:00
 -- url     : https://prove2.me/theorems/5fd80ed7-7cbd-5130-b127-def2954a46f5

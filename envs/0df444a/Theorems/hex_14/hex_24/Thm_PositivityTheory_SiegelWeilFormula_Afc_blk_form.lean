@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_24.Thm_PositivityTheory_SiegelWeilFormula_Afc_blk_form
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.blk_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:12.124362+00:00
 -- url     : https://prove2.me/theorems/1424e6bd-8362-5398-8f72-5396658c0cfc

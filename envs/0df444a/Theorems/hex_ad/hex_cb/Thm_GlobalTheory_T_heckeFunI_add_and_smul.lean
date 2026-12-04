@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_cb.Thm_GlobalTheory_T_heckeFunI_add_and_smul
 -- name    : GlobalTheory.T.heckeFunI_add_and_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:58.483575+00:00
 -- url     : https://prove2.me/theorems/adcb4028-884c-5880-9aed-52597cccf0b6

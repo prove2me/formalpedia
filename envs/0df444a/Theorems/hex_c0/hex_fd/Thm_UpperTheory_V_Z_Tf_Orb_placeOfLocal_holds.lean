@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fd.Thm_UpperTheory_V_Z_Tf_Orb_placeOfLocal_holds
 -- name    : UpperTheory.V.Z.Tf.Orb.placeOfLocal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:12.346553+00:00
 -- url     : https://prove2.me/theorems/c0fd8c11-df2e-5c66-a45b-eb4cbd4d50f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6d.Thm_LefebvreLemmas_comb_sum_choose_div_succ
 -- name    : LefebvreLemmas.comb_sum_choose_div_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.01519+00:00
 -- url     : https://prove2.me/theorems/0e6da24f-53f4-5396-9a73-3abd5d9279a8

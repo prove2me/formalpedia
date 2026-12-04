@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cd.Thm_GlobalTheory_Pst_IsModel_isdRAt_iff
 -- name    : GlobalTheory.Pst.IsModel.isdRAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:13:32.599127+00:00
 -- url     : https://prove2.me/theorems/8bcd299b-1cb9-53c4-ba93-bdf362574e32

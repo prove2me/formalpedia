@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4a.Thm_GlobalTheory_DelParam_trace_param
 -- name    : GlobalTheory.DelParam.trace_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:34:34.362931+00:00
 -- url     : https://prove2.me/theorems/7d4ab3a6-3d80-5aa2-ba59-d0b7f73faa54

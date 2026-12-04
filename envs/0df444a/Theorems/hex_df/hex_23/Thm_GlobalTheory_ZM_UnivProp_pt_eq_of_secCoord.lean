@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_23.Thm_GlobalTheory_ZM_UnivProp_pt_eq_of_secCoord
 -- name    : GlobalTheory.ZM.UnivProp.pt_eq_of_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:04.620868+00:00
 -- url     : https://prove2.me/theorems/df23e42e-01c5-5088-b5a0-20838a9a3ea9

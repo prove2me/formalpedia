@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_09.Thm_P2M_GlobalTheory_GLq_ExactMult_tr_eJ__eq_sum_wh_der_107c63bd39a0
 -- name    : P2M_GlobalTheory_GLq_ExactMult_tr_eJ__eq_sum_wh_der_107c63bd39a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:18:34.552072+00:00
 -- url     : https://prove2.me/theorems/6109cbd5-d802-5ca1-9fff-42013232d0bf

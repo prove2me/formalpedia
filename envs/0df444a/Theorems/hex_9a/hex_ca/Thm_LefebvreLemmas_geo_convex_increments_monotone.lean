@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ca.Thm_LefebvreLemmas_geo_convex_increments_monotone
 -- name    : LefebvreLemmas.geo_convex_increments_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:57.752493+00:00
 -- url     : https://prove2.me/theorems/9acac734-32ec-5b25-8454-58a36eab2a8b

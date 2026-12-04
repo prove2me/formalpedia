@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_db.Thm_P2M_GlobalTheory_FunObj_Comparison__isIx_ixOf_dc44775d4e98
 -- name    : P2M_GlobalTheory_FunObj_Comparison__isIx_ixOf_dc44775d4e98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:03.758481+00:00
 -- url     : https://prove2.me/theorems/ffdb1fca-bb76-5b7c-a66f-a1d6c3bb2ab2

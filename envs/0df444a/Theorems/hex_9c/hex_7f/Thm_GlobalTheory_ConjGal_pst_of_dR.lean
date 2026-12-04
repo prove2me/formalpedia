@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7f.Thm_GlobalTheory_ConjGal_pst_of_dR
 -- name    : GlobalTheory.ConjGal.pst_of_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:13:49.863587+00:00
 -- url     : https://prove2.me/theorems/9c7f4f3f-5292-582b-a9ca-9eea868a4c20

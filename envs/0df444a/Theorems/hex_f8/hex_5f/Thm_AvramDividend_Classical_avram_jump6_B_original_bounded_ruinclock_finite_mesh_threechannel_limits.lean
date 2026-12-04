@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5f.Thm_AvramDividend_Classical_avram_jump6_B_original_bounded_ruinclock_finite_mesh_threechannel_limits
 -- name    : AvramDividend.Classical.avram_jump6_B_original_bounded_ruinclock_finite_mesh_threechannel_limits
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T12:32:03.853666+00:00
 -- url     : https://prove2.me/theorems/f85f4eb6-b0ab-42f5-9196-c2331aec3d7e

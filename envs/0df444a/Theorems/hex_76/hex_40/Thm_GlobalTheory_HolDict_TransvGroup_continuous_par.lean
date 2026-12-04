@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_40.Thm_GlobalTheory_HolDict_TransvGroup_continuous_par
 -- name    : GlobalTheory.HolDict.TransvGroup.continuous_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:21.886623+00:00
 -- url     : https://prove2.me/theorems/7640dd16-58fc-5af0-abb7-eaf78885f459

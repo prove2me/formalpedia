@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_68.Thm_GroundTheory_Arith_SchemeCoh_RelSerre_inv_restrictT_fst
 -- name    : GroundTheory.Arith.SchemeCoh.RelSerre.inv_restrictT_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:26.577779+00:00
 -- url     : https://prove2.me/theorems/65685726-5716-518a-957e-230c9abfcb85

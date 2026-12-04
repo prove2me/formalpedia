@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e9.Thm_ReciprocityTheory_ChartRestriction_DS_DecInf_pmProp_succ_of_gap
 -- name    : ReciprocityTheory.ChartRestriction.DS.DecInf.pmProp_succ_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:11:11.78567+00:00
 -- url     : https://prove2.me/theorems/29e9f693-1c7e-5ffe-be39-d2726262228e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_38.Thm_GlobalTheory_FunObj_GivenAdm_isPath_givenPath
 -- name    : GlobalTheory.FunObj.GivenAdm.isPath_givenPath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:21.556041+00:00
 -- url     : https://prove2.me/theorems/f638e004-991d-59f8-800a-86b3960677c5

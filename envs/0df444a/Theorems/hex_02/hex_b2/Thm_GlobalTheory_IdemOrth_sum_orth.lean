@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_GlobalTheory_IdemOrth_sum_orth
 -- name    : GlobalTheory.IdemOrth.sum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:32.674955+00:00
 -- url     : https://prove2.me/theorems/02b29826-c9e0-5a2a-aad3-b40e95fb7b82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_60.Thm_GlobalTheory_LiftDatComb_conjI_eq_comap
 -- name    : GlobalTheory.LiftDatComb.conjI_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:57.312099+00:00
 -- url     : https://prove2.me/theorems/6960df1a-971b-5496-847a-7d27ccb21f51

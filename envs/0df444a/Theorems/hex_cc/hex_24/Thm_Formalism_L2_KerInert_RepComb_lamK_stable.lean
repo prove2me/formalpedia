@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_24.Thm_Formalism_L2_KerInert_RepComb_lamK_stable
 -- name    : Formalism.L2.KerInert.RepComb.lamK_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:36.07979+00:00
 -- url     : https://prove2.me/theorems/cc2483ae-4284-5f47-ba23-00e8a5dc3aeb

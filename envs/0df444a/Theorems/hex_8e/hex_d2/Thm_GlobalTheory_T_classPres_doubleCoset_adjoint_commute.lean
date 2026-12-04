@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d2.Thm_GlobalTheory_T_classPres_doubleCoset_adjoint_commute
 -- name    : GlobalTheory.T.classPres_doubleCoset_adjoint_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:44:46.85215+00:00
 -- url     : https://prove2.me/theorems/8ed2a42f-deb5-5499-b4dd-5449f031daea

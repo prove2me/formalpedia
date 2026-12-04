@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f7.Thm_GlobalTheory_KJInf_lft_rename_unit
 -- name    : GlobalTheory.KJInf.lft_rename_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:03.040391+00:00
 -- url     : https://prove2.me/theorems/bcf7a60d-b8f8-57a5-a776-57d0057da5c7

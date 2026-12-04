@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_75.Thm_GlobalTheory_KFixIrr_EvenStepTens_tprod_mem_chi
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.tprod_mem_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:02.355391+00:00
 -- url     : https://prove2.me/theorems/e875443b-5669-53e1-ba42-475aa7dcd3d6

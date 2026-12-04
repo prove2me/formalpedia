@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f0.Thm_GlobalTheory_T_thetaLevel_iso_unique_of_dense_common_fibres
 -- name    : GlobalTheory.T.thetaLevel_iso_unique_of_dense_common_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:02:48.770318+00:00
 -- url     : https://prove2.me/theorems/77f001ec-4e8b-532b-907b-d39a0147bb99

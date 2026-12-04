@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9a.Thm_GroundTheory_Global_HeckeCharacter_continuedLFunction_eq
 -- name    : GroundTheory.Global.HeckeCharacter.continuedLFunction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:58:01.783993+00:00
 -- url     : https://prove2.me/theorems/4d9a4f5c-cd1f-5736-95c6-1d9d9b8e89d9

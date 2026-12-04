@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e2.Thm_GlobalTheory_NonDomVanish_map_mul_alg
 -- name    : GlobalTheory.NonDomVanish.map_mul_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:59.737895+00:00
 -- url     : https://prove2.me/theorems/e4e2b4f0-96dd-5bb5-b469-18dcb86868c2

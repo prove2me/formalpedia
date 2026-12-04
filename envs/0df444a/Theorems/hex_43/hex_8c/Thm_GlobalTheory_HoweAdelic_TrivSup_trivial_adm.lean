@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8c.Thm_GlobalTheory_HoweAdelic_TrivSup_trivial_adm
 -- name    : GlobalTheory.HoweAdelic.TrivSup.trivial_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:38.8245+00:00
 -- url     : https://prove2.me/theorems/438c99e7-eb7c-5c9f-9e5a-91ef95919efb

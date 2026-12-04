@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_48.Thm_GlobalTheory_DvrDataCompare_exists_pull
 -- name    : GlobalTheory.DvrDataCompare.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:46:20.29902+00:00
 -- url     : https://prove2.me/theorems/9448f1cc-02ac-5079-a22e-3a398f7e36d1

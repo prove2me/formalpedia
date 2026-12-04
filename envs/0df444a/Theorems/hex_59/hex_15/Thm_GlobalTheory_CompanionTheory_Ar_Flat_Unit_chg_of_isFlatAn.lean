@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Unit_chg_of_isFlatAn
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Unit.chg_of_isFlatAn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:05.215195+00:00
 -- url     : https://prove2.me/theorems/5915d2e1-11f7-5922-b596-2c33a3b84bb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_59.Thm_GlobalTheory_WeightProbe_exists_symLift_top
 -- name    : GlobalTheory.WeightProbe.exists_symLift_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:54.996348+00:00
 -- url     : https://prove2.me/theorems/5859f6d0-4eb2-5306-a90a-ab78faf5831c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bc.Thm_Formalism_L2_GenusGluing_Gen_idempotentIntegral_holds
 -- name    : Formalism.L2.GenusGluing.Gen.idempotentIntegral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:40.901494+00:00
 -- url     : https://prove2.me/theorems/e7bce8b0-2b3c-5944-a4db-838f5bf292dc

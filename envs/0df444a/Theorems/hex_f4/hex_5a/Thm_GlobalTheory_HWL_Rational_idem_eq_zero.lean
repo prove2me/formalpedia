@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5a.Thm_GlobalTheory_HWL_Rational_idem_eq_zero
 -- name    : GlobalTheory.HWL.Rational.idem_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:12:20.878513+00:00
 -- url     : https://prove2.me/theorems/f45ac496-c41f-515b-9a52-1831376da14e

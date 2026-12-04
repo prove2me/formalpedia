@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d4.Thm_LefebvreLemmas_graph_triangle_free_adj_degree_sum
 -- name    : LefebvreLemmas.graph_triangle_free_adj_degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:43.286482+00:00
 -- url     : https://prove2.me/theorems/c2d44afa-eb71-5143-ba5c-94742f33972b

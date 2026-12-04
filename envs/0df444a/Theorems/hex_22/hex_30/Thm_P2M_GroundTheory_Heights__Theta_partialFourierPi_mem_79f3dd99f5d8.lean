@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_30.Thm_P2M_GroundTheory_Heights__Theta_partialFourierPi_mem_79f3dd99f5d8
 -- name    : P2M_GroundTheory_Heights__Theta_partialFourierPi_mem_79f3dd99f5d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:00:59.178009+00:00
 -- url     : https://prove2.me/theorems/2230d7f0-da6f-561a-925d-7228bf9a9a1d

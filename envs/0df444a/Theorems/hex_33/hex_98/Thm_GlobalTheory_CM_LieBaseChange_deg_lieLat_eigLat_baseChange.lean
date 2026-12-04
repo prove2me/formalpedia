@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_98.Thm_GlobalTheory_CM_LieBaseChange_deg_lieLat_eigLat_baseChange
 -- name    : GlobalTheory.CM.LieBaseChange.deg_lieLat_eigLat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:37:25.370223+00:00
 -- url     : https://prove2.me/theorems/33984f8d-a3b7-5a61-b9aa-1a58bfa54e37

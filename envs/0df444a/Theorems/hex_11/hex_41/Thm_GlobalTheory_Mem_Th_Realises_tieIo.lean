@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_41.Thm_GlobalTheory_Mem_Th_Realises_tieIo
 -- name    : GlobalTheory.Mem.Th.Realises.tieIo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:06.608313+00:00
 -- url     : https://prove2.me/theorems/1141a914-cf29-5330-92c4-32f49f4e1f15

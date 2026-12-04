@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1d.Thm_GlobalTheory_QLog_LogLin_map_threeGroupsSecondVariables
 -- name    : GlobalTheory.QLog.LogLin.map_threeGroupsSecondVariables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:39.24947+00:00
 -- url     : https://prove2.me/theorems/431d7398-89b8-5c1b-88f3-1959ef4372ce

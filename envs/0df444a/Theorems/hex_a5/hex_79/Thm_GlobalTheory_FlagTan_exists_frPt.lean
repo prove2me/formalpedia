@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_79.Thm_GlobalTheory_FlagTan_exists_frPt
 -- name    : GlobalTheory.FlagTan.exists_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:44:33.68784+00:00
 -- url     : https://prove2.me/theorems/a579978b-900b-524f-8010-1ac169fbc5da

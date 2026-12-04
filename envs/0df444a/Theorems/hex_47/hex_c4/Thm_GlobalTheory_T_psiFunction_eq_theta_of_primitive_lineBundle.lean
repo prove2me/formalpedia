@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c4.Thm_GlobalTheory_T_psiFunction_eq_theta_of_primitive_lineBundle
 -- name    : GlobalTheory.T.psiFunction_eq_theta_of_primitive_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:14.866416+00:00
 -- url     : https://prove2.me/theorems/47c46a4c-e23a-5579-84be-022f94b42ec5

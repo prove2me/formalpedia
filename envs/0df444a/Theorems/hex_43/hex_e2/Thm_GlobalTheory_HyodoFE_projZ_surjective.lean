@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e2.Thm_GlobalTheory_HyodoFE_projZ_surjective
 -- name    : GlobalTheory.HyodoFE.projZ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:07.43259+00:00
 -- url     : https://prove2.me/theorems/43e210cc-bcdb-5f76-acf1-ed6ff95b0672

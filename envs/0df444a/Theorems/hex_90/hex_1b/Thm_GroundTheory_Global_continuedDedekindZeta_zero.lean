@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1b.Thm_GroundTheory_Global_continuedDedekindZeta_zero
 -- name    : GroundTheory.Global.continuedDedekindZeta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:00:02.262663+00:00
 -- url     : https://prove2.me/theorems/901b7770-64d8-51c9-ab61-3d593b1ab0b3

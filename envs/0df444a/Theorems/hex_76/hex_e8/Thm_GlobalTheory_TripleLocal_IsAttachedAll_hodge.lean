@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e8.Thm_GlobalTheory_TripleLocal_IsAttachedAll_hodge
 -- name    : GlobalTheory.TripleLocal.IsAttachedAll.hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:13:05.02795+00:00
 -- url     : https://prove2.me/theorems/76e8ec20-ef37-512c-a428-84eb68fc03e2

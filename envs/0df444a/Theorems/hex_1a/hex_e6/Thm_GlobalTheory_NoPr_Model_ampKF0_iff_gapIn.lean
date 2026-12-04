@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e6.Thm_GlobalTheory_NoPr_Model_ampKF0_iff_gapIn
 -- name    : GlobalTheory.NoPr.Model.ampKF0_iff_gapIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:45.219557+00:00
 -- url     : https://prove2.me/theorems/1ae618f5-9cd7-5b47-9e74-4ed4990915fe

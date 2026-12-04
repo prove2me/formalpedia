@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a1.Thm_GlobalTheory_Pst_EnlargeCoeff_charPol_wdPst_enlarge
 -- name    : GlobalTheory.Pst.EnlargeCoeff.charPol_wdPst_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:34:24.448561+00:00
 -- url     : https://prove2.me/theorems/19a10de3-50b2-5f64-afb4-38db425e294a

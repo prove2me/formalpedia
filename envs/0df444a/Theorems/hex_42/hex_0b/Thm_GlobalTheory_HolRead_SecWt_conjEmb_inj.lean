@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0b.Thm_GlobalTheory_HolRead_SecWt_conjEmb_inj
 -- name    : GlobalTheory.HolRead.SecWt.conjEmb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:29.305182+00:00
 -- url     : https://prove2.me/theorems/420b92e6-d731-580e-9687-d46e648c4e15

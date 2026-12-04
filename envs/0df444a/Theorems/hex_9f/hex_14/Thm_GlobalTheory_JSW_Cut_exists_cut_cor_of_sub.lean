@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_14.Thm_GlobalTheory_JSW_Cut_exists_cut_cor_of_sub
 -- name    : GlobalTheory.JSW.Cut.exists_cut_cor_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:07.528124+00:00
 -- url     : https://prove2.me/theorems/9f14b404-f50c-5e1c-8782-e263c0b40f68

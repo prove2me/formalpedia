@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8c.Thm_GlobalTheory_keyFormulaPow_and_keyDegree
 -- name    : GlobalTheory.keyFormulaPow_and_keyDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:43:57.772154+00:00
 -- url     : https://prove2.me/theorems/d08ca627-b9d0-5b90-96ad-458ec870ea8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_11.Thm_GlobalTheory_IntegralDenom_exists_denom_not_mem
 -- name    : GlobalTheory.IntegralDenom.exists_denom_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:06.421533+00:00
 -- url     : https://prove2.me/theorems/aa11f702-aca9-581c-90ae-b5559d05f24c

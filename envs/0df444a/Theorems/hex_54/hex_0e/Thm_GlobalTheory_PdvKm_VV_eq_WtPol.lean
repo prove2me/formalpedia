@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_GlobalTheory_PdvKm_VV_eq_WtPol
 -- name    : GlobalTheory.PdvKm.VV_eq_WtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:09:03.182153+00:00
 -- url     : https://prove2.me/theorems/540e2275-520e-5304-8728-f008e04c099a

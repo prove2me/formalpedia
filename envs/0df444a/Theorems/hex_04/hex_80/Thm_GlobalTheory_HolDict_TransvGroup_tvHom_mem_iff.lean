@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_80.Thm_GlobalTheory_HolDict_TransvGroup_tvHom_mem_iff
 -- name    : GlobalTheory.HolDict.TransvGroup.tvHom_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:20.243038+00:00
 -- url     : https://prove2.me/theorems/04807916-5fb4-5054-bbd9-46763ae21178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5f.Thm_ReciprocityTheory_ChartRestriction_G_H1_commIsOf_move
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T13:24:12.058799+00:00
 -- url     : https://prove2.me/theorems/525f6060-691e-4e52-a9c5-910574c25c79

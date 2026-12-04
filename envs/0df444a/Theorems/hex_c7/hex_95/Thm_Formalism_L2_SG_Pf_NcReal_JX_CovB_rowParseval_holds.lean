@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_95.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_rowParseval_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.rowParseval_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:24.246956+00:00
 -- url     : https://prove2.me/theorems/c795fe6a-3250-54b2-8cbd-dca8ad11514f

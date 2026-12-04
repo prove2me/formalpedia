@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1e.Thm_GlobalTheory_ConjGal_jumps_conj
 -- name    : GlobalTheory.ConjGal.jumps_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:53:28.492265+00:00
 -- url     : https://prove2.me/theorems/021e2d39-ef1c-5c5a-88aa-6fb79d64520b

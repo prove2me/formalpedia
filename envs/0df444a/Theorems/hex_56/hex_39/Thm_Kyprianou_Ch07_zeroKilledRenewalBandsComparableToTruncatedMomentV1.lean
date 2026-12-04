@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_39.Thm_Kyprianou_Ch07_zeroKilledRenewalBandsComparableToTruncatedMomentV1
 -- name    : Kyprianou.Ch07.zeroKilledRenewalBandsComparableToTruncatedMomentV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:23:04.821733+00:00
 -- url     : https://prove2.me/theorems/5639f9a3-ca88-5c8c-9f03-e030910b0e8a

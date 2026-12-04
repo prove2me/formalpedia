@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_fsv_diff
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.fsv_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:17.70676+00:00
 -- url     : https://prove2.me/theorems/539cdbfa-e194-5cd7-9a64-6d6b8f896336

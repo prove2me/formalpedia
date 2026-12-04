@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_GlobalTheory_Hk3_locVac_rel_map
 -- name    : GlobalTheory.Hk3.locVac_rel_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:35.090854+00:00
 -- url     : https://prove2.me/theorems/1054fb71-bd50-54d0-909c-27ed627f123b

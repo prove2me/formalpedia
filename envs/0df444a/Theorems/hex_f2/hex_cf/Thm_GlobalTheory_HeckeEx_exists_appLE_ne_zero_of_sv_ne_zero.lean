@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_GlobalTheory_HeckeEx_exists_appLE_ne_zero_of_sv_ne_zero
 -- name    : GlobalTheory.HeckeEx.exists_appLE_ne_zero_of_sv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:16:32.676795+00:00
 -- url     : https://prove2.me/theorems/f2cf3731-ec9f-5b57-a549-1bf218b9ae0f

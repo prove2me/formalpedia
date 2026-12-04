@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_GlobalTheory_FrameTransport_suppF_iff
 -- name    : GlobalTheory.FrameTransport.suppF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:05:02.483302+00:00
 -- url     : https://prove2.me/theorems/4fe1b578-cd07-5aa9-914c-47d7fc548b4f

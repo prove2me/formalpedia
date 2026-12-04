@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e4.Thm_GlobalTheory_DetNorm_adele_quad
 -- name    : GlobalTheory.DetNorm.adele_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:27:55.823678+00:00
 -- url     : https://prove2.me/theorems/5ce40c08-f905-5f5d-9cbe-9ec00a5e4cb3

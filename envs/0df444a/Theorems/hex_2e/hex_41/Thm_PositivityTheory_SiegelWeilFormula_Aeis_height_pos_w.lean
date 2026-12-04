@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_PositivityTheory_SiegelWeilFormula_Aeis_height_pos_w
 -- name    : PositivityTheory.SiegelWeilFormula.Aeis.height_pos_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:10.391489+00:00
 -- url     : https://prove2.me/theorems/2e416eff-537c-525d-a1dc-e59b6cf53777

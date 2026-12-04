@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_eb.Thm_GlobalTheory_PMon_ResIndep_fr_bijective
 -- name    : GlobalTheory.PMon.ResIndep.fr_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:35.501325+00:00
 -- url     : https://prove2.me/theorems/f1ebf785-fc57-559f-97b7-6ab2cd4011e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c8.Thm_GlobalTheory_CompanionTheory_BetaFil_smul_fil
 -- name    : GlobalTheory.CompanionTheory.BetaFil.smul_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:13.755275+00:00
 -- url     : https://prove2.me/theorems/7dc8636f-3c0b-537b-b90c-c9b046b6f1ab

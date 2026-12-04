@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutSE_seven_derivatives_of_word_operator
 -- name    : Formalism.FourierDecayAlt.P.CutSE.seven_derivatives_of_word_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:55.126953+00:00
 -- url     : https://prove2.me/theorems/8cb718f7-7d18-5fc2-a693-c3f6d7ff94bf

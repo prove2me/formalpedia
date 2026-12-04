@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_99.Thm_GlobalTheory_FockConj_dRho_negSp_star
 -- name    : GlobalTheory.FockConj.dRho_negSp_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:51:47.802252+00:00
 -- url     : https://prove2.me/theorems/2299d6b4-52f1-5714-8bee-aa92b049b5d7

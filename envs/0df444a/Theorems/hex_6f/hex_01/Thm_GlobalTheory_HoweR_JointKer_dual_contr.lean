@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_01.Thm_GlobalTheory_HoweR_JointKer_dual_contr
 -- name    : GlobalTheory.HoweR.JointKer.dual_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:18.508827+00:00
 -- url     : https://prove2.me/theorems/6f01c2fa-1927-59f9-a89a-28143bed8f02

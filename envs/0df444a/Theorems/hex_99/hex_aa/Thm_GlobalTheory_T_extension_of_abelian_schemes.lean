@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_aa.Thm_GlobalTheory_T_extension_of_abelian_schemes
 -- name    : GlobalTheory.T.extension_of_abelian_schemes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:47.948869+00:00
 -- url     : https://prove2.me/theorems/99aad0a9-f118-5080-8e0a-a18edda8b878

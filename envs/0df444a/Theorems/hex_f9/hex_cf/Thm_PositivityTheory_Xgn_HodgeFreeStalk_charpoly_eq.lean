@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cf.Thm_PositivityTheory_Xgn_HodgeFreeStalk_charpoly_eq
 -- name    : PositivityTheory.Xgn.HodgeFreeStalk.charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:05.431761+00:00
 -- url     : https://prove2.me/theorems/f9cfa69c-d232-5ace-bffe-472053ceb6f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e9.Thm_GlobalTheory_ExpImage_IntCoc_eq_zero_of_fil
 -- name    : GlobalTheory.ExpImage.IntCoc.eq_zero_of_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:19:05.983385+00:00
 -- url     : https://prove2.me/theorems/3de94371-8d8f-5d18-a9cc-17bb5f2d0e07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4a.Thm_GlobalTheory_CuspGeo_TrReal_trace_form_real_coord
 -- name    : GlobalTheory.CuspGeo.TrReal.trace_form_real_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:25:54.106108+00:00
 -- url     : https://prove2.me/theorems/fd4a2744-1264-508c-a6b0-4a2d4b332a11

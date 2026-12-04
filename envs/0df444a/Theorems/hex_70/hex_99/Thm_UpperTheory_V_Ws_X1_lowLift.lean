@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_99.Thm_UpperTheory_V_Ws_X1_lowLift
 -- name    : UpperTheory.V.Ws.X1.lowLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:41.069816+00:00
 -- url     : https://prove2.me/theorems/70996125-8019-56dd-a1d5-d385737c4a16

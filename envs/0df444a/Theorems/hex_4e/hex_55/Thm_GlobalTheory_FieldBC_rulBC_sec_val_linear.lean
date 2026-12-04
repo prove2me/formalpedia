@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_55.Thm_GlobalTheory_FieldBC_rulBC_sec_val_linear
 -- name    : GlobalTheory.FieldBC.rulBC_sec_val_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:24.5+00:00
 -- url     : https://prove2.me/theorems/4e55a5e2-2d8c-58f3-9d00-5eb091d414b9

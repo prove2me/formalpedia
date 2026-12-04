@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_19.Thm_GlobalTheory_Mem_CoordForms_exists_sqrt
 -- name    : GlobalTheory.Mem.CoordForms.exists_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:44.878971+00:00
 -- url     : https://prove2.me/theorems/f71921bc-f97b-569a-ba37-1b1e69290664

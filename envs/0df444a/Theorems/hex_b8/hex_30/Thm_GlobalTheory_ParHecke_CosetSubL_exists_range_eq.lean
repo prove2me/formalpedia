@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_GlobalTheory_ParHecke_CosetSubL_exists_range_eq
 -- name    : GlobalTheory.ParHecke.CosetSubL.exists_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:02.027679+00:00
 -- url     : https://prove2.me/theorems/b830a222-5eb6-5d00-a039-035500a12fd9

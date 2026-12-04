@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d8.Thm_GlobalTheory_Mem_SymFrameRed_wLf_eq
 -- name    : GlobalTheory.Mem.SymFrameRed.wLf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:59.808714+00:00
 -- url     : https://prove2.me/theorems/4ad84a3f-1a96-556d-91fe-181ebfa8fd53

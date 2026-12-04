@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0d.Thm_GroundTheory_Automorphic_GL2Classical_qExpansion_coeff_heckeCusp
 -- name    : GroundTheory.Automorphic.GL2Classical.qExpansion_coeff_heckeCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:40.240974+00:00
 -- url     : https://prove2.me/theorems/0e0dae03-5a75-5115-ba30-44185a1799ff

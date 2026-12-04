@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_27.Thm_GlobalTheory_InertiaPairs_sigmaOf_one
 -- name    : GlobalTheory.InertiaPairs.sigmaOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:32.545016+00:00
 -- url     : https://prove2.me/theorems/5a27946d-be11-5944-8c94-147cfa1cd9a9

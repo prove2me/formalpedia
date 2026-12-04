@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatB_pW_sum
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatB.pW_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:01.497712+00:00
 -- url     : https://prove2.me/theorems/65514a82-bba0-5645-adb4-24b564d019ce

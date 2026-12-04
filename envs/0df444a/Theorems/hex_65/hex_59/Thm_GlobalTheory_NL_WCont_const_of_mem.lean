@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_59.Thm_GlobalTheory_NL_WCont_const_of_mem
 -- name    : GlobalTheory.NL.WCont.const_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:19.477483+00:00
 -- url     : https://prove2.me/theorems/65598de6-c728-5402-a4d4-084a7f1a8e18

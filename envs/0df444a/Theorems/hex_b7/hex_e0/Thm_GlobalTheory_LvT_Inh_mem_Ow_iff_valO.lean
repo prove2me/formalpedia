@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e0.Thm_GlobalTheory_LvT_Inh_mem_Ow_iff_valO
 -- name    : GlobalTheory.LvT.Inh.mem_Ow_iff_valO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:16:58.283075+00:00
 -- url     : https://prove2.me/theorems/b7e06cb5-7274-5596-af4f-47ae2d1c9d5f

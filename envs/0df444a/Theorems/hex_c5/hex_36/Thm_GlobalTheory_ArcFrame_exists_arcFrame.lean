@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_36.Thm_GlobalTheory_ArcFrame_exists_arcFrame
 -- name    : GlobalTheory.ArcFrame.exists_arcFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:53:59.76511+00:00
 -- url     : https://prove2.me/theorems/c536146e-5106-5229-8cf5-0496e5d5bdde

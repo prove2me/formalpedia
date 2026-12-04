@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4a.Thm_LefebvreLemmas_comb_exists_ne_degree_eq
 -- name    : LefebvreLemmas.comb_exists_ne_degree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:24.599487+00:00
 -- url     : https://prove2.me/theorems/684ab6ad-9bf3-5421-a66b-d2af07578e36

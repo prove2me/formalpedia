@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_15.Thm_GlobalTheory_ConstRatio_ratio_mem_range
 -- name    : GlobalTheory.ConstRatio.ratio_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:25:24.849218+00:00
 -- url     : https://prove2.me/theorems/561553db-c844-5de8-b3c7-84663af0c97a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8f.Thm_GlobalTheory_HL_ThetaG_resChar_eq_of_mem
 -- name    : GlobalTheory.HL.ThetaG.resChar_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:11.626625+00:00
 -- url     : https://prove2.me/theorems/6f8f8083-ad72-5bbf-b0e1-81236802c704

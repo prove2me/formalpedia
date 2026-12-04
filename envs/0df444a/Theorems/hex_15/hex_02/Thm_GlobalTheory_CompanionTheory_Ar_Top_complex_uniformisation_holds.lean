@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_Top_complex_uniformisation_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.complex_uniformisation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:45.480039+00:00
 -- url     : https://prove2.me/theorems/150236d4-4d34-51d0-bb22-df5a63c7b5b6

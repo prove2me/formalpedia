@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ae.Thm_PositivityTheory_Rg_Rs_PExpFin_kl_translate
 -- name    : PositivityTheory.Rg.Rs.PExpFin.kl_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:56.602992+00:00
 -- url     : https://prove2.me/theorems/33aeb773-7df7-5b98-bdd5-74be2521bc1c

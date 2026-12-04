@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fb.Thm_GlobalTheory_Mem_R3_DefLatBC_range_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.range_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:22.078345+00:00
 -- url     : https://prove2.me/theorems/45fb8555-6ccb-5ad1-a1a6-fb75cbd4ed2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1e.Thm_P2M_Formalism_L2_SG_Pf_TupGlobApprox_cP__cP_d666847770d2
 -- name    : P2M_Formalism_L2_SG_Pf_TupGlobApprox_cP__cP_d666847770d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:54:31.840686+00:00
 -- url     : https://prove2.me/theorems/b01e06d5-7635-59c2-b2d9-5c5c791a52e0

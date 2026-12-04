@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_GlobalTheory_Katz_CoefChange_map_inR
 -- name    : GlobalTheory.Katz.CoefChange.map_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:18:39.434886+00:00
 -- url     : https://prove2.me/theorems/aa5f00d5-b31a-52db-8b0a-b40c28041729

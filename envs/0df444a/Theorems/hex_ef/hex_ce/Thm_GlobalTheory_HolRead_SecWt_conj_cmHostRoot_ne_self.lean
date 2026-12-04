@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ce.Thm_GlobalTheory_HolRead_SecWt_conj_cmHostRoot_ne_self
 -- name    : GlobalTheory.HolRead.SecWt.conj_cmHostRoot_ne_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:17.172008+00:00
 -- url     : https://prove2.me/theorems/efce3d1e-8ffa-5191-94ff-b25d998731f5

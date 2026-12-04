@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9b.Thm_GlobalTheory_GoodFree_good_of_vector_row
 -- name    : GlobalTheory.GoodFree.good_of_vector_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:07:00.083816+00:00
 -- url     : https://prove2.me/theorems/589bcb99-a535-5e0b-9a37-b951d47e3325

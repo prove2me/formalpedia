@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_46.Thm_ReciprocityTheory_ChartRestriction_G_DVR_ValuationAtUnit_valAt0_unique
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.ValuationAtUnit.valAt0_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:07:03.939815+00:00
 -- url     : https://prove2.me/theorems/c346ab09-6edc-5c93-a3ab-0f3095af1837

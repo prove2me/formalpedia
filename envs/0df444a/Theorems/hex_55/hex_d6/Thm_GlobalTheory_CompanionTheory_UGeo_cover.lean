@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d6.Thm_GlobalTheory_CompanionTheory_UGeo_cover
 -- name    : GlobalTheory.CompanionTheory.UGeo.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:08:34.489694+00:00
 -- url     : https://prove2.me/theorems/55d6722d-3f4d-5967-babd-a1aec4fbb2fc

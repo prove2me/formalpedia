@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c1.Thm_UpperTheory_V_Ws_X1_obCoc
 -- name    : UpperTheory.V.Ws.X1.obCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:36.218241+00:00
 -- url     : https://prove2.me/theorems/89c14d63-2677-55ea-bb3c-8e325ffaf54e

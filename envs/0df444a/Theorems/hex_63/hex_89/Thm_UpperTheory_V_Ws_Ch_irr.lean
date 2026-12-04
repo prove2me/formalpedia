@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_89.Thm_UpperTheory_V_Ws_Ch_irr
 -- name    : UpperTheory.V.Ws.Ch.irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:15.334929+00:00
 -- url     : https://prove2.me/theorems/63894a4e-f22c-5bac-8eaa-af4077f6c1e6

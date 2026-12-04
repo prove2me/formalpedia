@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d6.Thm_Formalism_L2_KerInert_WAP_one_notMem
 -- name    : Formalism.L2.KerInert.WAP.one_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:49.810839+00:00
 -- url     : https://prove2.me/theorems/01d6678a-26ee-5488-8123-54018c1b4014

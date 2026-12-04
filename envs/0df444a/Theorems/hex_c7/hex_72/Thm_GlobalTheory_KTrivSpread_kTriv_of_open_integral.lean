@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_72.Thm_GlobalTheory_KTrivSpread_kTriv_of_open_integral
 -- name    : GlobalTheory.KTrivSpread.kTriv_of_open_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:21:35.350969+00:00
 -- url     : https://prove2.me/theorems/c7725962-1b5e-53a8-8f6b-e2bbceb5e6fa

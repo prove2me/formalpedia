@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ab.Thm_GroundTheory_Global_normOneClassMeasure_univ_toReal_eq_classNumber
 -- name    : GroundTheory.Global.normOneClassMeasure_univ_toReal_eq_classNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:42.663321+00:00
 -- url     : https://prove2.me/theorems/dfab3f55-27c1-5ffb-b0e8-a04f2606ba1c

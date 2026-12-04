@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2a.Thm_Formalism_FourierDecayAlt_Final_d_levelZero
 -- name    : Formalism.FourierDecayAlt.Final.d_levelZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:07:26.117317+00:00
 -- url     : https://prove2.me/theorems/5b2a3b9a-96ee-5302-9c9b-f07bd9999f8b

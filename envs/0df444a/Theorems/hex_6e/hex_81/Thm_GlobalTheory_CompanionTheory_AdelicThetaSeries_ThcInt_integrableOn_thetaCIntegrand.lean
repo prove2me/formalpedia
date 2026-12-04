@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_81.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_ThcInt_integrableOn_thetaCIntegrand
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.ThcInt.integrableOn_thetaCIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:12.141396+00:00
 -- url     : https://prove2.me/theorems/6e81e507-3cbb-5cdc-b0f9-eeaa08a5e743

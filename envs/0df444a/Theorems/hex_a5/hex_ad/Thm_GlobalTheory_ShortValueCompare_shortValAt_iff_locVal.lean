@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ad.Thm_GlobalTheory_ShortValueCompare_shortValAt_iff_locVal
 -- name    : GlobalTheory.ShortValueCompare.shortValAt_iff_locVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:47.179151+00:00
 -- url     : https://prove2.me/theorems/a5adb09a-cf23-5767-bf3f-ac7fea058c7e

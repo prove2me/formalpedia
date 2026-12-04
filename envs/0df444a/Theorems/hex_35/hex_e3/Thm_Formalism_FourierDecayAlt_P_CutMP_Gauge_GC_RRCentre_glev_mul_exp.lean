@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRCentre_glev_mul_exp
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRCentre.glev_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:54.489479+00:00
 -- url     : https://prove2.me/theorems/35e381d6-7389-5f85-a085-f1ea19242ea5

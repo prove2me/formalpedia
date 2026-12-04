@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c3.Thm_GlobalTheory_FrameAssemble_assemble
 -- name    : GlobalTheory.FrameAssemble.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:32.104479+00:00
 -- url     : https://prove2.me/theorems/6fc32474-08a2-58eb-bfc5-16b53c1b2a77

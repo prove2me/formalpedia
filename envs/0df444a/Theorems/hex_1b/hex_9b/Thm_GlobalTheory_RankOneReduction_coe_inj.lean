@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9b.Thm_GlobalTheory_RankOneReduction_coe_inj
 -- name    : GlobalTheory.RankOneReduction.coe_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:56:58.186579+00:00
 -- url     : https://prove2.me/theorems/1b9b4794-1ff1-55a3-8ae9-6c22bb0f465f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2a.Thm_GlobalTheory_FieldBC_rulBC_cusp
 -- name    : GlobalTheory.FieldBC.rulBC_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:28.111491+00:00
 -- url     : https://prove2.me/theorems/942ae2cc-bb8d-5881-82b8-5c4c1df1a6ba

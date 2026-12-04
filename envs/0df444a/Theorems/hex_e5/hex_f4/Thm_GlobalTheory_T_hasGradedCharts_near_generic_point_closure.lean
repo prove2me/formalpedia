@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f4.Thm_GlobalTheory_T_hasGradedCharts_near_generic_point_closure
 -- name    : GlobalTheory.T.hasGradedCharts_near_generic_point_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:44:27.099475+00:00
 -- url     : https://prove2.me/theorems/e5f41cd3-286c-5b93-abb0-54e05904d803

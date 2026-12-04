@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_62.Thm_GlobalTheory_AdIsom_cpt_idem_ne
 -- name    : GlobalTheory.AdIsom.cpt_idem_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:42.756721+00:00
 -- url     : https://prove2.me/theorems/3d6221bd-9efe-581b-8c0d-f0fb14f06d30

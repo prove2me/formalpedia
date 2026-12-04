@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f7.Thm_GlobalTheory_PDivGroup_IdemSplit_baseChangeMap_zero
 -- name    : GlobalTheory.PDivGroup.IdemSplit.baseChangeMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:30.960098+00:00
 -- url     : https://prove2.me/theorems/c5f7392e-b4f0-591c-9434-263a59b06798

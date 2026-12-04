@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_70.Thm_GlobalTheory_EqOffSplitOfSplit_isSplit_conj
 -- name    : GlobalTheory.EqOffSplitOfSplit.isSplit_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:23:24.702602+00:00
 -- url     : https://prove2.me/theorems/e47072f2-b5a9-54f5-ae16-91a428c918f0

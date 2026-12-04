@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ec.Thm_Formalism_L2_SG_Pf_TupGlobApprox_ent_mulb
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.ent_mulb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:11.897017+00:00
 -- url     : https://prove2.me/theorems/5bec9548-5faa-5ef4-92fc-530931c31c43

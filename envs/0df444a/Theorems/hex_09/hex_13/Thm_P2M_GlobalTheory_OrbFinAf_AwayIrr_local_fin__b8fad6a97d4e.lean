@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_13.Thm_P2M_GlobalTheory_OrbFinAf_AwayIrr_local_fin__b8fad6a97d4e
 -- name    : P2M_GlobalTheory_OrbFinAf_AwayIrr_local_fin__b8fad6a97d4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:30:03.457669+00:00
 -- url     : https://prove2.me/theorems/09130894-097f-5a81-b25d-259817c93655

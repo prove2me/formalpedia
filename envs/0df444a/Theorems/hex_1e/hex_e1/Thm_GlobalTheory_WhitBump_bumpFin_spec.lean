@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e1.Thm_GlobalTheory_WhitBump_bumpFin_spec
 -- name    : GlobalTheory.WhitBump.bumpFin_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:29.970581+00:00
 -- url     : https://prove2.me/theorems/1ee1f797-36c4-53ec-8ac8-ed55faa3d81b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2b.Thm_GlobalTheory_Pass_LocDualU_dualLatLe_of
 -- name    : GlobalTheory.Pass.LocDualU.dualLatLe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:34.981189+00:00
 -- url     : https://prove2.me/theorems/482b4a28-cf87-5df2-8b23-4299de61cbe5

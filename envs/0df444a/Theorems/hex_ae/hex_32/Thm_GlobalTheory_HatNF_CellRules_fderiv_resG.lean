@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_32.Thm_GlobalTheory_HatNF_CellRules_fderiv_resG
 -- name    : GlobalTheory.HatNF.CellRules.fderiv_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:30.998709+00:00
 -- url     : https://prove2.me/theorems/ae323cd8-bb35-50c0-b5a4-7a354193e24a

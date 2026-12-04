@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_dd.Thm_GlobalTheory_Ex_OneGen_thG_val_of_prim
 -- name    : GlobalTheory.Ex.OneGen.thG_val_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:07.124156+00:00
 -- url     : https://prove2.me/theorems/00ddab67-dd18-5590-8ee6-45470743704a

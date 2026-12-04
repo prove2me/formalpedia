@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_eb.Thm_Formalism_L2_KerInert_OrthonormalJets_ortho_push
 -- name    : Formalism.L2.KerInert.OrthonormalJets.ortho_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:01.451614+00:00
 -- url     : https://prove2.me/theorems/edeb780c-790e-5bf6-8011-fabd7cc0ae89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_68.Thm_GlobalTheory_FinZeta_LevelOff_redFn_eq_one_of_proj
 -- name    : GlobalTheory.FinZeta.LevelOff.redFn_eq_one_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:22:01.023328+00:00
 -- url     : https://prove2.me/theorems/f068b488-efba-5efd-81b9-a99313112519

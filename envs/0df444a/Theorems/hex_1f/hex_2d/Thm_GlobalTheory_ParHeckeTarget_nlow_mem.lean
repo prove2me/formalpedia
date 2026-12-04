@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2d.Thm_GlobalTheory_ParHeckeTarget_nlow_mem
 -- name    : GlobalTheory.ParHeckeTarget.nlow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:30.889368+00:00
 -- url     : https://prove2.me/theorems/1f2dfa8d-9a73-5474-9416-c83b7bdad4f9

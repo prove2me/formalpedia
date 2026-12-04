@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d7.Thm_UpperTheory_V_Ws_sxGradD
 -- name    : UpperTheory.V.Ws.sxGradD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:14.055487+00:00
 -- url     : https://prove2.me/theorems/4ad78eaf-f899-5b0d-9551-3a2e115b0369

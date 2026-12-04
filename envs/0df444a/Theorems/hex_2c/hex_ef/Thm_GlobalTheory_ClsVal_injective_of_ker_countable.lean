@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ef.Thm_GlobalTheory_ClsVal_injective_of_ker_countable
 -- name    : GlobalTheory.ClsVal.injective_of_ker_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:09.802654+00:00
 -- url     : https://prove2.me/theorems/2cef4b88-32ca-58b1-a9e4-1bc38c1a8fb0

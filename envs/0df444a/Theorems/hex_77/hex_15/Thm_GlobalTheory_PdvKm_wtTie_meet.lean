@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_GlobalTheory_PdvKm_wtTie_meet
 -- name    : GlobalTheory.PdvKm.wtTie_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:53.150403+00:00
 -- url     : https://prove2.me/theorems/7715eee1-4640-5913-af1a-48306d6f675a

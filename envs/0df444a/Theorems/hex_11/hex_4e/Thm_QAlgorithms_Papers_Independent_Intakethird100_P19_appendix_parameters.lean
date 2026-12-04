@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4e.Thm_QAlgorithms_Papers_Independent_Intakethird100_P19_appendix_parameters
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P19.appendix_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:49:58.14519+00:00
 -- url     : https://prove2.me/theorems/114e28cf-4633-456a-a2ba-74578b31cdaf

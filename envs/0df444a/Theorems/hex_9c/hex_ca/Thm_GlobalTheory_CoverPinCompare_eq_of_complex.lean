@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ca.Thm_GlobalTheory_CoverPinCompare_eq_of_complex
 -- name    : GlobalTheory.CoverPinCompare.eq_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:06:16.241019+00:00
 -- url     : https://prove2.me/theorems/9cca6af4-ec10-5a1b-9411-1ac4fa71dec6

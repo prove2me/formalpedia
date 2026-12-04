@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_99.Thm_GlobalTheory_PMon_CrisPlus_plus_props
 -- name    : GlobalTheory.PMon.CrisPlus.plus_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:11:01.05993+00:00
 -- url     : https://prove2.me/theorems/c39921aa-fa1a-50e1-b3a0-c61fc53318ff

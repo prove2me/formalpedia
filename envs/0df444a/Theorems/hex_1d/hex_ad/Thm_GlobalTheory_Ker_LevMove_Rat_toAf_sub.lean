@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ad.Thm_GlobalTheory_Ker_LevMove_Rat_toAf_sub
 -- name    : GlobalTheory.Ker.LevMove.Rat.toAf_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:32.367905+00:00
 -- url     : https://prove2.me/theorems/1dadd2ca-ad1d-59de-8378-daa01aa46e00

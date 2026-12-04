@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b6.Thm_GlobalTheory_Hk3Split_splitLab_pairwise
 -- name    : GlobalTheory.Hk3Split.splitLab_pairwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:14.169533+00:00
 -- url     : https://prove2.me/theorems/63b66557-cadf-5768-9e44-01b4dae232a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_84.Thm_GlobalTheory_ZM_UnivProp_exists_thetaMap
 -- name    : GlobalTheory.ZM.UnivProp.exists_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:06.290502+00:00
 -- url     : https://prove2.me/theorems/52847560-382c-5cd7-8105-3b3d063414b3

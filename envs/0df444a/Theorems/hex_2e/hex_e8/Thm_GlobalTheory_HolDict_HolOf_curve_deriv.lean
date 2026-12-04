@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e8.Thm_GlobalTheory_HolDict_HolOf_curve_deriv
 -- name    : GlobalTheory.HolDict.HolOf.curve_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:30.009363+00:00
 -- url     : https://prove2.me/theorems/2ee85838-8b19-5edb-b8e0-20037b5210e6

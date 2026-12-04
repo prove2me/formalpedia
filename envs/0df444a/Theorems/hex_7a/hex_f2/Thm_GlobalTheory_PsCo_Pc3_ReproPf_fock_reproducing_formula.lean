@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f2.Thm_GlobalTheory_PsCo_Pc3_ReproPf_fock_reproducing_formula
 -- name    : GlobalTheory.PsCo.Pc3.ReproPf.fock_reproducing_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:34.317866+00:00
 -- url     : https://prove2.me/theorems/7af29fbe-78aa-5958-9181-ce565d6402e3

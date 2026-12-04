@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_01.Thm_PI_VolStabS_cnt_at
 -- name    : PI.VolStabS.cnt_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:32.118926+00:00
 -- url     : https://prove2.me/theorems/3c0172f5-43fd-5e4d-85a9-677de9a2bef7

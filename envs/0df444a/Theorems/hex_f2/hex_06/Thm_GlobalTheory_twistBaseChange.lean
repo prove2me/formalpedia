@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_06.Thm_GlobalTheory_twistBaseChange
 -- name    : GlobalTheory.twistBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:30.514158+00:00
 -- url     : https://prove2.me/theorems/f20645c1-3ff9-53ae-a1d6-ab15764db1f6

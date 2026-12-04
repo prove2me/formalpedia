@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_75.Thm_GroundTheory_ProfCoh_subsingleton_cohomology_three_galUnits_open
 -- name    : GroundTheory.ProfCoh.subsingleton_cohomology_three_galUnits_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:48:55.628577+00:00
 -- url     : https://prove2.me/theorems/38754c4e-ce8c-59d1-bc1d-765242024f83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_16.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_pW_sum_e
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.pW_sum_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:07.661495+00:00
 -- url     : https://prove2.me/theorems/d5163016-0840-52e7-aff2-5356315311f2

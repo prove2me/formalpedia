@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_CompanionTheory_LocFinFilt_locFin
 -- name    : GlobalTheory.CompanionTheory.LocFinFilt.locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:02:17.408419+00:00
 -- url     : https://prove2.me/theorems/5ffeb2a3-34e7-558c-b34d-2e4407297211

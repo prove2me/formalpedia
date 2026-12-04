@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fb.Thm_GlobalTheory_ConjGal_wdPst_equiv
 -- name    : GlobalTheory.ConjGal.wdPst_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:14:13.272741+00:00
 -- url     : https://prove2.me/theorems/7ffb4f8c-a364-562a-a5ef-04af2ae3cc08

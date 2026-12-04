@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_75.Thm_Formalism_L2_SG_Pf_LocOrbCut_lowUni_cast
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.lowUni_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:50:41.74662+00:00
 -- url     : https://prove2.me/theorems/c775953e-beb2-5576-bb6d-5695d3c45bbe

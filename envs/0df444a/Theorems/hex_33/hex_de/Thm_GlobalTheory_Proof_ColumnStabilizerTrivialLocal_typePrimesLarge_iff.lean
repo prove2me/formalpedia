@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_de.Thm_GlobalTheory_Proof_ColumnStabilizerTrivialLocal_typePrimesLarge_iff
 -- name    : GlobalTheory.Proof.ColumnStabilizerTrivialLocal.typePrimesLarge_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:11.778596+00:00
 -- url     : https://prove2.me/theorems/33de1170-dd57-5b8d-8743-f6ceb49a5f43

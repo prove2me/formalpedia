@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f8.Thm_GlobalTheory_ArcCM_tieC_of_onOrbit
 -- name    : GlobalTheory.ArcCM.tieC_of_onOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:56:31.743094+00:00
 -- url     : https://prove2.me/theorems/0cf816ae-045a-56e1-9d10-d4a522889d77

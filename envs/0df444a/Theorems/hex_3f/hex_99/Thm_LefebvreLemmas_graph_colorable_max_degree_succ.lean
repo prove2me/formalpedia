@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_99.Thm_LefebvreLemmas_graph_colorable_max_degree_succ
 -- name    : LefebvreLemmas.graph_colorable_max_degree_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:47.158767+00:00
 -- url     : https://prove2.me/theorems/3f994261-c7c3-5ab6-8f1b-d2288259cf8c

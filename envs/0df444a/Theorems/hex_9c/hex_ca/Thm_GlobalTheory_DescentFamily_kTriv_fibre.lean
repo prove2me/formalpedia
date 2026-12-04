@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ca.Thm_GlobalTheory_DescentFamily_kTriv_fibre
 -- name    : GlobalTheory.DescentFamily.kTriv_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:35:03.672983+00:00
 -- url     : https://prove2.me/theorems/9ccabbd9-e8d6-5562-88b1-a53574ea828b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8b.Thm_GlobalTheory_FieldSize_jointQ_of_small_field
 -- name    : GlobalTheory.FieldSize.jointQ_of_small_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:45:02.915009+00:00
 -- url     : https://prove2.me/theorems/d78b8b8d-3e14-5be1-b842-0fe8cfb07a06

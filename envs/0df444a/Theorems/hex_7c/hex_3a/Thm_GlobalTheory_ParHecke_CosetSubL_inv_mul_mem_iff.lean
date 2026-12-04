@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3a.Thm_GlobalTheory_ParHecke_CosetSubL_inv_mul_mem_iff
 -- name    : GlobalTheory.ParHecke.CosetSubL.inv_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:47.256098+00:00
 -- url     : https://prove2.me/theorems/7c3a3e4c-0ed1-578e-b949-1a005237b9a0

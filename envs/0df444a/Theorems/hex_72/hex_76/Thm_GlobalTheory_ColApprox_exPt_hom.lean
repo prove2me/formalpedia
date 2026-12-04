@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_76.Thm_GlobalTheory_ColApprox_exPt_hom
 -- name    : GlobalTheory.ColApprox.exPt_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:02:39.960649+00:00
 -- url     : https://prove2.me/theorems/72760d55-fb03-5324-8eb7-db152e197fbf

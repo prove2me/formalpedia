@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_65.Thm_GlobalTheory_Mem_Col2_LevRead_smul_N
 -- name    : GlobalTheory.Mem.Col2.LevRead.smul_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:06.94442+00:00
 -- url     : https://prove2.me/theorems/6b659673-16f9-5b95-ac02-85478e4fb40d

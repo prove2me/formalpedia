@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1d.Thm_GlobalTheory_isFam_extends_dedekind
 -- name    : GlobalTheory.isFam_extends_dedekind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:18.823719+00:00
 -- url     : https://prove2.me/theorems/bb1dccbf-a2fc-5672-8ba7-1e8f21032507

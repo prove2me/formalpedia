@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_58.Thm_PositivityTheory_Mix_planeOK
 -- name    : PositivityTheory.Mix.planeOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:32:44.631915+00:00
 -- url     : https://prove2.me/theorems/6658e262-4caa-5621-a993-b03d8f5fc407

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_33.Thm_GlobalTheory_QuotGlue_isFinite_local
 -- name    : GlobalTheory.QuotGlue.isFinite_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:30.006908+00:00
 -- url     : https://prove2.me/theorems/a43399ef-12a8-5870-ab22-908bec3e29d1

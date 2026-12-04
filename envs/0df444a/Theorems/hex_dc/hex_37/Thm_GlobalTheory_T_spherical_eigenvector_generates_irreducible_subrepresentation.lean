@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_37.Thm_GlobalTheory_T_spherical_eigenvector_generates_irreducible_subrepresentation
 -- name    : GlobalTheory.T.spherical_eigenvector_generates_irreducible_subrepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:21:43.370058+00:00
 -- url     : https://prove2.me/theorems/dc37748a-f705-56e2-8dcd-2faef1ccee33

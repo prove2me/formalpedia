@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fd.Thm_AvramDividend_Classical_avram_p4_f6_original_cofinal_compact_ito_mean_budget_certificate
 -- name    : AvramDividend.Classical.avram_p4_f6_original_cofinal_compact_ito_mean_budget_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:19:10.463331+00:00
 -- url     : https://prove2.me/theorems/effdd943-61d3-4528-9411-b90ba3f8bff9

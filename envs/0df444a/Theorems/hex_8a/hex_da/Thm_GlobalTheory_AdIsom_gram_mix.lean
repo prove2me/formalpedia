@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_da.Thm_GlobalTheory_AdIsom_gram_mix
 -- name    : GlobalTheory.AdIsom.gram_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:49.105409+00:00
 -- url     : https://prove2.me/theorems/8ada9c16-9b33-5f1e-a216-ed3c39b111c6

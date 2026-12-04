@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d4.Thm_PositivityTheory_Gud_Symm_Pf_contragredient_product_of_pairs
 -- name    : PositivityTheory.Gud.Symm.Pf.contragredient_product_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:46.94671+00:00
 -- url     : https://prove2.me/theorems/97d48e97-51cd-59a1-82c0-9315f341d47a

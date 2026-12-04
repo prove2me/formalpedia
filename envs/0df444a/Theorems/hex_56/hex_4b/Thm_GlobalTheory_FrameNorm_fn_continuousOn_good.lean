@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4b.Thm_GlobalTheory_FrameNorm_fn_continuousOn_good
 -- name    : GlobalTheory.FrameNorm.fn_continuousOn_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:09:47.231078+00:00
 -- url     : https://prove2.me/theorems/564b2b71-e8ed-584e-a6e7-9cb6753307af

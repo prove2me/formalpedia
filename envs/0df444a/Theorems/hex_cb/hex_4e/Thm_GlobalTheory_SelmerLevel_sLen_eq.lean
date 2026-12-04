@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4e.Thm_GlobalTheory_SelmerLevel_sLen_eq
 -- name    : GlobalTheory.SelmerLevel.sLen_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:34:58.133066+00:00
 -- url     : https://prove2.me/theorems/cb4ea93f-898c-419f-b02e-552942c3d7a0

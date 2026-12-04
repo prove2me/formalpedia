@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_75.Thm_GlobalTheory_CompanionTheory_SW_mass_fibre_summable
 -- name    : GlobalTheory.CompanionTheory.SW.mass_fibre_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:13:20.382608+00:00
 -- url     : https://prove2.me/theorems/ca75eeb3-1a2b-5f99-a88e-103c8533d1b4

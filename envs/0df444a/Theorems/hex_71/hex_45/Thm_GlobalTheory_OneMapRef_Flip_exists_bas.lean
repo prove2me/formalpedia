@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_45.Thm_GlobalTheory_OneMapRef_Flip_exists_bas
 -- name    : GlobalTheory.OneMapRef.Flip.exists_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:17.326487+00:00
 -- url     : https://prove2.me/theorems/71455392-ebbf-5565-894c-d6f91c302802

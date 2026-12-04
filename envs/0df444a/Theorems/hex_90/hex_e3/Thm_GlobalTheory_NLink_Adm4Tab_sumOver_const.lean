@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e3.Thm_GlobalTheory_NLink_Adm4Tab_sumOver_const
 -- name    : GlobalTheory.NLink.Adm4Tab.sumOver_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:40.462484+00:00
 -- url     : https://prove2.me/theorems/90e30b86-d780-550b-84e1-081beed7285a

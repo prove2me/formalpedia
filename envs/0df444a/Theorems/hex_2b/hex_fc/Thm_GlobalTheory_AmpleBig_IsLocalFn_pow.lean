@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fc.Thm_GlobalTheory_AmpleBig_IsLocalFn_pow
 -- name    : GlobalTheory.AmpleBig.IsLocalFn.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:15.629103+00:00
 -- url     : https://prove2.me/theorems/2bfc060c-0ec3-5602-9baf-757a554bc741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c9.Thm_GlobalTheory_ParHeckeSource_card_filter_eq
 -- name    : GlobalTheory.ParHeckeSource.card_filter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:52:42.728871+00:00
 -- url     : https://prove2.me/theorems/fdc9a291-0293-5a05-a236-ac1369a5c8a9

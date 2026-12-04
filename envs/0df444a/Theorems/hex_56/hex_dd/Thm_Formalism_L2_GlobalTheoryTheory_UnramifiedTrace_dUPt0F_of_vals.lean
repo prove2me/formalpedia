@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dd.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedTrace_dUPt0F_of_vals
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedTrace.dUPt0F_of_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:26:14.369501+00:00
 -- url     : https://prove2.me/theorems/56dd6005-d90c-5479-b339-9931af9f7e5b

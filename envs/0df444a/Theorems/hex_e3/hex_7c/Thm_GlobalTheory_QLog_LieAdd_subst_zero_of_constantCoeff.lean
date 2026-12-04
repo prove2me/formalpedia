@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7c.Thm_GlobalTheory_QLog_LieAdd_subst_zero_of_constantCoeff
 -- name    : GlobalTheory.QLog.LieAdd.subst_zero_of_constantCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:50.444283+00:00
 -- url     : https://prove2.me/theorems/e37cc964-b479-56b0-8d6b-ac95e9c9e8f2

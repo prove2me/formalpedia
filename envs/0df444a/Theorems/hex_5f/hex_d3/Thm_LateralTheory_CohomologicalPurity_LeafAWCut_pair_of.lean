@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_LateralTheory_CohomologicalPurity_LeafAWCut_pair_of
 -- name    : LateralTheory.CohomologicalPurity.LeafAWCut.pair_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:03:20.559154+00:00
 -- url     : https://prove2.me/theorems/5fd3e7a4-03cd-5357-8845-9af2d2eae9b5

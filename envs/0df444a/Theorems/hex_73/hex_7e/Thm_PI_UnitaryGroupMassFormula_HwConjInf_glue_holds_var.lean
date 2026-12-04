@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7e.Thm_PI_UnitaryGroupMassFormula_HwConjInf_glue_holds_var
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.glue_holds_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:24:16.664717+00:00
 -- url     : https://prove2.me/theorems/737eb8f0-0727-5586-ba90-8f3ea971136f

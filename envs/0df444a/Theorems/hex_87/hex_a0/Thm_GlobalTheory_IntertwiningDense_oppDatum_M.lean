@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a0.Thm_GlobalTheory_IntertwiningDense_oppDatum_M
 -- name    : GlobalTheory.IntertwiningDense.oppDatum_M
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:26:47.950719+00:00
 -- url     : https://prove2.me/theorems/87a077c6-518c-538d-89c8-404fffb85d1f

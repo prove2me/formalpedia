@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fb.Thm_GlobalTheory_PMon_inv_periodMatrix_map_mul_eq_inv
 -- name    : GlobalTheory.PMon.inv_periodMatrix_map_mul_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:16.910584+00:00
 -- url     : https://prove2.me/theorems/e4fb7a8e-1d07-5dde-b645-1e9ed1cd64c7

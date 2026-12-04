@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_42.Thm_GlobalTheory_TypeRec_Model_not_isComp_zero
 -- name    : GlobalTheory.TypeRec.Model.not_isComp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:13.493314+00:00
 -- url     : https://prove2.me/theorems/81429477-5cd3-5537-8ab1-9a118f1631ad

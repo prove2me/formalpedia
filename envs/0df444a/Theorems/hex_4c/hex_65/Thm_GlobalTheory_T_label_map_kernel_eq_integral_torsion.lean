@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_65.Thm_GlobalTheory_T_label_map_kernel_eq_integral_torsion
 -- name    : GlobalTheory.T.label_map_kernel_eq_integral_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:36.123821+00:00
 -- url     : https://prove2.me/theorems/4c65b08e-f70d-5a15-abfb-9089fb1d9fbd

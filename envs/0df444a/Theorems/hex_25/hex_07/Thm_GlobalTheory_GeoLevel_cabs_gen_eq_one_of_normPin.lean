@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_07.Thm_GlobalTheory_GeoLevel_cabs_gen_eq_one_of_normPin
 -- name    : GlobalTheory.GeoLevel.cabs_gen_eq_one_of_normPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:50.710352+00:00
 -- url     : https://prove2.me/theorems/25075541-d6be-56b8-8aa5-9286a7dfc5ce

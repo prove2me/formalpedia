@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_20.Thm_GlobalTheory_LatVacSign_algebraMap_mul_pair
 -- name    : GlobalTheory.LatVacSign.algebraMap_mul_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:39.377051+00:00
 -- url     : https://prove2.me/theorems/a420349e-e8f1-5eed-932b-eec8d115718f

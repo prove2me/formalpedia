@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_26.Thm_GlobalTheory_MomT_UnitTr_Wx_const_mul
 -- name    : GlobalTheory.MomT.UnitTr.Wx_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:47.441856+00:00
 -- url     : https://prove2.me/theorems/df262169-3445-56e6-8c9d-b24f632a75c4

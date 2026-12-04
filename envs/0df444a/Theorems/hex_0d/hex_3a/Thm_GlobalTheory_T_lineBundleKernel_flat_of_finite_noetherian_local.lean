@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3a.Thm_GlobalTheory_T_lineBundleKernel_flat_of_finite_noetherian_local
 -- name    : GlobalTheory.T.lineBundleKernel_flat_of_finite_noetherian_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:22:28.100374+00:00
 -- url     : https://prove2.me/theorems/0d3a6bb2-9405-52b2-9307-5190837811d7

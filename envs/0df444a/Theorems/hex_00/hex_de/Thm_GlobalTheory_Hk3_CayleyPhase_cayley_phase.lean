@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_de.Thm_GlobalTheory_Hk3_CayleyPhase_cayley_phase
 -- name    : GlobalTheory.Hk3.CayleyPhase.cayley_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:49.971219+00:00
 -- url     : https://prove2.me/theorems/00de8854-02e4-530a-bc38-f33d099f4c21

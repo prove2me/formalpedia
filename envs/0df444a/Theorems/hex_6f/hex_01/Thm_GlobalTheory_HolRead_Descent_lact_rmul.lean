@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_01.Thm_GlobalTheory_HolRead_Descent_lact_rmul
 -- name    : GlobalTheory.HolRead.Descent.lact_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:40.893708+00:00
 -- url     : https://prove2.me/theorems/6f01b8be-2109-5ab5-93be-ed208a4d8ac5

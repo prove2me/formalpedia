@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0b.Thm_GlobalTheory_T_generic_unitary_dual_gl
 -- name    : GlobalTheory.T.generic_unitary_dual_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:43:42.325158+00:00
 -- url     : https://prove2.me/theorems/930b0750-9a9e-570a-a83e-e11bbb73c6fe

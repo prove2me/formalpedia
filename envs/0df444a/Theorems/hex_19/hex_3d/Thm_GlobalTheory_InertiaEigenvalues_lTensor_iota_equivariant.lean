@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3d.Thm_GlobalTheory_InertiaEigenvalues_lTensor_iota_equivariant
 -- name    : GlobalTheory.InertiaEigenvalues.lTensor_iota_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:06.173157+00:00
 -- url     : https://prove2.me/theorems/193d1d9a-821c-5a47-b7f2-edb6e639d221

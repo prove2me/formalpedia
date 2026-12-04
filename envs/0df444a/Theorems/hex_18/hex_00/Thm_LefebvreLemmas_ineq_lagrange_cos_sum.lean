@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_00.Thm_LefebvreLemmas_ineq_lagrange_cos_sum
 -- name    : LefebvreLemmas.ineq_lagrange_cos_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:15.235474+00:00
 -- url     : https://prove2.me/theorems/1800d0ca-81bb-54a6-9a62-65053e6df364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8c.Thm_GlobalTheory_ThetaNZ_exists_ratPt_sv_ne_zero
 -- name    : GlobalTheory.ThetaNZ.exists_ratPt_sv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:14:41.809719+00:00
 -- url     : https://prove2.me/theorems/d18cfb4b-7f3f-5ccb-b584-0662185c2c8b

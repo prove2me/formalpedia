@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_63.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_bijective_two
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.bijective_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:28.519682+00:00
 -- url     : https://prove2.me/theorems/1f63332f-44e2-5326-ab2c-5f203ae2db3d

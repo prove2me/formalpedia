@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_54.Thm_GlobalTheory_T_etaleCohomology_filteredColimit_rings_finitary
 -- name    : GlobalTheory.T.etaleCohomology_filteredColimit_rings_finitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:55:33.728486+00:00
 -- url     : https://prove2.me/theorems/c1545013-1fad-5501-97cd-92f53ea06235

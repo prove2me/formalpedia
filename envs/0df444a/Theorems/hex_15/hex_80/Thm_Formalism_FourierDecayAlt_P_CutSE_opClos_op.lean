@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_80.Thm_Formalism_FourierDecayAlt_P_CutSE_opClos_op
 -- name    : Formalism.FourierDecayAlt.P.CutSE.opClos_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:58.899196+00:00
 -- url     : https://prove2.me/theorems/15804b96-6160-597f-9176-474163fba765

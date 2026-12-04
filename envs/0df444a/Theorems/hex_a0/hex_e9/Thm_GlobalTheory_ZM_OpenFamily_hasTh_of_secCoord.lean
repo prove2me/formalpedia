@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e9.Thm_GlobalTheory_ZM_OpenFamily_hasTh_of_secCoord
 -- name    : GlobalTheory.ZM.OpenFamily.hasTh_of_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:54.437139+00:00
 -- url     : https://prove2.me/theorems/a0e9602b-f1e0-5cc0-a35d-c5ab5b751e1d

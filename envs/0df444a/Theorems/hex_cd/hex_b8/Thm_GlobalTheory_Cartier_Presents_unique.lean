@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b8.Thm_GlobalTheory_Cartier_Presents_unique
 -- name    : GlobalTheory.Cartier.Presents.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:55.831161+00:00
 -- url     : https://prove2.me/theorems/cdb8fef6-e60f-5ae2-a262-17a39d1c9e55

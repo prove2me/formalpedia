@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_67.Thm_GlobalTheory_FunObj_GivenAdm_isOpen_glLatCong
 -- name    : GlobalTheory.FunObj.GivenAdm.isOpen_glLatCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:17:38.942576+00:00
 -- url     : https://prove2.me/theorems/0467f770-688a-5a3b-a8db-90eded494120

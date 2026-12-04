@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1b.Thm_GlobalTheory_CommonReps_isReps_map
 -- name    : GlobalTheory.CommonReps.isReps_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:07.115499+00:00
 -- url     : https://prove2.me/theorems/221b3287-f091-59b9-8927-cc25ba09e07b

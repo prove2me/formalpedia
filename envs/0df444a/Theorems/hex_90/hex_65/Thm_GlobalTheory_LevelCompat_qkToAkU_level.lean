@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_65.Thm_GlobalTheory_LevelCompat_qkToAkU_level
 -- name    : GlobalTheory.LevelCompat.qkToAkU_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:47:55.953343+00:00
 -- url     : https://prove2.me/theorems/90652265-3ebf-552b-8d52-7c970a6909c9

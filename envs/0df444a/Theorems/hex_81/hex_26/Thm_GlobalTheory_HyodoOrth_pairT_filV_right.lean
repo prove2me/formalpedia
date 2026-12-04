@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_26.Thm_GlobalTheory_HyodoOrth_pairT_filV_right
 -- name    : GlobalTheory.HyodoOrth.pairT_filV_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:14.306552+00:00
 -- url     : https://prove2.me/theorems/8126d2d9-65d0-5cca-85d3-9a1b35fe53da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_45.Thm_GlobalTheory_CompanionTheory_SaGen_lift_mem_supp
 -- name    : GlobalTheory.CompanionTheory.SaGen.lift_mem_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:23:54.279788+00:00
 -- url     : https://prove2.me/theorems/7445a651-34bc-52a5-8419-9f2e6a93ef90

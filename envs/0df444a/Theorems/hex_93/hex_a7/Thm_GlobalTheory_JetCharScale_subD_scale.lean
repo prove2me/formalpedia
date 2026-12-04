@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a7.Thm_GlobalTheory_JetCharScale_subD_scale
 -- name    : GlobalTheory.JetCharScale.subD_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:59.798122+00:00
 -- url     : https://prove2.me/theorems/93a74305-cc73-55db-bb2b-8d6cc0e776b2

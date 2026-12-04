@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9c.Thm_GlobalTheory_QhtUnip_crd_apply
 -- name    : GlobalTheory.QhtUnip.crd_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:05:10.729899+00:00
 -- url     : https://prove2.me/theorems/6f9c2d2d-77e2-51f1-a6bc-cc9071d0425e

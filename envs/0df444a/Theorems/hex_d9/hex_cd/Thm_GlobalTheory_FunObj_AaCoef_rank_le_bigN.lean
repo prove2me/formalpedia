@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cd.Thm_GlobalTheory_FunObj_AaCoef_rank_le_bigN
 -- name    : GlobalTheory.FunObj.AaCoef.rank_le_bigN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:11.140083+00:00
 -- url     : https://prove2.me/theorems/d9cdd1a7-fe98-5db9-b541-db0089f73b22

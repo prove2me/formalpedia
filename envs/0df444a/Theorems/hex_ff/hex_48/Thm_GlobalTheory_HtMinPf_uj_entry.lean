@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_48.Thm_GlobalTheory_HtMinPf_uj_entry
 -- name    : GlobalTheory.HtMinPf.uj_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:39.128642+00:00
 -- url     : https://prove2.me/theorems/ff48221a-1131-56ec-aade-300f74746ea8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_67.Thm_PI_UnitaryGroupMassFormula_IAT_rationality_of_finite_character
 -- name    : PI.UnitaryGroupMassFormula.IAT.rationality_of_finite_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:43.710049+00:00
 -- url     : https://prove2.me/theorems/a5672498-1838-522e-84aa-b7f85304f2b2

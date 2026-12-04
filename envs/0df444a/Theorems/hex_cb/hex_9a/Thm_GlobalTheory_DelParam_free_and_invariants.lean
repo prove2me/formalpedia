@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9a.Thm_GlobalTheory_DelParam_free_and_invariants
 -- name    : GlobalTheory.DelParam.free_and_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:42:51.330978+00:00
 -- url     : https://prove2.me/theorems/cb9ab285-b5fb-54a9-a798-570f02019a2a

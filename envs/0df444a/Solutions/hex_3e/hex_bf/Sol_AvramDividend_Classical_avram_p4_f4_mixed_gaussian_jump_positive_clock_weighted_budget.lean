@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_positive_clock_weighted_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T06:19:58.34825+00:00
 -- url     : https://prove2.me/submissions/4ed50dab-7a3b-4a22-b41d-a076bb3a8acb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_1b.hex_46.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_allcap_positive_clock_weighted_budget
 import Mathlib

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9e.Thm_GlobalTheory_HWL_MatDecompl_exists_pole_RW
 -- name    : GlobalTheory.HWL.MatDecompl.exists_pole_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:09:19.592344+00:00
 -- url     : https://prove2.me/theorems/db9e3b04-2474-51ec-9ffa-15f0810536eb

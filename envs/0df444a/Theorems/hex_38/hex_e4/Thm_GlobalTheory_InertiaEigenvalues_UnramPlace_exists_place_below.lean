@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_InertiaEigenvalues_UnramPlace_exists_place_below
 -- name    : GlobalTheory.InertiaEigenvalues.UnramPlace.exists_place_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:23:01.208822+00:00
 -- url     : https://prove2.me/theorems/38e4bf50-4fae-5ff3-af90-d3e8c47c2065

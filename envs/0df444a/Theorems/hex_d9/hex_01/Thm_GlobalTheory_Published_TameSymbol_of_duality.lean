@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_01.Thm_GlobalTheory_Published_TameSymbol_of_duality
 -- name    : GlobalTheory.Published.TameSymbol_of_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:29.068484+00:00
 -- url     : https://prove2.me/theorems/d9019061-d6e2-52d1-be1f-5268113e54b4

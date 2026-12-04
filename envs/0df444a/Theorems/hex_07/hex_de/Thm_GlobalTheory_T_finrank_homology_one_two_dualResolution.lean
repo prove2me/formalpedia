@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_de.Thm_GlobalTheory_T_finrank_homology_one_two_dualResolution
 -- name    : GlobalTheory.T.finrank_homology_one_two_dualResolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:42.733843+00:00
 -- url     : https://prove2.me/theorems/07dec54e-0725-54a4-bc58-3598328412fd

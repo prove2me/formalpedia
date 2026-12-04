@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_GlobalTheory_HerrClassMaps_map_id_id
 -- name    : GlobalTheory.HerrClassMaps.map_id_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:04.025472+00:00
 -- url     : https://prove2.me/theorems/8df50f55-f1da-521f-8c5d-b45292ab5a43

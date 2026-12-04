@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_63.Thm_FeinbergPOMDP_Setwise_observation_setwise
 -- name    : FeinbergPOMDP.Setwise.observation_setwise
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:56:34.761372+00:00
 -- url     : https://prove2.me/theorems/25638e79-512f-4063-8082-074211ce0d19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_HoweR_cas_mul_comm_of_block
 -- name    : GlobalTheory.HoweR.cas_mul_comm_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:34.226966+00:00
 -- url     : https://prove2.me/theorems/4484fa97-6a47-5053-872f-5f2f52191f93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_12.Thm_GlobalTheory_LevelProduct_badPl_finite
 -- name    : GlobalTheory.LevelProduct.badPl_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:49.345741+00:00
 -- url     : https://prove2.me/theorems/5612712f-0984-5709-bdea-d22f492bb377

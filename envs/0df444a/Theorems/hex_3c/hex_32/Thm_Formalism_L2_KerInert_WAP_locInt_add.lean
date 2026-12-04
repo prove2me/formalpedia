@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_32.Thm_Formalism_L2_KerInert_WAP_locInt_add
 -- name    : Formalism.L2.KerInert.WAP.locInt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:28.228955+00:00
 -- url     : https://prove2.me/theorems/3c323ec8-99dd-50e6-909f-267a078d62ec

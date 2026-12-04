@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_72.Thm_GlobalTheory_ChF_card_torsion_of_isGrpPullback
 -- name    : GlobalTheory.ChF.card_torsion_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:43:55.022372+00:00
 -- url     : https://prove2.me/theorems/3472a442-7366-50ad-8afa-f7eda0062706

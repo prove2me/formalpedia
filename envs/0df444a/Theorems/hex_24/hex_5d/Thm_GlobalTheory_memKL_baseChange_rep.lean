@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5d.Thm_GlobalTheory_memKL_baseChange_rep
 -- name    : GlobalTheory.memKL_baseChange_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:55.703591+00:00
 -- url     : https://prove2.me/theorems/245dbc3b-8cc7-5f2d-9885-39fc4adba632

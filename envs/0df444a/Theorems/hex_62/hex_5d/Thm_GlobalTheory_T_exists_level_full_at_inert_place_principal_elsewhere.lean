@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5d.Thm_GlobalTheory_T_exists_level_full_at_inert_place_principal_elsewhere
 -- name    : GlobalTheory.T.exists_level_full_at_inert_place_principal_elsewhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:38:53.420372+00:00
 -- url     : https://prove2.me/theorems/625d7e51-63c2-5ede-a9a2-25d81d479394

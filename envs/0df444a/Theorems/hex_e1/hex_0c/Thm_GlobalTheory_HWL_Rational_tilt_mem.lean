@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0c.Thm_GlobalTheory_HWL_Rational_tilt_mem
 -- name    : GlobalTheory.HWL.Rational.tilt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:33.067691+00:00
 -- url     : https://prove2.me/theorems/e10c57f1-a0e3-5514-b752-f70d67868bfa

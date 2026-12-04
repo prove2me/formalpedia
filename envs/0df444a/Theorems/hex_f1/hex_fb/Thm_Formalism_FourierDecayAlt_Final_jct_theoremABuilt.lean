@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fb.Thm_Formalism_FourierDecayAlt_Final_jct_theoremABuilt
 -- name    : Formalism.FourierDecayAlt.Final.jct_theoremABuilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T12:38:57.579099+00:00
 -- url     : https://prove2.me/theorems/f1fbe12f-79c0-55d2-81b8-ae0242031f65

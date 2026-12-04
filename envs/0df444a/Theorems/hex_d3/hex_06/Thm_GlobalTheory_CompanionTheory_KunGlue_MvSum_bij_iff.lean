@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_06.Thm_GlobalTheory_CompanionTheory_KunGlue_MvSum_bij_iff
 -- name    : GlobalTheory.CompanionTheory.KunGlue.MvSum.bij_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:41:44.436888+00:00
 -- url     : https://prove2.me/theorems/d3061009-1184-5b13-a866-a1fdf99cbd9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_IwahoriMembership_sum_divisible_eq_sum_mul
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.IwahoriMembership.sum_divisible_eq_sum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:46.472788+00:00
 -- url     : https://prove2.me/theorems/3c4ebf62-8ece-55d5-9424-f4ba6fcdfa66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_bf.Thm_GlobalTheory_JointHarm_FMul_pderiv_lsub
 -- name    : GlobalTheory.JointHarm.FMul.pderiv_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:38.168644+00:00
 -- url     : https://prove2.me/theorems/11bf5e97-16b0-5d73-98b0-43c77b9783b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_18.Thm_GlobalTheory_FrameRed_isIntM_iff
 -- name    : GlobalTheory.FrameRed.isIntM_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:11.674901+00:00
 -- url     : https://prove2.me/theorems/6c181675-bffb-5a5b-8b3b-d171cb336657

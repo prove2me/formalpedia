@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a4.Thm_RootFieldNumerics_RF_FV_inv
 -- name    : RootFieldNumerics.RF.FV.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:53.400267+00:00
 -- url     : https://prove2.me/theorems/61a4ebc4-ae0c-50c6-b507-13e6d0f698fd

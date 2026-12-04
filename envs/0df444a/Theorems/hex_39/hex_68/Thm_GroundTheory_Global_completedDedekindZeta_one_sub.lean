@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_68.Thm_GroundTheory_Global_completedDedekindZeta_one_sub
 -- name    : GroundTheory.Global.completedDedekindZeta_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:55.317994+00:00
 -- url     : https://prove2.me/theorems/396815ed-c0aa-560c-bef5-f5242fd0a499

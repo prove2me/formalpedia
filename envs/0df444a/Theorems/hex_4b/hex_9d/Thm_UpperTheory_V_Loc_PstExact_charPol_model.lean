@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9d.Thm_UpperTheory_V_Loc_PstExact_charPol_model
 -- name    : UpperTheory.V.Loc.PstExact.charPol_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:39.331509+00:00
 -- url     : https://prove2.me/theorems/4b9d9234-1727-563a-84c7-cd094fc1fa26

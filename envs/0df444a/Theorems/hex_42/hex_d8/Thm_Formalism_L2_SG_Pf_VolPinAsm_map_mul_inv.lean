@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d8.Thm_Formalism_L2_SG_Pf_VolPinAsm_map_mul_inv
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.map_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:32.384681+00:00
 -- url     : https://prove2.me/theorems/42d8f5d3-089b-5877-84f8-2114e6ed4656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FibreUnique_isDiff_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FibreUnique.isDiff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:18:11.725769+00:00
 -- url     : https://prove2.me/theorems/3caa2d07-4673-5d86-b8f9-14ff2e2daca2

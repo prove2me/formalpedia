@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b6.Thm_GlobalTheory_SerSys_has_prod_of_inInd
 -- name    : GlobalTheory.SerSys.has_prod_of_inInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:56.46044+00:00
 -- url     : https://prove2.me/theorems/5ab6e0b7-f0d6-5030-8839-fe64fd81db7e

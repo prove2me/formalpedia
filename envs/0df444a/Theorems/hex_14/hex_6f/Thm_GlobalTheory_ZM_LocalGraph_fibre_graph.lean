@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6f.Thm_GlobalTheory_ZM_LocalGraph_fibre_graph
 -- name    : GlobalTheory.ZM.LocalGraph.fibre_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:48.719619+00:00
 -- url     : https://prove2.me/theorems/146f9f79-e9d2-5025-95aa-28b44cc17be9

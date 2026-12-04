@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_36.Thm_GlobalTheory_HeckeLocN_heckeIntTw_base
 -- name    : GlobalTheory.HeckeLocN.heckeIntTw_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:28:16.444302+00:00
 -- url     : https://prove2.me/theorems/6b36fcb0-dab9-53ff-b8b7-8a775b2934c0

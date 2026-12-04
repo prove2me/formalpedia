@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_11.Thm_GlobalTheory_T_exists_free_complex_structureSheaf_cech_origin
 -- name    : GlobalTheory.T.exists_free_complex_structureSheaf_cech_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:34.318117+00:00
 -- url     : https://prove2.me/theorems/191109d5-5bc1-5909-b726-34df2f2873d7

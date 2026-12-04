@@ -8467,7 +8467,7 @@
 {"parent": "RSCapacity.equation_34", "child": "RSCapacity_LocalConstraints", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_DiffSubst", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
-{"parent": "RSCapacity.lemma_4_2", "child": "RSCapacity_LocalConstraints", "via": ["statement"]}
+{"parent": "RSCapacity.lemma_4_2", "child": "RSCapacity_LocalConstraints", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_3", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_4_4", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_5_1", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
@@ -73426,9 +73426,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_torsion", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_OneCFinal", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_torsion", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_OneCPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.cmLiftCondition_of_torsion", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_PhiPow", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ConstGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_GenMove", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ConstGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_GenMove", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_move", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_chart", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.unit_ext", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.H1.commIsOf_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.val_corr", "via": ["solution"]}
@@ -96456,9 +96456,9 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eK_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_Kn", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_Kn", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eLK_mul_fLK_eq_degLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eqOn_Kur", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.eqOn_Kn", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eqOn_Kur", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.not_dvd_qK_pow_sub_one", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.eqOn_Kur", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.mem_Kur_iff", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b7.Thm_GlobalTheory_OneMapRef_SplitProj_finW_sub
 -- name    : GlobalTheory.OneMapRef.SplitProj.finW_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:47:46.536563+00:00
 -- url     : https://prove2.me/theorems/46b72e9c-211c-5f6f-a8f1-86a574b7f543

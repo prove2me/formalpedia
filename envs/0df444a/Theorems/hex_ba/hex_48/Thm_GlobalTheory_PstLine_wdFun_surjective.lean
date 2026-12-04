@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_48.Thm_GlobalTheory_PstLine_wdFun_surjective
 -- name    : GlobalTheory.PstLine.wdFun_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:21.227415+00:00
 -- url     : https://prove2.me/theorems/ba482557-ab4f-59e5-8cb6-782d25cb2451

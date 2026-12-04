@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7d.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stVFix_holds
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stVFix_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:29:41.113461+00:00
 -- url     : https://prove2.me/theorems/007dcbf0-062d-5548-9091-978af1e305c3

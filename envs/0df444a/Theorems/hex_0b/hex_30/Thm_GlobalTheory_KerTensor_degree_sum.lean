@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_30.Thm_GlobalTheory_KerTensor_degree_sum
 -- name    : GlobalTheory.KerTensor.degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:21.701822+00:00
 -- url     : https://prove2.me/theorems/0b30af5b-3953-5a8c-bde3-444c3aff7a98

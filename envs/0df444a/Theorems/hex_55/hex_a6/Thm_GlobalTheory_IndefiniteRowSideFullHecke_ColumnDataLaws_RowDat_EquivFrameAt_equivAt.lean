@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a6.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ColumnDataLaws_RowDat_EquivFrameAt_equivAt
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ColumnDataLaws.RowDat.EquivFrameAt.equivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:09:47.322099+00:00
 -- url     : https://prove2.me/theorems/55a6fd69-d573-53a0-9d03-ea390d782f29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_65.Thm_GlobalTheory_InvariantLift_mem_GKs
 -- name    : GlobalTheory.InvariantLift.mem_GKs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:13:51.730355+00:00
 -- url     : https://prove2.me/theorems/ce655a14-090d-5d4e-ab2d-cfa8104cd634

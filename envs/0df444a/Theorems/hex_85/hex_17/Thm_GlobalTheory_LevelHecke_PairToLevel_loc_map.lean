@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_LevelHecke_PairToLevel_loc_map
 -- name    : GlobalTheory.LevelHecke.PairToLevel.loc_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:37.865274+00:00
 -- url     : https://prove2.me/theorems/8517b444-2f8f-544e-af66-44a9e29c1609

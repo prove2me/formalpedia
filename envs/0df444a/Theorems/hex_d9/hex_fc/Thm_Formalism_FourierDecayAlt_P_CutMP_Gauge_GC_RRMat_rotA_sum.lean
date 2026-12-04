@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fc.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_rotA_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.rotA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:06.073316+00:00
 -- url     : https://prove2.me/theorems/d9fc7eca-d851-51c4-9ead-45fe0f516e81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_80.Thm_GlobalTheory_LevelIndex_pull_mono
 -- name    : GlobalTheory.LevelIndex.pull_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:35.629763+00:00
 -- url     : https://prove2.me/theorems/85802cd4-baaf-5c75-b75c-051de4f03a45

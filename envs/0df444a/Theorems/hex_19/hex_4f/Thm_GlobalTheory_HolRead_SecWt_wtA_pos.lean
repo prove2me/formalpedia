@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4f.Thm_GlobalTheory_HolRead_SecWt_wtA_pos
 -- name    : GlobalTheory.HolRead.SecWt.wtA_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:48.644982+00:00
 -- url     : https://prove2.me/theorems/194f590b-99f7-588f-86a5-af733a142036

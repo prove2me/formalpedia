@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_99.Thm_GlobalTheory_CompanionTheory_Ar_HodgeLine_exists_metric
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeLine.exists_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:47:57.05858+00:00
 -- url     : https://prove2.me/theorems/6d9927b0-7894-508a-8073-ff3cd8adf110

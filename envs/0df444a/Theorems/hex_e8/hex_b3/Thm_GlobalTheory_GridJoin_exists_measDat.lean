@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b3.Thm_GlobalTheory_GridJoin_exists_measDat
 -- name    : GlobalTheory.GridJoin.exists_measDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:02:14.533801+00:00
 -- url     : https://prove2.me/theorems/e8b39923-2b10-56d9-b3d4-56af292c2658

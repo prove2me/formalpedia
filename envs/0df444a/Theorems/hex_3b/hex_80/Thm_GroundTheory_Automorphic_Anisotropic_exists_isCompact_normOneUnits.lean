@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_80.Thm_GroundTheory_Automorphic_Anisotropic_exists_isCompact_normOneUnits
 -- name    : GroundTheory.Automorphic.Anisotropic.exists_isCompact_normOneUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:42:56.080722+00:00
 -- url     : https://prove2.me/theorems/3b805cf6-0f97-52fb-89ab-dbb7e8e04bb9

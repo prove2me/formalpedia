@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_GlobalTheory_SiegelFromSharp_nonempty_siegelFamily
 -- name    : GlobalTheory.SiegelFromSharp.nonempty_siegelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:12.205178+00:00
 -- url     : https://prove2.me/theorems/dae1206e-da90-5dd1-a844-3d7e12ae8fbf

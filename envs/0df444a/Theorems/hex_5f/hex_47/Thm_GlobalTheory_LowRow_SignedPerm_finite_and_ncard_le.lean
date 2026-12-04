@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_47.Thm_GlobalTheory_LowRow_SignedPerm_finite_and_ncard_le
 -- name    : GlobalTheory.LowRow.SignedPerm.finite_and_ncard_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:30.630516+00:00
 -- url     : https://prove2.me/theorems/5f476d48-709b-5c29-ad23-31e5839a619b

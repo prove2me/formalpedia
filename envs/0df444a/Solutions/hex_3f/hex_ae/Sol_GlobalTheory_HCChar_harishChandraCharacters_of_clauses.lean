@@ -1,0 +1,61 @@
+-- Prove2me | solution 1 for GlobalTheory.HCChar.harishChandraCharacters_of_clauses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T09:11:56.058544+00:00
+-- url     : https://prove2.me/submissions/119693c3-2445-4b74-bb67-b038604eb0a9
+
+import Mathlib
+import Definitions.hex_91.hex_9c.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PseudoCoefficientUpqTrivial
+import Definitions.hex_a2.hex_70.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter
+import Definitions.hex_59.hex_d8.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleCoefficientsAnalytic
+import Definitions.hex_40.hex_8f.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAdmOnOfFiniteDimensional
+import Definitions.hex_16.hex_63.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IrreducibleUnitaryAdmissible
+import Definitions.hex_64.hex_38.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_KFiniteCoefficientsAnalytic
+import Definitions.hex_8e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CharacterRegularityFiniteLength
+import Definitions.hex_5e.hex_58.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacterSUTrivialTwo
+import Definitions.hex_e0.hex_c2.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeylIntegrationSum
+import Definitions.hex_22.hex_ec.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedCharacterVanishing
+import Definitions.hex_44.hex_a4.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedAdmissibleFiniteLength
+import Definitions.hex_4d.hex_49.Def_Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition
+import Definitions.hex_d2.hex_50.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916
+import Definitions.hex_d3.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_KTypesAboveOfDsClass
+import Definitions.hex_f7.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IrreducibleAdmissibleFiniteLengthStatement
+import Definitions.hex_76.hex_30.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeylGroupOrderNeZeroStatement
+import Definitions.hex_56.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsCartanSystemStatement
+import Definitions.hex_33.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiscreteSeriesCharacterFormulaStatement
+import Definitions.hex_de.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InducedCharacterSupportOfVanishing
+import Theorems.hex_2c.hex_2d.Thm_GlobalTheory_HCChar_characterRegularity_of_finiteLength
+import Theorems.hex_21.hex_45.Thm_GlobalTheory_HCChar_inducedCharacterSupport_of_vanishing
+import Theorems.hex_b9.hex_8c.Thm_GlobalTheory_LowestKTypeDetermines_dsUnique_of_dsClass
+import Theorems.hex_02.hex_7f.Thm_GlobalTheory_Published_discreteSeriesClassification_iff
+import Theorems.hex_20.hex_5d.Thm_GlobalTheory_T_discrete_series_character_formula
+import Theorems.hex_d9.hex_34.Thm_GlobalTheory_T_exists_cartan_system
+import Theorems.hex_2a.hex_c2.Thm_GlobalTheory_T_weyl_group_order_ne_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Filter Formalism.REAL Formalism.MainNotions.S Formalism.L2.Theta GlobalTheory.FlagMeas GlobalTheory.GKModule GlobalTheory.RealInd GlobalTheory.OpTrace
+open GlobalTheory.SmoothGlob (lieSet)
+open GlobalTheory.Dec (IsHaarSub HasInfChar IsSqIntIrr)
+open GlobalTheory.Orb (ujMat ujRep CcMat IsBiFinite IsUnitEquiv IsCharFn IsRegSS cent HasOrbInt quotMeas)
+open GlobalTheory.AutomorphicL2Unitary (IsTopIrreducible)
+open GlobalTheory.HCChar GlobalTheory.Published GlobalTheory.Published.Langlands
+open scoped InnerProductSpace Topology ENNReal ComplexConjugate
+open GlobalTheory GlobalTheory.HCChar
+namespace GlobalTheory.HCChar
+theorem _root_.solution : GlobalTheory.Published.IrreducibleUnitaryAdmissible → GlobalTheory.Published.KFiniteCoefficientsAnalytic → GlobalTheory.Published.DiscreteSeriesClassification → GlobalTheory.Published.CharacterRegularityFiniteLength → GlobalTheory.Published.DiscreteSeriesCharacterOfParameter → GlobalTheory.Published.WeylIntegrationSum → GlobalTheory.Published.InducedCharacterVanishing → GlobalTheory.Published.InducedAdmissibleFiniteLength → GlobalTheory.Published.HarishChandraCharacters :=
+  fun hU hA hC hR hD hW hV hI =>
+    ⟨characterRegularity_of_finiteLength hA hR,
+      GlobalTheory.T.discrete_series_character_formula hU hA hR hD (GlobalTheory.LowestKTypeDetermines.dsUnique_of_dsClass
+        (GlobalTheory.Published.discreteSeriesClassification_iff.1 hC)),
+      fun n ε => ⟨GlobalTheory.T.exists_cartan_system n ε, GlobalTheory.T.weyl_group_order_ne_zero n ε, fun μ _ => hW n ε μ⟩,
+      inducedCharacterSupport_of_vanishing hR hV hI⟩
+end GlobalTheory.HCChar

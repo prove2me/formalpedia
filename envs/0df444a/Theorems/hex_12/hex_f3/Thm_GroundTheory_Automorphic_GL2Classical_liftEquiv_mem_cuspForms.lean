@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_GroundTheory_Automorphic_GL2Classical_liftEquiv_mem_cuspForms
 -- name    : GroundTheory.Automorphic.GL2Classical.liftEquiv_mem_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:59:39.393145+00:00
 -- url     : https://prove2.me/theorems/12f3f889-1b07-5357-aee5-1b98cac26d68

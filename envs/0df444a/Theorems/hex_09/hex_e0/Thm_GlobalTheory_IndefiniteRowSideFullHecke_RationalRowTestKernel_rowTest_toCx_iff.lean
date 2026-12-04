@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e0.Thm_GlobalTheory_IndefiniteRowSideFullHecke_RationalRowTestKernel_rowTest_toCx_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.RationalRowTestKernel.rowTest_toCx_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:42.662264+00:00
 -- url     : https://prove2.me/theorems/09e09f37-f3f9-50e4-8d2c-5e09a093cfab

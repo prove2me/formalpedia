@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_bc.Thm_GlobalTheory_Pst_EnlargeParam_wdPst_enlarge
 -- name    : GlobalTheory.Pst.EnlargeParam.wdPst_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:32:32.543478+00:00
 -- url     : https://prove2.me/theorems/39bc9b83-c294-50d2-9cf4-52b14ccd2a9b

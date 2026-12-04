@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1b.Thm_CrystallineSemistableComparison_Pb_G3_teich
 -- name    : CrystallineSemistableComparison.Pb.G3.teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:22.176696+00:00
 -- url     : https://prove2.me/theorems/fd1b2eca-5b81-59ea-8171-c97294982915

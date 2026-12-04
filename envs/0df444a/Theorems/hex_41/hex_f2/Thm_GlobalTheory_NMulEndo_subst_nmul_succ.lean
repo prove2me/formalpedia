@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f2.Thm_GlobalTheory_NMulEndo_subst_nmul_succ
 -- name    : GlobalTheory.NMulEndo.subst_nmul_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:15.911122+00:00
 -- url     : https://prove2.me/theorems/41f25a2f-7dcf-5467-9319-bc3e043d032d

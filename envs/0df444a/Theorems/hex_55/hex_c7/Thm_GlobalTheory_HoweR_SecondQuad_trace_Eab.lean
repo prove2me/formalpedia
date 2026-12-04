@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c7.Thm_GlobalTheory_HoweR_SecondQuad_trace_Eab
 -- name    : GlobalTheory.HoweR.SecondQuad.trace_Eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:25:47.482991+00:00
 -- url     : https://prove2.me/theorems/55c70abd-ddfd-5894-b98d-16e13446a6ef

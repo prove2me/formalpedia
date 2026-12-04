@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_31.Thm_LefebvreLemmas_ineq_cyclic_sq_mul_add_le_four_div_27
 -- name    : LefebvreLemmas.ineq_cyclic_sq_mul_add_le_four_div_27
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:13.968487+00:00
 -- url     : https://prove2.me/theorems/b13138e4-b002-5196-8957-58f259021fd1

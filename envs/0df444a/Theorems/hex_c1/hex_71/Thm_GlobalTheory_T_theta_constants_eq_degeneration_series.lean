@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_71.Thm_GlobalTheory_T_theta_constants_eq_degeneration_series
 -- name    : GlobalTheory.T.theta_constants_eq_degeneration_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:05:50.7623+00:00
 -- url     : https://prove2.me/theorems/c171751e-a0b1-5307-a547-4f3fc6cd3dc6

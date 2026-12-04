@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_56.Thm_GlobalTheory_LevelHecke_AboveSum_smul_mem_ker
 -- name    : GlobalTheory.LevelHecke.AboveSum.smul_mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:31:03.353673+00:00
 -- url     : https://prove2.me/theorems/725682c1-cea3-5fa9-8a87-82b0a09f1085

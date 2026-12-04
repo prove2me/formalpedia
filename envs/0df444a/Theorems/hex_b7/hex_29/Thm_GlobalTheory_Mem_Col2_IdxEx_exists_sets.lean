@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_GlobalTheory_Mem_Col2_IdxEx_exists_sets
 -- name    : GlobalTheory.Mem.Col2.IdxEx.exists_sets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:45.213102+00:00
 -- url     : https://prove2.me/theorems/b72913af-054f-5c88-81af-d7c421da1557

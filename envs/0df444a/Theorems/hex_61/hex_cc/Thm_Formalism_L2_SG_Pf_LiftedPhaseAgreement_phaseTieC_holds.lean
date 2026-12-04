@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cc.Thm_Formalism_L2_SG_Pf_LiftedPhaseAgreement_phaseTieC_holds
 -- name    : Formalism.L2.SG.Pf.LiftedPhaseAgreement.phaseTieC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:21.831521+00:00
 -- url     : https://prove2.me/theorems/61ccde1c-cd17-59c9-82c6-1c427e85b24c

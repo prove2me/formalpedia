@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_38.Thm_GlobalTheory_FockFamily_isUnit_blockB_of_solution
 -- name    : GlobalTheory.FockFamily.isUnit_blockB_of_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:21.924479+00:00
 -- url     : https://prove2.me/theorems/3d385b9e-7866-5e70-9ce2-32a0348ff774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ad.Thm_GlobalTheory_GridChars_exists_wild
 -- name    : GlobalTheory.GridChars.exists_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:05:39.500986+00:00
 -- url     : https://prove2.me/theorems/4aad0b41-98b2-53a1-924a-958043ed2635

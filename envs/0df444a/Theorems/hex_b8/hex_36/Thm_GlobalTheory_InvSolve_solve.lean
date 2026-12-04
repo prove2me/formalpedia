@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_36.Thm_GlobalTheory_InvSolve_solve
 -- name    : GlobalTheory.InvSolve.solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:47:18.927578+00:00
 -- url     : https://prove2.me/theorems/b836a41c-2535-53b8-a414-a5f3c4a409ed

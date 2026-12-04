@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b7.Thm_SameDiaZero_dn_same_loc
 -- name    : SameDiaZero.dn_same_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:30:54.482888+00:00
 -- url     : https://prove2.me/theorems/e4b78641-e934-5496-a2e6-abff3b709015

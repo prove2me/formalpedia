@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_82.Thm_AdlerVonStengel2026_face_proper_example
 -- name    : AdlerVonStengel2026.face_proper_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:38:08.15964+00:00
 -- url     : https://prove2.me/theorems/c982fa57-baad-53ed-a878-be2a3a010e6a

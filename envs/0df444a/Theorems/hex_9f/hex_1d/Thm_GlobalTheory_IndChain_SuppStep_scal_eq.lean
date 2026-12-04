@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1d.Thm_GlobalTheory_IndChain_SuppStep_scal_eq
 -- name    : GlobalTheory.IndChain.SuppStep.scal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:01.510713+00:00
 -- url     : https://prove2.me/theorems/9f1ddcc2-18d9-5fb5-85df-f2fc0251be77

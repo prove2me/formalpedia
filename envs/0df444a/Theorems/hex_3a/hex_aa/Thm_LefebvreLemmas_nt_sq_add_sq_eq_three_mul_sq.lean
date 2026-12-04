@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_aa.Thm_LefebvreLemmas_nt_sq_add_sq_eq_three_mul_sq
 -- name    : LefebvreLemmas.nt_sq_add_sq_eq_three_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:05:55.954901+00:00
 -- url     : https://prove2.me/theorems/3aaa86b9-eff3-5d6d-b41f-a8e359a4a2be

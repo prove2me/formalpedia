@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e1.Thm_GlobalTheory_CompRat_Inertia_exists_multiplier
 -- name    : GlobalTheory.CompRat.Inertia.exists_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:13:44.863485+00:00
 -- url     : https://prove2.me/theorems/59e19864-feed-5a13-86f1-72093ef4525b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3d.Thm_GlobalTheory_HermCongAlmostAll_exists_norm_eq_at
 -- name    : GlobalTheory.HermCongAlmostAll.exists_norm_eq_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:37:06.764629+00:00
 -- url     : https://prove2.me/theorems/953dfc12-56cc-5962-ae5c-1479f970de6e

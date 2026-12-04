@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e6.Thm_LefebvreLemmas_alg_int_poly_no_three_cycle
 -- name    : LefebvreLemmas.alg_int_poly_no_three_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:27.142361+00:00
 -- url     : https://prove2.me/theorems/04e640dd-bc2b-583c-91fc-191af5590782

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_be.Thm_GlobalTheory_T_standard_module_properties
 -- name    : GlobalTheory.T.standard_module_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:26.790686+00:00
 -- url     : https://prove2.me/theorems/c0be0e9f-af72-5a42-b160-841b13c89496

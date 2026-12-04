@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4c.Thm_GlobalTheory_GoodLat_Road_finVol_kapRec
 -- name    : GlobalTheory.GoodLat.Road.finVol_kapRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:07:11.900387+00:00
 -- url     : https://prove2.me/theorems/b04cbd5d-f260-57e5-b5f8-08c834e0180c

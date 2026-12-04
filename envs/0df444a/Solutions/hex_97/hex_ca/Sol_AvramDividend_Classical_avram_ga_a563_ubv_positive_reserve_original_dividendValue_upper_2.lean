@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for AvramDividend.Classical.avram_ga_a563_ubv_positive_reserve_original_dividendValue_upper
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-20T07:58:46.984234+00:00
 -- url     : https://prove2.me/submissions/1491f424-4dab-4b52-9829-5c8ff7028e65
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_53.hex_d4.Thm_AvramDividend_Classical_avram_limit1_ubv_uniform_positive_source_to_dividendValue

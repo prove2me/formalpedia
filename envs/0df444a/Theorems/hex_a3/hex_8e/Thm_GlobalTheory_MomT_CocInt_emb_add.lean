@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8e.Thm_GlobalTheory_MomT_CocInt_emb_add
 -- name    : GlobalTheory.MomT.CocInt.emb_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:21.194368+00:00
 -- url     : https://prove2.me/theorems/a38eab7d-8412-522c-8b63-09b25326b6b6

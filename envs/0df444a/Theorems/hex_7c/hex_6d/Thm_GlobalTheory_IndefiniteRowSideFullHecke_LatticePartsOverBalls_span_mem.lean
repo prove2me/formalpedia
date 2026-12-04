@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6d.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LatticePartsOverBalls_span_mem
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LatticePartsOverBalls.span_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:59.904287+00:00
 -- url     : https://prove2.me/theorems/7c6d356a-0888-50e7-ae35-90046c0acfa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_20.Thm_GlobalTheory_ZM_OpenFamily_exists_chart
 -- name    : GlobalTheory.ZM.OpenFamily.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:44:19.026622+00:00
 -- url     : https://prove2.me/theorems/bb2082d5-8dae-5dcc-8b83-f1e861da7ad1

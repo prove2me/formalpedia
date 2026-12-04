@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c3.Thm_GlobalTheory_PMon_ThetaFil_act_mem
 -- name    : GlobalTheory.PMon.ThetaFil.act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:27.772758+00:00
 -- url     : https://prove2.me/theorems/16c3fdcc-f9c8-5896-aa5a-e63068f25eeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3f.Thm_GlobalTheory_TorsionRank_etale_pullback_snd
 -- name    : GlobalTheory.TorsionRank.etale_pullback_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:25.92479+00:00
 -- url     : https://prove2.me/theorems/4e3fa240-7a06-516e-99be-09c90f0b742a

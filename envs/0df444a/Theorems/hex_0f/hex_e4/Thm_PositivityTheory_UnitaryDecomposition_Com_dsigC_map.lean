@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e4.Thm_PositivityTheory_UnitaryDecomposition_Com_dsigC_map
 -- name    : PositivityTheory.UnitaryDecomposition.Com.dsigC_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:47:35.754172+00:00
 -- url     : https://prove2.me/theorems/0fe49115-894c-5ad7-8bd7-c58c643233b9

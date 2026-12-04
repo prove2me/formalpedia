@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4d.Thm_GlobalTheory_HkValueMul_evR_of_secBC_mul
 -- name    : GlobalTheory.HkValueMul.evR_of_secBC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:29:32.554485+00:00
 -- url     : https://prove2.me/theorems/324d818c-b903-5232-9c0c-27ee2fe43a09

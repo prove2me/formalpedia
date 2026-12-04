@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a1.Thm_GlobalTheory_HeckeValues_bv_trans
 -- name    : GlobalTheory.HeckeValues.bv_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:24.213151+00:00
 -- url     : https://prove2.me/theorems/62a11563-313e-56f5-ad8c-08b1652b6499

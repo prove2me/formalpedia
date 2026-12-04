@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4f.Thm_LefebvreLemmas_ineq_integral_x_mul_exp
 -- name    : LefebvreLemmas.ineq_integral_x_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.650419+00:00
 -- url     : https://prove2.me/theorems/2d4f4397-8419-51c3-a199-f30234738f6d

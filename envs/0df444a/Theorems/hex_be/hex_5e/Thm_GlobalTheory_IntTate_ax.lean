@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5e.Thm_GlobalTheory_IntTate_ax
 -- name    : GlobalTheory.IntTate.ax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:38:29.743902+00:00
 -- url     : https://prove2.me/theorems/be5e096c-61ef-58e7-bbde-326b41623657

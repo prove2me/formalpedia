@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f9.Thm_GlobalTheory_HeckeValues_W_eq
 -- name    : GlobalTheory.HeckeValues.W_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:46:26.094814+00:00
 -- url     : https://prove2.me/theorems/bdf93b6d-15fc-5aa7-abc4-9a103e09609f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c8.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_rai_ind
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.rai_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:30.35814+00:00
 -- url     : https://prove2.me/theorems/1ec8cc9a-7b02-5d3f-b294-46d98ea0f945

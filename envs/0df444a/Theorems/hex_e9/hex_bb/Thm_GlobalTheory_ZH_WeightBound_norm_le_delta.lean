@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bb.Thm_GlobalTheory_ZH_WeightBound_norm_le_delta
 -- name    : GlobalTheory.ZH.WeightBound.norm_le_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:23.606775+00:00
 -- url     : https://prove2.me/theorems/e9bbf905-ab38-5c6a-ba1b-7dbe3837dea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_be.Thm_GlobalTheory_FieldBCModel_nabBC_self
 -- name    : GlobalTheory.FieldBCModel.nabBC_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:51.218847+00:00
 -- url     : https://prove2.me/theorems/dfbe7d99-a864-5930-b166-cff73d7f68d3

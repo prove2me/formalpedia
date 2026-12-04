@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.thetaUnifAV_closed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T09:05:22.212864+00:00
+-- url     : https://prove2.me/submissions/b0c1bcdc-2387-4beb-b662-377c4e2a0468
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_e2.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement
+import Definitions.hex_9b.hex_69.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ThetaUnifAVOfLaws
+import Definitions.hex_2b.hex_98.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ThetaUniformisationComplexAbelianVarieties
+import Theorems.hex_9a.hex_8d.Thm_GlobalTheory_AbLaw_FromCube_cube
+import Theorems.hex_f5.hex_63.Thm_GlobalTheory_AbLaw_FromCube_weil
+import Theorems.hex_97.hex_1f.Thm_GlobalTheory_AbLaw_FromCube_weilNondeg
+import Theorems.hex_3e.hex_00.Thm_GlobalTheory_PairingLevels_Rep_cube
+import Theorems.hex_03.hex_44.Thm_GlobalTheory_PsiSpread_Extends_cube
+import Theorems.hex_f9.hex_1e.Thm_GlobalTheory_allSixLaws
+import Theorems.hex_c9.hex_67.Thm_GlobalTheory_thetaUnifAV_of_laws
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open scoped CategoryTheory.Obj
+namespace GlobalTheory
+namespace _root_.GlobalTheory
+theorem _root_.solution : _root_.ReciprocityTheory.ChartRestriction.G.Geo.Tor.ThetaUnifAV := by
+  have hLaws := _root_.GlobalTheory.allSixLaws.1
+  exact _root_.GlobalTheory.thetaUnifAV_of_laws hLaws.cube hLaws.mulN hLaws.weil
+    hLaws.weilNondeg hLaws.globalSectionsRank
+end _root_.GlobalTheory
+end GlobalTheory

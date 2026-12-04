@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_48.Thm_GlobalTheory_FlagTan_isDef_const
 -- name    : GlobalTheory.FlagTan.isDef_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:19:56.424047+00:00
 -- url     : https://prove2.me/theorems/d0487816-0a77-5989-a47b-c5a66d69e974

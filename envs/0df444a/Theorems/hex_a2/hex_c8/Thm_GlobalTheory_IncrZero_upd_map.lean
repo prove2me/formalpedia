@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c8.Thm_GlobalTheory_IncrZero_upd_map
 -- name    : GlobalTheory.IncrZero.upd_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:16.784374+00:00
 -- url     : https://prove2.me/theorems/a2c85007-19ec-5869-b010-83e699a0a05d

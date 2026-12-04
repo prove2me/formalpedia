@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_42.Thm_GlobalTheory_T_points_detect_frobenius_sections
 -- name    : GlobalTheory.T.points_detect_frobenius_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:18.349885+00:00
 -- url     : https://prove2.me/theorems/ec424ba7-9639-55e5-a765-888084d04819

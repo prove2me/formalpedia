@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_83.Thm_GlobalTheory_ModelOfOutput_exists_zOn
 -- name    : GlobalTheory.ModelOfOutput.exists_zOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:18:21.27183+00:00
 -- url     : https://prove2.me/theorems/da83153d-888d-53af-a2ab-44c52cfa772b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_aa.Thm_GlobalTheory_HkPerm_exists_perm
 -- name    : GlobalTheory.HkPerm.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:26:03.840129+00:00
 -- url     : https://prove2.me/theorems/35aae3b4-198f-5149-b71b-fbda7c257146

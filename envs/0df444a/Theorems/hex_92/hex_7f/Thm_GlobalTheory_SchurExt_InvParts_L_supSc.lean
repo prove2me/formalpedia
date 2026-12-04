@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7f.Thm_GlobalTheory_SchurExt_InvParts_L_supSc
 -- name    : GlobalTheory.SchurExt.InvParts.L_supSc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:45.854335+00:00
 -- url     : https://prove2.me/theorems/927f6bc6-ae72-5a67-80f0-78a0b8329f78

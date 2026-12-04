@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_57.Thm_GlobalTheory_SiegelSqrt_exists_sqrt
 -- name    : GlobalTheory.SiegelSqrt.exists_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:39:26.869073+00:00
 -- url     : https://prove2.me/theorems/015748f5-3f3e-5791-97d0-4331dbaad832

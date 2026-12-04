@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_23.Thm_GlobalTheory_KerWt_liftL_inl
 -- name    : GlobalTheory.KerWt.liftL_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:33.093005+00:00
 -- url     : https://prove2.me/theorems/c42375e8-becb-5641-95d3-8fce055353d9

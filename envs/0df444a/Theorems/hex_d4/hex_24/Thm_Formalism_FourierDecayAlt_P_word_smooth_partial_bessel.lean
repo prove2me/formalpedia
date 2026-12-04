@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_24.Thm_Formalism_FourierDecayAlt_P_word_smooth_partial_bessel
 -- name    : Formalism.FourierDecayAlt.P.word_smooth_partial_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:20.09812+00:00
 -- url     : https://prove2.me/theorems/d42432ed-4d5b-5f90-891d-ac20a724ccbe

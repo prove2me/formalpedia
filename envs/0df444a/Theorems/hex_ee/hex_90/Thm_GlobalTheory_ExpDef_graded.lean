@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_90.Thm_GlobalTheory_ExpDef_graded
 -- name    : GlobalTheory.ExpDef.graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:38.544156+00:00
 -- url     : https://prove2.me/theorems/ee90ab85-0eb0-58b0-b7ca-bacac003d307

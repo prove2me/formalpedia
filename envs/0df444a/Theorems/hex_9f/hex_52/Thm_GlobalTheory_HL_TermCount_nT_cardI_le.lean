@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_52.Thm_GlobalTheory_HL_TermCount_nT_cardI_le
 -- name    : GlobalTheory.HL.TermCount.nT_cardI_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:35:55.917006+00:00
 -- url     : https://prove2.me/theorems/9f52ce6a-2618-4e49-8893-1a37043ec85c

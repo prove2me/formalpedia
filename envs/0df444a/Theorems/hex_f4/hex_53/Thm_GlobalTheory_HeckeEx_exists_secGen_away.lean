@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_53.Thm_GlobalTheory_HeckeEx_exists_secGen_away
 -- name    : GlobalTheory.HeckeEx.exists_secGen_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:16:14.590657+00:00
 -- url     : https://prove2.me/theorems/f4533d7c-ee82-5998-8112-cf5be3ae163c

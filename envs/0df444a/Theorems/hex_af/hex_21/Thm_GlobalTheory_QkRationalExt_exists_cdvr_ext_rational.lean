@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_21.Thm_GlobalTheory_QkRationalExt_exists_cdvr_ext_rational
 -- name    : GlobalTheory.QkRationalExt.exists_cdvr_ext_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:06:09.150505+00:00
 -- url     : https://prove2.me/theorems/af21c2ff-ee13-5cc3-a2dd-31459a64843f

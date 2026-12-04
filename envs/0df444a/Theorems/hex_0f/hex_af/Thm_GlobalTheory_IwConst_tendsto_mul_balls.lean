@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_af.Thm_GlobalTheory_IwConst_tendsto_mul_balls
 -- name    : GlobalTheory.IwConst.tendsto_mul_balls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:56:01.594234+00:00
 -- url     : https://prove2.me/theorems/0faffc99-739c-56c3-ab8e-339b310169db

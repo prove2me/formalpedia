@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_11.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRCentre_genW_sum
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRCentre.genW_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:37.450386+00:00
 -- url     : https://prove2.me/theorems/86110918-7f68-5a75-a89c-c17f39950cd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_36.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stVGeo_of_chart
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stVGeo_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:20.003693+00:00
 -- url     : https://prove2.me/theorems/6e36c077-7168-5f5d-9195-8d17493fbd76

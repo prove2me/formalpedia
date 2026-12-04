@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_15.Thm_GlobalTheory_BKReal_PiSys_gal_ev
 -- name    : GlobalTheory.BKReal.PiSys.gal_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:37.18948+00:00
 -- url     : https://prove2.me/theorems/9f151a27-baac-55ba-b469-101d85972d01

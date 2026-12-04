@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a0.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_column_value_nonempty_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.column_value_nonempty_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:36.431281+00:00
 -- url     : https://prove2.me/theorems/3aa08074-92ee-5694-ba9f-cd36f66e483d

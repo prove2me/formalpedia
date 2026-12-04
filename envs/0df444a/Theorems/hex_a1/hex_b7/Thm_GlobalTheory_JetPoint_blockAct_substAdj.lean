@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b7.Thm_GlobalTheory_JetPoint_blockAct_substAdj
 -- name    : GlobalTheory.JetPoint.blockAct_substAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:47.50106+00:00
 -- url     : https://prove2.me/theorems/a1b7f6d9-da21-5d8a-bfbf-8b130be2d682

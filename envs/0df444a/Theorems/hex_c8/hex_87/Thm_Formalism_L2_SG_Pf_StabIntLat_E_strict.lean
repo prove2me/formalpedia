@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_87.Thm_Formalism_L2_SG_Pf_StabIntLat_E_strict
 -- name    : Formalism.L2.SG.Pf.StabIntLat.E_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:40.046481+00:00
 -- url     : https://prove2.me/theorems/c8872016-0da0-5de5-bcb8-c4c9201e80d5

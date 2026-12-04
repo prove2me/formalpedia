@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_LefebvreLemmas_nt_pythagorean_sixty_dvd_mul
 -- name    : LefebvreLemmas.nt_pythagorean_sixty_dvd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:49:04.645728+00:00
 -- url     : https://prove2.me/theorems/c9ddaf5d-698e-5985-8ff1-5c6e5708da2b

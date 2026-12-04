@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d7.Thm_GlobalTheory_T_hodge_inner_product_adjoint
 -- name    : GlobalTheory.T.hodge_inner_product_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:22:44.008662+00:00
 -- url     : https://prove2.me/theorems/c8d71c56-21d5-5a34-b776-1d74e6277d05

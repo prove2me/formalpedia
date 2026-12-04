@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_GraphTr_X_eq
 -- name    : GlobalTheory.GraphTr.X_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:02.046263+00:00
 -- url     : https://prove2.me/theorems/106ebd74-4f14-5990-a5a4-bcfa2974a190

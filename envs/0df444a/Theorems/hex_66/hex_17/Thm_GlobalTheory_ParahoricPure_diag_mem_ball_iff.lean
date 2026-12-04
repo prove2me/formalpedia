@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_17.Thm_GlobalTheory_ParahoricPure_diag_mem_ball_iff
 -- name    : GlobalTheory.ParahoricPure.diag_mem_ball_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:38.320855+00:00
 -- url     : https://prove2.me/theorems/66176132-41a5-5b8a-b963-20707355af81

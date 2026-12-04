@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_87.Thm_Formalism_L2_SG_Pf_LMK_etaH_sum
 -- name    : Formalism.L2.SG.Pf.LMK.etaH_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:12.988972+00:00
 -- url     : https://prove2.me/theorems/7887f5fc-4a57-50b9-9690-a1008f72ad81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a7.Thm_GlobalTheory_T_boundModTwoUniformizerAtTwo_of_chebotarev
 -- name    : GlobalTheory.T.boundModTwoUniformizerAtTwo_of_chebotarev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:58.675805+00:00
 -- url     : https://prove2.me/theorems/13a7e3e6-d764-5509-ad18-1c4991eba7e3

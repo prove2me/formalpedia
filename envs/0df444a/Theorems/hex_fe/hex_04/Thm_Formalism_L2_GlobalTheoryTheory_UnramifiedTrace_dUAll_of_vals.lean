@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_04.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedTrace_dUAll_of_vals
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedTrace.dUAll_of_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:26:22.761359+00:00
 -- url     : https://prove2.me/theorems/fe04176f-936b-5078-90e3-cc00b7a2467d

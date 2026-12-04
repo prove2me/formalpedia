@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_be.Thm_GlobalTheory_Mem_Col2_ChartLevel_chi_eq_prod
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.chi_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:06.104565+00:00
 -- url     : https://prove2.me/theorems/2ebe9e9c-a518-58b1-9c53-626b09723fab

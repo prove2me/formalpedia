@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_37.Thm_GlobalTheory_MomT_FromComb_phi_conj
 -- name    : GlobalTheory.MomT.FromComb.phi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:58.62516+00:00
 -- url     : https://prove2.me/theorems/4d37a005-7c89-5f81-be4b-5210fd99880c

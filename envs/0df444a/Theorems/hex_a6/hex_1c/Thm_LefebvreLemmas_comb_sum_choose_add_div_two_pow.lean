@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1c.Thm_LefebvreLemmas_comb_sum_choose_add_div_two_pow
 -- name    : LefebvreLemmas.comb_sum_choose_add_div_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:44.821142+00:00
 -- url     : https://prove2.me/theorems/a61cd901-bf95-505e-b81d-2d587d43183a

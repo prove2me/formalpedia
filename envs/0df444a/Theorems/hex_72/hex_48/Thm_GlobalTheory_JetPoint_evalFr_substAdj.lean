@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_48.Thm_GlobalTheory_JetPoint_evalFr_substAdj
 -- name    : GlobalTheory.JetPoint.evalFr_substAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:48.729583+00:00
 -- url     : https://prove2.me/theorems/72482603-78aa-5f44-8514-c5eb7e28c972

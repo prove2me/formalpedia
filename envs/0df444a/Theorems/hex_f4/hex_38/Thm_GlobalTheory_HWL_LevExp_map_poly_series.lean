@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_GlobalTheory_HWL_LevExp_map_poly_series
 -- name    : GlobalTheory.HWL.LevExp.map_poly_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:12:22.414589+00:00
 -- url     : https://prove2.me/theorems/f438e5c1-5fc2-5a64-8953-56132be0913f

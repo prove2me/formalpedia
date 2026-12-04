@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_16.Thm_Formalism_L2_SG_Pf_CoefCC_smul_coefM_translate_inCC_kfin_gapOK
 -- name    : Formalism.L2.SG.Pf.CoefCC.smul_coefM_translate_inCC_kfin_gapOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:15:33.099282+00:00
 -- url     : https://prove2.me/theorems/5d16bbf8-43c2-57ba-a133-2d714b7da3db

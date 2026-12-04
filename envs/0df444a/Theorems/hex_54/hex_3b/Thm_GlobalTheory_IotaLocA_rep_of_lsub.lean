@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3b.Thm_GlobalTheory_IotaLocA_rep_of_lsub
 -- name    : GlobalTheory.IotaLocA.rep_of_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:05.870135+00:00
 -- url     : https://prove2.me/theorems/543b4864-9821-570e-955f-f487117eb4f5

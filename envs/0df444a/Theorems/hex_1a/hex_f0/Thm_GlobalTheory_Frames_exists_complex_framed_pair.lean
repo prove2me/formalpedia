@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f0.Thm_GlobalTheory_Frames_exists_complex_framed_pair
 -- name    : GlobalTheory.Frames.exists_complex_framed_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:49:20.84297+00:00
 -- url     : https://prove2.me/theorems/1af0b6b8-c705-5005-9227-7ff4f3c701ac

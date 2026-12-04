@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_70.Thm_GlobalTheory_LatAdLoc_incl_smul
 -- name    : GlobalTheory.LatAdLoc.incl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:59.850789+00:00
 -- url     : https://prove2.me/theorems/e17068ac-bc86-5e50-8f64-deaeccf0adae

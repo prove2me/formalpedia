@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_bb.Thm_AvramDividend_Classical_avram_p4_f5_original_stopped_liminf_localisation_certificate
 -- name    : AvramDividend.Classical.avram_p4_f5_original_stopped_liminf_localisation_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:10:35.519295+00:00
 -- url     : https://prove2.me/theorems/88bb79cb-7dd2-4dc8-a407-4bb82a890986

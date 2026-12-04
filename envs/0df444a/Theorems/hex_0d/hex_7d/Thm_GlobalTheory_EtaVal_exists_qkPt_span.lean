@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7d.Thm_GlobalTheory_EtaVal_exists_qkPt_span
 -- name    : GlobalTheory.EtaVal.exists_qkPt_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:54:45.151161+00:00
 -- url     : https://prove2.me/theorems/0d7dd178-d180-5b75-9e85-3088d7934123

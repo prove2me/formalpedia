@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_79.Thm_GlobalTheory_CompanionTheory_BetaFil_img_smul
 -- name    : GlobalTheory.CompanionTheory.BetaFil.img_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:44.577642+00:00
 -- url     : https://prove2.me/theorems/3b799863-d123-50ca-a42e-5ea0f6b347db

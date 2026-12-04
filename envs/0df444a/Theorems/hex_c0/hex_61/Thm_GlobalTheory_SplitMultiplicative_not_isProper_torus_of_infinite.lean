@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_61.Thm_GlobalTheory_SplitMultiplicative_not_isProper_torus_of_infinite
 -- name    : GlobalTheory.SplitMultiplicative.not_isProper_torus_of_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:47.286483+00:00
 -- url     : https://prove2.me/theorems/c0613077-a911-5c76-9cda-95e31be33483

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_Rec_evR_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.evR_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:41:57.986529+00:00
 -- url     : https://prove2.me/theorems/dbb3e73a-ee10-5f51-807d-816dab8a1ede

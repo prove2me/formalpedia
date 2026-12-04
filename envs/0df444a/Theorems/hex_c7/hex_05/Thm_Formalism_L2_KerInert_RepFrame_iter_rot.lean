@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_05.Thm_Formalism_L2_KerInert_RepFrame_iter_rot
 -- name    : Formalism.L2.KerInert.RepFrame.iter_rot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:32.60243+00:00
 -- url     : https://prove2.me/theorems/c705344d-f79b-57c8-a08c-3a8a7ea11fe9

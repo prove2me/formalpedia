@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_59.Thm_GlobalTheory_IotaGraph_mem_graph_iff
 -- name    : GlobalTheory.IotaGraph.mem_graph_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:37.820967+00:00
 -- url     : https://prove2.me/theorems/41593120-b7c7-52c6-8e17-116de6191cfd

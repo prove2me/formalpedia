@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_13.Thm_GlobalTheory_BrCompare_conclusion_iff
 -- name    : GlobalTheory.BrCompare.conclusion_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:24:28.227563+00:00
 -- url     : https://prove2.me/theorems/5213e016-a519-5cbb-81e9-d603f2016199

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f2.Thm_Formalism_L2_S_Pv_MSTypP_msTyp_holds
 -- name    : Formalism.L2.S.Pv.MSTypP.msTyp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:50:08.152947+00:00
 -- url     : https://prove2.me/theorems/fbf28abf-8a05-5f2f-ae80-1b3dcd5b0c7d

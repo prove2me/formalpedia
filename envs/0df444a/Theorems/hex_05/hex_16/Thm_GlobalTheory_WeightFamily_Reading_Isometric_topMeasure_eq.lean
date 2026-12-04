@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_WeightFamily_Reading_Isometric_topMeasure_eq
 -- name    : GlobalTheory.WeightFamily.Reading.Isometric.topMeasure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:27:55.03467+00:00
 -- url     : https://prove2.me/theorems/0516c18c-dd50-5b91-a66e-d6558c757d9a

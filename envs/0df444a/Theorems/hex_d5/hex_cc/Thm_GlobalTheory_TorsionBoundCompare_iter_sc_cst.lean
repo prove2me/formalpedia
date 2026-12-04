@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cc.Thm_GlobalTheory_TorsionBoundCompare_iter_sc_cst
 -- name    : GlobalTheory.TorsionBoundCompare.iter_sc_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T17:43:26.884075+00:00
 -- url     : https://prove2.me/theorems/d5ccba74-ab07-5899-868d-05a2f64de28b

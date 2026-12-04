@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_33.Thm_GlobalTheory_IotaLocA_off_step
 -- name    : GlobalTheory.IotaLocA.off_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:44.446227+00:00
 -- url     : https://prove2.me/theorems/9633fb4b-e711-55f4-bdf9-7b5286a69d17

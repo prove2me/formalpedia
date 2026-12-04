@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_61.Thm_P2M_GlobalTheory_ProdSubquot_irreducible_subquotient_prod__0fb9c776e989
 -- name    : P2M_GlobalTheory_ProdSubquot_irreducible_subquotient_prod__0fb9c776e989
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:37.75978+00:00
 -- url     : https://prove2.me/theorems/4f6109e2-b67e-5037-9685-026b9a5984df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f4.Thm_Formalism_L2_SG_Pf_LMK_locK_join
 -- name    : Formalism.L2.SG.Pf.LMK.locK_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:09.724059+00:00
 -- url     : https://prove2.me/theorems/58f4f21c-8031-57a0-aff9-e652efed146e

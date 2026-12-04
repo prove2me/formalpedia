@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_56.Thm_GlobalTheory_FrobPowDefect_ev_one_subst_nmul
 -- name    : GlobalTheory.FrobPowDefect.ev_one_subst_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:54:06.687859+00:00
 -- url     : https://prove2.me/theorems/e956aef4-b339-51ce-9e47-691502d6983f

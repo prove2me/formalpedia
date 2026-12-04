@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ce.Thm_Formalism_L2_SG_Pf_LMK_modK_tMod
 -- name    : Formalism.L2.SG.Pf.LMK.modK_tMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:31:54.096496+00:00
 -- url     : https://prove2.me/theorems/51ce8931-12aa-50c9-a6d3-9d099541504c

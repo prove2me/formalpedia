@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b2.Thm_GlobalTheory_InertConjVal_phiO_comp
 -- name    : GlobalTheory.InertConjVal.phiO_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:45.980297+00:00
 -- url     : https://prove2.me/theorems/75b200d0-0f5b-54a2-b8eb-d6409cd9b1da

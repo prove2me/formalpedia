@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c5.Thm_GlobalTheory_PMon_exists_phiSt_invariant_nondegenerate_linearForm
 -- name    : GlobalTheory.PMon.exists_phiSt_invariant_nondegenerate_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:22.115596+00:00
 -- url     : https://prove2.me/theorems/0ec594ab-a5e0-59a7-9027-2afa950a7385

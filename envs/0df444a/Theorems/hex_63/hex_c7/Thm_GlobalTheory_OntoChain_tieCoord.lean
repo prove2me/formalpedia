@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c7.Thm_GlobalTheory_OntoChain_tieCoord
 -- name    : GlobalTheory.OntoChain.tieCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:46:30.414546+00:00
 -- url     : https://prove2.me/theorems/63c7000f-320d-50de-83b3-75529c9dd400

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_71.Thm_GlobalTheory_T_exists_semiAbelianTripleMap_extending_modelMap
 -- name    : GlobalTheory.T.exists_semiAbelianTripleMap_extending_modelMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:27.611683+00:00
 -- url     : https://prove2.me/theorems/127138c3-ad6a-50ff-8458-148f632ebe6c

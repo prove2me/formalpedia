@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_28.Thm_GlobalTheory_QLog_Window_frob_smul
 -- name    : GlobalTheory.QLog.Window.frob_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:25.456638+00:00
 -- url     : https://prove2.me/theorems/da283d8f-09e5-56b8-ac78-32421861ab04

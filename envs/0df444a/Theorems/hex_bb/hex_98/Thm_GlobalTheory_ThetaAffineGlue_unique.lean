@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_98.Thm_GlobalTheory_ThetaAffineGlue_unique
 -- name    : GlobalTheory.ThetaAffineGlue.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:05:21.106146+00:00
 -- url     : https://prove2.me/theorems/bb9814d6-b60e-57a4-89cc-992b612d2ca5

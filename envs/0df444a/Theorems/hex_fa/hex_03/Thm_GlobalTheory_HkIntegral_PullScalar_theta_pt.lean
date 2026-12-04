@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_03.Thm_GlobalTheory_HkIntegral_PullScalar_theta_pt
 -- name    : GlobalTheory.HkIntegral.PullScalar.theta_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:28:44.338491+00:00
 -- url     : https://prove2.me/theorems/fa0370ad-ae32-5025-b2ad-1aad8ea1e800

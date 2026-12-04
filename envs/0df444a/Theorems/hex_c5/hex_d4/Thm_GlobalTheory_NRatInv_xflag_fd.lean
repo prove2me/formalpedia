@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d4.Thm_GlobalTheory_NRatInv_xflag_fd
 -- name    : GlobalTheory.NRatInv.xflag_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:22.507822+00:00
 -- url     : https://prove2.me/theorems/c5d48b37-7ce0-577a-a5cb-107c97224ab2

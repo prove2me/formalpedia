@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_22.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_RdV
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_RdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:09.881723+00:00
 -- url     : https://prove2.me/theorems/6f2224da-5c06-5453-95d6-01baf9e6f610

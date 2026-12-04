@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_be.Thm_GlobalTheory_LamT_secInt_baseChange
 -- name    : GlobalTheory.LamT.secInt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:39:58.106479+00:00
 -- url     : https://prove2.me/theorems/a4be6d06-28cc-529b-a4e4-dff8d9f933ff

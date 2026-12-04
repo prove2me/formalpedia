@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1c.Thm_GlobalTheory_DSCharLowest_discreteSeriesCharacter_of_parameter
 -- name    : GlobalTheory.DSCharLowest.discreteSeriesCharacter_of_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:52.780067+00:00
 -- url     : https://prove2.me/theorems/a71c198e-da95-5fcf-ba77-fae0175f85d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b7.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZonalExists_cosetsIn_ncard_ne_zero
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZonalExists.cosetsIn_ncard_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:54.90056+00:00
 -- url     : https://prove2.me/theorems/5fb78b1a-4eef-5c7b-b7eb-7f484b3bfc50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0d.Thm_GlobalTheory_InertExchange_exists_smul_mem_of_fg
 -- name    : GlobalTheory.InertExchange.exists_smul_mem_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:15.937008+00:00
 -- url     : https://prove2.me/theorems/f20d245c-6a68-5570-a667-2057875acbc5

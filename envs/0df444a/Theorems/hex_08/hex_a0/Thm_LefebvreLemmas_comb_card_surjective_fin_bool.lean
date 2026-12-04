@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a0.Thm_LefebvreLemmas_comb_card_surjective_fin_bool
 -- name    : LefebvreLemmas.comb_card_surjective_fin_bool
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:25.134658+00:00
 -- url     : https://prove2.me/theorems/08a058ad-33db-549e-9ee6-1927f8dfb4a0

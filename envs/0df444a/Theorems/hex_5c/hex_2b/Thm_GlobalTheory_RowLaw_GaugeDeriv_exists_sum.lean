@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_GlobalTheory_RowLaw_GaugeDeriv_exists_sum
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:19:24.696415+00:00
 -- url     : https://prove2.me/theorems/5c2bfd32-4893-4989-bb01-9c529be4b62e

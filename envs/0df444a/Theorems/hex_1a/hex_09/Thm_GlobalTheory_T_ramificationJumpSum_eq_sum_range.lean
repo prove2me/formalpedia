@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_09.Thm_GlobalTheory_T_ramificationJumpSum_eq_sum_range
 -- name    : GlobalTheory.T.ramificationJumpSum_eq_sum_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:04.602618+00:00
 -- url     : https://prove2.me/theorems/1a09deca-558e-544a-87d8-cf1b149f3928

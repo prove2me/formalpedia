@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6c.Thm_GlobalTheory_ProperFinite_support_pushforward_ssubset
 -- name    : GlobalTheory.ProperFinite.support_pushforward_ssubset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:48.691482+00:00
 -- url     : https://prove2.me/theorems/486cfd1d-fdf4-5dae-9235-7bec2f60e768

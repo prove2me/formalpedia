@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_PB_Top_abs_limNum_sub_le
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.Top.abs_limNum_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:47.555874+00:00
 -- url     : https://prove2.me/theorems/3a8e2aaf-4775-5601-a621-d432d8add055

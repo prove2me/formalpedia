@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_72.Thm_GlobalTheory_PendOf_EigSpanProof_mapCoef_add
 -- name    : GlobalTheory.PendOf.EigSpanProof.mapCoef_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:29.577687+00:00
 -- url     : https://prove2.me/theorems/8b72aa6a-7d3c-5ee1-a7c5-0c7c8af9cbcc

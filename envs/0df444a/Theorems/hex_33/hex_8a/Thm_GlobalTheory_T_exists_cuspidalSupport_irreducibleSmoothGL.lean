@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8a.Thm_GlobalTheory_T_exists_cuspidalSupport_irreducibleSmoothGL
 -- name    : GlobalTheory.T.exists_cuspidalSupport_irreducibleSmoothGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:29.500483+00:00
 -- url     : https://prove2.me/theorems/338ae776-1502-5633-b5db-1ed925d5ac61

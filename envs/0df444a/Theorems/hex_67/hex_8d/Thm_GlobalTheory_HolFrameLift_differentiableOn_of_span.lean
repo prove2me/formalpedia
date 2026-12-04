@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8d.Thm_GlobalTheory_HolFrameLift_differentiableOn_of_span
 -- name    : GlobalTheory.HolFrameLift.differentiableOn_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:39:17.440963+00:00
 -- url     : https://prove2.me/theorems/678d2dfe-a0fc-5c31-a176-4b88862301d3

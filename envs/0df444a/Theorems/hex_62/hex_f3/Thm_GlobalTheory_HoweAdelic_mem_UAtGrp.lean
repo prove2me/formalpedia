@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f3.Thm_GlobalTheory_HoweAdelic_mem_UAtGrp
 -- name    : GlobalTheory.HoweAdelic.mem_UAtGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:01.293989+00:00
 -- url     : https://prove2.me/theorems/62f30672-960d-58ef-8b7a-78d9a3efd51a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_67.Thm_GlobalTheory_InertLift_matrix_pair_ext
 -- name    : GlobalTheory.InertLift.matrix_pair_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:22:21.486105+00:00
 -- url     : https://prove2.me/theorems/0d671715-15bf-550b-b3e0-3a2e83ede01c

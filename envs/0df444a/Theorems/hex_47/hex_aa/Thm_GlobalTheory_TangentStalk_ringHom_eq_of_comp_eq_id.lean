@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_aa.Thm_GlobalTheory_TangentStalk_ringHom_eq_of_comp_eq_id
 -- name    : GlobalTheory.TangentStalk.ringHom_eq_of_comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:35.92089+00:00
 -- url     : https://prove2.me/theorems/47aa4a82-5319-5aa0-987b-6b1078fbd4d8

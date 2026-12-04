@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3c.Thm_Formalism_L2_KerInert_JetIntegrality_goodB_sum
 -- name    : Formalism.L2.KerInert.JetIntegrality.goodB_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:45.187481+00:00
 -- url     : https://prove2.me/theorems/5c3c27c6-65a7-543b-a1fd-4fbb72f680ff

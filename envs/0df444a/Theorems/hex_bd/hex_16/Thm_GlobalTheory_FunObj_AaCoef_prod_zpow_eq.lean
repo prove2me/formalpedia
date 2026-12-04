@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_GlobalTheory_FunObj_AaCoef_prod_zpow_eq
 -- name    : GlobalTheory.FunObj.AaCoef.prod_zpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:27.008733+00:00
 -- url     : https://prove2.me/theorems/bd164171-9c55-5b21-a8f5-8eaeac089334

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1c.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_vlet_minus_1
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.vlet_minus_1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:29.742526+00:00
 -- url     : https://prove2.me/theorems/471ca642-f5a9-5746-9802-3aaa485e505e

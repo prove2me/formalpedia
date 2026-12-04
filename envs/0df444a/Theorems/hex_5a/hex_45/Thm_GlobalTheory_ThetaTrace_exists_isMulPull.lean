@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_GlobalTheory_ThetaTrace_exists_isMulPull
 -- name    : GlobalTheory.ThetaTrace.exists_isMulPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:38.133267+00:00
 -- url     : https://prove2.me/theorems/5a45bde9-e657-59e0-883b-f96857aba0e0

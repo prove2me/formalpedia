@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3d.Thm_GlobalTheory_T_all_uniformization_laws_hold
 -- name    : GlobalTheory.T.all_uniformization_laws_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:41:17.057301+00:00
 -- url     : https://prove2.me/theorems/823dc584-1eb7-51e8-b30d-7a75307a8743

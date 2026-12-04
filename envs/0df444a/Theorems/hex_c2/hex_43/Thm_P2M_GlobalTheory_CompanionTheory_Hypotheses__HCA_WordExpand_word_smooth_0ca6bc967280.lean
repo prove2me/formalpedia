@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_43.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_smooth_0ca6bc967280
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_word_smooth_0ca6bc967280
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:03:13.144592+00:00
 -- url     : https://prove2.me/theorems/c2433fac-ca01-5fc8-9436-b3d4e2c44ad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_88.Thm_GlobalTheory_CoverPinCompare_isXiDet_unique
 -- name    : GlobalTheory.CoverPinCompare.isXiDet_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:06:40.706333+00:00
 -- url     : https://prove2.me/theorems/a488371d-536c-5e5a-a5c7-ba722a8334bd

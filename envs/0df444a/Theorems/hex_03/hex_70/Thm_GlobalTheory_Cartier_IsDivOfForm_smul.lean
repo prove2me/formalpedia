@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_70.Thm_GlobalTheory_Cartier_IsDivOfForm_smul
 -- name    : GlobalTheory.Cartier.IsDivOfForm.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:13.729456+00:00
 -- url     : https://prove2.me/theorems/03700705-42ad-5952-8a0f-57e240a0a312

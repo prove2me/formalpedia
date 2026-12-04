@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_25.Thm_GlobalTheory_HolDict_GS_sgn_sq
 -- name    : GlobalTheory.HolDict.GS.sgn_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:01.847977+00:00
 -- url     : https://prove2.me/theorems/ab25fcce-1971-5104-9ecf-1d0bc910f511

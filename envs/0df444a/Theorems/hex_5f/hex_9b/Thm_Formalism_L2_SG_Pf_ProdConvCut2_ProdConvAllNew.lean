@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9b.Thm_Formalism_L2_SG_Pf_ProdConvCut2_ProdConvAllNew
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.ProdConvAllNew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:50:35.546672+00:00
 -- url     : https://prove2.me/theorems/5f9bf736-6ef8-544d-848c-b43670a75e6c

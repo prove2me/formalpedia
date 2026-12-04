@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c9.Thm_GlobalTheory_BSP_DiscSer_norm_W_mono
 -- name    : GlobalTheory.BSP.DiscSer.norm_W_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:19.186458+00:00
 -- url     : https://prove2.me/theorems/cac99e72-82d5-52ca-a61e-d4897f38f250

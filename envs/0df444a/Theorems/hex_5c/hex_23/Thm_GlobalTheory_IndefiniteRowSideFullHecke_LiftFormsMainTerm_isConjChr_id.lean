@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_23.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LiftFormsMainTerm_isConjChr_id
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LiftFormsMainTerm.isConjChr_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:43.593305+00:00
 -- url     : https://prove2.me/theorems/5c234947-3a78-5c71-a1af-2e01566f0d73

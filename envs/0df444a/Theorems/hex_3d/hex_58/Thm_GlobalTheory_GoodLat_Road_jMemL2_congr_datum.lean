@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_GlobalTheory_GoodLat_Road_jMemL2_congr_datum
 -- name    : GlobalTheory.GoodLat.Road.jMemL2_congr_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:50:25.571004+00:00
 -- url     : https://prove2.me/theorems/3d5801bd-59de-5022-bdb1-40a488dcb9cc

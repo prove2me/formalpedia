@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2e.Thm_GlobalTheory_T_archimedeanMatrixSmoothing_moderateGrowth
 -- name    : GlobalTheory.T.archimedeanMatrixSmoothing_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:20.397974+00:00
 -- url     : https://prove2.me/theorems/242e75bf-4b49-572f-b5c0-64f4bacbad4b

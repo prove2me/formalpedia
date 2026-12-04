@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_28.Thm_GlobalTheory_CompanionTheory_EpsteinThetaC_continuous_thetaC
 -- name    : GlobalTheory.CompanionTheory.EpsteinThetaC.continuous_thetaC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:53:47.652483+00:00
 -- url     : https://prove2.me/theorems/4528ccc5-0e5c-5a4d-98ea-be9e84e8fffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_15.Thm_GroundTheory_Automorphic_GodementJacquet_norm_lt_one_of_summable
 -- name    : GroundTheory.Automorphic.GodementJacquet.norm_lt_one_of_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:57:24.00388+00:00
 -- url     : https://prove2.me/theorems/8c150497-7c7a-5b47-a972-f2d014c48ef4

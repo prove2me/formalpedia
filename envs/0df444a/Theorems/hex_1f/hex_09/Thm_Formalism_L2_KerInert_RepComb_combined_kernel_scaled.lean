@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_09.Thm_Formalism_L2_KerInert_RepComb_combined_kernel_scaled
 -- name    : Formalism.L2.KerInert.RepComb.combined_kernel_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:49.048248+00:00
 -- url     : https://prove2.me/theorems/1f09ff74-eb21-5228-a289-200cd3a8c267

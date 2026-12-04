@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_60.Thm_Formalism_MainNotions_DIV_Proofs_uniform_size_bound_of_open_family
 -- name    : Formalism.MainNotions.DIV.Proofs.uniform_size_bound_of_open_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:51:12.923462+00:00
 -- url     : https://prove2.me/theorems/13609ab7-8670-5618-95be-475bdeffbe42

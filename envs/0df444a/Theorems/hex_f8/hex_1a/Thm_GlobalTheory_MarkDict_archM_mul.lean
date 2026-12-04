@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1a.Thm_GlobalTheory_MarkDict_archM_mul
 -- name    : GlobalTheory.MarkDict.archM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:30.57212+00:00
 -- url     : https://prove2.me/theorems/f81a01e1-2441-51b4-9460-dfc677b7073a

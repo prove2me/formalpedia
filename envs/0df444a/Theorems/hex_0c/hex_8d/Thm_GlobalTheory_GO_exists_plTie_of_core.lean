@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8d.Thm_GlobalTheory_GO_exists_plTie_of_core
 -- name    : GlobalTheory.GO.exists_plTie_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:06:04.705268+00:00
 -- url     : https://prove2.me/theorems/0c8d5996-06a6-5254-87b0-f5ab7cdbeb75

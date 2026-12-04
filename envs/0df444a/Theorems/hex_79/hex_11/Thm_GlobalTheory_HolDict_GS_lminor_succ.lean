@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_11.Thm_GlobalTheory_HolDict_GS_lminor_succ
 -- name    : GlobalTheory.HolDict.GS.lminor_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:11.909908+00:00
 -- url     : https://prove2.me/theorems/79115025-6f98-55d5-a5b9-471c041fe946

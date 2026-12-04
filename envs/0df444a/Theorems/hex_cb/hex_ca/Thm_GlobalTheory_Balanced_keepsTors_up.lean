@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ca.Thm_GlobalTheory_Balanced_keepsTors_up
 -- name    : GlobalTheory.Balanced.keepsTors_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:38.209292+00:00
 -- url     : https://prove2.me/theorems/cbca20e6-bb34-5f3e-bb42-e57b0e281391

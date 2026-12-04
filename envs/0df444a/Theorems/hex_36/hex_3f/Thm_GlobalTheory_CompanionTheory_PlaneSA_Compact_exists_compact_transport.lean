@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3f.Thm_GlobalTheory_CompanionTheory_PlaneSA_Compact_exists_compact_transport
 -- name    : GlobalTheory.CompanionTheory.PlaneSA.Compact.exists_compact_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:05:20.923548+00:00
 -- url     : https://prove2.me/theorems/363f5160-1a05-50d4-a6ca-beaa0885aaf1

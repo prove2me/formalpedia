@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e7.Thm_GlobalTheory_IdNF_fe_of
 -- name    : GlobalTheory.IdNF.fe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:15.837284+00:00
 -- url     : https://prove2.me/theorems/86e7a971-842a-5f3c-a481-2ba86096a61d

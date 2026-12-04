@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_df.Thm_GlobalTheory_LamT_FieldPoly_evR_frChg_mul_triangular
 -- name    : GlobalTheory.LamT.FieldPoly.evR_frChg_mul_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:24.846005+00:00
 -- url     : https://prove2.me/theorems/f3dfeaa8-856b-5438-bc35-8e341a8dd0aa

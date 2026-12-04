@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c0.Thm_GlobalTheory_BKReal_constantCoeff_frobS_apply
 -- name    : GlobalTheory.BKReal.constantCoeff_frobS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:14.889496+00:00
 -- url     : https://prove2.me/theorems/5dc035b3-0b96-5c31-9d59-c4677865ebc0

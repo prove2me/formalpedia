@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_95.Thm_GlobalTheory_AnReadModel_exists_std
 -- name    : GlobalTheory.AnReadModel.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:28.988585+00:00
 -- url     : https://prove2.me/theorems/b79508fa-99eb-54c6-9863-be7dcd5a1529

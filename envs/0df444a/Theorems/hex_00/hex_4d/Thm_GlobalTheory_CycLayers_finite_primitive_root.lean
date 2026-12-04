@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4d.Thm_GlobalTheory_CycLayers_finite_primitive_root
 -- name    : GlobalTheory.CycLayers.finite_primitive_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:39:13.876692+00:00
 -- url     : https://prove2.me/theorems/004d89c5-ddb1-578c-83ab-0c1366cbd16b

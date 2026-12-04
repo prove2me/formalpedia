@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_79.Thm_GlobalTheory_HTBasisEx_exists_htBasis
 -- name    : GlobalTheory.HTBasisEx.exists_htBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:11:33.470233+00:00
 -- url     : https://prove2.me/theorems/7379f6f1-9fd1-548e-8d64-52970518bb4a

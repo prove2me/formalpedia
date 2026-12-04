@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c2.Thm_GlobalTheory_KerStd_AdBas_span_top
 -- name    : GlobalTheory.KerStd.AdBas.span_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:44.830764+00:00
 -- url     : https://prove2.me/theorems/57c2220c-468a-5472-b3f8-d98a8794d60e

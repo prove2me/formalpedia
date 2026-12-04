@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_91.Thm_LefebvreLemmas_ineq_sum_inv_three_consecutive
 -- name    : LefebvreLemmas.ineq_sum_inv_three_consecutive
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:20.830788+00:00
 -- url     : https://prove2.me/theorems/1991b0f4-c5e5-52a2-abaa-11fe22912707

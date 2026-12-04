@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_78.Thm_Formalism_L2_SG_Pf_AllRowsEtAlg_eT_idem
 -- name    : Formalism.L2.SG.Pf.AllRowsEtAlg.eT_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:05:49.930619+00:00
 -- url     : https://prove2.me/theorems/8278ea2e-8813-5a4f-9fd1-28e720cc84da

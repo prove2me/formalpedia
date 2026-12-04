@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_24.Thm_GlobalTheory_Pst_QuotLine_enl_charPol
 -- name    : GlobalTheory.Pst.QuotLine.enl_charPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:03:09.890503+00:00
 -- url     : https://prove2.me/theorems/1f24b60a-0baf-5422-b58f-82ba40d36e9d

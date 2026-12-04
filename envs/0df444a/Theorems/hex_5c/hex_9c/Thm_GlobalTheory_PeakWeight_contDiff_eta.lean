@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9c.Thm_GlobalTheory_PeakWeight_contDiff_eta
 -- name    : GlobalTheory.PeakWeight.contDiff_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:55.866034+00:00
 -- url     : https://prove2.me/theorems/5c9c8780-6b6b-5dc2-b491-89ac7400a728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_75.Thm_LefebvreLemmas_geo_sum_card_fixed_points_self_maps
 -- name    : LefebvreLemmas.geo_sum_card_fixed_points_self_maps
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:04.741388+00:00
 -- url     : https://prove2.me/theorems/3775b871-017d-54ce-b3c7-84d1062f7262

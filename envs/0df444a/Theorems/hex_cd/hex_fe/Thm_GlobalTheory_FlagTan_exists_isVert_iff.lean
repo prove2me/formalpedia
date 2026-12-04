@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fe.Thm_GlobalTheory_FlagTan_exists_isVert_iff
 -- name    : GlobalTheory.FlagTan.exists_isVert_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:45.324344+00:00
 -- url     : https://prove2.me/theorems/cdfe998d-031b-5d0c-a1c3-0439fbffac7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_70.Thm_GlobalTheory_EntryBridge_volN_one_ne
 -- name    : GlobalTheory.EntryBridge.volN_one_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:43:11.910689+00:00
 -- url     : https://prove2.me/theorems/11705597-e45b-57ce-8f1a-28f2055e3e05

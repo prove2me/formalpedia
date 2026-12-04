@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_11.Thm_Formalism_IndefR_Eqv_md_tendsto_seq
 -- name    : Formalism.IndefR.Eqv.md_tendsto_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:04.934066+00:00
 -- url     : https://prove2.me/theorems/fe111da8-9bba-5189-8610-254a2b6f96af

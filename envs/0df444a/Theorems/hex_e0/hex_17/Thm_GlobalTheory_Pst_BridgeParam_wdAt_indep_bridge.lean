@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_17.Thm_GlobalTheory_Pst_BridgeParam_wdAt_indep_bridge
 -- name    : GlobalTheory.Pst.BridgeParam.wdAt_indep_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:31:41.228624+00:00
 -- url     : https://prove2.me/theorems/e017cd53-d527-541e-b516-83b0ab848a78

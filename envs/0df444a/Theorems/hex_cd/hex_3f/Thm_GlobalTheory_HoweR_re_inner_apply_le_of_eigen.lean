@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3f.Thm_GlobalTheory_HoweR_re_inner_apply_le_of_eigen
 -- name    : GlobalTheory.HoweR.re_inner_apply_le_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:16.134213+00:00
 -- url     : https://prove2.me/theorems/cd3f53e3-de3c-58dc-b11b-6542082903c6

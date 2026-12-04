@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_EabH
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_EabH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:29.346127+00:00
 -- url     : https://prove2.me/theorems/02aa3754-8456-5e61-98c8-8f32280f4ff2

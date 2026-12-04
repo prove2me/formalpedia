@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e5.Thm_GlobalTheory_Mem_Col2_MemChart_coset_eq_iff_redV
 -- name    : GlobalTheory.Mem.Col2.MemChart.coset_eq_iff_redV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:19:31.334892+00:00
 -- url     : https://prove2.me/theorems/6ee5270b-f085-57ee-a93e-156eae1f5d77

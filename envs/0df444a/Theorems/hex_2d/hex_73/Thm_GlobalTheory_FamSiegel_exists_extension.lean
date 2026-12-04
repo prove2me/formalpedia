@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_73.Thm_GlobalTheory_FamSiegel_exists_extension
 -- name    : GlobalTheory.FamSiegel.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:04:56.605221+00:00
 -- url     : https://prove2.me/theorems/2d732af2-af4c-5ec7-8882-38284c66329d

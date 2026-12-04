@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d6.Thm_GlobalTheory_PMon_CrisPlus_plus_iterate
 -- name    : GlobalTheory.PMon.CrisPlus.plus_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:47.655869+00:00
 -- url     : https://prove2.me/theorems/49d65357-d831-5a31-a757-46952698f39d

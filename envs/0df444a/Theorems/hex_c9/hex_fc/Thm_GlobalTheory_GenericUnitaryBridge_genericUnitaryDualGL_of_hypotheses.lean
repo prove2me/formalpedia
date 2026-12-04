@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fc.Thm_GlobalTheory_GenericUnitaryBridge_genericUnitaryDualGL_of_hypotheses
 -- name    : GlobalTheory.GenericUnitaryBridge.genericUnitaryDualGL_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:01.556765+00:00
 -- url     : https://prove2.me/theorems/c9fcd5b3-542b-5e50-9d43-5f6fd1db2265

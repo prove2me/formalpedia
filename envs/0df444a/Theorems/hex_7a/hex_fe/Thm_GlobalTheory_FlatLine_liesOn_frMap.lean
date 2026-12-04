@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fe.Thm_GlobalTheory_FlatLine_liesOn_frMap
 -- name    : GlobalTheory.FlatLine.liesOn_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:54:45.113902+00:00
 -- url     : https://prove2.me/theorems/7afe03d8-a114-5a49-90c4-216b9d855dd5

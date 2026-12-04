@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_62.Thm_RootFieldNumerics_perMat_of
 -- name    : RootFieldNumerics.perMat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:30:47.674068+00:00
 -- url     : https://prove2.me/theorems/e662bb1a-1d39-5256-bc2d-ce26fe516808

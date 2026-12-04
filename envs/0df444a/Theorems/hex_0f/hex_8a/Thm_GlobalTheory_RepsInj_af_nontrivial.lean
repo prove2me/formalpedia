@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8a.Thm_GlobalTheory_RepsInj_af_nontrivial
 -- name    : GlobalTheory.RepsInj.af_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:56:26.895023+00:00
 -- url     : https://prove2.me/theorems/0f8a6745-ca16-5d8a-b265-5241ba32e06d

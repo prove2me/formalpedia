@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a7.Thm_GlobalTheory_GKLie_gAct_kconj
 -- name    : GlobalTheory.GKLie.gAct_kconj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:47.168487+00:00
 -- url     : https://prove2.me/theorems/eba7bed3-5536-50c4-b64e-b3a378f1fd32

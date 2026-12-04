@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_95.Thm_GlobalTheory_T_thetaPoints_coords_relabelled_twistedData_series
 -- name    : GlobalTheory.T.thetaPoints_coords_relabelled_twistedData_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:11.265834+00:00
 -- url     : https://prove2.me/theorems/98957ea6-9096-52c9-bb7d-3f5d829b36fb

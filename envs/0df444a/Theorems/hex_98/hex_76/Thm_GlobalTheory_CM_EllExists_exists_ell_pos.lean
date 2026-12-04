@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_76.Thm_GlobalTheory_CM_EllExists_exists_ell_pos
 -- name    : GlobalTheory.CM.EllExists.exists_ell_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:23:37.163236+00:00
 -- url     : https://prove2.me/theorems/9876ac50-eaad-5e1e-b856-6676297181c7

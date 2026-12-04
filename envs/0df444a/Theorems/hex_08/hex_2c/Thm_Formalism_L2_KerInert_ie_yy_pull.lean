@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2c.Thm_Formalism_L2_KerInert_ie_yy_pull
 -- name    : Formalism.L2.KerInert.ie_yy_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:40:00.784484+00:00
 -- url     : https://prove2.me/theorems/082c1647-56f1-568b-b6d9-3f1b41f9d07d

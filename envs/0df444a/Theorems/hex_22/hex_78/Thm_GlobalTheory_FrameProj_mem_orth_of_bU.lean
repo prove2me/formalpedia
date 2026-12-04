@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_78.Thm_GlobalTheory_FrameProj_mem_orth_of_bU
 -- name    : GlobalTheory.FrameProj.mem_orth_of_bU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:46.546813+00:00
 -- url     : https://prove2.me/theorems/227890f1-439f-5764-b836-4cefcf544807

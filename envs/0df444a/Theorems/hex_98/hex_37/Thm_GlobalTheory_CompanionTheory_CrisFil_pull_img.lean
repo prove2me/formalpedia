@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_37.Thm_GlobalTheory_CompanionTheory_CrisFil_pull_img
 -- name    : GlobalTheory.CompanionTheory.CrisFil.pull_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:55.369493+00:00
 -- url     : https://prove2.me/theorems/98370cec-33a3-562b-91d9-a70e140eacb2

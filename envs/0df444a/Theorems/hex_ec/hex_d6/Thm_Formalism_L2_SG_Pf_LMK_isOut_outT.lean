@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d6.Thm_Formalism_L2_SG_Pf_LMK_isOut_outT
 -- name    : Formalism.L2.SG.Pf.LMK.isOut_outT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:27:55.082481+00:00
 -- url     : https://prove2.me/theorems/ecd63286-62cd-5257-8ebc-b0d671399516

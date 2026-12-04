@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c0.Thm_GlobalTheory_ZonalInduct_zonal_vanish
 -- name    : GlobalTheory.ZonalInduct.zonal_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:13:18.321456+00:00
 -- url     : https://prove2.me/theorems/75c039c3-ceef-475c-8556-ee25856e7b7c

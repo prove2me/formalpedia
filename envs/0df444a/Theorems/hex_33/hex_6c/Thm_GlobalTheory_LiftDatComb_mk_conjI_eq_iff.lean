@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6c.Thm_GlobalTheory_LiftDatComb_mk_conjI_eq_iff
 -- name    : GlobalTheory.LiftDatComb.mk_conjI_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:35.142637+00:00
 -- url     : https://prove2.me/theorems/336c2098-c5e5-5067-b1ac-cdbb126535fc

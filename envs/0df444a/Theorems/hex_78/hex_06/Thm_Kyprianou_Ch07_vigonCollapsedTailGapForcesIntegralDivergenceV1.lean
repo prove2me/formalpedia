@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_06.Thm_Kyprianou_Ch07_vigonCollapsedTailGapForcesIntegralDivergenceV1
 -- name    : Kyprianou.Ch07.vigonCollapsedTailGapForcesIntegralDivergenceV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:44:31.31761+00:00
 -- url     : https://prove2.me/theorems/78062ad9-b935-560d-9304-73a8143e4df0

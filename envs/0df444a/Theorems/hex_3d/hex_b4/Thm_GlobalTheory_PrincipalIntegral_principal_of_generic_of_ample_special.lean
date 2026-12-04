@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b4.Thm_GlobalTheory_PrincipalIntegral_principal_of_generic_of_ample_special
 -- name    : GlobalTheory.PrincipalIntegral.principal_of_generic_of_ample_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:25.200367+00:00
 -- url     : https://prove2.me/theorems/3db48882-855e-5763-a05e-10c3bfb0de09

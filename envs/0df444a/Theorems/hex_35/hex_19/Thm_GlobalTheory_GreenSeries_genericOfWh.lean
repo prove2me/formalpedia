@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_19.Thm_GlobalTheory_GreenSeries_genericOfWh
 -- name    : GlobalTheory.GreenSeries.genericOfWh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:43.391226+00:00
 -- url     : https://prove2.me/theorems/3519ea3d-3e25-5d20-a383-64a7469985e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f3.Thm_GlobalTheory_supNorm_definite_on_cusp
 -- name    : GlobalTheory.supNorm_definite_on_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:24.341596+00:00
 -- url     : https://prove2.me/theorems/25f36dd4-ed05-5fc5-a34b-a5555064a69c

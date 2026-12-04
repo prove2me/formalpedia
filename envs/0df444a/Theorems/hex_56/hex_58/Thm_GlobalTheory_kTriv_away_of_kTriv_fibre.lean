@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_GlobalTheory_kTriv_away_of_kTriv_fibre
 -- name    : GlobalTheory.kTriv_away_of_kTriv_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:11:10.664438+00:00
 -- url     : https://prove2.me/theorems/565898fd-7bbf-5ff5-8941-4f19d9de46e4

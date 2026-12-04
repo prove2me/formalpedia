@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_37.Thm_GlobalTheory_Hk3_IntWittMod_indepMod_mulVec
 -- name    : GlobalTheory.Hk3.IntWittMod.indepMod_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:14.136485+00:00
 -- url     : https://prove2.me/theorems/6e371a65-19ca-5e88-8b59-9ca47965ff28

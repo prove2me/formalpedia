@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5b.Thm_GlobalTheory_IntegralModelOverCoeff_exists_integral_conj
 -- name    : GlobalTheory.IntegralModelOverCoeff.exists_integral_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:43.069696+00:00
 -- url     : https://prove2.me/theorems/475b07f3-0731-50cd-8c9e-0e712480caa9

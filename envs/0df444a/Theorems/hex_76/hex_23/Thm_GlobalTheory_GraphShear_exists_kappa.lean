@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GlobalTheory_GraphShear_exists_kappa
 -- name    : GlobalTheory.GraphShear.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:02:00.673487+00:00
 -- url     : https://prove2.me/theorems/76238dcc-5a09-5cae-9469-2e80160c9845

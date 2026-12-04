@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_Conj_ModelNefness_flag_at
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.ModelNefness.flag_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:57.723629+00:00
 -- url     : https://prove2.me/theorems/c6a092c5-db3b-5de1-8364-386ad4a76c4f

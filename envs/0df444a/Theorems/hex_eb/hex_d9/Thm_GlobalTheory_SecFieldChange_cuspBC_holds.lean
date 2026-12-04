@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d9.Thm_GlobalTheory_SecFieldChange_cuspBC_holds
 -- name    : GlobalTheory.SecFieldChange.cuspBC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:21.61462+00:00
 -- url     : https://prove2.me/theorems/ebd9eea8-2218-56f5-a00e-726e171d2c57

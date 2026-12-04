@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b3.Thm_GlobalTheory_EtaAn_exists_small_coeff_rule_ne_zero
 -- name    : GlobalTheory.EtaAn.exists_small_coeff_rule_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:38:43.774217+00:00
 -- url     : https://prove2.me/theorems/66b30fbe-ebb4-54dc-a6dc-721714798678

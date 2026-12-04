@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_02.Thm_GlobalTheory_RowUnitProof_rowUnit_of_isTrue
 -- name    : GlobalTheory.RowUnitProof.rowUnit_of_isTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:18.859531+00:00
 -- url     : https://prove2.me/theorems/d4025527-53f2-5a8d-acd0-7c0ee7868ce7

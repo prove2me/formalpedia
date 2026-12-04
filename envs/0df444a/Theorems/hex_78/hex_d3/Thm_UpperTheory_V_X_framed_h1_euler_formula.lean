@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_UpperTheory_V_X_framed_h1_euler_formula
 -- name    : UpperTheory.V.X.framed_h1_euler_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:57.914891+00:00
 -- url     : https://prove2.me/theorems/78d325f9-a5bf-5443-a3d8-50527017a7ee

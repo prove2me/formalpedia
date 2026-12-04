@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e7.Thm_GlobalTheory_SplitPrimeData_exists_char_ne_one
 -- name    : GlobalTheory.SplitPrimeData.exists_char_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:09:16.824577+00:00
 -- url     : https://prove2.me/theorems/90e7f903-0dd5-5043-a228-5ade0dd0efb0

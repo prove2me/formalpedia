@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5d.Thm_Formalism_L2_SG_Pf_Carrier_measPinAt_of
 -- name    : Formalism.L2.SG.Pf.Carrier.measPinAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:35:11.653332+00:00
 -- url     : https://prove2.me/theorems/8e5dc1ec-4336-5114-9de5-9775b09bd5a7

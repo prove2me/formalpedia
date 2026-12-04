@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8c.Thm_GlobalTheory_LocalDualNil_exists_pow_mem_map
 -- name    : GlobalTheory.LocalDualNil.exists_pow_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:52.510819+00:00
 -- url     : https://prove2.me/theorems/5b8c3170-bc8e-5548-9808-65204984fcf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d8.Thm_GlobalTheory_OneMapAll_isSum_unique
 -- name    : GlobalTheory.OneMapAll.isSum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:09.241602+00:00
 -- url     : https://prove2.me/theorems/13d8ed72-40d7-52fe-b899-4f17d11a3bf2

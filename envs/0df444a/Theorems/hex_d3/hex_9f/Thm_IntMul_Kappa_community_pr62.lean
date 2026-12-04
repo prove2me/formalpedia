@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9f.Thm_IntMul_Kappa_community_pr62
 -- name    : IntMul.Kappa.community_pr62
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-10-08T23:05:13.43562+00:00
 -- url     : https://prove2.me/theorems/d39f627f-d682-442d-838f-d09ac76a0a08

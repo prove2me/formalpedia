@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_75.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_column_value_of_tie_local_bases
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.column_value_of_tie_local_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:32.887631+00:00
 -- url     : https://prove2.me/theorems/7f75ac05-c5d5-51b1-ae72-11a9ee5c5acb

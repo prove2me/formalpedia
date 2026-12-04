@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_78.Thm_GlobalTheory_PushCob_inclW_injective
 -- name    : GlobalTheory.PushCob.inclW_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:09.848489+00:00
 -- url     : https://prove2.me/theorems/8178747f-f228-5923-b33a-28f75abd8e71

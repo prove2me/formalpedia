@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fa.Thm_GlobalTheory_DetNorm_unit_norm
 -- name    : GlobalTheory.DetNorm.unit_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:16:44.657544+00:00
 -- url     : https://prove2.me/theorems/56fa22ec-368b-5962-bda5-5da18ddc49e8

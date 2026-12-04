@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8e.Thm_LateralTheory_E_LeafProjModelPfImm_fnOn_top_eq_base
 -- name    : LateralTheory.E.LeafProjModelPfImm.fnOn_top_eq_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:01:48.408034+00:00
 -- url     : https://prove2.me/theorems/188e6ba3-193b-5355-bd62-289850ca2f85

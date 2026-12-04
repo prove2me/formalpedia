@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_03.Thm_GlobalTheory_MatchCompare_reduction_natCast_eq_zero
 -- name    : GlobalTheory.MatchCompare.reduction_natCast_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:24.208682+00:00
 -- url     : https://prove2.me/theorems/b803472b-1403-5f2c-8b3d-37365dbf4f1e

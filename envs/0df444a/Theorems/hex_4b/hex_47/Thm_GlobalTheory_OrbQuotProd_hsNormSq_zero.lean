@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_47.Thm_GlobalTheory_OrbQuotProd_hsNormSq_zero
 -- name    : GlobalTheory.OrbQuotProd.hsNormSq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:08.857429+00:00
 -- url     : https://prove2.me/theorems/4b479858-9a38-58ce-a854-dcab84a3bcf6

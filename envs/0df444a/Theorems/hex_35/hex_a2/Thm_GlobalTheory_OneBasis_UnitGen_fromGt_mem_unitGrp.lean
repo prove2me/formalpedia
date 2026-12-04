@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a2.Thm_GlobalTheory_OneBasis_UnitGen_fromGt_mem_unitGrp
 -- name    : GlobalTheory.OneBasis.UnitGen.fromGt_mem_unitGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:20:29.436152+00:00
 -- url     : https://prove2.me/theorems/35a2b1f8-ff45-5edb-a68b-43605f397bf4

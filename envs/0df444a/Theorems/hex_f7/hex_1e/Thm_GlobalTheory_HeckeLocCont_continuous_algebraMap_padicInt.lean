@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1e.Thm_GlobalTheory_HeckeLocCont_continuous_algebraMap_padicInt
 -- name    : GlobalTheory.HeckeLocCont.continuous_algebraMap_padicInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:29.364114+00:00
 -- url     : https://prove2.me/theorems/f71ecf74-bd77-5198-b3bc-b2aea4eda3ac

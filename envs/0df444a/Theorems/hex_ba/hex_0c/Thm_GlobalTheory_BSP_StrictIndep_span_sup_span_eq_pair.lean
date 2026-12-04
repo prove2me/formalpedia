@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0c.Thm_GlobalTheory_BSP_StrictIndep_span_sup_span_eq_pair
 -- name    : GlobalTheory.BSP.StrictIndep.span_sup_span_eq_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:52.055826+00:00
 -- url     : https://prove2.me/theorems/ba0c8e71-7a50-55b1-bb57-fbecb85ce01c

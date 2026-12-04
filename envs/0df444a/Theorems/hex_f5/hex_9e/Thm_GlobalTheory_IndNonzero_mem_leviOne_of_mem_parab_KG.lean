@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9e.Thm_GlobalTheory_IndNonzero_mem_leviOne_of_mem_parab_KG
 -- name    : GlobalTheory.IndNonzero.mem_leviOne_of_mem_parab_KG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:40.345066+00:00
 -- url     : https://prove2.me/theorems/f59ea296-e301-5129-b69a-a3df84748aa6

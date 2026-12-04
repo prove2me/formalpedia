@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_GlobalTheory_ConstTan_isTan_of_diffHyp
 -- name    : GlobalTheory.ConstTan.isTan_of_diffHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:00.509956+00:00
 -- url     : https://prove2.me/theorems/36f11d6d-3392-58e3-a423-089233fcdea2

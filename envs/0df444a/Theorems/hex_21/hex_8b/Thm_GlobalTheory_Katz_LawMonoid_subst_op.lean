@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8b.Thm_GlobalTheory_Katz_LawMonoid_subst_op
 -- name    : GlobalTheory.Katz.LawMonoid.subst_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:34.9541+00:00
 -- url     : https://prove2.me/theorems/218b873d-bb85-5fa4-b851-d682359fd473

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9a.Thm_GlobalTheory_CoverBCRead_evR_sum_eq
 -- name    : GlobalTheory.CoverBCRead.evR_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:28:04.025053+00:00
 -- url     : https://prove2.me/theorems/a49a66e0-321c-528f-92c8-c9ec697b6d9e

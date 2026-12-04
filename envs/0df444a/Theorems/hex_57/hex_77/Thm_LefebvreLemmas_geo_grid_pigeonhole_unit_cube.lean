@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_77.Thm_LefebvreLemmas_geo_grid_pigeonhole_unit_cube
 -- name    : LefebvreLemmas.geo_grid_pigeonhole_unit_cube
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:09.614846+00:00
 -- url     : https://prove2.me/theorems/5777f003-c3ca-5d4f-977a-b346cd7b0cf6

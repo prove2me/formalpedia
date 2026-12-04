@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_72.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PaddedWittNormSquare_natW_eq_padZero
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PaddedWittNormSquare.natW_eq_padZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:46.843882+00:00
 -- url     : https://prove2.me/theorems/9172d85e-3b1a-5979-ac13-4c1b974c1b30

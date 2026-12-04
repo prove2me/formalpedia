@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedTrace_ptWd_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedTrace.ptWd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:23.294669+00:00
 -- url     : https://prove2.me/theorems/f07e8a9a-41b7-5871-9a34-0428e812dd48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_GlobalTheory_ClassPet_projAF_of_mem
 -- name    : GlobalTheory.ClassPet.projAF_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:03.092625+00:00
 -- url     : https://prove2.me/theorems/cb661c98-b6f1-5f93-a95e-6bf86718007f

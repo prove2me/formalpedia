@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_73.Thm_GlobalTheory_Mem_R3_Tr_thetaFun_eq
 -- name    : GlobalTheory.Mem.R3.Tr.thetaFun_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:01:53.649267+00:00
 -- url     : https://prove2.me/theorems/9e736a34-cd72-52d8-bcfb-202631a4ff9f

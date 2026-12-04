@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e5.Thm_GlobalTheory_HeightCounting_MtIndep_isoRep_trans
 -- name    : GlobalTheory.HeightCounting.MtIndep.isoRep_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:08.440512+00:00
 -- url     : https://prove2.me/theorems/91e574ae-2092-5f31-9a30-d2dc7be35eb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_59.Thm_GlobalTheory_Core_Rk_Link_ontoAll
 -- name    : GlobalTheory.Core.Rk.Link.ontoAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:59.617038+00:00
 -- url     : https://prove2.me/theorems/1659d945-0110-5194-914e-ad7c07260719

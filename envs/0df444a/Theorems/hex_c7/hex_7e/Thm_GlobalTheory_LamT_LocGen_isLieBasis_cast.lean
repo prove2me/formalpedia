@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7e.Thm_GlobalTheory_LamT_LocGen_isLieBasis_cast
 -- name    : GlobalTheory.LamT.LocGen.isLieBasis_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:06.544311+00:00
 -- url     : https://prove2.me/theorems/c77e3d08-51f5-5397-986a-561be7dc68ea

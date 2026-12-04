@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9b.Thm_GlobalTheory_HeckeScalarSph_exists_tSet_eq
 -- name    : GlobalTheory.HeckeScalarSph.exists_tSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:14:44.501317+00:00
 -- url     : https://prove2.me/theorems/299b54ee-f1bf-5244-ad60-48d4b29bc350

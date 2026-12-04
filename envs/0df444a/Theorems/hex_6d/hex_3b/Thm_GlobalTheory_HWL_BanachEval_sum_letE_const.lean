@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3b.Thm_GlobalTheory_HWL_BanachEval_sum_letE_const
 -- name    : GlobalTheory.HWL.BanachEval.sum_letE_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:08:43.330354+00:00
 -- url     : https://prove2.me/theorems/6d3b4ace-b547-5625-b1af-ac2e1d1f5c26

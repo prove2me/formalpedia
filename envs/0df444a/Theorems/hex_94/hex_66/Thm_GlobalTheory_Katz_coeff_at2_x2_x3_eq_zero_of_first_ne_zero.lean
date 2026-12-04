@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_66.Thm_GlobalTheory_Katz_coeff_at2_x2_x3_eq_zero_of_first_ne_zero
 -- name    : GlobalTheory.Katz.coeff_at2_x2_x3_eq_zero_of_first_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:40.228682+00:00
 -- url     : https://prove2.me/theorems/9466adf1-7f67-5659-bbdb-c0f53bfa419d

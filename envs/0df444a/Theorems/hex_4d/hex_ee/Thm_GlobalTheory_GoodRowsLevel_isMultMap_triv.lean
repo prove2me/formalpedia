@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ee.Thm_GlobalTheory_GoodRowsLevel_isMultMap_triv
 -- name    : GlobalTheory.GoodRowsLevel.isMultMap_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:01:23.672419+00:00
 -- url     : https://prove2.me/theorems/4dee0ec0-d3ad-51d0-b20d-2e3e7dec68c3

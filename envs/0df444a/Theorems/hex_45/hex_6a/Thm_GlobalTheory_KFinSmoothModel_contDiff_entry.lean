@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6a.Thm_GlobalTheory_KFinSmoothModel_contDiff_entry
 -- name    : GlobalTheory.KFinSmoothModel.contDiff_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:41.928197+00:00
 -- url     : https://prove2.me/theorems/456aad19-ae33-5a4c-91f7-4df9331c98be

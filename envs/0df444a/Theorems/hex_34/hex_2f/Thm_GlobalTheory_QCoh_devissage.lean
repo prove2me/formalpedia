@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2f.Thm_GlobalTheory_QCoh_devissage
 -- name    : GlobalTheory.QCoh.devissage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:29.896306+00:00
 -- url     : https://prove2.me/theorems/342fbd68-8076-509a-b56b-dfaab66a9297

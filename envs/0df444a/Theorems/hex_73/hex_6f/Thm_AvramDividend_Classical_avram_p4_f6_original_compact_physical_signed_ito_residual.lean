@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6f.Thm_AvramDividend_Classical_avram_p4_f6_original_compact_physical_signed_ito_residual
 -- name    : AvramDividend.Classical.avram_p4_f6_original_compact_physical_signed_ito_residual
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:28:18.261937+00:00
 -- url     : https://prove2.me/theorems/736ff879-c858-4cdb-944b-c8afdc791ea7

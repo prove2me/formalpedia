@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_GlobalTheory_Hk3_HoweDuality_Reps_eventually_pow_mul_le_one
 -- name    : GlobalTheory.Hk3.HoweDuality.Reps.eventually_pow_mul_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:29:49.381771+00:00
 -- url     : https://prove2.me/theorems/b34100f2-bc25-50a6-8224-0f956e56bd5a

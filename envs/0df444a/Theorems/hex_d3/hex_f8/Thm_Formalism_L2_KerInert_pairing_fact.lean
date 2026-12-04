@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f8.Thm_Formalism_L2_KerInert_pairing_fact
 -- name    : Formalism.L2.KerInert.pairing_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:15:14.693204+00:00
 -- url     : https://prove2.me/theorems/d3f84f3f-e26a-5dec-b6b0-8a558041ec48

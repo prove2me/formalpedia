@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7c.Thm_GlobalTheory_WeilDeligne_wdOf_twGL_det
 -- name    : GlobalTheory.WeilDeligne.wdOf_twGL_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:11.27869+00:00
 -- url     : https://prove2.me/theorems/b07cbe1e-612c-580a-9969-2a296561c5f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_31.Thm_GlobalTheory_SplitAdelic_ext_of_loc
 -- name    : GlobalTheory.SplitAdelic.ext_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:37:55.135605+00:00
 -- url     : https://prove2.me/theorems/4e31e3ae-1fc2-5c01-bd04-1839e10db1e0

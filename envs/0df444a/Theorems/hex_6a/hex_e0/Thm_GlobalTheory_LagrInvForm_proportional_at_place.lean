@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e0.Thm_GlobalTheory_LagrInvForm_proportional_at_place
 -- name    : GlobalTheory.LagrInvForm.proportional_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:22.518461+00:00
 -- url     : https://prove2.me/theorems/6ae0c168-862c-5f06-9c5b-c7adddfe9c10

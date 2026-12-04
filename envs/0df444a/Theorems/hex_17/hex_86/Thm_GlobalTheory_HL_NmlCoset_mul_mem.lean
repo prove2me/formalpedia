@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_86.Thm_GlobalTheory_HL_NmlCoset_mul_mem
 -- name    : GlobalTheory.HL.NmlCoset.mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:44.473514+00:00
 -- url     : https://prove2.me/theorems/1786fbaf-37c5-52ca-b744-e0398a93fd69

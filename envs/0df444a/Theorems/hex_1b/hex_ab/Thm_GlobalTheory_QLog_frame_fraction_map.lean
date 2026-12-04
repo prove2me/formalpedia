@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ab.Thm_GlobalTheory_QLog_frame_fraction_map
 -- name    : GlobalTheory.QLog.frame_fraction_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:19:15.043093+00:00
 -- url     : https://prove2.me/theorems/1bab323d-bbf2-5000-b313-9861ad8a0157

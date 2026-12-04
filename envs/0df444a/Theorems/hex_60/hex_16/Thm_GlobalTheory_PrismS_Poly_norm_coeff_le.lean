@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_16.Thm_GlobalTheory_PrismS_Poly_norm_coeff_le
 -- name    : GlobalTheory.PrismS.Poly.norm_coeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:21.357626+00:00
 -- url     : https://prove2.me/theorems/60167434-982f-5727-8d62-7fd601c8ff46

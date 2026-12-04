@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f3.Thm_VeinottNoDiscount_Overtake_theorem_4
 -- name    : VeinottNoDiscount.Overtake.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:51:46.91031+00:00
 -- url     : https://prove2.me/theorems/1cf3c555-f456-4e10-ab54-5094dff38510

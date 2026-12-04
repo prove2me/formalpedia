@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_af.Thm_Formalism_L2_SG_Pf_LMK_head_prod
 -- name    : Formalism.L2.SG.Pf.LMK.head_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:01.966673+00:00
 -- url     : https://prove2.me/theorems/b1afe2c5-789b-5b66-aaf6-59e379d9d94e

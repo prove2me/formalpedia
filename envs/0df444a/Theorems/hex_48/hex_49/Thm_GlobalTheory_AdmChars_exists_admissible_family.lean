@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_49.Thm_GlobalTheory_AdmChars_exists_admissible_family
 -- name    : GlobalTheory.AdmChars.exists_admissible_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:52:32.081396+00:00
 -- url     : https://prove2.me/theorems/4849acf9-5eb6-5d80-9df1-5075aaca94d1

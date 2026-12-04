@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3a.Thm_GlobalTheory_UnitaryGen_single_mem_diag
 -- name    : GlobalTheory.UnitaryGen.single_mem_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:43:52.702876+00:00
 -- url     : https://prove2.me/theorems/7c3a452a-9f0b-4e5d-b101-34ab804c365f

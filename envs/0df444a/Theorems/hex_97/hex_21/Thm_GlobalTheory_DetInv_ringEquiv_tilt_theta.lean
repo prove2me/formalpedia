@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_21.Thm_GlobalTheory_DetInv_ringEquiv_tilt_theta
 -- name    : GlobalTheory.DetInv.ringEquiv_tilt_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:36:07.103122+00:00
 -- url     : https://prove2.me/theorems/9721ffb8-fe0b-552d-9593-5d6adac818ff

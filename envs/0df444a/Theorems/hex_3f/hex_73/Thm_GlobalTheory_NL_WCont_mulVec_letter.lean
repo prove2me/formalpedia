@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_73.Thm_GlobalTheory_NL_WCont_mulVec_letter
 -- name    : GlobalTheory.NL.WCont.mulVec_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:26.016373+00:00
 -- url     : https://prove2.me/theorems/3f73144c-37d1-5d6f-b49c-6ac7d28ed737

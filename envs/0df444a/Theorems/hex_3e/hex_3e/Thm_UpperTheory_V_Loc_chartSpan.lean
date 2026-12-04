@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3e.Thm_UpperTheory_V_Loc_chartSpan
 -- name    : UpperTheory.V.Loc.chartSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:25.011369+00:00
 -- url     : https://prove2.me/theorems/3e3ed950-f146-57f4-9d32-bd962d90c14a

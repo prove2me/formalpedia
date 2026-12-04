@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_40.Thm_GlobalTheory_CMCurveCompare_exists_unif
 -- name    : GlobalTheory.CMCurveCompare.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:23.286485+00:00
 -- url     : https://prove2.me/theorems/7c40aeff-b855-5f49-98c8-57cff1500981

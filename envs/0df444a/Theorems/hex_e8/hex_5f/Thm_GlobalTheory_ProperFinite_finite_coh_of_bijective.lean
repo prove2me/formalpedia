@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5f.Thm_GlobalTheory_ProperFinite_finite_coh_of_bijective
 -- name    : GlobalTheory.ProperFinite.finite_coh_of_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:44.387229+00:00
 -- url     : https://prove2.me/theorems/e85f821b-a5b8-5e64-ae20-9b3f4afdbfb4

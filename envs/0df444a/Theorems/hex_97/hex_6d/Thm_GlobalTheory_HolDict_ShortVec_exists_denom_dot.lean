@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6d.Thm_GlobalTheory_HolDict_ShortVec_exists_denom_dot
 -- name    : GlobalTheory.HolDict.ShortVec.exists_denom_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:00.346488+00:00
 -- url     : https://prove2.me/theorems/976d0adb-c598-5c47-9aa9-63e291f4c343

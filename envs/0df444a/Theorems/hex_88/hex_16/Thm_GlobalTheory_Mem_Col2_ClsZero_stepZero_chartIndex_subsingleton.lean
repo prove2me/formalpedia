@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_16.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_chartIndex_subsingleton
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_chartIndex_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:16:55.642898+00:00
 -- url     : https://prove2.me/theorems/8816c268-39b0-544b-a291-735e576b1f5c

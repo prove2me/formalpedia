@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_dd.Thm_GlobalTheory_CompanionTheory_Ar_CubeUnit_eq_one_at_rational_points
 -- name    : GlobalTheory.CompanionTheory.Ar.CubeUnit.eq_one_at_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:45:29.59934+00:00
 -- url     : https://prove2.me/theorems/c7dd9306-1440-5292-bf3f-32622bc04193

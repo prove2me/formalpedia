@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_27.Thm_GlobalTheory_T_endo_lbIso_symmetryHypothesis_extend_normalModel
 -- name    : GlobalTheory.T.endo_lbIso_symmetryHypothesis_extend_normalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:21.757148+00:00
 -- url     : https://prove2.me/theorems/04271260-8852-5ec2-9b8a-fdeb0308f478

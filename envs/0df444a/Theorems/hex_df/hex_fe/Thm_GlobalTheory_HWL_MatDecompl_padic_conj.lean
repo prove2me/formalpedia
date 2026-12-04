@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fe.Thm_GlobalTheory_HWL_MatDecompl_padic_conj
 -- name    : GlobalTheory.HWL.MatDecompl.padic_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:08.328968+00:00
 -- url     : https://prove2.me/theorems/dffed932-f070-5c24-bad6-e7eb91bda6b0

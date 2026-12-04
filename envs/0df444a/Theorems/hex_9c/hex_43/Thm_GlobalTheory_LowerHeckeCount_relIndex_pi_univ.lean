@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_43.Thm_GlobalTheory_LowerHeckeCount_relIndex_pi_univ
 -- name    : GlobalTheory.LowerHeckeCount.relIndex_pi_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:55.550057+00:00
 -- url     : https://prove2.me/theorems/9c432507-eeb7-5686-a965-caa3f62fec62

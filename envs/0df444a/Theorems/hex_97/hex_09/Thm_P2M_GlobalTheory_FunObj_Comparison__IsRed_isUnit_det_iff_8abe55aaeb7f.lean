@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_09.Thm_P2M_GlobalTheory_FunObj_Comparison__IsRed_isUnit_det_iff_8abe55aaeb7f
 -- name    : P2M_GlobalTheory_FunObj_Comparison__IsRed_isUnit_det_iff_8abe55aaeb7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:33.95104+00:00
 -- url     : https://prove2.me/theorems/97091e24-216e-5189-af23-5a4676506d97

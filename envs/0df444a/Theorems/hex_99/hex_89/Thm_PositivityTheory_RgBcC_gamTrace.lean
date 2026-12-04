@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_89.Thm_PositivityTheory_RgBcC_gamTrace
 -- name    : PositivityTheory.RgBcC.gamTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:49.348654+00:00
 -- url     : https://prove2.me/theorems/9989683f-6862-5c05-aafc-94dc11a2ce25

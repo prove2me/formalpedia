@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_21.Thm_GlobalTheory_Theta0MeanProof_lemB
 -- name    : GlobalTheory.Theta0MeanProof.lemB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:59:36.32581+00:00
 -- url     : https://prove2.me/theorems/56217de6-c7e7-520b-bb17-41a96c7e175d

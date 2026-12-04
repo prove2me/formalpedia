@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_38.Thm_GlobalTheory_MuOffMove_ordDet_congr
 -- name    : GlobalTheory.MuOffMove.ordDet_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:27.133956+00:00
 -- url     : https://prove2.me/theorems/bf38af91-387b-5568-858a-6de9d802a983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8c.Thm_GlobalTheory_HatNF_vecV_cut_polyOp
 -- name    : GlobalTheory.HatNF.vecV_cut_polyOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:25:30.240953+00:00
 -- url     : https://prove2.me/theorems/198c1e98-54e3-56f0-abfd-0a50ce3bf650

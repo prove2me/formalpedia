@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_42.Thm_GlobalTheory_HolDict_TorusLaw_exp_cd
 -- name    : GlobalTheory.HolDict.TorusLaw.exp_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:17.617019+00:00
 -- url     : https://prove2.me/theorems/3b42e304-c3ea-5ddc-94db-b29e4a1dfaed

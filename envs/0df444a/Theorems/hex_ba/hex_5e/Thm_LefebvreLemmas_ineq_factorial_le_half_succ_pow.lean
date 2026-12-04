@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5e.Thm_LefebvreLemmas_ineq_factorial_le_half_succ_pow
 -- name    : LefebvreLemmas.ineq_factorial_le_half_succ_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.098487+00:00
 -- url     : https://prove2.me/theorems/ba5edc37-e3a5-52e7-95db-e24df66c4e8c

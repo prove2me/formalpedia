@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f5.Thm_GlobalTheory_Mem_R3_DefLatBC_gaMat_sum
 -- name    : GlobalTheory.Mem.R3.DefLatBC.gaMat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:26.038593+00:00
 -- url     : https://prove2.me/theorems/2cf58801-3d67-5fc1-b155-d94563907286

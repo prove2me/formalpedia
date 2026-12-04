@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b9.Thm_GlobalTheory_HWL_Rational_piR_succ
 -- name    : GlobalTheory.HWL.Rational.piR_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:39.548671+00:00
 -- url     : https://prove2.me/theorems/31b92b13-0ace-564f-a359-946dae1cbe8a

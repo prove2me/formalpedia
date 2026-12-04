@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cc.Thm_Formalism_IndefR_Eqv_om_md
 -- name    : Formalism.IndefR.Eqv.om_md
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:23.142117+00:00
 -- url     : https://prove2.me/theorems/08cc2cf1-e4a8-5830-ba10-c7cf78aa4e0f

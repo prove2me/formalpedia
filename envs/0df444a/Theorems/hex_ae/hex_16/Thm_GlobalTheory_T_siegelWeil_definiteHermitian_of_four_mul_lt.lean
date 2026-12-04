@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_16.Thm_GlobalTheory_T_siegelWeil_definiteHermitian_of_four_mul_lt
 -- name    : GlobalTheory.T.siegelWeil_definiteHermitian_of_four_mul_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T07:58:10.704463+00:00
 -- url     : https://prove2.me/theorems/ae162de0-4d51-5b84-ad18-23fed25c501c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ee.Thm_GlobalTheory_ParHeckeSource_nmat_mul_22
 -- name    : GlobalTheory.ParHeckeSource.nmat_mul_22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:55.715478+00:00
 -- url     : https://prove2.me/theorems/a1eebd2f-63b3-51c0-a496-77e5c6b18f0b

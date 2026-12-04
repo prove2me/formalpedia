@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e1.Thm_GlobalTheory_Per_fontaineTheta_natural
 -- name    : GlobalTheory.Per.fontaineTheta_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:38.165485+00:00
 -- url     : https://prove2.me/theorems/1ee15a46-9c00-57d3-94b2-aeafa11b187d

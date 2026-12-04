@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_GlobalTheory_CompanionTheory_UGeo_geo
 -- name    : GlobalTheory.CompanionTheory.UGeo.geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:08:47.690338+00:00
 -- url     : https://prove2.me/theorems/d13a46e2-9cb1-5c57-bcac-467a55c390bd

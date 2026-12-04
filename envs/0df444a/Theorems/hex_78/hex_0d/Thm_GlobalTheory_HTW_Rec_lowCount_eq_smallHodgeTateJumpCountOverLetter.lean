@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0d.Thm_GlobalTheory_HTW_Rec_lowCount_eq_smallHodgeTateJumpCountOverLetter
 -- name    : GlobalTheory.HTW.Rec.lowCount_eq_smallHodgeTateJumpCountOverLetter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:50.412794+00:00
 -- url     : https://prove2.me/theorems/780d20b5-738b-5f07-a1e4-c714eef63d88

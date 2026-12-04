@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5a.Thm_GlobalTheory_StdFrames_dualL_lat
 -- name    : GlobalTheory.StdFrames.dualL_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:41.211504+00:00
 -- url     : https://prove2.me/theorems/4c5a8fef-9145-5967-9970-ea54737024aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3c.Thm_GlobalTheory_NuRegular_isoCast_isGen
 -- name    : GlobalTheory.NuRegular.isoCast_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:52.638158+00:00
 -- url     : https://prove2.me/theorems/3f3cb8a9-dcf4-58e8-9ff5-e2d1433f1166

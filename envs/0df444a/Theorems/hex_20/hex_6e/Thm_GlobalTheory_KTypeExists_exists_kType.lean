@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6e.Thm_GlobalTheory_KTypeExists_exists_kType
 -- name    : GlobalTheory.KTypeExists.exists_kType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:58:09.774276+00:00
 -- url     : https://prove2.me/theorems/206ec1d0-f35c-5089-89bb-44bb898c647c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5c.Thm_GlobalTheory_HeightTop_Generic_pn_frBor_good
 -- name    : GlobalTheory.HeightTop.Generic.pn_frBor_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:03.437276+00:00
 -- url     : https://prove2.me/theorems/315c230e-a176-51e4-8edb-571a25bb0a17

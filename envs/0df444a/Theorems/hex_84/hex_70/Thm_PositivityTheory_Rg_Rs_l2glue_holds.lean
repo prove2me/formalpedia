@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_70.Thm_PositivityTheory_Rg_Rs_l2glue_holds
 -- name    : PositivityTheory.Rg.Rs.l2glue_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:49.453316+00:00
 -- url     : https://prove2.me/theorems/8470dba3-0030-56ae-87e0-16e86ee51267

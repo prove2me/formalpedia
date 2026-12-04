@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_UpperTheory_V_Ws_sxGenZero
 -- name    : UpperTheory.V.Ws.sxGenZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:09.493603+00:00
 -- url     : https://prove2.me/theorems/b9e3e1d4-9e9d-5a31-99a5-424bedbce3fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_35.Thm_GlobalTheory_LvT_BuiltChain_branching_ok
 -- name    : GlobalTheory.LvT.BuiltChain.branching_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:02.971597+00:00
 -- url     : https://prove2.me/theorems/fd35a046-e485-5bf9-a67b-8def6d6ef380

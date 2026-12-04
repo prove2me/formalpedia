@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_eb.Thm_AdlerVonStengel2026_bijection_infeasible
 -- name    : AdlerVonStengel2026.bijection_infeasible
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:37:56.950519+00:00
 -- url     : https://prove2.me/theorems/caeb12b0-402a-5294-996b-fd302115eef0

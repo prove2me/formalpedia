@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e7.Thm_LefebvreLemmas_graph_max_degree_le_edge_colors
 -- name    : LefebvreLemmas.graph_max_degree_le_edge_colors
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.165487+00:00
 -- url     : https://prove2.me/theorems/e0e74efe-748d-54dc-8342-c3d3b1b48346

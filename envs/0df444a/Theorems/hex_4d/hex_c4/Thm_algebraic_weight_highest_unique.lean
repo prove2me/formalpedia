@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c4.Thm_algebraic_weight_highest_unique
 -- name    : algebraic_weight_highest_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:22:35.620737+00:00
 -- url     : https://prove2.me/theorems/4dc46002-8b64-5833-ba60-9ed3f899f7b4

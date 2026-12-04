@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_51.Thm_GlobalTheory_CompanionTheory_RgCOBlock_sub_char
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.sub_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:19:49.238221+00:00
 -- url     : https://prove2.me/theorems/a451a5da-7b2b-59af-8414-28420a02cb06

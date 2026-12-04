@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_34.Thm_GlobalTheory_HeightCounting_TrueConjLabels_val_lt_iff
 -- name    : GlobalTheory.HeightCounting.TrueConjLabels.val_lt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:39.728278+00:00
 -- url     : https://prove2.me/theorems/3e34aa51-a0da-5fb2-9e97-65f821544585

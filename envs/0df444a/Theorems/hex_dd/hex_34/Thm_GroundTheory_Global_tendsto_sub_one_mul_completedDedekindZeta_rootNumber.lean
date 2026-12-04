@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_34.Thm_GroundTheory_Global_tendsto_sub_one_mul_completedDedekindZeta_rootNumber
 -- name    : GroundTheory.Global.tendsto_sub_one_mul_completedDedekindZeta_rootNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:46.739596+00:00
 -- url     : https://prove2.me/theorems/dd34b65d-2ede-5cb9-924f-35e72384ad6a

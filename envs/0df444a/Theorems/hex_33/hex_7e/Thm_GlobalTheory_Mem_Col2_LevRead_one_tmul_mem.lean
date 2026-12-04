@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7e.Thm_GlobalTheory_Mem_Col2_LevRead_one_tmul_mem
 -- name    : GlobalTheory.Mem.Col2.LevRead.one_tmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:23.600219+00:00
 -- url     : https://prove2.me/theorems/337e8884-20bb-510a-88aa-ef2d525aaca3

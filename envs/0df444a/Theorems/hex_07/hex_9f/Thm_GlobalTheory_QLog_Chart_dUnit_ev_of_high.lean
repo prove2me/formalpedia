@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9f.Thm_GlobalTheory_QLog_Chart_dUnit_ev_of_high
 -- name    : GlobalTheory.QLog.Chart.dUnit_ev_of_high
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:05.207512+00:00
 -- url     : https://prove2.me/theorems/079fc9e1-689d-561b-b591-333214c51f2c

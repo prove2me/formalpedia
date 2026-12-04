@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_82.Thm_GlobalTheory_HWL_BanachModel_continuous_of_alg
 -- name    : GlobalTheory.HWL.BanachModel.continuous_of_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:08:28.573854+00:00
 -- url     : https://prove2.me/theorems/dc8239d2-35bb-5d60-b779-c70414303eea

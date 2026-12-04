@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_72.Thm_GlobalTheory_geometricLemmaFiltration_unconditional
 -- name    : GlobalTheory.geometricLemmaFiltration_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:15:31.297078+00:00
 -- url     : https://prove2.me/theorems/3172989f-26f9-5089-a0ca-986e38987583

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e8.Thm_Formalism_L2_SG_Pf_Carrier_JointPinNormSt_zero_of_pair
 -- name    : Formalism.L2.SG.Pf.Carrier.JointPinNormSt.zero_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:30:42.866457+00:00
 -- url     : https://prove2.me/theorems/23e86163-5c6e-58ac-93c2-ee45273eb347

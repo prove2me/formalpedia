@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_IwConst_ballVol_ne_zero
 -- name    : GlobalTheory.IwConst.ballVol_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:56:16.854948+00:00
 -- url     : https://prove2.me/theorems/48e029d5-c178-5e62-b3aa-cbe32c0256ff

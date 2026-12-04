@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_88.Thm_GlobalTheory_Pst_BridgeInd_multV_conj
 -- name    : GlobalTheory.Pst.BridgeInd.multV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:25.565408+00:00
 -- url     : https://prove2.me/theorems/9f88dca4-e38a-5d7a-afd1-80d570981861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c2.Thm_GlobalTheory_CechPosetDegreeOne_orderedCechToCatCochainsOne_coboundary_comm
 -- name    : GlobalTheory.CechPosetDegreeOne.orderedCechToCatCochainsOne_coboundary_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:45:40.592023+00:00
 -- url     : https://prove2.me/theorems/6bc284ba-690a-54db-8f25-0fa6cc0f0cda

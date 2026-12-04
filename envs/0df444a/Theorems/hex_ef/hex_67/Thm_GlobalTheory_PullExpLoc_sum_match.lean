@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_PullExpLoc_sum_match
 -- name    : GlobalTheory.PullExpLoc.sum_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:42:57.20471+00:00
 -- url     : https://prove2.me/theorems/ef678c9e-0982-5167-94ed-9f32c38aec5e

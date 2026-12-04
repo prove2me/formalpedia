@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_90.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Scale_smInt_subst
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Scale.smInt_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:41:33.330536+00:00
 -- url     : https://prove2.me/theorems/1a9014a0-d024-5ffe-8da3-28a0865f03cb

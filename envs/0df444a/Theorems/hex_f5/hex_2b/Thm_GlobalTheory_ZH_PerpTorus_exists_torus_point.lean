@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2b.Thm_GlobalTheory_ZH_PerpTorus_exists_torus_point
 -- name    : GlobalTheory.ZH.PerpTorus.exists_torus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:06:04.194436+00:00
 -- url     : https://prove2.me/theorems/f52b04ae-db29-575c-90da-1c10187e3bc4

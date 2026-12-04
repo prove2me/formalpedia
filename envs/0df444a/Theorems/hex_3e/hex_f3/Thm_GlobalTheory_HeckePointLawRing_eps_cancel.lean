@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_GlobalTheory_HeckePointLawRing_eps_cancel
 -- name    : GlobalTheory.HeckePointLawRing.eps_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:46:18.355512+00:00
 -- url     : https://prove2.me/theorems/3ef343be-bb2d-5c1a-8022-891d857a62e1

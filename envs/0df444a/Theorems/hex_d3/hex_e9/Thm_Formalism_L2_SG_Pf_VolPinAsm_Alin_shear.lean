@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e9.Thm_Formalism_L2_SG_Pf_VolPinAsm_Alin_shear
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.Alin_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:07.317105+00:00
 -- url     : https://prove2.me/theorems/d3e9ca35-a367-55bf-a8db-c93533482848

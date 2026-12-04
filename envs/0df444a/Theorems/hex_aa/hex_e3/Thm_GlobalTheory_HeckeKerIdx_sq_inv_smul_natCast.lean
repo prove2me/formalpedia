@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e3.Thm_GlobalTheory_HeckeKerIdx_sq_inv_smul_natCast
 -- name    : GlobalTheory.HeckeKerIdx.sq_inv_smul_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:23:11.224483+00:00
 -- url     : https://prove2.me/theorems/aae3dd55-4099-5930-a06f-68593f45f553

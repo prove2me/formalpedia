@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_58.Thm_GlobalTheory_PMon_DRvec_kd_q
 -- name    : GlobalTheory.PMon.DRvec.kd_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:52.013669+00:00
 -- url     : https://prove2.me/theorems/c6581e0d-759b-54dd-8d3d-b6c086888914

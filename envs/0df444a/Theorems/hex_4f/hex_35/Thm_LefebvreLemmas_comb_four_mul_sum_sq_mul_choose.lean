@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_35.Thm_LefebvreLemmas_comb_four_mul_sum_sq_mul_choose
 -- name    : LefebvreLemmas.comb_four_mul_sum_sq_mul_choose
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:26.660342+00:00
 -- url     : https://prove2.me/theorems/4f353e1c-9715-534e-9aa7-6b0908cac9fc

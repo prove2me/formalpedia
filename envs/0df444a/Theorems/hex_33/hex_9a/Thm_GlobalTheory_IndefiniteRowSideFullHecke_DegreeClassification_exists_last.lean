@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9a.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DegreeClassification_exists_last
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DegreeClassification.exists_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:34.602796+00:00
 -- url     : https://prove2.me/theorems/339a7cc8-9216-525b-bf82-225c0bc6f4a1

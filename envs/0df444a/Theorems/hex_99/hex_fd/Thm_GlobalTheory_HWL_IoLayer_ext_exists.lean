@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fd.Thm_GlobalTheory_HWL_IoLayer_ext_exists
 -- name    : GlobalTheory.HWL.IoLayer.ext_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:12:28.086682+00:00
 -- url     : https://prove2.me/theorems/99fd25b3-be73-5632-9966-3870b43fdcf2

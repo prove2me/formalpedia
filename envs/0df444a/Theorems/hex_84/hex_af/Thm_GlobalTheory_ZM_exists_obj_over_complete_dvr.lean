@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_af.Thm_GlobalTheory_ZM_exists_obj_over_complete_dvr
 -- name    : GlobalTheory.ZM.exists_obj_over_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:38:20.08963+00:00
 -- url     : https://prove2.me/theorems/84afcba1-ad49-5d03-a214-03e31d8dae4d

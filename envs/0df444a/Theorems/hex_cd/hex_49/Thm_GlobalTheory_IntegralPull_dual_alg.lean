@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_49.Thm_GlobalTheory_IntegralPull_dual_alg
 -- name    : GlobalTheory.IntegralPull.dual_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:14.995478+00:00
 -- url     : https://prove2.me/theorems/cd491aa0-76d5-5d06-a1e7-2931227b3c8b

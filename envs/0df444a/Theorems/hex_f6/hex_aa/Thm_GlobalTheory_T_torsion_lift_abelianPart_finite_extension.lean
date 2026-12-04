@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_aa.Thm_GlobalTheory_T_torsion_lift_abelianPart_finite_extension
 -- name    : GlobalTheory.T.torsion_lift_abelianPart_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:28.29376+00:00
 -- url     : https://prove2.me/theorems/f6aa38e9-0b25-527a-9caa-1f857af33b22

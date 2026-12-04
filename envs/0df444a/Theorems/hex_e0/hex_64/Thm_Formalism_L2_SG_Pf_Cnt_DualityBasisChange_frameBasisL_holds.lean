@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_64.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_frameBasisL_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.frameBasisL_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:33:58.928978+00:00
 -- url     : https://prove2.me/theorems/e064e451-6b03-543c-93a8-4e2069170f87

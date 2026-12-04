@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bb.Thm_GlobalTheory_cuspForms_finiteDimensional_of_goodEmb
 -- name    : GlobalTheory.cuspForms_finiteDimensional_of_goodEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:12.684762+00:00
 -- url     : https://prove2.me/theorems/dbbb6188-3154-51c5-a237-120ab0641b2d

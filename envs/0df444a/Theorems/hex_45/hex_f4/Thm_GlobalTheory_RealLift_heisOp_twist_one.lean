@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f4.Thm_GlobalTheory_RealLift_heisOp_twist_one
 -- name    : GlobalTheory.RealLift.heisOp_twist_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:24:01.252329+00:00
 -- url     : https://prove2.me/theorems/45f4cf3c-5cc6-5516-9ae8-24d1829a5cc9

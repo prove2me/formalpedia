@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a7.Thm_GlobalTheory_KTrivGlob_exists_open
 -- name    : GlobalTheory.KTrivGlob.exists_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:11:20.303674+00:00
 -- url     : https://prove2.me/theorems/3ca7755c-7626-58a9-b54a-51e4edd54aa9

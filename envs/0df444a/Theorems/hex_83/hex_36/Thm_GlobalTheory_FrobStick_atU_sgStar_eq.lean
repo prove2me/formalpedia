@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_36.Thm_GlobalTheory_FrobStick_atU_sgStar_eq
 -- name    : GlobalTheory.FrobStick.atU_sgStar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:50.396417+00:00
 -- url     : https://prove2.me/theorems/8336497a-04cb-5b4d-808a-a6d75aed7f23

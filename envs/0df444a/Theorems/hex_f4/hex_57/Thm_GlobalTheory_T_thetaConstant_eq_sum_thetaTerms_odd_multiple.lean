@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_57.Thm_GlobalTheory_T_thetaConstant_eq_sum_thetaTerms_odd_multiple
 -- name    : GlobalTheory.T.thetaConstant_eq_sum_thetaTerms_odd_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:00.010334+00:00
 -- url     : https://prove2.me/theorems/f45714b2-56b6-523a-9304-2fbd349e567b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6c.Thm_GlobalTheory_ConjGal_dR_conj
 -- name    : GlobalTheory.ConjGal.dR_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:46.006713+00:00
 -- url     : https://prove2.me/theorems/1c6c5f8a-e74f-504d-ae63-29275a68eb4e

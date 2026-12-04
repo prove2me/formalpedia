@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_61.Thm_GlobalTheory_SchurExt_InvParts_L_row
 -- name    : GlobalTheory.SchurExt.InvParts.L_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:45.904366+00:00
 -- url     : https://prove2.me/theorems/796132c1-7cac-5f69-8fd8-7fd5b3f741eb

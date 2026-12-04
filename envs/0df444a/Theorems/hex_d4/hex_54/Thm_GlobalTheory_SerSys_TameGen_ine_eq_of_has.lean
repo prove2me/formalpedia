@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_54.Thm_GlobalTheory_SerSys_TameGen_ine_eq_of_has
 -- name    : GlobalTheory.SerSys.TameGen.ine_eq_of_has
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:45:07.844382+00:00
 -- url     : https://prove2.me/theorems/d454cf85-f549-5358-bc75-f1e0a546800f

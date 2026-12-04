@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_18.Thm_GlobalTheory_Cartier_presents_ofLB
 -- name    : GlobalTheory.Cartier.presents_ofLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:27:57.90461+00:00
 -- url     : https://prove2.me/theorems/1c182012-7b11-53b3-afb8-016075592c4e

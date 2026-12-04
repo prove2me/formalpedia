@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ea.Thm_GlobalTheory_SerSys_TameGen_Has_monic
 -- name    : GlobalTheory.SerSys.TameGen.Has.monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:09.135223+00:00
 -- url     : https://prove2.me/theorems/84eae08f-649b-5253-b331-6b1200c98f02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a7.Thm_GlobalTheory_QLog_LogLin_map_op
 -- name    : GlobalTheory.QLog.LogLin.map_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:38.777592+00:00
 -- url     : https://prove2.me/theorems/23a72445-d5a2-532d-ad5f-018e8c1879be

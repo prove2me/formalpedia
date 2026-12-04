@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6d.Thm_GlobalTheory_HolRead_Descent_lact_mul
 -- name    : GlobalTheory.HolRead.Descent.lact_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:38.685279+00:00
 -- url     : https://prove2.me/theorems/5d6d3d3c-8514-5f3a-82a9-f3cba4530929

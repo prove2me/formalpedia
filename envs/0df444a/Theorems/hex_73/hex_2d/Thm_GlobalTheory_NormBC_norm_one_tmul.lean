@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2d.Thm_GlobalTheory_NormBC_norm_one_tmul
 -- name    : GlobalTheory.NormBC.norm_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:57.491062+00:00
 -- url     : https://prove2.me/theorems/732d0157-8f73-55b8-a65c-e5a0f5d93390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_29.Thm_GlobalTheory_UT_ClModel_galois_all
 -- name    : GlobalTheory.UT.ClModel.galois_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:06.433065+00:00
 -- url     : https://prove2.me/theorems/2c290b34-6bd1-5a45-bfe6-3c33aaebe5a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_cd.Thm_UpperTheory_V_Ws_X1_sect
 -- name    : UpperTheory.V.Ws.X1.sect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:07.897669+00:00
 -- url     : https://prove2.me/theorems/4bcd06b5-e63f-53d0-8185-7d9b01206d80

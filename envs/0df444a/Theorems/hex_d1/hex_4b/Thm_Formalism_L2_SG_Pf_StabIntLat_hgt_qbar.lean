@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_Formalism_L2_SG_Pf_StabIntLat_hgt_qbar
 -- name    : Formalism.L2.SG.Pf.StabIntLat.hgt_qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:45.717595+00:00
 -- url     : https://prove2.me/theorems/d14bc114-77ae-56e2-abfa-caa0e7e6320c

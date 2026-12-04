@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_68.Thm_GlobalTheory_CompanLoc_span_dual_le
 -- name    : GlobalTheory.CompanLoc.span_dual_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:21.35397+00:00
 -- url     : https://prove2.me/theorems/1268f282-1ba6-536b-be24-a7251a156e70

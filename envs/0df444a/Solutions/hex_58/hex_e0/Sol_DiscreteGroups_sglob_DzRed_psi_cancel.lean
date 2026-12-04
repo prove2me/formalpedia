@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for DiscreteGroups.sglob.DzRed.psi_cancel
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T10:16:38.360031+00:00
+-- url     : https://prove2.me/submissions/48df5f6c-69d1-4bd6-a0d4-e9841bcf9ad6
+
+import Mathlib
+import Definitions.hex_92.hex_6a.Def_Development_DiscreteGroups_GlobalIrreducibility_ExistsFunctionalNe
+import Definitions.hex_44.hex_3a.Def_Development_DiscreteGroups_GlobalIrreducibility_DzRedF
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain ValuativeRel GlobalTheory.GLp GlobalTheory.GLq GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.Whittaker GroundTheory.Automorphic
+  GlobalTheory.LocLanglands
+open DiscreteGroups DiscreteGroups.sglob DiscreteGroups.sglob.DzRed
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace DiscreteGroups.sglob.DzRed
+theorem _root_.solution (a : Circle) (X Y : ℂ) : (a : ℂ) * X * (((a⁻¹ : Circle) : ℂ) * Y) = X * Y := by
+  have h : ((a⁻¹ : Circle) : ℂ) * (a : ℂ) = 1 := by rw [← Circle.coe_mul, inv_mul_cancel, Circle.coe_one]
+  linear_combination (X * Y) * h
+end DiscreteGroups.sglob.DzRed

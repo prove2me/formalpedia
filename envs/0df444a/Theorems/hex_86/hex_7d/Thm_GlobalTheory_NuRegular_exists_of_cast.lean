@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7d.Thm_GlobalTheory_NuRegular_exists_of_cast
 -- name    : GlobalTheory.NuRegular.exists_of_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:39.823219+00:00
 -- url     : https://prove2.me/theorems/867dceba-f46e-5a70-bddf-471ebdf82dce

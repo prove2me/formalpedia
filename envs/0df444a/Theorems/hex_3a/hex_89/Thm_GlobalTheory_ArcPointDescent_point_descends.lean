@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_89.Thm_GlobalTheory_ArcPointDescent_point_descends
 -- name    : GlobalTheory.ArcPointDescent.point_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:49.468258+00:00
 -- url     : https://prove2.me/theorems/3a898311-01ef-5c13-b601-14d73e7cd250

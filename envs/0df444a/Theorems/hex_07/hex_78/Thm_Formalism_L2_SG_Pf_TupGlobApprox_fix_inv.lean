@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_78.Thm_Formalism_L2_SG_Pf_TupGlobApprox_fix_inv
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.fix_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:19.507088+00:00
 -- url     : https://prove2.me/theorems/077844f2-37d2-5a16-8b9e-0e71946e24b0

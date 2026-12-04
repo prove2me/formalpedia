@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_KAvgFinite_fix_and_finite_range
 -- name    : GlobalTheory.KAvgFinite.fix_and_finite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:00.611474+00:00
 -- url     : https://prove2.me/theorems/6a877262-f1a4-54e2-99ba-a85042949c0a

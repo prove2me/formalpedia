@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fa.Thm_GlobalTheory_CobHom_coeff_cob1_additive_law_binomial
 -- name    : GlobalTheory.CobHom.coeff_cob1_additive_law_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:24.435059+00:00
 -- url     : https://prove2.me/theorems/97fae7dc-aa95-5cb9-af41-c59154a5e4ea

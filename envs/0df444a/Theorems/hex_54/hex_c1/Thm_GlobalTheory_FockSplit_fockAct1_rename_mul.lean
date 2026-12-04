@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c1.Thm_GlobalTheory_FockSplit_fockAct1_rename_mul
 -- name    : GlobalTheory.FockSplit.fockAct1_rename_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:48:14.674654+00:00
 -- url     : https://prove2.me/theorems/54c11c49-b57a-5d93-90fc-da1ef112df19

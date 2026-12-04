@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ed.Thm_GlobalTheory_VB_IsVB_free_stalk
 -- name    : GlobalTheory.VB.IsVB.free_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:29:23.142543+00:00
 -- url     : https://prove2.me/theorems/e8ed9f2c-965f-5c62-9b40-2ad700789114

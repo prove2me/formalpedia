@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_59.Thm_GlobalTheory_IndexAssembly_sqrt_b_le
 -- name    : GlobalTheory.IndexAssembly.sqrt_b_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:48.784373+00:00
 -- url     : https://prove2.me/theorems/0659cc69-cfc1-593f-b3d5-3d3f3db6f905

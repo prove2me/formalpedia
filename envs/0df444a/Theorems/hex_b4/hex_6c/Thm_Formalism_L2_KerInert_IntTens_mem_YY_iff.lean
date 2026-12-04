@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6c.Thm_Formalism_L2_KerInert_IntTens_mem_YY_iff
 -- name    : Formalism.L2.KerInert.IntTens.mem_YY_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:16.016055+00:00
 -- url     : https://prove2.me/theorems/b46c8178-5760-54bd-bc2b-4e667e79394d

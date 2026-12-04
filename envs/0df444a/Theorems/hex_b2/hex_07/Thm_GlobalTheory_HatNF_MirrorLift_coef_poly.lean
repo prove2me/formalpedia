@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_07.Thm_GlobalTheory_HatNF_MirrorLift_coef_poly
 -- name    : GlobalTheory.HatNF.MirrorLift.coef_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:12:01.521571+00:00
 -- url     : https://prove2.me/theorems/b2078c81-fc7b-5ec0-8729-d75330042527

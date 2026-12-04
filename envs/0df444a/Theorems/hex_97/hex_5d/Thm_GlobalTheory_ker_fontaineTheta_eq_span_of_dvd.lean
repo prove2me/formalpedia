@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5d.Thm_GlobalTheory_ker_fontaineTheta_eq_span_of_dvd
 -- name    : GlobalTheory.ker_fontaineTheta_eq_span_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:43.403931+00:00
 -- url     : https://prove2.me/theorems/975df11b-38f2-567e-8b1b-1d22c75b1e9e

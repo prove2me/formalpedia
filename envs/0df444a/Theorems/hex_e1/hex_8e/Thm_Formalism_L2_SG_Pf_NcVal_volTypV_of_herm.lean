@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8e.Thm_Formalism_L2_SG_Pf_NcVal_volTypV_of_herm
 -- name    : Formalism.L2.SG.Pf.NcVal.volTypV_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:37.149256+00:00
 -- url     : https://prove2.me/theorems/e18e6929-4f38-5a2a-a583-a235f9a0680f

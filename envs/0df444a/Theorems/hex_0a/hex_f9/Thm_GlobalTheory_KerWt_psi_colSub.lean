@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f9.Thm_GlobalTheory_KerWt_psi_colSub
 -- name    : GlobalTheory.KerWt.psi_colSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:06.650659+00:00
 -- url     : https://prove2.me/theorems/0af9d30a-4ca9-5a96-a0e8-df6f8aab8e5a

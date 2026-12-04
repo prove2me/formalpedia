@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_GlobalTheory_FramePrim_exists_shift_inv
 -- name    : GlobalTheory.FramePrim.exists_shift_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:34.244426+00:00
 -- url     : https://prove2.me/theorems/53445477-acaa-59d2-9c34-6140cfb37c00

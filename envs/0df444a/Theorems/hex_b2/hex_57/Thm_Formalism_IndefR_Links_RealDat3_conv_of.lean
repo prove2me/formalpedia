@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_57.Thm_Formalism_IndefR_Links_RealDat3_conv_of
 -- name    : Formalism.IndefR.Links.RealDat3.conv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:56.599379+00:00
 -- url     : https://prove2.me/theorems/b2579207-7afc-5dbc-913a-4e9e0fa2593b

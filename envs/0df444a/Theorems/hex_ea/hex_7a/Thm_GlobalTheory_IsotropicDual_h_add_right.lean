@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_IsotropicDual_h_add_right
 -- name    : GlobalTheory.IsotropicDual.h_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:20.623558+00:00
 -- url     : https://prove2.me/theorems/ea7a60bd-faa9-59ef-bad6-3bb669b71a6c

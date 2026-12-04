@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b6.Thm_GlobalTheory_CuspSupportExist_L_lt
 -- name    : GlobalTheory.CuspSupportExist.L_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:16.71792+00:00
 -- url     : https://prove2.me/theorems/20b6abb7-4e86-5f7d-b4ec-fad5ebeb6f99

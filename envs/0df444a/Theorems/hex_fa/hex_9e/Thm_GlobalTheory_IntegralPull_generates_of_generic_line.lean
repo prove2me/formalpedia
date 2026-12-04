@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9e.Thm_GlobalTheory_IntegralPull_generates_of_generic_line
 -- name    : GlobalTheory.IntegralPull.generates_of_generic_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:18.202491+00:00
 -- url     : https://prove2.me/theorems/fa9ed900-6e13-5887-95e7-dbe1071f7bc5

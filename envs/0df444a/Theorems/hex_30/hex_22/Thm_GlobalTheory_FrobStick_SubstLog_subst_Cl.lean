@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_22.Thm_GlobalTheory_FrobStick_SubstLog_subst_Cl
 -- name    : GlobalTheory.FrobStick.SubstLog.subst_Cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:43.554747+00:00
 -- url     : https://prove2.me/theorems/30221601-ad1c-5854-806c-b4ae22f9a570

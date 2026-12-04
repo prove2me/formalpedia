@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_GlobalTheory_HolDict_HolOf_chi_mulSingle
 -- name    : GlobalTheory.HolDict.HolOf.chi_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:51:46.986008+00:00
 -- url     : https://prove2.me/theorems/99d2942c-afaa-55f5-be35-5d191b7d48fb

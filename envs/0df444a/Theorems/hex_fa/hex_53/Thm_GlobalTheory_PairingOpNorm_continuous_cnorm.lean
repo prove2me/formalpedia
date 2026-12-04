@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_53.Thm_GlobalTheory_PairingOpNorm_continuous_cnorm
 -- name    : GlobalTheory.PairingOpNorm.continuous_cnorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:00.301487+00:00
 -- url     : https://prove2.me/theorems/fa530999-0a62-57ac-b87a-4b0b928927a5

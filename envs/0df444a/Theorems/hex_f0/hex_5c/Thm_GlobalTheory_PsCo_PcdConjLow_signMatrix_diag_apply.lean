@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5c.Thm_GlobalTheory_PsCo_PcdConjLow_signMatrix_diag_apply
 -- name    : GlobalTheory.PsCo.PcdConjLow.signMatrix_diag_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:43.790927+00:00
 -- url     : https://prove2.me/theorems/f05c7b5a-ece9-5f77-9a64-1892c7b18729

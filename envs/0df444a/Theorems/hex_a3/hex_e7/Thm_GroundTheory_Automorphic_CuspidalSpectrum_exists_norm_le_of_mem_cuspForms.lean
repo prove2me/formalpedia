@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e7.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_norm_le_of_mem_cuspForms
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_norm_le_of_mem_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:19:28.277228+00:00
 -- url     : https://prove2.me/theorems/a3e79dd3-a3ff-515a-bd65-e43a39797971

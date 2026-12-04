@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b9.Thm_GlobalTheory_CompPhase_CompFun_unip
 -- name    : GlobalTheory.CompPhase.CompFun.unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:15:56.949098+00:00
 -- url     : https://prove2.me/theorems/62b9dad7-5145-5932-ae6f-d26d4fed5e7b

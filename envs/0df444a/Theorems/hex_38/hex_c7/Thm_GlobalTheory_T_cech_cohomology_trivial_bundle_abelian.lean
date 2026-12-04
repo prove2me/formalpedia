@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c7.Thm_GlobalTheory_T_cech_cohomology_trivial_bundle_abelian
 -- name    : GlobalTheory.T.cech_cohomology_trivial_bundle_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:28:28.440221+00:00
 -- url     : https://prove2.me/theorems/38c74a29-7dba-5b32-ae2e-8230fd3e2714

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7b.Thm_GlobalTheory_MultiplicativeTorusSetting_main
 -- name    : GlobalTheory.MultiplicativeTorusSetting.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:05:17.222856+00:00
 -- url     : https://prove2.me/theorems/5a7b5336-7a79-5a3d-aa4d-bd1ec147ccb7

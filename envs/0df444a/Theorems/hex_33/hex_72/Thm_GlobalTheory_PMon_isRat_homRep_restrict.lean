@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_72.Thm_GlobalTheory_PMon_isRat_homRep_restrict
 -- name    : GlobalTheory.PMon.isRat_homRep_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:25.146291+00:00
 -- url     : https://prove2.me/theorems/337211ba-6210-5f5d-8ffb-b516c11ee89c

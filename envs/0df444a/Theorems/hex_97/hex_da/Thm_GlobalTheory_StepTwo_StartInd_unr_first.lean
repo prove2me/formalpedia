@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_da.Thm_GlobalTheory_StepTwo_StartInd_unr_first
 -- name    : GlobalTheory.StepTwo.StartInd.unr_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:42.618945+00:00
 -- url     : https://prove2.me/theorems/97dac52e-e4e7-5b0c-8315-679170100067

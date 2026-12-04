@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6e.Thm_GlobalTheory_NL_IoXQ_isUnit_Q
 -- name    : GlobalTheory.NL.IoXQ.isUnit_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:04.106615+00:00
 -- url     : https://prove2.me/theorems/706e1c01-14e2-5baa-b8e8-0c34d46658fa

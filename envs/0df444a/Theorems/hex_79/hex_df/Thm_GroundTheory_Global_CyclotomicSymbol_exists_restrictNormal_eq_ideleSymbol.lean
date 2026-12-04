@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_df.Thm_GroundTheory_Global_CyclotomicSymbol_exists_restrictNormal_eq_ideleSymbol
 -- name    : GroundTheory.Global.CyclotomicSymbol.exists_restrictNormal_eq_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:38.991479+00:00
 -- url     : https://prove2.me/theorems/79dfbe11-41c4-554b-b6c1-2aeb02e43751

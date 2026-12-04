@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_76.Thm_GlobalTheory_LowerHecke_lowU_conj_blocks
 -- name    : GlobalTheory.LowerHecke.lowU_conj_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:20.115483+00:00
 -- url     : https://prove2.me/theorems/61765ecb-b0c1-59ff-8966-5826d2dd2f56

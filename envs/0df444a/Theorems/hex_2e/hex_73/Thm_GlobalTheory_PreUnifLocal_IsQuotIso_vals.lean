@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_73.Thm_GlobalTheory_PreUnifLocal_IsQuotIso_vals
 -- name    : GlobalTheory.PreUnifLocal.IsQuotIso.vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:05.561489+00:00
 -- url     : https://prove2.me/theorems/2e734323-2bc6-517d-b190-bad238cefbeb

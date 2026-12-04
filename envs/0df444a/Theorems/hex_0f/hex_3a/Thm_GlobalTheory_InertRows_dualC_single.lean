@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3a.Thm_GlobalTheory_InertRows_dualC_single
 -- name    : GlobalTheory.InertRows.dualC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:33.586598+00:00
 -- url     : https://prove2.me/theorems/0f3a73cc-ee1a-5850-89f3-01078df481ee

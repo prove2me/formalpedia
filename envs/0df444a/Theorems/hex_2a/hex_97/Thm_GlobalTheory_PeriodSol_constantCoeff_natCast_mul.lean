@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_97.Thm_GlobalTheory_PeriodSol_constantCoeff_natCast_mul
 -- name    : GlobalTheory.PeriodSol.constantCoeff_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:02.257384+00:00
 -- url     : https://prove2.me/theorems/2a972306-6485-51f4-bdfc-5f11fc44171a

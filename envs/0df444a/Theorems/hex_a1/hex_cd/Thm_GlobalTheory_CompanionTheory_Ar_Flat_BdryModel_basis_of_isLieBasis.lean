@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_BdryModel_basis_of_isLieBasis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.BdryModel.basis_of_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:05:15.653673+00:00
 -- url     : https://prove2.me/theorems/a1cd1fc5-1031-5acd-aebc-93fe5145f135

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_55.Thm_UpperTheory_V_Loc_potCrysType_equiv
 -- name    : UpperTheory.V.Loc.potCrysType_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:28.122485+00:00
 -- url     : https://prove2.me/theorems/c955d963-56dc-53ec-b442-7ee303510628

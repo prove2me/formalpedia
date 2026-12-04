@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3c.Thm_Formalism_L2_SG_Pf_StabIntLat_Psi_upU
 -- name    : Formalism.L2.SG.Pf.StabIntLat.Psi_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:42.964809+00:00
 -- url     : https://prove2.me/theorems/5f3cc003-ad40-55ca-abf0-6fedfdb118d0

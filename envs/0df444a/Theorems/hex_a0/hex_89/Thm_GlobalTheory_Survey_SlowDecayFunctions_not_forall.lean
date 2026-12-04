@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_GlobalTheory_Survey_SlowDecayFunctions_not_forall
 -- name    : GlobalTheory.Survey.SlowDecayFunctions.not_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:03:40.98916+00:00
 -- url     : https://prove2.me/theorems/a0890477-f595-532f-bc97-61a2fa0e67a6

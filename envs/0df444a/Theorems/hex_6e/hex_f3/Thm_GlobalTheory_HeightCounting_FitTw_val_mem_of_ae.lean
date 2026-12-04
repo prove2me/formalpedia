@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_GlobalTheory_HeightCounting_FitTw_val_mem_of_ae
 -- name    : GlobalTheory.HeightCounting.FitTw.val_mem_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:06.782548+00:00
 -- url     : https://prove2.me/theorems/6ef3c15a-3f95-5109-933f-2a7e44b853e6

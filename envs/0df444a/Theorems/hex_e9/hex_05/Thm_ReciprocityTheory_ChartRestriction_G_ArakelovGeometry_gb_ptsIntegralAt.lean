@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_05.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_gb_ptsIntegralAt
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gb_ptsIntegralAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:56:57.350547+00:00
 -- url     : https://prove2.me/theorems/e9058bc6-59d1-5c3a-ad18-6c3aeb3e18e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c0.Thm_GlobalTheory_PosOne_om_one_comp
 -- name    : GlobalTheory.PosOne.om_one_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:36.282381+00:00
 -- url     : https://prove2.me/theorems/10c035bb-b832-5533-9350-1610b9759f6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8f.Thm_GlobalTheory_T_ker_fontaineTheta_eq_span_of_distinguished
 -- name    : GlobalTheory.T.ker_fontaineTheta_eq_span_of_distinguished
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:59.76142+00:00
 -- url     : https://prove2.me/theorems/878ffdf1-0076-5662-bb53-473fef49f8e7

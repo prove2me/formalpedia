@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ff.Thm_Formalism_L2_SG_Pf_AllRowsEtOne_hat_e_eq
 -- name    : Formalism.L2.SG.Pf.AllRowsEtOne.hat_e_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:38:03.553268+00:00
 -- url     : https://prove2.me/theorems/6fff43b4-97fc-5875-af5e-0200c54485ea

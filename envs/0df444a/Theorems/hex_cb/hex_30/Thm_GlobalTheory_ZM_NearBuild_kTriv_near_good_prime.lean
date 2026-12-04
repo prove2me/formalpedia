@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_30.Thm_GlobalTheory_ZM_NearBuild_kTriv_near_good_prime
 -- name    : GlobalTheory.ZM.NearBuild.kTriv_near_good_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:53.177817+00:00
 -- url     : https://prove2.me/theorems/cb30cc74-e8c4-5831-8ce7-bc1d8518b15a

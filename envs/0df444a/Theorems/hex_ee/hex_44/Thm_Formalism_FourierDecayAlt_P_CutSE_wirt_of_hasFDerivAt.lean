@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_44.Thm_Formalism_FourierDecayAlt_P_CutSE_wirt_of_hasFDerivAt
 -- name    : Formalism.FourierDecayAlt.P.CutSE.wirt_of_hasFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:46.890638+00:00
 -- url     : https://prove2.me/theorems/ee4431d9-7f01-5e16-98e6-6d4acd07c827

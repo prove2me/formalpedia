@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_13.Thm_GlobalTheory_HeckeSup_shift_of_span
 -- name    : GlobalTheory.HeckeSup.shift_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:22:58.891614+00:00
 -- url     : https://prove2.me/theorems/7013c038-033d-5ad0-8424-2a53717f44a9

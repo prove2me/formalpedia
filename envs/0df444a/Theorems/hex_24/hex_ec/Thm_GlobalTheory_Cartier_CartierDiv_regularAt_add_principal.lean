@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ec.Thm_GlobalTheory_Cartier_CartierDiv_regularAt_add_principal
 -- name    : GlobalTheory.Cartier.CartierDiv.regularAt_add_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:28:20.179006+00:00
 -- url     : https://prove2.me/theorems/24ec20ae-262f-56ce-a0b8-3614140a6e23

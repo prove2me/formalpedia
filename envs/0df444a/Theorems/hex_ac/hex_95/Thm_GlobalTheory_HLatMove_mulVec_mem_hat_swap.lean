@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_95.Thm_GlobalTheory_HLatMove_mulVec_mem_hat_swap
 -- name    : GlobalTheory.HLatMove.mulVec_mem_hat_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:07.410645+00:00
 -- url     : https://prove2.me/theorems/ac950b8f-1012-51f1-a1d0-3f9f30b968c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_65.Thm_GlobalTheory_T_uniformisation_torsion_eq_of_laws
 -- name    : GlobalTheory.T.uniformisation_torsion_eq_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:22:28.497834+00:00
 -- url     : https://prove2.me/theorems/4965d19e-6046-5e1b-88c4-1cd0325d560c

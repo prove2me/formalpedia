@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7f.Thm_GlobalTheory_ArcPointDescent_point_eq
 -- name    : GlobalTheory.ArcPointDescent.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:13:53.431211+00:00
 -- url     : https://prove2.me/theorems/4c7ff44f-b7b1-5243-bee2-383abd370104

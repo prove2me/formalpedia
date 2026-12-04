@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7d.Thm_GlobalTheory_LocalUnitary_cT_conj_form
 -- name    : GlobalTheory.LocalUnitary.cT_conj_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:12.363199+00:00
 -- url     : https://prove2.me/theorems/9e7d832c-7e13-5815-a509-413d898f8216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_eb.Thm_GlobalTheory_Katz_SmallDeriv_yZero_inR
 -- name    : GlobalTheory.Katz.SmallDeriv.yZero_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:35.171971+00:00
 -- url     : https://prove2.me/theorems/2aeb63b9-b867-5009-b4d3-9a1040c414d5

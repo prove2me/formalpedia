@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b1.Thm_UpperTheory_V_GC_character_H1_galois_quotient
 -- name    : UpperTheory.V.GC.character_H1_galois_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:41:42.047762+00:00
 -- url     : https://prove2.me/theorems/c9b1ec73-8d11-59b9-a140-641450a764d7

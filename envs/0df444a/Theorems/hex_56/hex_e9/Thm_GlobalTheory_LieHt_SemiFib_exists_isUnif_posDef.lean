@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e9.Thm_GlobalTheory_LieHt_SemiFib_exists_isUnif_posDef
 -- name    : GlobalTheory.LieHt.SemiFib.exists_isUnif_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:28.938809+00:00
 -- url     : https://prove2.me/theorems/56e97899-cb25-5a7c-87be-e85e2b4b2d4d

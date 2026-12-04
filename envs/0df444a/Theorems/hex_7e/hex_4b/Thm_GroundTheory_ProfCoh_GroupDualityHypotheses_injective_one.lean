@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4b.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_injective_one
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.injective_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:16:53.296133+00:00
 -- url     : https://prove2.me/theorems/7e4b1ec5-3c60-5bcf-9185-f232f86f3e88

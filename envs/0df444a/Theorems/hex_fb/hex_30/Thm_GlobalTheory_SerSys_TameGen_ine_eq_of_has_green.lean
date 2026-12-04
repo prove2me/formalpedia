@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_30.Thm_GlobalTheory_SerSys_TameGen_ine_eq_of_has_green
 -- name    : GlobalTheory.SerSys.TameGen.ine_eq_of_has_green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:45.809702+00:00
 -- url     : https://prove2.me/theorems/fb30a920-1169-5b92-b948-a28738d30e83

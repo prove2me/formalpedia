@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_21.Thm_Formalism_L2_KerInert_WAP_locInt_star
 -- name    : Formalism.L2.KerInert.WAP.locInt_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:26.904866+00:00
 -- url     : https://prove2.me/theorems/88216df9-ac18-5cbf-8d84-9020f1a71016

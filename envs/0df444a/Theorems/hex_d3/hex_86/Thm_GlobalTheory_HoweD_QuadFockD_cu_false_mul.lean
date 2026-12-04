@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_86.Thm_GlobalTheory_HoweD_QuadFockD_cu_false_mul
 -- name    : GlobalTheory.HoweD.QuadFockD.cu_false_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:24:10.488489+00:00
 -- url     : https://prove2.me/theorems/d3865f14-650a-5c98-9e2d-e7b8ec1c5500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8e.Thm_Formalism_L2_SG_Pf_LMK_clS_top
 -- name    : Formalism.L2.SG.Pf.LMK.clS_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:31.652731+00:00
 -- url     : https://prove2.me/theorems/128e0717-a86a-581b-b9d8-3194b8160385

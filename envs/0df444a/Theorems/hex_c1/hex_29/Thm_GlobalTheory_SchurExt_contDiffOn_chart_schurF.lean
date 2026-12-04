@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_29.Thm_GlobalTheory_SchurExt_contDiffOn_chart_schurF
 -- name    : GlobalTheory.SchurExt.contDiffOn_chart_schurF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:31:10.352677+00:00
 -- url     : https://prove2.me/theorems/c1298a72-c92c-59ec-8418-66db410fd440

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f6.Thm_GlobalTheory_Cartier_unitAt_fnOf_iff
 -- name    : GlobalTheory.Cartier.unitAt_fnOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:57.988489+00:00
 -- url     : https://prove2.me/theorems/1bf64ba7-55fb-5e50-a2ed-dbbf6f04b82d

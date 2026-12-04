@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fa.Thm_GlobalTheory_SiegelConnected_sameComp_of_ptAt
 -- name    : GlobalTheory.SiegelConnected.sameComp_of_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:18:01.723147+00:00
 -- url     : https://prove2.me/theorems/0afa865f-fe7e-584c-b08c-5faea689c33f

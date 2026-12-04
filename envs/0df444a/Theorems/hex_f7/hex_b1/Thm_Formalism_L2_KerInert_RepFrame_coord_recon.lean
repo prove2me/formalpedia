@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b1.Thm_Formalism_L2_KerInert_RepFrame_coord_recon
 -- name    : Formalism.L2.KerInert.RepFrame.coord_recon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:05.432879+00:00
 -- url     : https://prove2.me/theorems/f7b194c3-f81f-5ce1-a624-53920674cc50

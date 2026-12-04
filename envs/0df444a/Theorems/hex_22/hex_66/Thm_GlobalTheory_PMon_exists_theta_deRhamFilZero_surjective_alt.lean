@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_66.Thm_GlobalTheory_PMon_exists_theta_deRhamFilZero_surjective_alt
 -- name    : GlobalTheory.PMon.exists_theta_deRhamFilZero_surjective_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:34:22.700563+00:00
 -- url     : https://prove2.me/theorems/2266e217-7a7d-5bb9-865c-33775eed79ba

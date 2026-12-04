@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cc.Thm_GlobalTheory_PMon_Extract_blocks
 -- name    : GlobalTheory.PMon.Extract.blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:21.941536+00:00
 -- url     : https://prove2.me/theorems/31cc109e-5549-5db2-863e-c603d46d4a04

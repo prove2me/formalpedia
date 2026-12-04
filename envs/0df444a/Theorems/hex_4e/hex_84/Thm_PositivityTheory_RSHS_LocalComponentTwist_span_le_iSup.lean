@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_84.Thm_PositivityTheory_RSHS_LocalComponentTwist_span_le_iSup
 -- name    : PositivityTheory.RSHS.LocalComponentTwist.span_le_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:04:15.159532+00:00
 -- url     : https://prove2.me/theorems/4e84b3f2-ec1b-55d8-b167-41bb05e94f4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_30.Thm_GlobalTheory_Models_RankZero_KA_le_of_eq_one
 -- name    : GlobalTheory.Models.RankZero.KA_le_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:38:39.284532+00:00
 -- url     : https://prove2.me/theorems/4c309074-ef0d-52f1-b158-f3719490f0a3

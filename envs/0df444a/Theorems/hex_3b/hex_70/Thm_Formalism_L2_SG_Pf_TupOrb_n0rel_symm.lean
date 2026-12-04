@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_70.Thm_Formalism_L2_SG_Pf_TupOrb_n0rel_symm
 -- name    : Formalism.L2.SG.Pf.TupOrb.n0rel_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:07.184804+00:00
 -- url     : https://prove2.me/theorems/3b70073c-2410-5aa9-a43c-cc81803c2207

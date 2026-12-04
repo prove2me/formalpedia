@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d6.Thm_Formalism_L2_KerInert_PullbackComparison_U_pull
 -- name    : Formalism.L2.KerInert.PullbackComparison.U_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:43.213212+00:00
 -- url     : https://prove2.me/theorems/87d6507d-fca7-532b-82c2-5be1504d716b

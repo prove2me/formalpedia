@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4e.Thm_GlobalTheory_Pst_BridgeInd_mem_FildR_conj
 -- name    : GlobalTheory.Pst.BridgeInd.mem_FildR_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:34:49.268055+00:00
 -- url     : https://prove2.me/theorems/354e9d64-4142-501b-b220-39d84bb27933

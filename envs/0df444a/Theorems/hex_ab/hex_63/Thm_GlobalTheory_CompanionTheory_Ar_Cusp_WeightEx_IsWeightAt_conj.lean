@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_63.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightEx_IsWeightAt_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.IsWeightAt.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:21.310652+00:00
 -- url     : https://prove2.me/theorems/ab637da0-b56c-50f7-8c5a-9acbced2a2f3

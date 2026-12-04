@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c1.Thm_GlobalTheory_T_isClosed_derivativeFamilies_moderateGrowth
 -- name    : GlobalTheory.T.isClosed_derivativeFamilies_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:41.080041+00:00
 -- url     : https://prove2.me/theorems/84c13ef9-aefa-569c-832a-3743fd76f35c

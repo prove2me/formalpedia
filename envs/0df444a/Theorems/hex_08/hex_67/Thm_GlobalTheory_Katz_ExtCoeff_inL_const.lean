@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_67.Thm_GlobalTheory_Katz_ExtCoeff_inL_const
 -- name    : GlobalTheory.Katz.ExtCoeff.inL_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:07.712552+00:00
 -- url     : https://prove2.me/theorems/0867ebe9-792d-5b5c-a9fb-9fe068268036

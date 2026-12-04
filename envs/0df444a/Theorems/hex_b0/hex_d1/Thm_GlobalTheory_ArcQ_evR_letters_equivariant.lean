@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d1.Thm_GlobalTheory_ArcQ_evR_letters_equivariant
 -- name    : GlobalTheory.ArcQ.evR_letters_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:37:16.36663+00:00
 -- url     : https://prove2.me/theorems/b0d1c170-93ae-5f38-8a15-c57e37e16530

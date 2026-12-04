@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_15.Thm_GroundTheory_Global_Artin_localAverage_subfieldPlace
 -- name    : GroundTheory.Global.Artin.localAverage_subfieldPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:57.371563+00:00
 -- url     : https://prove2.me/theorems/6915cf24-09b2-5b1c-a2b9-05bd1f4ed4c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0e.Thm_GlobalTheory_RedChern_redMap_cocycle_sub_eq_defects
 -- name    : GlobalTheory.RedChern.redMap_cocycle_sub_eq_defects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:45:56.399605+00:00
 -- url     : https://prove2.me/theorems/840e198c-5968-5e8f-8d14-2134eda95a8c

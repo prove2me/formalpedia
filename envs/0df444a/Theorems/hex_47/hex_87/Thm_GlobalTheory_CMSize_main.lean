@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_87.Thm_GlobalTheory_CMSize_main
 -- name    : GlobalTheory.CMSize.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:48.555541+00:00
 -- url     : https://prove2.me/theorems/4787d861-801e-5b67-b338-e53a3d2dfa4c

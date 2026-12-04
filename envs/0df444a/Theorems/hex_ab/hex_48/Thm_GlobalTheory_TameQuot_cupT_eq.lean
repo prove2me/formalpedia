@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_48.Thm_GlobalTheory_TameQuot_cupT_eq
 -- name    : GlobalTheory.TameQuot.cupT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:45:20.870756+00:00
 -- url     : https://prove2.me/theorems/ab487f88-e732-5b9c-a72e-adc504790bb9

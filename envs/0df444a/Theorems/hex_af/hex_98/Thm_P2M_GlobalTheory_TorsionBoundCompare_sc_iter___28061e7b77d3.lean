@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_98.Thm_P2M_GlobalTheory_TorsionBoundCompare_sc_iter___28061e7b77d3
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_sc_iter___28061e7b77d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:37:52.325849+00:00
 -- url     : https://prove2.me/theorems/af98a731-84f9-5465-a878-988de66e8b80

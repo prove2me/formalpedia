@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e9.Thm_Formalism_L2_SG_Pf_Carrier_orbVecAt_carrierOf
 -- name    : Formalism.L2.SG.Pf.Carrier.orbVecAt_carrierOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:18:32.113852+00:00
 -- url     : https://prove2.me/theorems/d5e965f8-04f4-5801-9152-8901e3472daa

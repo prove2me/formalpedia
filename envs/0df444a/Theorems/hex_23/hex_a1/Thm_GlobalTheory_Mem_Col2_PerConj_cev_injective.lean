@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a1.Thm_GlobalTheory_Mem_Col2_PerConj_cev_injective
 -- name    : GlobalTheory.Mem.Col2.PerConj.cev_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:55.084493+00:00
 -- url     : https://prove2.me/theorems/23a1faaf-7cad-5de6-a31f-c862616f7b46

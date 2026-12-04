@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_68.Thm_GlobalTheory_WhitBump_exists_bumpInf_ne
 -- name    : GlobalTheory.WhitBump.exists_bumpInf_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:58:58.886189+00:00
 -- url     : https://prove2.me/theorems/6b68b3d8-61a7-5319-b5a7-23d8849ac3b9

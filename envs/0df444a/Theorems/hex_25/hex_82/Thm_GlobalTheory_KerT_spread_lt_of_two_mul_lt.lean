@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_82.Thm_GlobalTheory_KerT_spread_lt_of_two_mul_lt
 -- name    : GlobalTheory.KerT.spread_lt_of_two_mul_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:49.434977+00:00
 -- url     : https://prove2.me/theorems/25828e59-ddcb-574c-a423-1fd9bb2d9338

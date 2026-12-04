@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_19.Thm_RoughSurfaceScattering_helmholtz_circle_mean
 -- name    : RoughSurfaceScattering.helmholtz_circle_mean
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T05:50:31.230484+00:00
 -- url     : https://prove2.me/theorems/dc19e16b-e4b5-55c7-ab06-67b6f9361774

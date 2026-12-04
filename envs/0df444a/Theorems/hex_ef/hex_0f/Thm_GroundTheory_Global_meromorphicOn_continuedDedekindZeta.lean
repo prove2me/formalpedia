@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0f.Thm_GroundTheory_Global_meromorphicOn_continuedDedekindZeta
 -- name    : GroundTheory.Global.meromorphicOn_continuedDedekindZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:29:07.784594+00:00
 -- url     : https://prove2.me/theorems/ef0ff66c-d92f-5037-b40e-5c963c93a2fe

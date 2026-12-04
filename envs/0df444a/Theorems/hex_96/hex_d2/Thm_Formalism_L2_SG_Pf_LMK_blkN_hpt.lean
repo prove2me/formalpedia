@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d2.Thm_Formalism_L2_SG_Pf_LMK_blkN_hpt
 -- name    : Formalism.L2.SG.Pf.LMK.blkN_hpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:27:47.179103+00:00
 -- url     : https://prove2.me/theorems/96d264f6-7699-5687-b335-95c9db22a3a4

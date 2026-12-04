@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a1.Thm_GlobalTheory_LocOver_MoveTerm_zhat_move
 -- name    : GlobalTheory.LocOver.MoveTerm.zhat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:46.393564+00:00
 -- url     : https://prove2.me/theorems/26a13bf4-57ec-5166-9da3-448bfe3e4c48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_GlobalTheory_ReadingTieCheck_tieRead_iff
 -- name    : GlobalTheory.ReadingTieCheck.tieRead_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:08:30.476244+00:00
 -- url     : https://prove2.me/theorems/82ed95b0-9f91-5b0b-a2bc-1520922f6160

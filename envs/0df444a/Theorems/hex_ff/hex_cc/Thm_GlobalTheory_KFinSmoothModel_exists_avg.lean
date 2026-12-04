@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cc.Thm_GlobalTheory_KFinSmoothModel_exists_avg
 -- name    : GlobalTheory.KFinSmoothModel.exists_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:20.198559+00:00
 -- url     : https://prove2.me/theorems/ffcca542-0153-5e1f-a2c0-3298ec59f439

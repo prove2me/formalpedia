@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_02.Thm_Formalism_L2_SG_Pf_LocOrbCut_sub_intUp
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.sub_intUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:50:26.759519+00:00
 -- url     : https://prove2.me/theorems/b402dd63-56d5-5680-8593-757a570f4c88

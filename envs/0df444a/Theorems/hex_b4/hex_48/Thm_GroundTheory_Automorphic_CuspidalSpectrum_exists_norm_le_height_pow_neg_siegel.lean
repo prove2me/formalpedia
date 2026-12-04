@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_48.Thm_GroundTheory_Automorphic_CuspidalSpectrum_exists_norm_le_height_pow_neg_siegel
 -- name    : GroundTheory.Automorphic.CuspidalSpectrum.exists_norm_le_height_pow_neg_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:40:19.984251+00:00
 -- url     : https://prove2.me/theorems/b4482db7-450a-502c-8050-460603ad036e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_28.Thm_GlobalTheory_HolDict_FlowGS_tri_vec
 -- name    : GlobalTheory.HolDict.FlowGS.tri_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:46.720033+00:00
 -- url     : https://prove2.me/theorems/2c28a563-6f96-5f25-889e-7aaaef22c1a0

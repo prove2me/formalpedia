@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e0.Thm_GlobalTheory_HL_TermPhase_mem_span_of_mem_N
 -- name    : GlobalTheory.HL.TermPhase.mem_span_of_mem_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:26.522487+00:00
 -- url     : https://prove2.me/theorems/7fe0a095-9007-52a6-8fd9-b0838fe3b52b

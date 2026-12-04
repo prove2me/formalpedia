@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3b.Thm_GlobalTheory_PerfdLat_OmegaProj_coord_injective
 -- name    : GlobalTheory.PerfdLat.OmegaProj.coord_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:41.142977+00:00
 -- url     : https://prove2.me/theorems/0d3b4294-95f1-5a29-b5b0-746894daaf22

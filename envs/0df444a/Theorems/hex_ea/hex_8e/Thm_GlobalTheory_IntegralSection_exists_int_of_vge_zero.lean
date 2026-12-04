@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8e.Thm_GlobalTheory_IntegralSection_exists_int_of_vge_zero
 -- name    : GlobalTheory.IntegralSection.exists_int_of_vge_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:42.78151+00:00
 -- url     : https://prove2.me/theorems/ea8e341d-79fd-59cf-a280-75c1cd274d9c

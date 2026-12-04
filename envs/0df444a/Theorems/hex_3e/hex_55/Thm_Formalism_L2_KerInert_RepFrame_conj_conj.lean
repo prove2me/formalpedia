@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_55.Thm_Formalism_L2_KerInert_RepFrame_conj_conj
 -- name    : Formalism.L2.KerInert.RepFrame.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:02.444655+00:00
 -- url     : https://prove2.me/theorems/3e55b2fa-95f7-5cec-b38c-86f14f29847e

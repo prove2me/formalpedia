@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7b.Thm_GlobalTheory_ZH_SecValue_act_fix
 -- name    : GlobalTheory.ZH.SecValue.act_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:16:47.646685+00:00
 -- url     : https://prove2.me/theorems/ab7b8753-05b5-5bf3-97ca-13a9c50b6693

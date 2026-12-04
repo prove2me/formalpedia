@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4e.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_tor_ne
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.tor_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:45.045594+00:00
 -- url     : https://prove2.me/theorems/a34e9641-582e-5611-9b20-71cb665bb432

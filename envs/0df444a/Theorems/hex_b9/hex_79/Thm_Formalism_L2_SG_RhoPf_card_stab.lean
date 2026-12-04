@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_Formalism_L2_SG_RhoPf_card_stab
 -- name    : Formalism.L2.SG.RhoPf.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:40:03.947612+00:00
 -- url     : https://prove2.me/theorems/b979143a-c805-5fa5-8cb8-0a3d743ee5c5

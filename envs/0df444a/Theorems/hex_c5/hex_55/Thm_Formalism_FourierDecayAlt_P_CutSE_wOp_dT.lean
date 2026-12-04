@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_55.Thm_Formalism_FourierDecayAlt_P_CutSE_wOp_dT
 -- name    : Formalism.FourierDecayAlt.P.CutSE.wOp_dT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:07.443541+00:00
 -- url     : https://prove2.me/theorems/c5558389-422c-5c8a-bfcc-022c1d422c67

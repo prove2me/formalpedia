@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_95.Thm_GlobalTheory_Cartier_CartierDiv_IsEqn_sub
 -- name    : GlobalTheory.Cartier.CartierDiv.IsEqn.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:17.385663+00:00
 -- url     : https://prove2.me/theorems/c3952ff6-8e83-55ac-b277-7428ee06de8a

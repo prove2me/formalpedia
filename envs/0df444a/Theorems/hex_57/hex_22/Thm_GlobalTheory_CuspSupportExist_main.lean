@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_22.Thm_GlobalTheory_CuspSupportExist_main
 -- name    : GlobalTheory.CuspSupportExist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:31:55.847487+00:00
 -- url     : https://prove2.me/theorems/57223794-7cce-52b4-afaf-4d70a47f1e82

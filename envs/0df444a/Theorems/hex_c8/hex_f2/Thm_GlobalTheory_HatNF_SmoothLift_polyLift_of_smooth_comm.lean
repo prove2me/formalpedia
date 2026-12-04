@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f2.Thm_GlobalTheory_HatNF_SmoothLift_polyLift_of_smooth_comm
 -- name    : GlobalTheory.HatNF.SmoothLift.polyLift_of_smooth_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:18:13.053535+00:00
 -- url     : https://prove2.me/theorems/c8f25084-4db5-5dfc-ab66-7df651236597

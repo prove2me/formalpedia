@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_67.Thm_GlobalTheory_PreUnifLocal_exists_preU_of_fibres
 -- name    : GlobalTheory.PreUnifLocal.exists_preU_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:12.014004+00:00
 -- url     : https://prove2.me/theorems/fc67b949-586a-5bfb-9e6c-7f1935d63932

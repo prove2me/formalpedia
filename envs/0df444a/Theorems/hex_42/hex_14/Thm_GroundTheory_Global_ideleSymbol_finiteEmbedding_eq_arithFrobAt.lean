@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_14.Thm_GroundTheory_Global_ideleSymbol_finiteEmbedding_eq_arithFrobAt
 -- name    : GroundTheory.Global.ideleSymbol_finiteEmbedding_eq_arithFrobAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:01.180454+00:00
 -- url     : https://prove2.me/theorems/42140a25-dff7-529e-924d-d9dd9a1fc687

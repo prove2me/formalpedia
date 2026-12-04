@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f8.Thm_GlobalTheory_T_exists_birationalModel_semiAbelian_ampleFrames
 -- name    : GlobalTheory.T.exists_birationalModel_semiAbelian_ampleFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:24:02.321093+00:00
 -- url     : https://prove2.me/theorems/b3f8dcb8-0b44-5c54-aae2-ebc8a0c97200

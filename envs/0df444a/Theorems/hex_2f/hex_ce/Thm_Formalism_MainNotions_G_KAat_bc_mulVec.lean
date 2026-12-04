@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ce.Thm_Formalism_MainNotions_G_KAat_bc_mulVec
 -- name    : Formalism.MainNotions.G.KAat.bc_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:39:46.302933+00:00
 -- url     : https://prove2.me/theorems/2fce2b87-820a-5ab3-ad0b-45467a7b56a7

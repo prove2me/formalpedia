@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_79.Thm_GlobalTheory_FrameCplx_cplx_of_frame
 -- name    : GlobalTheory.FrameCplx.cplx_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:34:44.060153+00:00
 -- url     : https://prove2.me/theorems/7b790ba9-85b1-5827-8e91-eb94e7bc0dd7

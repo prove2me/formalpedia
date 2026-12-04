@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4b.Thm_GlobalTheory_ParHeckeTarget_inSupp_diag_mul
 -- name    : GlobalTheory.ParHeckeTarget.inSupp_diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:40.85518+00:00
 -- url     : https://prove2.me/theorems/1b4bd80c-4180-5f1e-a46e-51c14703838e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_48.Thm_GlobalTheory_JointHarm_Sph_exp_diff
 -- name    : GlobalTheory.JointHarm.Sph.exp_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:19.323292+00:00
 -- url     : https://prove2.me/theorems/ec485bbc-9589-5a7a-9c4f-2f157d5b3444

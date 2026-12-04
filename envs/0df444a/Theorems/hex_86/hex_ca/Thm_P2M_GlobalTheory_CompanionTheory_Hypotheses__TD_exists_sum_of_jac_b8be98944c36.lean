@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ca.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_sum_of_jac_b8be98944c36
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_sum_of_jac_b8be98944c36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:14.293145+00:00
 -- url     : https://prove2.me/theorems/86caf888-2ed1-51d8-900b-ae3cac0cea23

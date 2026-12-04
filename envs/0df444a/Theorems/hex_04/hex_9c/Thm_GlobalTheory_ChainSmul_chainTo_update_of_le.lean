@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9c.Thm_GlobalTheory_ChainSmul_chainTo_update_of_le
 -- name    : GlobalTheory.ChainSmul.chainTo_update_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:59.97764+00:00
 -- url     : https://prove2.me/theorems/049c09e4-0fc1-5c95-bd9b-f5820648fa62

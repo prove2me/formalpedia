@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c8.Thm_GlobalTheory_LieEigenspaceFinrank_finrank_eigSp
 -- name    : GlobalTheory.LieEigenspaceFinrank.finrank_eigSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:31:25.648482+00:00
 -- url     : https://prove2.me/theorems/36c8aec3-2fb9-5f42-8435-39d6cc2ae1c6

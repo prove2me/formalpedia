@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3d.Thm_Formalism_L2_SG_Pf_ThSomePf_proj_inverse_algebraMap
 -- name    : Formalism.L2.SG.Pf.ThSomePf.proj_inverse_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:18.768493+00:00
 -- url     : https://prove2.me/theorems/733d5001-0960-5ffb-af22-45108532c39c

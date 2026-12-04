@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for AvramDividend.Classical.avram_p4_f6_original_cofinal_compact_ito_mean_budget_certificate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T08:14:47.202681+00:00
 -- url     : https://prove2.me/submissions/9b5f1a0b-a99b-4e6d-b940-0acaa877ce41
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Theorems.hex_73.hex_6f.Thm_AvramDividend_Classical_avram_p4_f6_original_compact_physical_signed_ito_residual

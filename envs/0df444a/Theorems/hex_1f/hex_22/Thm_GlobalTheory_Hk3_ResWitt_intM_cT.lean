@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_22.Thm_GlobalTheory_Hk3_ResWitt_intM_cT
 -- name    : GlobalTheory.Hk3.ResWitt.intM_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:21.839096+00:00
 -- url     : https://prove2.me/theorems/1f22f162-6748-5daf-99cc-8d9eec55ed1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a8.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TranslateRepresentations_IsTransRep_eq_of_translate
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.TranslateRepresentations.IsTransRep.eq_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:29.723655+00:00
 -- url     : https://prove2.me/theorems/77a82e8b-1ff8-5ff2-a12b-c5d67ece807c

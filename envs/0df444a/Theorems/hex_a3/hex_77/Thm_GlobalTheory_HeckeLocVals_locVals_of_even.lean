@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_77.Thm_GlobalTheory_HeckeLocVals_locVals_of_even
 -- name    : GlobalTheory.HeckeLocVals.locVals_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:58.7989+00:00
 -- url     : https://prove2.me/theorems/a3779daa-7936-561c-9aef-6f2aed5b32eb

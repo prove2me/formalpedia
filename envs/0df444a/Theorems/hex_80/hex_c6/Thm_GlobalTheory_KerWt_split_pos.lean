@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c6.Thm_GlobalTheory_KerWt_split_pos
 -- name    : GlobalTheory.KerWt.split_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:11.774972+00:00
 -- url     : https://prove2.me/theorems/80c65f05-a0db-53bb-a7d3-23bdf66e423a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_GlobalTheory_ParHeckeSource_inSupp_mul_diag
 -- name    : GlobalTheory.ParHeckeSource.inSupp_mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:50.924727+00:00
 -- url     : https://prove2.me/theorems/1a8ddefa-a9d6-54ca-82bb-9dfbaac95626

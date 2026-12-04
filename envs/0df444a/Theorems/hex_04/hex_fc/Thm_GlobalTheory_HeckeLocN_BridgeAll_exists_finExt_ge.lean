@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fc.Thm_GlobalTheory_HeckeLocN_BridgeAll_exists_finExt_ge
 -- name    : GlobalTheory.HeckeLocN.BridgeAll.exists_finExt_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:58.992385+00:00
 -- url     : https://prove2.me/theorems/04fc029b-b8c6-5c17-a76e-c9ff3b210803

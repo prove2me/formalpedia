@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_62.Thm_GlobalTheory_T_ambientDual_crystalline_and_pure_of_decomp
 -- name    : GlobalTheory.T.ambientDual_crystalline_and_pure_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:57:44.963975+00:00
 -- url     : https://prove2.me/theorems/5362d877-245d-5991-8f51-a7cb826f3aed

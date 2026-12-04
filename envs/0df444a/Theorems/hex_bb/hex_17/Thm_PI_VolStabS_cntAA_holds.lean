@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_17.Thm_PI_VolStabS_cntAA_holds
 -- name    : PI.VolStabS.cntAA_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:35:37.252506+00:00
 -- url     : https://prove2.me/theorems/bb177273-a601-5d16-a68a-9cb1f198e7a3

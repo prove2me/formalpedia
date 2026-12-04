@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_96.Thm_Formalism_L2_KerInert_IntTens_taylor_product_blocks_factorization
 -- name    : Formalism.L2.KerInert.IntTens.taylor_product_blocks_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:38:48.957484+00:00
 -- url     : https://prove2.me/theorems/45968a29-4436-51c0-974e-c16995903bb0

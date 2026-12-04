@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_23.Thm_GlobalTheory_Cartier_CartierDiv_genericPoint_notMem_supp
 -- name    : GlobalTheory.Cartier.CartierDiv.genericPoint_notMem_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:28:14.724835+00:00
 -- url     : https://prove2.me/theorems/4423ca16-7a4a-53f8-a029-10a38274f97c

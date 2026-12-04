@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_99.Thm_GlobalTheory_JSW_MirSemi_whit_rel_locSpan
 -- name    : GlobalTheory.JSW.MirSemi.whit_rel_locSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:16.635052+00:00
 -- url     : https://prove2.me/theorems/8099813c-28f7-586d-89dc-10330814e73c

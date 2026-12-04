@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6a.Thm_LefebvreLemmas_alg_unique_involution_central
 -- name    : LefebvreLemmas.alg_unique_involution_central
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.934061+00:00
 -- url     : https://prove2.me/theorems/da6a9845-38b7-5790-9b0b-8a38388cbece

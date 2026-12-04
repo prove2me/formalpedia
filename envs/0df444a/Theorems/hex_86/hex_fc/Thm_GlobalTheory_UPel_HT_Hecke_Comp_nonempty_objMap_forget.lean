@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fc.Thm_GlobalTheory_UPel_HT_Hecke_Comp_nonempty_objMap_forget
 -- name    : GlobalTheory.UPel.HT.Hecke.Comp.nonempty_objMap_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:48:18.698791+00:00
 -- url     : https://prove2.me/theorems/86fc2ef6-d045-5035-86c6-74a8efcc3709

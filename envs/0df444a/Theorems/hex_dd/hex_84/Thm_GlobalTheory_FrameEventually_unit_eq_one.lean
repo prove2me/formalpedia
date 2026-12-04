@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_84.Thm_GlobalTheory_FrameEventually_unit_eq_one
 -- name    : GlobalTheory.FrameEventually.unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:54:45.833981+00:00
 -- url     : https://prove2.me/theorems/dd840899-ca87-5718-b2a1-4905c4112f3e

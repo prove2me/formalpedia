@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c8.Thm_GroundTheory_Automorphic_GodementJacquet_LPolynomial_eq_prod_of_isSatakeParameter
 -- name    : GroundTheory.Automorphic.GodementJacquet.LPolynomial_eq_prod_of_isSatakeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:06.291574+00:00
 -- url     : https://prove2.me/theorems/d1c877b2-3ff2-5f7f-b024-d884c407c4fe

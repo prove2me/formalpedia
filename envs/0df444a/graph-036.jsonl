@@ -278,15 +278,15 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P10.schmidtFourierExtensionRigidity", "child": "QAlgorithms_Papers_Independent_Intake100_P10", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P10.theorem2", "child": "QAlgorithms_Papers_Independent_Intake100_P10", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P10.theorem4", "child": "QAlgorithms_Papers_Independent_Intake100_P10", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.beamSplitter_threeConnectionMatrices", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.connectionGate_quadraticAlgebra", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.beamSplitter_threeConnectionMatrices", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.connectionGate_quadraticAlgebra", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P11.finalStep_rowSurjectivity", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fixedPhaseTeleportation_twoSteps", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fourElementarySteps_necessaryAndSufficient", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fourStep_explicitParameters", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.generalizedTeleportation_decomposition", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.teleportation_explicitParameters", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.variablePhaseTeleportation_universal", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fixedPhaseTeleportation_twoSteps", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fourElementarySteps_necessaryAndSufficient", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.fourStep_explicitParameters", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.generalizedTeleportation_decomposition", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.teleportation_explicitParameters", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P11.variablePhaseTeleportation_universal", "child": "QAlgorithms_Papers_Independent_Intake100_P11", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.adaptive_inversion", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.adaptive_transposition", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P12.choi_covariance", "child": "QAlgorithms_Papers_Independent_Intake100_P12", "via": ["solution", "statement"]}
@@ -2472,9 +2472,9 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P17.gaussian_relative_entropy_variance", "child": "QAlgorithms_Papers_Independent_Intakethird100_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P18.coherentAttack_le_product_of_individual_optima", "child": "QAlgorithms_Papers_Independent_Intakethird100_P18", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P18.coherentAttack_no_rawInformation_advantage", "child": "QAlgorithms_Papers_Independent_Intakethird100_P18", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.appendix_parameters", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.appendix_parameters", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.completePreservation_characterization", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.dividedDifference_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.dividedDifference_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.duallyNonEntangling_ranks", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.entangled_toDistillable", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.finiteWitness_distillable", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
@@ -2485,11 +2485,11 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.negativity_unboundedRatio", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.nonEntangling_superactivation", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.npt_toDistillable", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.powerQuotient_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.powerQuotient_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.rankThreeMap_notThreeNonEntangling", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.relativeRenyi_monotone", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.relativeRenyi_pure", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.renyiQuotient_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.renyiQuotient_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.renyi_canIncrease", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.renyi_monotone_pure", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P19.renyi_unboundedIncrease", "child": "QAlgorithms_Papers_Independent_Intakethird100_P19", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a0.Thm_GlobalTheory_Core_Deg_termSumBound_of_pairsAmplitude
 -- name    : GlobalTheory.Core.Deg.termSumBound_of_pairsAmplitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:16:59.924314+00:00
 -- url     : https://prove2.me/theorems/83a09d4a-a6f9-5c38-8562-e48304bc2282

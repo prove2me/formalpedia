@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b7.Thm_GlobalTheory_TripleLocal_rowFacts
 -- name    : GlobalTheory.TripleLocal.rowFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:20:58.169481+00:00
 -- url     : https://prove2.me/theorems/aeb7c1c9-5783-518e-a5e8-e5ab33d394fb

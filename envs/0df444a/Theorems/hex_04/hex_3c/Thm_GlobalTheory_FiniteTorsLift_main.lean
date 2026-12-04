@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3c.Thm_GlobalTheory_FiniteTorsLift_main
 -- name    : GlobalTheory.FiniteTorsLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:05:30.830296+00:00
 -- url     : https://prove2.me/theorems/043c8207-68a0-54a5-8abf-45f7ad077611

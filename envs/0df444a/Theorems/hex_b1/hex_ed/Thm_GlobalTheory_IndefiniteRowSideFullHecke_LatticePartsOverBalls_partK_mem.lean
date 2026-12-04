@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ed.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LatticePartsOverBalls_partK_mem
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LatticePartsOverBalls.partK_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:11:14.796643+00:00
 -- url     : https://prove2.me/theorems/b1edd021-2561-5498-a271-333e58fbe947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3d.Thm_Formalism_L2_AtG_EntryG_term_bound
 -- name    : Formalism.L2.AtG.EntryG.term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:05.143014+00:00
 -- url     : https://prove2.me/theorems/493d4a4f-d079-5651-b846-9140dfed123f

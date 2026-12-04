@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7a.Thm_GlobalTheory_OneMapRef_FactsLat_latEmb_cast
 -- name    : GlobalTheory.OneMapRef.FactsLat.latEmb_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:35.10706+00:00
 -- url     : https://prove2.me/theorems/2e7ae527-ee8c-5cf2-b195-89ff3b6eb51e

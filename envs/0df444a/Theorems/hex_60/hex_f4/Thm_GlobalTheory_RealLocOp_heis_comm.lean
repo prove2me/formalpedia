@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_GlobalTheory_RealLocOp_heis_comm
 -- name    : GlobalTheory.RealLocOp.heis_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:26.474905+00:00
 -- url     : https://prove2.me/theorems/60f49535-be0a-50d3-b9ea-14d37e669151

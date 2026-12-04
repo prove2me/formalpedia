@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_74.Thm_GlobalTheory_HeisThetaF_nonarch_Af
 -- name    : GlobalTheory.HeisThetaF.nonarch_Af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:21.367654+00:00
 -- url     : https://prove2.me/theorems/f6740a73-f572-5464-99af-b46f869ecd9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c1.Thm_GlobalTheory_FunObj_funPos_weyl_rev
 -- name    : GlobalTheory.FunObj.funPos_weyl_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:21.396835+00:00
 -- url     : https://prove2.me/theorems/9bc1a5a5-2743-574b-9afc-e16987c106f0

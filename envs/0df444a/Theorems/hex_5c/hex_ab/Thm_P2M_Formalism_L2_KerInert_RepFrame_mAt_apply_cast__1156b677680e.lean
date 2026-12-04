@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ab.Thm_P2M_Formalism_L2_KerInert_RepFrame_mAt_apply_cast__1156b677680e
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_mAt_apply_cast__1156b677680e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:54.065959+00:00
 -- url     : https://prove2.me/theorems/5cab251e-eb0d-5d6c-96a1-7c881b86a906

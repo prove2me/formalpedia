@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4e.Thm_GlobalTheory_T_exists_familyHom_near_goodPrime_of_graphs
 -- name    : GlobalTheory.T.exists_familyHom_near_goodPrime_of_graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:34.517481+00:00
 -- url     : https://prove2.me/theorems/904eaf79-12a1-5ecd-bf56-aa4660732f3d

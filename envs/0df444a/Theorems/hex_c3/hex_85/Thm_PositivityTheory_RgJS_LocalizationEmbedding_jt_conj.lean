@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_85.Thm_PositivityTheory_RgJS_LocalizationEmbedding_jt_conj
 -- name    : PositivityTheory.RgJS.LocalizationEmbedding.jt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:00.331119+00:00
 -- url     : https://prove2.me/theorems/c38586cc-eb41-5f7f-a0d5-1028ddaba2df

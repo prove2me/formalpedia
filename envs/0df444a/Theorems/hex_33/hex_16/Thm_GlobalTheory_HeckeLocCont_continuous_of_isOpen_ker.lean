@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_16.Thm_GlobalTheory_HeckeLocCont_continuous_of_isOpen_ker
 -- name    : GlobalTheory.HeckeLocCont.continuous_of_isOpen_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:23:14.973477+00:00
 -- url     : https://prove2.me/theorems/331665cf-8e5f-5dbf-82b5-0de1fe6f9837

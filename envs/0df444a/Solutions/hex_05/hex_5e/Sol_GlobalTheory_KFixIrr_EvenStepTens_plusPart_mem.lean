@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.KFixIrr.EvenStepTens.plusPart_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-04T09:01:24.757601+00:00
+-- url     : https://prove2.me/submissions/aa9f81d3-c7c5-4c47-ba1a-4f8848496039
+
+import Mathlib
+import Definitions.hex_8f.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TprodMemDegLE
+import Definitions.hex_a6.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterPartTensorSpan
+import Definitions.hex_c8.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockActionHomogeneousEigenvectorStatement
+import Definitions.hex_3f.hex_69.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LineMatrixKroneckerLeftFactorEqZeroOfIsPC
+import Definitions.hex_51.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KFixedDegreeFiltrationStepUp
+import Theorems.hex_c8.hex_84.Thm_GlobalTheory_FockDeg_fockAct2_eq
+import Theorems.hex_b6.hex_5a.Thm_GlobalTheory_FockDeg_lineMatrixKroneckerRightFactor_eq_zero_of_isPC
+import Theorems.hex_fa.hex_58.Thm_GlobalTheory_FockDeg_plusPart_omAct
+import Theorems.hex_b2.hex_83.Thm_GlobalTheory_FockDeg_upOp_mem
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct
+open Formalism.BasicNotions.TH GlobalTheory.RealLift MvPolynomial
+open GlobalTheory GlobalTheory.KFixIrr GlobalTheory.KFixIrr.EvenStepTens
+variable {ι : Type} [Fintype ι] [DecidableEq ι] {P Q R S : ℕ}
+theorem solution (Z : Mat R S) (hZ : IsPC Z) (k : ℕ) (g : Formalism.BasicNotions.TH.Pol P Q R S)
+    (hg : g ∈ homog (Ln P Q R S) k) : plusPart (fockAct2 P Q R S Z) g ∈ homog (Ln P Q R S) (k + 2) := by
+  rw [GlobalTheory.FockDeg.fockAct2_eq, GlobalTheory.FockDeg.plusPart_omAct (GlobalTheory.FockDeg.lineMatrixKroneckerRightFactor_eq_zero_of_isPC hZ)]
+  exact GlobalTheory.FockDeg.upOp_mem _ k g hg

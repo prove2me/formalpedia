@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_63.Thm_PositivityTheory_Rg_Rs_SatakeVectors_Core_idem_tprod
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.Core.idem_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:24.33972+00:00
 -- url     : https://prove2.me/theorems/c6637401-f36a-5bf7-b3a5-928c026be4b3

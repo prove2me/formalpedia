@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cf.Thm_LefebvreLemmas_alg_conj_pow_order
 -- name    : LefebvreLemmas.alg_conj_pow_order
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.237583+00:00
 -- url     : https://prove2.me/theorems/43cf37a8-65d0-54f5-a682-d28d0ea1d367

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e7.Thm_GlobalTheory_T_valuation_ring_model
 -- name    : GlobalTheory.T.valuation_ring_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:53:05.252188+00:00
 -- url     : https://prove2.me/theorems/5ee73a3f-394a-5c95-8eea-2f4e47d4cb48

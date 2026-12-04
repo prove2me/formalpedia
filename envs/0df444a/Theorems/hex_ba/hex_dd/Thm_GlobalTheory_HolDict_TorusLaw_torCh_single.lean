@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dd.Thm_GlobalTheory_HolDict_TorusLaw_torCh_single
 -- name    : GlobalTheory.HolDict.TorusLaw.torCh_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:18.938572+00:00
 -- url     : https://prove2.me/theorems/badd1f7c-f324-5523-a533-ac59f84e7e81

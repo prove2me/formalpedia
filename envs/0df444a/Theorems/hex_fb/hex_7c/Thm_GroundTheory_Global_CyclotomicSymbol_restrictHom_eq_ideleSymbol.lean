@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7c.Thm_GroundTheory_Global_CyclotomicSymbol_restrictHom_eq_ideleSymbol
 -- name    : GroundTheory.Global.CyclotomicSymbol.restrictHom_eq_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:06.498494+00:00
 -- url     : https://prove2.me/theorems/fb7c9fd6-9261-52e6-96f6-b1208267091e

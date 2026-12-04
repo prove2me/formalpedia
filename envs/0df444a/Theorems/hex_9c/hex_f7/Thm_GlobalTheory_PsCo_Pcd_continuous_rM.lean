@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f7.Thm_GlobalTheory_PsCo_Pcd_continuous_rM
 -- name    : GlobalTheory.PsCo.Pcd.continuous_rM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:15.379495+00:00
 -- url     : https://prove2.me/theorems/9cf70c36-6b12-5013-8638-b30f9d42850e

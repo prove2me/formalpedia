@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_07.Thm_GlobalTheory_HubX_window_cLL_of_jumps_level_one
 -- name    : GlobalTheory.HubX.window_cLL_of_jumps_level_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:06.213485+00:00
 -- url     : https://prove2.me/theorems/99071d08-0f26-5afc-a2f5-6bf7bc5aa507

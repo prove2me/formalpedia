@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8b.Thm_GlobalTheory_GJInt_det_mem_int
 -- name    : GlobalTheory.GJInt.det_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:54:09.53652+00:00
 -- url     : https://prove2.me/theorems/7a8bec80-0926-5e9e-9e76-0a79d2949ebf

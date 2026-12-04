@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_20.Thm_GlobalTheory_ZH_uTors_of_laws
 -- name    : GlobalTheory.ZH.uTors_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:23.060657+00:00
 -- url     : https://prove2.me/theorems/a320bf69-5cef-58c0-ad4e-27d7368f95e2

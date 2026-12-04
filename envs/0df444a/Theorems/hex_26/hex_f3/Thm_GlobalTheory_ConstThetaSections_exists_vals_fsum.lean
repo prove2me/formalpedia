@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f3.Thm_GlobalTheory_ConstThetaSections_exists_vals_fsum
 -- name    : GlobalTheory.ConstThetaSections.exists_vals_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:43:45.430002+00:00
 -- url     : https://prove2.me/theorems/26f3f2ce-d201-5af5-a7cf-77d79fb02cb2

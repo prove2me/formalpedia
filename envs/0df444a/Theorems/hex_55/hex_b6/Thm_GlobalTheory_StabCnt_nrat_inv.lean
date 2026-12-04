@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b6.Thm_GlobalTheory_StabCnt_nrat_inv
 -- name    : GlobalTheory.StabCnt.nrat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:22:50.377405+00:00
 -- url     : https://prove2.me/theorems/55b6c505-0c89-5d01-9b3b-cea9680c3fe2

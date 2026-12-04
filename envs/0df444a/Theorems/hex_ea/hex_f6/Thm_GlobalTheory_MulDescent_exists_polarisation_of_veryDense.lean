@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f6.Thm_GlobalTheory_MulDescent_exists_polarisation_of_veryDense
 -- name    : GlobalTheory.MulDescent.exists_polarisation_of_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:34.409394+00:00
 -- url     : https://prove2.me/theorems/eaf69d1b-0da6-5629-b629-ba2e17e61883

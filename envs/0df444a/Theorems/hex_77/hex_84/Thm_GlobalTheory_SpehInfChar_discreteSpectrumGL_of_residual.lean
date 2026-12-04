@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_84.Thm_GlobalTheory_SpehInfChar_discreteSpectrumGL_of_residual
 -- name    : GlobalTheory.SpehInfChar.discreteSpectrumGL_of_residual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:28:37.141152+00:00
 -- url     : https://prove2.me/theorems/7784231c-895f-5d33-bb42-aa1948e29e3d

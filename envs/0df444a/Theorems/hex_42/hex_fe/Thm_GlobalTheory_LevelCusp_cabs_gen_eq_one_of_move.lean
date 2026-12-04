@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fe.Thm_GlobalTheory_LevelCusp_cabs_gen_eq_one_of_move
 -- name    : GlobalTheory.LevelCusp.cabs_gen_eq_one_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:08:35.190679+00:00
 -- url     : https://prove2.me/theorems/42fe5caf-f7b6-5f7e-b643-6ff374eb5942

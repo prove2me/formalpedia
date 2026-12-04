@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_Formalism_L2_SG_Pf_StabIntLat_cf_mem
 -- name    : Formalism.L2.SG.Pf.StabIntLat.cf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:41.056596+00:00
 -- url     : https://prove2.me/theorems/29a1e639-e97d-5d7a-b72f-0a14a976797f

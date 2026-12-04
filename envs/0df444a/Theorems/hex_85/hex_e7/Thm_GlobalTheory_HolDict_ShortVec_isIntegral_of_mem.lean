@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e7.Thm_GlobalTheory_HolDict_ShortVec_isIntegral_of_mem
 -- name    : GlobalTheory.HolDict.ShortVec.isIntegral_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:20.815312+00:00
 -- url     : https://prove2.me/theorems/85e793ff-7392-5cfd-a134-e1e20beed0cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_34.Thm_PositivityTheory_KReal_star_tw
 -- name    : PositivityTheory.KReal.star_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:13:11.982067+00:00
 -- url     : https://prove2.me/theorems/6334ad70-9980-5e04-85a4-b544a5db7eeb

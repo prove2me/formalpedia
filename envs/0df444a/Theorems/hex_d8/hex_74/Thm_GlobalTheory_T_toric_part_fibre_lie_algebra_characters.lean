@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_74.Thm_GlobalTheory_T_toric_part_fibre_lie_algebra_characters
 -- name    : GlobalTheory.T.toric_part_fibre_lie_algebra_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:17.383481+00:00
 -- url     : https://prove2.me/theorems/d874ceff-762c-5e2c-b161-6dca444297f4

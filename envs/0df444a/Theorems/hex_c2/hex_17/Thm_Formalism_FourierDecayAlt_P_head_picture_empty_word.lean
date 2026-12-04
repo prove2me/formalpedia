@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_17.Thm_Formalism_FourierDecayAlt_P_head_picture_empty_word
 -- name    : Formalism.FourierDecayAlt.P.head_picture_empty_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:37:22.461034+00:00
 -- url     : https://prove2.me/theorems/c2174961-3930-5f8b-be75-fd81085c1310

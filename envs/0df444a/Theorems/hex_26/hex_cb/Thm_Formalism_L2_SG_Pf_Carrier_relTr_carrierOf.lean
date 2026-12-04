@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cb.Thm_Formalism_L2_SG_Pf_Carrier_relTr_carrierOf
 -- name    : Formalism.L2.SG.Pf.Carrier.relTr_carrierOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:28:20.407299+00:00
 -- url     : https://prove2.me/theorems/26cb033f-1071-53d9-8528-4dd39be091b5

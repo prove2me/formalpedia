@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2b.Thm_GlobalTheory_abelianSchemeLaws_all
 -- name    : GlobalTheory.abelianSchemeLaws_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:09:17.662154+00:00
 -- url     : https://prove2.me/theorems/042b171f-b696-59f1-a872-ce7e54be4874

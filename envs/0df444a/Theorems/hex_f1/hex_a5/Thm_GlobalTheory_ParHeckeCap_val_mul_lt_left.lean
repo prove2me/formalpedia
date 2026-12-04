@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a5.Thm_GlobalTheory_ParHeckeCap_val_mul_lt_left
 -- name    : GlobalTheory.ParHeckeCap.val_mul_lt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:41:54.010681+00:00
 -- url     : https://prove2.me/theorems/f1a5b54d-3f7a-5cee-9471-e3d834b0c5ea

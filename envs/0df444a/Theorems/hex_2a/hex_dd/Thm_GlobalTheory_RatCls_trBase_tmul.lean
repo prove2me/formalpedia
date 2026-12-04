@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_dd.Thm_GlobalTheory_RatCls_trBase_tmul
 -- name    : GlobalTheory.RatCls.trBase_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:54.334706+00:00
 -- url     : https://prove2.me/theorems/2addd882-ef14-5247-9dcf-9e9634c77498

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ac.Thm_LefebvreLemmas_graph_bipartite_four_mul_edges_le_sq
 -- name    : LefebvreLemmas.graph_bipartite_four_mul_edges_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:45.553482+00:00
 -- url     : https://prove2.me/theorems/dfacb7e1-4ca2-574d-957d-bb135c64c357

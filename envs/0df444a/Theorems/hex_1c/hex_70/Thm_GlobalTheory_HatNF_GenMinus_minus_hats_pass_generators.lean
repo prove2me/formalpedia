@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_70.Thm_GlobalTheory_HatNF_GenMinus_minus_hats_pass_generators
 -- name    : GlobalTheory.HatNF.GenMinus.minus_hats_pass_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:48.775602+00:00
 -- url     : https://prove2.me/theorems/1c704134-1ce0-5201-ba18-6b98dbb0541a

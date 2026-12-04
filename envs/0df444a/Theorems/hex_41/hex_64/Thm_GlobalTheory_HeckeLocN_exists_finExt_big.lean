@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_64.Thm_GlobalTheory_HeckeLocN_exists_finExt_big
 -- name    : GlobalTheory.HeckeLocN.exists_finExt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:15.834117+00:00
 -- url     : https://prove2.me/theorems/416458a7-f4b3-58f3-bc10-95a20e76a7e8

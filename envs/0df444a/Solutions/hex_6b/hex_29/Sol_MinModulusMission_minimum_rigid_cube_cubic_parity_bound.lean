@@ -1,0 +1,989 @@
+-- Prove2me | solution 1 for MinModulusMission.minimum_rigid_cube_cubic_parity_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @jarfo
+-- created : 2026-10-16T08:59:50.086374+00:00
+-- url     : https://prove2.me/submissions/3ddfb055-1f50-4714-bb44-ca50ba07976d
+
+import Mathlib
+set_option autoImplicit false
+open Finset
+open scoped Classical
+namespace DoublingEscape
+variable {ι G : Type*} [Fintype ι] [DecidableEq ι] [AddCommGroup G]
+def ind (S : Finset ι) (i : ι) : ℕ := if i ∈ S then 1 else 0
+
+theorem sum_ind (S : Finset ι) : ∑ i, ind S i = S.card := by
+  simp [ind]
+
+theorem sum_ind_smul (S : Finset ι) (b : ι → G) :
+    ∑ i, ind S i • b i = ∑ i ∈ S, b i := by
+  simp [ind]
+
+end DoublingEscape
+
+
+/-! Escape from a minimum-weight-rigid cube. A completely blocked nonempty
+subset forces a doubled atom to be zero or an atom outside that subset.
+This supplies singleton Hall inequalities for complementary pairs, not Hall
+inequalities for arbitrary families. -/
+set_option autoImplicit false
+open Finset DoublingEscape
+namespace MinimumCubeEscape
+variable {ι G : Type*} [Fintype ι] [DecidableEq ι] [AddCommGroup G]
+variable (z : ι → G)
+
+theorem rigidity_of_full_sum
+    (hfull : ∀ k : ι → ℕ, (∑ i, k i) ≤ Fintype.card ι →
+      (∑ i, k i • z i) = ∑ i, z i → ∀ i, k i = 1)
+    (T : Finset ι) (k : ι → ℕ) (hk : (∑ i, k i) ≤ T.card)
+    (hs : (∑ i, k i • z i) = ∑ i ∈ T, z i) : ∀ i, k i = ind T i := by
+  let k' := fun i => k i + ind Tᶜ i
+  have hc : T.card + Tᶜ.card = Fintype.card ι := by simp
+  have hw : (∑ i, k' i) ≤ Fintype.card ι := by
+    simp only [k', sum_add_distrib, sum_ind]
+    omega
+  have he : (∑ i, k' i • z i) = ∑ i, z i := by
+    simp only [k', add_smul, sum_add_distrib, sum_ind_smul, hs]
+    exact sum_add_sum_compl T z
+  intro i
+  have hh := hfull k' hw he i
+  by_cases hi : i ∈ T <;> simp_all [k', ind]
+
+variable (hr : ∀ (T : Finset ι) (k : ι → ℕ), (∑ i, k i) ≤ T.card →
+  (∑ i, k i • z i) = ∑ i ∈ T, z i → ∀ i, k i = ind T i)
+include hr
+
+theorem cube_injective : Function.Injective (fun S : Finset ι => ∑ i ∈ S, z i) := by
+  suffices aux : ∀ S T : Finset ι, S.card ≤ T.card →
+      (∑ i ∈ S, z i) = (∑ i ∈ T, z i) → S = T by
+    intro S T he
+    rcases le_total S.card T.card with hl | hl
+    · exact aux S T hl he
+    · exact (aux T S hl he.symm).symm
+  intro S T hl he
+  have hh := hr T (ind S) (by simpa [sum_ind] using hl) (by
+    simpa [sum_ind_smul] using he)
+  ext i
+  have hi := hh i
+  by_cases hs : i ∈ S <;> by_cases ht : i ∈ T <;> simp_all [ind]
+
+theorem blocked_shape (S T : Finset ι) (i : ι) (hi : i ∈ S)
+    (he : (∑ j ∈ S, z j) + z i = ∑ j ∈ T, z j) :
+    i ∉ T ∧ T.card ≤ S.card := by
+  have hn : i ∉ T := by
+    intro hit
+    have hs : (∑ j ∈ S, z j) = ∑ j ∈ T.erase i, z j :=
+      add_right_cancel (he.trans (sum_erase_add T z hit).symm)
+    have heq := cube_injective z hr hs
+    have : i ∈ T.erase i := heq ▸ hi
+    simp at this
+  refine ⟨hn, ?_⟩
+  by_contra hcard
+  let k := fun j => ind S j + ind {i} j
+  have hw : (∑ j, k j) ≤ T.card := by
+    simp only [k, sum_add_distrib, sum_ind, card_singleton]
+    omega
+  have hs : (∑ j, k j • z j) = ∑ j ∈ T, z j := by
+    simpa [k, add_smul, sum_add_distrib, sum_ind_smul] using he
+  have hh := hr T k hw hs i
+  simp [k, ind, hi, hn] at hh
+
+theorem blocked_subset_has_outgoing_double (S : Finset ι) (hS : S.Nonempty)
+    (hblock : ∀ i ∈ S, ∃ T : Finset ι, (∑ j ∈ S, z j) + z i = ∑ j ∈ T, z j) :
+    ∃ i ∈ S, 2 • z i = 0 ∨ ∃ b ∉ S, 2 • z i = z b := by
+  classical
+  choose T hT using hblock
+  obtain ⟨i, hi, hmax⟩ := S.exists_max_image
+    (fun i => if hi : i ∈ S then (T i hi).card else 0) hS
+  let U := T i hi
+  have he : (∑ j ∈ S, z j) + z i = ∑ j ∈ U, z j := hT i hi
+  obtain ⟨hiU, hcard⟩ := blocked_shape z hr S U i hi he
+  have hsub : S.erase i ⊆ U := by
+    intro j hj
+    obtain ⟨hji, hjS⟩ := mem_erase.mp hj
+    by_contra hjU
+    let V := T j hjS
+    have hV : (∑ t ∈ S, z t) + z j = ∑ t ∈ V, z t := hT j hjS
+    have hVU : V.card ≤ U.card := by simpa [hi, hjS, V, U] using hmax j hjS
+    let k := fun t => ind V t + ind {i} t
+    have hk : (∑ t, k t) ≤ (insert j U).card := by
+      simp only [k, sum_add_distrib, sum_ind, card_singleton, card_insert_of_notMem hjU]
+      omega
+    have hs : (∑ t, k t • z t) = ∑ t ∈ insert j U, z t := by
+      simp only [k, add_smul, sum_add_distrib, sum_ind_smul, sum_singleton, sum_insert hjU]
+      rw [← he, ← hV]
+      abel
+    have hh := hr (insert j U) k hk hs i
+    simp [k, ind, hiU, Ne.symm hji] at hh
+  let R := U \ S.erase i
+  have hRcard : R.card ≤ 1 := by
+    have hh := card_sdiff_add_card_eq_card hsub
+    rw [card_erase_of_mem hi] at hh
+    dsimp only [R]
+    omega
+  have hRout : ∀ b ∈ R, b ∉ S := by
+    intro b hb hbS
+    obtain ⟨hbU, hbnot⟩ := mem_sdiff.mp hb
+    apply hbnot
+    exact mem_erase.mpr ⟨fun h => hiU (h ▸ hbU), hbS⟩
+  have hdouble : 2 • z i = ∑ b ∈ R, z b := by
+    have hu : (∑ b ∈ R, z b) + (∑ b ∈ S.erase i, z b) = ∑ b ∈ U, z b :=
+      sum_sdiff hsub
+    have hs := sum_erase_add S z hi
+    apply add_left_cancel (a := ∑ b ∈ S.erase i, z b)
+    calc
+      _ = (∑ j ∈ S, z j) + z i := by rw [← hs, two_nsmul]; abel
+      _ = (∑ b ∈ S.erase i, z b) + ∑ b ∈ R, z b := by rw [he, ← hu]; abel
+  refine ⟨i, hi, ?_⟩
+  obtain hR | ⟨b, hb⟩ := R.eq_empty_or_nonempty
+  · left; simpa [hR] using hdouble
+  · right
+    have heq : R = {b} := (eq_of_subset_of_card_le (singleton_subset_iff.mpr hb)
+      (by simpa using hRcard)).symm
+    exact ⟨b, hRout b hb, by simpa [heq] using hdouble⟩
+
+theorem all_top_subset_escape
+    (htop : ∀ i, 2 • z i ≠ 0 ∧ ∀ b, 2 • z i ≠ z b)
+    (S : Finset ι) (hS : S.Nonempty) :
+    ∃ i ∈ S, ∀ T : Finset ι, (∑ j ∈ S, z j) + z i ≠ ∑ j ∈ T, z j := by
+  classical
+  by_contra hn
+  push Not at hn
+  obtain ⟨i, hi, he⟩ := blocked_subset_has_outgoing_double z hr S hS hn
+  rcases he with hz | ⟨b, hb, he⟩
+  · exact (htop i).1 hz
+  · exact (htop i).2 b he
+
+end MinimumCubeEscape
+
+
+/-! Repeated support relations in a cyclic cube share one involution.
+This rules out the abstract 14/16 family in `PatternFreeObstruction`.
+It does not assert a universal bound on blocking density. -/
+set_option autoImplicit false
+namespace CyclicInvolution
+open Finset
+variable {G : Type*} [AddCommGroup G] [Fintype G] [IsAddCyclic G]
+
+theorem unique_nonzero_involution (x y : G) (hx : x ≠ 0) (hy : y ≠ 0)
+    (hx2 : 2 • x = 0) (hy2 : 2 • y = 0) : x = y := by
+  classical
+  by_contra hxy
+  have hsub : ({0, x, y} : Finset G) ⊆ univ.filter (fun z => 2 • z = 0) := by
+    intro z hz
+    simp only [mem_insert, mem_singleton] at hz
+    rcases hz with rfl | rfl | rfl <;> simp [hx2, hy2]
+  have hc := card_le_card hsub
+  have hb := IsAddCyclic.card_nsmul_eq_zero_le (α := G) (n := 2) (by omega)
+  have hthree : ({0, x, y} : Finset G).card = 3 := by
+    simp [hxy, Ne.symm hx, Ne.symm hy]
+  omega
+
+theorem double_fiber_coherence (a b d e : G) (hab : a ≠ b) (hde : d ≠ e)
+    (h2ab : 2 • a = 2 • b) (h2de : 2 • d = 2 • e) : a - b = d - e := by
+  apply unique_nonzero_involution
+  · exact sub_ne_zero.mpr hab
+  · exact sub_ne_zero.mpr hde
+  · rw [nsmul_sub, h2ab, sub_self]
+  · rw [nsmul_sub, h2de, sub_self]
+
+theorem double_fiber_card_le_two {ι : Type*} (z : ι → G)
+    (hinj : Function.Injective (fun S : Finset ι => ∑ i ∈ S, z i))
+    (F : Finset (Finset ι)) (w : G) (hF : ∀ S ∈ F, 2 • (∑ i ∈ S, z i) = w) :
+    F.card ≤ 2 := by
+  classical
+  obtain hF0 | ⟨A, hA⟩ := F.eq_empty_or_nonempty
+  · simp [hF0]
+  let f := fun S : Finset ι => (∑ i ∈ S, z i) - ∑ i ∈ A, z i
+  have hf : Function.Injective f := by
+    intro S T he
+    exact hinj (sub_left_inj.mp he)
+  have hsub : F.image f ⊆ univ.filter (fun x : G => 2 • x = 0) := by
+    intro x hx
+    obtain ⟨S, hS, rfl⟩ := mem_image.mp hx
+    simp only [mem_filter, mem_univ, true_and, f, nsmul_sub, hF S hS, hF A hA,
+      sub_self]
+  have hc := card_le_card hsub
+  rw [card_image_of_injective F hf] at hc
+  exact hc.trans (IsAddCyclic.card_nsmul_eq_zero_le (by omega))
+
+/-- Four relations from the 14/16 family already force a subset collision. -/
+theorem four_relations_force_collision (c a b d e : G)
+    (h1 : 2 • c + d - a - e = 0)
+    (h2 : 2 • c + e - a - d = 0)
+    (h3 : 2 • c + a + e - b = 0)
+    (h4 : 2 • c + a + b + e = 0) :
+    b = 0 ∨ d = e ∨ d = e + b := by
+  by_cases hb : b = 0
+  · exact Or.inl hb
+  by_cases hde : d = e
+  · exact Or.inr (Or.inl hde)
+  right; right
+  have hdb : d - e = b := by
+    apply unique_nonzero_involution _ _ (sub_ne_zero.mpr hde) hb
+    · have hh : 2 • (d - e) =
+          (2 • c + d - a - e) - (2 • c + e - a - d) := by abel
+      rw [hh, h1, h2, sub_self]
+    · have hh : 2 • b =
+          (2 • c + a + b + e) - (2 • c + a + e - b) := by abel
+      rw [hh, h4, h3, sub_self]
+  exact sub_eq_iff_eq_add.mp hdb |>.trans (add_comm b e)
+
+theorem no_four_relations_in_cube (z : Fin 4 → G)
+    (hinj : Function.Injective (fun S : Finset (Fin 4) => ∑ i ∈ S, z i)) (c : G) :
+    ¬(2 • c + z 2 - z 0 - z 3 = 0 ∧
+      2 • c + z 3 - z 0 - z 2 = 0 ∧
+      2 • c + z 0 + z 3 - z 1 = 0 ∧
+      2 • c + z 0 + z 1 + z 3 = 0) := by
+  intro ⟨h1, h2, h3, h4⟩
+  rcases four_relations_force_collision c (z 0) (z 1) (z 2) (z 3) h1 h2 h3 h4 with hb | hde | hdb
+  · have hh : ({1} : Finset (Fin 4)) = ∅ := hinj (by simpa using hb)
+    simp at hh
+  · have hh : ({2} : Finset (Fin 4)) = {3} := hinj (by simpa using hde)
+    exact (by decide : ({2} : Finset (Fin 4)) ≠ {3}) hh
+  · have hh : ({2} : Finset (Fin 4)) = {3, 1} := hinj (by simpa using hdb)
+    exact (by decide : ({2} : Finset (Fin 4)) ≠ {3, 1}) hh
+
+end CyclicInvolution
+
+
+/-! Doubling loses at most one atom of a proper cube in a cyclic group.
+If a cube atom doubles to zero, doubling is injective on all cube atoms.
+These are cardinal restrictions, not an aggregate boundary estimate. -/
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+namespace CyclicCubeDoubling
+open Finset
+open scoped Classical
+variable {G ι : Type*} [AddCommGroup G] [Fintype G] [IsAddCyclic G]
+variable (z : ι → G)
+variable (hc : Function.Injective (fun S : Finset ι => ∑ i ∈ S, z i))
+include hc
+
+theorem atom_injective : Function.Injective z := by
+  intro a b he
+  have hh : ({a} : Finset ι) = {b} := hc (by simpa using he)
+  simpa using hh
+
+theorem atom_ne_zero (a : ι) : z a ≠ 0 := by
+  intro he
+  have hh : ({a} : Finset ι) = ∅ := hc (by simpa using he)
+  simp at hh
+
+theorem double_injective_away_from_collision (a b : ι) (hab : a ≠ b)
+    (he : 2 • z a = 2 • z b) :
+    Set.InjOn (fun i => 2 • z i) {i | i ≠ a} := by
+  classical
+  intro p hp q hq hpq
+  by_contra hne
+  have hd := CyclicInvolution.double_fiber_coherence (z a) (z b) (z p) (z q)
+    (fun h => hab (atom_injective z hc h))
+    (fun h => hne (atom_injective z hc h)) he hpq
+  have hs : z a + z q = z b + z p := by
+    exact ((sub_eq_sub_iff_add_eq_add).mp hd).trans (add_comm _ _)
+  have hbp : b ≠ p := by
+    intro hbp
+    rw [← hbp, ← two_nsmul, ← he, two_nsmul] at hs
+    exact hq (atom_injective z hc (add_left_cancel hs))
+  have hsets : ({a,q} : Finset ι) = {b,p} := hc (by
+    simpa [Ne.symm hq, hbp] using hs)
+  have ha : a ∈ ({b,p} : Finset ι) := hsets ▸ (by simp)
+  simp only [mem_insert, mem_singleton] at ha
+  rcases ha with ha | ha
+  · exact hab ha
+  · exact hp ha.symm
+
+theorem double_image_card (S : Finset ι) :
+    S.card ≤ (S.image (fun i => 2 • z i)).card + 1 := by
+  classical
+  by_cases hi : Set.InjOn (fun i => 2 • z i) (S : Set ι)
+  · rw [card_image_of_injOn hi]
+    omega
+  · simp only [Set.InjOn] at hi
+    push Not at hi
+    obtain ⟨a, ha, b, hb, he, hab⟩ := hi
+    have hdel : Set.InjOn (fun i => 2 • z i) ((S.erase a : Finset ι) : Set ι) := by
+      intro p hp q hq hpq
+      exact double_injective_away_from_collision z hc a b hab he
+        (mem_erase.mp hp).1 (mem_erase.mp hq).1 hpq
+    have hle := card_le_card (image_subset_image (erase_subset a S) (f := fun i => 2 • z i))
+    rw [card_image_of_injOn hdel, card_erase_of_mem ha] at hle
+    omega
+
+theorem double_injective_of_zero (a : ι) (ha : 2 • z a = 0) :
+    Function.Injective (fun i => 2 • z i) := by
+  classical
+  intro b c he
+  dsimp only at he
+  by_contra hbc
+  have hh : z a = z b - z c := CyclicInvolution.unique_nonzero_involution _ _
+    (atom_ne_zero z hc a) (sub_ne_zero.mpr (fun h => hbc (atom_injective z hc h)))
+    ha (by rw [nsmul_sub, he, sub_self])
+  have hs : z b = z a + z c := by
+    rw [hh, sub_add_cancel]
+  have hac : a ≠ c := by
+    intro heq
+    have hzero : z b = 0 := by rw [← heq, ← two_nsmul, ha] at hs; exact hs
+    exact atom_ne_zero z hc b hzero
+  have hsets : ({b} : Finset ι) = {a,c} := hc (by simpa [hac] using hs)
+  have hcard := congrArg Finset.card hsets
+  simp [hac] at hcard
+
+/-- Sources whose doubles hit zero or a prescribed set of cube atoms. -/
+theorem bad_sources_card [Fintype ι] (T : Finset ι) :
+    (univ.filter (fun a => 2 • z a = 0 ∨ ∃ b ∈ T, 2 • z a = z b)).card ≤ T.card + 1 := by
+  classical
+  let B := univ.filter (fun a => 2 • z a = 0 ∨ ∃ b ∈ T, 2 • z a = z b)
+  change B.card ≤ T.card + 1
+  by_cases hz : ∃ a, 2 • z a = 0
+  · obtain ⟨a, ha⟩ := hz
+    have hi := double_injective_of_zero z hc a ha
+    have hsub : B.image (fun i => 2 • z i) ⊆ insert 0 (T.image z) := by
+      intro v hv
+      obtain ⟨b, hb, rfl⟩ := mem_image.mp hv
+      rcases (mem_filter.mp hb).2 with hzero | ⟨c, hcT, he⟩
+      · simp [hzero]
+      · exact mem_insert_of_mem (mem_image.mpr ⟨c, hcT, he.symm⟩)
+    have hle := card_le_card hsub
+    rw [card_image_of_injective B hi] at hle
+    exact hle.trans ((card_insert_le _ _).trans (by
+      have := card_image_le (s := T) (f := z)
+      omega))
+  · have hsub : B.image (fun i => 2 • z i) ⊆ T.image z := by
+      intro v hv
+      obtain ⟨b, hb, rfl⟩ := mem_image.mp hv
+      rcases (mem_filter.mp hb).2 with hzero | ⟨c, hcT, he⟩
+      · exact False.elim (hz ⟨b, hzero⟩)
+      · exact mem_image.mpr ⟨c, hcT, he.symm⟩
+    have hle := card_le_card hsub
+    have him := card_image_le (s := T) (f := z)
+    have hB := double_image_card z hc B
+    omega
+
+/-- A bounded number of doubled targets gives many escaping atom directions. -/
+theorem many_top_sources [Fintype ι] (m : ℕ)
+    (ht : (univ.filter (fun b : ι => ∃ a : ι, 2 • z a = z b)).card < m) :
+    Fintype.card ι ≤
+      (univ.filter (fun a : ι => 2 • z a ≠ 0 ∧ ∀ b : ι, 2 • z a ≠ z b)).card + m := by
+  classical
+  let T := univ.filter (fun b : ι => ∃ a : ι, 2 • z a = z b)
+  let P := fun a : ι => 2 • z a = 0 ∨ ∃ b : ι, 2 • z a = z b
+  have hsub : univ.filter P ⊆
+      univ.filter (fun a => 2 • z a = 0 ∨ ∃ b ∈ T, 2 • z a = z b) := by
+    intro a ha
+    simp only [mem_filter, mem_univ, true_and] at ha ⊢
+    rcases ha with hzero | ⟨b, he⟩
+    · exact Or.inl hzero
+    · exact Or.inr ⟨b, by simp only [T, mem_filter, mem_univ, true_and]; exact ⟨a, he⟩, he⟩
+  have hbad := (card_le_card hsub).trans (bad_sources_card z hc T)
+  have hpart := card_filter_add_card_filter_not (s := (univ : Finset ι)) P
+  have hT : T.card < m := ht
+  simp only [P, not_or, not_exists, card_univ] at hpart
+  change (univ.filter P).card +
+    (univ.filter (fun a : ι => 2 • z a ≠ 0 ∧ ∀ b : ι, 2 • z a ≠ z b)).card =
+      Fintype.card ι at hpart
+  omega
+
+end CyclicCubeDoubling
+
+
+/-! Distinct doubled top atoms and their reflections give two disjoint
+families outside a minimum-rigid cube. This is an aggregate count. -/
+set_option autoImplicit false
+open Finset DoublingEscape
+open scoped Classical
+namespace MinimumCubeDoubleCount
+variable {G : Type*} [AddCommGroup G] [Fintype G] [IsAddCyclic G]
+variable (K : ℕ) (z : Fin K → G)
+variable (hmin : ∀ k : Fin K → ℕ, (∑ i, k i) ≤ K →
+  (∑ i, k i • z i) = ∑ i, z i → ∀ i, k i=1)
+include hmin
+
+theorem top_outside (a : Fin K) (ha0 : 2 • z a ≠ 0)
+    (ha1 : ∀ b, 2 • z a ≠ z b) (S : Finset (Fin K)) :
+    2 • z a ≠ ∑ i ∈ S, z i := by
+  classical
+  intro he
+  by_cases hs : S.card ≤ 1
+  · rcases S.eq_empty_or_nonempty with rfl | ⟨b,hb⟩
+    · exact ha0 (by simpa using he)
+    · have hS : S={b} := (eq_of_subset_of_card_le (singleton_subset_iff.mpr hb)
+        (by simpa using hs)).symm
+      exact ha1 b (by simpa [hS] using he)
+  · let k := fun i => 2 * ind {a} i
+    have hw : (∑ i, k i) ≤ S.card := by simp [k,← mul_sum,sum_ind]; omega
+    have hv : (∑ i, k i • z i) = ∑ i ∈ S, z i := by
+      simpa [k,mul_smul,← smul_sum,sum_ind_smul] using he
+    have hh := MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin) S k hw hv a
+    by_cases ha : a ∈ S <;> simp [k,ind,ha] at hh
+
+theorem two_doubles_ne_full (hK : 4 ≤ K) (a b : Fin K) :
+    2 • z a + 2 • z b ≠ ∑ i, z i := by
+  classical
+  intro he
+  let k := fun i => 2 * ind {a} i + 2 * ind {b} i
+  have hw : (∑ i, k i) ≤ K := by simp [k,sum_add_distrib,← mul_sum,sum_ind]; omega
+  have hv : (∑ i, k i • z i) = ∑ i, z i := by
+    simpa [k,add_smul,sum_add_distrib,mul_smul,← smul_sum,sum_ind_smul] using he
+  have hh := hmin k hw hv a
+  simp [k,ind] at hh
+  omega
+
+theorem top_image_count (m : ℕ)
+    (ht : (univ.filter (fun b : Fin K => ∃ a, 2 • z a=z b)).card < m) :
+    K ≤ ((univ.filter (fun a : Fin K => 2 • z a≠0 ∧ ∀ b, 2 • z a≠z b)).image
+      (fun a => 2 • z a)).card + m := by
+  classical
+  have hc := MinimumCubeEscape.cube_injective z
+    (MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin))
+  let T := univ.filter (fun b : Fin K => ∃ a, 2 • z a=z b)
+  let P := univ.filter (fun a : Fin K => 2 • z a≠0 ∧ ∀ b, 2 • z a≠z b)
+  let D := P.image (fun a => 2 • z a)
+  let B := univ.image (fun a : Fin K => 2 • z a)
+  let A := T.image z
+  have hA : A.card ≤ T.card := card_image_le
+  have hT : T.card < m := ht
+  change K ≤ D.card+m
+  have cover (a : Fin K) (ha : 2 • z a≠0) : 2 • z a ∈ D ∪ A := by
+    by_cases hp : a ∈ P
+    · exact mem_union_left _ (mem_image.mpr ⟨a,hp,rfl⟩)
+    · have hhit : ∃ b, 2 • z a=z b := by
+        simpa [P,ha] using hp
+      obtain ⟨b,hb⟩ := hhit
+      exact mem_union_right _ (mem_image.mpr ⟨b,by simp [T]; exact ⟨a,hb⟩,hb.symm⟩)
+  by_cases hz : ∃ a, 2 • z a=0
+  · obtain ⟨a,ha⟩ := hz
+    have hi := CyclicCubeDoubling.double_injective_of_zero z hc a ha
+    have hB : B.card=K := by simp [B,card_image_of_injective _ hi]
+    have hsub : B ⊆ insert 0 (D ∪ A) := by
+      intro x hx
+      obtain ⟨b,_,rfl⟩ := mem_image.mp hx
+      by_cases hb : 2 • z b=0
+      · simp [hb]
+      · exact mem_insert_of_mem (cover b hb)
+    have hb := card_le_card hsub
+    have hu := card_union_le D A
+    have hi := card_insert_le 0 (D ∪ A)
+    omega
+  · have hB : K ≤ B.card+1 := by
+      simpa only [card_univ,Fintype.card_fin] using CyclicCubeDoubling.double_image_card z hc univ
+    have hsub : B ⊆ D ∪ A := by
+      intro x hx
+      obtain ⟨a,_,rfl⟩ := mem_image.mp hx
+      exact cover a (fun ha => hz ⟨a,ha⟩)
+    have hb := card_le_card hsub
+    have hu := card_union_le D A
+    omega
+
+theorem cube_plus_reflected_doubles (hK : 4 ≤ K) (m : ℕ)
+    (ht : (univ.filter (fun b : Fin K => ∃ a, 2 • z a=z b)).card < m) :
+    2^K+2*(K-m) ≤ Fintype.card G := by
+  classical
+  let C := univ.image (fun S : Finset (Fin K) => ∑ i ∈ S, z i)
+  let P := univ.filter (fun a : Fin K => 2 • z a≠0 ∧ ∀ b, 2 • z a≠z b)
+  let D := P.image (fun a => 2 • z a)
+  let reflect : G → G := fun x => (∑ i, z i)-x
+  let R := D.image reflect
+  have hc := MinimumCubeEscape.cube_injective z
+    (MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin))
+  have hC : C.card=2^K := by simp [C,card_image_of_injective _ hc]
+  have hD : K ≤ D.card+m := top_image_count K z hmin m ht
+  have hrinj : Function.Injective reflect := by intro x y he; simpa [reflect] using he
+  have hR : R.card=D.card := card_image_of_injective _ hrinj
+  have hCD : Disjoint C D := by
+    apply disjoint_left.mpr
+    intro x hx hd
+    obtain ⟨S,_,hS⟩ := mem_image.mp hx
+    obtain ⟨a,ha,hax⟩ := mem_image.mp hd
+    have hp := (mem_filter.mp ha).2
+    exact top_outside K z hmin a hp.1 hp.2 S (hax.trans hS.symm)
+  have hreflect (x : G) (hx : x ∈ C) : reflect x ∈ C := by
+    obtain ⟨S,_,rfl⟩ := mem_image.mp hx
+    apply mem_image.mpr
+    refine ⟨Sᶜ,mem_univ _,?_⟩
+    have hh := sum_add_sum_compl S z
+    dsimp only [reflect]
+    apply eq_sub_iff_add_eq.mpr
+    simpa [add_comm] using hh
+  have hCR : Disjoint C R := by
+    apply disjoint_left.mpr
+    intro x hx hr
+    obtain ⟨d,hd,rfl⟩ := mem_image.mp hr
+    have hh := hreflect (reflect d) hx
+    have hdd : reflect (reflect d)=d := by simp [reflect]
+    rw [hdd] at hh
+    exact disjoint_left.mp hCD hh hd
+  have hDR : Disjoint D R := by
+    apply disjoint_left.mpr
+    intro x hx hr
+    obtain ⟨a,ha,hax⟩ := mem_image.mp hx
+    obtain ⟨d,hd,hdx⟩ := mem_image.mp hr
+    obtain ⟨b,hb,hbd⟩ := mem_image.mp hd
+    have he : 2 • z a+2 • z b=∑ i, z i := by
+      rw [hax,hbd,← hdx]
+      simp [reflect]
+    exact two_doubles_ne_full K z hmin hK a b he
+  have hall : Disjoint (C ∪ D) R := disjoint_union_left.mpr ⟨hCR,hDR⟩
+  have hbound := card_le_univ ((C ∪ D) ∪ R)
+  rw [card_union_of_disjoint hall,card_union_of_disjoint hCD,hC,hR] at hbound
+  omega
+
+end MinimumCubeDoubleCount
+
+
+/-! All-degree reflection counting in a finite abelian group. The two
+outside families may have different weight cutoffs. -/
+set_option autoImplicit false
+open Finset DoublingEscape
+open scoped Classical
+namespace MinimumCubeReflection
+variable {G : Type*} [AddCommGroup G] [Fintype G]
+variable (K : ℕ) (z : Fin K → G)
+
+noncomputable def cube : Finset G := univ.image (fun S : Finset (Fin K) => ∑ i ∈ S, z i)
+noncomputable def lowValues (r : ℕ) : Finset G :=
+  univ.filter (fun x => ∃ k : Fin K → ℕ, (∑ i, k i) ≤ r ∧ (∑ i, k i • z i)=x)
+noncomputable def outside (r : ℕ) : Finset G := lowValues K z r \ cube K z
+
+theorem binary_mem_cube (k : Fin K → ℕ) (hk : ∀ i, k i ≤ 1) :
+    (∑ i, k i • z i) ∈ cube K z := by
+  classical
+  let S := univ.filter (fun i => k i=1)
+  have hind : ∀ i, k i=ind S i := by
+    intro i
+    by_cases hi : k i=1
+    · simp [S,ind,hi]
+    · have hz : k i=0 := by have := hk i; omega
+      simp [S,ind,hz]
+  apply mem_image.mpr
+  refine ⟨S,mem_univ _,?_⟩
+  simp only [hind,sum_ind_smul]
+
+variable (hmin : ∀ k : Fin K → ℕ, (∑ i, k i) ≤ K →
+  (∑ i, k i • z i)=∑ i, z i → ∀ i, k i=1)
+include hmin
+
+theorem outside_reflected_disjoint (r s : ℕ) (hrs : r+s ≤ K) :
+    Disjoint (outside K z r) ((outside K z s).image (fun x => (∑ i, z i)-x)) := by
+  classical
+  apply disjoint_left.mpr
+  intro x hx hy
+  obtain ⟨hxv,hxc⟩ := mem_sdiff.mp hx
+  obtain ⟨k,hkw,hkx⟩ := (mem_filter.mp hxv).2
+  obtain ⟨y,hy,hyx⟩ := mem_image.mp hy
+  obtain ⟨l,hlw,hly⟩ := (mem_filter.mp (mem_sdiff.mp hy).1).2
+  have hw : (∑ i, (k i + l i)) ≤ K := by rw [sum_add_distrib]; omega
+  have he : (∑ i, (k i + l i) • z i)=∑ i, z i := by
+    simp only [add_smul,sum_add_distrib,hkx,hly]
+    rw [← hyx]
+    abel
+  have hk : ∀ i, k i ≤ 1 := by intro i; have := hmin _ hw he i; omega
+  exact hxc (hkx ▸ binary_mem_cube K z k hk)
+
+theorem cube_plus_two_outside (r s : ℕ) (hrs : r+s ≤ K) :
+    2^K+(outside K z r).card+(outside K z s).card ≤ Fintype.card G := by
+  classical
+  let C := cube K z
+  let D := outside K z r
+  let E := outside K z s
+  let f : G → G := fun x => (∑ i,z i)-x
+  let R := E.image f
+  have hi := MinimumCubeEscape.cube_injective z
+    (MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin))
+  have hC : C.card=2^K := by simp [C,cube,card_image_of_injective _ hi]
+  have hfinj : Function.Injective f := by intro x y he; simpa [f] using he
+  have hR : R.card=E.card := card_image_of_injective _ hfinj
+  have hCD : Disjoint C D := by
+    apply disjoint_left.mpr
+    intro x hx hd
+    exact (mem_sdiff.mp hd).2 hx
+  have hreflect (x : G) (hx : x ∈ C) : f x ∈ C := by
+    obtain ⟨S,_,rfl⟩ := mem_image.mp hx
+    apply mem_image.mpr
+    refine ⟨Sᶜ,mem_univ _,?_⟩
+    dsimp only [f]
+    apply eq_sub_iff_add_eq.mpr
+    simpa [add_comm] using sum_add_sum_compl S z
+  have hCR : Disjoint C R := by
+    apply disjoint_left.mpr
+    intro x hx hr
+    obtain ⟨d,hd,rfl⟩ := mem_image.mp hr
+    have hh := hreflect (f d) hx
+    have hdd : f (f d)=d := by simp [f]
+    rw [hdd] at hh
+    exact (mem_sdiff.mp hd).2 hh
+  have hDR : Disjoint D R := outside_reflected_disjoint K z hmin r s hrs
+  have hall : Disjoint (C ∪ D) R := disjoint_union_left.mpr ⟨hCR,hDR⟩
+  have hb := card_le_univ ((C ∪ D) ∪ R)
+  rw [card_union_of_disjoint hall,card_union_of_disjoint hCD,hC,hR] at hb
+  exact hb
+
+end MinimumCubeReflection
+
+
+/-! Parity obstructions to having only even cubic values outside a
+minimum-rigid subset-sum cube. -/
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+open Finset DoublingEscape MinimumCubeReflection
+open scoped Classical
+namespace MinimumCubeCubicParity
+variable {G : Type*} [AddCommGroup G] [Fintype G] [IsAddCyclic G]
+variable (K : ℕ) (z : Fin K → G)
+theorem parity_double (χ : G →+ ZMod 2) (x : G) : χ (2 • x) = 0 := by
+  rw [map_nsmul, nsmul_eq_mul, show ((2 : ℕ) : ZMod 2) = 0 from rfl, zero_mul]
+
+theorem parity_cases (x : ZMod 2) : x = 0 ∨ x = 1 := by
+  have h : ∀ y : ZMod 2, y = 0 ∨ y = 1 := by decide
+  exact h x
+
+variable (hmin : ∀ k : Fin K → ℕ, (∑ i, k i) ≤ K →
+  (∑ i, k i • z i) = ∑ i, z i → ∀ i, k i = 1)
+
+theorem triple_low (a b : Fin K) : 2 • z b + z a ∈ lowValues K z 3 := by
+  classical
+  refine mem_filter.mpr ⟨mem_univ _, ?_⟩
+  refine ⟨fun i => 2 * ind {b} i + ind {a} i, ?_, ?_⟩
+  · simp [sum_add_distrib, ← mul_sum, sum_ind]
+  · simp [add_smul, sum_add_distrib, mul_smul, ← smul_sum, sum_ind_smul]
+
+theorem odd_low_mem_cube (χ : G →+ ZMod 2)
+    (hodd : ∀ x ∈ outside K z 3, χ x = 0)
+    (x : G) (hx : x ∈ lowValues K z 3) (hp : χ x = 1) : x ∈ cube K z := by
+  classical
+  by_contra hn
+  have he := hodd x (mem_sdiff.mpr ⟨hx, hn⟩)
+  rw [hp] at he
+  exact one_ne_zero he
+
+theorem odd_triple_mem_cube (χ : G →+ ZMod 2)
+    (hodd : ∀ x ∈ outside K z 3, χ x = 0) (a b : Fin K)
+    (ha : χ (z a) = 1) : 2 • z b + z a ∈ cube K z := by
+  apply odd_low_mem_cube K z χ hodd _ (triple_low K z a b)
+  simp only [map_add, parity_double, zero_add, ha]
+
+include hmin
+
+theorem odd_top_unique (χ : G →+ ZMod 2)
+    (hodd : ∀ x ∈ outside K z 3, χ x = 0)
+    (a b : Fin K) (ha : χ (z a) = 1) (hb : χ (z b) = 1)
+    (hat : 2 • z a ≠ 0 ∧ ∀ c, 2 • z a ≠ z c)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) : a = b := by
+  classical
+  by_contra hab
+  have hr := MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin)
+  have hblock : ∀ i ∈ ({a,b} : Finset (Fin K)),
+      ∃ T : Finset (Fin K), (∑ j ∈ ({a,b} : Finset (Fin K)), z j) + z i =
+        ∑ j ∈ T, z j := by
+    intro i hi
+    simp only [mem_insert, mem_singleton] at hi
+    rcases hi with hi | hi
+    · rw [hi]
+      obtain ⟨T, _, hT⟩ := mem_image.mp (odd_triple_mem_cube K z χ hodd b a hb)
+      refine ⟨T, ?_⟩
+      rw [sum_pair hab, hT, two_nsmul]
+      abel
+    · rw [hi]
+      obtain ⟨T, _, hT⟩ := mem_image.mp (odd_triple_mem_cube K z χ hodd a b ha)
+      refine ⟨T, ?_⟩
+      rw [sum_pair hab, hT, two_nsmul]
+      abel
+  obtain ⟨i, hi, hz | ⟨c, _, he⟩⟩ :=
+    MinimumCubeEscape.blocked_subset_has_outgoing_double z hr {a,b} (by simp) hblock
+  · simp only [mem_insert, mem_singleton] at hi
+    rcases hi with rfl | rfl
+    · exact hat.1 hz
+    · exact hbt.1 hz
+  · simp only [mem_insert, mem_singleton] at hi
+    rcases hi with rfl | rfl
+    · exact hat.2 c he
+    · exact hbt.2 c he
+
+/-- If the other repeated-pair sum has a short representation containing
+the top atom, a blocked translate of its double must itself be an atom. -/
+theorem short_pair_target (a b : Fin K) (hab : a ≠ b)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c)
+    (U T : Finset (Fin K)) (hUb : b ∈ U) (hUc : U.card ≤ 2)
+    (hU : 2 • z a + z b = ∑ i ∈ U, z i)
+    (hT : 2 • z b + z a = ∑ i ∈ T, z i) : T.card ≤ 1 := by
+  classical
+  have hr := MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin)
+  have hp : (∑ i ∈ ({a,b} : Finset (Fin K)), z i) + z b = ∑ i ∈ T, z i := by
+    rw [sum_pair hab, ← hT, two_nsmul]
+    abel
+  obtain ⟨hbT,hTc⟩ := MinimumCubeEscape.blocked_shape z hr {a,b} T b (by simp) hp
+  have hTtwo : T.card ≤ 2 := by simpa [hab] using hTc
+  by_contra hcard
+  have hTcard : T.card = 2 := by omega
+  have haT : a ∈ T := by
+    by_contra haT
+    let k := fun i => ind U i + ind {b} i
+    have hw : (∑ i, k i) ≤ (insert a T).card := by
+      simp only [k, sum_add_distrib, sum_ind, card_singleton, card_insert_of_notMem haT]
+      omega
+    have he : (∑ i, k i • z i) = ∑ i ∈ insert a T, z i := by
+      simp only [k, add_smul, sum_add_distrib, sum_ind_smul, sum_singleton, sum_insert haT]
+      rw [← hU, ← hT, two_nsmul, two_nsmul]
+      abel
+    have hh := hr (insert a T) k hw he b
+    simp [k, ind, hUb, hbT, Ne.symm hab] at hh
+  have he : 2 • z b = ∑ i ∈ T.erase a, z i := by
+    apply add_right_cancel (b := z a)
+    rw [hT, sum_erase_add T z haT]
+  exact MinimumCubeDoubleCount.top_outside K z hmin b hbt.1 hbt.2 (T.erase a) he
+
+theorem top_translate_is_atom (χ : G →+ ZMod 2)
+    (hodd : ∀ x ∈ outside K z 3, χ x = 0)
+    (a b : Fin K) (hab : a ≠ b) (ha : χ (z a) = 1)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c)
+    (ha2 : 2 • z a = 0 ∨ ∃ c, c ≠ b ∧ 2 • z a = z c) :
+    ∃ d, d ≠ b ∧ χ (z d) = 1 ∧ 2 • z b + z a = z d := by
+  classical
+  obtain ⟨T, _, hT⟩ := mem_image.mp (odd_triple_mem_cube K z χ hodd a b ha)
+  have hTc : T.card ≤ 1 := by
+    rcases ha2 with hz | ⟨c, hcb, hc⟩
+    · apply short_pair_target K z hmin a b hab hbt {b} T (by simp) (by simp)
+      · simp [hz]
+      · exact hT.symm
+    · apply short_pair_target K z hmin a b hab hbt {b,c} T (by simp)
+        (by simp [Ne.symm hcb])
+      · simp [Ne.symm hcb, hc, add_comm]
+      · exact hT.symm
+  have hp : χ (∑ i ∈ T, z i) = 1 := by
+    rw [hT]
+    simp only [map_add, parity_double, zero_add, ha]
+  obtain rfl | ⟨d,hd⟩ := T.eq_empty_or_nonempty
+  · simp at hp
+  have hTs : T = {d} := (eq_of_subset_of_card_le (singleton_subset_iff.mpr hd)
+    (by simpa using hTc)).symm
+  have he : 2 • z b + z a = z d := by simpa [hTs] using hT.symm
+  refine ⟨d, ?_, by simpa [hTs] using hp, he⟩
+  intro hdb
+  have he0 : z a + z b = 0 := by
+    rw [hdb, two_nsmul] at he
+    apply add_left_cancel (a := z b)
+    simpa [add_assoc, add_comm, add_left_comm] using he
+  have hcube := MinimumCubeEscape.cube_injective z
+    (MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin))
+  have hs : ({a,b} : Finset (Fin K)) = ∅ := hcube (by simpa [hab] using he0)
+  simp at hs
+
+omit hmin in
+theorem order_le_card_of_translate_closed (e : G) (A : Finset G) (hA : A.Nonempty)
+    (hclosed : ∀ x ∈ A, e+x ∈ A) : addOrderOf e ≤ A.card := by
+  classical
+  obtain ⟨x,hx⟩ := hA
+  have hm (n : ℕ) : n • e + x ∈ A := by
+    induction n with
+    | zero => simpa using hx
+    | succ n ih => simpa [succ_nsmul, add_assoc, add_comm, add_left_comm] using hclosed _ ih
+  apply le_card_of_inj_on_range (fun n => n • e + x) (fun n _ => hm n)
+  intro i hi j hj he
+  exact nsmul_injOn_Iio_addOrderOf hi hj (add_right_cancel he)
+
+theorem odd_top_order_bound (χ : G →+ ZMod 2)
+    (hodd : ∀ x ∈ outside K z 3, χ x = 0) (b : Fin K)
+    (hb : χ (z b) = 1)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) (m : ℕ)
+    (ht : (univ.filter (fun c : Fin K => ∃ a, 2 • z a = z c)).card < m) :
+    addOrderOf (2 • z b) ≤ m := by
+  classical
+  let I := univ.filter (fun a : Fin K => a ≠ b ∧ χ (z a) = 1)
+  let A := I.image z
+  have ha2 (a : Fin K) (ha : a ∈ I) :
+      2 • z a = 0 ∨ ∃ c, c ≠ b ∧ 2 • z a = z c := by
+    obtain ⟨hab,hap⟩ := (mem_filter.mp ha).2
+    by_cases hz : 2 • z a = 0
+    · exact Or.inl hz
+    · right
+      have hn : ¬ ∀ c, 2 • z a ≠ z c := by
+        intro hn
+        exact hab (odd_top_unique K z hmin χ hodd a b hap hb ⟨hz,hn⟩ hbt)
+      push Not at hn
+      obtain ⟨c,hc⟩ := hn
+      refine ⟨c, ?_, hc⟩
+      intro hcb
+      have hp := congrArg χ hc
+      rw [hcb] at hp
+      simp only [parity_double, hb] at hp
+      exact zero_ne_one hp
+  have hclosed : ∀ x ∈ A, 2 • z b + x ∈ A := by
+    intro x hx
+    obtain ⟨a,ha,rfl⟩ := mem_image.mp hx
+    obtain ⟨hab,hap⟩ := (mem_filter.mp ha).2
+    obtain ⟨d,hdb,hdp,he⟩ := top_translate_is_atom K z hmin χ hodd a b hab hap hbt (ha2 a ha)
+    exact mem_image.mpr ⟨d, by simp [I,hdb,hdp], he.symm⟩
+  have hA : A.Nonempty := by
+    obtain ⟨T, _, hT⟩ := mem_image.mp (odd_triple_mem_cube K z χ hodd b b hb)
+    have hbT : b ∉ T := by
+      intro hbin
+      have he : 2 • z b = ∑ i ∈ T.erase b, z i := by
+        apply add_right_cancel (b := z b)
+        rw [← hT, sum_erase_add T z hbin]
+      exact MinimumCubeDoubleCount.top_outside K z hmin b hbt.1 hbt.2 _ he
+    have hsome : ∃ a ∈ T, χ (z a) ≠ 0 := by
+      by_contra hn
+      push Not at hn
+      have hp : χ (∑ i ∈ T, z i) = 0 := by rw [map_sum]; exact sum_eq_zero hn
+      rw [hT] at hp
+      simp only [map_add, parity_double, zero_add, hb] at hp
+      exact one_ne_zero hp
+    obtain ⟨a,ha,hap⟩ := hsome
+    have hp : χ (z a) = 1 := (parity_cases _).resolve_left hap
+    exact ⟨z a, mem_image.mpr ⟨a, by simp [I,hp]; exact fun he => hbT (he ▸ ha), rfl⟩⟩
+  have hc := MinimumCubeEscape.cube_injective z
+    (MinimumCubeEscape.rigidity_of_full_sum z (by simpa using hmin))
+  let T := univ.filter (fun c : Fin K => ∃ a, 2 • z a = z c)
+  have hsub : I ⊆ univ.filter (fun a => 2 • z a = 0 ∨ ∃ c ∈ T, 2 • z a = z c) := by
+    intro a ha
+    apply mem_filter.mpr ⟨mem_univ _, ?_⟩
+    rcases ha2 a ha with hz | ⟨c,_,hc⟩
+    · exact Or.inl hz
+    · exact Or.inr ⟨c, by simp [T]; exact ⟨a,hc⟩, hc⟩
+  have hbad : (univ.filter (fun a : Fin K =>
+      2 • z a = 0 ∨ ∃ c ∈ T, 2 • z a = z c)).card ≤ T.card + 1 := by
+    convert CyclicCubeDoubling.bad_sources_card z hc T using 1
+    congr 1
+    ext a
+    simp only [mem_filter]
+  have hcard : I.card ≤ T.card + 1 := (card_le_card hsub).trans hbad
+  have hT : T.card < m := ht
+  have hAI : A.card ≤ I.card := card_image_le
+  have ho := order_le_card_of_translate_closed (2 • z b) A hA hclosed
+  omega
+
+omit hmin in
+/-- An involution among the cube atoms makes the cube translation invariant. -/
+theorem cube_add_involution_mem (a : Fin K) (ha : 2 • z a = 0)
+    (x : G) (hx : x ∈ cube K z) : x + z a ∈ cube K z := by
+  classical
+  obtain ⟨S,_,rfl⟩ := mem_image.mp hx
+  by_cases haS : a ∈ S
+  · refine mem_image.mpr ⟨S.erase a, mem_univ _, ?_⟩
+    have he := sum_erase_add S z haS
+    calc
+      (∑ i ∈ S.erase a, z i) = (∑ i ∈ S.erase a, z i) + 2 • z a := by rw [ha, add_zero]
+      _ = (∑ i ∈ S, z i) + z a := by rw [two_nsmul, ← he]; abel
+  · exact mem_image.mpr ⟨insert a S, mem_univ _, by simp [haS, add_comm]⟩
+
+theorem odd_involution_cubic_escape (χ : G →+ ZMod 2)
+    (a b : Fin K) (ha : 2 • z a = 0) (hap : χ (z a) = 1)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) :
+    2 • z b + z a ∈ outside K z 3 ∧ χ (2 • z b + z a) = 1 := by
+  classical
+  refine ⟨mem_sdiff.mpr ⟨triple_low K z a b, ?_⟩, ?_⟩
+  · intro hx
+    have hh := cube_add_involution_mem K z a ha _ hx
+    have he : 2 • z b + z a + z a = 2 • z b := by rw [add_assoc, ← two_nsmul, ha, add_zero]
+    rw [he] at hh
+    obtain ⟨S,_,hS⟩ := mem_image.mp hh
+    exact MinimumCubeDoubleCount.top_outside K z hmin b hbt.1 hbt.2 S hS.symm
+  · simp only [map_add, parity_double, zero_add, hap]
+
+theorem unique_odd_cubic_escape (χ : G →+ ZMod 2)
+    (a b : Fin K) (ha : χ (z a) = 1)
+    (hu : ∀ c, χ (z c) = 1 → c = a)
+    (hbt : 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) :
+    2 • z b + z a ∈ outside K z 3 ∧ χ (2 • z b + z a) = 1 := by
+  classical
+  have hp : χ (2 • z b + z a) = 1 := by simp only [map_add, parity_double, zero_add, ha]
+  refine ⟨mem_sdiff.mpr ⟨triple_low K z a b, ?_⟩, hp⟩
+  intro hx
+  obtain ⟨T,_,hT⟩ := mem_image.mp hx
+  have haT : a ∈ T := by
+    by_contra haT
+    have hz (c : Fin K) (hc : c ∈ T) : χ (z c) = 0 := by
+      have hne : χ (z c) ≠ 1 := fun he => haT (hu c he ▸ hc)
+      exact (parity_cases _).resolve_right hne
+    have hh : χ (∑ i ∈ T, z i) = 0 := by rw [map_sum]; exact sum_eq_zero hz
+    rw [hT, hp] at hh
+    exact one_ne_zero hh
+  have he : 2 • z b = ∑ i ∈ T.erase a, z i := by
+    apply add_right_cancel (b := z a)
+    rw [← hT, sum_erase_add T z haT]
+  exact MinimumCubeDoubleCount.top_outside K z hmin b hbt.1 hbt.2 _ he
+
+theorem cubic_parity_count (hK : 6 ≤ K) (m : ℕ)
+    (ht : (univ.filter (fun c : Fin K => ∃ a, 2 • z a = z c)).card < m)
+    (χ : G →+ ZMod 2) (hx : ∃ x ∈ outside K z 3, χ x = 1) :
+    2^K + 2*(K-m+1) ≤ Fintype.card G := by
+  classical
+  let P := univ.filter (fun a : Fin K => 2 • z a ≠ 0 ∧ ∀ b, 2 • z a ≠ z b)
+  let D := P.image (fun a => 2 • z a)
+  obtain ⟨x,hx,hxp⟩ := hx
+  have hsub : D ⊆ outside K z 3 := by
+    intro d hd
+    obtain ⟨a,ha,rfl⟩ := mem_image.mp hd
+    obtain ⟨ha0,ha1⟩ := (mem_filter.mp ha).2
+    apply mem_sdiff.mpr
+    refine ⟨?_, ?_⟩
+    · apply mem_filter.mpr ⟨mem_univ _, ?_⟩
+      refine ⟨fun i => 2 * ind {a} i, ?_, ?_⟩
+      · simp [← mul_sum, sum_ind]
+      · simp [mul_smul, ← smul_sum, sum_ind_smul]
+    · intro hc
+      obtain ⟨S,_,hS⟩ := mem_image.mp hc
+      exact MinimumCubeDoubleCount.top_outside K z hmin a ha0 ha1 S hS.symm
+  have hxD : x ∉ D := by
+    intro hh
+    obtain ⟨a,_,ha⟩ := mem_image.mp hh
+    have hp := parity_double χ (z a)
+    rw [ha,hxp] at hp
+    exact one_ne_zero hp
+  have hE := card_le_card (insert_subset hx hsub)
+  rw [card_insert_of_notMem hxD] at hE
+  have hD : K ≤ D.card + m := MinimumCubeDoubleCount.top_image_count K z hmin m ht
+  have href := MinimumCubeReflection.cube_plus_two_outside K z hmin 3 3 (by omega)
+  omega
+
+/-- Three independent parity criteria each supply one additional cubic
+outside value and its disjoint reflection. -/
+theorem cubic_parity_improvement (hK : 6 ≤ K) (m : ℕ) (hm : m < K)
+    (ht : (univ.filter (fun c : Fin K => ∃ a, 2 • z a = z c)).card < m)
+    (χ : G →+ ZMod 2)
+    (hparity :
+      (∃ a, χ (z a) = 1 ∧ 2 • z a = 0) ∨
+      (∃ a, χ (z a) = 1 ∧ ∀ c, χ (z c) = 1 → c = a) ∨
+      (∃ b, χ (z b) = 1 ∧ (2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) ∧
+        m < addOrderOf (2 • z b))) :
+    2^K + 2*(K-m+1) ≤ Fintype.card G := by
+  classical
+  apply cubic_parity_count K z hmin hK m ht χ
+  have htop : ∃ b : Fin K, 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c := by
+    have hcount := MinimumCubeDoubleCount.top_image_count K z hmin m ht
+    by_contra hn
+    have he : univ.filter (fun b : Fin K => 2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) = ∅ := by
+      apply eq_empty_iff_forall_notMem.mpr
+      intro b hb
+      exact hn ⟨b,(mem_filter.mp hb).2⟩
+    rw [he, image_empty, card_empty] at hcount
+    omega
+  rcases hparity with ⟨a,ha,ha0⟩ | ⟨a,ha,hu⟩ | ⟨b,hb,hbt,hbo⟩
+  · obtain ⟨b,hbt⟩ := htop
+    exact ⟨_, odd_involution_cubic_escape K z hmin χ a b ha0 ha hbt⟩
+  · obtain ⟨b,hbt⟩ := htop
+    exact ⟨_, unique_odd_cubic_escape K z hmin χ a b ha hu hbt⟩
+  · by_contra hn
+    have hodd : ∀ x ∈ outside K z 3, χ x = 0 := by
+      intro x hx
+      exact (parity_cases _).resolve_right (fun hp => hn ⟨x,hx,hp⟩)
+    have ho := odd_top_order_bound K z hmin χ hodd b hb hbt m ht
+    omega
+
+end MinimumCubeCubicParity
+
+theorem solution (G : Type) [AddCommGroup G] [Fintype G] [IsAddCyclic G]
+    (K m : ℕ) (hK : 6 ≤ K) (hm : m < K) (z : Fin K → G)
+    (hmin : ∀ k : Fin K → ℕ, (∑ i, k i) ≤ K →
+      (∑ i, k i • z i) = ∑ i, z i → ∀ i, k i = 1)
+    (ht : (Finset.univ.filter (fun c : Fin K => ∃ a, 2 • z a = z c)).card < m)
+    (χ : G →+ ZMod 2)
+    (hparity :
+      (∃ a, χ (z a) = 1 ∧ 2 • z a = 0) ∨
+      (∃ a, χ (z a) = 1 ∧ ∀ c, χ (z c) = 1 → c = a) ∨
+      (∃ b, χ (z b) = 1 ∧ (2 • z b ≠ 0 ∧ ∀ c, 2 • z b ≠ z c) ∧
+        m < addOrderOf (2 • z b))) :
+    2^K + 2*(K-m+1) ≤ Fintype.card G := by
+  exact MinimumCubeCubicParity.cubic_parity_improvement K z hmin hK m hm ht χ hparity
+
+#print axioms solution

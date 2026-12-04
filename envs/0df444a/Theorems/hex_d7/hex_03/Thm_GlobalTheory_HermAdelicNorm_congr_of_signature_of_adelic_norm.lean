@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_03.Thm_GlobalTheory_HermAdelicNorm_congr_of_signature_of_adelic_norm
 -- name    : GlobalTheory.HermAdelicNorm.congr_of_signature_of_adelic_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:40:56.370949+00:00
 -- url     : https://prove2.me/theorems/d703246d-7578-59f6-967a-a58dcd17528c

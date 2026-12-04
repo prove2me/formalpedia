@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2b.Thm_GlobalTheory_HeckeEx_isHkIsog_hkMap
 -- name    : GlobalTheory.HeckeEx.isHkIsog_hkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:31.731919+00:00
 -- url     : https://prove2.me/theorems/852b909f-9be7-5194-a3c9-80a37704b0fe

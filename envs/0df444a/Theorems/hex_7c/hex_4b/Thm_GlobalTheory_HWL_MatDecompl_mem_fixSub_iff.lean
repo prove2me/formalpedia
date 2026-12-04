@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4b.Thm_GlobalTheory_HWL_MatDecompl_mem_fixSub_iff
 -- name    : GlobalTheory.HWL.MatDecompl.mem_fixSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:09:19.700077+00:00
 -- url     : https://prove2.me/theorems/7c4b8f8b-465f-5081-9bda-276a7e728909

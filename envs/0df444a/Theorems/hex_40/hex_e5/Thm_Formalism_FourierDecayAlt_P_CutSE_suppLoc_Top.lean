@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e5.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_Top
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_Top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:07.063619+00:00
 -- url     : https://prove2.me/theorems/40e5e6cc-e0f0-53ec-bec0-5daf027d070f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_11.Thm_PositivityTheory_HtPt_Ra_cnt_of
 -- name    : PositivityTheory.HtPt.Ra.cnt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:33:09.814279+00:00
 -- url     : https://prove2.me/theorems/7a11cf55-e8d6-534f-9cf1-ee245d32d704

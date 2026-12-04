@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6c.Thm_GroundTheory_Automorphic_GL2Classical_isZFinite_of_gl2ArchRep_conj
 -- name    : GroundTheory.Automorphic.GL2Classical.isZFinite_of_gl2ArchRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:30.847552+00:00
 -- url     : https://prove2.me/theorems/5b6c353d-87f0-5548-9d6a-dec01c4237ed

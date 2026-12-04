@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_78.Thm_Formalism_L2_KerInert_WAP_toEquiv_apply
 -- name    : Formalism.L2.KerInert.WAP.toEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:23.722849+00:00
 -- url     : https://prove2.me/theorems/be781973-0a48-59b7-bfaf-0849ac89bce6

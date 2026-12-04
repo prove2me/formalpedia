@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dc.Thm_GlobalTheory_FibreTheta_exists_sec_nonempty
 -- name    : GlobalTheory.FibreTheta.exists_sec_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:45:34.37194+00:00
 -- url     : https://prove2.me/theorems/58dc9f13-0ee2-5453-a7c7-988784973955

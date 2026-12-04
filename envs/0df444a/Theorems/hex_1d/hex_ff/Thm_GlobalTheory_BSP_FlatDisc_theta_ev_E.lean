@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ff.Thm_GlobalTheory_BSP_FlatDisc_theta_ev_E
 -- name    : GlobalTheory.BSP.FlatDisc.theta_ev_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:03.069487+00:00
 -- url     : https://prove2.me/theorems/1dffb223-b399-51d3-a386-06bf31fe684d

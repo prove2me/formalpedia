@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a6.Thm_GlobalTheory_Mem_DiagSp_spacesNorm_Vneg
 -- name    : GlobalTheory.Mem.DiagSp.spacesNorm_Vneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:14.273316+00:00
 -- url     : https://prove2.me/theorems/54a6cf43-d9f8-5975-a42d-b893d444132a

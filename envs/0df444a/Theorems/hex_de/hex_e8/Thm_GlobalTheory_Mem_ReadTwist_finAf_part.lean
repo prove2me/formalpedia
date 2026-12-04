@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e8.Thm_GlobalTheory_Mem_ReadTwist_finAf_part
 -- name    : GlobalTheory.Mem.ReadTwist.finAf_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:28.084526+00:00
 -- url     : https://prove2.me/theorems/dee81942-bed9-5531-93d0-8df5bbce1658

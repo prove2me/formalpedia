@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9b.Thm_GlobalTheory_QcSub_exists_finite_coequifibered_subalgebra
 -- name    : GlobalTheory.QcSub.exists_finite_coequifibered_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T19:23:04.601814+00:00
 -- url     : https://prove2.me/theorems/019b34b0-faa1-4e62-a0ba-8cca3cb0fa10

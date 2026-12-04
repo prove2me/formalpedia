@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_P2M_GlobalTheory_OrbFinAf_AwayIrr_lattice__eed428162167
 -- name    : P2M_GlobalTheory_OrbFinAf_AwayIrr_lattice__eed428162167
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:30:02.446573+00:00
 -- url     : https://prove2.me/theorems/73cf1cda-0491-5a80-a938-c976ef006fe1

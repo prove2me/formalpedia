@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e2.Thm_GlobalTheory_TwistTie_exists_dict_over
 -- name    : GlobalTheory.TwistTie.exists_dict_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:49.726622+00:00
 -- url     : https://prove2.me/theorems/b0e20b3b-6a66-5a2b-bdb9-532e6e263a1b

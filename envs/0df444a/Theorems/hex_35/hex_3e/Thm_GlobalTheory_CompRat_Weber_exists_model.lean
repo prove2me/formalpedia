@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3e.Thm_GlobalTheory_CompRat_Weber_exists_model
 -- name    : GlobalTheory.CompRat.Weber.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:48:34.774496+00:00
 -- url     : https://prove2.me/theorems/353ef06a-fd51-5e0a-b13c-f053c871030e

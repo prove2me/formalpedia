@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_db.Thm_GlobalTheory_HypLattice_fg_idealSum
 -- name    : GlobalTheory.HypLattice.fg_idealSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:53.766561+00:00
 -- url     : https://prove2.me/theorems/5edb8ed3-785d-52df-9468-28d2f01b6d4d

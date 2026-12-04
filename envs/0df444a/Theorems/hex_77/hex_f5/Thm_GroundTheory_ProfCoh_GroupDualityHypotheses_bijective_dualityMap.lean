@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_bijective_dualityMap
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.bijective_dualityMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:13:49.026487+00:00
 -- url     : https://prove2.me/theorems/77f51c76-9134-582d-ae41-9f595341ade1

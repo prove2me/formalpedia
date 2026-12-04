@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_BT_flat_mul_semiAbelian
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.flat_mul_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:41:47.204029+00:00
 -- url     : https://prove2.me/theorems/dfa99ae2-686b-5d73-99b0-37678d24bb23

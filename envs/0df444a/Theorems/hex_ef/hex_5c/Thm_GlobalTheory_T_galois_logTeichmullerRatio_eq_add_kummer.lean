@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5c.Thm_GlobalTheory_T_galois_logTeichmullerRatio_eq_add_kummer
 -- name    : GlobalTheory.T.galois_logTeichmullerRatio_eq_add_kummer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:14:07.504497+00:00
 -- url     : https://prove2.me/theorems/ef5ce034-23b2-509a-bb6f-fccb16b3b9db

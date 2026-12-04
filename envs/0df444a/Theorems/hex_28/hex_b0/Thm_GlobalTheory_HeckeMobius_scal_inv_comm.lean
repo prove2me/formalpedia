@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b0.Thm_GlobalTheory_HeckeMobius_scal_inv_comm
 -- name    : GlobalTheory.HeckeMobius.scal_inv_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:50.229116+00:00
 -- url     : https://prove2.me/theorems/28b00822-1565-548b-8ff2-37ade3c42d39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_51.Thm_LefebvreLemmas_ineq_rpow_mul_rpow_le_self_rpow
 -- name    : LefebvreLemmas.ineq_rpow_mul_rpow_le_self_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:08.781489+00:00
 -- url     : https://prove2.me/theorems/7851f347-6354-5e46-bb22-b5b3e1e011ea

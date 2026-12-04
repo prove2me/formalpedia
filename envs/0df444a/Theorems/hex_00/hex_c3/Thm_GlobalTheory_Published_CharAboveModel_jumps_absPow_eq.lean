@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c3.Thm_GlobalTheory_Published_CharAboveModel_jumps_absPow_eq
 -- name    : GlobalTheory.Published.CharAboveModel.jumps_absPow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:52:41.299562+00:00
 -- url     : https://prove2.me/theorems/00c3ea87-955d-541e-9810-d45298b3664d

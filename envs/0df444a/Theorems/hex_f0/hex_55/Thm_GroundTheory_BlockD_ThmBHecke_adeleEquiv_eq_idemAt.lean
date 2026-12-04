@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_55.Thm_GroundTheory_BlockD_ThmBHecke_adeleEquiv_eq_idemAt
 -- name    : GroundTheory.BlockD.ThmBHecke.adeleEquiv_eq_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:44:12.288792+00:00
 -- url     : https://prove2.me/theorems/f055571e-78d1-40c4-80bc-7ba0927f82d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_GlobalTheory_FiniteOrderRule_unitC_of_cmp
 -- name    : GlobalTheory.FiniteOrderRule.unitC_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:47:25.372858+00:00
 -- url     : https://prove2.me/theorems/cc604599-e767-5bdf-8284-bea7babbd56f

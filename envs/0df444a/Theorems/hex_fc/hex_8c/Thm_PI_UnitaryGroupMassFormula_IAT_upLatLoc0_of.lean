@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8c.Thm_PI_UnitaryGroupMassFormula_IAT_upLatLoc0_of
 -- name    : PI.UnitaryGroupMassFormula.IAT.upLatLoc0_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:31:51.732699+00:00
 -- url     : https://prove2.me/theorems/fc8c3c0d-8f60-5c00-b344-521a069fa4a9

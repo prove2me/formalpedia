@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_23.Thm_GlobalTheory_InvariantLift_mem_Dcris
 -- name    : GlobalTheory.InvariantLift.mem_Dcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:14:11.150104+00:00
 -- url     : https://prove2.me/theorems/c7230710-f195-51c8-811d-54c9d14a0895

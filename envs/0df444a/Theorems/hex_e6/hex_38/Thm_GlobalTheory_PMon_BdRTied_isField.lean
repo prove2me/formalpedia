@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_38.Thm_GlobalTheory_PMon_BdRTied_isField
 -- name    : GlobalTheory.PMon.BdRTied.isField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:26.524536+00:00
 -- url     : https://prove2.me/theorems/e638910d-f325-5fe3-a13c-49a4732e9305

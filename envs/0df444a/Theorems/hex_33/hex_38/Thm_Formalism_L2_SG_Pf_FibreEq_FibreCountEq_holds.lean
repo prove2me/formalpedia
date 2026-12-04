@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_38.Thm_Formalism_L2_SG_Pf_FibreEq_FibreCountEq_holds
 -- name    : Formalism.L2.SG.Pf.FibreEq.FibreCountEq_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:38:27.42977+00:00
 -- url     : https://prove2.me/theorems/3338c6e2-0f6a-55cc-8e75-2ebec5b46770

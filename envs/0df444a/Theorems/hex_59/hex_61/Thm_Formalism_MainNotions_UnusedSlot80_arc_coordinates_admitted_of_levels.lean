@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_61.Thm_Formalism_MainNotions_UnusedSlot80_arc_coordinates_admitted_of_levels
 -- name    : Formalism.MainNotions.UnusedSlot80.arc_coordinates_admitted_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T12:46:01.673528+00:00
 -- url     : https://prove2.me/theorems/596172e5-8856-4259-8a87-dc39977cd466

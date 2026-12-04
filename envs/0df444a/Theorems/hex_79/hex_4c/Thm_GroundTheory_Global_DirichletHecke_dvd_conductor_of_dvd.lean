@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4c.Thm_GroundTheory_Global_DirichletHecke_dvd_conductor_of_dvd
 -- name    : GroundTheory.Global.DirichletHecke.dvd_conductor_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:27.875485+00:00
 -- url     : https://prove2.me/theorems/794ca080-b5a3-51f3-a610-798da4811a8f

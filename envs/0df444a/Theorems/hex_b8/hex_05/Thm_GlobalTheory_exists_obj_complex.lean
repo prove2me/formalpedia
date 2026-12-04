@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_05.Thm_GlobalTheory_exists_obj_complex
 -- name    : GlobalTheory.exists_obj_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:23.55015+00:00
 -- url     : https://prove2.me/theorems/b805614b-1baa-5e5c-aea6-414274f50ca1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_32.Thm_GlobalTheory_DownLift_SplitRel_shape_off
 -- name    : GlobalTheory.DownLift.SplitRel.shape_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:48:20.883761+00:00
 -- url     : https://prove2.me/theorems/b3321c00-0043-5a4d-82f4-64bba468f607

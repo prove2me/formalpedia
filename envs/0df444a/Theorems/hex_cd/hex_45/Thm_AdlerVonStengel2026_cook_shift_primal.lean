@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_45.Thm_AdlerVonStengel2026_cook_shift_primal
 -- name    : AdlerVonStengel2026.cook_shift_primal
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:38:52.350472+00:00
 -- url     : https://prove2.me/theorems/cd451885-971d-5edd-a235-05e6eacd6777

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7d.Thm_GlobalTheory_AdIsom_idem_mem
 -- name    : GlobalTheory.AdIsom.idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:36.752869+00:00
 -- url     : https://prove2.me/theorems/cf7d6f74-2571-53e9-8d81-6dfa87f6a8e3

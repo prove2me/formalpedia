@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_50.Thm_GroundTheory_Global_HeckeCharacter_rootNumber_one
 -- name    : GroundTheory.Global.HeckeCharacter.rootNumber_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:24.47778+00:00
 -- url     : https://prove2.me/theorems/2b5081b7-f0a9-59c0-a726-53feda15deef

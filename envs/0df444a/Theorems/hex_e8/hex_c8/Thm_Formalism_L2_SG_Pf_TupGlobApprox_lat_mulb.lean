@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c8.Thm_Formalism_L2_SG_Pf_TupGlobApprox_lat_mulb
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.lat_mulb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:16:09.17555+00:00
 -- url     : https://prove2.me/theorems/e8c8bbd8-ef5d-520e-8d1a-13f08304c69e

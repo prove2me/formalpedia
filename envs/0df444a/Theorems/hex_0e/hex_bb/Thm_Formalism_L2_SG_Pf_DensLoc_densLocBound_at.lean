@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bb.Thm_Formalism_L2_SG_Pf_DensLoc_densLocBound_at
 -- name    : Formalism.L2.SG.Pf.DensLoc.densLocBound_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:34:27.549162+00:00
 -- url     : https://prove2.me/theorems/0ebb3bba-290e-5a2a-ae36-b59731b9c01f

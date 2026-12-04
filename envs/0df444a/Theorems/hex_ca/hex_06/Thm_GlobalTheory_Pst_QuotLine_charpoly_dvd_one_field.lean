@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_06.Thm_GlobalTheory_Pst_QuotLine_charpoly_dvd_one_field
 -- name    : GlobalTheory.Pst.QuotLine.charpoly_dvd_one_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:03:14.624522+00:00
 -- url     : https://prove2.me/theorems/ca06a849-05bf-5f14-92f0-23e28fad8d79

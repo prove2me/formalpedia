@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f1.Thm_GlobalTheory_Mem_Col2_ClsZero_levelTypePrimes_stepZero_eq_colLev
 -- name    : GlobalTheory.Mem.Col2.ClsZero.levelTypePrimes_stepZero_eq_colLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:18.874809+00:00
 -- url     : https://prove2.me/theorems/1ef10116-46a2-542e-9793-37705d44341e

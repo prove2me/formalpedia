@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b8.Thm_GlobalTheory_LFun_HasParamOff_unique
 -- name    : GlobalTheory.LFun.HasParamOff.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:00:00.788588+00:00
 -- url     : https://prove2.me/theorems/3bb83197-c27e-5733-9dfe-51c5c93ade34

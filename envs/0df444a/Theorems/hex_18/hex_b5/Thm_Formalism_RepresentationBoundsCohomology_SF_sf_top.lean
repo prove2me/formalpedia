@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b5.Thm_Formalism_RepresentationBoundsCohomology_SF_sf_top
 -- name    : Formalism.RepresentationBoundsCohomology.SF.sf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:34:53.670714+00:00
 -- url     : https://prove2.me/theorems/18b513e9-8bb6-53a2-9707-b63a7192aaf7

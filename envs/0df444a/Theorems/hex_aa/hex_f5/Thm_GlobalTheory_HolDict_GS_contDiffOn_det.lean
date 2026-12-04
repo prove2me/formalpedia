@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f5.Thm_GlobalTheory_HolDict_GS_contDiffOn_det
 -- name    : GlobalTheory.HolDict.GS.contDiffOn_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:05.615487+00:00
 -- url     : https://prove2.me/theorems/aaf5f184-9b3f-5649-b00e-5d8b1c863ffb

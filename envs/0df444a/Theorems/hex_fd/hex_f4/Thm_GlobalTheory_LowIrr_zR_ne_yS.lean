@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f4.Thm_GlobalTheory_LowIrr_zR_ne_yS
 -- name    : GlobalTheory.LowIrr.zR_ne_yS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:45.50864+00:00
 -- url     : https://prove2.me/theorems/fdf4cad9-ca0c-5b3b-a372-3bf52e588f94

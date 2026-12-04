@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e2.Thm_GlobalTheory_HkIso_exists_gen_tensor
 -- name    : GlobalTheory.HkIso.exists_gen_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:36.062474+00:00
 -- url     : https://prove2.me/theorems/0ce2e500-79c6-5895-a7a0-e161f6279bb4

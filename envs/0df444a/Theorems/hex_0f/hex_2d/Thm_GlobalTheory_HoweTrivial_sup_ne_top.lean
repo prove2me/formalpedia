@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2d.Thm_GlobalTheory_HoweTrivial_sup_ne_top
 -- name    : GlobalTheory.HoweTrivial.sup_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:56:54.032994+00:00
 -- url     : https://prove2.me/theorems/0f2da142-52e8-57a2-a8dc-de0d82b1de19

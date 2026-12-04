@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_55.Thm_Formalism_L2_AtG_EntryG_entry_bound
 -- name    : Formalism.L2.AtG.EntryG.entry_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:14.312971+00:00
 -- url     : https://prove2.me/theorems/2e55b09a-2323-5025-aac8-b55104d44d44

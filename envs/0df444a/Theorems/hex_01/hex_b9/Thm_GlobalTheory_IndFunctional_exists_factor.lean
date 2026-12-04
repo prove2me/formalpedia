@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b9.Thm_GlobalTheory_IndFunctional_exists_factor
 -- name    : GlobalTheory.IndFunctional.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:37.393363+00:00
 -- url     : https://prove2.me/theorems/01b97f22-71ca-5c21-8373-d24cb99697c5

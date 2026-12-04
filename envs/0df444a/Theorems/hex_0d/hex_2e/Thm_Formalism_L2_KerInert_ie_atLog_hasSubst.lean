@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2e.Thm_Formalism_L2_KerInert_ie_atLog_hasSubst
 -- name    : Formalism.L2.KerInert.ie_atLog_hasSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:43:14.38548+00:00
 -- url     : https://prove2.me/theorems/0d2e3036-e715-520b-8824-1e2ed47264ec

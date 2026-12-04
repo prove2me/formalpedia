@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_39.Thm_GlobalTheory_Hk3_IntWittMod_hform_eq_dot
 -- name    : GlobalTheory.Hk3.IntWittMod.hform_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:32.612579+00:00
 -- url     : https://prove2.me/theorems/7b39ea9f-bf0d-5883-9423-ccd264224bb1

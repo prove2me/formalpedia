@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_28.Thm_GlobalTheory_LiftLevel_InfMem_conjI_eq_comap
 -- name    : GlobalTheory.LiftLevel.InfMem.conjI_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:47.690116+00:00
 -- url     : https://prove2.me/theorems/bc28a479-714d-5197-9400-84d0b912ea62

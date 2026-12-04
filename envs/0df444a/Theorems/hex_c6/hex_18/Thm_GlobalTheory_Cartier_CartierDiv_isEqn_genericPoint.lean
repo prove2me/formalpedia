@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_18.Thm_GlobalTheory_Cartier_CartierDiv_isEqn_genericPoint
 -- name    : GlobalTheory.Cartier.CartierDiv.isEqn_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:17.467715+00:00
 -- url     : https://prove2.me/theorems/c618c2a0-2969-5739-bb91-5b21685f34aa

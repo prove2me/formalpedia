@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a7.Thm_GlobalTheory_HoweR_QuadT_core_term
 -- name    : GlobalTheory.HoweR.QuadT.core_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:39.441629+00:00
 -- url     : https://prove2.me/theorems/01a7434d-0c4c-55f7-83e8-ecdcdd590d64

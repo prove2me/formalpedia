@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_48.Thm_GlobalTheory_GlobalSectionsBijection_chart_comp
 -- name    : GlobalTheory.GlobalSectionsBijection.chart_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:24.881687+00:00
 -- url     : https://prove2.me/theorems/69480c89-e996-5e98-8dd7-6ea0d71f1c12

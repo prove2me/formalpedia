@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b9.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_ramification_mul_inertia_base_field
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.ramification_mul_inertia_base_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:18:53.577743+00:00
 -- url     : https://prove2.me/theorems/79b9250a-6c82-55b0-8e05-0b7b6b62fe8f

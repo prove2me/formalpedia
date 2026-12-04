@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_Formalism_FourierDecayAlt_P_JCTx6_Int_cont_Zu
 -- name    : Formalism.FourierDecayAlt.P.JCTx6.Int.cont_Zu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:13:40.649393+00:00
 -- url     : https://prove2.me/theorems/0f6b1298-87eb-5652-8bab-c6c189b861d1

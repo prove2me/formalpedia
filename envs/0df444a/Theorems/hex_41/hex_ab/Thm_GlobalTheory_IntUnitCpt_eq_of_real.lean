@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ab.Thm_GlobalTheory_IntUnitCpt_eq_of_real
 -- name    : GlobalTheory.IntUnitCpt.eq_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:52.625901+00:00
 -- url     : https://prove2.me/theorems/41ab294a-59de-5c43-91fc-1ba48e88f60b

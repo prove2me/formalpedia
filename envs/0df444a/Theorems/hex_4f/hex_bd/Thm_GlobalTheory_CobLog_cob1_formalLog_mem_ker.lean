@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_GlobalTheory_CobLog_cob1_formalLog_mem_ker
 -- name    : GlobalTheory.CobLog.cob1_formalLog_mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:34:29.667392+00:00
 -- url     : https://prove2.me/theorems/4fbdd106-6281-559c-96bf-d19e4037abe0

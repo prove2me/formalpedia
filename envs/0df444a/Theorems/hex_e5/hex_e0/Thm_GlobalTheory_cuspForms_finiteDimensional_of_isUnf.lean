@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e0.Thm_GlobalTheory_cuspForms_finiteDimensional_of_isUnf
 -- name    : GlobalTheory.cuspForms_finiteDimensional_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:52:12.854741+00:00
 -- url     : https://prove2.me/theorems/e5e0f16c-43cb-517a-8f88-3b81fd0efc23

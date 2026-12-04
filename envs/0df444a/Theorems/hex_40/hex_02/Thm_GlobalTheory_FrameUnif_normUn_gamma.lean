@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_02.Thm_GlobalTheory_FrameUnif_normUn_gamma
 -- name    : GlobalTheory.FrameUnif.normUn_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:48.672886+00:00
 -- url     : https://prove2.me/theorems/4002f051-9dce-58bf-8efb-98eab844ba78

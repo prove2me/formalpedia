@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2b.Thm_GlobalTheory_Ex_CoordSeries_value_at_torsion
 -- name    : GlobalTheory.Ex.CoordSeries.value_at_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:07:38.365991+00:00
 -- url     : https://prove2.me/theorems/e72bb5a8-6b0f-5790-acaf-1aedb373de40

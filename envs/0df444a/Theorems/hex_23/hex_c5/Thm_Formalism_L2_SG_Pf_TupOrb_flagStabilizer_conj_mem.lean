@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c5.Thm_Formalism_L2_SG_Pf_TupOrb_flagStabilizer_conj_mem
 -- name    : Formalism.L2.SG.Pf.TupOrb.flagStabilizer_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:19.978855+00:00
 -- url     : https://prove2.me/theorems/23c520f4-0206-579b-b0f5-4586c36110a4

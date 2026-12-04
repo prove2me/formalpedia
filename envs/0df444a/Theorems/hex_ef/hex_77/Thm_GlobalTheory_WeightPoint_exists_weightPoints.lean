@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_77.Thm_GlobalTheory_WeightPoint_exists_weightPoints
 -- name    : GlobalTheory.WeightPoint.exists_weightPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:04.997519+00:00
 -- url     : https://prove2.me/theorems/ef7708c2-bf37-56eb-8e8e-a4bfc3e3daad

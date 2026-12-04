@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e6.Thm_GlobalTheory_PHomCalc_RightAffine_hasDerivWithinAt
 -- name    : GlobalTheory.PHomCalc.RightAffine.hasDerivWithinAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:02.740479+00:00
 -- url     : https://prove2.me/theorems/67e6f4a0-9795-5aff-8366-3fa54b834166

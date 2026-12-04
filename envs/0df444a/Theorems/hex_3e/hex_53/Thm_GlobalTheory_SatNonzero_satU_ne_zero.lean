@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_GlobalTheory_SatNonzero_satU_ne_zero
 -- name    : GlobalTheory.SatNonzero.satU_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:32:33.769111+00:00
 -- url     : https://prove2.me/theorems/3e537ef0-0942-5384-9b10-4e89161a8fbe

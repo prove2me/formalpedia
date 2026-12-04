@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1e.Thm_GlobalTheory_T_weberValues_mem_of_containsRayField
 -- name    : GlobalTheory.T.weberValues_mem_of_containsRayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:38.513544+00:00
 -- url     : https://prove2.me/theorems/7f1e2f29-0290-5284-9619-8de1a5ee46fa

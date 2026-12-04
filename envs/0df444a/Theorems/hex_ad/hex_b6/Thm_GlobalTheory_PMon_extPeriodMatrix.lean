@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b6.Thm_GlobalTheory_PMon_extPeriodMatrix
 -- name    : GlobalTheory.PMon.extPeriodMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:45.311482+00:00
 -- url     : https://prove2.me/theorems/adb612d2-e685-549a-bb93-504d6d089459

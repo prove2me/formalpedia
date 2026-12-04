@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e9.Thm_GlobalTheory_InertLevel_exists_level
 -- name    : GlobalTheory.InertLevel.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:55:00.633516+00:00
 -- url     : https://prove2.me/theorems/d9e97660-dca2-5e0e-8bc1-407cb73f2a38

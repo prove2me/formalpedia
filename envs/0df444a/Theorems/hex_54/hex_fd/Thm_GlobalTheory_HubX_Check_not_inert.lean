@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_fd.Thm_GlobalTheory_HubX_Check_not_inert
 -- name    : GlobalTheory.HubX.Check.not_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:04.988484+00:00
 -- url     : https://prove2.me/theorems/54fd4613-9e86-542a-88a7-8dc571ff7d39

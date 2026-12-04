@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_68.Thm_GlobalTheory_T_exists_eighthPower_principalSiegel_of_dense
 -- name    : GlobalTheory.T.exists_eighthPower_principalSiegel_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:16:57.777319+00:00
 -- url     : https://prove2.me/theorems/6f685cea-ed19-5c6f-94cf-e86c5c48ebda

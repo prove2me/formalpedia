@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_df.Thm_ChowFormCompatibility_chow_form_hyperplane_section
 -- name    : ChowFormCompatibility.chow_form_hyperplane_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T09:44:39.322268+00:00
 -- url     : https://prove2.me/theorems/e4dffba2-8c54-5572-8028-7bed936268b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4a.Thm_GlobalTheory_LKCx_BoundedDen_den_factorization_le
 -- name    : GlobalTheory.LKCx.BoundedDen.den_factorization_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:16.620613+00:00
 -- url     : https://prove2.me/theorems/0b4ab2bd-1979-5e59-97ea-c3092feb70f7

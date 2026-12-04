@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HodgeFr_exists_gram
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HodgeFr.exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:17:30.865983+00:00
 -- url     : https://prove2.me/theorems/b2675d16-1feb-5b50-92bd-7c651f0641aa

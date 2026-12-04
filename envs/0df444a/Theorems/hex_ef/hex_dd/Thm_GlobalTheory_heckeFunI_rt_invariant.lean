@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dd.Thm_GlobalTheory_heckeFunI_rt_invariant
 -- name    : GlobalTheory.heckeFunI_rt_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:57:33.294994+00:00
 -- url     : https://prove2.me/theorems/efdd3b59-121f-5821-84c9-aaaae27cecdd

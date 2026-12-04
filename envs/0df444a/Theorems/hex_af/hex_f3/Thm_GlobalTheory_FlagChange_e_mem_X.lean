@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f3.Thm_GlobalTheory_FlagChange_e_mem_X
 -- name    : GlobalTheory.FlagChange.e_mem_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:57:07.210594+00:00
 -- url     : https://prove2.me/theorems/aff323f0-a2a0-5bed-8626-4ed02d9babb4

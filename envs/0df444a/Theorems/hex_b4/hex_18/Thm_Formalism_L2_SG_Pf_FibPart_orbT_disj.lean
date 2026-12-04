@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_18.Thm_Formalism_L2_SG_Pf_FibPart_orbT_disj
 -- name    : Formalism.L2.SG.Pf.FibPart.orbT_disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:22.593477+00:00
 -- url     : https://prove2.me/theorems/b4180547-4e91-5c9c-aff8-e79b3d01941a

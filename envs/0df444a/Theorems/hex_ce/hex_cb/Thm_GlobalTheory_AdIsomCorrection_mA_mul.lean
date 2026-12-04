@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_GlobalTheory_AdIsomCorrection_mA_mul
 -- name    : GlobalTheory.AdIsomCorrection.mA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:51:03.118642+00:00
 -- url     : https://prove2.me/theorems/cecb5b42-93c4-5ea5-9d77-e28d8f7e8abd

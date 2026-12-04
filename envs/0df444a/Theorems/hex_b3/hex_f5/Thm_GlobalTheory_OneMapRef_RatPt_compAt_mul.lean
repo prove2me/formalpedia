@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f5.Thm_GlobalTheory_OneMapRef_RatPt_compAt_mul
 -- name    : GlobalTheory.OneMapRef.RatPt.compAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:20.314083+00:00
 -- url     : https://prove2.me/theorems/b3f5fce7-d883-5ec0-a99d-78a61778255d

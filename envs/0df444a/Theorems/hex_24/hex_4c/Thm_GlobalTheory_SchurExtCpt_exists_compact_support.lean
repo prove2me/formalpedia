@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4c.Thm_GlobalTheory_SchurExtCpt_exists_compact_support
 -- name    : GlobalTheory.SchurExtCpt.exists_compact_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:31:31.19348+00:00
 -- url     : https://prove2.me/theorems/244c80b6-8666-5389-bcc3-c3e308db5d3d

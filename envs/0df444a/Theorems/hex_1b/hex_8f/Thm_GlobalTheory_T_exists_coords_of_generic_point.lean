@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8f.Thm_GlobalTheory_T_exists_coords_of_generic_point
 -- name    : GlobalTheory.T.exists_coords_of_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:15:36.943312+00:00
 -- url     : https://prove2.me/theorems/1b8fa196-b691-5c99-a9f8-3f93319829e1

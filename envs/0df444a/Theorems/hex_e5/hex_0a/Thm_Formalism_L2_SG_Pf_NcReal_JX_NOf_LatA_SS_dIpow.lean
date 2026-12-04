@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0a.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_SS_dIpow
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.SS_dIpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:55:40.987607+00:00
 -- url     : https://prove2.me/theorems/e50a847f-a13f-5f9a-8c87-ae89a1294f41

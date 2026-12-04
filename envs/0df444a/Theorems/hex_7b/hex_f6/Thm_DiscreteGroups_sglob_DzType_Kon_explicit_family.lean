@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f6.Thm_DiscreteGroups_sglob_DzType_Kon_explicit_family
 -- name    : DiscreteGroups.sglob.DzType.Kon.explicit_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:39.618486+00:00
 -- url     : https://prove2.me/theorems/7bf6beb7-7a90-5997-93ce-bd6180d374b0

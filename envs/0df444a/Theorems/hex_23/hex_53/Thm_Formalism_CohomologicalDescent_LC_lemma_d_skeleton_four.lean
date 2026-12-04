@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_53.Thm_Formalism_CohomologicalDescent_LC_lemma_d_skeleton_four
 -- name    : Formalism.CohomologicalDescent.LC.lemma_d_skeleton_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:38:49.893623+00:00
 -- url     : https://prove2.me/theorems/23534d5a-722f-5189-a0c1-e33abfeb7deb

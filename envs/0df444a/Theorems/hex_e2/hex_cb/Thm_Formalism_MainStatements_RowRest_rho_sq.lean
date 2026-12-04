@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cb.Thm_Formalism_MainStatements_RowRest_rho_sq
 -- name    : Formalism.MainStatements.RowRest.rho_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:34.252485+00:00
 -- url     : https://prove2.me/theorems/e2cb60f0-d0c2-5ddf-b8be-4fb347a14752

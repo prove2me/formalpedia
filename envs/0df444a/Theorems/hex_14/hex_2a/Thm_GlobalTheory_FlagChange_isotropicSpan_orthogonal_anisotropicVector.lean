@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2a.Thm_GlobalTheory_FlagChange_isotropicSpan_orthogonal_anisotropicVector
 -- name    : GlobalTheory.FlagChange.isotropicSpan_orthogonal_anisotropicVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:00:39.804263+00:00
 -- url     : https://prove2.me/theorems/142a3b88-7f63-5d33-90ed-e7c3c129ab89

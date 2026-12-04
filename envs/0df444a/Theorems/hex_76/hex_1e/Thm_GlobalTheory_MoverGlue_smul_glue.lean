@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1e.Thm_GlobalTheory_MoverGlue_smul_glue
 -- name    : GlobalTheory.MoverGlue.smul_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:21:04.686064+00:00
 -- url     : https://prove2.me/theorems/761e6a1d-2001-5172-b953-6fd1be13c962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a1.Thm_GlobalTheory_SSRank_isSSRep_matRep
 -- name    : GlobalTheory.SSRank.isSSRep_matRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:16:56.360221+00:00
 -- url     : https://prove2.me/theorems/83a11742-e565-40ad-ae10-404ea76d8643

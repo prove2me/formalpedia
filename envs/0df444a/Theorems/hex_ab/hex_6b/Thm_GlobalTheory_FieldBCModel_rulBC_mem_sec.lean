@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6b.Thm_GlobalTheory_FieldBCModel_rulBC_mem_sec
 -- name    : GlobalTheory.FieldBCModel.rulBC_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:40:43.706402+00:00
 -- url     : https://prove2.me/theorems/ab6b59a0-3ab6-563d-8b5e-ea663c88cd5a

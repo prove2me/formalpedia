@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8e.Thm_GlobalTheory_PrismSplit_isUnit_sub_of_pow_eq_one
 -- name    : GlobalTheory.PrismSplit.isUnit_sub_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:55:03.716581+00:00
 -- url     : https://prove2.me/theorems/488e1eb6-63dd-549c-8a6f-8f9569e01520

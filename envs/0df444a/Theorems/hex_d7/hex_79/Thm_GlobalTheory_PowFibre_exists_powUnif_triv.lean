@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_79.Thm_GlobalTheory_PowFibre_exists_powUnif_triv
 -- name    : GlobalTheory.PowFibre.exists_powUnif_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:09.475236+00:00
 -- url     : https://prove2.me/theorems/d779980a-9ed2-5bf2-bc8b-34112c249afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cc.Thm_GlobalTheory_Proof_DualMatrixMetricMeans_testMap_proj
 -- name    : GlobalTheory.Proof.DualMatrixMetricMeans.testMap_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:29.957204+00:00
 -- url     : https://prove2.me/theorems/31cca5e5-8625-544d-865f-ea824e2b6277

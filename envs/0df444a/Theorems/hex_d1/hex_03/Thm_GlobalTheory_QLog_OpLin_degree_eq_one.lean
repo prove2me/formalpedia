@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_03.Thm_GlobalTheory_QLog_OpLin_degree_eq_one
 -- name    : GlobalTheory.QLog.OpLin.degree_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:40.420755+00:00
 -- url     : https://prove2.me/theorems/d1038027-dea3-55c3-97f5-b56615dfeb0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_hasDerivAt_pair
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.hasDerivAt_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:06.782635+00:00
 -- url     : https://prove2.me/theorems/19f848f9-5be6-5e75-84aa-85b45bdf2b91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f3.Thm_P2M_Formalism_L2_S_Pv_Mom_besselSchur__of_dec_8612b0796c5c
 -- name    : P2M_Formalism_L2_S_Pv_Mom_besselSchur__of_dec_8612b0796c5c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:45:11.198154+00:00
 -- url     : https://prove2.me/theorems/86f35890-c836-5d74-9534-4d4ce0d68447

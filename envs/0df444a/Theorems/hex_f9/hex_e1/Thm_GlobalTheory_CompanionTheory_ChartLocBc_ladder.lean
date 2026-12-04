@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e1.Thm_GlobalTheory_CompanionTheory_ChartLocBc_ladder
 -- name    : GlobalTheory.CompanionTheory.ChartLocBc.ladder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:32.134015+00:00
 -- url     : https://prove2.me/theorems/f9e1a669-e8a6-5267-9a0b-6ffafde2e249

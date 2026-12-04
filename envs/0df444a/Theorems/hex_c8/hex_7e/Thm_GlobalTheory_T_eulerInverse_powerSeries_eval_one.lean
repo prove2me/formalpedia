@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7e.Thm_GlobalTheory_T_eulerInverse_powerSeries_eval_one
 -- name    : GlobalTheory.T.eulerInverse_powerSeries_eval_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:28.92488+00:00
 -- url     : https://prove2.me/theorems/c87eb391-0682-5860-bbde-3eeeaa411c48

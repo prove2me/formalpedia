@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_97.Thm_GlobalTheory_JetAlg_jetLin_monomial
 -- name    : GlobalTheory.JetAlg.jetLin_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:13.56754+00:00
 -- url     : https://prove2.me/theorems/ee97f6b1-fa1c-542c-8aa4-8bdf19e6a920

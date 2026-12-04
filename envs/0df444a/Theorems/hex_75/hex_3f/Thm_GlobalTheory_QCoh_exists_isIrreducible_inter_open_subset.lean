@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3f.Thm_GlobalTheory_QCoh_exists_isIrreducible_inter_open_subset
 -- name    : GlobalTheory.QCoh.exists_isIrreducible_inter_open_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:05.791233+00:00
 -- url     : https://prove2.me/theorems/753fbf35-5de1-533f-a35a-70d607972e0b

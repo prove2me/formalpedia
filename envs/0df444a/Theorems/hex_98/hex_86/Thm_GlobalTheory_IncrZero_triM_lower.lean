@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_86.Thm_GlobalTheory_IncrZero_triM_lower
 -- name    : GlobalTheory.IncrZero.triM_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:12:30.516583+00:00
 -- url     : https://prove2.me/theorems/9886e651-78e6-50c4-a8c1-cc6f8f2ff7b5

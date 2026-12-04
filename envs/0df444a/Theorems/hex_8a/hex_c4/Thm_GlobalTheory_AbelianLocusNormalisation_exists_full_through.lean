@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c4.Thm_GlobalTheory_AbelianLocusNormalisation_exists_full_through
 -- name    : GlobalTheory.AbelianLocusNormalisation.exists_full_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:32:31.763177+00:00
 -- url     : https://prove2.me/theorems/8ac41e25-cc35-51aa-9089-94103564543a

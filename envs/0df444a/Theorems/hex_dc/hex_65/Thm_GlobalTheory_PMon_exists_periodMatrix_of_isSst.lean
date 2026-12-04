@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_65.Thm_GlobalTheory_PMon_exists_periodMatrix_of_isSst
 -- name    : GlobalTheory.PMon.exists_periodMatrix_of_isSst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:04:07.505482+00:00
 -- url     : https://prove2.me/theorems/dc65dde3-82fd-5229-92f4-b0a4ac572f1e

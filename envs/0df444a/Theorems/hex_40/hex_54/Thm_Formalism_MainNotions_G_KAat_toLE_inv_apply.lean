@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_54.Thm_Formalism_MainNotions_G_KAat_toLE_inv_apply
 -- name    : Formalism.MainNotions.G.KAat.toLE_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:58.291079+00:00
 -- url     : https://prove2.me/theorems/40549d36-3bdb-5fe7-a410-2986834879d4

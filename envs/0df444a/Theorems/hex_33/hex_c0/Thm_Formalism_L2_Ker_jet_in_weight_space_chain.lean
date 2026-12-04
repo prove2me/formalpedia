@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c0.Thm_Formalism_L2_Ker_jet_in_weight_space_chain
 -- name    : Formalism.L2.Ker.jet_in_weight_space_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:25:37.088564+00:00
 -- url     : https://prove2.me/theorems/33c0989a-f5d1-5952-abe4-990586424faa

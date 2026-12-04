@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:12:53.193756+00:00
 -- url     : https://prove2.me/theorems/03d0786d-76f0-58c4-84da-45a9fa11299a

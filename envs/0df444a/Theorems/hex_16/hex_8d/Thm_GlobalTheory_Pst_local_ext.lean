@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8d.Thm_GlobalTheory_Pst_local_ext
 -- name    : GlobalTheory.Pst.local_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:13:30.637925+00:00
 -- url     : https://prove2.me/theorems/168d3319-ecbd-5874-8b5e-2ae98db8163f

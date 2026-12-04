@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b7.Thm_GroundTheory_Global_HeckeCharacter_continuation_ne_zero_of_one_le_re
 -- name    : GroundTheory.Global.HeckeCharacter.continuation_ne_zero_of_one_le_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:55:02.618658+00:00
 -- url     : https://prove2.me/theorems/6ab76843-3d2f-5f0a-ad47-5ff66c2a9537

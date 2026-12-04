@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fa.Thm_GlobalTheory_TripleLocal_IsAttachedAway_isGaloisRepOf
 -- name    : GlobalTheory.TripleLocal.IsAttachedAway.isGaloisRepOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:12:28.426575+00:00
 -- url     : https://prove2.me/theorems/1dfa5494-6d5e-59dc-9f8d-13f0ba26e6d9

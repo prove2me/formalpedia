@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bf.Thm_GlobalTheory_HarishChandraCharacterSU_harishChandraCharacters_SU_of_hypotheses
 -- name    : GlobalTheory.HarishChandraCharacterSU.harishChandraCharacters_SU_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:51.517631+00:00
 -- url     : https://prove2.me/theorems/e0bf89c9-9158-5d0d-990b-964474550cf3

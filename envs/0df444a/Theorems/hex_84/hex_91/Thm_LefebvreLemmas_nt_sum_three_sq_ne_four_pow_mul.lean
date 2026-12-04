@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_91.Thm_LefebvreLemmas_nt_sum_three_sq_ne_four_pow_mul
 -- name    : LefebvreLemmas.nt_sum_three_sq_ne_four_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:05:57.822985+00:00
 -- url     : https://prove2.me/theorems/849130fa-d59f-53ed-a66f-4535deb5fc09

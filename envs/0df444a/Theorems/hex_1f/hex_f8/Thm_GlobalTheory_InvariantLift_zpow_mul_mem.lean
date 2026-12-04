@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f8.Thm_GlobalTheory_InvariantLift_zpow_mul_mem
 -- name    : GlobalTheory.InvariantLift.zpow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:58.40065+00:00
 -- url     : https://prove2.me/theorems/1ff8456f-7bab-512e-bbe5-5735edf9623a

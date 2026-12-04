@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_TorsionBoundCompare_cmb_bij
 -- name    : GlobalTheory.TorsionBoundCompare.cmb_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:28:16.425055+00:00
 -- url     : https://prove2.me/theorems/4126b313-e471-4be5-b0a2-3836ff26f380

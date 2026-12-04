@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_74.Thm_GlobalTheory_HermTensor_theta_isSymmetric
 -- name    : GlobalTheory.HermTensor.theta_isSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:38:50.100427+00:00
 -- url     : https://prove2.me/theorems/2f749daa-20e1-5a9e-a19e-92dcdcc52a61

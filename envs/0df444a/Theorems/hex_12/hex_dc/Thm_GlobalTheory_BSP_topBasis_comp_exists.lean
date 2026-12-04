@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_dc.Thm_GlobalTheory_BSP_topBasis_comp_exists
 -- name    : GlobalTheory.BSP.topBasis_comp_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:36.936661+00:00
 -- url     : https://prove2.me/theorems/12dc3964-0639-54af-a205-566d75d487ef

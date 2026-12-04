@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c0.Thm_GlobalTheory_VB_IsVB_isQuasicoherent
 -- name    : GlobalTheory.VB.IsVB.isQuasicoherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:26.391004+00:00
 -- url     : https://prove2.me/theorems/97c0a48c-ca0b-5bdf-87e1-328c402bb95f

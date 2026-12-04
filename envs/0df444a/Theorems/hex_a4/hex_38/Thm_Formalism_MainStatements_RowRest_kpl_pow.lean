@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_38.Thm_Formalism_MainStatements_RowRest_kpl_pow
 -- name    : Formalism.MainStatements.RowRest.kpl_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:17:46.297476+00:00
 -- url     : https://prove2.me/theorems/a4388b6e-20cc-5f6b-9a9b-a0e02e70814d

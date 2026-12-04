@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_af.Thm_GlobalTheory_SecFieldChange_secBC_holds
 -- name    : GlobalTheory.SecFieldChange.secBC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:52:08.3769+00:00
 -- url     : https://prove2.me/theorems/9aaf961c-44fe-5983-a7ee-37fefeb086b3

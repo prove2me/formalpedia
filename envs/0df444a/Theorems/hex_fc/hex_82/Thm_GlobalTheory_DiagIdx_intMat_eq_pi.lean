@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_82.Thm_GlobalTheory_DiagIdx_intMat_eq_pi
 -- name    : GlobalTheory.DiagIdx.intMat_eq_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:35:14.123813+00:00
 -- url     : https://prove2.me/theorems/fc82e731-51ab-5120-9264-9366216b8bd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_72.Thm_GlobalTheory_CM_Recog_exists_isTen_of_hasType
 -- name    : GlobalTheory.CM.Recog.exists_isTen_of_hasType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:48:24.30689+00:00
 -- url     : https://prove2.me/theorems/0d72a06b-2d03-50d6-b003-68f2407ee7aa

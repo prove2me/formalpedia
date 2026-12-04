@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_64.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_creq_creq
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.creq_creq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:03:33.165224+00:00
 -- url     : https://prove2.me/theorems/7f643638-e36d-5944-a0e0-849e057298bb

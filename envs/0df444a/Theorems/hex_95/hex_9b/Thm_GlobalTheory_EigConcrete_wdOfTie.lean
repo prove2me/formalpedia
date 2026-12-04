@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_GlobalTheory_EigConcrete_wdOfTie
 -- name    : GlobalTheory.EigConcrete.wdOfTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:23:25.315653+00:00
 -- url     : https://prove2.me/theorems/959b29ff-dac9-5f50-8241-f7648eabb6f6

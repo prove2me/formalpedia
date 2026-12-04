@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d7.Thm_UpperTheory_pseudoDeformation_diag_characters_mul_rev_eq_similitude
 -- name    : UpperTheory.pseudoDeformation_diag_characters_mul_rev_eq_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:05.242484+00:00
 -- url     : https://prove2.me/theorems/cfd79e32-3ea3-596c-9805-3a441af6799c

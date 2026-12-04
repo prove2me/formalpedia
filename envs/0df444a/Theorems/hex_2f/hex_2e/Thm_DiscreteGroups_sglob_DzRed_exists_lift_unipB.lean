@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2e.Thm_DiscreteGroups_sglob_DzRed_exists_lift_unipB
 -- name    : DiscreteGroups.sglob.DzRed.exists_lift_unipB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:10.031879+00:00
 -- url     : https://prove2.me/theorems/2f2e6597-b4f1-559c-b290-e076e8dbd757

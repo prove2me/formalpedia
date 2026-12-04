@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_79.Thm_GlobalTheory_QuotRational_twist_twist
 -- name    : GlobalTheory.QuotRational.twist_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:26.378601+00:00
 -- url     : https://prove2.me/theorems/f0798244-fb0b-5b27-b2ea-1379561b91b2

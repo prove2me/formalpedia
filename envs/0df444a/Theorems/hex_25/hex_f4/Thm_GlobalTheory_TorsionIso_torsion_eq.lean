@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f4.Thm_GlobalTheory_TorsionIso_torsion_eq
 -- name    : GlobalTheory.TorsionIso.torsion_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:43:45.451395+00:00
 -- url     : https://prove2.me/theorems/25f4e607-0bdf-552e-a680-725b3de10e61

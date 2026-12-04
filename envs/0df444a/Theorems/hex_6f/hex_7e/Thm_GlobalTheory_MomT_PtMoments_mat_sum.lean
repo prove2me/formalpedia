@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7e.Thm_GlobalTheory_MomT_PtMoments_mat_sum
 -- name    : GlobalTheory.MomT.PtMoments.mat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:38.578605+00:00
 -- url     : https://prove2.me/theorems/6f7e9a99-02e4-5988-a171-e8e2fef045f5

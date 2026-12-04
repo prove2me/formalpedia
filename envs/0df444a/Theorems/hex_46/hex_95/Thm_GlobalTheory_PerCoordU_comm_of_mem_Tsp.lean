@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_95.Thm_GlobalTheory_PerCoordU_comm_of_mem_Tsp
 -- name    : GlobalTheory.PerCoordU.comm_of_mem_Tsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:48:31.814297+00:00
 -- url     : https://prove2.me/theorems/4695bbe2-626e-5ac3-bb68-ec402920e6c7

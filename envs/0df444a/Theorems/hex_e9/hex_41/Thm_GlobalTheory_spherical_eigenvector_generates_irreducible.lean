@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_41.Thm_GlobalTheory_spherical_eigenvector_generates_irreducible
 -- name    : GlobalTheory.spherical_eigenvector_generates_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:04.217594+00:00
 -- url     : https://prove2.me/theorems/e9416780-d298-5e2b-84d4-173424dd1620

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6a.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_injective_zero
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.injective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:38.746282+00:00
 -- url     : https://prove2.me/theorems/036a4d63-9e0e-50b4-8bda-dc61e67d787c

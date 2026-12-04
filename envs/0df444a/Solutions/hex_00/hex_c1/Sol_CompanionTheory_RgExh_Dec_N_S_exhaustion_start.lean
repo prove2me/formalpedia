@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for CompanionTheory.RgExh.Dec.N.S.exhaustion_start
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T10:06:31.113334+00:00
+-- url     : https://prove2.me/submissions/b2b150ec-fe23-4601-b964-e3380ccce55c
+
+import Definitions.hex_27.hex_a1.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FlagFactsStatement
+import Definitions.hex_42.hex_82.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ParabolicSubgroupEqualityStatement
+import Definitions.hex_65.hex_ab.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LineFactsStatement
+import Definitions.hex_02.hex_c2.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SlabStatementStatement
+import Definitions.hex_f8.hex_23.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_MaximalCompactStatementStatement
+import Definitions.hex_43.hex_ce.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InitialStatementStatement
+import Definitions.hex_7b.hex_75.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FubiniParabolicMultipleStatement
+import Definitions.hex_46.hex_c2.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FubiniOfParabolicHaarMultipleStatement
+import Definitions.hex_fa.hex_c9.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_ExhaustionStart
+import Theorems.hex_6d.hex_42.Thm_GlobalTheory_T_FubiniParabolicMultiple
+import Theorems.hex_01.hex_1a.Thm_GlobalTheory_T_InitialStatement
+import Theorems.hex_b8.hex_6a.Thm_GlobalTheory_T_MaximalCompactStatement
+import Theorems.hex_5f.hex_6b.Thm_GlobalTheory_T_ParabolicSubgroupEquality
+import Theorems.hex_ab.hex_c1.Thm_GlobalTheory_T_SlabStatement
+import Theorems.hex_be.hex_ce.Thm_GlobalTheory_T_fubini_of_parabolic_haar_multiple
+import Theorems.hex_53.hex_fc.Thm_GlobalTheory_T_rgExh_flagFacts
+import Theorems.hex_85.hex_5b.Thm_GlobalTheory_T_rgExh_lineFacts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Dec CompanionTheory.RgExh.Dec.N CompanionTheory.RgExh.Dec.N.S
+namespace CompanionTheory.RgExh.Dec.N.S
+theorem _root_.solution : CompanionTheory.RgExh.Dec.Start :=
+  GlobalTheory.T.InitialStatement GlobalTheory.T.rgExh_flagFacts GlobalTheory.T.ParabolicSubgroupEquality GlobalTheory.T.rgExh_lineFacts GlobalTheory.T.SlabStatement (GlobalTheory.T.fubini_of_parabolic_haar_multiple GlobalTheory.T.FubiniParabolicMultiple) GlobalTheory.T.MaximalCompactStatement
+end CompanionTheory.RgExh.Dec.N.S

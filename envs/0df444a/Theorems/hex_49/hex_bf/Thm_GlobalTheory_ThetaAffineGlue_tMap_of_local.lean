@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_bf.Thm_GlobalTheory_ThetaAffineGlue_tMap_of_local
 -- name    : GlobalTheory.ThetaAffineGlue.tMap_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:49.882229+00:00
 -- url     : https://prove2.me/theorems/49bf7b83-12f0-5857-8ea4-3af51e46331b

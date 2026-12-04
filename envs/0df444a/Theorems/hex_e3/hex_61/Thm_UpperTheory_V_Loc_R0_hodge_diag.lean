@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_61.Thm_UpperTheory_V_Loc_R0_hodge_diag
 -- name    : UpperTheory.V.Loc.R0.hodge_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:21.311488+00:00
 -- url     : https://prove2.me/theorems/e3619b60-1fd7-5f4c-bb47-1ab03e2a7a91

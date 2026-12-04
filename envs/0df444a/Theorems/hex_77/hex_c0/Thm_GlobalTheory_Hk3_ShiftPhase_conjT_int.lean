@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c0.Thm_GlobalTheory_Hk3_ShiftPhase_conjT_int
 -- name    : GlobalTheory.Hk3.ShiftPhase.conjT_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:05.434246+00:00
 -- url     : https://prove2.me/theorems/77c0419f-efdd-5fca-bff5-1c8daa8a1091

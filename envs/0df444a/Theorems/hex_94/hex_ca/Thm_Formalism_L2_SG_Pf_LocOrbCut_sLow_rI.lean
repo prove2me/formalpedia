@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ca.Thm_Formalism_L2_SG_Pf_LocOrbCut_sLow_rI
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.sLow_rI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:23.403829+00:00
 -- url     : https://prove2.me/theorems/94ca7593-f0a6-5635-9339-f8b4484ca4ef

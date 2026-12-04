@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2e.Thm_GlobalTheory_Cartier_regAt_zero
 -- name    : GlobalTheory.Cartier.regAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:57.322486+00:00
 -- url     : https://prove2.me/theorems/d92ef34f-e708-595f-a5a1-001f967622e6

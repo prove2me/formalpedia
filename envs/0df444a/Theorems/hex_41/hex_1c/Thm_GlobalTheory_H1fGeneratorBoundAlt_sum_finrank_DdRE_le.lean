@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1c.Thm_GlobalTheory_H1fGeneratorBoundAlt_sum_finrank_DdRE_le
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.sum_finrank_DdRE_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:02:28.027469+00:00
 -- url     : https://prove2.me/theorems/411c0520-0084-5af1-8131-7bb5a053a494

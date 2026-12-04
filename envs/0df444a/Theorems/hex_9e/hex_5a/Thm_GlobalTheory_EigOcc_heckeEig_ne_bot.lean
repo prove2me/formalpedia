@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5a.Thm_GlobalTheory_EigOcc_heckeEig_ne_bot
 -- name    : GlobalTheory.EigOcc.heckeEig_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:43:42.901996+00:00
 -- url     : https://prove2.me/theorems/9e5aee45-2def-5fe9-b608-cb6c9717ca14

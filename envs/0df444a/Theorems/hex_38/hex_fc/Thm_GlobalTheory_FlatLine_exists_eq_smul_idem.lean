@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fc.Thm_GlobalTheory_FlatLine_exists_eq_smul_idem
 -- name    : GlobalTheory.FlatLine.exists_eq_smul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:10.442461+00:00
 -- url     : https://prove2.me/theorems/38fc6e41-6b8d-5621-b163-5b06a5b612d2

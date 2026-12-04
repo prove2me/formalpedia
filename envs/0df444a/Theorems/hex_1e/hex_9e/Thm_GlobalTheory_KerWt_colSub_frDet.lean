@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9e.Thm_GlobalTheory_KerWt_colSub_frDet
 -- name    : GlobalTheory.KerWt.colSub_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:28.795485+00:00
 -- url     : https://prove2.me/theorems/1e9e8dde-2547-5e6d-a71f-6e408dfae480

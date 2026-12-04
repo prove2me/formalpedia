@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_64.Thm_P2M_GlobalTheory_Mem_SymChar_hA_smul_right__7e77fe7a9f10
 -- name    : P2M_GlobalTheory_Mem_SymChar_hA_smul_right__7e77fe7a9f10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:57.434482+00:00
 -- url     : https://prove2.me/theorems/c3647b4d-5b3d-5fe4-b33b-634a7d907a55

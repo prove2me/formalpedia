@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f4.Thm_GlobalTheory_KerFinEntire_differentiable_sumU
 -- name    : GlobalTheory.KerFinEntire.differentiable_sumU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:48.610915+00:00
 -- url     : https://prove2.me/theorems/cff4702d-9d94-59e6-94e2-a9aac7bc3868

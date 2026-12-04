@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3d.Thm_GlobalTheory_SwapTwo_swap_two_equiv
 -- name    : GlobalTheory.SwapTwo.swap_two_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:37.396763+00:00
 -- url     : https://prove2.me/theorems/d83d3477-1704-5133-afa2-668b414ebc9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_df.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_chartIndex_nonempty
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_chartIndex_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:39.795352+00:00
 -- url     : https://prove2.me/theorems/47dfcf0b-d14e-5519-aa10-b6caf88d356e

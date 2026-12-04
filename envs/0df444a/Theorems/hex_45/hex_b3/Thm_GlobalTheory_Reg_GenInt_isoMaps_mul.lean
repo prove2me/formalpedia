@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b3.Thm_GlobalTheory_Reg_GenInt_isoMaps_mul
 -- name    : GlobalTheory.Reg.GenInt.isoMaps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:38.624481+00:00
 -- url     : https://prove2.me/theorems/45b32329-f523-5f33-8c24-12c8afc38213

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_Formalism_L2_SG_LsDatumB_det_sub_loUni
 -- name    : Formalism.L2.SG.LsDatumB.det_sub_loUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:42:58.757326+00:00
 -- url     : https://prove2.me/theorems/d6f4220f-d71b-517f-962d-15abfd609e7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_57.Thm_GlobalTheory_InertStdLat_loc_mem_KU
 -- name    : GlobalTheory.InertStdLat.loc_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:01.518601+00:00
 -- url     : https://prove2.me/theorems/a957ad7c-e75a-5e94-883f-7b9c975b26c5

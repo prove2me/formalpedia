@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6f.Thm_GlobalTheory_PrismS_IoDescent_exists_retraction
 -- name    : GlobalTheory.PrismS.IoDescent.exists_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:24.46957+00:00
 -- url     : https://prove2.me/theorems/406f6216-b705-5268-a95e-c794aff7c656

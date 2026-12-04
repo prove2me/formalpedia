@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e8.Thm_GlobalTheory_HtMinPf_span_of_zbasis
 -- name    : GlobalTheory.HtMinPf.span_of_zbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:28.216577+00:00
 -- url     : https://prove2.me/theorems/e1e87fb3-3d6a-5d1f-a46a-59ef172889ee

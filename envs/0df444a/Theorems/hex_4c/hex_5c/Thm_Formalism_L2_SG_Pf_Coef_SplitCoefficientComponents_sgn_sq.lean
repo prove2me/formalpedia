@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5c.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_sgn_sq
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.sgn_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:44.90849+00:00
 -- url     : https://prove2.me/theorems/4c5ce3b1-b199-5d07-9860-4a26dd81b5c2

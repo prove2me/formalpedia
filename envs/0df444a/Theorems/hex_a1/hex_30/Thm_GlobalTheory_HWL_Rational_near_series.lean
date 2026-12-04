@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_30.Thm_GlobalTheory_HWL_Rational_near_series
 -- name    : GlobalTheory.HWL.Rational.near_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:18:54.528622+00:00
 -- url     : https://prove2.me/theorems/a130c356-4187-5b60-b86b-ebf3023d2363

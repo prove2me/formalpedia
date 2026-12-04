@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cd.Thm_GlobalTheory_NL_BaseField_jD_smulA
 -- name    : GlobalTheory.NL.BaseField.jD_smulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:29.720574+00:00
 -- url     : https://prove2.me/theorems/43cdec1d-9e97-5fd8-86c6-23665b804f39

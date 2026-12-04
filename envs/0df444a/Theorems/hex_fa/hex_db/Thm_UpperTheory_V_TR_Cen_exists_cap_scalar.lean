@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_db.Thm_UpperTheory_V_TR_Cen_exists_cap_scalar
 -- name    : UpperTheory.V.TR.Cen.exists_cap_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:57:10.404891+00:00
 -- url     : https://prove2.me/theorems/fadbdfaf-d274-51e7-8463-aae490543ef8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ef.Thm_GlobalTheory_BSP_BK_evRed_X
 -- name    : GlobalTheory.BSP.BK.evRed_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:10.138611+00:00
 -- url     : https://prove2.me/theorems/bfeff874-eb99-5af8-b9e0-f95b1fd343a5

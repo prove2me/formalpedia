@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b4.Thm_GlobalTheory_HoweR_mat_eq_sum_eab
 -- name    : GlobalTheory.HoweR.mat_eq_sum_eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:14.878799+00:00
 -- url     : https://prove2.me/theorems/1bb4d21d-9f21-598a-8111-6c35728f70a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fd.Thm_GlobalTheory_T_abelian_locus_open_family_over_level
 -- name    : GlobalTheory.T.abelian_locus_open_family_over_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:38.573251+00:00
 -- url     : https://prove2.me/theorems/13fd09dd-20e7-569b-881e-2bd410978af0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ab.Thm_GlobalTheory_HolDict_Uniq_luMap_strict
 -- name    : GlobalTheory.HolDict.Uniq.luMap_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:37.708397+00:00
 -- url     : https://prove2.me/theorems/7dabab4f-0b5e-5ada-bc9d-f251bd53aee2

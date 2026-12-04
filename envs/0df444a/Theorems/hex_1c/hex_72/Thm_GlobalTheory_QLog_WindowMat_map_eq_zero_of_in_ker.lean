@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_72.Thm_GlobalTheory_QLog_WindowMat_map_eq_zero_of_in_ker
 -- name    : GlobalTheory.QLog.WindowMat.map_eq_zero_of_in_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:57.615656+00:00
 -- url     : https://prove2.me/theorems/1c72ec1b-a31e-5433-9cee-cf6ba5110cc9

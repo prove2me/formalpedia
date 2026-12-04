@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_GlobalTheory_JetCharScale_jetLin_right
 -- name    : GlobalTheory.JetCharScale.jetLin_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:12.395484+00:00
 -- url     : https://prove2.me/theorems/7f3669a5-f3a9-5c3c-9feb-ccae1f591bd3

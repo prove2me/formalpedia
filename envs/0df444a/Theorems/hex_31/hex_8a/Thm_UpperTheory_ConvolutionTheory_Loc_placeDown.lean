@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_UpperTheory_ConvolutionTheory_Loc_placeDown
 -- name    : UpperTheory.ConvolutionTheory.Loc.placeDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:42.489489+00:00
 -- url     : https://prove2.me/theorems/318a5e69-1e4a-5d70-8b0e-2c3f732cd6a0

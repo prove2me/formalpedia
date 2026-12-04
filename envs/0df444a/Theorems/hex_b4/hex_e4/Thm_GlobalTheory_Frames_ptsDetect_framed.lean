@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e4.Thm_GlobalTheory_Frames_ptsDetect_framed
 -- name    : GlobalTheory.Frames.ptsDetect_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:09.242893+00:00
 -- url     : https://prove2.me/theorems/b4e473a6-18c9-5c8d-b533-e219b821a381

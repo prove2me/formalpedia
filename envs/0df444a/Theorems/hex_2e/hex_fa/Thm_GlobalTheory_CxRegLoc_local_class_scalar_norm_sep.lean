@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fa.Thm_GlobalTheory_CxRegLoc_local_class_scalar_norm_sep
 -- name    : GlobalTheory.CxRegLoc.local_class_scalar_norm_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:40.147071+00:00
 -- url     : https://prove2.me/theorems/2efa6d59-b55f-521c-a96d-39a3409031b9

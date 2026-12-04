@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e2.Thm_GlobalTheory_FinClsLoc_SepLat_kottwitz_lattice_sep
 -- name    : GlobalTheory.FinClsLoc.SepLat.kottwitz_lattice_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:44:15.472627+00:00
 -- url     : https://prove2.me/theorems/25e2cdc3-48ef-5d5f-97ab-172e0cd216af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_07.Thm_GlobalTheory_LevelHecke_PairToLevel_comp_eq
 -- name    : GlobalTheory.LevelHecke.PairToLevel.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:27.182291+00:00
 -- url     : https://prove2.me/theorems/68070000-8e26-5292-a08a-e0215e0a93f0

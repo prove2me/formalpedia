@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cf.Thm_Formalism_L2_KerInert_IntTens_mem_bB
 -- name    : Formalism.L2.KerInert.IntTens.mem_bB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:42.548623+00:00
 -- url     : https://prove2.me/theorems/dccfe29d-f575-50cf-9310-81b9fa5a5756

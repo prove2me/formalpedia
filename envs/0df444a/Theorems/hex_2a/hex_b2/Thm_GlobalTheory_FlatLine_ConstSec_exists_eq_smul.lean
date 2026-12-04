@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b2.Thm_GlobalTheory_FlatLine_ConstSec_exists_eq_smul
 -- name    : GlobalTheory.FlatLine.ConstSec.exists_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:01.615488+00:00
 -- url     : https://prove2.me/theorems/2ab20d7e-4ed8-5c75-8ebb-49ed7753f0b1

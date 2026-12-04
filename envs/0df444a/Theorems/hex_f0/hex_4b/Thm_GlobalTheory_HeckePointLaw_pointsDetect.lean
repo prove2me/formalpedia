@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4b.Thm_GlobalTheory_HeckePointLaw_pointsDetect
 -- name    : GlobalTheory.HeckePointLaw.pointsDetect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:43.405623+00:00
 -- url     : https://prove2.me/theorems/f04b1d8d-d23e-53d6-b87d-bd53b840deaa

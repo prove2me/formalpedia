@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0f.Thm_GlobalTheory_NoFixOne_Yv_trace
 -- name    : GlobalTheory.NoFixOne.Yv_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:47.140479+00:00
 -- url     : https://prove2.me/theorems/870f2748-ab6c-5e70-92a8-1c65e9ae0a6b

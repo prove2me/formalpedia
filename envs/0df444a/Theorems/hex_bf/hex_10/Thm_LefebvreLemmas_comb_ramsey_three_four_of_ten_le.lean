@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_10.Thm_LefebvreLemmas_comb_ramsey_three_four_of_ten_le
 -- name    : LefebvreLemmas.comb_ramsey_three_four_of_ten_le
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.75483+00:00
 -- url     : https://prove2.me/theorems/bf106004-d34c-5b96-90a1-1f7c60ba2b17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a5.Thm_GlobalTheory_TypeSum_SmoothFrechet_sn_act_le
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.sn_act_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:16.421153+00:00
 -- url     : https://prove2.me/theorems/25a512bd-4c84-5e20-a8d7-adfb6d16a5d6

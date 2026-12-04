@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bd.Thm_GlobalTheory_HCF_Decay_oneRoot
 -- name    : GlobalTheory.HCF.Decay.oneRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:25.689377+00:00
 -- url     : https://prove2.me/theorems/d3bd4f71-bac2-574c-b4e3-1aa488b7ece3

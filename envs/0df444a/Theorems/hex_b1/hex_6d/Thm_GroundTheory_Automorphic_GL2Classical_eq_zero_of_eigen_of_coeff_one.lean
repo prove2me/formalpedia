@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6d.Thm_GroundTheory_Automorphic_GL2Classical_eq_zero_of_eigen_of_coeff_one
 -- name    : GroundTheory.Automorphic.GL2Classical.eq_zero_of_eigen_of_coeff_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:27.854607+00:00
 -- url     : https://prove2.me/theorems/b16d3751-ca8f-5df5-b30c-7de2c6d3a208

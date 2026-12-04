@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_93.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_adjugate_last
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.adjugate_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:18:53.42759+00:00
 -- url     : https://prove2.me/theorems/f293dfa8-b800-57c9-86ea-98e0072bada4

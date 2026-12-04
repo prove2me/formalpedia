@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_58.Thm_GlobalTheory_TempKFin_isTemperedKFin_of_isTempered
 -- name    : GlobalTheory.TempKFin.isTemperedKFin_of_isTempered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:51:14.930482+00:00
 -- url     : https://prove2.me/theorems/bc58f0ee-9bbc-5464-8eaf-af5d1f79c25c

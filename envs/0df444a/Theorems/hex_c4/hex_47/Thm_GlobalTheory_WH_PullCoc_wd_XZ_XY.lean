@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_47.Thm_GlobalTheory_WH_PullCoc_wd_XZ_XY
 -- name    : GlobalTheory.WH.PullCoc.wd_XZ_XY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:48:55.658878+00:00
 -- url     : https://prove2.me/theorems/c4472025-13b9-5f95-a464-a455725ba4cd

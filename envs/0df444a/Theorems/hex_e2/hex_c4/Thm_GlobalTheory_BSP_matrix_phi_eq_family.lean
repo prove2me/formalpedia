@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_GlobalTheory_BSP_matrix_phi_eq_family
 -- name    : GlobalTheory.BSP.matrix_phi_eq_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:13.747668+00:00
 -- url     : https://prove2.me/theorems/e2c45f83-fa85-5c36-87ec-5702e1f97845

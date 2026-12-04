@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f9.Thm_GlobalTheory_ParHeckeTarget_torus_int
 -- name    : GlobalTheory.ParHeckeTarget.torus_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:52.120002+00:00
 -- url     : https://prove2.me/theorems/4af904a8-0ab7-5bf5-ad5b-a4a49a08df8f

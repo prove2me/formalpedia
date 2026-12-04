@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4a.Thm_GlobalTheory_T_exists_numberField_normalised_degenerationData
 -- name    : GlobalTheory.T.exists_numberField_normalised_degenerationData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:09.11768+00:00
 -- url     : https://prove2.me/theorems/064a0f85-c8e8-5246-b7c2-8493e5c2b101

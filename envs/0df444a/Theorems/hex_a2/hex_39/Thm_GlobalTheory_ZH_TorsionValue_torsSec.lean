@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_39.Thm_GlobalTheory_ZH_TorsionValue_torsSec
 -- name    : GlobalTheory.ZH.TorsionValue.torsSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:45:17.149151+00:00
 -- url     : https://prove2.me/theorems/a239d5d2-7d4e-5189-8e2c-09cf51988025

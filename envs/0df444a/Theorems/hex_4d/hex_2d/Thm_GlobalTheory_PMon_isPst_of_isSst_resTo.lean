@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2d.Thm_GlobalTheory_PMon_isPst_of_isSst_resTo
 -- name    : GlobalTheory.PMon.isPst_of_isSst_resTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:05:37.066217+00:00
 -- url     : https://prove2.me/theorems/4d2d2671-c100-595f-a9d8-cc36c1de7975

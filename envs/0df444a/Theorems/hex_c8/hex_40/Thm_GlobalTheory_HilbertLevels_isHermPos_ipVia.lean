@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_40.Thm_GlobalTheory_HilbertLevels_isHermPos_ipVia
 -- name    : GlobalTheory.HilbertLevels.isHermPos_ipVia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:46.311889+00:00
 -- url     : https://prove2.me/theorems/c84058a2-1bc3-55db-9615-c41acca6a80d

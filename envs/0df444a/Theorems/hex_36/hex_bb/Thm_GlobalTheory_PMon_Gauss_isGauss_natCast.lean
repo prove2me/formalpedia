@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bb.Thm_GlobalTheory_PMon_Gauss_isGauss_natCast
 -- name    : GlobalTheory.PMon.Gauss.isGauss_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:19.110781+00:00
 -- url     : https://prove2.me/theorems/36bbefcb-2a9a-50a5-90f6-cf4bd3b0400c

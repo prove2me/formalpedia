@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8b.Thm_GlobalTheory_Cartier_CartierDiv_Eff_eq_zero
 -- name    : GlobalTheory.Cartier.CartierDiv.Eff.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:58.749106+00:00
 -- url     : https://prove2.me/theorems/918b0227-45ed-5de2-b996-03030fe5eaa4

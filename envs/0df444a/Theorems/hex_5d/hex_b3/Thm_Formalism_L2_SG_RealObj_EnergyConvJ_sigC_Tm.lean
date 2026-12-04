@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b3.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_sigC_Tm
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.sigC_Tm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:28.09498+00:00
 -- url     : https://prove2.me/theorems/5db31240-546b-5b41-a98f-f4aa7f4f90e8

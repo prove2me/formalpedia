@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9c.Thm_PositivityTheory_ThKF0_Grow_finInv
 -- name    : PositivityTheory.ThKF0.Grow.finInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:35.093323+00:00
 -- url     : https://prove2.me/theorems/409cbd23-c862-516b-ba42-5b4914b7eee2

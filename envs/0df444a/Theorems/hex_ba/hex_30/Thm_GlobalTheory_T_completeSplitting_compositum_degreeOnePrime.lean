@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_30.Thm_GlobalTheory_T_completeSplitting_compositum_degreeOnePrime
 -- name    : GlobalTheory.T.completeSplitting_compositum_degreeOnePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:24.950185+00:00
 -- url     : https://prove2.me/theorems/ba302b4a-00d8-5079-84ad-e2232f5778b1

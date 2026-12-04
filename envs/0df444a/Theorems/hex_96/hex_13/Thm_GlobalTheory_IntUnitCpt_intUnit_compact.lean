@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_GlobalTheory_IntUnitCpt_intUnit_compact
 -- name    : GlobalTheory.IntUnitCpt.intUnit_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:30.762739+00:00
 -- url     : https://prove2.me/theorems/961333bc-1628-5f8d-9303-fb2af7fc85c5

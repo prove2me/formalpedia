@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_97.Thm_Formalism_L2_SG_Pf_PCount_partnerIsomorphismCount_of_bounds
 -- name    : Formalism.L2.SG.Pf.PCount.partnerIsomorphismCount_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:36.996801+00:00
 -- url     : https://prove2.me/theorems/da97534c-1032-5b55-b3fc-2884d6a2bc4d

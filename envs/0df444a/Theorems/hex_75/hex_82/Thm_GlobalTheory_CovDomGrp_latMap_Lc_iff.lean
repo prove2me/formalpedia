@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_82.Thm_GlobalTheory_CovDomGrp_latMap_Lc_iff
 -- name    : GlobalTheory.CovDomGrp.latMap_Lc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:58.713817+00:00
 -- url     : https://prove2.me/theorems/75825a73-c98d-5c9d-80ec-bc2e0efdfb3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_72.Thm_GlobalTheory_CompanionTheory_Ar_Link_weilSt
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.weilSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:00:16.090632+00:00
 -- url     : https://prove2.me/theorems/6e726966-70d9-50ea-8a5d-b54c9b9fd6c4

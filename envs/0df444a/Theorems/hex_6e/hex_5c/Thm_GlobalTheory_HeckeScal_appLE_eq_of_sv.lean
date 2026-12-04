@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5c.Thm_GlobalTheory_HeckeScal_appLE_eq_of_sv
 -- name    : GlobalTheory.HeckeScal.appLE_eq_of_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:46:03.101199+00:00
 -- url     : https://prove2.me/theorems/6e5c89c3-a540-5321-9516-9722a30ea9f3

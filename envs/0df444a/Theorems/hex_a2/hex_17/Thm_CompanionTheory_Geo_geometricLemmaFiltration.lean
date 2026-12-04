@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_17.Thm_CompanionTheory_Geo_geometricLemmaFiltration
 -- name    : CompanionTheory.Geo.geometricLemmaFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:18:35.533+00:00
 -- url     : https://prove2.me/theorems/a21719bc-4a94-5afd-9841-96c3470b582c

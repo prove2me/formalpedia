@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c0.Thm_GlobalTheory_HeckeLocVals_inf_mem_of_even
 -- name    : GlobalTheory.HeckeLocVals.inf_mem_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:31:02.374103+00:00
 -- url     : https://prove2.me/theorems/cdc0a5c9-3832-5027-9041-e423c371a9c6

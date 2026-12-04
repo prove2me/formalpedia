@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ea.Thm_GlobalTheory_NoFixOne_path_deriv
 -- name    : GlobalTheory.NoFixOne.path_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:18.084835+00:00
 -- url     : https://prove2.me/theorems/33ea6daa-99f3-57e6-95b7-c276530e2dc6

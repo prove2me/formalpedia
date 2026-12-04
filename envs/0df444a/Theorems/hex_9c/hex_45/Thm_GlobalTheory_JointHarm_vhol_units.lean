@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_45.Thm_GlobalTheory_JointHarm_vhol_units
 -- name    : GlobalTheory.JointHarm.vhol_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:37.053489+00:00
 -- url     : https://prove2.me/theorems/9c459606-24a6-5a47-8d01-ddf9c953aec6

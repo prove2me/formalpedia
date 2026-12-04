@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8b.Thm_GlobalTheory_HWL_Rational_sat_range
 -- name    : GlobalTheory.HWL.Rational.sat_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:32.028053+00:00
 -- url     : https://prove2.me/theorems/ab8b0e31-c819-56b7-a6e9-d82c632c2768

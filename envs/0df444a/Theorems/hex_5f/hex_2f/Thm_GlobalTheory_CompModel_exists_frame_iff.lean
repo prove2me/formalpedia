@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2f.Thm_GlobalTheory_CompModel_exists_frame_iff
 -- name    : GlobalTheory.CompModel.exists_frame_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:49:20.268637+00:00
 -- url     : https://prove2.me/theorems/5f2f7b70-c38b-5a43-910d-3b46993c2bea

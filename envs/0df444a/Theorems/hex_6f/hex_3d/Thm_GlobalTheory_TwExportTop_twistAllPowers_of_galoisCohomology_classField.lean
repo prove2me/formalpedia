@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3d.Thm_GlobalTheory_TwExportTop_twistAllPowers_of_galoisCohomology_classField
 -- name    : GlobalTheory.TwExportTop.twistAllPowers_of_galoisCohomology_classField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:49:00.563212+00:00
 -- url     : https://prove2.me/theorems/6f3debe7-b7c2-53f9-92c0-01cf3f5153b7

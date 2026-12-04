@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_GlobalTheory_LeviCut_RankTwoProof_pow_succ_apply2
 -- name    : GlobalTheory.LeviCut.RankTwoProof.pow_succ_apply2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:28.707354+00:00
 -- url     : https://prove2.me/theorems/8b2ed741-adb6-53af-ac70-25c95a705bc9

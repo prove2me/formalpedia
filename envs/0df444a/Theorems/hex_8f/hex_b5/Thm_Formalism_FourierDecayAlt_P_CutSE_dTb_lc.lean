@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b5.Thm_Formalism_FourierDecayAlt_P_CutSE_dTb_lc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.dTb_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:21:12.162255+00:00
 -- url     : https://prove2.me/theorems/8fb56a0b-a615-547e-b98f-aeb3436edcf6

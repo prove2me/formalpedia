@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_82.Thm_GlobalTheory_PairingEv_mem_of_monomial_mem_of_tail_mem
 -- name    : GlobalTheory.PairingEv.mem_of_monomial_mem_of_tail_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:44.841995+00:00
 -- url     : https://prove2.me/theorems/2d82f67c-c30f-5a66-aee0-7efcf3d3f13b

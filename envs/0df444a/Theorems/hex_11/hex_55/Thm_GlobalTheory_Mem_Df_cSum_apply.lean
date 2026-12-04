@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_55.Thm_GlobalTheory_Mem_Df_cSum_apply
 -- name    : GlobalTheory.Mem.Df.cSum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:15.77267+00:00
 -- url     : https://prove2.me/theorems/1155f594-99f8-5200-9ecf-c824bafe91ad

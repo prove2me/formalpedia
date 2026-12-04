@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_37.Thm_GlobalTheory_RelGPoint_exists_coord_of_point
 -- name    : GlobalTheory.RelGPoint.exists_coord_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:27.078504+00:00
 -- url     : https://prove2.me/theorems/2037dea9-dfa6-5c13-9084-e822dcdc4946

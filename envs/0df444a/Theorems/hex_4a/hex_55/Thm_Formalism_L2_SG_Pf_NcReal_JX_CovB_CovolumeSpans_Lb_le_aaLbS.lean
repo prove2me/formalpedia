@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_Lb_le_aaLbS
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.CovolumeSpans.Lb_le_aaLbS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:27.893706+00:00
 -- url     : https://prove2.me/theorems/4a553c0f-8f5a-5120-b64c-f7a3798b9df5

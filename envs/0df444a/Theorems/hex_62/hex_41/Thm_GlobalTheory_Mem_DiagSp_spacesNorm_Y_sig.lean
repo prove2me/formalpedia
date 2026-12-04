@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_41.Thm_GlobalTheory_Mem_DiagSp_spacesNorm_Y_sig
 -- name    : GlobalTheory.Mem.DiagSp.spacesNorm_Y_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:34:53.9311+00:00
 -- url     : https://prove2.me/theorems/62416866-52cb-5e9a-9277-a655df9fc5a9

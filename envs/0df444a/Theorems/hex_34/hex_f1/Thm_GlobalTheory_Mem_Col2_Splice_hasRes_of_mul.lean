@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f1.Thm_GlobalTheory_Mem_Col2_Splice_hasRes_of_mul
 -- name    : GlobalTheory.Mem.Col2.Splice.hasRes_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:00:14.813439+00:00
 -- url     : https://prove2.me/theorems/34f10f33-5967-5ed0-8d2e-a1f9d7a00b1a

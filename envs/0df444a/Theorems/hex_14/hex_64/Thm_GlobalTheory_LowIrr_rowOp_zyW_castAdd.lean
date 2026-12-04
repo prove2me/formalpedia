@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_64.Thm_GlobalTheory_LowIrr_rowOp_zyW_castAdd
 -- name    : GlobalTheory.LowIrr.rowOp_zyW_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:31.765909+00:00
 -- url     : https://prove2.me/theorems/1464658b-4218-55ee-9930-ff6ebbacd774

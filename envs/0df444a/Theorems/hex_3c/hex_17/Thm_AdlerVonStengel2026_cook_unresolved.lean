@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_17.Thm_AdlerVonStengel2026_cook_unresolved
 -- name    : AdlerVonStengel2026.cook_unresolved
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:38:19.966553+00:00
 -- url     : https://prove2.me/theorems/3c174582-764d-5f18-8841-69fb456a1fde

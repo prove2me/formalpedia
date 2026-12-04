@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c1.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_SmoothLin_hasDerivAt_orbit_0821a176fb4e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_SmoothLin_hasDerivAt_orbit_0821a176fb4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:14.391471+00:00
 -- url     : https://prove2.me/theorems/65c100af-67e9-5c56-ade8-be4751307a3d

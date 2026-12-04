@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3f.Thm_GlobalTheory_TransferCompare_noCommonZero_iff_of_sec
 -- name    : GlobalTheory.TransferCompare.noCommonZero_iff_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:34:49.728705+00:00
 -- url     : https://prove2.me/theorems/433fa5cb-14c5-5b3f-86d3-91efc9936fcd

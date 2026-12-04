@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f2.Thm_GlobalTheory_ZH_SeriesAtPoint_main
 -- name    : GlobalTheory.ZH.SeriesAtPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:53:15.551385+00:00
 -- url     : https://prove2.me/theorems/8cf27daf-cd7f-5776-a17a-fa82ee00a077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_94.Thm_GlobalTheory_InertNbr_posPart_pos
 -- name    : GlobalTheory.InertNbr.posPart_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:20.401578+00:00
 -- url     : https://prove2.me/theorems/9194a119-08d6-5a84-8300-805dd2ea0cae

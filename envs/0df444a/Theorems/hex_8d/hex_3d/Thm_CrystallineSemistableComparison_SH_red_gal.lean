@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3d.Thm_CrystallineSemistableComparison_SH_red_gal
 -- name    : CrystallineSemistableComparison.SH.red_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:47:52.689111+00:00
 -- url     : https://prove2.me/theorems/8d3d2a8d-9408-5d7f-95b4-86b2daa6f430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f3.Thm_GlobalTheory_ZM_UnivProp_TBy_unique
 -- name    : GlobalTheory.ZM.UnivProp.TBy.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:13:40.13507+00:00
 -- url     : https://prove2.me/theorems/acf30c88-e51e-54ea-bcba-bdd444f97c63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c1.Thm_GlobalTheory_T_normalisedParabolicInduction_reindex_equiv
 -- name    : GlobalTheory.T.normalisedParabolicInduction_reindex_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:08.549587+00:00
 -- url     : https://prove2.me/theorems/c7c10ac3-33c8-539a-9f16-789741157f6c

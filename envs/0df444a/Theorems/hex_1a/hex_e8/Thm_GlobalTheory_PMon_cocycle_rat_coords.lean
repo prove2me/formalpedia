@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e8.Thm_GlobalTheory_PMon_cocycle_rat_coords
 -- name    : GlobalTheory.PMon.cocycle_rat_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:43.675844+00:00
 -- url     : https://prove2.me/theorems/1ae85fc8-03a3-58e0-a2f0-f415304d7822

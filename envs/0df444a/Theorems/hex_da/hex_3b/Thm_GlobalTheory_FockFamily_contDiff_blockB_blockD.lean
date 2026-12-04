@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_GlobalTheory_FockFamily_contDiff_blockB_blockD
 -- name    : GlobalTheory.FockFamily.contDiff_blockB_blockD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:06:29.385615+00:00
 -- url     : https://prove2.me/theorems/da3b6839-f7f8-5cc3-b6cc-b4a909f016d5

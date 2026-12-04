@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.UAut.lower_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T09:21:59.062607+00:00
+-- url     : https://prove2.me/submissions/190eab9b-6dcd-41f3-b3ba-567360afe065
+
+import Mathlib
+import Definitions.hex_17.hex_9d.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca
+import Definitions.hex_68.hex_22.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact
+import Definitions.hex_0f.hex_27.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LocallyCompactUnipFlag
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField MeasureTheory Matrix Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.AdelicU GlobalTheory.SiegelSet GlobalTheory.Mem.UnipCocompact
+open Formalism.UG (cT cT_mul cT_one)
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.UAut
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+  (σ : E →ₐ[F] E) {n : ℕ} (J : Matrix (Fin n) (Fin n) E) {r : ℕ}
+variable {σ J}
+namespace GlobalTheory.UAut
+theorem _root_.solution {C : Matrix (Fin n) (Fin r) E} {d : Fin r → ℕ} {m : Matrix (Fin n) (Fin n) (AF F ⊗[F] E)} :
+    (∀ i, ∃ a : Fin r → AF F ⊗[F] E, (∀ j, d i ≤ d j → a j = 0) ∧
+      m *ᵥ (fun k => inclR (F := F) (AF F) (C k i)) = adMat F C *ᵥ a) ↔
+    ∃ A : Matrix (Fin r) (Fin r) (AF F ⊗[F] E), (∀ j i, d i ≤ d j → A j i = 0) ∧ m * adMat F C = adMat F C * A := by
+  constructor
+  · intro h
+    choose a ha e using h
+    exact ⟨of fun j i => a i j, fun j i => ha i j, Matrix.ext fun k i => congrFun (e i) k⟩
+  · rintro ⟨A, hA, e⟩ i
+    exact ⟨fun j => A j i, fun j => hA j i, funext fun k => congrFun (congrFun e k) i⟩
+end GlobalTheory.UAut

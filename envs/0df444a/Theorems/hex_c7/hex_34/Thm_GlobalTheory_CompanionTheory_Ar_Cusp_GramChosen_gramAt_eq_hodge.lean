@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_34.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GramChosen_gramAt_eq_hodge
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GramChosen.gramAt_eq_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:17:06.210359+00:00
 -- url     : https://prove2.me/theorems/c73477a6-d705-5d87-b9a0-f94fccc5eba7

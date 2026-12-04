@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a6.Thm_GlobalTheory_PositivityModel_isNef_of_dim_le_zero
 -- name    : GlobalTheory.PositivityModel.isNef_of_dim_le_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:27.268877+00:00
 -- url     : https://prove2.me/theorems/75a65694-69ba-502d-80fa-b32435223c73

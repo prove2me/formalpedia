@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_de.Thm_GlobalTheory_EighthPowerFactor_exists_polAV_hypS_retract
 -- name    : GlobalTheory.EighthPowerFactor.exists_polAV_hypS_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:20:09.995146+00:00
 -- url     : https://prove2.me/theorems/b6de690c-5d1a-5bd0-823d-84faa4948bb3

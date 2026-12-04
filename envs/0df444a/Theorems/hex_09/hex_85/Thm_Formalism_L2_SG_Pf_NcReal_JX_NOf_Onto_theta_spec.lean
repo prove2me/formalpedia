@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_85.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Onto_theta_spec
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Onto.theta_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:11.538566+00:00
 -- url     : https://prove2.me/theorems/09850e98-bd88-5006-80d5-ec5e69fa0e09

@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.HarishChandraCharacterSU.harishChandraCharacters_SU_of_hypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T09:21:24.492871+00:00
+-- url     : https://prove2.me/submissions/f6edaab6-754a-44ca-9748-9df017c832c1
+
+import Mathlib
+import Definitions.hex_a2.hex_70.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter
+import Definitions.hex_16.hex_63.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IrreducibleUnitaryAdmissible
+import Definitions.hex_64.hex_38.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_KFiniteCoefficientsAnalytic
+import Definitions.hex_8e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CharacterRegularityFiniteLength
+import Definitions.hex_5e.hex_58.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacterSUTrivialTwo
+import Definitions.hex_e0.hex_c2.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeylIntegrationSum
+import Definitions.hex_22.hex_ec.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedCharacterVanishing
+import Definitions.hex_44.hex_a4.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_InducedAdmissibleFiniteLength
+import Definitions.hex_e6.hex_1a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesSUIff_172eced74ecd2d8f
+import Definitions.hex_de.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InducedCharacterSupportOfVanishing
+import Definitions.hex_30.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DiscreteSeriesClassification
+import Definitions.hex_e9.hex_58.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DiscreteSeriesCharacterOfParameter
+import Definitions.hex_ad.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HarishChandraCharactersOfInputs
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_5a.hex_01.Thm_GlobalTheory_DSSU_FromSU_discreteSeriesClassification_of_SU
+import Theorems.hex_cd.hex_06.Thm_GlobalTheory_DSUFromSU_discreteSeriesCharacterOfParameter
+import Theorems.hex_3f.hex_ae.Thm_GlobalTheory_HCChar_harishChandraCharacters_of_clauses
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.HarishChandraCharacterSU
+namespace GlobalTheory.HarishChandraCharacterSU
+theorem _root_.solution :
+    GlobalTheory.Published.IrreducibleUnitaryAdmissible → GlobalTheory.Published.KFiniteCoefficientsAnalytic →
+    GlobalTheory.Published.DiscreteSeriesSU → GlobalTheory.Published.CharacterRegularityFiniteLength →
+    GlobalTheory.Published.DiscreteSeriesCharacterSU → GlobalTheory.Published.WeylIntegrationSum →
+    GlobalTheory.Published.InducedCharacterVanishing → GlobalTheory.Published.InducedAdmissibleFiniteLength →
+    GlobalTheory.Published.HarishChandraCharacters :=
+  fun h1 h2 h3 h4 h5 h6 h7 h8 =>
+    GlobalTheory.HCChar.harishChandraCharacters_of_clauses h1 h2 (GlobalTheory.DSSU.FromSU.discreteSeriesClassification_of_SU h3) h4 (GlobalTheory.DSUFromSU.discreteSeriesCharacterOfParameter h5) h6 h7 h8
+end GlobalTheory.HarishChandraCharacterSU

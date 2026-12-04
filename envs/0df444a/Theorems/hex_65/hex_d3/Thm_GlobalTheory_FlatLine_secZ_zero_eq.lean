@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d3.Thm_GlobalTheory_FlatLine_secZ_zero_eq
 -- name    : GlobalTheory.FlatLine.secZ_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:21.003557+00:00
 -- url     : https://prove2.me/theorems/65d3374f-45e3-572d-9677-13cf12ce4445

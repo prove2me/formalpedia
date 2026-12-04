@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SublatticeDegree_full_92c76e05bdda
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SublatticeDegree_full_92c76e05bdda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:15:28.686647+00:00
 -- url     : https://prove2.me/theorems/eccd16b9-6678-5a8a-8319-a8ed4207c76c

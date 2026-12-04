@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6a.Thm_GlobalTheory_Mem_Th_isAdmissibleIntegralBasisChange_one
 -- name    : GlobalTheory.Mem.Th.isAdmissibleIntegralBasisChange_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:00.221651+00:00
 -- url     : https://prove2.me/theorems/db6a8102-face-5bac-9a3b-d23eb320928d

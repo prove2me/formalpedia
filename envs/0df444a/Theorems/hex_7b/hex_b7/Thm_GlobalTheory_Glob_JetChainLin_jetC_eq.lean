@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b7.Thm_GlobalTheory_Glob_JetChainLin_jetC_eq
 -- name    : GlobalTheory.Glob.JetChainLin.jetC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:02:39.503157+00:00
 -- url     : https://prove2.me/theorems/7bb753e5-5af2-5550-8cd9-5b3fdad4a0fb

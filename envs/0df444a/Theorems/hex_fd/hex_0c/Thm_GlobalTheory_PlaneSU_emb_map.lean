@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0c.Thm_GlobalTheory_PlaneSU_emb_map
 -- name    : GlobalTheory.PlaneSU.emb_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:26.142084+00:00
 -- url     : https://prove2.me/theorems/fd0c61e3-f436-5c61-9568-363389df1637

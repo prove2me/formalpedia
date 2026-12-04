@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6c.Thm_GlobalTheory_InertConvMul_conv_of
 -- name    : GlobalTheory.InertConvMul.conv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:11:04.811281+00:00
 -- url     : https://prove2.me/theorems/e16c98c8-8fd3-5301-8c1b-725368802bd9

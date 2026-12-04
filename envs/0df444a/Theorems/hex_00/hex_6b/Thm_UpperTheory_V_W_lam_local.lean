@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_UpperTheory_V_W_lam_local
 -- name    : UpperTheory.V.W.lam_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:46.681879+00:00
 -- url     : https://prove2.me/theorems/006b806f-3a49-54c6-967f-b753a1f0673f

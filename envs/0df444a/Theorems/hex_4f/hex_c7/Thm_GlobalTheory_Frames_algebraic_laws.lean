@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c7.Thm_GlobalTheory_Frames_algebraic_laws
 -- name    : GlobalTheory.Frames.algebraic_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:34:54.885116+00:00
 -- url     : https://prove2.me/theorems/4fc76409-0581-5240-b62a-cdae8cb41c38

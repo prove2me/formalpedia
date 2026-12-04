@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_66.Thm_GlobalTheory_ArcCM_cfOf_linear_and_degree
 -- name    : GlobalTheory.ArcCM.cfOf_linear_and_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:48:40.083623+00:00
 -- url     : https://prove2.me/theorems/89660be4-22e6-5eaa-9bb1-17b96d4cbdc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_02.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_sum_comb
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.sum_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:41.639119+00:00
 -- url     : https://prove2.me/theorems/b602d1e7-e32e-5d09-9028-04ecc25fd5b7

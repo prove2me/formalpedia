@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2d.Thm_GlobalTheory_InvariantLift_u_mul_mem
 -- name    : GlobalTheory.InvariantLift.u_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:14:20.772484+00:00
 -- url     : https://prove2.me/theorems/8d2d4615-1295-5aaf-a768-6c5040531225

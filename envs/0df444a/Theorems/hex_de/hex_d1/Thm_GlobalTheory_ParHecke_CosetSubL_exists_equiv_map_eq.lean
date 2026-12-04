@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d1.Thm_GlobalTheory_ParHecke_CosetSubL_exists_equiv_map_eq
 -- name    : GlobalTheory.ParHecke.CosetSubL.exists_equiv_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:47.970045+00:00
 -- url     : https://prove2.me/theorems/ded12c86-73b2-5d41-977c-010f883dbd1b

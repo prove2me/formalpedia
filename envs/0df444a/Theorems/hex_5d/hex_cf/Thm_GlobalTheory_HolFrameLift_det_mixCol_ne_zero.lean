@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_HolFrameLift_det_mixCol_ne_zero
 -- name    : GlobalTheory.HolFrameLift.det_mixCol_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:48.679777+00:00
 -- url     : https://prove2.me/theorems/5dcf8d04-c40f-535a-8f79-dff5fd030fb6

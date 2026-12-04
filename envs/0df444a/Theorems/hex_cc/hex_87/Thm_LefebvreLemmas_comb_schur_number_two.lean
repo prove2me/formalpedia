@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_LefebvreLemmas_comb_schur_number_two
 -- name    : LefebvreLemmas.comb_schur_number_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:45.222957+00:00
 -- url     : https://prove2.me/theorems/cc87c5c3-6883-5bfb-89f6-deb2b6eebb2b

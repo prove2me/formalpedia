@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b5.Thm_GlobalTheory_GeomFrobChar_charpoly_geomFrob
 -- name    : GlobalTheory.GeomFrobChar.charpoly_geomFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:27.179151+00:00
 -- url     : https://prove2.me/theorems/3eb57748-30b8-56f7-a8a8-a290c4d3f2e0

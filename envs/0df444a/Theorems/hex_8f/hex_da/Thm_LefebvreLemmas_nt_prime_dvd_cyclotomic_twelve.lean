@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_da.Thm_LefebvreLemmas_nt_prime_dvd_cyclotomic_twelve
 -- name    : LefebvreLemmas.nt_prime_dvd_cyclotomic_twelve
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:48:58.108801+00:00
 -- url     : https://prove2.me/theorems/8fdabea7-b3d2-573e-b65c-c4aff190b06d

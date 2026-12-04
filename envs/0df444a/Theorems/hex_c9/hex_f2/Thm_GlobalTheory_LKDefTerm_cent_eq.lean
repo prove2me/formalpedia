@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f2.Thm_GlobalTheory_LKDefTerm_cent_eq
 -- name    : GlobalTheory.LKDefTerm.cent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:13.783478+00:00
 -- url     : https://prove2.me/theorems/c9f2dd37-a2d6-59c3-bff0-10f4af8e0338

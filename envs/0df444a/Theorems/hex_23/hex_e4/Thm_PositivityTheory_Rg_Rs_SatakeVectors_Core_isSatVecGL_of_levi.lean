@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e4.Thm_PositivityTheory_Rg_Rs_SatakeVectors_Core_isSatVecGL_of_levi
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.Core.isSatVecGL_of_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:49.195412+00:00
 -- url     : https://prove2.me/theorems/23e4ae0b-557b-5842-9a54-f4c3c3cfe832

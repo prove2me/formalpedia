@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e7.Thm_P2M_GlobalTheory_ProdSubquot_prod__exact_right_d4be5d6742fb
 -- name    : P2M_GlobalTheory_ProdSubquot_prod__exact_right_d4be5d6742fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:26.815481+00:00
 -- url     : https://prove2.me/theorems/9ee76174-06cd-56eb-8432-bf5192859d79

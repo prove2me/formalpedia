@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_94.Thm_GlobalTheory_GoodChartExt_split_of_pullback
 -- name    : GlobalTheory.GoodChartExt.split_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:55.803785+00:00
 -- url     : https://prove2.me/theorems/2894c184-7144-510b-b8e8-8af9b378f66a

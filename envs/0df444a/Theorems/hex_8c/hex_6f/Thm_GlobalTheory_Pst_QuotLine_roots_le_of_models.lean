@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_GlobalTheory_Pst_QuotLine_roots_le_of_models
 -- name    : GlobalTheory.Pst.QuotLine.roots_le_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:03:42.528485+00:00
 -- url     : https://prove2.me/theorems/8c6f3010-c562-5a08-8509-273c1fa9fbdb

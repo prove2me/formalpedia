@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_DiffL_isDiff_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.DiffL.isDiff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:47:31.699201+00:00
 -- url     : https://prove2.me/theorems/b62e4160-e38e-5942-b460-e8b0752a62d3

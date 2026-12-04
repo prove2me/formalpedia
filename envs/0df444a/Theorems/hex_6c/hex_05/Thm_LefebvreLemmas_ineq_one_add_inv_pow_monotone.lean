@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_LefebvreLemmas_ineq_one_add_inv_pow_monotone
 -- name    : LefebvreLemmas.ineq_one_add_inv_pow_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:05.272831+00:00
 -- url     : https://prove2.me/theorems/6c051e9f-662f-58c5-95ab-d3ba17d350d6

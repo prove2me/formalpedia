@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_70.Thm_GlobalTheory_AdIsomImage_finE_unitary
 -- name    : GlobalTheory.AdIsomImage.finE_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:51:52.109163+00:00
 -- url     : https://prove2.me/theorems/0b70360d-b285-55a5-a801-e987aea01cf5

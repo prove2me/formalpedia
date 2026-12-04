@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e7.Thm_GlobalTheory_PMon_Extract_mul_mem_sub
 -- name    : GlobalTheory.PMon.Extract.mul_mem_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:27.081675+00:00
 -- url     : https://prove2.me/theorems/2be7a726-56d9-520e-8ba3-efe8a4e5502c

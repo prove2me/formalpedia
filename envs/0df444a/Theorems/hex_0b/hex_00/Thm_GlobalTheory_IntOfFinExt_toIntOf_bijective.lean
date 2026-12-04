@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_00.Thm_GlobalTheory_IntOfFinExt_toIntOf_bijective
 -- name    : GlobalTheory.IntOfFinExt.toIntOf_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:34.549159+00:00
 -- url     : https://prove2.me/theorems/0b00dc2a-d6b9-5295-af85-31c6389561d5

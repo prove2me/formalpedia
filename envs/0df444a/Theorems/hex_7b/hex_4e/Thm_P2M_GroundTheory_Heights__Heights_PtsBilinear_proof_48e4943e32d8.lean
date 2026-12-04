@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4e.Thm_P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8
 -- name    : P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:41:37.244658+00:00
 -- url     : https://prove2.me/theorems/7b4efb37-c47b-5ee5-8ac4-30d3201f9f2d

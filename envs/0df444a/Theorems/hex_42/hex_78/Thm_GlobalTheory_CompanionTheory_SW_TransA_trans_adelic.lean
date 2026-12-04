@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_78.Thm_GlobalTheory_CompanionTheory_SW_TransA_trans_adelic
 -- name    : GlobalTheory.CompanionTheory.SW.TransA.trans_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:13:47.032936+00:00
 -- url     : https://prove2.me/theorems/427886a9-3db0-5244-975d-5f8108320381

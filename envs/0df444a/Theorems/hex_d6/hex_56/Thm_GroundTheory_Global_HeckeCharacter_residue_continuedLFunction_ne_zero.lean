@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_56.Thm_GroundTheory_Global_HeckeCharacter_residue_continuedLFunction_ne_zero
 -- name    : GroundTheory.Global.HeckeCharacter.residue_continuedLFunction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:58.005539+00:00
 -- url     : https://prove2.me/theorems/d656e52b-0232-56a7-ad11-7b08c1c8254f

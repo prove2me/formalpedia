@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_40.Thm_GlobalTheory_KeyFormulaCompare_tangent_bijective
 -- name    : GlobalTheory.KeyFormulaCompare.tangent_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:30:26.825907+00:00
 -- url     : https://prove2.me/theorems/6f40f470-94b1-5258-bc1f-23915faf39a8

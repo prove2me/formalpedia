@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8a.Thm_GlobalTheory_LeviFibre_contDiffAt_two_of_eventually
 -- name    : GlobalTheory.LeviFibre.contDiffAt_two_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:34.171486+00:00
 -- url     : https://prove2.me/theorems/d68a13c7-80f9-5f5c-88d2-b7af78885fc6

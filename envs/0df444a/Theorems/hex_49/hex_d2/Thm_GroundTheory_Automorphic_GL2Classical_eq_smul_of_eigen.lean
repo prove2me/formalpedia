@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d2.Thm_GroundTheory_Automorphic_GL2Classical_eq_smul_of_eigen
 -- name    : GroundTheory.Automorphic.GL2Classical.eq_smul_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:22.536376+00:00
 -- url     : https://prove2.me/theorems/49d25582-d17d-5061-a9e7-9156d7012ec3

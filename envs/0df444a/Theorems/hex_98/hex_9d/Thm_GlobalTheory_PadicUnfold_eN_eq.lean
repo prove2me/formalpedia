@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9d.Thm_GlobalTheory_PadicUnfold_eN_eq
 -- name    : GlobalTheory.PadicUnfold.eN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:24.126631+00:00
 -- url     : https://prove2.me/theorems/989d030a-a7ac-5897-9283-51de28e1fec3

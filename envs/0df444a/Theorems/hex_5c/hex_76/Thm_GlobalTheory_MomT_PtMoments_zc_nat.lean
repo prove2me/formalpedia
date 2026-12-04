@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_76.Thm_GlobalTheory_MomT_PtMoments_zc_nat
 -- name    : GlobalTheory.MomT.PtMoments.zc_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:48.19171+00:00
 -- url     : https://prove2.me/theorems/5c763129-09d5-5f22-b738-92600f5b8529

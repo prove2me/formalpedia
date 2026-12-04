@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d1.Thm_GlobalTheory_T_uniformisation_torsion_maps_compatible_in_level
 -- name    : GlobalTheory.T.uniformisation_torsion_maps_compatible_in_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:57:01.946581+00:00
 -- url     : https://prove2.me/theorems/19d1aec0-fc4d-53e0-997b-42af8a8c545a

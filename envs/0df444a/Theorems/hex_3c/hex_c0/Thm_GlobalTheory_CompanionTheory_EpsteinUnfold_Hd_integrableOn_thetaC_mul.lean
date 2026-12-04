@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c0.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_integrableOn_thetaC_mul
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.integrableOn_thetaC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:53:32.725097+00:00
 -- url     : https://prove2.me/theorems/3cc08c26-2442-57f6-9e05-066fdd7e49b7

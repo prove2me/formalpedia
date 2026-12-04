@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e5.Thm_LefebvreLemmas_alg_periodic_poly_const
 -- name    : LefebvreLemmas.alg_periodic_poly_const
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.466485+00:00
 -- url     : https://prove2.me/theorems/ede55ccc-1c6d-5c70-a219-7c6fd7d6153d

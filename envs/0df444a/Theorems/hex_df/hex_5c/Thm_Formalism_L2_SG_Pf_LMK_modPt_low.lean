@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_Formalism_L2_SG_Pf_LMK_modPt_low
 -- name    : Formalism.L2.SG.Pf.LMK.modPt_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:54.164747+00:00
 -- url     : https://prove2.me/theorems/df5c404a-fc80-50f8-ae82-2ce44d3e4e62

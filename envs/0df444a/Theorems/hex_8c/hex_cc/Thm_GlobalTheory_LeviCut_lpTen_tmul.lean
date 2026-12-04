@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cc.Thm_GlobalTheory_LeviCut_lpTen_tmul
 -- name    : GlobalTheory.LeviCut.lpTen_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:42.842276+00:00
 -- url     : https://prove2.me/theorems/8ccc9d6a-e638-5842-ae9d-d9596af52685

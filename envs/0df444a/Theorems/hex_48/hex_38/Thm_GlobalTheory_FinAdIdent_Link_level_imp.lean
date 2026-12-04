@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_GlobalTheory_FinAdIdent_Link_level_imp
 -- name    : GlobalTheory.FinAdIdent.Link.level_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:46.033146+00:00
 -- url     : https://prove2.me/theorems/4838fa9c-f69c-54d1-a973-76efcecd44c7

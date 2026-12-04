@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_77.Thm_Formalism_L2_SG_Pf_Cnt_R3_backward
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.backward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:24.441821+00:00
 -- url     : https://prove2.me/theorems/9777e91a-1945-5935-b14d-1fd59ca4cc93

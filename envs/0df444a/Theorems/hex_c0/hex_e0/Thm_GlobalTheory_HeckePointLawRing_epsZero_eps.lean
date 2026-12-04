@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e0.Thm_GlobalTheory_HeckePointLawRing_epsZero_eps
 -- name    : GlobalTheory.HeckePointLawRing.epsZero_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:45:48.890042+00:00
 -- url     : https://prove2.me/theorems/c0e0c95e-888c-5dfe-9e50-bc916ada9343

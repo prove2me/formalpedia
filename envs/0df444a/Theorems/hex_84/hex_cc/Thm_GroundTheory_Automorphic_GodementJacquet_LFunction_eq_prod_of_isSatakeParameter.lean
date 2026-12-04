@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cc.Thm_GroundTheory_Automorphic_GodementJacquet_LFunction_eq_prod_of_isSatakeParameter
 -- name    : GroundTheory.Automorphic.GodementJacquet.LFunction_eq_prod_of_isSatakeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:40.713147+00:00
 -- url     : https://prove2.me/theorems/84cc51af-fef9-56f4-9e25-bc10e84171bd

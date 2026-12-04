@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ad.Thm_Formalism_L2_SG_Pf_LocUnramB_isLoU_mul
 -- name    : Formalism.L2.SG.Pf.LocUnramB.isLoU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:05.792256+00:00
 -- url     : https://prove2.me/theorems/e8ad9899-a5a7-520a-bc4c-58e118923f5c

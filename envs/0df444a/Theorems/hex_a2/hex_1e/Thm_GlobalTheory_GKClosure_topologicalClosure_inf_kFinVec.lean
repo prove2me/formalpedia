@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1e.Thm_GlobalTheory_GKClosure_topologicalClosure_inf_kFinVec
 -- name    : GlobalTheory.GKClosure.topologicalClosure_inf_kFinVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:51.15458+00:00
 -- url     : https://prove2.me/theorems/a21ed529-87fe-5ad1-9c0d-fbe6013a757f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d6.Thm_PositivityTheory_Gud_Symm_Pf_conj_side
 -- name    : PositivityTheory.Gud.Symm.Pf.conj_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:19.107558+00:00
 -- url     : https://prove2.me/theorems/69d64f8f-086b-5716-b1ee-665a173fe0b4

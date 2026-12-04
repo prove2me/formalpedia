@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_df.Thm_GlobalTheory_BKLim_exists_zl_span_lattice_reads
 -- name    : GlobalTheory.BKLim.exists_zl_span_lattice_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:16.3164+00:00
 -- url     : https://prove2.me/theorems/0ddfeb85-7694-528f-875d-4de467c18870

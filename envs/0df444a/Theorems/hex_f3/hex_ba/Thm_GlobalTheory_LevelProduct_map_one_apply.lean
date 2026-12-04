@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ba.Thm_GlobalTheory_LevelProduct_map_one_apply
 -- name    : GlobalTheory.LevelProduct.map_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:48.569784+00:00
 -- url     : https://prove2.me/theorems/f3ba1c43-1301-5bea-bdc8-6d415843645b

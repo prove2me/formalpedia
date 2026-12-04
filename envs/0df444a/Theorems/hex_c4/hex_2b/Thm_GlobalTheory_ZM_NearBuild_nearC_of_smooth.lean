@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2b.Thm_GlobalTheory_ZM_NearBuild_nearC_of_smooth
 -- name    : GlobalTheory.ZM.NearBuild.nearC_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:54:18.427757+00:00
 -- url     : https://prove2.me/theorems/c42bb4ee-bacd-50dc-8676-9696ab179150

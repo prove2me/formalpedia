@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5e.Thm_GlobalTheory_TransPullCompare_isTranslatedPull_iff
 -- name    : GlobalTheory.TransPullCompare.isTranslatedPull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:14.190854+00:00
 -- url     : https://prove2.me/theorems/1b5eda2b-7969-5ab1-bc8e-5dc9dcdcd594

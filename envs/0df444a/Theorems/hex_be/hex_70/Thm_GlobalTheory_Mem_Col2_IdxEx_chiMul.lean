@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_70.Thm_GlobalTheory_Mem_Col2_IdxEx_chiMul
 -- name    : GlobalTheory.Mem.Col2.IdxEx.chiMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:53.95569+00:00
 -- url     : https://prove2.me/theorems/be7017ca-03be-54e4-bb43-470dfe5ef371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8c.Thm_GlobalTheory_NonDominant_evR_weight
 -- name    : GlobalTheory.NonDominant.evR_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:41.62917+00:00
 -- url     : https://prove2.me/theorems/458c0c66-b690-5be0-b617-847efbbc53e7

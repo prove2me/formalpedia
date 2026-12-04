@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8d.Thm_GlobalTheory_IsoTriv_actSt
 -- name    : GlobalTheory.IsoTriv.actSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:17.908792+00:00
 -- url     : https://prove2.me/theorems/498d8ba7-ba54-5faa-971f-72e9346e2afe

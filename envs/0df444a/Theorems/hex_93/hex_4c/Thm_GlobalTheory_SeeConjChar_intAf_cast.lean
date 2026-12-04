@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4c.Thm_GlobalTheory_SeeConjChar_intAf_cast
 -- name    : GlobalTheory.SeeConjChar.intAf_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:36:43.690476+00:00
 -- url     : https://prove2.me/theorems/934c184c-b64a-5744-b538-3a487dded92e

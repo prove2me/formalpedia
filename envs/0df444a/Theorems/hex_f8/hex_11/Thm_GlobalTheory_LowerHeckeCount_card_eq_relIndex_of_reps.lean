@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_GlobalTheory_LowerHeckeCount_card_eq_relIndex_of_reps
 -- name    : GlobalTheory.LowerHeckeCount.card_eq_relIndex_of_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:13.20294+00:00
 -- url     : https://prove2.me/theorems/f81164e6-e8ae-5106-ac87-b67da7333d3d

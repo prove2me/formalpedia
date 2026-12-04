@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a2.Thm_GlobalTheory_CompanionTheory_FirstChernComparison_main
 -- name    : GlobalTheory.CompanionTheory.FirstChernComparison.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:31:19.697885+00:00
 -- url     : https://prove2.me/theorems/dfa28722-ffbf-5d2b-9a47-f982c10308c3

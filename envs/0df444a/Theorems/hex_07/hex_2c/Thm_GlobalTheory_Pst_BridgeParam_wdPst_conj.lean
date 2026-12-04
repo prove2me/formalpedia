@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2c.Thm_GlobalTheory_Pst_BridgeParam_wdPst_conj
 -- name    : GlobalTheory.Pst.BridgeParam.wdPst_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:30.545478+00:00
 -- url     : https://prove2.me/theorems/072c5dda-72cb-5610-8e75-3728d202ee8e

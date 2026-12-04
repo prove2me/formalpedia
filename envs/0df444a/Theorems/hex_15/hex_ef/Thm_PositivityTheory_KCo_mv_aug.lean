@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ef.Thm_PositivityTheory_KCo_mv_aug
 -- name    : PositivityTheory.KCo.mv_aug
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:56:07.919251+00:00
 -- url     : https://prove2.me/theorems/15efeb14-d6b5-521c-b4ab-9fdbef8f3573

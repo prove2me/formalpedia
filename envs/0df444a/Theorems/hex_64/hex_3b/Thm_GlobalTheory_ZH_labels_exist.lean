@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3b.Thm_GlobalTheory_ZH_labels_exist
 -- name    : GlobalTheory.ZH.labels_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:36.072169+00:00
 -- url     : https://prove2.me/theorems/643b1562-824a-5fc7-92ec-7be026ec8a21

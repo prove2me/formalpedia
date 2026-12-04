@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4a.Thm_GlobalTheory_HolDict_FrameDom_isOpen_frDom
 -- name    : GlobalTheory.HolDict.FrameDom.isOpen_frDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:38.689353+00:00
 -- url     : https://prove2.me/theorems/db4a7acf-39dd-5483-9679-4f24f9dcabf9

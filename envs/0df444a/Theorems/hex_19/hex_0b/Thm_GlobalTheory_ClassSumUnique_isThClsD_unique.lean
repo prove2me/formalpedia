@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0b.Thm_GlobalTheory_ClassSumUnique_isThClsD_unique
 -- name    : GlobalTheory.ClassSumUnique.isThClsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:26.84427+00:00
 -- url     : https://prove2.me/theorems/190ba73b-a0df-5730-9cd1-036b186bacc0

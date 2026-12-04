@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ce.Thm_GlobalTheory_HolFrameLift_mix_inv_row_eq
 -- name    : GlobalTheory.HolFrameLift.mix_inv_row_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:39:18.11904+00:00
 -- url     : https://prove2.me/theorems/27ce0861-b1b5-584f-831b-f53d8bba7225

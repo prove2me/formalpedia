@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6f.Thm_GlobalTheory_CovPull_frBor_down
 -- name    : GlobalTheory.CovPull.frBor_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:39.336521+00:00
 -- url     : https://prove2.me/theorems/cd6f524d-c3b4-55f3-8eda-8efc3195582c

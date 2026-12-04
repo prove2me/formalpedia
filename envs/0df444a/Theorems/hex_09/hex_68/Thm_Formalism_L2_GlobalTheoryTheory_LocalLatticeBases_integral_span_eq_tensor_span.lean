@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_integral_span_eq_tensor_span
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.integral_span_eq_tensor_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:47.760593+00:00
 -- url     : https://prove2.me/theorems/0968b280-0ee8-5f18-bffd-5e3af1b203b3

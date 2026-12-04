@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4e.Thm_GlobalTheory_HyodoOrth_actVB_one
 -- name    : GlobalTheory.HyodoOrth.actVB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:46.469092+00:00
 -- url     : https://prove2.me/theorems/6f4eda34-540f-5245-a041-4ee07c768ef7

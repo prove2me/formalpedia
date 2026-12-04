@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8f.Thm_GlobalTheory_FockIsotypic_fis_fockSubst_of_unitary
 -- name    : GlobalTheory.FockIsotypic.fis_fockSubst_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:18.14588+00:00
 -- url     : https://prove2.me/theorems/9b8fa6c0-fab8-565e-8ed7-11422f4e6b4c

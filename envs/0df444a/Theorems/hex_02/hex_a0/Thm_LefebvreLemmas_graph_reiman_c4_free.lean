@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a0.Thm_LefebvreLemmas_graph_reiman_c4_free
 -- name    : LefebvreLemmas.graph_reiman_c4_free
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:43.033215+00:00
 -- url     : https://prove2.me/theorems/02a0e673-504e-5f9e-b9c4-48cb765f5e07

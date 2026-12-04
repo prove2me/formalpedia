@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0e.Thm_GlobalTheory_LevelRigid_exists_gen_congr
 -- name    : GlobalTheory.LevelRigid.exists_gen_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:36.256585+00:00
 -- url     : https://prove2.me/theorems/b20e3262-45c9-5cfd-9c9e-83e79d54eb5d

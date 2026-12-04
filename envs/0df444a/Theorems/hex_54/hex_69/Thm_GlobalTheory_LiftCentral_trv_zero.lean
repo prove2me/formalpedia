@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_69.Thm_GlobalTheory_LiftCentral_trv_zero
 -- name    : GlobalTheory.LiftCentral.trv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:22.558581+00:00
 -- url     : https://prove2.me/theorems/54693122-506d-52a1-9174-b081ea643eee

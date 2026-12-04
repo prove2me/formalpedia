@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e4.Thm_GlobalTheory_IsPsEff_exists_of_dual
 -- name    : GlobalTheory.IsPsEff.exists_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:06.376568+00:00
 -- url     : https://prove2.me/theorems/c6e43a8d-5df7-5fcc-87ce-af100be48993

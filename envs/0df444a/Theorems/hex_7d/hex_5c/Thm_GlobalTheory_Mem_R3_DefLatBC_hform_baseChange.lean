@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5c.Thm_GlobalTheory_Mem_R3_DefLatBC_hform_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.hform_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:39.099902+00:00
 -- url     : https://prove2.me/theorems/7d5c2bdf-5c34-578e-8bbf-b6d9a231de16

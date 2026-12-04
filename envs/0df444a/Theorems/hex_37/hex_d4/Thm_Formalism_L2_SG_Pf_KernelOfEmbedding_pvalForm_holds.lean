@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d4.Thm_Formalism_L2_SG_Pf_KernelOfEmbedding_pvalForm_holds
 -- name    : Formalism.L2.SG.Pf.KernelOfEmbedding.pvalForm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:40.458815+00:00
 -- url     : https://prove2.me/theorems/37d43bb5-54e1-5c36-9df2-f0799835cd2c

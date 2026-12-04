@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f4.Thm_Formalism_L2_SG_Pf_Cnt_mmInt_of_EZ
 -- name    : Formalism.L2.SG.Pf.Cnt.mmInt_of_EZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:36:57.03308+00:00
 -- url     : https://prove2.me/theorems/b5f4b480-f7b6-529f-a520-3285ec7a8b9b

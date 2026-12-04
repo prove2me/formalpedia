@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_92.Thm_GlobalTheory_Mem_Col2_TC_StdP_unique
 -- name    : GlobalTheory.Mem.Col2.TC.StdP.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:17.658487+00:00
 -- url     : https://prove2.me/theorems/5492e9e2-8f2a-5b50-9550-bd95d810920c

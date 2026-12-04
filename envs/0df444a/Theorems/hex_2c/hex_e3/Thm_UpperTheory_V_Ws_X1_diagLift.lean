@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e3.Thm_UpperTheory_V_Ws_X1_diagLift
 -- name    : UpperTheory.V.Ws.X1.diagLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:17.412952+00:00
 -- url     : https://prove2.me/theorems/2ce3d5f0-b6c2-53bf-a29c-8d76930d8ab5

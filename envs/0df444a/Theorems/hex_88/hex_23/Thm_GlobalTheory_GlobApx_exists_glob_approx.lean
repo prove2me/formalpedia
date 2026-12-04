@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_23.Thm_GlobalTheory_GlobApx_exists_glob_approx
 -- name    : GlobalTheory.GlobApx.exists_glob_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:06:49.84923+00:00
 -- url     : https://prove2.me/theorems/8823ac2d-ea24-5349-8aec-165264fae6e2

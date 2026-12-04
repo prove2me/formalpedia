@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_GlobalTheory_Deep_ptBound_and_farBound_and_decGap
 -- name    : GlobalTheory.Deep.ptBound_and_farBound_and_decGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:39:58.190905+00:00
 -- url     : https://prove2.me/theorems/181553ba-3b5d-5979-ae39-217011284258

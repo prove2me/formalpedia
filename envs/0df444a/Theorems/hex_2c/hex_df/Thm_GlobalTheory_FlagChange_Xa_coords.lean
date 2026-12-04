@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_df.Thm_GlobalTheory_FlagChange_Xa_coords
 -- name    : GlobalTheory.FlagChange.Xa_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:24:52.328811+00:00
 -- url     : https://prove2.me/theorems/2cdfc587-b410-5253-9ac0-1ea310180100

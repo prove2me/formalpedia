@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f2.Thm_GlobalTheory_AdTh_Fock_pureTensorO_zero_eq_thP
 -- name    : GlobalTheory.AdTh.Fock.pureTensorO_zero_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:52:54.591085+00:00
 -- url     : https://prove2.me/theorems/e3f23ac1-a44f-5f07-8729-cb15c3d0c9f3

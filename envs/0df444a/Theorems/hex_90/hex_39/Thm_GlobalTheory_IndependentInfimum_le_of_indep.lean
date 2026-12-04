@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_39.Thm_GlobalTheory_IndependentInfimum_le_of_indep
 -- name    : GlobalTheory.IndependentInfimum.le_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:01.81841+00:00
 -- url     : https://prove2.me/theorems/903937c2-8440-5fa7-bbee-8c9a22a06f37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_dc.Thm_GlobalTheory_HoweTrivial_trivial_irreducible
 -- name    : GlobalTheory.HoweTrivial.trivial_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:03.378959+00:00
 -- url     : https://prove2.me/theorems/c4dc7bae-24db-5371-af1c-61fae340c902

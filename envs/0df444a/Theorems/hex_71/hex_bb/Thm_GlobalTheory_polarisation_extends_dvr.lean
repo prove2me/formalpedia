@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bb.Thm_GlobalTheory_polarisation_extends_dvr
 -- name    : GlobalTheory.polarisation_extends_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:54.248157+00:00
 -- url     : https://prove2.me/theorems/71bba35a-513d-5eeb-9656-9d4289f6e7c4

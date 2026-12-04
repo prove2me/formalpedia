@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_02.Thm_Formalism_FourierDecayAlt_P_CutSE_sq_add_le_two
 -- name    : Formalism.FourierDecayAlt.P.CutSE.sq_add_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:22.155477+00:00
 -- url     : https://prove2.me/theorems/3f02272d-bac2-5a7a-ba91-f6b5b6115e94

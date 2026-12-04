@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_GlobalTheory_BrCompare_pTilde_eq
 -- name    : GlobalTheory.BrCompare.pTilde_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:46:53.68481+00:00
 -- url     : https://prove2.me/theorems/a2b29e70-e69e-587d-9d86-0bb3182eb174

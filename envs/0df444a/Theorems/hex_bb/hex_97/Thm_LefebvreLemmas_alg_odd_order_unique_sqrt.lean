@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_97.Thm_LefebvreLemmas_alg_odd_order_unique_sqrt
 -- name    : LefebvreLemmas.alg_odd_order_unique_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.49633+00:00
 -- url     : https://prove2.me/theorems/bb97d4a5-8802-5ec0-9665-5c31c459513f

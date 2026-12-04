@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_71.Thm_PositivityTheory_SiegelWeilFormula_Aeis_isCompact_K_w
 -- name    : PositivityTheory.SiegelWeilFormula.Aeis.isCompact_K_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:56.267576+00:00
 -- url     : https://prove2.me/theorems/8d711f2c-b8dd-591a-8f60-455df93f1c1e

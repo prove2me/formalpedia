@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f6.Thm_GlobalTheory_T_exists_normalized_symmetric_ample_lb
 -- name    : GlobalTheory.T.exists_normalized_symmetric_ample_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:24.87318+00:00
 -- url     : https://prove2.me/theorems/f8f6e74e-385e-5d5d-ae9b-687c86dd24b2

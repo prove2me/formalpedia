@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0c.Thm_Formalism_L2_GenusGluing_Gen_exists_norm_one
 -- name    : Formalism.L2.GenusGluing.Gen.exists_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:43.936465+00:00
 -- url     : https://prove2.me/theorems/bc0c6afb-0666-5c55-a5c6-98e708cd12db

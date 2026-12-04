@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4d.Thm_LefebvreLemmas_alg_cube_eq_self_ring_comm
 -- name    : LefebvreLemmas.alg_cube_eq_self_ring_comm
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.361211+00:00
 -- url     : https://prove2.me/theorems/684d0673-b0f2-5f0c-8d26-cd9d91f6a9ff

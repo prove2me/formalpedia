@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9d.Thm_GlobalTheory_Reg_compSplit_and_genValInj
 -- name    : GlobalTheory.Reg.compSplit_and_genValInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:30.17235+00:00
 -- url     : https://prove2.me/theorems/5d9d24c0-4437-55ca-9bb6-2dbb3f2bd523

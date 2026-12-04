@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_jump6_B_original_positive_clock_stopped_signed_Ito_infinite_activity_source
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-21T18:36:34.809251+00:00
 -- url     : https://prove2.me/submissions/e6044914-105d-4314-83e0-c66c332f43c5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_46.hex_42.Thm_AvramDividend_Classical_avram_jump6_B_infinite_activity_expected_positive_clock_reward_budget
 import Theorems.hex_c5.hex_84.Thm_AvramDividend_Classical_avram_jump6_B_event_expected_budget_supports_centered_ae

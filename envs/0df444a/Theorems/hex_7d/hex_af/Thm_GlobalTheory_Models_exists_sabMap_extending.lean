@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_af.Thm_GlobalTheory_Models_exists_sabMap_extending
 -- name    : GlobalTheory.Models.exists_sabMap_extending
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:46:08.654152+00:00
 -- url     : https://prove2.me/theorems/7daf4dea-04db-56e0-af23-a702b7b78ff7

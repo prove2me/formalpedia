@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2c.Thm_GlobalTheory_DefiniteBC_baseChangeDefinite_at
 -- name    : GlobalTheory.DefiniteBC.baseChangeDefinite_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:06:33.85823+00:00
 -- url     : https://prove2.me/theorems/102c7881-d7e9-54d1-b45f-67c1297211ca

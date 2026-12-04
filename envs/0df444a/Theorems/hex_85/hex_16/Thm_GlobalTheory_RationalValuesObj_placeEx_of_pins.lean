@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_16.Thm_GlobalTheory_RationalValuesObj_placeEx_of_pins
 -- name    : GlobalTheory.RationalValuesObj.placeEx_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:11.914629+00:00
 -- url     : https://prove2.me/theorems/851656d5-3f52-5906-9a69-89791788309d

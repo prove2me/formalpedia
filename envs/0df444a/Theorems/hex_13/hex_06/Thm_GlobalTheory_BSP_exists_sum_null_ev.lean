@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_06.Thm_GlobalTheory_BSP_exists_sum_null_ev
 -- name    : GlobalTheory.BSP.exists_sum_null_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:19:09.204482+00:00
 -- url     : https://prove2.me/theorems/1306f855-e637-506d-aa13-8e205a044a56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8b.Thm_GlobalTheory_LatVacSign_mem_fixGroup
 -- name    : GlobalTheory.LatVacSign.mem_fixGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:59.671483+00:00
 -- url     : https://prove2.me/theorems/ee8b9a64-1d4d-505e-9bf1-536024cf7af1

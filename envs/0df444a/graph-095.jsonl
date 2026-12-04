@@ -22843,8 +22843,6 @@
 {"parent": "AesGcmKdw256.casc2_step_dd", "child": "AesGcmKdw256.casc_to_c_dd", "via": ["solution"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave45_chunk187", "child": "CollatzFrontier.syracuse_terminal_budget_of_descent", "via": ["solution"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave92_chunk1131", "child": "CollatzFrontier.syracuse_terminal_budget_of_descent", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity", "child": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity", "child": "OAIQ556S000", "via": ["solution"]}
 {"parent": "OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity", "child": "OAI.LinearAlgebra.FiniteFourier.fourierComplexity_upper", "via": ["solution"]}
 {"parent": "OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity", "child": "AGT.brouwer_fixed_point", "via": ["solution"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave108_chunk1447", "child": "CollatzFrontier.syracuse_terminal_budget_of_descent", "via": ["solution"]}

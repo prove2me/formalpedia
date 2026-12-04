@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a0.Thm_LefebvreLemmas_alg_idempotent_eigenvalue
 -- name    : LefebvreLemmas.alg_idempotent_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:06.192791+00:00
 -- url     : https://prove2.me/theorems/34a06820-d565-58ab-929a-f8394bd1a12b

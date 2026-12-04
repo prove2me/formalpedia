@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2b.Thm_GlobalTheory_CoordLinear_main
 -- name    : GlobalTheory.CoordLinear.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:50:56.567329+00:00
 -- url     : https://prove2.me/theorems/5f2b468d-86a3-5332-a577-29144dc71112

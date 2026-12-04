@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e9.Thm_GlobalTheory_Hk3_GramSep_trace_skewHermitian_gram_integral
 -- name    : GlobalTheory.Hk3.GramSep.trace_skewHermitian_gram_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:06.256434+00:00
 -- url     : https://prove2.me/theorems/4de95053-eefc-527e-945d-445b172b6db5

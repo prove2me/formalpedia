@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3d.Thm_GlobalTheory_BSP_BddDen_redMap_coe
 -- name    : GlobalTheory.BSP.BddDen.redMap_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:25.185213+00:00
 -- url     : https://prove2.me/theorems/4a3d845a-5456-5bf9-bb32-39c839f4646d

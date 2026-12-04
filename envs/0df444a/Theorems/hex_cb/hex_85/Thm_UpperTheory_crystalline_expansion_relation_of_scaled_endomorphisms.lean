@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_UpperTheory_crystalline_expansion_relation_of_scaled_endomorphisms
 -- name    : UpperTheory.crystalline_expansion_relation_of_scaled_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T10:42:14.290869+00:00
 -- url     : https://prove2.me/theorems/cb854f61-d238-5c6d-979b-fa6c0de65169

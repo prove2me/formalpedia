@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_84.Thm_GlobalTheory_ExtensionMul_exists_represents_pow
 -- name    : GlobalTheory.ExtensionMul.exists_represents_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:35.556816+00:00
 -- url     : https://prove2.me/theorems/7384dd7f-076d-5a00-91c2-4ecb330738df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8f.Thm_Formalism_IndefR_Fin_latO_ann_iff_of
 -- name    : Formalism.IndefR.Fin.latO_ann_iff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:29:01.564815+00:00
 -- url     : https://prove2.me/theorems/378f787a-2364-5e91-abb2-065c3c44f7ec

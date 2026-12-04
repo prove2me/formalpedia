@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_28.Thm_GlobalTheory_KerOntoStd_mul_idem_eq_zero
 -- name    : GlobalTheory.KerOntoStd.mul_idem_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:59.874762+00:00
 -- url     : https://prove2.me/theorems/f2289ff8-b835-528d-a6ff-6d436e888161

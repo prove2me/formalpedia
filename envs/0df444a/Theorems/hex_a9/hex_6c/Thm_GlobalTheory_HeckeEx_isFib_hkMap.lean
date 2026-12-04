@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6c.Thm_GlobalTheory_HeckeEx_isFib_hkMap
 -- name    : GlobalTheory.HeckeEx.isFib_hkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:51.673381+00:00
 -- url     : https://prove2.me/theorems/a96ce2e3-6a4b-5446-88e8-456542af9eaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_eb.Thm_Formalism_L2_Col_stdNabH_good
 -- name    : Formalism.L2.Col.stdNabH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:15:16.187377+00:00
 -- url     : https://prove2.me/theorems/beebbb7d-8e8d-56c6-9c45-f50a876f1aa0

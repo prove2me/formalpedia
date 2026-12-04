@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c5.Thm_GlobalTheory_PstLine_wdFun_wdRho
 -- name    : GlobalTheory.PstLine.wdFun_wdRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:25.135586+00:00
 -- url     : https://prove2.me/theorems/4bc52c94-a9e3-5b15-b445-634f59b09cbb

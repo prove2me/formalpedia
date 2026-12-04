@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b6.Thm_GlobalTheory_KerTensor_exists_factor
 -- name    : GlobalTheory.KerTensor.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:32:07.151603+00:00
 -- url     : https://prove2.me/theorems/a1b6989e-0eff-5b4f-8453-e128ede4fe5a

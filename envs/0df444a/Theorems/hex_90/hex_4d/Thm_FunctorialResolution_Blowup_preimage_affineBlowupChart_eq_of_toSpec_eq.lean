@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4d.Thm_FunctorialResolution_Blowup_preimage_affineBlowupChart_eq_of_toSpec_eq
 -- name    : FunctorialResolution.Blowup.preimage_affineBlowupChart_eq_of_toSpec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T13:09:36.560344+00:00
 -- url     : https://prove2.me/theorems/904d744a-58d9-4424-a2c9-d49529c07232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_dd.Thm_GlobalTheory_coprime_absNorm_ccK_of_gIdx
 -- name    : GlobalTheory.coprime_absNorm_ccK_of_gIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:31:12.236185+00:00
 -- url     : https://prove2.me/theorems/3fdd3677-b29e-5363-8046-855b4c324457

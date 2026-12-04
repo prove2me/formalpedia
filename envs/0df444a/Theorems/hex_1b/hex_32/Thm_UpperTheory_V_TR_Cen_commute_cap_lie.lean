@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_32.Thm_UpperTheory_V_TR_Cen_commute_cap_lie
 -- name    : UpperTheory.V.TR.Cen.commute_cap_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:10:13.146822+00:00
 -- url     : https://prove2.me/theorems/1b324b37-ef63-51d4-9b9a-5f1da58c3209

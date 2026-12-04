@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e3.Thm_GlobalTheory_IntegralPull_sec_cancel
 -- name    : GlobalTheory.IntegralPull.sec_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:02.339901+00:00
 -- url     : https://prove2.me/theorems/c9e3ddcf-abca-5399-83ed-198aa746da0d

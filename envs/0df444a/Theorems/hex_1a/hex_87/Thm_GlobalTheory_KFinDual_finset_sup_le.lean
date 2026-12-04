@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_87.Thm_GlobalTheory_KFinDual_finset_sup_le
 -- name    : GlobalTheory.KFinDual.finset_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:32.614554+00:00
 -- url     : https://prove2.me/theorems/1a87bec4-df44-56b6-acf0-76528a91dadc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8c.Thm_GlobalTheory_HeckeExtend_TraceCE_trAF_mem_of_mem_SE
 -- name    : GlobalTheory.HeckeExtend.TraceCE.trAF_mem_of_mem_SE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:16:03.283598+00:00
 -- url     : https://prove2.me/theorems/fd8c5c00-e6bc-5ab9-8988-ce8de09ba8f7

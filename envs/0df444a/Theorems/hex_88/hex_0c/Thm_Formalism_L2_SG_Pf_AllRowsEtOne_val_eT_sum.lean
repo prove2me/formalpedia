@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0c.Thm_Formalism_L2_SG_Pf_AllRowsEtOne_val_eT_sum
 -- name    : Formalism.L2.SG.Pf.AllRowsEtOne.val_eT_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:38:37.021435+00:00
 -- url     : https://prove2.me/theorems/880c6c8f-485a-50ef-9df5-495f8b4491a0

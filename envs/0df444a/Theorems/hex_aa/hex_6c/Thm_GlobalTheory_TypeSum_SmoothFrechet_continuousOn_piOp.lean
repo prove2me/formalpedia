@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6c.Thm_GlobalTheory_TypeSum_SmoothFrechet_continuousOn_piOp
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.continuousOn_piOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:31:54.932968+00:00
 -- url     : https://prove2.me/theorems/aa6cf14b-38e1-5112-bf3d-c31441f6f1d2

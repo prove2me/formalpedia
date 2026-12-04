@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_51.Thm_GlobalTheory_T_cmFamily_extends_over_dedekindDomain
 -- name    : GlobalTheory.T.cmFamily_extends_over_dedekindDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:56:23.842225+00:00
 -- url     : https://prove2.me/theorems/9251ba52-484b-55e3-a8fe-a1d020eefdbf

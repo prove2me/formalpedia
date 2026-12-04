@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b1.Thm_GlobalTheory_ShortSpanCompare_exact_iff
 -- name    : GlobalTheory.ShortSpanCompare.exact_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:13.184361+00:00
 -- url     : https://prove2.me/theorems/ecb18bde-ac43-5e1f-82ec-41b94120c067

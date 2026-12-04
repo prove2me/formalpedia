@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_P2M_PositivityTheory_Pf1_CLGD_WdRestrict_IsFSS___eq_cb5e6de1b1b6
 -- name    : P2M_PositivityTheory_Pf1_CLGD_WdRestrict_IsFSS___eq_cb5e6de1b1b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:09.542004+00:00
 -- url     : https://prove2.me/theorems/da3bbfd7-4127-532f-b418-44eb635e66ac

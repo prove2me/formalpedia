@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cb.Thm_GlobalTheory_FactorDepth_detDepth_le_of_transF
 -- name    : GlobalTheory.FactorDepth.detDepth_le_of_transF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:51:08.70103+00:00
 -- url     : https://prove2.me/theorems/2dcb3ee1-2756-5f57-92f9-b0f1ae9f55e9

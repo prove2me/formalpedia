@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_78.Thm_GlobalTheory_Mem_DiagSp_pY_eq_N_add
 -- name    : GlobalTheory.Mem.DiagSp.pY_eq_N_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:31.753482+00:00
 -- url     : https://prove2.me/theorems/a97805c9-b8cf-55a3-8b87-7274ca71b03b

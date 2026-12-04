@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bc.Thm_GlobalTheory_FamSmooth_famSmooth
 -- name    : GlobalTheory.FamSmooth.famSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:45:13.86266+00:00
 -- url     : https://prove2.me/theorems/50bca554-0a69-578e-88b1-35ca332aa786

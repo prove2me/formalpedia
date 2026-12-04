@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_13.Thm_GlobalTheory_Ggeo_KerComb_comb_of_tied
 -- name    : GlobalTheory.Ggeo.KerComb.comb_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:13:50.282802+00:00
 -- url     : https://prove2.me/theorems/b313aeed-dead-5219-969b-974d204e31a1

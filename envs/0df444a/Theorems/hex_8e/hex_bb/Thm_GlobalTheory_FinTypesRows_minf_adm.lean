@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bb.Thm_GlobalTheory_FinTypesRows_minf_adm
 -- name    : GlobalTheory.FinTypesRows.minf_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:51:55.568482+00:00
 -- url     : https://prove2.me/theorems/8ebb4e68-4496-5e65-8c8b-040f3280f9e4

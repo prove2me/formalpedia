@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e4.Thm_LefebvreLemmas_alg_commuting_idempotents_diff_cube
 -- name    : LefebvreLemmas.alg_commuting_idempotents_diff_cube
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:04.367748+00:00
 -- url     : https://prove2.me/theorems/5ae414d1-2a02-518a-8bed-d666e2431cdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_weighted_norm_facts_hold
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.weighted_norm_facts_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:49.548486+00:00
 -- url     : https://prove2.me/theorems/ccc04a4e-c79f-5343-8541-8967c93582e8

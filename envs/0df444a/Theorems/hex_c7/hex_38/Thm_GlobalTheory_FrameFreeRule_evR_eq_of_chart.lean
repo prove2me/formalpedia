@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_38.Thm_GlobalTheory_FrameFreeRule_evR_eq_of_chart
 -- name    : GlobalTheory.FrameFreeRule.evR_eq_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:43.382591+00:00
 -- url     : https://prove2.me/theorems/c73867bf-8917-5aee-b8b2-dd819cf1fd5a

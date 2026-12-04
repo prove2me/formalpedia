@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_38.Thm_GlobalTheory_KeyTop_exists_keyRule_charHalf
 -- name    : GlobalTheory.KeyTop.exists_keyRule_charHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:10.076634+00:00
 -- url     : https://prove2.me/theorems/34383fe4-3964-51c8-b3d4-b71c9986139e

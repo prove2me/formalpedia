@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c7.Thm_GlobalTheory_LatAdLoc_latAd_eq_globLat
 -- name    : GlobalTheory.LatAdLoc.latAd_eq_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:59.392888+00:00
 -- url     : https://prove2.me/theorems/a3c7d4dd-5d81-52d3-be3e-3d5d2b8d0fcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5a.Thm_GlobalTheory_PMon_Ram_sq_mul_not_mem_maxIdeal_pow
 -- name    : GlobalTheory.PMon.Ram.sq_mul_not_mem_maxIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:38.396266+00:00
 -- url     : https://prove2.me/theorems/795a21b0-a57c-5658-9584-033ea8040cd6

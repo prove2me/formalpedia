@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_35.Thm_AvramDividend_Classical_avram_jump6_B_original_positive_clock_stopped_signed_Ito_source_only
 -- name    : AvramDividend.Classical.avram_jump6_B_original_positive_clock_stopped_signed_Ito_source_only
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T12:51:41.139904+00:00
 -- url     : https://prove2.me/theorems/81352a40-fe4f-4cb4-b96f-9705988e553a

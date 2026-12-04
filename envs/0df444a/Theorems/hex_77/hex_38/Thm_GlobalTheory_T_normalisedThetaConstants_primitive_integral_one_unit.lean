@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_38.Thm_GlobalTheory_T_normalisedThetaConstants_primitive_integral_one_unit
 -- name    : GlobalTheory.T.normalisedThetaConstants_primitive_integral_one_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:48.45844+00:00
 -- url     : https://prove2.me/theorems/77380f0e-dbe7-57c4-b4cc-68b254126461

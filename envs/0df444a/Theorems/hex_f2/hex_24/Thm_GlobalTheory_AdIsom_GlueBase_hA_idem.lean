@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_24.Thm_GlobalTheory_AdIsom_GlueBase_hA_idem
 -- name    : GlobalTheory.AdIsom.GlueBase.hA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:11.759374+00:00
 -- url     : https://prove2.me/theorems/f2249cd7-34cf-5a2b-ae35-cd4da316f809

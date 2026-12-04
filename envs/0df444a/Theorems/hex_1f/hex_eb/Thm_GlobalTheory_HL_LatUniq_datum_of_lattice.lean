@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_eb.Thm_GlobalTheory_HL_LatUniq_datum_of_lattice
 -- name    : GlobalTheory.HL.LatUniq.datum_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:33:09.952681+00:00
 -- url     : https://prove2.me/theorems/1feb15a1-ec7d-4903-8095-cdbc13f953c4

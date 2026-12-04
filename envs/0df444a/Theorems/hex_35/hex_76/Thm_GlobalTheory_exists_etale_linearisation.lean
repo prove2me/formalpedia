@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_76.Thm_GlobalTheory_exists_etale_linearisation
 -- name    : GlobalTheory.exists_etale_linearisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:47:17.467589+00:00
 -- url     : https://prove2.me/theorems/3576848a-b18d-5e4e-93b1-03cff6e8f35a

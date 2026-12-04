@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c3.Thm_GlobalTheory_FiniteLiftNu_vGe_termPull_iff
 -- name    : GlobalTheory.FiniteLiftNu.vGe_termPull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:47:46.134776+00:00
 -- url     : https://prove2.me/theorems/cdc324dc-5369-59b3-b5c6-1f8c7f2e9fff

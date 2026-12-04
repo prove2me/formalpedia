@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_UpperTheory_Win_badShare_win
 -- name    : UpperTheory.Win.badShare_win
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:33:45.186847+00:00
 -- url     : https://prove2.me/theorems/ee262e38-364b-43f3-87cd-c1a69557a747

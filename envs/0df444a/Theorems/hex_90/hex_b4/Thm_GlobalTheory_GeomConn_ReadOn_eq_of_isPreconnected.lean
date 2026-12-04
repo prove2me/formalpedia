@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_GeomConn_ReadOn_eq_of_isPreconnected
 -- name    : GlobalTheory.GeomConn.ReadOn.eq_of_isPreconnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:38:05.756731+00:00
 -- url     : https://prove2.me/theorems/90b4afd2-3f56-5ce2-ba9c-86e3472c9f87

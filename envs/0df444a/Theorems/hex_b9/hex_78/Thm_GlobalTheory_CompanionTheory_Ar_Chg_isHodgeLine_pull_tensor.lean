@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_78.Thm_GlobalTheory_CompanionTheory_Ar_Chg_isHodgeLine_pull_tensor
 -- name    : GlobalTheory.CompanionTheory.Ar.Chg.isHodgeLine_pull_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:52:04.689921+00:00
 -- url     : https://prove2.me/theorems/b97847cd-d360-56d6-871f-783685749049

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_48.Thm_GlobalTheory_VB_isVB_iff_restrict
 -- name    : GlobalTheory.VB.isVB_iff_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:29:24.419482+00:00
 -- url     : https://prove2.me/theorems/8f48555e-eb50-517f-8695-a4d88e95cfd5

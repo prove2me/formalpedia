@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_GlobalTheory_KaIndep_valAt_lift
 -- name    : GlobalTheory.KaIndep.valAt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:58.013661+00:00
 -- url     : https://prove2.me/theorems/4ec477e0-0b45-51e8-85a2-b87fdb297110

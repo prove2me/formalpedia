@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_15.Thm_GlobalTheory_BSP_BK_dvd_of_evRed_eq_zero
 -- name    : GlobalTheory.BSP.BK.dvd_of_evRed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:15:59.737572+00:00
 -- url     : https://prove2.me/theorems/06153eef-53a2-5105-898a-9a775fca6587

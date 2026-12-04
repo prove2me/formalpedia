@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1b.Thm_GlobalTheory_KFixIrr_EvenStepTens_plusPart_eq
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.plusPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:53.505253+00:00
 -- url     : https://prove2.me/theorems/b61b785a-8ad6-5fe6-b721-95e0c4daa5cd

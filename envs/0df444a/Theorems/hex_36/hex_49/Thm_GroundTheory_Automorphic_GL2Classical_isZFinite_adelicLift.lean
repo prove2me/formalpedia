@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_49.Thm_GroundTheory_Automorphic_GL2Classical_isZFinite_adelicLift
 -- name    : GroundTheory.Automorphic.GL2Classical.isZFinite_adelicLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:38.112429+00:00
 -- url     : https://prove2.me/theorems/36495a7e-33b8-5666-a835-8d7246fc41fe

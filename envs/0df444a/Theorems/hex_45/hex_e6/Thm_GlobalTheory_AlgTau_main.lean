@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e6.Thm_GlobalTheory_AlgTau_main
 -- name    : GlobalTheory.AlgTau.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:50:07.639711+00:00
 -- url     : https://prove2.me/theorems/45e6e8e9-8474-522b-a106-d7e78b38ccf4

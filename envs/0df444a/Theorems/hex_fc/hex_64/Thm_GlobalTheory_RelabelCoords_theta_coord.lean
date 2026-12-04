@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_64.Thm_GlobalTheory_RelabelCoords_theta_coord
 -- name    : GlobalTheory.RelabelCoords.theta_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:12:40.77222+00:00
 -- url     : https://prove2.me/theorems/fc64a5d0-8a4a-50e0-bb30-00e59dd81850

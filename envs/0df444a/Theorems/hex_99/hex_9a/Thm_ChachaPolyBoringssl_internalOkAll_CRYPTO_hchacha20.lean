@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9a.Thm_ChachaPolyBoringssl_internalOkAll_CRYPTO_hchacha20
 -- name    : ChachaPolyBoringssl.internalOkAll_CRYPTO_hchacha20
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T01:39:59.234928+00:00
 -- url     : https://prove2.me/theorems/999aa2df-9f68-5456-9473-70d8e74ad4c1

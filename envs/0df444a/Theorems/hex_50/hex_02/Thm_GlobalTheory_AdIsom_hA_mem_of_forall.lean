@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_02.Thm_GlobalTheory_AdIsom_hA_mem_of_forall
 -- name    : GlobalTheory.AdIsom.hA_mem_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:04.61389+00:00
 -- url     : https://prove2.me/theorems/5002b341-1686-5a52-b171-5b6c2b45de08

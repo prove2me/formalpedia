@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_70.Thm_GlobalTheory_KChar_fromBlocks_mem
 -- name    : GlobalTheory.KChar.fromBlocks_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:29.358942+00:00
 -- url     : https://prove2.me/theorems/4070e2b0-92b5-5e24-b7c4-41821f971b17

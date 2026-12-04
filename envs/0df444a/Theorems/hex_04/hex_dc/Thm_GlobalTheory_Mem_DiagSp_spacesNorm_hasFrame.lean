@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dc.Thm_GlobalTheory_Mem_DiagSp_spacesNorm_hasFrame
 -- name    : GlobalTheory.Mem.DiagSp.spacesNorm_hasFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:35:16.292596+00:00
 -- url     : https://prove2.me/theorems/04dc5855-335e-5ada-a856-1c7ec43891fe

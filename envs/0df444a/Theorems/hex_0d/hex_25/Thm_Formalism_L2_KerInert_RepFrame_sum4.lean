@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_25.Thm_Formalism_L2_KerInert_RepFrame_sum4
 -- name    : Formalism.L2.KerInert.RepFrame.sum4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:31.894268+00:00
 -- url     : https://prove2.me/theorems/0d259d3b-cf16-546a-a1d8-e815d1c7b9f7

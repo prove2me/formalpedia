@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f9.Thm_GlobalTheory_IntTate_norm_chi
 -- name    : GlobalTheory.IntTate.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:35.533806+00:00
 -- url     : https://prove2.me/theorems/26f90885-bef5-5708-89f3-3152f6e3d79f

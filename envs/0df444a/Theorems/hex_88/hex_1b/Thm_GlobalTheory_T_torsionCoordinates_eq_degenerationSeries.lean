@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1b.Thm_GlobalTheory_T_torsionCoordinates_eq_degenerationSeries
 -- name    : GlobalTheory.T.torsionCoordinates_eq_degenerationSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:22:31.800509+00:00
 -- url     : https://prove2.me/theorems/881baa8f-eac6-547f-acff-6b6dc10a8792

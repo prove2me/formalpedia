@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_32.Thm_PI_UnitaryGroupMassFormula_IAT_coord_mem
 -- name    : PI.UnitaryGroupMassFormula.IAT.coord_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:46.334264+00:00
 -- url     : https://prove2.me/theorems/e332fbea-5c1b-5254-aa11-9513f10d1118

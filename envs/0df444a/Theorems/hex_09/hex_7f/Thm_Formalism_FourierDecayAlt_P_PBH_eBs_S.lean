@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7f.Thm_Formalism_FourierDecayAlt_P_PBH_eBs_S
 -- name    : Formalism.FourierDecayAlt.P.PBH.eBs_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:13:36.936879+00:00
 -- url     : https://prove2.me/theorems/097f3371-7ff7-5642-8aab-8ab5246a25c5

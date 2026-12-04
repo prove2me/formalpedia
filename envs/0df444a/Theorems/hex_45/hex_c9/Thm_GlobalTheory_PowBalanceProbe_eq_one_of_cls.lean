@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c9.Thm_GlobalTheory_PowBalanceProbe_eq_one_of_cls
 -- name    : GlobalTheory.PowBalanceProbe.eq_one_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:28.329002+00:00
 -- url     : https://prove2.me/theorems/45c9e387-d64e-5ca0-adc9-24a6f1b9838b

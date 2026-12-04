@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5c.Thm_GlobalTheory_LiftDatComb_conjI_inj
 -- name    : GlobalTheory.LiftDatComb.conjI_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:14.707227+00:00
 -- url     : https://prove2.me/theorems/565cb511-8457-5327-aed6-8403eb9e7c02

@@ -36027,12 +36027,6 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.BaseChangeOrder.separates", "child": "GroundTheory.PAdicHodge.FiniteFlatGroupScheme.Hom.mapPoints_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.BaseChangeOrder.separates", "child": "GroundTheory.PAdicHodge.FiniteFlatGroupScheme.Hom.mapPoints_id", "via": ["solution"]}
 {"parent": "GlobalTheory.T.quaternion_conjugate_approximation", "child": "GlobalTheory.CompanionTheory.PlaneSA.KeyApprox.keyapprox", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAIQ683EF002", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAI.Computability.BorderVNP.ProvedStretch.profile_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAI.LinearAlgebra.SpectralBooks.PortGraph.ShapeCatalogue.nonempty_of_noPlane_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683", "via": ["solution"]}
 {"parent": "PositivityTheory.RgUd.TP.Nil.Orb.Asm.kills_aevalH", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution"]}
 {"parent": "PositivityTheory.RgUd.TP.Nil.Orb.Asm.kills_aevalH", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["solution"]}
 {"parent": "PositivityTheory.RgUd.TP.Nil.Orb.Asm.kills_aevalH", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["solution"]}
@@ -53794,7 +53788,6 @@
 {"parent": "PositivityTheory.Xgp.c_sqsys.graph_alt", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_RelevantPrimeDimGe_proof_f3a1f51a2659", "via": ["solution"]}
 {"parent": "PositivityTheory.Xgp.c_sqsys.graph_alt", "child": "GlobalTheory.CompanionTheory.Ar.PB.CovGraph.imageZ_inr", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_flat_chart_structureMap_764670b3f799", "child": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_chart_structureMap_eq_65cf4ab6fd24", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "child": "OAIQ683EF002", "via": ["solution"]}
 {"parent": "LateralTheory.Fin.AdicFin.adic_finiteness_dual", "child": "LateralTheory.Fin.AdicFin.etale_bockstein_sequence_adic_finiteness", "via": ["solution"]}
 {"parent": "LateralTheory.Fin.AdicFin.adic_finiteness_dual", "child": "LateralTheory.EDual.adicFin_of", "via": ["solution"]}
 {"parent": "LateralTheory.Fin.AdicFin.adic_finiteness_dual", "child": "LateralTheory.Fin.AdicFin.etale_adic_inverse_limit_comparison_holds", "via": ["solution"]}
@@ -54650,9 +54643,6 @@
 {"parent": "GroundTheory.Global.exists_eq_genY_form_of_valuation", "child": "GroundTheory.Global.variableChangePoint_zero", "via": ["solution"]}
 {"parent": "GroundTheory.Global.exists_eq_genY_form_of_valuation", "child": "GroundTheory.Arith.Abelian.xOf_some", "via": ["solution"]}
 {"parent": "GroundTheory.Global.exists_eq_genY_form_of_valuation", "child": "GroundTheory.Arith.Abelian.algebraMap_C_functionField", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683", "child": "OAIQ683EF002", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683", "child": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683", "child": "OAIQ556S000", "via": ["solution"]}
 {"parent": "GlobalTheory.T.pic_faithfullyFlat_descent_unitCocycles", "child": "GlobalTheory.pic_cech_descent", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.N.K.TB.tbLen_w", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.N.K.TB.tbLen_w", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
@@ -66439,8 +66429,6 @@
 {"parent": "PositivityTheory.Xgp.W.isMultiHomog_monoX", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_coeff_coeffForm_479fc53ecb0b", "via": ["solution"]}
 {"parent": "PositivityTheory.Xgp.W.isMultiHomog_monoX", "child": "GroundTheory.Global.IdeleGroup.coe_finiteEmbedding", "via": ["solution"]}
 {"parent": "PositivityTheory.Xgp.W.isMultiHomog_monoX", "child": "GroundTheory.LocalField.coe_normUnits", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "child": "OAIQ683EF002", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "child": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.N.KLat.towerT", "child": "Formalism.MainNotions.N.KLat.isScalarTower_H1", "via": ["solution"]}
 {"parent": "UpperTheory.Et.E3.n72", "child": "UpperTheory.Et.E3.n73", "via": ["solution"]}
 {"parent": "UpperTheory.Et.E3.n72", "child": "LateralTheory.E.SHTensorPf.SHTensor_of", "via": ["solution"]}
@@ -70752,10 +70740,6 @@
 {"parent": "Formalism.FourierDecayAlt.P.PBI.cofco_xco", "child": "Formalism.FourierDecayAlt.P.PBI.hco_smul_left", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBI.cofco_xco", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyFam.at", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBI.cofco_xco", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "child": "OAIQ556S000", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "child": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "child": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "child": "OAI.LinearAlgebra.SpectralBooks.exists_book_prices_of_doubled_cubes_q683", "via": ["solution"]}
 {"parent": "GlobalTheory.SectionLocal.exists_continuousOn_embeddings", "child": "GlobalTheory.coe_sphereRotation", "via": ["solution"]}
 {"parent": "GlobalTheory.SectionLocal.exists_continuousOn_embeddings", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution"]}
 {"parent": "GlobalTheory.SectionLocal.exists_continuousOn_embeddings", "child": "P2M_GlobalTheory_formMap__Multi_014b852379ac", "via": ["solution"]}
@@ -83228,7 +83212,6 @@
 {"parent": "Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep", "child": "Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_momentsOfMixture", "via": ["solution"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep", "child": "Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_pathSupAtLawInterface_ofAppell", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.N.KRowA.idempotent_submodule_free", "child": "Formalism.MainNotions.N.KRowA.idempotent_submodule_finite", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_book_prices_of_doubled_cubes_q683", "child": "OAIQ683EF002", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.isMultiHomog_mul", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.isMultiHomog_mul", "child": "GroundTheory.Automorphic.HermitianForm.restrict_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.isMultiHomog_mul", "child": "GroundTheory.Global.IdeleGroup.coe_infiniteEmbedding", "via": ["solution"]}
@@ -92444,7 +92427,6 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.ChangeModel.closure_eq_top_of_basis", "child": "GroundTheory.Automorphic.matrixCoords_zero", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.ChangeModel.closure_eq_top_of_basis", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.ChangeModel.closure_eq_top_of_basis", "child": "GroundTheory.LocalField.coe_normUnits", "via": ["solution"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.PortGraph.ShapeCatalogue.nonempty_of_noPlane_q683", "child": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_SupMonomial_sq_eq_67ee30214d60", "child": "GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_SupMonomial_sq_eq_67ee30214d60", "child": "GroundTheory.Arith.SchemeCoh.ProjSpace.lval_add", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_SupMonomial_sq_eq_67ee30214d60", "child": "GroundTheory.Arith.SchemeCoh.ProjSpace.awayDegEquiv_apply", "via": ["solution"]}
@@ -99997,4 +99979,4 @@
 {"parent": "GlobalTheory.PairTop.coefQ_supp", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsAlgZpMapOfAlgebraic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k2414", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1490", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.GodementJacquet.zetaIntegral_sphericalCoeff_of_integrable", "child": "GroundTheory_AutomorphicForms_GL2_GJUnramified", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.GodementJacquet.zetaIntegral_sphericalCoeff_of_integrable", "child": "GroundTheory_AutomorphicForms_GL2_GJUnramified", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5a.Thm_GlobalTheory_Mem_Col2_MetricTie_unitary_of_isON
 -- name    : GlobalTheory.Mem.Col2.MetricTie.unitary_of_isON
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:10.006748+00:00
 -- url     : https://prove2.me/theorems/ca5ac8f5-0c1e-558b-a483-147853bb12ad

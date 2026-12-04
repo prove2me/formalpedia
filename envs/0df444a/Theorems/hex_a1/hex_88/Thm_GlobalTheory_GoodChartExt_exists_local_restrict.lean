@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_88.Thm_GlobalTheory_GoodChartExt_exists_local_restrict
 -- name    : GlobalTheory.GoodChartExt.exists_local_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:29.683324+00:00
 -- url     : https://prove2.me/theorems/a1885e8c-147a-5149-9704-96312bb0963a

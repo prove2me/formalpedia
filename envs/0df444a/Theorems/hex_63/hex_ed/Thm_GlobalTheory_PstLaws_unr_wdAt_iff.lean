@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ed.Thm_GlobalTheory_PstLaws_unr_wdAt_iff
 -- name    : GlobalTheory.PstLaws.unr_wdAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:59:25.222422+00:00
 -- url     : https://prove2.me/theorems/63eda52a-b3d2-5f66-a1a3-96868620ab58

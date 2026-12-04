@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f4.Thm_GlobalTheory_CxRegPair_glue_pair
 -- name    : GlobalTheory.CxRegPair.glue_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:45:19.808589+00:00
 -- url     : https://prove2.me/theorems/4ef469b8-78fa-507c-81f7-b8c766cc91ab

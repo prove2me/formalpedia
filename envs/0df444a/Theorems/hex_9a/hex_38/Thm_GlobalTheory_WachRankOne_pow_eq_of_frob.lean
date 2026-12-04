@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_38.Thm_GlobalTheory_WachRankOne_pow_eq_of_frob
 -- name    : GlobalTheory.WachRankOne.pow_eq_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:31:52.58227+00:00
 -- url     : https://prove2.me/theorems/9a389793-bcf1-55ae-82c9-07dfbccbc87d

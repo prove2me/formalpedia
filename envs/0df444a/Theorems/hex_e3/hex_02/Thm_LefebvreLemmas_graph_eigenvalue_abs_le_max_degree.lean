@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_02.Thm_LefebvreLemmas_graph_eigenvalue_abs_le_max_degree
 -- name    : LefebvreLemmas.graph_eigenvalue_abs_le_max_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.659615+00:00
 -- url     : https://prove2.me/theorems/e302456b-e2e3-5efe-9879-3d0742169d36

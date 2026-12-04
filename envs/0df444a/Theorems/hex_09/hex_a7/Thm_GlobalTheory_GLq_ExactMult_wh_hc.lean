@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a7.Thm_GlobalTheory_GLq_ExactMult_wh_hc
 -- name    : GlobalTheory.GLq.ExactMult.wh_hc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:14.489146+00:00
 -- url     : https://prove2.me/theorems/09a79768-3904-5db7-abbd-d04cf4e894f4

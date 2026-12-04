@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2c.Thm_TemporalVoter_corollary_2_7
 -- name    : TemporalVoter.corollary_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:13:13.844027+00:00
 -- url     : https://prove2.me/theorems/d92c4a85-fba1-4b9a-b96d-8b8461231301

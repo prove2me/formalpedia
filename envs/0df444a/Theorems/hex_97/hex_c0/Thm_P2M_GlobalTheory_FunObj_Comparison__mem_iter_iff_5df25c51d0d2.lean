@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c0.Thm_P2M_GlobalTheory_FunObj_Comparison__mem_iter_iff_5df25c51d0d2
 -- name    : P2M_GlobalTheory_FunObj_Comparison__mem_iter_iff_5df25c51d0d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:32.182571+00:00
 -- url     : https://prove2.me/theorems/97c05aa4-e7d9-50aa-95d7-b78069f7580c

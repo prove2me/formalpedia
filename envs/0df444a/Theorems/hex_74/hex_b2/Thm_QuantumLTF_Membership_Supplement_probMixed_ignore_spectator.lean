@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b2.Thm_QuantumLTF_Membership_Supplement_probMixed_ignore_spectator
 -- name    : QuantumLTF.Membership.Supplement.probMixed_ignore_spectator
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T23:53:34.681465+00:00
 -- url     : https://prove2.me/theorems/74b2a26f-d2ee-5590-a395-aa473c00308a

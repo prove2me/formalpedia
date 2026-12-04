@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_07.Thm_QAlgorithms_Papers_Independent_Intake100_P11_variablePhaseTeleportation_universal
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.variablePhaseTeleportation_universal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:54:00.609614+00:00
 -- url     : https://prove2.me/theorems/a5075492-8aa2-47de-a578-6b19538b69c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b0.Thm_GlobalTheory_CommonReps_natsmul_mem_twO
 -- name    : GlobalTheory.CommonReps.natsmul_mem_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:31.956219+00:00
 -- url     : https://prove2.me/theorems/39b088ec-2bf7-5d62-85aa-a0e9aae2fd0e

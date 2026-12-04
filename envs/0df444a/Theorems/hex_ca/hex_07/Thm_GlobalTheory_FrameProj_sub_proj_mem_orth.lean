@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_07.Thm_GlobalTheory_FrameProj_sub_proj_mem_orth
 -- name    : GlobalTheory.FrameProj.sub_proj_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:04:24.551127+00:00
 -- url     : https://prove2.me/theorems/ca07188e-2494-5c74-9a35-740192f6ed39

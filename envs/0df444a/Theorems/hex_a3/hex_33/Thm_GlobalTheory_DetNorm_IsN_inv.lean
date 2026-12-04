@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_33.Thm_GlobalTheory_DetNorm_IsN_inv
 -- name    : GlobalTheory.DetNorm.IsN.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:17:59.758875+00:00
 -- url     : https://prove2.me/theorems/a3332408-1754-5f4f-b0f5-4b3f709c6b3b

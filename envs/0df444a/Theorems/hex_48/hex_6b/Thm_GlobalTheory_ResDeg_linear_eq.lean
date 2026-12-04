@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6b.Thm_GlobalTheory_ResDeg_linear_eq
 -- name    : GlobalTheory.ResDeg.linear_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:25.230489+00:00
 -- url     : https://prove2.me/theorems/486bbfe2-27fe-51c7-9b8b-5b916058931c

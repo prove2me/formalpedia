@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_GlobalTheory_CrysSubRep_isCrysAt_of_sub
 -- name    : GlobalTheory.CrysSubRep.isCrysAt_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:24:12.27491+00:00
 -- url     : https://prove2.me/theorems/79ec3087-1df1-55bc-96e9-1ba344236a40

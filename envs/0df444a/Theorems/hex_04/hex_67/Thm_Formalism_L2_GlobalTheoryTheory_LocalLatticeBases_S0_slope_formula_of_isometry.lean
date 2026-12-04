@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_67.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slope_formula_of_isometry
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:07.063198+00:00
 -- url     : https://prove2.me/theorems/04675d38-efb8-5aa8-beac-237b2856cf73

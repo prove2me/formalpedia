@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6d.Thm_GlobalTheory_T_harish_chandra_analyticity
 -- name    : GlobalTheory.T.harish_chandra_analyticity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:06:41.02475+00:00
 -- url     : https://prove2.me/theorems/9f6d906f-e547-5747-950e-d1a0cabb32bb

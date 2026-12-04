@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_da.Thm_PositivityTheory_RgJS_CauchySplitting_main
 -- name    : PositivityTheory.RgJS.CauchySplitting.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:20:30.666347+00:00
 -- url     : https://prove2.me/theorems/95da6d2a-9796-5454-b7e5-fdaf5b94afd4

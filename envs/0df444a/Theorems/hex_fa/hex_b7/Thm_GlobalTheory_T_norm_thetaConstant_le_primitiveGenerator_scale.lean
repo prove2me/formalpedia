@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b7.Thm_GlobalTheory_T_norm_thetaConstant_le_primitiveGenerator_scale
 -- name    : GlobalTheory.T.norm_thetaConstant_le_primitiveGenerator_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:50.029977+00:00
 -- url     : https://prove2.me/theorems/fab718a2-df00-546d-9b98-b603e516795a

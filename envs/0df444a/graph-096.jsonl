@@ -18430,9 +18430,6 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.TieArith.isArithVar_of_ratioField_eq_top", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FrameDefinitions_Metric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TieArith.isArithVar_of_ratioField_eq_top", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_BirationalOfTranscendenceDegree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TieArith.isArithVar_of_ratioField_eq_top", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RegAtIffChartLocalizationStatement", "via": ["solution", "statement"]}
-{"parent": "OAIQ683EF002", "child": "OAIQ683EF000", "via": ["statement"]}
-{"parent": "OAIQ683EF002", "child": "OAIQ683EF001", "via": ["statement"]}
-{"parent": "OAIQ683EF002", "child": "OAIQ556S000", "via": ["statement"]}
 {"parent": "GlobalTheory.PurityStep.hyperplane", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModDepthGEQuotientMapSpanSingletonStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PurityStep.hyperplane", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PurityFreeOfCompleteRegularLocalStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PurityStep.hyperplane", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSMulRegularOfEtalePuncturedOfDepthPosStatement", "via": ["solution", "statement"]}
@@ -19839,7 +19836,6 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.frame_any", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_NearTriangularOfStepConditionsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.frame_any", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ElementaryFactorizationOfNearTriangularStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3785", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAIQ683EF000", "child": "OAIQ556S000", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0429", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GeneratorRelation.Bridge.zB_eq_aB_zA", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_PadicField", "via": ["solution", "statement"]}
 {"parent": "GeneratorRelation.Bridge.zB_eq_aB_zA", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Embedding", "via": ["solution", "statement"]}
@@ -20279,10 +20275,10 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0773", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1261", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0200", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_abs", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k4921", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChartAlt_mem_curveRing_iff_33c61f4d4522", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChart", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_CurveClosedPointChartAlt_mem_curveRing_iff_33c61f4d4522", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PClosedPointChart", "via": ["solution", "statement"]}
@@ -27509,10 +27505,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCyclotomicChar", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentArithVarietySecondStatement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentArithVarietySecond", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentArithVarietySecondStatement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BasePartFlagPt", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_gen", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.TBa.lineW_of", "child": "Formalism_WachLatticeTwists_CoprimeLiftBounds_CoprimeLiftProofs_FirstSummandActionMem", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.TBa.lineW_of", "child": "Formalism_AdmissibleDesigns_YtTargetOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.TBa.lineW_of", "child": "Formalism_AdmissibleDesigns_TwistedTargetOfInputs", "via": ["solution", "statement"]}
@@ -31203,10 +31199,10 @@
 {"parent": "GlobalTheory.CompanionTheory.FEquiProof.twUg_sharp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PullPullOfPullC", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3947", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3814", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.sf_top", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1314", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4261", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.intAd_of_intAf", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_PClassDecomp", "via": ["solution", "statement"]}
@@ -35233,8 +35229,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0877", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0409", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2571", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "child": "OAIQ683EF000", "via": ["statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683", "child": "OAIQ556S000", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0793", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.AdicFin.adic_finiteness_dual", "child": "Development_EtaleCohomology_KummerExtensions_EtaleRootsOfUnityReductionGenerator", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.AdicFin.adic_finiteness_dual", "child": "Development_EtaleCohomology_KummerTheory_ZHomPf", "via": ["solution", "statement"]}
@@ -36589,7 +36583,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0252", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0765", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3999", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683", "child": "OAIQ683EF000", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4197", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0036", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pic_faithfullyFlat_descent_unitCocycles", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PicFaithfullyFlatDescentUnitCocyclesStatement", "via": ["solution", "statement"]}
@@ -48019,7 +48012,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4484", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2373", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4621", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAIQ683EF001", "child": "OAIQ556S000", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.N.K.TB.length_quot_eq", "child": "Formalism_AdmissibleDesigns_RowTrivialBoundOfAdmitted", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.K.TB.length_quot_eq", "child": "Formalism_AdmissibleDesigns_TrivialBoundTargetOfDict", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1987", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -56459,8 +56451,6 @@
 {"parent": "GroundTheory_AutomorphicForms_Satake", "child": "GroundTheory_AutomorphicForms_Spherical", "via": ["statement"]}
 {"parent": "GroundTheory_AutomorphicForms_Satake", "child": "GroundTheory.Automorphic.Spherical.DomLE.trans", "via": ["statement"]}
 {"parent": "GroundTheory_AutomorphicForms_Satake", "child": "GroundTheory.Automorphic.Spherical.satakeTransform_mem_symmetric", "via": ["statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "child": "OAIQ683EF000", "via": ["statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683", "child": "OAIQ556S000", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KLat.towerT", "child": "Formalism_AdmissibleDesigns_FgTopContinuousLinearMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.KLat.towerT", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2698", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -61975,7 +61965,6 @@
 {"parent": "PositivityTheory.Xgp.c_unif.exists_over", "child": "Development_WeilBound_CoreStatements_PluriharmonicCharts_AnalyticAtDetFac", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgp.c_unif.exists_over", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgp.c_unif.exists_over", "child": "Development_WeilBound_CoreStatements_PluriharmonicCharts_XCUnif", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683", "child": "OAIQ683EF002", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBC.pbc_blockLatV", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelSizesJointMean", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBC.pbc_blockLatV", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DualCovolumeChangeOfVariables", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBC.pbc_blockLatV", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["solution", "statement"]}
@@ -62583,7 +62572,6 @@
 {"parent": "GlobalTheory.T.flag_adjacent_rows_analytic", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAdjacentRowsAnalyticStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k3841", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3960", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.Computability.BorderVNP.ProvedStretch.profile_q683", "child": "OAIQ683EF000", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0736", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0757", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3889", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -81672,8 +81660,6 @@
 {"parent": "Formalism.MainNotions.N.KRowA.idempotent_submodule_free", "child": "Formalism_AdmissibleDesigns_RowTopOf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k2474", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0140", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_book_prices_of_doubled_cubes_q683", "child": "OAIQ683EF000", "via": ["statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.exists_book_prices_of_doubled_cubes_q683", "child": "OAIQ556S000", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k4932", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1415", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4031", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -95976,10 +95962,10 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1904", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3046", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2483", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["statement"]}
-{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisTheoremWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_GaloisThirdWithGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_GaloisTheoremThirdForms", "via": ["solution", "statement"]}
+{"parent": "Formalism.RepresentationBoundsCohomology.SF.galois_theorem_third_forms", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TheoremFiveArbitraryGroup", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1474", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2576", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0807", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -96792,8 +96778,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3325", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1653", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3813", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.PortGraph.ShapeCatalogue.nonempty_of_noPlane_q683", "child": "OAIQ683EF002", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.PortGraph.ShapeCatalogue.nonempty_of_noPlane_q683", "child": "OAIQ556S000", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0160", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4016", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_SectionsLatticeFS_SupMonomial_sq_eq_67ee30214d60", "child": "GroundTheory_HeightsAndTheta_Heights_HomogeneousLocalization_Statements", "via": ["solution", "statement"]}

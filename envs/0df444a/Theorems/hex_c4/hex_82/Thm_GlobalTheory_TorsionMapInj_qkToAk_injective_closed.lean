@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_82.Thm_GlobalTheory_TorsionMapInj_qkToAk_injective_closed
 -- name    : GlobalTheory.TorsionMapInj.qkToAk_injective_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:44.010246+00:00
 -- url     : https://prove2.me/theorems/c482d0c1-7eaa-5163-a491-2e1a1e971ce6

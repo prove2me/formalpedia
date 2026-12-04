@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.killed_bernstein_finite_resolvent_measure_exists
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-21T15:39:20.484819+00:00
 -- url     : https://prove2.me/submissions/a6ac14d0-6131-41be-b86d-4110ffc5dc03
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_fa.hex_66.Thm_AvramDividend_Classical_killed_bernstein_truncation_laplace_approximants

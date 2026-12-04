@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_95.Thm_Formalism_L2_SG_Pf_TupGlobApprox_close_of_target
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.close_of_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:25:43.171109+00:00
 -- url     : https://prove2.me/theorems/89959cee-221a-519d-a90f-6c01fcdd0ba5

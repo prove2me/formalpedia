@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_MemLoc_CrisMap_unit_l
 -- name    : GlobalTheory.MemLoc.CrisMap.unit_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:00.606667+00:00
 -- url     : https://prove2.me/theorems/00716b8a-bc43-508e-990a-ceaa6482ab31

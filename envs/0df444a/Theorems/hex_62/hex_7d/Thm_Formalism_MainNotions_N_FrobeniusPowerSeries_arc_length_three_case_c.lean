@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7d.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_case_c
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_case_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:12:49.102498+00:00
 -- url     : https://prove2.me/theorems/627d034c-3804-5185-84ee-5c2d4bb504d1

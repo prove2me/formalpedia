@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b8.Thm_GlobalTheory_LocOver_ZStep_smul_memO
 -- name    : GlobalTheory.LocOver.ZStep.smul_memO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:39.357921+00:00
 -- url     : https://prove2.me/theorems/a0b81ff6-cd2b-5b3e-9b09-70e6128a625a

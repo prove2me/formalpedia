@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9a.Thm_GlobalTheory_Hk3_Meet_class_sum_apply
 -- name    : GlobalTheory.Hk3.Meet.class_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:32:58.850934+00:00
 -- url     : https://prove2.me/theorems/7e9a8a8c-364c-472a-9324-4a93d673a7de

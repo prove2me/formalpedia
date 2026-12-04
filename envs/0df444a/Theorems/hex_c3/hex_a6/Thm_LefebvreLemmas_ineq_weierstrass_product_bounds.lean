@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a6.Thm_LefebvreLemmas_ineq_weierstrass_product_bounds
 -- name    : LefebvreLemmas.ineq_weierstrass_product_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:57.313701+00:00
 -- url     : https://prove2.me/theorems/c3a66232-897d-512e-9617-7abecca5e0c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bf.Thm_GlobalTheory_WeilDeligne_charPol_wdOf
 -- name    : GlobalTheory.WeilDeligne.charPol_wdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:19.33907+00:00
 -- url     : https://prove2.me/theorems/d7bf4ca3-9284-5d33-8417-89ed6f10201e

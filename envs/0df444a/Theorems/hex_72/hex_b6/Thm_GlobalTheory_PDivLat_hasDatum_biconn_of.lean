@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b6.Thm_GlobalTheory_PDivLat_hasDatum_biconn_of
 -- name    : GlobalTheory.PDivLat.hasDatum_biconn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:46:39.817391+00:00
 -- url     : https://prove2.me/theorems/72b659dd-34da-5e64-8b8c-314fd13122a6

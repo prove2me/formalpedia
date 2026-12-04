@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9b.Thm_PositivityTheory_RgBcC_Cxa_hasDerivAt_Mt_curve
 -- name    : PositivityTheory.RgBcC.Cxa.hasDerivAt_Mt_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:46:50.183808+00:00
 -- url     : https://prove2.me/theorems/3d9b28c0-6786-50e7-b704-30fc4606ecf1

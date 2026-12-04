@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3c.Thm_GlobalTheory_LevelPeriods_exists_periods
 -- name    : GlobalTheory.LevelPeriods.exists_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:01.65158+00:00
 -- url     : https://prove2.me/theorems/783c8b12-1db9-5dd6-be75-a5727d75d1f6

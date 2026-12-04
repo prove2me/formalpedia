@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a8.Thm_GlobalTheory_ModelTypings_RZ_eq
 -- name    : GlobalTheory.ModelTypings.RZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:40.707617+00:00
 -- url     : https://prove2.me/theorems/67a83f0d-a07d-536b-a1a7-2d5ecce1dfca

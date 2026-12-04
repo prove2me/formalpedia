@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_94.Thm_PositivityTheory_RgGu_NR_BoundB_leviProj_Zt
 -- name    : PositivityTheory.RgGu.NR.BoundB.leviProj_Zt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:20.433069+00:00
 -- url     : https://prove2.me/theorems/da94b055-6785-5cc0-a816-b138035194c5

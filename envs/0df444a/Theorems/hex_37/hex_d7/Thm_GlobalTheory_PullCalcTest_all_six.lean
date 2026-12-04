@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_PullCalcTest_all_six
 -- name    : GlobalTheory.PullCalcTest.all_six
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:25.979486+00:00
 -- url     : https://prove2.me/theorems/37d7247a-4846-5def-ba2a-798da4d54265

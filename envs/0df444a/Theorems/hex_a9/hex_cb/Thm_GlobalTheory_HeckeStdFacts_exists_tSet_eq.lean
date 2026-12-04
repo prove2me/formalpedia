@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cb.Thm_GlobalTheory_HeckeStdFacts_exists_tSet_eq
 -- name    : GlobalTheory.HeckeStdFacts.exists_tSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:49:53.670712+00:00
 -- url     : https://prove2.me/theorems/a9cbb7a1-f691-5043-a52b-31ce53eb4c69

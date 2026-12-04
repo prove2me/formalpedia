@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_84.Thm_GlobalTheory_LowIrr_yS_inj
 -- name    : GlobalTheory.LowIrr.yS_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:25.84602+00:00
 -- url     : https://prove2.me/theorems/3e84c638-25ce-50bc-bd1b-568ff1bd5ff2

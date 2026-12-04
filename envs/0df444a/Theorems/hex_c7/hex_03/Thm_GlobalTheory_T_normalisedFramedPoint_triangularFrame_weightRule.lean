@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_03.Thm_GlobalTheory_T_normalisedFramedPoint_triangularFrame_weightRule
 -- name    : GlobalTheory.T.normalisedFramedPoint_triangularFrame_weightRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:04:05.1371+00:00
 -- url     : https://prove2.me/theorems/c703ddc2-72a9-5a4d-89b4-11b164628843

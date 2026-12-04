@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8b.Thm_GlobalTheory_T_hasSum_card_cosets_diagonalDoubleCoset_GL
 -- name    : GlobalTheory.T.hasSum_card_cosets_diagonalDoubleCoset_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:26.008541+00:00
 -- url     : https://prove2.me/theorems/2c8b0ec2-e978-5825-83cd-d96d34922530

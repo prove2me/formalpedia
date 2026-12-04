@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c8.Thm_GlobalTheory_LowOff_partAt_iff
 -- name    : GlobalTheory.LowOff.partAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:17.256488+00:00
 -- url     : https://prove2.me/theorems/f6c8faed-9276-54da-8a1c-bd11676f6c6a

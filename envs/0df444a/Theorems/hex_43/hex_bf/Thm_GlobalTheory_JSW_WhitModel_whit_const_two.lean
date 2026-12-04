@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bf.Thm_GlobalTheory_JSW_WhitModel_whit_const_two
 -- name    : GlobalTheory.JSW.WhitModel.whit_const_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:05:06.702312+00:00
 -- url     : https://prove2.me/theorems/43bf69f0-bb5a-5ed8-bff8-95937bb337e3

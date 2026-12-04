@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_15.Thm_GlobalTheory_HTPlaceLeaf_htPlace
 -- name    : GlobalTheory.HTPlaceLeaf.htPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:13:47.475276+00:00
 -- url     : https://prove2.me/theorems/58152aa0-e026-5585-b968-f473f678bb05

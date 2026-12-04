@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_37.Thm_GroundTheory_Global_tendsto_continuedDedekindZeta_div_pow_zero
 -- name    : GroundTheory.Global.tendsto_continuedDedekindZeta_div_pow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:54.73919+00:00
 -- url     : https://prove2.me/theorems/643771be-048a-5858-a51e-29c39a37b229

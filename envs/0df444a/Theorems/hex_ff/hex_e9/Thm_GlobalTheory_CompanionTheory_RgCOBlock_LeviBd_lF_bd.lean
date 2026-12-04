@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e9.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LeviBd_lF_bd
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LeviBd.lF_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:03:36.871344+00:00
 -- url     : https://prove2.me/theorems/ffe95049-d0e8-5909-8243-06939e4dc29e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_95.Thm_GlobalTheory_FinalJoin_CurveField_curveOver_of_weberIn
 -- name    : GlobalTheory.FinalJoin.CurveField.curveOver_of_weberIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:48:17.932252+00:00
 -- url     : https://prove2.me/theorems/5e953bf2-3949-50c8-aa0a-5280c7ad1fb3

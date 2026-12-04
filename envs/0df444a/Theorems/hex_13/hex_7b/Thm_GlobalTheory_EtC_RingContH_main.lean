@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7b.Thm_GlobalTheory_EtC_RingContH_main
 -- name    : GlobalTheory.EtC.RingContH.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:29:50.888383+00:00
 -- url     : https://prove2.me/theorems/137bd4f0-09d6-5903-ba6d-b5c44ef818e4

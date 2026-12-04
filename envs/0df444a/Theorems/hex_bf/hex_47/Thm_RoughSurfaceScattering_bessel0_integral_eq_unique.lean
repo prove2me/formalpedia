@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_47.Thm_RoughSurfaceScattering_bessel0_integral_eq_unique
 -- name    : RoughSurfaceScattering.bessel0_integral_eq_unique
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T05:58:02.637533+00:00
 -- url     : https://prove2.me/theorems/bf47c56f-ae5c-54b4-b4f2-31cb933ec4d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_78.Thm_GlobalTheory_AdIsom_cpt_idem_self
 -- name    : GlobalTheory.AdIsom.cpt_idem_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:10.998819+00:00
 -- url     : https://prove2.me/theorems/2d78d340-6d4d-588a-985f-0bdc20b353b9

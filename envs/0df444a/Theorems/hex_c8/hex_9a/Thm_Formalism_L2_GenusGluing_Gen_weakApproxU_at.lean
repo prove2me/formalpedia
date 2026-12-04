@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9a.Thm_Formalism_L2_GenusGluing_Gen_weakApproxU_at
 -- name    : Formalism.L2.GenusGluing.Gen.weakApproxU_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:50:41.856304+00:00
 -- url     : https://prove2.me/theorems/c89af660-190c-5863-866b-c05cc00dabce

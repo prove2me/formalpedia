@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9b.Thm_GlobalTheory_Mem_DiagSp_signSpace_cut_eq
 -- name    : GlobalTheory.Mem.DiagSp.signSpace_cut_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:12.87189+00:00
 -- url     : https://prove2.me/theorems/069b9bff-28a2-57de-9eb4-9aeaa291a9dd

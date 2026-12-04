@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_65.Thm_GlobalTheory_HilbertLevels_ccp_eq
 -- name    : GlobalTheory.HilbertLevels.ccp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:57.894613+00:00
 -- url     : https://prove2.me/theorems/f965ea9f-b9d7-5d68-b18d-3860338de24c

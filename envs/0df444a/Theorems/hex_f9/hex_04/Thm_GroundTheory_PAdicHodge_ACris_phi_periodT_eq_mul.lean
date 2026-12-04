@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_04.Thm_GroundTheory_PAdicHodge_ACris_phi_periodT_eq_mul
 -- name    : GroundTheory.PAdicHodge.ACris.phi_periodT_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:17:09.337824+00:00
 -- url     : https://prove2.me/theorems/f904f25d-29e5-4507-b474-161ae484b6dd

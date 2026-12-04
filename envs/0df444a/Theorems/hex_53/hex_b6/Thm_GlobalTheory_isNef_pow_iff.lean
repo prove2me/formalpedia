@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b6.Thm_GlobalTheory_isNef_pow_iff
 -- name    : GlobalTheory.isNef_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:24.407765+00:00
 -- url     : https://prove2.me/theorems/53b6d22e-53f9-5d0d-8141-289f59edfdbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_84.Thm_GlobalTheory_LowerHeckeCount_cond_iff
 -- name    : GlobalTheory.LowerHeckeCount.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:14.538887+00:00
 -- url     : https://prove2.me/theorems/9a8483ed-d2e4-54dd-82c0-d11f53ddfb0a

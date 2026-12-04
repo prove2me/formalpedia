@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e8.Thm_GlobalTheory_T_exists_integralKeyInvariantRule_charZero
 -- name    : GlobalTheory.T.exists_integralKeyInvariantRule_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:08.080216+00:00
 -- url     : https://prove2.me/theorems/5ee84431-ca91-55de-a44e-a6fe1bdc90e2

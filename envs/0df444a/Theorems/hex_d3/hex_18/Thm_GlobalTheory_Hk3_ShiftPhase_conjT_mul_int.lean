@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_18.Thm_GlobalTheory_Hk3_ShiftPhase_conjT_mul_int
 -- name    : GlobalTheory.Hk3.ShiftPhase.conjT_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:31.905489+00:00
 -- url     : https://prove2.me/theorems/d3180d16-34c9-5958-8a16-903dc5153b51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_GlobalTheory_WH_pullY_mem_Z
 -- name    : GlobalTheory.WH.pullY_mem_Z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:50:48.66357+00:00
 -- url     : https://prove2.me/theorems/e36b7203-ed77-58f9-beb5-6aa241dc95bb

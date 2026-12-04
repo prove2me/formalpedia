@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ac.Thm_GlobalTheory_ZM_LocalGraph_exists_hom_near_of_graphs
 -- name    : GlobalTheory.ZM.LocalGraph.exists_hom_near_of_graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:38:36.778492+00:00
 -- url     : https://prove2.me/theorems/5bacd19e-b365-560a-afc5-3f97fcc4ea5d

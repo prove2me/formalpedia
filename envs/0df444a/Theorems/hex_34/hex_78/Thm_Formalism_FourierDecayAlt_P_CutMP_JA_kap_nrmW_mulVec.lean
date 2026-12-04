@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_78.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_kap_nrmW_mulVec
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.kap_nrmW_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:35:43.912481+00:00
 -- url     : https://prove2.me/theorems/3478f67b-3ceb-574b-b222-c31435719550

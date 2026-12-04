@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_29.Thm_Formalism_FourierDecayAlt_P_frame_parameter_regularity
 -- name    : Formalism.FourierDecayAlt.P.frame_parameter_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:25:16.851819+00:00
 -- url     : https://prove2.me/theorems/c729d88f-932a-51ea-ae77-694a1c4f998c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2f.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_decomp__8b95d52c3023
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_decomp__8b95d52c3023
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:27.670352+00:00
 -- url     : https://prove2.me/theorems/7b2f478e-2802-5a65-b761-bdf1aa79eb87

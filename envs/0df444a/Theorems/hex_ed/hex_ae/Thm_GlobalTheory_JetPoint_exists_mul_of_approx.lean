@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ae.Thm_GlobalTheory_JetPoint_exists_mul_of_approx
 -- name    : GlobalTheory.JetPoint.exists_mul_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:45.436838+00:00
 -- url     : https://prove2.me/theorems/edae84d9-82d4-5b60-b38f-101ebb9b871a

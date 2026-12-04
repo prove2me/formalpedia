@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b0.Thm_GlobalTheory_DefiniteBC_exists_equiv_dual
 -- name    : GlobalTheory.DefiniteBC.exists_equiv_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T12:34:53.279312+00:00
 -- url     : https://prove2.me/theorems/dfb0448d-8993-5cfd-bfea-20632a7eab7b

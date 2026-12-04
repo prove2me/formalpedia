@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_dd.Thm_GlobalTheory_Hk3_ResWitt_intM_mul
 -- name    : GlobalTheory.Hk3.ResWitt.intM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:27.987717+00:00
 -- url     : https://prove2.me/theorems/9fdde276-2b3d-5540-8e8a-f99fe97066e0

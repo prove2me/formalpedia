@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0d.Thm_GlobalTheory_Hk3_SquareDiag_diag_sel
 -- name    : GlobalTheory.Hk3.SquareDiag.diag_sel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:53.584432+00:00
 -- url     : https://prove2.me/theorems/f30d0038-f8b0-57a4-ac56-c51ff14b9dfe

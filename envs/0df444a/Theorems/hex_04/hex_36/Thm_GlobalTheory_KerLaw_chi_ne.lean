@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_GlobalTheory_KerLaw_chi_ne
 -- name    : GlobalTheory.KerLaw.chi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:33.328155+00:00
 -- url     : https://prove2.me/theorems/0436ac36-8aab-5c76-a809-fef0287f7128

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_11.Thm_GlobalTheory_QLog_OpLin_le_order_prod_pow
 -- name    : GlobalTheory.QLog.OpLin.le_order_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:00.998272+00:00
 -- url     : https://prove2.me/theorems/c211281b-1bd2-5a49-9166-1174a21bdd69

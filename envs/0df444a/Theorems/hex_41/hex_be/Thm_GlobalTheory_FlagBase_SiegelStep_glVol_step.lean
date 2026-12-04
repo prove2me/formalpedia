@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_be.Thm_GlobalTheory_FlagBase_SiegelStep_glVol_step
 -- name    : GlobalTheory.FlagBase.SiegelStep.glVol_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:09:38.259152+00:00
 -- url     : https://prove2.me/theorems/41be9188-45a8-5317-a5eb-3ee0e348d1e7

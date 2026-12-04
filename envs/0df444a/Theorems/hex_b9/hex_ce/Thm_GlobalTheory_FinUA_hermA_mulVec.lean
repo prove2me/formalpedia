@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ce.Thm_GlobalTheory_FinUA_hermA_mulVec
 -- name    : GlobalTheory.FinUA.hermA_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:25:34.573529+00:00
 -- url     : https://prove2.me/theorems/b9ce2ccc-ee63-5811-ba97-efeb1ce51c50

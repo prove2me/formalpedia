@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e7.Thm_GlobalTheory_FinAdIdent_good_away
 -- name    : GlobalTheory.FinAdIdent.good_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:45:25.491807+00:00
 -- url     : https://prove2.me/theorems/43e7a717-b8c4-5b76-b8d7-b2a1dba1219c

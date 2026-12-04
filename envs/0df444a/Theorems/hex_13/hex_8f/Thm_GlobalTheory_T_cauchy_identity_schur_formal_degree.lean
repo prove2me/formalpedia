@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8f.Thm_GlobalTheory_T_cauchy_identity_schur_formal_degree
 -- name    : GlobalTheory.T.cauchy_identity_schur_formal_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:53.722876+00:00
 -- url     : https://prove2.me/theorems/138f0bdc-8887-518a-bad0-daec506bf2dc

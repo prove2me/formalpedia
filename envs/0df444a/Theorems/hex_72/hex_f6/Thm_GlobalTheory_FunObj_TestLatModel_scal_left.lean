@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f6.Thm_GlobalTheory_FunObj_TestLatModel_scal_left
 -- name    : GlobalTheory.FunObj.TestLatModel.scal_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:30.065886+00:00
 -- url     : https://prove2.me/theorems/72f647e1-fef0-54d2-b4e1-86a75477e4df

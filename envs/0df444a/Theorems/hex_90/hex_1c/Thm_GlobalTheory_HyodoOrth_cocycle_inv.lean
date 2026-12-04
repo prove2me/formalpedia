@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1c.Thm_GlobalTheory_HyodoOrth_cocycle_inv
 -- name    : GlobalTheory.HyodoOrth.cocycle_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:14.122689+00:00
 -- url     : https://prove2.me/theorems/901c6714-ae4d-58f8-9aca-a90b5361c670

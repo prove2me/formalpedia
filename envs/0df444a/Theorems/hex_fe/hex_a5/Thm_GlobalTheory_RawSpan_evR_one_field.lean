@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a5.Thm_GlobalTheory_RawSpan_evR_one_field
 -- name    : GlobalTheory.RawSpan.evR_one_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:46:32.572348+00:00
 -- url     : https://prove2.me/theorems/fea5940a-9df0-5226-a778-cf2580fdd8a3

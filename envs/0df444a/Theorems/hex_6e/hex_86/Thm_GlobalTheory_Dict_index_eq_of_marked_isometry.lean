@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_86.Thm_GlobalTheory_Dict_index_eq_of_marked_isometry
 -- name    : GlobalTheory.Dict.index_eq_of_marked_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:36.235781+00:00
 -- url     : https://prove2.me/theorems/6e8621dd-555e-5b38-998d-679f3d0eb6aa

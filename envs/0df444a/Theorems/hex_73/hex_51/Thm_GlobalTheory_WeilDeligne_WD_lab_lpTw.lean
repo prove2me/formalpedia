@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_WeilDeligne_WD_lab_lpTw
 -- name    : GlobalTheory.WeilDeligne.WD.lab_lpTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:20.095629+00:00
 -- url     : https://prove2.me/theorems/73518e43-3187-5ea4-8ebb-4653ddcd6da5

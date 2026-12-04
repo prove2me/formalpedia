@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_UpperTheory_V_Ws_Ch_chain
 -- name    : UpperTheory.V.Ws.Ch.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:30:21.294507+00:00
 -- url     : https://prove2.me/theorems/7f5ab7a1-5819-557e-8b40-223ce31df096

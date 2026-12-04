@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_33.Thm_Formalism_L2_SG_Pf_TupOrb_det_uni
 -- name    : Formalism.L2.SG.Pf.TupOrb.det_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:45.202791+00:00
 -- url     : https://prove2.me/theorems/f5331aca-fb51-5943-8acb-e06a56697fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_aa.Thm_GlobalTheory_ArcPts_WeightZero_exists_expansion
 -- name    : GlobalTheory.ArcPts.WeightZero.exists_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:56:10.533369+00:00
 -- url     : https://prove2.me/theorems/d4aa2bd4-eb30-588b-a884-b4386cd1d03c

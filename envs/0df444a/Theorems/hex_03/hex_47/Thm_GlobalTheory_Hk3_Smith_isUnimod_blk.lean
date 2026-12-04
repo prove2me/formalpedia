@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_47.Thm_GlobalTheory_Hk3_Smith_isUnimod_blk
 -- name    : GlobalTheory.Hk3.Smith.isUnimod_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:46.001678+00:00
 -- url     : https://prove2.me/theorems/034776d9-681b-57a2-891e-d8bc579c5ebe

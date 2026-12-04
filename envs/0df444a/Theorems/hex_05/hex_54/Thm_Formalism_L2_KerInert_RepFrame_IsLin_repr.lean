@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_54.Thm_Formalism_L2_KerInert_RepFrame_IsLin_repr
 -- name    : Formalism.L2.KerInert.RepFrame.IsLin.repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:09.81059+00:00
 -- url     : https://prove2.me/theorems/05540c20-2e60-5b1b-a35b-3aababa1ece0

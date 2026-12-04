@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9f.Thm_GlobalTheory_Pst_StLat_exists_mul_eq_pow_pred
 -- name    : GlobalTheory.Pst.StLat.exists_mul_eq_pow_pred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:33:20.746813+00:00
 -- url     : https://prove2.me/theorems/eb9fd775-fe57-5c62-8b0b-489c7e3e73e1

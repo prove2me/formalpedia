@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2e.Thm_GlobalTheory_T_conj_of_frobenius_match
 -- name    : GlobalTheory.T.conj_of_frobenius_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:18.201665+00:00
 -- url     : https://prove2.me/theorems/c12eb754-2cdd-51cd-9f8e-41e8fc2622c1

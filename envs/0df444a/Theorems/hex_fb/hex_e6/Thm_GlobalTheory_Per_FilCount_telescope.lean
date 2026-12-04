@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e6.Thm_GlobalTheory_Per_FilCount_telescope
 -- name    : GlobalTheory.Per.FilCount.telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:41.054733+00:00
 -- url     : https://prove2.me/theorems/fbe6272f-aca4-5a57-a65d-6837568b3e9f

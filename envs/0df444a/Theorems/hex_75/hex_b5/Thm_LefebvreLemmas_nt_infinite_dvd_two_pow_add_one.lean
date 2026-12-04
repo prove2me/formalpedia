@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b5.Thm_LefebvreLemmas_nt_infinite_dvd_two_pow_add_one
 -- name    : LefebvreLemmas.nt_infinite_dvd_two_pow_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:48:48.881127+00:00
 -- url     : https://prove2.me/theorems/75b50e2e-27ee-5f01-bb36-aab16e637b04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_01.Thm_GlobalTheory_T_local_frame_derivation_compat
 -- name    : GlobalTheory.T.local_frame_derivation_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:37.217659+00:00
 -- url     : https://prove2.me/theorems/f701efd6-2a53-5aea-a12c-9afb8d71a84e

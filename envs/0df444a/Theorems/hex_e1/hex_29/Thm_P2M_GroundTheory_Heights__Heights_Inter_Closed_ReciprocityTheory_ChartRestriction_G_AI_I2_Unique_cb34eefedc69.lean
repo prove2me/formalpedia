@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_29.Thm_P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Unique_cb34eefedc69
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I2_Unique_cb34eefedc69
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:42:04.901674+00:00
 -- url     : https://prove2.me/theorems/e129f077-eeac-51a6-9017-50290af5cfa5

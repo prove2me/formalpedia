@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8b.Thm_GlobalTheory_HeckeRational_repr_map_mem
 -- name    : GlobalTheory.HeckeRational.repr_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:17.620362+00:00
 -- url     : https://prove2.me/theorems/118ba0ef-9c28-5003-a482-30737743c8d0

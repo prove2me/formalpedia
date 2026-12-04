@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_GlobalTheory_ExpImage_Sum_limit
 -- name    : GlobalTheory.ExpImage.Sum.limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:45:47.056821+00:00
 -- url     : https://prove2.me/theorems/92bd355e-47d5-58d2-bb87-111a44cd761f

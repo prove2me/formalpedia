@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_50.Thm_Formalism_L2_GenusGluing_Gen_integralAtInverse_holds
 -- name    : Formalism.L2.GenusGluing.Gen.integralAtInverse_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:49.445627+00:00
 -- url     : https://prove2.me/theorems/3350b01b-2a5c-5eea-8f5d-0a786950f4b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_96.Thm_GlobalTheory_Core_AtG_builtG_ind
 -- name    : GlobalTheory.Core.AtG.builtG_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:01.348482+00:00
 -- url     : https://prove2.me/theorems/bc96ed98-b428-5e9e-a479-26a2e7b0d041

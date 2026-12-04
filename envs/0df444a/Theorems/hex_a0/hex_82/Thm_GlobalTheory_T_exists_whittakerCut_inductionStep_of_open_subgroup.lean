@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_GlobalTheory_T_exists_whittakerCut_inductionStep_of_open_subgroup
 -- name    : GlobalTheory.T.exists_whittakerCut_inductionStep_of_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:01:25.212567+00:00
 -- url     : https://prove2.me/theorems/a082e4fe-303a-5a6f-a6b2-b21e1e837119

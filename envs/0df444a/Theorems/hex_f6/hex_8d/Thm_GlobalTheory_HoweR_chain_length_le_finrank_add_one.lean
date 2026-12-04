@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8d.Thm_GlobalTheory_HoweR_chain_length_le_finrank_add_one
 -- name    : GlobalTheory.HoweR.chain_length_le_finrank_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:32:48.726321+00:00
 -- url     : https://prove2.me/theorems/f68d8f20-bdcf-50d9-99af-13c0857f5068

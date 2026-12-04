@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_69.Thm_GlobalTheory_TypeTame_exists_conj_level
 -- name    : GlobalTheory.TypeTame.exists_conj_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:42.29922+00:00
 -- url     : https://prove2.me/theorems/28690300-84d0-5a9f-8c55-0d2fdcf3fe62

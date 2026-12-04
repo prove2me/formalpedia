@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b5.Thm_GlobalTheory_LamF_exists_pat_of_polAV
 -- name    : GlobalTheory.LamF.exists_pat_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:46:10.761967+00:00
 -- url     : https://prove2.me/theorems/5db5359c-993a-5206-82db-adfde3579388

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5d.Thm_GlobalTheory_HfCharProof_eps_eq
 -- name    : GlobalTheory.HfCharProof.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:51:50.753349+00:00
 -- url     : https://prove2.me/theorems/395d11c5-3e70-5188-b299-0102e2a2cfc8

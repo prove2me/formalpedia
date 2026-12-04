@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_79.Thm_GlobalTheory_PMon_Ram_coboundary_int_additive_mod
 -- name    : GlobalTheory.PMon.Ram.coboundary_int_additive_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:48.873103+00:00
 -- url     : https://prove2.me/theorems/00791f8a-2cc8-50fa-863a-56a8c101aa29

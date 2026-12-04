@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5e.Thm_GlobalTheory_KerWt_map_jetLin
 -- name    : GlobalTheory.KerWt.map_jetLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:34.710025+00:00
 -- url     : https://prove2.me/theorems/215edf93-1ec9-5a2b-8425-eeaa578ab650

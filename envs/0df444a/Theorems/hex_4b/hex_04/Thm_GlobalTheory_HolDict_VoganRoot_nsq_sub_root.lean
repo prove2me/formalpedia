@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_04.Thm_GlobalTheory_HolDict_VoganRoot_nsq_sub_root
 -- name    : GlobalTheory.HolDict.VoganRoot.nsq_sub_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:35.072296+00:00
 -- url     : https://prove2.me/theorems/4b042bb1-403a-59bc-b839-ef6a0ff69f2d

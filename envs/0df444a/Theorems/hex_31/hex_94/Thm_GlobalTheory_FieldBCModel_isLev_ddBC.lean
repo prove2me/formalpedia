@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_94.Thm_GlobalTheory_FieldBCModel_isLev_ddBC
 -- name    : GlobalTheory.FieldBCModel.isLev_ddBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:42.086517+00:00
 -- url     : https://prove2.me/theorems/31948223-c79d-5213-91dd-a492430afb37

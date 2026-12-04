@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_52.Thm_GlobalTheory_FunObj_GivenAdm_xi_unr
 -- name    : GlobalTheory.FunObj.GivenAdm.xi_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:00.489976+00:00
 -- url     : https://prove2.me/theorems/5552c1d4-7012-5302-863f-4319ac690881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fc.Thm_Formalism_CohomologicalDescent_E_res_anti_shift
 -- name    : Formalism.CohomologicalDescent.E.res_anti_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:23:09.91852+00:00
 -- url     : https://prove2.me/theorems/11fc6d2e-1ff9-5559-90cc-a8693534f847

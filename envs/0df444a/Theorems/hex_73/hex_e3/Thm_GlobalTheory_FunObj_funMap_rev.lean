@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e3.Thm_GlobalTheory_FunObj_funMap_rev
 -- name    : GlobalTheory.FunObj.funMap_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:02.570496+00:00
 -- url     : https://prove2.me/theorems/73e3e121-03f4-57ae-b2ad-45ed2c05f16e

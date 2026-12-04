@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4d.Thm_GlobalTheory_Mem_CoordForms_emb_injective
 -- name    : GlobalTheory.Mem.CoordForms.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:13.418481+00:00
 -- url     : https://prove2.me/theorems/ae4d9499-2a7a-5b4f-be8f-474091c084ef

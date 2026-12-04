@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0a.Thm_GroundTheory_Automorphic_GL2Classical_exists_uAction_center_eq_smul_of_gl2ArchRep_conj
 -- name    : GroundTheory.Automorphic.GL2Classical.exists_uAction_center_eq_smul_of_gl2ArchRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:39.693993+00:00
 -- url     : https://prove2.me/theorems/520a4ddd-47dc-5086-8b5c-a0fc10c6ea59

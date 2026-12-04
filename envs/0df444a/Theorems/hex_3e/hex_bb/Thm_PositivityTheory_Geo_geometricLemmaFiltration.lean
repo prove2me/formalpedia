@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bb.Thm_PositivityTheory_Geo_geometricLemmaFiltration
 -- name    : PositivityTheory.Geo.geometricLemmaFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:17:53.06861+00:00
 -- url     : https://prove2.me/theorems/3ebbd99f-35d3-58eb-a4b4-31ee84c6b361

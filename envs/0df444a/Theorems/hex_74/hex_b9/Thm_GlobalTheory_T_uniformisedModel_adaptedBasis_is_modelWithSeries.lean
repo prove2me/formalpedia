@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b9.Thm_GlobalTheory_T_uniformisedModel_adaptedBasis_is_modelWithSeries
 -- name    : GlobalTheory.T.uniformisedModel_adaptedBasis_is_modelWithSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:47:02.142542+00:00
 -- url     : https://prove2.me/theorems/74b941f4-f6ea-53ae-a367-c330d4e1696c

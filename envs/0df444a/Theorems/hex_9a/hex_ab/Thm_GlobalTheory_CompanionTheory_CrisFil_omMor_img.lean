@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ab.Thm_GlobalTheory_CompanionTheory_CrisFil_omMor_img
 -- name    : GlobalTheory.CompanionTheory.CrisFil.omMor_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:44.916469+00:00
 -- url     : https://prove2.me/theorems/9aabddb5-cdf7-51aa-941b-ad7d596a835c

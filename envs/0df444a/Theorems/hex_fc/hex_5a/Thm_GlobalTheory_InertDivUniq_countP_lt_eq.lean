@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5a.Thm_GlobalTheory_InertDivUniq_countP_lt_eq
 -- name    : GlobalTheory.InertDivUniq.countP_lt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:28.685769+00:00
 -- url     : https://prove2.me/theorems/fc5a632e-4f2f-51b0-afc2-67e1424e4e9e

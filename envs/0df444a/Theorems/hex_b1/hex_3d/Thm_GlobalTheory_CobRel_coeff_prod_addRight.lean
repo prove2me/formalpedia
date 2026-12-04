@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3d.Thm_GlobalTheory_CobRel_coeff_prod_addRight
 -- name    : GlobalTheory.CobRel.coeff_prod_addRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:21.787672+00:00
 -- url     : https://prove2.me/theorems/b13d5acd-7766-5869-b7d2-1e095e1187a1

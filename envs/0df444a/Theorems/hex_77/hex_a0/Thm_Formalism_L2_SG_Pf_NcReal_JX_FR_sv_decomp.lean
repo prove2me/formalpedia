@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a0.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_sv_decomp
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.FR.sv_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:27.330181+00:00
 -- url     : https://prove2.me/theorems/77a0dc41-6495-5193-8a4c-1992d4e47b60

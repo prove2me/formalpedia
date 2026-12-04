@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4a.Thm_GlobalTheory_PMon_CrisPlus_plus_alg
 -- name    : GlobalTheory.PMon.CrisPlus.plus_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:38.605829+00:00
 -- url     : https://prove2.me/theorems/6f4ad0b5-035d-58a8-99f7-591930b7df0a

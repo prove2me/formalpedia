@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_86.Thm_GlobalTheory_Mem_Col2_Crd_map_symm_map
 -- name    : GlobalTheory.Mem.Col2.Crd.map_symm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:04.15093+00:00
 -- url     : https://prove2.me/theorems/508636ca-5337-5090-8387-eab72c40e7c3

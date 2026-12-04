@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_eb.Thm_GlobalTheory_Jets_units_mul_pow_mul_inv_cancel
 -- name    : GlobalTheory.Jets.units_mul_pow_mul_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:56.250034+00:00
 -- url     : https://prove2.me/theorems/fceb8544-ec05-5e56-8026-57658b8bf97f

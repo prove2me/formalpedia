@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_40.Thm_Formalism_L2_KerInert_WAP_exists_int_mul
 -- name    : Formalism.L2.KerInert.WAP.exists_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:32.730268+00:00
 -- url     : https://prove2.me/theorems/d040721a-3184-59d5-b345-863e90af5077

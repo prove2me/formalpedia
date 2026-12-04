@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b5.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_step
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:48:26.063165+00:00
 -- url     : https://prove2.me/theorems/86b56eb0-e60f-5e92-9a03-dafd8979d952

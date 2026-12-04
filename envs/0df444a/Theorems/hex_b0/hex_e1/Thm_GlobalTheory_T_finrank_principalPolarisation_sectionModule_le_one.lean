@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e1.Thm_GlobalTheory_T_finrank_principalPolarisation_sectionModule_le_one
 -- name    : GlobalTheory.T.finrank_principalPolarisation_sectionModule_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:48:59.159854+00:00
 -- url     : https://prove2.me/theorems/b0e19baa-994c-569c-843b-8c3afffc3a25

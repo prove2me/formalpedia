@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fc.Thm_GlobalTheory_Cartier_CartierDiv_generatesAt_genericPoint
 -- name    : GlobalTheory.Cartier.CartierDiv.generatesAt_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:25.189314+00:00
 -- url     : https://prove2.me/theorems/51fc057c-38b8-515a-9888-f02b4e8494f6

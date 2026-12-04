@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_14.Thm_GlobalTheory_CompanionTheory_ChartLocBc_tens_of_ring
 -- name    : GlobalTheory.CompanionTheory.ChartLocBc.tens_of_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:10.11652+00:00
 -- url     : https://prove2.me/theorems/bc145186-1ca7-55d4-907f-086b8826b426

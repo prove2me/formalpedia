@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_72.Thm_Formalism_L2_KerInert_ie_homL_pull
 -- name    : Formalism.L2.KerInert.ie_homL_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:43:29.486525+00:00
 -- url     : https://prove2.me/theorems/d7725ca5-7001-5d75-993b-8d34bff976c3

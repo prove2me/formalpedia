@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_45.Thm_GlobalTheory_EisBL_DoubledGroupTopology_borelSpace_doubled_group_eq
 -- name    : GlobalTheory.EisBL.DoubledGroupTopology.borelSpace_doubled_group_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:11.371404+00:00
 -- url     : https://prove2.me/theorems/b745a45c-ef08-51b0-9165-0bb397a81211

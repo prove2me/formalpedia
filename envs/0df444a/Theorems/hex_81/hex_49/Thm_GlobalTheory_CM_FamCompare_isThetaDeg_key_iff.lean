@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_49.Thm_GlobalTheory_CM_FamCompare_isThetaDeg_key_iff
 -- name    : GlobalTheory.CM.FamCompare.isThetaDeg_key_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:39.243432+00:00
 -- url     : https://prove2.me/theorems/81491f87-5b21-5b7a-9e22-c17eb515c72e

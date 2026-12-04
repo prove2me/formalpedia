@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_54.Thm_GlobalTheory_TraceClassRank_rankAtPlaces_of_tie
 -- name    : GlobalTheory.TraceClassRank.rankAtPlaces_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:09.234244+00:00
 -- url     : https://prove2.me/theorems/9754f266-07af-53c3-adfe-a0020d72e431

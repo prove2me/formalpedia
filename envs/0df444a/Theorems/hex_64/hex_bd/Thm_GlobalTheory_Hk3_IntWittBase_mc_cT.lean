@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bd.Thm_GlobalTheory_Hk3_IntWittBase_mc_cT
 -- name    : GlobalTheory.Hk3.IntWittBase.mc_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:29:37.889906+00:00
 -- url     : https://prove2.me/theorems/64bd5b46-c227-5dd1-826b-110c25d6c353

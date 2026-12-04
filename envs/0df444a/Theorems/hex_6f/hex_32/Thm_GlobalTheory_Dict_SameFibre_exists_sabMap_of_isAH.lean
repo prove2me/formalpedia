@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_32.Thm_GlobalTheory_Dict_SameFibre_exists_sabMap_of_isAH
 -- name    : GlobalTheory.Dict.SameFibre.exists_sabMap_of_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:56.016089+00:00
 -- url     : https://prove2.me/theorems/6f32105d-ac04-5f96-b66a-f76a17b73892

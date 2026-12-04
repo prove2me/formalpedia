@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_91.Thm_GlobalTheory_HeckeNormal_form_sum_left
 -- name    : GlobalTheory.HeckeNormal.form_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:33.069642+00:00
 -- url     : https://prove2.me/theorems/d0912730-2b44-534f-9edc-e16f7d0234c0

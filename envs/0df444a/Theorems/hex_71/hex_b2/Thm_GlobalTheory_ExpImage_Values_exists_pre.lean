@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b2.Thm_GlobalTheory_ExpImage_Values_exists_pre
 -- name    : GlobalTheory.ExpImage.Values.exists_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:49:00.907096+00:00
 -- url     : https://prove2.me/theorems/71b23d9f-0a0c-545c-9dc3-bc461996983f

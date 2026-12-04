@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_aa.Thm_GlobalTheory_PMon_Ram_card_mul_herbrandPhi_natCast_of_totallyRamified
 -- name    : GlobalTheory.PMon.Ram.card_mul_herbrandPhi_natCast_of_totallyRamified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:29.93582+00:00
 -- url     : https://prove2.me/theorems/89aaed7a-1f1b-5577-9b1d-543b1c17a1ee

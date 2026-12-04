@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fc.Thm_GroundTheory_Global_DirichletHecke_proj_unitPart_inv_uniformizer
 -- name    : GroundTheory.Global.DirichletHecke.proj_unitPart_inv_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:32.508704+00:00
 -- url     : https://prove2.me/theorems/a8fc8c37-5f46-585d-8a7a-b5a6b93b8bb4

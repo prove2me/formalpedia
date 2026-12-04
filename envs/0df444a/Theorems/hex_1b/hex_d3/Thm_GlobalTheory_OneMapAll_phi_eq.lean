@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d3.Thm_GlobalTheory_OneMapAll_phi_eq
 -- name    : GlobalTheory.OneMapAll.phi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:31.816473+00:00
 -- url     : https://prove2.me/theorems/1bd37290-2c33-5eea-949b-2302dd0cf5d9

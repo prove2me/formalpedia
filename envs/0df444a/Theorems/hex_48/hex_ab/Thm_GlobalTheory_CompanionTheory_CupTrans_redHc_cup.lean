@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ab.Thm_GlobalTheory_CompanionTheory_CupTrans_redHc_cup
 -- name    : GlobalTheory.CompanionTheory.CupTrans.redHc_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:03.4641+00:00
 -- url     : https://prove2.me/theorems/48abb733-4d44-5cfc-85e8-11b7c3f642c8

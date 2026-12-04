@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ee.Thm_GlobalTheory_Mem_SymFrameRed_r_eq
 -- name    : GlobalTheory.Mem.SymFrameRed.r_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:29.673789+00:00
 -- url     : https://prove2.me/theorems/3deebfce-21b0-551d-8b99-dec4fc304463

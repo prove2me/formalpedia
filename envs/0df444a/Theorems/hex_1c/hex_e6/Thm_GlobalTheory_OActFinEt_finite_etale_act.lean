@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_GlobalTheory_OActFinEt_finite_etale_act
 -- name    : GlobalTheory.OActFinEt.finite_etale_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:07.741484+00:00
 -- url     : https://prove2.me/theorems/1ce6b58c-7090-56f3-8651-2731900d1c81

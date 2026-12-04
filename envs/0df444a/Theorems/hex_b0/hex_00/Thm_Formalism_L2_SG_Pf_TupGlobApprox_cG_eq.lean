@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_00.Thm_Formalism_L2_SG_Pf_TupGlobApprox_cG_eq
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.cG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:29.669501+00:00
 -- url     : https://prove2.me/theorems/b000b269-862c-5c2c-bca3-4ec0011241e6

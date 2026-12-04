@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_22.Thm_GlobalTheory_LetterBasis_smulPt_split
 -- name    : GlobalTheory.LetterBasis.smulPt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:13.624352+00:00
 -- url     : https://prove2.me/theorems/932214a6-5d17-5b4e-8e66-d116541b8e19

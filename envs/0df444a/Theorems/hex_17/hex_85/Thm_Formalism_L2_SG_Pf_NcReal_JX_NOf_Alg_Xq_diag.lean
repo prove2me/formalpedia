@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_85.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_Xq_diag
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.Xq_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:04.28348+00:00
 -- url     : https://prove2.me/theorems/1785a0bc-4cb8-575d-8450-a4944aac9daa

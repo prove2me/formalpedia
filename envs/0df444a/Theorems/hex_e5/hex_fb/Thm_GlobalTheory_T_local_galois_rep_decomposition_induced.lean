@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fb.Thm_GlobalTheory_T_local_galois_rep_decomposition_induced
 -- name    : GlobalTheory.T.local_galois_rep_decomposition_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:48.694638+00:00
 -- url     : https://prove2.me/theorems/e5fb201d-d799-5c5c-a754-19c2efb14a0d

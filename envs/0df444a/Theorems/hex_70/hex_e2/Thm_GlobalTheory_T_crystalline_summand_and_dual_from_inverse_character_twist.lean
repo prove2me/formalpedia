@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e2.Thm_GlobalTheory_T_crystalline_summand_and_dual_from_inverse_character_twist
 -- name    : GlobalTheory.T.crystalline_summand_and_dual_from_inverse_character_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:44:27.248988+00:00
 -- url     : https://prove2.me/theorems/70e2ff9c-ec38-55f3-a26d-8e905841f07e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cd.Thm_GlobalTheory_RowIndex_sigI_sigI
 -- name    : GlobalTheory.RowIndex.sigI_sigI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:29.175095+00:00
 -- url     : https://prove2.me/theorems/12cd3cfe-f9d0-576e-8731-d6aa04b75e59

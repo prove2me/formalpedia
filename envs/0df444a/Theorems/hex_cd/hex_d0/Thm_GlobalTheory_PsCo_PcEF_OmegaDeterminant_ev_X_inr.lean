@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d0.Thm_GlobalTheory_PsCo_PcEF_OmegaDeterminant_ev_X_inr
 -- name    : GlobalTheory.PsCo.PcEF.OmegaDeterminant.ev_X_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:38.444716+00:00
 -- url     : https://prove2.me/theorems/cdd0ca02-943e-56fa-aef9-06e493999c04

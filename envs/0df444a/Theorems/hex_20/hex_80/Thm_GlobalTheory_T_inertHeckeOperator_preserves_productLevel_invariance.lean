@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_GlobalTheory_T_inertHeckeOperator_preserves_productLevel_invariance
 -- name    : GlobalTheory.T.inertHeckeOperator_preserves_productLevel_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:54.892108+00:00
 -- url     : https://prove2.me/theorems/20806d44-729e-5b4a-9482-01cbd6f59d12

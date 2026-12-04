@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6a.Thm_GlobalTheory_Hk3_HoweG_GramA_hform_eq_dot
 -- name    : GlobalTheory.Hk3.HoweG.GramA.hform_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:10.935534+00:00
 -- url     : https://prove2.me/theorems/c26a211c-3ca9-5175-88db-fb012f392984

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d8.Thm_UpperTheory_Gal_G3_hopSpec_holds
 -- name    : UpperTheory.Gal.G3.hopSpec_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:33.49366+00:00
 -- url     : https://prove2.me/theorems/a0d8e42b-d741-5ee1-b146-a704c57b76fd

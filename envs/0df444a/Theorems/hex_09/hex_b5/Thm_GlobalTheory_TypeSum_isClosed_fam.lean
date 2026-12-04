@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b5.Thm_GlobalTheory_TypeSum_isClosed_fam
 -- name    : GlobalTheory.TypeSum.isClosed_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:39.031797+00:00
 -- url     : https://prove2.me/theorems/09b56601-a418-557e-9439-f8c6d903fa69

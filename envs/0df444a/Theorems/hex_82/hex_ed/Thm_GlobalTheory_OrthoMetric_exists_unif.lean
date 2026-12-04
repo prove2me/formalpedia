@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_GlobalTheory_OrthoMetric_exists_unif
 -- name    : GlobalTheory.OrthoMetric.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:44:09.737414+00:00
 -- url     : https://prove2.me/theorems/82eda423-70ca-56b5-ac4a-f977e6cf48eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_93.Thm_GlobalTheory_LiftLevel_TrOff_partAt_zero
 -- name    : GlobalTheory.LiftLevel.TrOff.partAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:33:20.782686+00:00
 -- url     : https://prove2.me/theorems/5c933ed8-0632-5cb4-94ea-1c9dbb39c514

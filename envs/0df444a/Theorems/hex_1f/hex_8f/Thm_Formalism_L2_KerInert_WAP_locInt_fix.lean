@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8f.Thm_Formalism_L2_KerInert_WAP_locInt_fix
 -- name    : Formalism.L2.KerInert.WAP.locInt_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:30.293916+00:00
 -- url     : https://prove2.me/theorems/1f8f879c-9d3b-5673-acdf-3667005c0280

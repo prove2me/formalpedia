@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_02.Thm_GlobalTheory_HeckeRational_repr_mem_of_basis_rational
 -- name    : GlobalTheory.HeckeRational.repr_mem_of_basis_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:14.927173+00:00
 -- url     : https://prove2.me/theorems/9102be74-ddd4-5e36-897e-22e5e91c440b

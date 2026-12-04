@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_29.Thm_GlobalTheory_PendOf_EigSpanProof_conjSum_add
 -- name    : GlobalTheory.PendOf.EigSpanProof.conjSum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:54.508059+00:00
 -- url     : https://prove2.me/theorems/fa29e52e-125c-5b8e-980d-29c0c6422c9d

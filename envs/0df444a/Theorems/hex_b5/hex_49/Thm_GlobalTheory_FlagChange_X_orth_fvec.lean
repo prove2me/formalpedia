@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_49.Thm_GlobalTheory_FlagChange_X_orth_fvec
 -- name    : GlobalTheory.FlagChange.X_orth_fvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:45.959004+00:00
 -- url     : https://prove2.me/theorems/b54941ba-717e-5b64-9c90-d3e67efcad55

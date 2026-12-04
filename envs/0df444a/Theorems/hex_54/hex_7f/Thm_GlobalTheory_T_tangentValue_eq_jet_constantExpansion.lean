@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7f.Thm_GlobalTheory_T_tangentValue_eq_jet_constantExpansion
 -- name    : GlobalTheory.T.tangentValue_eq_jet_constantExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:54.636616+00:00
 -- url     : https://prove2.me/theorems/547f9229-758a-5661-bcd5-2850505b46d7

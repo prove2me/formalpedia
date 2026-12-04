@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_83.Thm_Formalism_L2_KerInert_MMCoord_u_incl
 -- name    : Formalism.L2.KerInert.MMCoord.u_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:18:06.222485+00:00
 -- url     : https://prove2.me/theorems/29832ae1-2f4c-5aad-ab76-e08e6a5ff39f

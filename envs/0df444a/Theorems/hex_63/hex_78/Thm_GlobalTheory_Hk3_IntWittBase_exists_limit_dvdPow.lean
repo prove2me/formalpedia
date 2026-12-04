@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_78.Thm_GlobalTheory_Hk3_IntWittBase_exists_limit_dvdPow
 -- name    : GlobalTheory.Hk3.IntWittBase.exists_limit_dvdPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:12.925276+00:00
 -- url     : https://prove2.me/theorems/63783fb2-4d57-5ccb-9dfa-2ef13a231165

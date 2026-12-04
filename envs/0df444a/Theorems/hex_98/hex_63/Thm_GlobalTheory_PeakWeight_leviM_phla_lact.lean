@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_63.Thm_GlobalTheory_PeakWeight_leviM_phla_lact
 -- name    : GlobalTheory.PeakWeight.leviM_phla_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:57.273408+00:00
 -- url     : https://prove2.me/theorems/986301d9-118d-5c5d-8d78-8ef092882399

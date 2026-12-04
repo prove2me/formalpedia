@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_47.Thm_GlobalTheory_BSP_DiscCoeff_discCoeff_toDisc
 -- name    : GlobalTheory.BSP.DiscCoeff.discCoeff_toDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:40.619787+00:00
 -- url     : https://prove2.me/theorems/eb475f48-260a-5ee4-a7ab-a94af9f0061b

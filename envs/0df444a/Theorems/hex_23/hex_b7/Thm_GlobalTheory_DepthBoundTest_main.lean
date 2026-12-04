@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b7.Thm_GlobalTheory_DepthBoundTest_main
 -- name    : GlobalTheory.DepthBoundTest.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:35:02.492902+00:00
 -- url     : https://prove2.me/theorems/23b7e7ca-2615-5043-b20d-a6663989755f

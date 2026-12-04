@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d4.Thm_GlobalTheory_AdIsom_inv_mulVec_smul
 -- name    : GlobalTheory.AdIsom.inv_mulVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:46.05786+00:00
 -- url     : https://prove2.me/theorems/93d4f0f2-5d0f-5a03-a0c5-3b7df4b03793

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ed.Thm_GlobalTheory_PeakOrbit_testFn_rmul
 -- name    : GlobalTheory.PeakOrbit.testFn_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:17.838424+00:00
 -- url     : https://prove2.me/theorems/2ded34c5-d348-50b5-8386-449923cb9937

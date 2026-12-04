@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7f.Thm_Formalism_L2_SG_Pf_ThSomePf_det_diag_mul
 -- name    : Formalism.L2.SG.Pf.ThSomePf.det_diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:52.059578+00:00
 -- url     : https://prove2.me/theorems/7e7fbde1-97d1-598c-98cf-4086de1f1a1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6d.Thm_GlobalTheory_Mem_R3_DefLatBC_idemOf_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.idemOf_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:10.925848+00:00
 -- url     : https://prove2.me/theorems/9d6dd4a2-78b0-510c-b69f-8a5e4e7e8a5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c9.Thm_PI_UnitaryGroupMassFormula_IAT_lattices_away_from_place
 -- name    : PI.UnitaryGroupMassFormula.IAT.lattices_away_from_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:52.535738+00:00
 -- url     : https://prove2.me/theorems/bdc9e186-f71a-5738-abac-4529e8083441

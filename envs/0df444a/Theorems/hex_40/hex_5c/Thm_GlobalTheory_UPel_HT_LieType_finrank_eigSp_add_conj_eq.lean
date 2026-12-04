@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5c.Thm_GlobalTheory_UPel_HT_LieType_finrank_eigSp_add_conj_eq
 -- name    : GlobalTheory.UPel.HT.LieType.finrank_eigSp_add_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:02.684478+00:00
 -- url     : https://prove2.me/theorems/405cc919-a357-574c-b210-6f0059cfcb3a

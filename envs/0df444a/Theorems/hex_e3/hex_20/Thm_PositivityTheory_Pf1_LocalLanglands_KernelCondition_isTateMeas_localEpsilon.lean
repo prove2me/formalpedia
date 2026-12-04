@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_20.Thm_PositivityTheory_Pf1_LocalLanglands_KernelCondition_isTateMeas_localEpsilon
 -- name    : PositivityTheory.Pf1.LocalLanglands.KernelCondition.isTateMeas_localEpsilon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:32:39.781265+00:00
 -- url     : https://prove2.me/theorems/e3201d2c-1356-5083-871b-0d28a9eef8d8

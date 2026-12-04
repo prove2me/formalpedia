@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9b.Thm_GlobalTheory_exists_polBaseChange_oAct
 -- name    : GlobalTheory.exists_polBaseChange_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:32.046505+00:00
 -- url     : https://prove2.me/theorems/7f9b39b3-fb5e-5f50-90aa-0c2f3dacc5eb

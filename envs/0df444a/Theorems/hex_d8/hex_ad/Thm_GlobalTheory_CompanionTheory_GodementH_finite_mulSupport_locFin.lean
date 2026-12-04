@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ad.Thm_GlobalTheory_CompanionTheory_GodementH_finite_mulSupport_locFin
 -- name    : GlobalTheory.CompanionTheory.GodementH.finite_mulSupport_locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:35.52739+00:00
 -- url     : https://prove2.me/theorems/d8ada041-6f98-585b-8690-ab233358587d

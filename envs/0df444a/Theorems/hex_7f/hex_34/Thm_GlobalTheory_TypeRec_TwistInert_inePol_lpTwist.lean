@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_GlobalTheory_TypeRec_TwistInert_inePol_lpTwist
 -- name    : GlobalTheory.TypeRec.TwistInert.inePol_lpTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:06.670517+00:00
 -- url     : https://prove2.me/theorems/7f34d18e-b277-5779-aa07-dbc511078966

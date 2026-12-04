@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b0.Thm_GlobalTheory_HatNF_RaiseAdj_triple
 -- name    : GlobalTheory.HatNF.RaiseAdj.triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:18:36.461657+00:00
 -- url     : https://prove2.me/theorems/8bb024cf-e5c2-54c7-bb85-8e8d0e793e4b

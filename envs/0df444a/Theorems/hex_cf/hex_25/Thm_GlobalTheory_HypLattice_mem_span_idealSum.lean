@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_25.Thm_GlobalTheory_HypLattice_mem_span_idealSum
 -- name    : GlobalTheory.HypLattice.mem_span_idealSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:27.560079+00:00
 -- url     : https://prove2.me/theorems/cf25d9dd-23f8-5905-80b1-a10f6e927398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e9.Thm_GlobalTheory_PsCo_PcEF_BlockEvaluationOffDiagonal_ev_detbP
 -- name    : GlobalTheory.PsCo.PcEF.BlockEvaluationOffDiagonal.ev_detbP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:34.184685+00:00
 -- url     : https://prove2.me/theorems/91e930a6-c60f-5d7d-abbf-68e0f84a79a5

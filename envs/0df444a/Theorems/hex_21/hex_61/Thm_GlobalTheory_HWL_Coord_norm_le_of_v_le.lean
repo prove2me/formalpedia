@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_61.Thm_GlobalTheory_HWL_Coord_norm_le_of_v_le
 -- name    : GlobalTheory.HWL.Coord.norm_le_of_v_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:10:28.645233+00:00
 -- url     : https://prove2.me/theorems/2161eab8-2df6-59ad-bdf1-428938d9b5c7

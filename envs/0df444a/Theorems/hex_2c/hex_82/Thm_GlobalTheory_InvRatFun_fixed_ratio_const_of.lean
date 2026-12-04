@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_82.Thm_GlobalTheory_InvRatFun_fixed_ratio_const_of
 -- name    : GlobalTheory.InvRatFun.fixed_ratio_const_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:58:02.702757+00:00
 -- url     : https://prove2.me/theorems/2c829935-0f31-5770-9a07-ce2acc5bec0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7d.Thm_Formalism_FourierDecayAlt_P_PBP_headPic_nil
 -- name    : Formalism.FourierDecayAlt.P.PBP.headPic_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:22.900609+00:00
 -- url     : https://prove2.me/theorems/547d8374-3e98-50f7-812a-9b7b1405853f

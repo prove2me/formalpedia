@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ae.Thm_GlobalTheory_HkPts_heckeSet_eq
 -- name    : GlobalTheory.HkPts.heckeSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:25:47.493263+00:00
 -- url     : https://prove2.me/theorems/caae710c-6745-5af8-8520-14adbda999c4

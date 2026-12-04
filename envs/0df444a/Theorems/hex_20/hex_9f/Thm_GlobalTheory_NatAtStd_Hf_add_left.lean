@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9f.Thm_GlobalTheory_NatAtStd_Hf_add_left
 -- name    : GlobalTheory.NatAtStd.Hf_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:39.268037+00:00
 -- url     : https://prove2.me/theorems/209f1096-8791-5362-9ebc-f20fed56bce0

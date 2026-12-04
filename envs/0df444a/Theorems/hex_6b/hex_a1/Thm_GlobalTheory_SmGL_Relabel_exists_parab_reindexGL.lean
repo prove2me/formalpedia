@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a1.Thm_GlobalTheory_SmGL_Relabel_exists_parab_reindexGL
 -- name    : GlobalTheory.SmGL.Relabel.exists_parab_reindexGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:52:21.550476+00:00
 -- url     : https://prove2.me/theorems/6ba1fd29-82c9-5ee2-9ca9-183e322e1c10

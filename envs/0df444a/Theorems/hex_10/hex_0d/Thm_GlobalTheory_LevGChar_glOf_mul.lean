@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0d.Thm_GlobalTheory_LevGChar_glOf_mul
 -- name    : GlobalTheory.LevGChar.glOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:08.641756+00:00
 -- url     : https://prove2.me/theorems/100d1e41-5a22-5150-a009-8c5406199dc9

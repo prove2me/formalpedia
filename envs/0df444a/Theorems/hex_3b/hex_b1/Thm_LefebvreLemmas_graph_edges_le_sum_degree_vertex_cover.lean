@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b1.Thm_LefebvreLemmas_graph_edges_le_sum_degree_vertex_cover
 -- name    : LefebvreLemmas.graph_edges_le_sum_degree_vertex_cover
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:44.981483+00:00
 -- url     : https://prove2.me/theorems/3bb1749b-6ae7-50d2-9121-d3a77228aec7

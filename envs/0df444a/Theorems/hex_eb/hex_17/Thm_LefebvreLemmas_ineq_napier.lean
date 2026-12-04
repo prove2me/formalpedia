@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_17.Thm_LefebvreLemmas_ineq_napier
 -- name    : LefebvreLemmas.ineq_napier
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:01.220562+00:00
 -- url     : https://prove2.me/theorems/eb171f0f-62c5-5d3b-96da-aeff9a7e0e82

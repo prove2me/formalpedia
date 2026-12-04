@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_Formalism_L2_KerInert_RepFrame_isLin_stdLin
 -- name    : Formalism.L2.KerInert.RepFrame.isLin_stdLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:35.014583+00:00
 -- url     : https://prove2.me/theorems/92bd53c5-ab94-5c15-bfde-ccb37c028963

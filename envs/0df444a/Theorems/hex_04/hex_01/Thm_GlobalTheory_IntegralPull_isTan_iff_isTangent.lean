@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_01.Thm_GlobalTheory_IntegralPull_isTan_iff_isTangent
 -- name    : GlobalTheory.IntegralPull.isTan_iff_isTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:18.013701+00:00
 -- url     : https://prove2.me/theorems/04018dbd-baa3-5f21-a3da-9b2da4c34366

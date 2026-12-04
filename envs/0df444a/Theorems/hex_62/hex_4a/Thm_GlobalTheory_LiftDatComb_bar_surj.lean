@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4a.Thm_GlobalTheory_LiftDatComb_bar_surj
 -- name    : GlobalTheory.LiftDatComb.bar_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:46:49.215939+00:00
 -- url     : https://prove2.me/theorems/624a6903-21e4-560a-bb7b-dce9b8f56a8f

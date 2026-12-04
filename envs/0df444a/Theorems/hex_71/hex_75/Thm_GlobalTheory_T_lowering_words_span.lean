@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_75.Thm_GlobalTheory_T_lowering_words_span
 -- name    : GlobalTheory.T.lowering_words_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T18:30:13.064193+00:00
 -- url     : https://prove2.me/theorems/7175407d-4e65-5e1a-83f5-37e269f3099d

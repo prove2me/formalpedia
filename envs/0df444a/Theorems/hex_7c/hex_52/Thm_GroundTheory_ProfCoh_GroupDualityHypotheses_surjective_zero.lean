@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_52.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_surjective_zero
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.surjective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:13:58.255099+00:00
 -- url     : https://prove2.me/theorems/7c52e9be-42cc-5d83-b63e-0cb6e18c5c20

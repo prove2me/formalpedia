@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_13.Thm_GlobalTheory_PlaceGen_gen_by_local
 -- name    : GlobalTheory.PlaceGen.gen_by_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:20:50.979609+00:00
 -- url     : https://prove2.me/theorems/5613df11-8889-51ab-a930-42ae3c55f495

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3b.Thm_Formalism_L2_KerInert_MMFour_det_AB
 -- name    : Formalism.L2.KerInert.MMFour.det_AB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:20:01.042534+00:00
 -- url     : https://prove2.me/theorems/183baf1f-6a53-575e-98e5-7b5a5d6162ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_be.Thm_GlobalTheory_KerJ_evG_id_smul
 -- name    : GlobalTheory.KerJ.evG_id_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:51.303377+00:00
 -- url     : https://prove2.me/theorems/66be238d-9b26-506f-b183-1ddcc9dfccda

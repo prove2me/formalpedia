@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c2.Thm_GlobalTheory_KerOntoStd_finPart_cA
 -- name    : GlobalTheory.KerOntoStd.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:20:39.699897+00:00
 -- url     : https://prove2.me/theorems/36c29734-2139-599f-a421-6adf62c77c9f

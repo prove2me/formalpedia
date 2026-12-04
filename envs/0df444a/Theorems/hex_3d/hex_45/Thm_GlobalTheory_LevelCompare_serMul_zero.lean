@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_45.Thm_GlobalTheory_LevelCompare_serMul_zero
 -- name    : GlobalTheory.LevelCompare.serMul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:13.710582+00:00
 -- url     : https://prove2.me/theorems/3d45659d-d5e8-56cf-b18c-82e2a842adf0

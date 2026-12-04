@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cb.Thm_LefebvreLemmas_geo_unit_vectors_simplex_bound
 -- name    : LefebvreLemmas.geo_unit_vectors_simplex_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:34.705691+00:00
 -- url     : https://prove2.me/theorems/65cb2d3c-928f-51c9-b9fb-21242947382e

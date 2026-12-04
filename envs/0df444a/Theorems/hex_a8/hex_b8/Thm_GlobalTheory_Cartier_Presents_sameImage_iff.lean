@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b8.Thm_GlobalTheory_Cartier_Presents_sameImage_iff
 -- name    : GlobalTheory.Cartier.Presents.sameImage_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:34:46.067919+00:00
 -- url     : https://prove2.me/theorems/a8b85daa-7b04-568c-b602-559a7dda9873

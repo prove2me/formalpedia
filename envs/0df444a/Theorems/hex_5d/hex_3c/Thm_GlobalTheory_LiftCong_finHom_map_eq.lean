@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3c.Thm_GlobalTheory_LiftCong_finHom_map_eq
 -- name    : GlobalTheory.LiftCong.finHom_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:33.911485+00:00
 -- url     : https://prove2.me/theorems/5d3cfdf4-9285-57e8-80b3-6df410151d1e

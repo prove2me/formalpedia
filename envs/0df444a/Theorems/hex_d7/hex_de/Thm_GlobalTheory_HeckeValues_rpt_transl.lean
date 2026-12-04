@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_de.Thm_GlobalTheory_HeckeValues_rpt_transl
 -- name    : GlobalTheory.HeckeValues.rpt_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:21.471614+00:00
 -- url     : https://prove2.me/theorems/d7defd76-082b-564f-b0d1-0d2217d043ad

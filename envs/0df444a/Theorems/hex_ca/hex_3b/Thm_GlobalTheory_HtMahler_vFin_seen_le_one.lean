@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3b.Thm_GlobalTheory_HtMahler_vFin_seen_le_one
 -- name    : GlobalTheory.HtMahler.vFin_seen_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:49.142486+00:00
 -- url     : https://prove2.me/theorems/ca3bcfaf-a198-5c16-89c6-e67914bccd6d

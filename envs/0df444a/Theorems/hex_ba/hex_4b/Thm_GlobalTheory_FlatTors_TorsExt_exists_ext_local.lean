@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4b.Thm_GlobalTheory_FlatTors_TorsExt_exists_ext_local
 -- name    : GlobalTheory.FlatTors.TorsExt.exists_ext_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:38.06373+00:00
 -- url     : https://prove2.me/theorems/ba4bfcd0-6712-50b9-8a85-ed7085a8cf68

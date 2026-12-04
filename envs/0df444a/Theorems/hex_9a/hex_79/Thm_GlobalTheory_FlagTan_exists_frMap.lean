@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_79.Thm_GlobalTheory_FlagTan_exists_frMap
 -- name    : GlobalTheory.FlagTan.exists_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:16:54.377042+00:00
 -- url     : https://prove2.me/theorems/9a7944b1-2dc6-5000-892a-32e544216411

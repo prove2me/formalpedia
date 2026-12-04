@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ea.Thm_Formalism_L2_S_Pv_AmpOrbCoef_ampOrbCoefDD_of
 -- name    : Formalism.L2.S.Pv.AmpOrbCoef.ampOrbCoefDD_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:11:01.780496+00:00
 -- url     : https://prove2.me/theorems/aeea4bf9-2729-534c-b09c-37c5ed557cd1

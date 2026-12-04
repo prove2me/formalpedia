@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a7.Thm_GlobalTheory_RawSpan_thLaValAt_of_isShortRule
 -- name    : GlobalTheory.RawSpan.thLaValAt_of_isShortRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:02:33.831119+00:00
 -- url     : https://prove2.me/theorems/f3a7b9b8-1e8c-527b-b001-d9d2806224bc

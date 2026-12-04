@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_GlobalTheory_CompanionTheory_CupBeta_beta_cup
 -- name    : GlobalTheory.CompanionTheory.CupBeta.beta_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:06.976143+00:00
 -- url     : https://prove2.me/theorems/814b155d-bb96-58fe-9c6a-167b3d1ea5e0

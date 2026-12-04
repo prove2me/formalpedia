@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2e.Thm_P2M_GlobalTheory_FunObj_Comparison__cptO_mem_77f48680297a
 -- name    : P2M_GlobalTheory_FunObj_Comparison__cptO_mem_77f48680297a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:12.830481+00:00
 -- url     : https://prove2.me/theorems/542e74b8-59b7-50f4-8e75-f4b2aee13050

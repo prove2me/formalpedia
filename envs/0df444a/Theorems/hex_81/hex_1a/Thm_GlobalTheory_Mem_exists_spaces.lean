@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1a.Thm_GlobalTheory_Mem_exists_spaces
 -- name    : GlobalTheory.Mem.exists_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:29:49.666481+00:00
 -- url     : https://prove2.me/theorems/811ad982-9246-5eda-896a-82431fb895ec

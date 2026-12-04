@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fb.Thm_P2M_GlobalTheory_PositivityModel_isBig_iff__8423c7ab405a
 -- name    : P2M_GlobalTheory_PositivityModel_isBig_iff__8423c7ab405a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:09.468021+00:00
 -- url     : https://prove2.me/theorems/22fb685d-ac44-5862-ab9b-922d47f5085e

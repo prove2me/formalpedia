@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_61.Thm_GlobalTheory_LawDer_atZero_subst_of_unit
 -- name    : GlobalTheory.LawDer.atZero_subst_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:38.23579+00:00
 -- url     : https://prove2.me/theorems/a36131ed-5756-505e-be5a-63e709f479d0

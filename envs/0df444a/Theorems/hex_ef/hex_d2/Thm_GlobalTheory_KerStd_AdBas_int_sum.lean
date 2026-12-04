@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d2.Thm_GlobalTheory_KerStd_AdBas_int_sum
 -- name    : GlobalTheory.KerStd.AdBas.int_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:49.462781+00:00
 -- url     : https://prove2.me/theorems/efd24535-c823-5a9c-9cb6-42f814d72bee

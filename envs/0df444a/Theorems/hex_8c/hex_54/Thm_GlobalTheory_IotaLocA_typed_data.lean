@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_54.Thm_GlobalTheory_IotaLocA_typed_data
 -- name    : GlobalTheory.IotaLocA.typed_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:02.186488+00:00
 -- url     : https://prove2.me/theorems/8c544413-1db3-5c8c-ae28-05cb7ee56b59

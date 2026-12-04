@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_98.Thm_GlobalTheory_GprimUnder_exists_vG_under
 -- name    : GlobalTheory.GprimUnder.exists_vG_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:49.51518+00:00
 -- url     : https://prove2.me/theorems/3798cffa-2ee3-50c9-a611-bc35ddd1d648

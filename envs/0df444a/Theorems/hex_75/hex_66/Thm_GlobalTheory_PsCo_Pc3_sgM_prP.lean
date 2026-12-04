@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_66.Thm_GlobalTheory_PsCo_Pc3_sgM_prP
 -- name    : GlobalTheory.PsCo.Pc3.sgM_prP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:03.18405+00:00
 -- url     : https://prove2.me/theorems/756644e8-edda-5e85-8285-635ac3d63b65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_66.Thm_Formalism_FourierDecayAlt_P_CutSE_tsupport_sub_of
 -- name    : Formalism.FourierDecayAlt.P.CutSE.tsupport_sub_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:52.565599+00:00
 -- url     : https://prove2.me/theorems/7f6637fb-934b-5cd8-a9b8-1ad6e00e696b

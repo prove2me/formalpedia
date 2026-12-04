@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_65.Thm_GlobalTheory_PowGerm_BoxGerm_gs_stalkMap
 -- name    : GlobalTheory.PowGerm.BoxGerm.gs_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:19.180173+00:00
 -- url     : https://prove2.me/theorems/e0656bac-d8f0-53e1-b51e-1fa45a3d13a7

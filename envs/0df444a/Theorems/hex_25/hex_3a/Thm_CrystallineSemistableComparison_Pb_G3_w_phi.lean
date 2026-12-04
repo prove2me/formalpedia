@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3a.Thm_CrystallineSemistableComparison_Pb_G3_w_phi
 -- name    : CrystallineSemistableComparison.Pb.G3.w_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:14:15.534271+00:00
 -- url     : https://prove2.me/theorems/253a9470-f5ee-56d2-b03c-09ba8c0cc61b

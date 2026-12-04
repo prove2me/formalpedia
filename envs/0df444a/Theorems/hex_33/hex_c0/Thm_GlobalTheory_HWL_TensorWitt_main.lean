@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c0.Thm_GlobalTheory_HWL_TensorWitt_main
 -- name    : GlobalTheory.HWL.TensorWitt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:35.725613+00:00
 -- url     : https://prove2.me/theorems/33c0ca09-db7d-52a3-a66e-a5424d031696

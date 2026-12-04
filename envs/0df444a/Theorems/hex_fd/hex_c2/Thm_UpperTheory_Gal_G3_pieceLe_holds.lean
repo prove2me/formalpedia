@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c2.Thm_UpperTheory_Gal_G3_pieceLe_holds
 -- name    : UpperTheory.Gal.G3.pieceLe_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:29.356135+00:00
 -- url     : https://prove2.me/theorems/fdc2bbd7-a168-524d-bc04-32a304f60beb

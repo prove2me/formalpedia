@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_df.Thm_GlobalTheory_Mem_Col2_LevRead_valued_natCast
 -- name    : GlobalTheory.Mem.Col2.LevRead.valued_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:58.835839+00:00
 -- url     : https://prove2.me/theorems/7cdf7713-20fe-5ae0-89a0-338eb286a30c

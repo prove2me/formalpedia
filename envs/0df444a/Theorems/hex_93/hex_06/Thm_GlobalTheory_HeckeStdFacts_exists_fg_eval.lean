@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_06.Thm_GlobalTheory_HeckeStdFacts_exists_fg_eval
 -- name    : GlobalTheory.HeckeStdFacts.exists_fg_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:30.929035+00:00
 -- url     : https://prove2.me/theorems/93060791-e741-56ae-a45f-9a7b18973c77

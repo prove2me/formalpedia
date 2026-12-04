@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c9.Thm_GlobalTheory_Hk3_GramSep_ringHomConjTranspose_mul_rev
 -- name    : GlobalTheory.Hk3.GramSep.ringHomConjTranspose_mul_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:05.657166+00:00
 -- url     : https://prove2.me/theorems/1dc9e1e8-e8f7-53ba-a6c7-3ced1820595a

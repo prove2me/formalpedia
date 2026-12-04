@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_22.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxPosIndep_cx_posPart_indep
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:26:10.984211+00:00
 -- url     : https://prove2.me/theorems/a422341e-1073-561b-a553-73a32086205c

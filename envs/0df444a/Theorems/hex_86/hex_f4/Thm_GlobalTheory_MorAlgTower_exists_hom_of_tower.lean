@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f4.Thm_GlobalTheory_MorAlgTower_exists_hom_of_tower
 -- name    : GlobalTheory.MorAlgTower.exists_hom_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:32.585286+00:00
 -- url     : https://prove2.me/theorems/86f44c29-85d6-515d-ac2f-40cf9ce1d298

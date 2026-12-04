@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_39.Thm_GlobalTheory_DetInv_isShift_of_iota_image
 -- name    : GlobalTheory.DetInv.isShift_of_iota_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:43:12.723942+00:00
 -- url     : https://prove2.me/theorems/d939ee44-c61c-5e99-9aa9-81afd1ebc03e

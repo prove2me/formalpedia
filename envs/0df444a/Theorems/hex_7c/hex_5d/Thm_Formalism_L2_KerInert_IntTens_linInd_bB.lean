@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5d.Thm_Formalism_L2_KerInert_IntTens_linInd_bB
 -- name    : Formalism.L2.KerInert.IntTens.linInd_bB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:21.81665+00:00
 -- url     : https://prove2.me/theorems/7c5da7ba-d32c-5d3d-9f7a-5d7e8dafe47d

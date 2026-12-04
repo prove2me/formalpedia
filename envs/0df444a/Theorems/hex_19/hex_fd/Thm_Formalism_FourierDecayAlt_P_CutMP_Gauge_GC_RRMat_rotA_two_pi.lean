@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fd.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_rotA_two_pi
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.rotA_two_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:15.193182+00:00
 -- url     : https://prove2.me/theorems/19fdf960-e0fe-5018-9ecd-20a403f9b018

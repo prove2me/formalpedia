@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f0.Thm_GlobalTheory_T_thetaPoints_change_levelIsometry_linearMap
 -- name    : GlobalTheory.T.thetaPoints_change_levelIsometry_linearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:53.223916+00:00
 -- url     : https://prove2.me/theorems/4ff02f58-9728-5cd1-ad49-c8ff916611ed

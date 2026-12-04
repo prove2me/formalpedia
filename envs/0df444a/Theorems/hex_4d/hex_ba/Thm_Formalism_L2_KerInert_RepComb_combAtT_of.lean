@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ba.Thm_Formalism_L2_KerInert_RepComb_combAtT_of
 -- name    : Formalism.L2.KerInert.RepComb.combAtT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:30.603619+00:00
 -- url     : https://prove2.me/theorems/4dba28b0-013a-55b7-9ee1-b0923d020c8d

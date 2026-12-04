@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_11.Thm_GlobalTheory_Proof_EigenvalueCoprimeConjugation_first_iff
 -- name    : GlobalTheory.Proof.EigenvalueCoprimeConjugation.first_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:47:58.50266+00:00
 -- url     : https://prove2.me/theorems/64114774-885c-5986-8c27-53dca071f1da

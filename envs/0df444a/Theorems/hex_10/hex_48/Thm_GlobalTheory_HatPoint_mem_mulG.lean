@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_48.Thm_GlobalTheory_HatPoint_mem_mulG
 -- name    : GlobalTheory.HatPoint.mem_mulG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:56.184708+00:00
 -- url     : https://prove2.me/theorems/1048f173-c841-5ee7-9452-44cd048fb035

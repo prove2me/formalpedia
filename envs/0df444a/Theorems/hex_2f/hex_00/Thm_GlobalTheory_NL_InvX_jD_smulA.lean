@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_00.Thm_GlobalTheory_NL_InvX_jD_smulA
 -- name    : GlobalTheory.NL.InvX.jD_smulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:11.133216+00:00
 -- url     : https://prove2.me/theorems/2f00829f-2b49-5f5d-9f79-f8b4da7cb98b

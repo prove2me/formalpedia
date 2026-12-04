@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_78.Thm_GroundTheory_Global_HeckeCharacter_LFunction_continuation_ne_zero
 -- name    : GroundTheory.Global.HeckeCharacter.LFunction_continuation_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:59.769258+00:00
 -- url     : https://prove2.me/theorems/8078bdca-0fd3-5baa-b569-a8aa1a431721

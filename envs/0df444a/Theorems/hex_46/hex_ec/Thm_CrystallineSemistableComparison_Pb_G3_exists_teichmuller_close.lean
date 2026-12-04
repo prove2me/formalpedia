@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ec.Thm_CrystallineSemistableComparison_Pb_G3_exists_teichmuller_close
 -- name    : CrystallineSemistableComparison.Pb.G3.exists_teichmuller_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:54.979003+00:00
 -- url     : https://prove2.me/theorems/46ec06a8-b34f-50b1-b797-a6585230ad7f

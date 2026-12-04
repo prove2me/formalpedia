@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_81.Thm_GlobalTheory_Pst_SumOneField_wdLin_comp_eq_zero
 -- name    : GlobalTheory.Pst.SumOneField.wdLin_comp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:32:37.476742+00:00
 -- url     : https://prove2.me/theorems/d881d8b4-6be0-5a2c-990d-1b80449e3d56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_56.Thm_Formalism_L2_SG_RowsConc_normExpSatTied_holds
 -- name    : Formalism.L2.SG.RowsConc.normExpSatTied_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:45:40.034647+00:00
 -- url     : https://prove2.me/theorems/9556a99d-0698-53d4-8ae1-174a2363ef5e

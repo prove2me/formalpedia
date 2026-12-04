@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_df.Thm_GlobalTheory_GridJoin_cart_eq_one
 -- name    : GlobalTheory.GridJoin.cart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:50:59.254711+00:00
 -- url     : https://prove2.me/theorems/63dfad07-eba6-5286-bfa3-95deccd62d33

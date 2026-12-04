@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8d.Thm_GlobalTheory_PrismS_Poly_exists_poly
 -- name    : GlobalTheory.PrismS.Poly.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:49.515011+00:00
 -- url     : https://prove2.me/theorems/c98d9f2f-9e68-51f7-aebd-9d3d816c6ef2

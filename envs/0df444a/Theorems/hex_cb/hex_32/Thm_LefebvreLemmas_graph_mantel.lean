@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_32.Thm_LefebvreLemmas_graph_mantel
 -- name    : LefebvreLemmas.graph_mantel
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:41.958647+00:00
 -- url     : https://prove2.me/theorems/cb3248fc-f11f-56a7-b794-589f38dac773

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bd.Thm_Formalism_FourierDecayAlt_P_CutBP_isBoundedBilinearMap_compR
 -- name    : Formalism.FourierDecayAlt.P.CutBP.isBoundedBilinearMap_compR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:56.999896+00:00
 -- url     : https://prove2.me/theorems/47bdda0b-6af8-5d18-b301-554202bd8486

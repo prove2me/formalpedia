@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_GlobalTheory_HeightInt_frob_row_integral
 -- name    : GlobalTheory.HeightInt.frob_row_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:13:44.084238+00:00
 -- url     : https://prove2.me/theorems/71d5b26c-feda-5f60-b653-e335cdc9e641

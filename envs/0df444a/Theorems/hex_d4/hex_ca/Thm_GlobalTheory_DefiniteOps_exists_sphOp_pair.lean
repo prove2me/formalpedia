@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ca.Thm_GlobalTheory_DefiniteOps_exists_sphOp_pair
 -- name    : GlobalTheory.DefiniteOps.exists_sphOp_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:32:43.606263+00:00
 -- url     : https://prove2.me/theorems/d4ca75f7-5c3c-5bae-9cbd-6bfb49888722

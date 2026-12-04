@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8c.Thm_GlobalTheory_HeightCounting_rightCongr_mem_range
 -- name    : GlobalTheory.HeightCounting.rightCongr_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:21.286632+00:00
 -- url     : https://prove2.me/theorems/4e8cac64-c30b-5d2f-acf4-30bfd496a9de

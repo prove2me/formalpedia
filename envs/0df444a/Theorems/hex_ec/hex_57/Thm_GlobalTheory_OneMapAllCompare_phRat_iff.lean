@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_57.Thm_GlobalTheory_OneMapAllCompare_phRat_iff
 -- name    : GlobalTheory.OneMapAllCompare.phRat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:40.029093+00:00
 -- url     : https://prove2.me/theorems/ec57378f-0bbd-516c-a416-3fa86f94db19

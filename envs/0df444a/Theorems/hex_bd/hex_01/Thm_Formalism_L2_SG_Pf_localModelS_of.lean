@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_01.Thm_Formalism_L2_SG_Pf_localModelS_of
 -- name    : Formalism.L2.SG.Pf.localModelS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:11.897303+00:00
 -- url     : https://prove2.me/theorems/bd0133be-fbc3-59e2-86c7-4a954b887002

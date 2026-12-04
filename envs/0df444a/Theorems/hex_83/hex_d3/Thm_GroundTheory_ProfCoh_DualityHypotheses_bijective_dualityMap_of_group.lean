@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d3.Thm_GroundTheory_ProfCoh_DualityHypotheses_bijective_dualityMap_of_group
 -- name    : GroundTheory.ProfCoh.DualityHypotheses.bijective_dualityMap_of_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:52:00.841995+00:00
 -- url     : https://prove2.me/theorems/83d36b71-35bd-5ad1-9b9f-b52eded102db

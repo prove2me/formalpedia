@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fa.Thm_GlobalTheory_T_inertLocal_mem_unitaryGroup_antidiagonalForm
 -- name    : GlobalTheory.T.inertLocal_mem_unitaryGroup_antidiagonalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:08.97939+00:00
 -- url     : https://prove2.me/theorems/a3fabdb0-35ee-51f5-987f-1d13073967f5

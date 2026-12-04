@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_19.Thm_LefebvreLemmas_comb_adj_or_common_neighbor_of_two_mul_degree
 -- name    : LefebvreLemmas.comb_adj_or_common_neighbor_of_two_mul_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:03.391665+00:00
 -- url     : https://prove2.me/theorems/7a198725-be53-5ade-ba35-7982ed0f3a29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c1.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_dZbar_exponential_character
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.dZbar_exponential_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:17.149976+00:00
 -- url     : https://prove2.me/theorems/f7c17480-d32b-562f-bfd9-ca2399d6483a

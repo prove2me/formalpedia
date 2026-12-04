@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_df.Thm_GlobalTheory_ConstSpan_main
 -- name    : GlobalTheory.ConstSpan.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:59.060634+00:00
 -- url     : https://prove2.me/theorems/47df6182-76e8-5fee-8114-a6bcd89fdcef

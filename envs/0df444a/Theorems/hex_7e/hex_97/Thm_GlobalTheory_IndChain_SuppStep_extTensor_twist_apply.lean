@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_97.Thm_GlobalTheory_IndChain_SuppStep_extTensor_twist_apply
 -- name    : GlobalTheory.IndChain.SuppStep.extTensor_twist_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:38.949268+00:00
 -- url     : https://prove2.me/theorems/7e973c59-aa1b-524d-b171-918d44a17697

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d3.Thm_GlobalTheory_HyodoOrth_goodO_Zl
 -- name    : GlobalTheory.HyodoOrth.goodO_Zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:14.437804+00:00
 -- url     : https://prove2.me/theorems/9ed3ced7-ac9a-5dda-98d5-b18633a37396

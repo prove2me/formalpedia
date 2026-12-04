@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_60.Thm_GlobalTheory_KerLaw_w_add
 -- name    : GlobalTheory.KerLaw.w_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:18:44.696481+00:00
 -- url     : https://prove2.me/theorems/0c60b209-83d7-5533-98fc-54342078a805

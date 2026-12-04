@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_63.Thm_Formalism_L2_SG_Pf_StabIntLat_Xinv_q
 -- name    : Formalism.L2.SG.Pf.StabIntLat.Xinv_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:27.221876+00:00
 -- url     : https://prove2.me/theorems/1863cbe6-371a-5f00-b1fd-8a5130db76a0

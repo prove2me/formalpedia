@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1c.Thm_GlobalTheory_SecTieEx_secTie_exists_unique
 -- name    : GlobalTheory.SecTieEx.secTie_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:43:41.478393+00:00
 -- url     : https://prove2.me/theorems/e91c5424-1f4d-50f5-b43a-4274992f5121

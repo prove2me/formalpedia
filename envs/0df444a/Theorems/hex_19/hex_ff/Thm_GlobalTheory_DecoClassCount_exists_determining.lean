@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ff.Thm_GlobalTheory_DecoClassCount_exists_determining
 -- name    : GlobalTheory.DecoClassCount.exists_determining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:42.439136+00:00
 -- url     : https://prove2.me/theorems/19ff77e6-676c-5521-9418-e07e100d524d

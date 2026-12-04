@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_21.Thm_GlobalTheory_WH_PullCoc_TZ_TY
 -- name    : GlobalTheory.WH.PullCoc.TZ_TY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:49:17.422484+00:00
 -- url     : https://prove2.me/theorems/c3212e85-6855-586e-871e-70f377cb07df

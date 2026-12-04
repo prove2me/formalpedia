@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d2.Thm_GlobalTheory_PMon_fund
 -- name    : GlobalTheory.PMon.fund
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:11.317117+00:00
 -- url     : https://prove2.me/theorems/78d232ac-1ce8-5060-b4be-7c9ad7a0aacb

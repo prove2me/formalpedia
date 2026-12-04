@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_89.Thm_TemporalVoter_lemma_2_8
 -- name    : TemporalVoter.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:13:37.097343+00:00
 -- url     : https://prove2.me/theorems/ce89333c-66d9-4da4-9b65-14bf1ed9dfdc

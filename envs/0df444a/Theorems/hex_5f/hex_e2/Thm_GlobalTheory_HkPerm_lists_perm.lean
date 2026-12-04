@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e2.Thm_GlobalTheory_HkPerm_lists_perm
 -- name    : GlobalTheory.HkPerm.lists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:25:50.07851+00:00
 -- url     : https://prove2.me/theorems/5fe223f4-5622-55df-9513-6d7038fc0266

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_32.Thm_GlobalTheory_AnReadModel_volume_ball_one
 -- name    : GlobalTheory.AnReadModel.volume_ball_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:34.456616+00:00
 -- url     : https://prove2.me/theorems/4e32d2f8-771c-57fa-8e83-469e85590a0f

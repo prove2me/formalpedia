@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_19.Thm_GlobalTheory_psiUnitOn_abLocus_pel
 -- name    : GlobalTheory.psiUnitOn_abLocus_pel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:05:59.53429+00:00
 -- url     : https://prove2.me/theorems/2319587a-2682-50e7-ad3c-8ca32afca0b4

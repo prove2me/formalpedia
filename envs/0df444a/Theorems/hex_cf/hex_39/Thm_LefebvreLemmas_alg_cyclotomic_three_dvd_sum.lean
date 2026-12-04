@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_LefebvreLemmas_alg_cyclotomic_three_dvd_sum
 -- name    : LefebvreLemmas.alg_cyclotomic_three_dvd_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.406524+00:00
 -- url     : https://prove2.me/theorems/cf39d35a-f3b5-58eb-923c-fe413ae30c32

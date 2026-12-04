@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_HL_UnimodSplit_main
 -- name    : GlobalTheory.HL.UnimodSplit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:52:50.547203+00:00
 -- url     : https://prove2.me/theorems/5a30090c-1535-5a2e-9ce5-19032b383a1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_24.Thm_Formalism_L2_SG_Pf_PhaseLiftCell_phaseAgreement_of_lift
 -- name    : Formalism.L2.SG.Pf.PhaseLiftCell.phaseAgreement_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:58:04.502481+00:00
 -- url     : https://prove2.me/theorems/9124f280-710f-5d89-afde-00ba7d8c47dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_76.Thm_GlobalTheory_FunObj_eq_one_of_conj_mem_of_pow
 -- name    : GlobalTheory.FunObj.eq_one_of_conj_mem_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:01:41.092345+00:00
 -- url     : https://prove2.me/theorems/dd76d438-a004-5256-8b06-ce41bb7279fa

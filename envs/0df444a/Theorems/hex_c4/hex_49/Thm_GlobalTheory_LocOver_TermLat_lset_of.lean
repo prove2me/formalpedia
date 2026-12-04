@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_49.Thm_GlobalTheory_LocOver_TermLat_lset_of
 -- name    : GlobalTheory.LocOver.TermLat.lset_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:46.494242+00:00
 -- url     : https://prove2.me/theorems/c4490ea4-d3c4-57ca-8f3e-bbd0cd5031bd

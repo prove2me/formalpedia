@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b9.Thm_GlobalTheory_Cartier_unitAt_genericPoint
 -- name    : GlobalTheory.Cartier.unitAt_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:58.925634+00:00
 -- url     : https://prove2.me/theorems/afb9b83b-96bd-51c2-b35f-dae5cecf769c

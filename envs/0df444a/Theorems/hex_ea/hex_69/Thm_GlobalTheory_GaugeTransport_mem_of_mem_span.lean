@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_69.Thm_GlobalTheory_GaugeTransport_mem_of_mem_span
 -- name    : GlobalTheory.GaugeTransport.mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:39.561701+00:00
 -- url     : https://prove2.me/theorems/ea6931cf-94cf-5f86-b300-414540143c36

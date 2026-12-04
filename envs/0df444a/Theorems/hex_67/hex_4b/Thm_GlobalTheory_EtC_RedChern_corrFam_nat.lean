@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4b.Thm_GlobalTheory_EtC_RedChern_corrFam_nat
 -- name    : GlobalTheory.EtC.RedChern.corrFam_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T02:30:12.582054+00:00
 -- url     : https://prove2.me/theorems/674b9701-73f7-411c-9706-fea083b60d00

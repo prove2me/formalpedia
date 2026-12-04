@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_LefebvreLemmas_geo_five_points_unit_square
 -- name    : LefebvreLemmas.geo_five_points_unit_square
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:08.750683+00:00
 -- url     : https://prove2.me/theorems/e3a73b1e-c10e-59ad-8dc5-749f6f6a71ea

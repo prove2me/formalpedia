@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fc.Thm_GlobalTheory_HolDict_HolOf_cd_mulM
 -- name    : GlobalTheory.HolDict.HolOf.cd_mulM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:33.064806+00:00
 -- url     : https://prove2.me/theorems/c7fc773d-d6cb-5ff3-bd81-ce217d767ed2

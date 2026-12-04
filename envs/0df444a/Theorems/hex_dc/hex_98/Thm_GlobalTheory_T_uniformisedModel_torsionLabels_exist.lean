@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_98.Thm_GlobalTheory_T_uniformisedModel_torsionLabels_exist
 -- name    : GlobalTheory.T.uniformisedModel_torsionLabels_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:40.966163+00:00
 -- url     : https://prove2.me/theorems/dc98ed59-762c-55e7-a4d2-4256645bb2c0

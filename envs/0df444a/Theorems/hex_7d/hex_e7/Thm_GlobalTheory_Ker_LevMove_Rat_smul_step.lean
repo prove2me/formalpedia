@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e7.Thm_GlobalTheory_Ker_LevMove_Rat_smul_step
 -- name    : GlobalTheory.Ker.LevMove.Rat.smul_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:56.665521+00:00
 -- url     : https://prove2.me/theorems/7de72a85-6209-55ec-ae8e-c62381943fcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a3.Thm_GlobalTheory_T_exists_model_dominating_models_on_open_cover
 -- name    : GlobalTheory.T.exists_model_dominating_models_on_open_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:57.387558+00:00
 -- url     : https://prove2.me/theorems/1ba3f99c-3840-56b5-a515-d1c951d825d7

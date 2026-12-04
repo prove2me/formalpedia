@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_60.Thm_GlobalTheory_EtC_gmPhi_surjective_of_noetherian
 -- name    : GlobalTheory.EtC.gmPhi_surjective_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:45:06.571133+00:00
 -- url     : https://prove2.me/theorems/9f60e765-9556-5efb-8ae7-140b5b9341d3

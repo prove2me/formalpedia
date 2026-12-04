@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_af.Thm_Formalism_L2_SG_Pf_Cnt_R3_forward
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.forward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:07.495196+00:00
 -- url     : https://prove2.me/theorems/17afa328-1e20-5b67-aff1-a11f8c43c052

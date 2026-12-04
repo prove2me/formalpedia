@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_88.Thm_GlobalTheory_T_integral_strictHenselian_acyclic_finitary
 -- name    : GlobalTheory.T.integral_strictHenselian_acyclic_finitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:27:35.404291+00:00
 -- url     : https://prove2.me/theorems/a888913c-9b0a-508a-aef9-cdca8f0942e8

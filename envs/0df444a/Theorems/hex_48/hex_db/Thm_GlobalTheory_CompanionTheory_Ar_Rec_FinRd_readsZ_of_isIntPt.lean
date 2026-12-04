@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_db.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_readsZ_of_isIntPt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.readsZ_of_isIntPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:36.689472+00:00
 -- url     : https://prove2.me/theorems/48db06be-a7b5-539a-aa0f-af3b1aa28411

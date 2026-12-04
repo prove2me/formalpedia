@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4e.Thm_GlobalTheory_HatNF_MulRelActual_eq_zero_of_hsVec
 -- name    : GlobalTheory.HatNF.MulRelActual.eq_zero_of_hsVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:36.267542+00:00
 -- url     : https://prove2.me/theorems/4f4ef84b-6fd6-5c58-9d7e-4f9d0c3bf6c8

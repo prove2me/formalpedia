@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_39.Thm_GlobalTheory_Per_exists_factorial_mul_eq_pow_ainf
 -- name    : GlobalTheory.Per.exists_factorial_mul_eq_pow_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:38:17.133055+00:00
 -- url     : https://prove2.me/theorems/fe3928ea-b1a5-545e-a057-c7c44fe905dd

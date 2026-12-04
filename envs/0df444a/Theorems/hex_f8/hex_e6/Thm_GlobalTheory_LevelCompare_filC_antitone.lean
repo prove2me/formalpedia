@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e6.Thm_GlobalTheory_LevelCompare_filC_antitone
 -- name    : GlobalTheory.LevelCompare.filC_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:10.199624+00:00
 -- url     : https://prove2.me/theorems/f8e60ba6-54fc-5186-81fa-d972228e9a08

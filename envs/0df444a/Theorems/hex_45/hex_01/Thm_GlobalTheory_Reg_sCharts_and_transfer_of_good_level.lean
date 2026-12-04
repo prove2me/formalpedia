@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_01.Thm_GlobalTheory_Reg_sCharts_and_transfer_of_good_level
 -- name    : GlobalTheory.Reg.sCharts_and_transfer_of_good_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:27.15572+00:00
 -- url     : https://prove2.me/theorems/4501a361-a5fb-558f-ba21-9ab083509957

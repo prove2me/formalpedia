@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_66.Thm_GlobalTheory_Mem_R3_Tr_weilFull_imp
 -- name    : GlobalTheory.Mem.R3.Tr.weilFull_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:45.505498+00:00
 -- url     : https://prove2.me/theorems/956685a5-3e2f-55f6-9590-857caaea3a42

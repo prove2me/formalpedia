@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_PrincData_herm_add_left
 -- name    : GlobalTheory.PrincData.herm_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:45.925169+00:00
 -- url     : https://prove2.me/theorems/e7776458-c2eb-5c5a-bfca-eec8e1039132

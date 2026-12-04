@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_82.Thm_GlobalTheory_IndTraceZero_IsSplit_commute
 -- name    : GlobalTheory.IndTraceZero.IsSplit.commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:53.343777+00:00
 -- url     : https://prove2.me/theorems/1c825f18-f142-5309-8cd6-fa48bdbbe490

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_29.Thm_UpperTheory_Gal_G3_liesOp_holds
 -- name    : UpperTheory.Gal.G3.liesOp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:35.757532+00:00
 -- url     : https://prove2.me/theorems/0f29ed75-fc5a-599f-89e6-785d830aec24

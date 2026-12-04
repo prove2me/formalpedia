@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9c.Thm_GlobalTheory_Hk3_HoweFix_eq_zero_of_mem_compl
 -- name    : GlobalTheory.Hk3.HoweFix.eq_zero_of_mem_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:43.318198+00:00
 -- url     : https://prove2.me/theorems/bf9ce7b2-0a61-5d9e-8c0f-ac31b64175b3

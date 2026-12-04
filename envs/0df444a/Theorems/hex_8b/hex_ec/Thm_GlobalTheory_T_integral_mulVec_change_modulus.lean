@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ec.Thm_GlobalTheory_T_integral_mulVec_change_modulus
 -- name    : GlobalTheory.T.integral_mulVec_change_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:51:13.708935+00:00
 -- url     : https://prove2.me/theorems/8bec8a79-9eca-5bce-82ba-e334c0b9e2a9

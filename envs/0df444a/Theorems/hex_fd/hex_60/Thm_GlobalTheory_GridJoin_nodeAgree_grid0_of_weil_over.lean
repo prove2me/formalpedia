@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_60.Thm_GlobalTheory_GridJoin_nodeAgree_grid0_of_weil_over
 -- name    : GlobalTheory.GridJoin.nodeAgree_grid0_of_weil_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:28.87635+00:00
 -- url     : https://prove2.me/theorems/fd60e38d-35c0-50ba-8196-ce5b477450c1

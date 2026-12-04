@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_13.Thm_GlobalTheory_ZH_TorsionUnit_unit_value
 -- name    : GlobalTheory.ZH.TorsionUnit.unit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:42.802231+00:00
 -- url     : https://prove2.me/theorems/9113ce7e-1a5a-5c95-a4f8-f87e1143c651

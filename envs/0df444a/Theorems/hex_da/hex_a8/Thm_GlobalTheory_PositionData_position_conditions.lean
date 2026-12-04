@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a8.Thm_GlobalTheory_PositionData_position_conditions
 -- name    : GlobalTheory.PositionData.position_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:16:58.809121+00:00
 -- url     : https://prove2.me/theorems/daa8f833-95c7-53d1-a096-b03a265e5027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_51.Thm_GlobalTheory_LzExist_lab_unique
 -- name    : GlobalTheory.LzExist.lab_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:10.364692+00:00
 -- url     : https://prove2.me/theorems/8b5138ec-a840-5ce4-8211-298a71964ee7

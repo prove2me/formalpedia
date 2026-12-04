@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_30.Thm_GlobalTheory_JSW_SpanModel_colU_add
 -- name    : GlobalTheory.JSW.SpanModel.colU_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:50:44.653099+00:00
 -- url     : https://prove2.me/theorems/75307a88-2698-5659-8831-f000203765c2

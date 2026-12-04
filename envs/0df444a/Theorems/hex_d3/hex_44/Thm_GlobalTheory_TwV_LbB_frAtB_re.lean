@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_44.Thm_GlobalTheory_TwV_LbB_frAtB_re
 -- name    : GlobalTheory.TwV.LbB.frAtB_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:16.555574+00:00
 -- url     : https://prove2.me/theorems/d344841f-017a-5c59-a1af-2df8d00a9049

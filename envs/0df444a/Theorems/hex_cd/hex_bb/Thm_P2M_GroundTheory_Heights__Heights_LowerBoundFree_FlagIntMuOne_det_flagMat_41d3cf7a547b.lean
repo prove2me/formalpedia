@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagIntMuOne_det_flagMat_41d3cf7a547b
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagIntMuOne_det_flagMat_41d3cf7a547b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:21:27.574769+00:00
 -- url     : https://prove2.me/theorems/cdbb4f8a-1ca5-524b-afa1-6a48ada7217b

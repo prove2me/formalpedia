@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_43.Thm_GlobalTheory_BSP_wmap_ev_eq
 -- name    : GlobalTheory.BSP.wmap_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:23.273481+00:00
 -- url     : https://prove2.me/theorems/ee4390da-027b-50bf-9051-5179e571fc3b

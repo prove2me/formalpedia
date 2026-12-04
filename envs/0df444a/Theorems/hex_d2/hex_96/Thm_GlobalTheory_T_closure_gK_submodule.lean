@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_96.Thm_GlobalTheory_T_closure_gK_submodule
 -- name    : GlobalTheory.T.closure_gK_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:45:22.128353+00:00
 -- url     : https://prove2.me/theorems/d296e8f6-3b80-5f9a-b78d-4f91bd486b02

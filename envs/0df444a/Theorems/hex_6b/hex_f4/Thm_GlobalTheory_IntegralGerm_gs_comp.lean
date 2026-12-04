@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_IntegralGerm_gs_comp
 -- name    : GlobalTheory.IntegralGerm.gs_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:43.467139+00:00
 -- url     : https://prove2.me/theorems/6bf4d30c-f489-5c10-aa2e-468341cdeaff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_89.Thm_GlobalTheory_Katz_CoefChange_mvPowerSeriesMap_evalTwoGroups
 -- name    : GlobalTheory.Katz.CoefChange.mvPowerSeriesMap_evalTwoGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:18:59.433329+00:00
 -- url     : https://prove2.me/theorems/ae890dff-c5c7-56de-b868-3f1fce938284

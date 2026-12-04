@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_TwU_pow_card_sub_dvd
 -- name    : GlobalTheory.TwU.pow_card_sub_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:35.187655+00:00
 -- url     : https://prove2.me/theorems/1177a858-5579-5d98-b5e3-728f3925a1ac

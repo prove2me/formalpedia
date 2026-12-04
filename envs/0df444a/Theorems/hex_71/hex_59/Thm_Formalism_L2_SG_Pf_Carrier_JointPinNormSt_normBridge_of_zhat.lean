@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_59.Thm_Formalism_L2_SG_Pf_Carrier_JointPinNormSt_normBridge_of_zhat
 -- name    : Formalism.L2.SG.Pf.Carrier.JointPinNormSt.normBridge_of_zhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:30:20.70124+00:00
 -- url     : https://prove2.me/theorems/7159cb13-3b22-5467-af9c-2d12d3850e0f

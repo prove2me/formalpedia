@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f2.Thm_GlobalTheory_Cyc_XX_pow_mem_of_QQ_pow_mul_mem_map_phi
 -- name    : GlobalTheory.Cyc.XX_pow_mem_of_QQ_pow_mul_mem_map_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:56.28087+00:00
 -- url     : https://prove2.me/theorems/ecf2dd7b-f292-57c6-aaf3-7277089b4744

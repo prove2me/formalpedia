@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_01.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_mem_iff_of_locBasisG
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.mem_iff_of_locBasisG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:21:42.196941+00:00
 -- url     : https://prove2.me/theorems/59019a30-24b6-55ff-8f81-a608300f44be

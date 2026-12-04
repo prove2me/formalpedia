@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0f.Thm_GlobalTheory_NL_RightExactKs_smul_coboundary
 -- name    : GlobalTheory.NL.RightExactKs.smul_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:48.24552+00:00
 -- url     : https://prove2.me/theorems/b90f66e8-5338-5666-922d-72b349ff3365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_27.Thm_GlobalTheory_ArcPts_WeightZero_exists_coeff_expansion
 -- name    : GlobalTheory.ArcPts.WeightZero.exists_coeff_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:35:18.592235+00:00
 -- url     : https://prove2.me/theorems/4b275a33-375c-54ba-8450-5c05bd1787ff

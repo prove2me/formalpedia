@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_18.Thm_GlobalTheory_GalTw_Test_valueWD
 -- name    : GlobalTheory.GalTw.Test.valueWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:14:30.173607+00:00
 -- url     : https://prove2.me/theorems/aa18143d-ba1d-5ed2-a3cc-90829966005c

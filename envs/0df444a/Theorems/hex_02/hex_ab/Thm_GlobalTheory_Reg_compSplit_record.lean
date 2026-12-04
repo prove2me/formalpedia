@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ab.Thm_GlobalTheory_Reg_compSplit_record
 -- name    : GlobalTheory.Reg.compSplit_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:46.240679+00:00
 -- url     : https://prove2.me/theorems/02abbbf5-feab-5624-b665-114a228cad24

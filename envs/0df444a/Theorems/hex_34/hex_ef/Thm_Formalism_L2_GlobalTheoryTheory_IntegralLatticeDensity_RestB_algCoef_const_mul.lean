@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestB_algCoef_const_mul
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestB.algCoef_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:39:01.054394+00:00
 -- url     : https://prove2.me/theorems/34efc091-29f5-5312-90b7-d05e1ecd0409

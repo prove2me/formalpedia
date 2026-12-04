@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_59.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_proof_6bb65ac4e7de
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_proof_6bb65ac4e7de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:22.878647+00:00
 -- url     : https://prove2.me/theorems/ce59c48c-5c32-520c-859f-43af30c98afc

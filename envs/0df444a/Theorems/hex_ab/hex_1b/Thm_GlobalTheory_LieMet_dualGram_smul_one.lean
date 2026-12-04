@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1b.Thm_GlobalTheory_LieMet_dualGram_smul_one
 -- name    : GlobalTheory.LieMet.dualGram_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:04.749522+00:00
 -- url     : https://prove2.me/theorems/ab1b1d36-a3f8-58b5-aac9-d6ffa78ef4f2

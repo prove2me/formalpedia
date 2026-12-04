@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ef.Thm_GlobalTheory_HL_LocComm_stab_commensurable
 -- name    : GlobalTheory.HL.LocComm.stab_commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:53:41.030798+00:00
 -- url     : https://prove2.me/theorems/d5ef41dc-3309-545b-8eea-939ffd919c60

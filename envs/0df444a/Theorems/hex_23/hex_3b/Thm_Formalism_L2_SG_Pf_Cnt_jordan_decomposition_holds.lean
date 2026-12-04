@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3b.Thm_Formalism_L2_SG_Pf_Cnt_jordan_decomposition_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.jordan_decomposition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:16:42.217359+00:00
 -- url     : https://prove2.me/theorems/233b9245-c523-5b9d-b9e7-3d6a897e9488

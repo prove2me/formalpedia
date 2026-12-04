@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ff.Thm_GlobalTheory_SplitAdelic_main
 -- name    : GlobalTheory.SplitAdelic.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:35.244542+00:00
 -- url     : https://prove2.me/theorems/3dff1d07-b83f-5d1d-9ec9-d7f10fa1d7dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_76.Thm_GlobalTheory_TypeSum_avgBd_sobCont
 -- name    : GlobalTheory.TypeSum.avgBd_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:01.594188+00:00
 -- url     : https://prove2.me/theorems/02761774-c92c-56dd-9d61-1f2efb74f29c

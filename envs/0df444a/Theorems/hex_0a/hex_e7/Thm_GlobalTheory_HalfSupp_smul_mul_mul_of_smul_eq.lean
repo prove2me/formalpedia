@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e7.Thm_GlobalTheory_HalfSupp_smul_mul_mul_of_smul_eq
 -- name    : GlobalTheory.HalfSupp.smul_mul_mul_of_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:53.893487+00:00
 -- url     : https://prove2.me/theorems/0ae7ce1e-e9f8-5acd-855d-4b07cc6fca9f

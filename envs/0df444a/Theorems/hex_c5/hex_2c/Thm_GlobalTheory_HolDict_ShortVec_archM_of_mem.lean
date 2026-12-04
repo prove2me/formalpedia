@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2c.Thm_GlobalTheory_HolDict_ShortVec_archM_of_mem
 -- name    : GlobalTheory.HolDict.ShortVec.archM_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:53:05.200059+00:00
 -- url     : https://prove2.me/theorems/c52c5f64-66a3-5099-a334-8f0cd19f1410

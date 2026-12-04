@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_27.Thm_RoughSurfaceScattering_Pimp_helmholtz_shift_upper
 -- name    : RoughSurfaceScattering.Pimp_helmholtz_shift_upper
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:26:05.186046+00:00
 -- url     : https://prove2.me/theorems/5527fa3f-7ef8-5aec-931e-adaae8278554

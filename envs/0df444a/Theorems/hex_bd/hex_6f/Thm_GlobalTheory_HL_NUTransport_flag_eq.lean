@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6f.Thm_GlobalTheory_HL_NUTransport_flag_eq
 -- name    : GlobalTheory.HL.NUTransport.flag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:16:22.098068+00:00
 -- url     : https://prove2.me/theorems/bd6fd6b3-a2be-5e59-aeaa-21aa809a237f

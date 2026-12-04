@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_88.Thm_Formalism_FourierDecayAlt_P_CutSE_radial_boundedness
 -- name    : Formalism.FourierDecayAlt.P.CutSE.radial_boundedness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:12.114957+00:00
 -- url     : https://prove2.me/theorems/a9880741-8a7b-5755-be43-5cd941a9eadc

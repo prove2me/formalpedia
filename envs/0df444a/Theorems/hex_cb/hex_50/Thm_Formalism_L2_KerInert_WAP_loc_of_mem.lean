@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_50.Thm_Formalism_L2_KerInert_WAP_loc_of_mem
 -- name    : Formalism.L2.KerInert.WAP.loc_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:24.32463+00:00
 -- url     : https://prove2.me/theorems/cb5070d1-a194-5e95-a916-72bc418ba152

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_53.Thm_ReciprocityTheory_ChartRestriction_G_DVR_cross_global
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.cross_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:06:11.012887+00:00
 -- url     : https://prove2.me/theorems/6853a70f-faee-5558-8461-5217a6d59a61

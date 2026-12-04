@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_69.Thm_GlobalTheory_FlatLine_Definite_exists_bc
 -- name    : GlobalTheory.FlatLine.Definite.exists_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:29.442075+00:00
 -- url     : https://prove2.me/theorems/31693a5d-6765-5270-a5e3-dc7b80635f41

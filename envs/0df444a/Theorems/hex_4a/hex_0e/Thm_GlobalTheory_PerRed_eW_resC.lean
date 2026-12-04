@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0e.Thm_GlobalTheory_PerRed_eW_resC
 -- name    : GlobalTheory.PerRed.eW_resC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:45:18.904586+00:00
 -- url     : https://prove2.me/theorems/4a0e8670-f121-551e-9b99-4e4748c40092

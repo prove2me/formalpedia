@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1e.Thm_LefebvreLemmas_geo_leibniz_centroid_identity
 -- name    : LefebvreLemmas.geo_leibniz_centroid_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:10.817303+00:00
 -- url     : https://prove2.me/theorems/db1e6541-861c-5d5f-8859-b541394f4c8c

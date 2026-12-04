@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9a.Thm_GlobalTheory_HeckeRecon_rt_one
 -- name    : GlobalTheory.HeckeRecon.rt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:33.270548+00:00
 -- url     : https://prove2.me/theorems/969a00ed-566c-5b25-9474-63b48ae97fe1

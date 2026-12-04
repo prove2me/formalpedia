@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_80.Thm_CrystallineSemistableComparison_Pb_locGr_h
 -- name    : CrystallineSemistableComparison.Pb.locGr_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:08:48.919511+00:00
 -- url     : https://prove2.me/theorems/3a80a110-568b-53bc-b82f-d912933f31d3

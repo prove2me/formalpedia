@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_04.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_WSk_lower
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.WSk_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:28.501674+00:00
 -- url     : https://prove2.me/theorems/9604c72b-d84f-53e7-b837-bbde87cd721d

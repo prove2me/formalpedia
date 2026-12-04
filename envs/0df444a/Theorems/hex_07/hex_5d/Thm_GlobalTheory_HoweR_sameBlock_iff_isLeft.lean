@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5d.Thm_GlobalTheory_HoweR_sameBlock_iff_isLeft
 -- name    : GlobalTheory.HoweR.sameBlock_iff_isLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:22.304845+00:00
 -- url     : https://prove2.me/theorems/075d201f-af05-56c1-a80d-c41116e90aef

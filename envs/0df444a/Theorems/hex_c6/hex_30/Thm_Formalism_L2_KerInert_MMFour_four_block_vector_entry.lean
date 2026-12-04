@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_30.Thm_Formalism_L2_KerInert_MMFour_four_block_vector_entry
 -- name    : Formalism.L2.KerInert.MMFour.four_block_vector_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:53.484498+00:00
 -- url     : https://prove2.me/theorems/c6303d04-93eb-5e39-a66a-02ae9670a638

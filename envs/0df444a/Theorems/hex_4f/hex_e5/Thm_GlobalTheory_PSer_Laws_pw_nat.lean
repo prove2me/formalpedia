@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e5.Thm_GlobalTheory_PSer_Laws_pw_nat
 -- name    : GlobalTheory.PSer.Laws.pw_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:26:44.730894+00:00
 -- url     : https://prove2.me/theorems/4fe59ea9-5554-56de-89f4-05cea99d35cc

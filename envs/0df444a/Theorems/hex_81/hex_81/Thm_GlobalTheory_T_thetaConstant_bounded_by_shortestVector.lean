@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_81.Thm_GlobalTheory_T_thetaConstant_bounded_by_shortestVector
 -- name    : GlobalTheory.T.thetaConstant_bounded_by_shortestVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:36:59.083827+00:00
 -- url     : https://prove2.me/theorems/8181b241-2a0c-5d6a-aafe-e4760341351c

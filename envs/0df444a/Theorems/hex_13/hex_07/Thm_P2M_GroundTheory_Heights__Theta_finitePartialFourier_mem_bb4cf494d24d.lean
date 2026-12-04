@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_07.Thm_P2M_GroundTheory_Heights__Theta_finitePartialFourier_mem_bb4cf494d24d
 -- name    : P2M_GroundTheory_Heights__Theta_finitePartialFourier_mem_bb4cf494d24d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:43.985801+00:00
 -- url     : https://prove2.me/theorems/1307d881-d2e2-5318-9658-edf5ab0cbdae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_04.Thm_GlobalTheory_FunObj_HatFrame_approx_of_mem_genGrp
 -- name    : GlobalTheory.FunObj.HatFrame.approx_of_mem_genGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:43.4956+00:00
 -- url     : https://prove2.me/theorems/a2045d5e-8ee0-5bf8-8462-ec39c412c494

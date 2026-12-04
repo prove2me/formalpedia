@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_44.Thm_GlobalTheory_DeRhamRead_isdRW_iff_isdRAt
 -- name    : GlobalTheory.DeRhamRead.isdRW_iff_isdRAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:43:49.099654+00:00
 -- url     : https://prove2.me/theorems/c7447cac-6c56-59b1-8495-2c056f6e99b9

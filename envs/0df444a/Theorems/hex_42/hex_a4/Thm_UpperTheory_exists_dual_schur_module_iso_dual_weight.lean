@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a4.Thm_UpperTheory_exists_dual_schur_module_iso_dual_weight
 -- name    : UpperTheory.exists_dual_schur_module_iso_dual_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:10:28.855297+00:00
 -- url     : https://prove2.me/theorems/42a473f6-0df5-56bc-9b3a-85e1c97ebf25

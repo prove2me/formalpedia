@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d0.Thm_GlobalTheory_CompanionTheory_GodementH_one_le_locFin
 -- name    : GlobalTheory.CompanionTheory.GodementH.one_le_locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:17:52.273773+00:00
 -- url     : https://prove2.me/theorems/cad0513c-eb46-5160-98bc-c71b4c751559

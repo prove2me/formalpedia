@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4b.Thm_GlobalTheory_Cyc_Cont_bd_tau
 -- name    : GlobalTheory.Cyc.Cont.bd_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:02:17.6575+00:00
 -- url     : https://prove2.me/theorems/e24b5454-356e-5a49-915f-11ce3d027e3c

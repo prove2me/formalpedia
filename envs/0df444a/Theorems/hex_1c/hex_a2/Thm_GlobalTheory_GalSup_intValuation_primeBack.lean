@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a2.Thm_GlobalTheory_GalSup_intValuation_primeBack
 -- name    : GlobalTheory.GalSup.intValuation_primeBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:43.616169+00:00
 -- url     : https://prove2.me/theorems/1ca23037-f096-5f3e-93de-ab1ef9c78036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_79.Thm_Formalism_L2_SG_Pf_AllRowsEtAlg_prod_selfadj
 -- name    : Formalism.L2.SG.Pf.AllRowsEtAlg.prod_selfadj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:36.341477+00:00
 -- url     : https://prove2.me/theorems/807971de-82ce-5dac-a17c-91ca6382ddd7

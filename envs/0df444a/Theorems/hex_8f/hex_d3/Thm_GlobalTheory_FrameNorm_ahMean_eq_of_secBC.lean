@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_GlobalTheory_FrameNorm_ahMean_eq_of_secBC
 -- name    : GlobalTheory.FrameNorm.ahMean_eq_of_secBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:05:09.622247+00:00
 -- url     : https://prove2.me/theorems/8fd37fdd-8bf9-58a2-a133-caaecab5abc6

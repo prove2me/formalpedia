@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c3.Thm_GlobalTheory_QLog_OpLin_coeff_inl
 -- name    : GlobalTheory.QLog.OpLin.coeff_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:33.410204+00:00
 -- url     : https://prove2.me/theorems/8bc3ef15-187e-5ed7-ba42-35aa72970ec1

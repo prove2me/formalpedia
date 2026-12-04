@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_06.Thm_LefebvreLemmas_geo_popoviciu_convex_inequality
 -- name    : LefebvreLemmas.geo_popoviciu_convex_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:33.506748+00:00
 -- url     : https://prove2.me/theorems/3206cc6d-1e03-5b1c-9014-618e5bf0a2ff

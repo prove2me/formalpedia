@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cf.Thm_AvramDividend_Classical_avram_jump6_B_original_positive_clock_stopped_signed_Ito_finite_activity_source
 -- name    : AvramDividend.Classical.avram_jump6_B_original_positive_clock_stopped_signed_Ito_finite_activity_source
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T18:08:38.689257+00:00
 -- url     : https://prove2.me/theorems/71cf23d9-a547-4274-8144-eebbdf57d317

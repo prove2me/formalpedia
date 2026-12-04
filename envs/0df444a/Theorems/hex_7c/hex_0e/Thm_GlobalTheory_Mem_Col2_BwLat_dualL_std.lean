@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0e.Thm_GlobalTheory_Mem_Col2_BwLat_dualL_std
 -- name    : GlobalTheory.Mem.Col2.BwLat.dualL_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:11.286485+00:00
 -- url     : https://prove2.me/theorems/7c0e9f88-8c1c-5a4e-a12f-6cebe87167d5

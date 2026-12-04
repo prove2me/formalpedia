@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_04.Thm_Formalism_L2_Col_stdNabL_ne_bot
 -- name    : Formalism.L2.Col.stdNabL_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:15:27.319651+00:00
 -- url     : https://prove2.me/theorems/00046d98-2b84-5c81-b107-27645c737271

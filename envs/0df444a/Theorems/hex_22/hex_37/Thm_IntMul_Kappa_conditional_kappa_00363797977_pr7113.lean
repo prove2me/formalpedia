@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_37.Thm_IntMul_Kappa_conditional_kappa_00363797977_pr7113
 -- name    : IntMul.Kappa.conditional_kappa_00363797977_pr7113
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-10T17:55:45.322911+00:00
 -- url     : https://prove2.me/theorems/2237aca5-65a8-449b-9297-b13cb7a0af48

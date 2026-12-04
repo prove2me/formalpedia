@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bc.Thm_GlobalTheory_LeviCut_resVarT_natAdd_castAdd
 -- name    : GlobalTheory.LeviCut.resVarT_natAdd_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:40.279231+00:00
 -- url     : https://prove2.me/theorems/4bbc251a-3e36-5725-a9d8-3db3e3b3fac1

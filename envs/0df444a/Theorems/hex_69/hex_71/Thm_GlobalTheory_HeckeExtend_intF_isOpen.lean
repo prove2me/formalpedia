@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_71.Thm_GlobalTheory_HeckeExtend_intF_isOpen
 -- name    : GlobalTheory.HeckeExtend.intF_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:41.841882+00:00
 -- url     : https://prove2.me/theorems/69715802-ca34-58c3-8765-d1e7146e604a

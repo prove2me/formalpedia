@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6f.Thm_P2M_PositivityTheory_RgJS_CauchySplitting___split_bd711e746eca
 -- name    : P2M_PositivityTheory_RgJS_CauchySplitting___split_bd711e746eca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:28.924715+00:00
 -- url     : https://prove2.me/theorems/e06f1a6e-589f-529a-8d22-e15750646fa8

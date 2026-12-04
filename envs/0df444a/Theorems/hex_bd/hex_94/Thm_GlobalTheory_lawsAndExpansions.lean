@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_94.Thm_GlobalTheory_lawsAndExpansions
 -- name    : GlobalTheory.lawsAndExpansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:29:57.390298+00:00
 -- url     : https://prove2.me/theorems/bd94ed59-14cc-5959-94cd-eff79a1a2444

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ae.Thm_GlobalTheory_IntTerm_inN_mul
 -- name    : GlobalTheory.IntTerm.inN_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:48.491816+00:00
 -- url     : https://prove2.me/theorems/afae1ec7-81dd-53fb-bbf5-dec9b4057a77

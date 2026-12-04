@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_96.Thm_GlobalTheory_PZ_LTModel_norm_lt
 -- name    : GlobalTheory.PZ.LTModel.norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:12.588423+00:00
 -- url     : https://prove2.me/theorems/ef96ddfb-8efc-5f0c-bd36-cdc232b97d50

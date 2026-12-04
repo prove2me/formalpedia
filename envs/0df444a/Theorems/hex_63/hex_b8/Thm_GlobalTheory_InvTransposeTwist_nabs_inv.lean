@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b8.Thm_GlobalTheory_InvTransposeTwist_nabs_inv
 -- name    : GlobalTheory.InvTransposeTwist.nabs_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:12.403742+00:00
 -- url     : https://prove2.me/theorems/63b86e1c-0d4c-5f65-b7d8-cfc8905ee54e

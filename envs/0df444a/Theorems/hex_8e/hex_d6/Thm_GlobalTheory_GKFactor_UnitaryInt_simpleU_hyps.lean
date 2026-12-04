@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d6.Thm_GlobalTheory_GKFactor_UnitaryInt_simpleU_hyps
 -- name    : GlobalTheory.GKFactor.UnitaryInt.simpleU_hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:56:04.145643+00:00
 -- url     : https://prove2.me/theorems/8ed6d0de-79cb-51e0-8cca-7091e83eab9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7e.Thm_GlobalTheory_ZH_EndoExtend_hypS_and_endo_and_iso_extend
 -- name    : GlobalTheory.ZH.EndoExtend.hypS_and_endo_and_iso_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:02.646738+00:00
 -- url     : https://prove2.me/theorems/967e24fe-7c58-55e1-bde4-9a3c2e78a351

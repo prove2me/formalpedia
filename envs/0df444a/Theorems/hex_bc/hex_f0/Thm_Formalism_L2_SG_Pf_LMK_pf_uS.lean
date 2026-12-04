@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f0.Thm_Formalism_L2_SG_Pf_LMK_pf_uS
 -- name    : Formalism.L2.SG.Pf.LMK.pf_uS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:02.018467+00:00
 -- url     : https://prove2.me/theorems/bcf0db58-f111-5b2c-8227-ecbcd599a11c

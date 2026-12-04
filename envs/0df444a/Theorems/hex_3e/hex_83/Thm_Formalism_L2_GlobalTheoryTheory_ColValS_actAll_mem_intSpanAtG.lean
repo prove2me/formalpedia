@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_83.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_actAll_mem_intSpanAtG
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.actAll_mem_intSpanAtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:15.519869+00:00
 -- url     : https://prove2.me/theorems/3e834caf-7572-5ea9-8f7e-27b56871b140

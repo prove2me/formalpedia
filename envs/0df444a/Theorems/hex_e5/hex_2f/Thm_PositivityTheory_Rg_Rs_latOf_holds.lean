@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2f.Thm_PositivityTheory_Rg_Rs_latOf_holds
 -- name    : PositivityTheory.Rg.Rs.latOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:03:28.826413+00:00
 -- url     : https://prove2.me/theorems/e52f0423-7e39-52ba-a3a8-da5ac583d35d

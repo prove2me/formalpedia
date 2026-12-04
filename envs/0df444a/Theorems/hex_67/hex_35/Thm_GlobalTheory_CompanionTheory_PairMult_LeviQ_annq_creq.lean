@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_35.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_annq_creq
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.annq_creq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:14:48.395376+00:00
 -- url     : https://prove2.me/theorems/67356c09-0560-515d-8b20-a6eaa54d604c

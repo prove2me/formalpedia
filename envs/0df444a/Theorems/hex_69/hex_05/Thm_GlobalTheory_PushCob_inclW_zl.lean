@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_05.Thm_GlobalTheory_PushCob_inclW_zl
 -- name    : GlobalTheory.PushCob.inclW_zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:24.793488+00:00
 -- url     : https://prove2.me/theorems/6905f9a4-c82e-5e27-96ac-9237e49fa1de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b7.Thm_GlobalTheory_VolPairExists_adelic_linearIndependent
 -- name    : GlobalTheory.VolPairExists.adelic_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:53.731483+00:00
 -- url     : https://prove2.me/theorems/e5b79e95-6b42-5b1b-81b7-99cdafcc28f7

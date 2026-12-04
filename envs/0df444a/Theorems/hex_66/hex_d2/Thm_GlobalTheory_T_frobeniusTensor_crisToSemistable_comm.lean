@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d2.Thm_GlobalTheory_T_frobeniusTensor_crisToSemistable_comm
 -- name    : GlobalTheory.T.frobeniusTensor_crisToSemistable_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:44:42.675709+00:00
 -- url     : https://prove2.me/theorems/66d26e86-bb16-5253-a4a3-2815ee159b25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2b.Thm_GlobalTheory_HeckeCompl_fin_one
 -- name    : GlobalTheory.HeckeCompl.fin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:20.720372+00:00
 -- url     : https://prove2.me/theorems/cc2b0cbf-d0b1-5f4c-8b48-c94ab9e65774

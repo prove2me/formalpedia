@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_32.Thm_GlobalTheory_HoweR_cas_diag_unitOn
 -- name    : GlobalTheory.HoweR.cas_diag_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:00.178156+00:00
 -- url     : https://prove2.me/theorems/9632e611-8106-5f6c-b54c-244a4f475c88

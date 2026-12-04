@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b0.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdRho_res
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdRho_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:25.873785+00:00
 -- url     : https://prove2.me/theorems/a3b04260-ee71-5d69-b956-63f670ca8acf

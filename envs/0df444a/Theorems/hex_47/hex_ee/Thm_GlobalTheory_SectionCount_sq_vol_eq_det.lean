@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ee.Thm_GlobalTheory_SectionCount_sq_vol_eq_det
 -- name    : GlobalTheory.SectionCount.sq_vol_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:48.731888+00:00
 -- url     : https://prove2.me/theorems/47ee7e2d-aa6e-549e-8923-4a7eb199b254

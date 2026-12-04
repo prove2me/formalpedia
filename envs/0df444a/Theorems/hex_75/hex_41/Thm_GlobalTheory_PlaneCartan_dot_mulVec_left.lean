@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_41.Thm_GlobalTheory_PlaneCartan_dot_mulVec_left
 -- name    : GlobalTheory.PlaneCartan.dot_mulVec_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:32:38.315629+00:00
 -- url     : https://prove2.me/theorems/7541ac23-1547-5ca3-8f0c-61039afa0de1

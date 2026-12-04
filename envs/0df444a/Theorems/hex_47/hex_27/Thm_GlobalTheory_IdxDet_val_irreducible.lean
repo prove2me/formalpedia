@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_27.Thm_GlobalTheory_IdxDet_val_irreducible
 -- name    : GlobalTheory.IdxDet.val_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:44.09148+00:00
 -- url     : https://prove2.me/theorems/4727025f-2621-5300-b4ab-46dd3bac3638

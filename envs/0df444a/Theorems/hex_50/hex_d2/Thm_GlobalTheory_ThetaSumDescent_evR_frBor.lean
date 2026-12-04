@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d2.Thm_GlobalTheory_ThetaSumDescent_evR_frBor
 -- name    : GlobalTheory.ThetaSumDescent.evR_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:36:52.871411+00:00
 -- url     : https://prove2.me/theorems/50d23325-ca74-5e08-9e11-f053033cac2f

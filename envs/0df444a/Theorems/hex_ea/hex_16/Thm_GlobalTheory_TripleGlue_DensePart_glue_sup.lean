@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_16.Thm_GlobalTheory_TripleGlue_DensePart_glue_sup
 -- name    : GlobalTheory.TripleGlue.DensePart.glue_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:42:51.754283+00:00
 -- url     : https://prove2.me/theorems/ea16747b-3d50-5f6c-bb69-e93d90da4ca8

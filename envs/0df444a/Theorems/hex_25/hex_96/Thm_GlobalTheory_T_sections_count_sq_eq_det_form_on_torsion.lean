@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_96.Thm_GlobalTheory_T_sections_count_sq_eq_det_form_on_torsion
 -- name    : GlobalTheory.T.sections_count_sq_eq_det_form_on_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:23.486973+00:00
 -- url     : https://prove2.me/theorems/25964cff-911e-5b57-9d24-b5785202c317

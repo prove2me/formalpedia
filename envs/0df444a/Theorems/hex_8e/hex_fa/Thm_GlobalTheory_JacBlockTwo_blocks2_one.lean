@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fa.Thm_GlobalTheory_JacBlockTwo_blocks2_one
 -- name    : GlobalTheory.JacBlockTwo.blocks2_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:54.312505+00:00
 -- url     : https://prove2.me/theorems/8efacb3a-8401-5767-933b-d393558d17f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4f.Thm_GlobalTheory_EtC_GmStep_KillColim_kill_colim
 -- name    : GlobalTheory.EtC.GmStep.KillColim.kill_colim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:41:58.303437+00:00
 -- url     : https://prove2.me/theorems/184ff7e5-064d-5b4a-99b0-b092e7601bc1

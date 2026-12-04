@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b5.Thm_GlobalTheory_Cartier_Presents_toPic_eq
 -- name    : GlobalTheory.Cartier.Presents.toPic_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:28:12.126395+00:00
 -- url     : https://prove2.me/theorems/83b5c23a-7ab0-5efa-a4d4-47c95face576

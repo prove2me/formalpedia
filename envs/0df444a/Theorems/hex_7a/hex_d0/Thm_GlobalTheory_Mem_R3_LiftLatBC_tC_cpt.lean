@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d0.Thm_GlobalTheory_Mem_R3_LiftLatBC_tC_cpt
 -- name    : GlobalTheory.Mem.R3.LiftLatBC.tC_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:29.608592+00:00
 -- url     : https://prove2.me/theorems/7ad0b359-04ae-54f3-810c-2df5865063a4

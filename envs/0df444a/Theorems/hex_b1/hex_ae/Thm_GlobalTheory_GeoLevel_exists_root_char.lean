@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ae.Thm_GlobalTheory_GeoLevel_exists_root_char
 -- name    : GlobalTheory.GeoLevel.exists_root_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:56:09.493099+00:00
 -- url     : https://prove2.me/theorems/b1aeaea1-7330-53ef-85b7-4bad9ddaff2f

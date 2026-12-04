@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c1.Thm_GlobalTheory_IntFrBaseChange_exists_intFr_baseChange
 -- name    : GlobalTheory.IntFrBaseChange.exists_intFr_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:55:03.810194+00:00
 -- url     : https://prove2.me/theorems/2bc188ce-f6bf-5034-8f20-f69428b3a6c5

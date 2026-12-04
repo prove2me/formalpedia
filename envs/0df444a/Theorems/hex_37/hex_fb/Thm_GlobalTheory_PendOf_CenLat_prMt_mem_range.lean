@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fb.Thm_GlobalTheory_PendOf_CenLat_prMt_mem_range
 -- name    : GlobalTheory.PendOf.CenLat.prMt_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:21.632716+00:00
 -- url     : https://prove2.me/theorems/37fb55a8-d7e0-5bfe-a6d6-b851dc72611a

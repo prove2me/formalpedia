@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_21.Thm_GlobalTheory_Published_ParamAboveModel_mem_eig_wdAt
 -- name    : GlobalTheory.Published.ParamAboveModel.mem_eig_wdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:01:31.693037+00:00
 -- url     : https://prove2.me/theorems/362171ec-2a7e-5571-813f-fc5790eb3c57

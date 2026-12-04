@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7a.Thm_GlobalTheory_InertExist_locLattice_le
 -- name    : GlobalTheory.InertExist.locLattice_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:30.35471+00:00
 -- url     : https://prove2.me/theorems/e07a6961-1f2a-5fab-8058-b153190fa3fc

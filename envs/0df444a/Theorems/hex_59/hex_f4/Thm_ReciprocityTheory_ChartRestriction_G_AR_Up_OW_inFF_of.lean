@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f4.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_inFF_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.inFF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:37.639576+00:00
 -- url     : https://prove2.me/theorems/59f45722-bba3-5861-b2ac-36377907d1ea

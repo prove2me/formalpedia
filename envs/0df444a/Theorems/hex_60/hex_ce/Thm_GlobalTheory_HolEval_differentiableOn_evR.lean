@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ce.Thm_GlobalTheory_HolEval_differentiableOn_evR
 -- name    : GlobalTheory.HolEval.differentiableOn_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:34.346126+00:00
 -- url     : https://prove2.me/theorems/60cec42f-3683-5268-a1fb-7bc7ee939e8e

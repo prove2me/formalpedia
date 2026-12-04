@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_GlobalTheory_HCChar_simple_of_isIrrAdm
 -- name    : GlobalTheory.HCChar.simple_of_isIrrAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:28.135155+00:00
 -- url     : https://prove2.me/theorems/040ffe34-3549-5313-9e51-1870c4806c37

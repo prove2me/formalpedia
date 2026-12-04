@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ec.Thm_GlobalTheory_T_unitaryFiniteAdeles_splitPlace_decomposition
 -- name    : GlobalTheory.T.unitaryFiniteAdeles_splitPlace_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:54.147249+00:00
 -- url     : https://prove2.me/theorems/48ecd062-ed52-5584-aacd-0c34375fbf9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_45.Thm_Formalism_L2_SG_Pf_TupOrb_flagStabilizer_inv_mem
 -- name    : Formalism.L2.SG.Pf.TupOrb.flagStabilizer_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:01.192475+00:00
 -- url     : https://prove2.me/theorems/6145eee0-662d-5497-bf42-a3a7b6586d05

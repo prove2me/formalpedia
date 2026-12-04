@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_11.Thm_GlobalTheory_PsCo_PcEF_PhysicalMatrixDeterminant_physDet_eq
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalMatrixDeterminant.physDet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:38.788734+00:00
 -- url     : https://prove2.me/theorems/3211032a-eaae-532a-919b-db392cd06457

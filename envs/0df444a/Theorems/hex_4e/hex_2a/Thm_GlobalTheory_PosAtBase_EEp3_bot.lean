@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2a.Thm_GlobalTheory_PosAtBase_EEp3_bot
 -- name    : GlobalTheory.PosAtBase.EEp3_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:09.344477+00:00
 -- url     : https://prove2.me/theorems/4e2ac7da-c1e9-56b8-a643-7c1b36853d79

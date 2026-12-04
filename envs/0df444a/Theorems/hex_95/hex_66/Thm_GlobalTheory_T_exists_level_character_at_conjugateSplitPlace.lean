@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_66.Thm_GlobalTheory_T_exists_level_character_at_conjugateSplitPlace
 -- name    : GlobalTheory.T.exists_level_character_at_conjugateSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:07.610066+00:00
 -- url     : https://prove2.me/theorems/9566bda4-e40e-59e6-aa88-05b98a729776

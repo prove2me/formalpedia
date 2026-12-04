@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e2.Thm_LefebvreLemmas_graph_exists_indep_set_max_degree
 -- name    : LefebvreLemmas.graph_exists_indep_set_max_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.918621+00:00
 -- url     : https://prove2.me/theorems/f1e28147-80b7-569a-906a-5991b163513e

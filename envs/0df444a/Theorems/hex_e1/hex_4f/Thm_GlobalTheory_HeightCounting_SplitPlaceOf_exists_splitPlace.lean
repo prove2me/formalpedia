@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4f.Thm_GlobalTheory_HeightCounting_SplitPlaceOf_exists_splitPlace
 -- name    : GlobalTheory.HeightCounting.SplitPlaceOf.exists_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:51.33049+00:00
 -- url     : https://prove2.me/theorems/e14fc7e7-e68f-58d6-9c1b-a39f755659ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7d.Thm_GlobalTheory_KerT_RatLaw_blockAct_frDet
 -- name    : GlobalTheory.KerT.RatLaw.blockAct_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:57.632637+00:00
 -- url     : https://prove2.me/theorems/aa7d8e71-e670-5b90-9aac-52b081c09e42

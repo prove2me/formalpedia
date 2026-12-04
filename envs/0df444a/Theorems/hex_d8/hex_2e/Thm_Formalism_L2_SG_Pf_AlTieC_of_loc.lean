@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2e.Thm_Formalism_L2_SG_Pf_AlTieC_of_loc
 -- name    : Formalism.L2.SG.Pf.AlTieC_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:59:26.565815+00:00
 -- url     : https://prove2.me/theorems/d82e854f-a2c6-5f81-9abd-5f8c2dc67333

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_39.Thm_GlobalTheory_LevCong_toAf_add
 -- name    : GlobalTheory.LevCong.toAf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:54.099831+00:00
 -- url     : https://prove2.me/theorems/a0398ee1-7943-5008-87c9-58a2e6a49c95

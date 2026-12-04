@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d1.Thm_GlobalTheory_JSW_isRapidInf_and_smoothInf_eq_kerInf
 -- name    : GlobalTheory.JSW.isRapidInf_and_smoothInf_eq_kerInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:16.814472+00:00
 -- url     : https://prove2.me/theorems/b3d170b0-0dca-5b94-94c8-28130fb01e0d

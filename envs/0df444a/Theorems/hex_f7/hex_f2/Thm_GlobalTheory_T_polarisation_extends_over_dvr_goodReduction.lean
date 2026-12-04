@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f2.Thm_GlobalTheory_T_polarisation_extends_over_dvr_goodReduction
 -- name    : GlobalTheory.T.polarisation_extends_over_dvr_goodReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:43.684564+00:00
 -- url     : https://prove2.me/theorems/f7f2ee4d-9fcd-55b1-8527-8f745582178a

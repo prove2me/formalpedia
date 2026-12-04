@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3a.Thm_PositivityTheory_HtPt_Rom_a_nonunit_of
 -- name    : PositivityTheory.HtPt.Rom.a_nonunit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:28:17.502184+00:00
 -- url     : https://prove2.me/theorems/7d3a19b5-2503-5ac1-aeba-8dc05c8b36ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7e.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Onto_eC_onto
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Onto.eC_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:40:49.017403+00:00
 -- url     : https://prove2.me/theorems/997ec0bc-8296-5e3e-a345-b7c6625c13fc

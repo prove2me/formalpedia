@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_97.Thm_GlobalTheory_FactorDepth_logOf_comp_hom
 -- name    : GlobalTheory.FactorDepth.logOf_comp_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:39:17.732795+00:00
 -- url     : https://prove2.me/theorems/2f978a32-e4aa-518c-b1a0-32c96e6dfaf4

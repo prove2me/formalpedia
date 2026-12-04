@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_LefebvreLemmas_geo_sum_pairwise_sq_dist
 -- name    : LefebvreLemmas.geo_sum_pairwise_sq_dist
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:12.363811+00:00
 -- url     : https://prove2.me/theorems/f781669b-b7ba-5e54-a7b6-2851b6d78009

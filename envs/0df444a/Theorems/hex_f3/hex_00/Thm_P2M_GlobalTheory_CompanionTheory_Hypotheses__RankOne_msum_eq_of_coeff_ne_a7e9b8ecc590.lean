@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_00.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_msum_eq_of_coeff_ne_a7e9b8ecc590
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_msum_eq_of_coeff_ne_a7e9b8ecc590
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:17:29.07384+00:00
 -- url     : https://prove2.me/theorems/f3007add-3368-5e16-87c5-2f3f59faf1a8

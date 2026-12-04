@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_purejump_finitecap_physical_HJB_mean
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:52:40.130844+00:00
 -- url     : https://prove2.me/submissions/63b28010-dd91-497e-9bca-4b94bf87e973
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_fa.hex_70.Thm_AvramDividend_Classical_avram_p4_f5_original_stopped_fatou_localisation_certificate

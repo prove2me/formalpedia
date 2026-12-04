@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_48.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_UniformBergmanBound_full_5b451c0f9286
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_UniformBergmanBound_full_5b451c0f9286
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:17:25.862567+00:00
 -- url     : https://prove2.me/theorems/1f483bdc-5c5f-591c-a3de-ba4fd3401e61

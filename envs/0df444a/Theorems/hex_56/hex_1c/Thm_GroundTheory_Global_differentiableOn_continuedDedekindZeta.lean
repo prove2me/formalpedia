@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1c.Thm_GroundTheory_Global_differentiableOn_continuedDedekindZeta
 -- name    : GroundTheory.Global.differentiableOn_continuedDedekindZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:29:03.547827+00:00
 -- url     : https://prove2.me/theorems/561c6023-689e-56ca-8bbf-aa9eb8b44dfb

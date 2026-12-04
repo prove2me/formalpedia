@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_94.Thm_GlobalTheory_PowerThickIso_exists_unit
 -- name    : GlobalTheory.PowerThickIso.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:56:05.747486+00:00
 -- url     : https://prove2.me/theorems/1f94af81-eee3-5aac-acb8-a4ffa99f77ee

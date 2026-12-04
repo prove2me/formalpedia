@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_84.Thm_ChachaPolyBoringssl_test_vectors
 -- name    : ChachaPolyBoringssl.test_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T01:00:11.190872+00:00
 -- url     : https://prove2.me/theorems/c084d73c-f847-5594-abb3-75e36b20b794

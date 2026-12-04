@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_94.Thm_AvramDividend_Classical_levy_isSemimartingale_rightCont_stochlean
 -- name    : AvramDividend.Classical.levy_isSemimartingale_rightCont_stochlean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T14:55:24.073003+00:00
 -- url     : https://prove2.me/theorems/aa94c6b4-0fe2-5b37-a601-f18dfc394945

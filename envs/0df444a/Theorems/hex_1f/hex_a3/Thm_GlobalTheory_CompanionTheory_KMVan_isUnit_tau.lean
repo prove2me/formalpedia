@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_CompanionTheory_KMVan_isUnit_tau
 -- name    : GlobalTheory.CompanionTheory.KMVan.isUnit_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:49.462393+00:00
 -- url     : https://prove2.me/theorems/1fa35541-a905-5c6f-b34e-b07d7dc9628e

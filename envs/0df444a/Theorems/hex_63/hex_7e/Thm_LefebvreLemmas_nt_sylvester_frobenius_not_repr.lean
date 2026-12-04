@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7e.Thm_LefebvreLemmas_nt_sylvester_frobenius_not_repr
 -- name    : LefebvreLemmas.nt_sylvester_frobenius_not_repr
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:05:59.663332+00:00
 -- url     : https://prove2.me/theorems/637e266d-fca0-5a2c-a668-6b0a5e8e7121

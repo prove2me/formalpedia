@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_23.Thm_GlobalTheory_CompanionTheory_BetaPull_pull_square
 -- name    : GlobalTheory.CompanionTheory.BetaPull.pull_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:52:29.978282+00:00
 -- url     : https://prove2.me/theorems/d1234651-b614-5f7a-b683-35bb71d789e5

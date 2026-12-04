@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_98.Thm_GlobalTheory_ZM_UnivProp_existsUnique_map_of_wFam
 -- name    : GlobalTheory.ZM.UnivProp.existsUnique_map_of_wFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:44:05.584143+00:00
 -- url     : https://prove2.me/theorems/5298a15d-9589-5827-92be-8f51f35cda91

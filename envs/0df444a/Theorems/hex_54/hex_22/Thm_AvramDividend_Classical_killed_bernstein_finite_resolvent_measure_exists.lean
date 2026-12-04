@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_22.Thm_AvramDividend_Classical_killed_bernstein_finite_resolvent_measure_exists
 -- name    : AvramDividend.Classical.killed_bernstein_finite_resolvent_measure_exists
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T15:33:27.993882+00:00
 -- url     : https://prove2.me/theorems/5422d653-7371-40c0-a37b-c10636dd0090

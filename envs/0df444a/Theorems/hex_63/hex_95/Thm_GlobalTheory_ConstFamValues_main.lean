@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_95.Thm_GlobalTheory_ConstFamValues_main
 -- name    : GlobalTheory.ConstFamValues.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:58.759503+00:00
 -- url     : https://prove2.me/theorems/63959e40-fafa-51e0-afa2-6bf186b266d6

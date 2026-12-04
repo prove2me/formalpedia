@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5e.Thm_GlobalTheory_Weight_isConj_fsBasis
 -- name    : GlobalTheory.Weight.isConj_fsBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:27:48.203096+00:00
 -- url     : https://prove2.me/theorems/c15e508e-ab24-5413-964c-5e693a9cdf54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7e.Thm_GlobalTheory_RowVand_one_le_b
 -- name    : GlobalTheory.RowVand.one_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:22:59.175412+00:00
 -- url     : https://prove2.me/theorems/3b7e31b3-c71a-59b8-bc31-6e66cca68534

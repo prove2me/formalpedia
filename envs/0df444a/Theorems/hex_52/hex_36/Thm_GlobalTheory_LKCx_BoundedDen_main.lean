@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_36.Thm_GlobalTheory_LKCx_BoundedDen_main
 -- name    : GlobalTheory.LKCx.BoundedDen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:05:58.62766+00:00
 -- url     : https://prove2.me/theorems/52364263-4ac8-512f-9627-61eb7bd1ef92

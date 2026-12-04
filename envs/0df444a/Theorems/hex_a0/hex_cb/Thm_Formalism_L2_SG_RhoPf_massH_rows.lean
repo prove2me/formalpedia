@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cb.Thm_Formalism_L2_SG_RhoPf_massH_rows
 -- name    : Formalism.L2.SG.RhoPf.massH_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:56:42.668346+00:00
 -- url     : https://prove2.me/theorems/a0cbdb45-4bde-5990-b937-fc51abce9fbc

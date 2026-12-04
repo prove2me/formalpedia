@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_ProdReorder_commutes_multiProd
 -- name    : GlobalTheory.ProdReorder.commutes_multiProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:31:36.678417+00:00
 -- url     : https://prove2.me/theorems/be7c91ee-864b-56c4-8582-d5c1493975b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4b.Thm_GlobalTheory_CompRat_Weber_fixesCurve_of_weber
 -- name    : GlobalTheory.CompRat.Weber.fixesCurve_of_weber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:48:55.645162+00:00
 -- url     : https://prove2.me/theorems/0b4bdad1-4c04-5fd7-9ec7-8f1fe1f07b02

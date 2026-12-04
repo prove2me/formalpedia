@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9e.Thm_GlobalTheory_Mem_ReadTwist_inert_pow_iff
 -- name    : GlobalTheory.Mem.ReadTwist.inert_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:51.337674+00:00
 -- url     : https://prove2.me/theorems/3f9ef2ad-bc55-5868-bc82-36fc0bb07b3d

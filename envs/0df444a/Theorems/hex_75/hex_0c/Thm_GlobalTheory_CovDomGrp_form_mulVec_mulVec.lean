@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0c.Thm_GlobalTheory_CovDomGrp_form_mulVec_mulVec
 -- name    : GlobalTheory.CovDomGrp.form_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:42:36.916487+00:00
 -- url     : https://prove2.me/theorems/750cfcb6-18f2-5867-a53e-3967248cf369

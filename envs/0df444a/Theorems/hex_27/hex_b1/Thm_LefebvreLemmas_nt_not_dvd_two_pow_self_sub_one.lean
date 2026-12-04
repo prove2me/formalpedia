@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b1.Thm_LefebvreLemmas_nt_not_dvd_two_pow_self_sub_one
 -- name    : LefebvreLemmas.nt_not_dvd_two_pow_self_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:48:48.902637+00:00
 -- url     : https://prove2.me/theorems/27b1cd06-6fbf-557b-86ed-261985f042fd

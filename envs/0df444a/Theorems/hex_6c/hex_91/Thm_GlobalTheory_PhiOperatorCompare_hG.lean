@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_91.Thm_GlobalTheory_PhiOperatorCompare_hG
 -- name    : GlobalTheory.PhiOperatorCompare.hG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:12:45.894049+00:00
 -- url     : https://prove2.me/theorems/6c911f8c-559d-5352-b855-7dd8bc8a7d38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_15.Thm_Formalism_FourierDecayAlt_P_CutSE_slice_hasFDerivAt
 -- name    : Formalism.FourierDecayAlt.P.CutSE.slice_hasFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:28:06.386679+00:00
 -- url     : https://prove2.me/theorems/22159c30-f1d7-553c-9c46-5bf2a0646a0f

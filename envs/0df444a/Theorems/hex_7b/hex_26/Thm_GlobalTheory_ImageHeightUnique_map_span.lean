@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_26.Thm_GlobalTheory_ImageHeightUnique_map_span
 -- name    : GlobalTheory.ImageHeightUnique.map_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:20.41158+00:00
 -- url     : https://prove2.me/theorems/7b2616a0-15b6-55ea-8452-aa933567de4c

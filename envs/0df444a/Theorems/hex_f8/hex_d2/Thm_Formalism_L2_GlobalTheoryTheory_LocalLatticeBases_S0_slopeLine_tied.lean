@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d2.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slopeLine_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slopeLine_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:01.972701+00:00
 -- url     : https://prove2.me/theorems/f8d25e31-50e2-5ee1-9dd4-bb5f9bcf976e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7b.Thm_GlobalTheory_DetNorm_isNormFromTensorFiniteAdele_levelNormT
 -- name    : GlobalTheory.DetNorm.isNormFromTensorFiniteAdele_levelNormT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:17:04.924241+00:00
 -- url     : https://prove2.me/theorems/017baa9c-fcc0-5960-8169-a697cbaae65e

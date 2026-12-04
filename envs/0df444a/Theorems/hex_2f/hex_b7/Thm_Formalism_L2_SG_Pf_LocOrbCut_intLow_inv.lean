@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b7.Thm_Formalism_L2_SG_Pf_LocOrbCut_intLow_inv
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.intLow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:13:49.900548+00:00
 -- url     : https://prove2.me/theorems/2fb7311e-758e-5e20-8b5a-90bb218318af

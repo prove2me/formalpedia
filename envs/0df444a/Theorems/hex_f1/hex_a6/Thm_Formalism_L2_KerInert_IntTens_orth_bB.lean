@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a6.Thm_Formalism_L2_KerInert_IntTens_orth_bB
 -- name    : Formalism.L2.KerInert.IntTens.orth_bB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:37:17.384673+00:00
 -- url     : https://prove2.me/theorems/f1a6ba47-0368-57e2-b45e-fd805b819be1

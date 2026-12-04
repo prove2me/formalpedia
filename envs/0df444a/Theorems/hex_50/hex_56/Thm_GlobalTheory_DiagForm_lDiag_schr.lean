@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_56.Thm_GlobalTheory_DiagForm_lDiag_schr
 -- name    : GlobalTheory.DiagForm.lDiag_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:12:47.880151+00:00
 -- url     : https://prove2.me/theorems/50560d88-76db-5218-be77-03fb9bd662c3

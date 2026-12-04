@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_65.Thm_GlobalTheory_memKL_iff_memKL_push
 -- name    : GlobalTheory.memKL_iff_memKL_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:59.603262+00:00
 -- url     : https://prove2.me/theorems/1365e3b4-f8b9-50f4-8c95-939848c84d87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0f.Thm_GlobalTheory_T_pointwiseNorm_bddAbove_iSup_eq_cuspForm_supNorm
 -- name    : GlobalTheory.T.pointwiseNorm_bddAbove_iSup_eq_cuspForm_supNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:40.496108+00:00
 -- url     : https://prove2.me/theorems/7d0f40c3-2215-5671-80a8-5703f3fbe91a

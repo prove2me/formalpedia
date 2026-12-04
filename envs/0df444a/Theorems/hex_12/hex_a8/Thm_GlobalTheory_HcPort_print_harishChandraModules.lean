@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a8.Thm_GlobalTheory_HcPort_print_harishChandraModules
 -- name    : GlobalTheory.HcPort.print_harishChandraModules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:42:59.105608+00:00
 -- url     : https://prove2.me/theorems/12a8bd2c-ee95-5d9e-935a-36b42cb7a7df

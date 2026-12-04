@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6f.Thm_GlobalTheory_HCF_Decay_reproSpan
 -- name    : GlobalTheory.HCF.Decay.reproSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:39.936202+00:00
 -- url     : https://prove2.me/theorems/946f4526-1235-5b9f-b743-3d25c325de9c

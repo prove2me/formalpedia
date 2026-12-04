@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_38.Thm_GlobalTheory_ArcPts_WeightZero_vals_FSum
 -- name    : GlobalTheory.ArcPts.WeightZero.vals_FSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:35:19.995054+00:00
 -- url     : https://prove2.me/theorems/0a3862f7-deef-5b98-b2d7-a61978d657cc

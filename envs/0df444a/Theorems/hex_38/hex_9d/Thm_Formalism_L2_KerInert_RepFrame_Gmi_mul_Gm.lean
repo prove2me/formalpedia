@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9d.Thm_Formalism_L2_KerInert_RepFrame_Gmi_mul_Gm
 -- name    : Formalism.L2.KerInert.RepFrame.Gmi_mul_Gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:15.157488+00:00
 -- url     : https://prove2.me/theorems/389dea79-625f-5e00-aacf-7fd3f3fb885e

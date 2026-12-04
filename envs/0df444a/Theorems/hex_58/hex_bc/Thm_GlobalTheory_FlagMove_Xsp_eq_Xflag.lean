@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bc.Thm_GlobalTheory_FlagMove_Xsp_eq_Xflag
 -- name    : GlobalTheory.FlagMove.Xsp_eq_Xflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:43.773439+00:00
 -- url     : https://prove2.me/theorems/58bca6f6-c4dc-57dc-b2e2-fca8a3ca6d20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e6.Thm_GlobalTheory_Pst_UnitLetter_linearIndependent_toA
 -- name    : GlobalTheory.Pst.UnitLetter.linearIndependent_toA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:18.302684+00:00
 -- url     : https://prove2.me/theorems/69e6efa3-14a8-5785-b345-351912ef2f2a

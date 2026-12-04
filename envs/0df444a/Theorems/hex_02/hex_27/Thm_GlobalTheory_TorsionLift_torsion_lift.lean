@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_27.Thm_GlobalTheory_TorsionLift_torsion_lift
 -- name    : GlobalTheory.TorsionLift.torsion_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:13.976968+00:00
 -- url     : https://prove2.me/theorems/0227a008-d02f-5354-b840-9412eec7f730

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_14.Thm_GlobalTheory_InertHomLattice_compAt_sigR
 -- name    : GlobalTheory.InertHomLattice.compAt_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:08.025211+00:00
 -- url     : https://prove2.me/theorems/6b149ce6-2865-5d9e-97a0-ae7aa0b6558e

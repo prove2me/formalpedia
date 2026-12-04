@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_84.Thm_LefebvreLemmas_alg_three_consecutive_powers_abelian
 -- name    : LefebvreLemmas.alg_three_consecutive_powers_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:50.778123+00:00
 -- url     : https://prove2.me/theorems/eb84eb40-e2cb-5875-a8a2-3a69ea225ae3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e4.Thm_GlobalTheory_LocGL_IrrProdL_isL_sum_of_isIrreducible
 -- name    : GlobalTheory.LocGL.IrrProdL.isL_sum_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:40:32.20661+00:00
 -- url     : https://prove2.me/theorems/9de40d35-ddac-57f8-a24f-7149a21a4d82

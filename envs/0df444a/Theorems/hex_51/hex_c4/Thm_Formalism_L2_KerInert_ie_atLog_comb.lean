@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c4.Thm_Formalism_L2_KerInert_ie_atLog_comb
 -- name    : Formalism.L2.KerInert.ie_atLog_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:43:06.212276+00:00
 -- url     : https://prove2.me/theorems/51c43ae4-2d87-5109-84bf-db624b1d7fb8

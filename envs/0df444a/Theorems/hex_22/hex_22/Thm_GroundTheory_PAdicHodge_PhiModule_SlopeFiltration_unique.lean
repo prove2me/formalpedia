@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_22.Thm_GroundTheory_PAdicHodge_PhiModule_SlopeFiltration_unique
 -- name    : GroundTheory.PAdicHodge.PhiModule.SlopeFiltration.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:48.334053+00:00
 -- url     : https://prove2.me/theorems/2222fa39-947d-56a3-a37b-7b4fbcba1c05

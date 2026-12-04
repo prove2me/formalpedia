@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_50.Thm_GlobalTheory_IntegralConjFinExt_isOpen_intSubgroup
 -- name    : GlobalTheory.IntegralConjFinExt.isOpen_intSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:55.957733+00:00
 -- url     : https://prove2.me/theorems/845059d8-f3ae-5b60-a286-7dd495528877

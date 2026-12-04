@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0f.Thm_GlobalTheory_IntegralPull_exists_nonzero_of_generator
 -- name    : GlobalTheory.IntegralPull.exists_nonzero_of_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:55.170276+00:00
 -- url     : https://prove2.me/theorems/b30f855d-d6d6-5289-9bc6-2f59897ae9e4

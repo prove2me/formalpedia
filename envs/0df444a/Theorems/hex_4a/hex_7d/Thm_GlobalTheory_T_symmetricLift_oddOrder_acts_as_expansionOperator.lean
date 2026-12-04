@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7d.Thm_GlobalTheory_T_symmetricLift_oddOrder_acts_as_expansionOperator
 -- name    : GlobalTheory.T.symmetricLift_oddOrder_acts_as_expansionOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:39:06.030574+00:00
 -- url     : https://prove2.me/theorems/4a7dae61-0bf9-53ea-aed3-f38ced308e08

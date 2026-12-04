@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e8.Thm_Formalism_L2_KerInert_WAP_mulVec_loc
 -- name    : Formalism.L2.KerInert.WAP.mulVec_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:25:03.325587+00:00
 -- url     : https://prove2.me/theorems/c2e82d43-6302-5e13-b285-18688db09022

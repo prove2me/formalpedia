@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a6.Thm_GlobalTheory_Pst_Test_frobEig_wdPst_cycRep
 -- name    : GlobalTheory.Pst.Test.frobEig_wdPst_cycRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:32:59.56875+00:00
 -- url     : https://prove2.me/theorems/aaa61880-57c8-5a77-be7d-15951fa98615

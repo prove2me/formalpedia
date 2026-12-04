@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f5.Thm_GlobalTheory_AbLaw_LbSheafModel_not_triv_pull_id
 -- name    : GlobalTheory.AbLaw.LbSheafModel.not_triv_pull_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:10:02.588483+00:00
 -- url     : https://prove2.me/theorems/e6f5ad15-9bd4-530b-9325-0c85ea7d90d2

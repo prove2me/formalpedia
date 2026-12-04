@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8f.Thm_GlobalTheory_HL_ToC_side_iff
 -- name    : GlobalTheory.HL.ToC.side_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:14.962198+00:00
 -- url     : https://prove2.me/theorems/ae8faba8-0cee-581b-8858-88b3f805ca98

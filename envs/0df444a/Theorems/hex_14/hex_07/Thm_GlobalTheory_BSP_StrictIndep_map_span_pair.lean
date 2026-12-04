@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_GlobalTheory_BSP_StrictIndep_map_span_pair
 -- name    : GlobalTheory.BSP.StrictIndep.map_span_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:59.507217+00:00
 -- url     : https://prove2.me/theorems/14076aa4-6c6d-5bea-b29a-2597baab3a7a

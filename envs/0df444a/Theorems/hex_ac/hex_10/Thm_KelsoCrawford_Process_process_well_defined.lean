@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_10.Thm_KelsoCrawford_Process_process_well_defined
 -- name    : KelsoCrawford.Process.process_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:45:51.937926+00:00
 -- url     : https://prove2.me/theorems/ac107de8-34b6-42e4-a1a4-ef313dac34bd

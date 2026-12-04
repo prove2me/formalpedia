@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7e.Thm_GlobalTheory_GxConj_zhat_conj
 -- name    : GlobalTheory.GxConj.zhat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:55:00.175069+00:00
 -- url     : https://prove2.me/theorems/d67e83f4-bddc-5414-a0e0-7262caeb2b73

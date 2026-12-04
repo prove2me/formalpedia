@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cb.Thm_GlobalTheory_LogU_exists_divPow
 -- name    : GlobalTheory.LogU.exists_divPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:55:40.343763+00:00
 -- url     : https://prove2.me/theorems/ebcbedfd-c8f0-5c39-a583-b7a7d91c3bf6

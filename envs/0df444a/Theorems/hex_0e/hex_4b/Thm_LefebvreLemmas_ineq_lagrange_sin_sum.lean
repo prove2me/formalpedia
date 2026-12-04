@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4b.Thm_LefebvreLemmas_ineq_lagrange_sin_sum
 -- name    : LefebvreLemmas.ineq_lagrange_sin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:15.81991+00:00
 -- url     : https://prove2.me/theorems/0e4b4de5-42c2-5e72-9e98-10fe3c7e7a3f

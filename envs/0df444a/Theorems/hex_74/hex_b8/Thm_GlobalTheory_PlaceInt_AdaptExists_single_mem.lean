@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b8.Thm_GlobalTheory_PlaceInt_AdaptExists_single_mem
 -- name    : GlobalTheory.PlaceInt.AdaptExists.single_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:41.226764+00:00
 -- url     : https://prove2.me/theorems/74b8904d-197e-54d5-8433-29c3ead4289d

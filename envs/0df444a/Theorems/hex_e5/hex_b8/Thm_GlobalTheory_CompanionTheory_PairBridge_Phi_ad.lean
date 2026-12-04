@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b8.Thm_GlobalTheory_CompanionTheory_PairBridge_Phi_ad
 -- name    : GlobalTheory.CompanionTheory.PairBridge.Phi_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:18:04.363601+00:00
 -- url     : https://prove2.me/theorems/e5b8f804-fcdd-5c02-88b9-b13a3c03b3ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b1.Thm_GlobalTheory_theta_operators_at_points
 -- name    : GlobalTheory.theta_operators_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:49:32.760484+00:00
 -- url     : https://prove2.me/theorems/6fb1317f-1301-5171-b408-5f91cc35b8f7

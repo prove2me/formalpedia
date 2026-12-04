@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_71.Thm_GlobalTheory_HkIntegral_PullScalar_exists_units_of_rep
 -- name    : GlobalTheory.HkIntegral.PullScalar.exists_units_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:12.093259+00:00
 -- url     : https://prove2.me/theorems/ee718377-0ca0-5451-9420-15195672733d

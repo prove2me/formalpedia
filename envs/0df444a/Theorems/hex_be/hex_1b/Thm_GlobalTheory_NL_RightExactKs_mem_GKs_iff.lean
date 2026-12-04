@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1b.Thm_GlobalTheory_NL_RightExactKs_mem_GKs_iff
 -- name    : GlobalTheory.NL.RightExactKs.mem_GKs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:19.24506+00:00
 -- url     : https://prove2.me/theorems/be1b06d4-cfd0-57f1-82bb-c98d3a07600c

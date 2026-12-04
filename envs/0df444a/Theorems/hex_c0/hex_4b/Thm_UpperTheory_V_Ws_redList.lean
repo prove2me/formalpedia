@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4b.Thm_UpperTheory_V_Ws_redList
 -- name    : UpperTheory.V.Ws.redList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:30:20.779071+00:00
 -- url     : https://prove2.me/theorems/c04b4cf9-c854-51e8-81a4-ee88550e9366

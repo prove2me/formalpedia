@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f6.Thm_unitary_class_mass_hermitian
 -- name    : unitary_class_mass_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:06:06.643582+00:00
 -- url     : https://prove2.me/theorems/c1f6c559-8cc5-41bc-96a4-de8609341de0

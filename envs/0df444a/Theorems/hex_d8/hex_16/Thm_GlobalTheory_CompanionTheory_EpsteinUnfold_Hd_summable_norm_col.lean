@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_16.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_summable_norm_col
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.summable_norm_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:19:04.838522+00:00
 -- url     : https://prove2.me/theorems/d816fa7f-7a6b-5e77-a3bd-38d1001af134

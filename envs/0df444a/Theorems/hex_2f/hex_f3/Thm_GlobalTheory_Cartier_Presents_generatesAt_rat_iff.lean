@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_GlobalTheory_Cartier_Presents_generatesAt_rat_iff
 -- name    : GlobalTheory.Cartier.Presents.generatesAt_rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:28:16.509632+00:00
 -- url     : https://prove2.me/theorems/2ff3aa4d-44d3-5b29-8c8e-076da92546ef

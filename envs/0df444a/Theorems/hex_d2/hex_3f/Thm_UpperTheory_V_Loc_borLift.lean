@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3f.Thm_UpperTheory_V_Loc_borLift
 -- name    : UpperTheory.V.Loc.borLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:43.847484+00:00
 -- url     : https://prove2.me/theorems/d23f6b00-192c-5ec6-a669-fe7df163ba1c

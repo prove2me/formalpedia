@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_GlobalTheory_PHomCalc_RightAffine_comp_mul
 -- name    : GlobalTheory.PHomCalc.RightAffine.comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:59.462734+00:00
 -- url     : https://prove2.me/theorems/23243f0a-d5a8-5197-ae9c-30de8e7d3bb2

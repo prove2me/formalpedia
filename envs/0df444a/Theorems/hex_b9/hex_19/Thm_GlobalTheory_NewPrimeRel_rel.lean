@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_19.Thm_GlobalTheory_NewPrimeRel_rel
 -- name    : GlobalTheory.NewPrimeRel.rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:23:24.615724+00:00
 -- url     : https://prove2.me/theorems/b919a570-ea54-50f4-b446-f7a3c4cce4b7

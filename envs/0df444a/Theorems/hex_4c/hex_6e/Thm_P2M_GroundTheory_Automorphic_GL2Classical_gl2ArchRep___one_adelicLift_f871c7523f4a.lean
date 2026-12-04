@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6e.Thm_P2M_GroundTheory_Automorphic_GL2Classical_gl2ArchRep___one_adelicLift_f871c7523f4a
 -- name    : P2M_GroundTheory_Automorphic_GL2Classical_gl2ArchRep___one_adelicLift_f871c7523f4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:13.414096+00:00
 -- url     : https://prove2.me/theorems/4c6edefa-a3d3-5c30-ad91-257a775b0781

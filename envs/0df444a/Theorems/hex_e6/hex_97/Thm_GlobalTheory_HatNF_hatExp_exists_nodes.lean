@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_97.Thm_GlobalTheory_HatNF_hatExp_exists_nodes
 -- name    : GlobalTheory.HatNF.hatExp_exists_nodes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:16:27.781626+00:00
 -- url     : https://prove2.me/theorems/e69705d1-27e7-5561-92df-2afd50ed9547

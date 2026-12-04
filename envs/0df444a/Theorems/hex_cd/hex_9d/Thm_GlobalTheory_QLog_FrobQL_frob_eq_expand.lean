@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_QLog_FrobQL_frob_eq_expand
 -- name    : GlobalTheory.QLog.FrobQL.frob_eq_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:52:18.998074+00:00
 -- url     : https://prove2.me/theorems/cd9d3641-f346-5d14-90e1-35c1bea46bf1

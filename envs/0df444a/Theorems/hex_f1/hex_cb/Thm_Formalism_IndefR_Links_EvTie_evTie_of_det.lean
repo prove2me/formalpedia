@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cb.Thm_Formalism_IndefR_Links_EvTie_evTie_of_det
 -- name    : Formalism.IndefR.Links.EvTie.evTie_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:59.005099+00:00
 -- url     : https://prove2.me/theorems/f1cb7097-dbd7-5797-b80e-aab16181c602

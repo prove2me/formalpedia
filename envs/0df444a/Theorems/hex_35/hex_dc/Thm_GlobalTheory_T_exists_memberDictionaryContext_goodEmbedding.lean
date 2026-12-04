@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_dc.Thm_GlobalTheory_T_exists_memberDictionaryContext_goodEmbedding
 -- name    : GlobalTheory.T.exists_memberDictionaryContext_goodEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:56:02.070146+00:00
 -- url     : https://prove2.me/theorems/35dc0024-02b7-5919-8258-c59114d36bf6

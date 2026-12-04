@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_eb.Thm_GlobalTheory_T_exists_homogeneous_volume_veryAmple_products
 -- name    : GlobalTheory.T.exists_homogeneous_volume_veryAmple_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:37.701238+00:00
 -- url     : https://prove2.me/theorems/a5eb8925-e273-5630-aeb5-71736005d576

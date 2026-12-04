@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1f.Thm_Formalism_FourierDecayAlt_P_CutSE_waveOut_dens
 -- name    : Formalism.FourierDecayAlt.P.CutSE.waveOut_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:45.547266+00:00
 -- url     : https://prove2.me/theorems/b41f99be-2528-5ffe-8b9d-5c77a59a41f7

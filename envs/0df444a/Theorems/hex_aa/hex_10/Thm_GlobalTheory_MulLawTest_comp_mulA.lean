@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_10.Thm_GlobalTheory_MulLawTest_comp_mulA
 -- name    : GlobalTheory.MulLawTest.comp_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:44.89054+00:00
 -- url     : https://prove2.me/theorems/aa10dcd7-f6be-505b-9966-1e20337cc2ac

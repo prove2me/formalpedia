@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e3.Thm_GlobalTheory_ConstTanExp_approx
 -- name    : GlobalTheory.ConstTanExp.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:15:26.580268+00:00
 -- url     : https://prove2.me/theorems/f7e337c0-6ad2-562b-a5bf-f3d932ff1df0

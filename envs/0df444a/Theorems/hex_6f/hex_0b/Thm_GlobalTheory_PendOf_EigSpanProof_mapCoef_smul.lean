@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0b.Thm_GlobalTheory_PendOf_EigSpanProof_mapCoef_smul
 -- name    : GlobalTheory.PendOf.EigSpanProof.mapCoef_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:36.372216+00:00
 -- url     : https://prove2.me/theorems/6f0b21ec-4cf1-541f-9970-7d3efca1ea7e

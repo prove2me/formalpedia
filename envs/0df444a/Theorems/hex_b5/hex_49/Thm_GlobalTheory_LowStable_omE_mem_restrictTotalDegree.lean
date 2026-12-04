@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_49.Thm_GlobalTheory_LowStable_omE_mem_restrictTotalDegree
 -- name    : GlobalTheory.LowStable.omE_mem_restrictTotalDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:07.307497+00:00
 -- url     : https://prove2.me/theorems/b549d819-a427-5497-af98-2ac892d481ea

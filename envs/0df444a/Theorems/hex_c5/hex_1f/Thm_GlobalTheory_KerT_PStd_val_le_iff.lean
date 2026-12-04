@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1f.Thm_GlobalTheory_KerT_PStd_val_le_iff
 -- name    : GlobalTheory.KerT.PStd.val_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:50.295574+00:00
 -- url     : https://prove2.me/theorems/c51fa72e-492f-5e0f-b4d5-9d97a9c14006

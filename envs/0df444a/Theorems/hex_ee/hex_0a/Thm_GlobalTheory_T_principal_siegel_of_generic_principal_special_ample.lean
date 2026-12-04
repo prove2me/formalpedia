@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0a.Thm_GlobalTheory_T_principal_siegel_of_generic_principal_special_ample
 -- name    : GlobalTheory.T.principal_siegel_of_generic_principal_special_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:21:52.903986+00:00
 -- url     : https://prove2.me/theorems/ee0aaf4f-daa7-5b72-8f02-8b40c9c4f068

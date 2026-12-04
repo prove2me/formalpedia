@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_83.Thm_GlobalTheory_Mem_Col2_MetricTie_fnOf_congr
 -- name    : GlobalTheory.Mem.Col2.MetricTie.fnOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:09:49.019621+00:00
 -- url     : https://prove2.me/theorems/7b832e84-74fd-5be8-b6e8-93a4ede5c90e

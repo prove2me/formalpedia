@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_00.Thm_Formalism_L2_SG_Pf_AmpWinGlob_massU_of
 -- name    : Formalism.L2.SG.Pf.AmpWinGlob.massU_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:42:45.707342+00:00
 -- url     : https://prove2.me/theorems/8800050a-d4f4-517a-afea-802b0797908c

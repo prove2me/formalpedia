@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a5.Thm_Formalism_L2_SG_Pf_PCount_IntegralGeneration_zzplus_int
 -- name    : Formalism.L2.SG.Pf.PCount.IntegralGeneration.zzplus_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:08.212602+00:00
 -- url     : https://prove2.me/theorems/35a59193-d954-5694-a567-adc17289e207

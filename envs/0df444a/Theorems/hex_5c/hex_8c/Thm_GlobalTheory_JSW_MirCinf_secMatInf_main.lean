@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_GlobalTheory_JSW_MirCinf_secMatInf_main
 -- name    : GlobalTheory.JSW.MirCinf.secMatInf_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:40.461983+00:00
 -- url     : https://prove2.me/theorems/5c8ca667-2008-536f-a12f-150e8cb184b2

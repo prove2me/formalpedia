@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5e.Thm_GlobalTheory_NL_WCont_exists_basis_bd
 -- name    : GlobalTheory.NL.WCont.exists_basis_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:41:53.443108+00:00
 -- url     : https://prove2.me/theorems/555e82c4-8573-558e-99b9-3c870a0c6cd4

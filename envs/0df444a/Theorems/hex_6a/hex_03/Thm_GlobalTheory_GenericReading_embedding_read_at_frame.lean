@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_03.Thm_GlobalTheory_GenericReading_embedding_read_at_frame
 -- name    : GlobalTheory.GenericReading.embedding_read_at_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:40:17.943739+00:00
 -- url     : https://prove2.me/theorems/6a03d73f-11ad-504b-806c-e6affdda9e94

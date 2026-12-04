@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c1.Thm_Formalism_L2_SG_Pf_LMK_modNorm_of
 -- name    : Formalism.L2.SG.Pf.LMK.modNorm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:32:01.898768+00:00
 -- url     : https://prove2.me/theorems/bdc1b896-ee34-5097-a2a5-61ccde2ac1fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c4.Thm_GlobalTheory_LevelSums_sum_class
 -- name    : GlobalTheory.LevelSums.sum_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:36:34.114517+00:00
 -- url     : https://prove2.me/theorems/55c44aea-dfff-582e-a733-5a36651ea60c

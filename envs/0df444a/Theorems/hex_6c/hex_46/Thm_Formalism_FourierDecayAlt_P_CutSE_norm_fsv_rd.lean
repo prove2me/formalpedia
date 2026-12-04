@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_46.Thm_Formalism_FourierDecayAlt_P_CutSE_norm_fsv_rd
 -- name    : Formalism.FourierDecayAlt.P.CutSE.norm_fsv_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:30.715177+00:00
 -- url     : https://prove2.me/theorems/6c462034-8e94-5a1e-aa64-6fc9b9758e38

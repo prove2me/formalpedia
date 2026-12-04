@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7d.Thm_Formalism_IndefR_Fin_exists_sub_pairA_ratW_mem_latO
 -- name    : Formalism.IndefR.Fin.exists_sub_pairA_ratW_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:29:01.766333+00:00
 -- url     : https://prove2.me/theorems/c27d41cd-845e-50e3-8f0c-b539798e4151

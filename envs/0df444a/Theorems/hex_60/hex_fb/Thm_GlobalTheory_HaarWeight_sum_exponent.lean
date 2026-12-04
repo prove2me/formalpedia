@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fb.Thm_GlobalTheory_HaarWeight_sum_exponent
 -- name    : GlobalTheory.HaarWeight.sum_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:34.2633+00:00
 -- url     : https://prove2.me/theorems/60fbc2dd-bf39-508f-8ef1-1c95cd1d801e

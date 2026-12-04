@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_37.Thm_Formalism_L2_KerInert_WAP_locInt_neg
 -- name    : Formalism.L2.KerInert.WAP.locInt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:19.737214+00:00
 -- url     : https://prove2.me/theorems/2937c63e-4f5b-567c-a710-b6ed6d5bc16a

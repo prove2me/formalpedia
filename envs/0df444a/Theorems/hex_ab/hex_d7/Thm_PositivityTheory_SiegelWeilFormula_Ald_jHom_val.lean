@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d7.Thm_PositivityTheory_SiegelWeilFormula_Ald_jHom_val
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.jHom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:58.78023+00:00
 -- url     : https://prove2.me/theorems/abd7194c-3bfe-567c-99b6-07d637e596db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_aa.Thm_UpperTheory_V_Z_Tf_Orb_geoOfMatch_holds
 -- name    : UpperTheory.V.Z.Tf.Orb.geoOfMatch_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:57.789605+00:00
 -- url     : https://prove2.me/theorems/04aa37fe-ffe7-5045-96c3-91de85a786fa

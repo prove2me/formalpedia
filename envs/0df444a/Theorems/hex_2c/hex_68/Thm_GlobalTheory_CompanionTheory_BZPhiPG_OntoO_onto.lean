@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_68.Thm_GlobalTheory_CompanionTheory_BZPhiPG_OntoO_onto
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.OntoO.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:45:06.80897+00:00
 -- url     : https://prove2.me/theorems/2c682c69-e9b9-55ca-a4dd-2e0cf82c34ce

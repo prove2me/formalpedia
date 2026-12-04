@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_48.Thm_GlobalTheory_Cyc_continuation_to_open_disc
 -- name    : GlobalTheory.Cyc.continuation_to_open_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:40:30.546826+00:00
 -- url     : https://prove2.me/theorems/fb48858b-862c-5e73-b9be-3e02f46e9f02

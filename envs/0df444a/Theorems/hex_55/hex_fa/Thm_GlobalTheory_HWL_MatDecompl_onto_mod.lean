@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fa.Thm_GlobalTheory_HWL_MatDecompl_onto_mod
 -- name    : GlobalTheory.HWL.MatDecompl.onto_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:08.041007+00:00
 -- url     : https://prove2.me/theorems/55fa3854-91ae-5a90-8f69-a202b36731da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ad.Thm_GlobalTheory_DetNorm_local_norm
 -- name    : GlobalTheory.DetNorm.local_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:42:58.674588+00:00
 -- url     : https://prove2.me/theorems/08ad3dd5-7349-5671-8a33-af8bd0493d1e

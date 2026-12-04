@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d2.Thm_GlobalTheory_InertSph_heckeFunI_rt
 -- name    : GlobalTheory.InertSph.heckeFunI_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:22:41.287494+00:00
 -- url     : https://prove2.me/theorems/83d2daee-d511-5d5c-934b-4cbc52832a2f

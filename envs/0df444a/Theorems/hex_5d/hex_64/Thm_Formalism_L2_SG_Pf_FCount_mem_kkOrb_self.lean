@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_64.Thm_Formalism_L2_SG_Pf_FCount_mem_kkOrb_self
 -- name    : Formalism.L2.SG.Pf.FCount.mem_kkOrb_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:33.308756+00:00
 -- url     : https://prove2.me/theorems/5d64d924-56a4-5d9a-ad32-966b02ddd9df

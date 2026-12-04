@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5f.Thm_GlobalTheory_CommonReps_repsIn_move
 -- name    : GlobalTheory.CommonReps.repsIn_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:05.834074+00:00
 -- url     : https://prove2.me/theorems/7d5fd315-f970-582b-908d-39b4f2e7ffdb

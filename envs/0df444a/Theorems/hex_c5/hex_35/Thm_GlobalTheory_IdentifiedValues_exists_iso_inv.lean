@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_35.Thm_GlobalTheory_IdentifiedValues_exists_iso_inv
 -- name    : GlobalTheory.IdentifiedValues.exists_iso_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:29.118916+00:00
 -- url     : https://prove2.me/theorems/c5354702-af07-57b7-a838-8e44fe3fc1bf

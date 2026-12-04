@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7c.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_idx0
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.idx0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:29.235483+00:00
 -- url     : https://prove2.me/theorems/087c05d6-7c73-5c69-8dce-29b684cba6cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e8.Thm_GlobalTheory_TypeSum_finiteDimensional_of_bounded_orbits
 -- name    : GlobalTheory.TypeSum.finiteDimensional_of_bounded_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:42.6431+00:00
 -- url     : https://prove2.me/theorems/44e8c5b2-65a5-5fac-afe7-e6fb0adb7d8e

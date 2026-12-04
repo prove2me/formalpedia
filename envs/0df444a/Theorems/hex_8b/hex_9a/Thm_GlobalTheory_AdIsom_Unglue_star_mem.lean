@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9a.Thm_GlobalTheory_AdIsom_Unglue_star_mem
 -- name    : GlobalTheory.AdIsom.Unglue.star_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:57:16.97446+00:00
 -- url     : https://prove2.me/theorems/8b9ab631-ec05-53d8-8027-0281e20d2fc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_02.Thm_GlobalTheory_MapNMul_cc_nmul
 -- name    : GlobalTheory.MapNMul.cc_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:15:01.831721+00:00
 -- url     : https://prove2.me/theorems/7802a0e5-67f5-59ac-9a85-a15f2b8e7167

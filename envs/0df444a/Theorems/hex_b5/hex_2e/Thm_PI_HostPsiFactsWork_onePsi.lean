@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_PI_HostPsiFactsWork_onePsi
 -- name    : PI.HostPsiFactsWork.onePsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:09:57.616894+00:00
 -- url     : https://prove2.me/theorems/b52ebb5f-181d-5507-96cc-09b826484854

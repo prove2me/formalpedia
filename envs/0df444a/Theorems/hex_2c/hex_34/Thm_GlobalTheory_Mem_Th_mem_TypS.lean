@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_34.Thm_GlobalTheory_Mem_Th_mem_TypS
 -- name    : GlobalTheory.Mem.Th.mem_TypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:35:00.226508+00:00
 -- url     : https://prove2.me/theorems/2c343bc8-3874-5afe-bf1e-05d28b20406e

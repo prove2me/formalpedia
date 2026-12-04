@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9c.Thm_GlobalTheory_Ex_LabelsAllLevels_labels_of_four_le
 -- name    : GlobalTheory.Ex.LabelsAllLevels.labels_of_four_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:05:19.74677+00:00
 -- url     : https://prove2.me/theorems/1e9c0213-dd72-5086-8215-16f68af21235

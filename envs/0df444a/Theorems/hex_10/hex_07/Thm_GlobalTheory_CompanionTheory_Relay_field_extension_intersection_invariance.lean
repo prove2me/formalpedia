@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_07.Thm_GlobalTheory_CompanionTheory_Relay_field_extension_intersection_invariance
 -- name    : GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:43:28.77007+00:00
 -- url     : https://prove2.me/theorems/1007fa71-ce9c-53c2-a5de-d91b67e3aa22

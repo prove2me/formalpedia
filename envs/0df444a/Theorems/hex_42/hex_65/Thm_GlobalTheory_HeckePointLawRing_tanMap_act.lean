@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_65.Thm_GlobalTheory_HeckePointLawRing_tanMap_act
 -- name    : GlobalTheory.HeckePointLawRing.tanMap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:45.821872+00:00
 -- url     : https://prove2.me/theorems/4265bca4-b267-5efc-94e6-e93fecafd6d5

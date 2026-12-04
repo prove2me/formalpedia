@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_01.Thm_GlobalTheory_LawDer_map_atZero
 -- name    : GlobalTheory.LawDer.map_atZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:20.740213+00:00
 -- url     : https://prove2.me/theorems/a201a3a8-5a03-5f92-98bf-ce6846da5bd7

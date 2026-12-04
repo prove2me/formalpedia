@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.PeriodSol.constantCoeff_natCast_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-04T09:00:13.023568+00:00
+-- url     : https://prove2.me/submissions/8311be7a-ece1-4285-b03a-0a7132486c1b
+
+import Mathlib
+import Definitions.hex_4e.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP
+import Definitions.hex_32.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsAlgClosedTiltFieldAndValuationRing
+import Definitions.hex_95.hex_f1.Def_Development_AbelianVarietyTheory_CrystallinePeriods_RingBasics
+import Definitions.hex_47.hex_49.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAinfFrobeniusIterateEqXiMul
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism
+open scoped Formalism.Per
+noncomputable section
+open GlobalTheory GlobalTheory.PeriodSol
+open Polynomial
+variable {l : ℕ} [Fact l.Prime]
+theorem solution (x : Per.Ainf l) :
+    WittVector.constantCoeff ((l : Per.Ainf l) * x) = 0 := by
+  rw [map_mul, map_natCast, CharP.cast_eq_zero, zero_mul]

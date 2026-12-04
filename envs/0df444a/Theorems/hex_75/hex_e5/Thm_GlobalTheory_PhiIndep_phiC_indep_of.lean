@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e5.Thm_GlobalTheory_PhiIndep_phiC_indep_of
 -- name    : GlobalTheory.PhiIndep.phiC_indep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:35:54.241869+00:00
 -- url     : https://prove2.me/theorems/75e57f58-ccd7-5b33-9a4c-df79e5da663a

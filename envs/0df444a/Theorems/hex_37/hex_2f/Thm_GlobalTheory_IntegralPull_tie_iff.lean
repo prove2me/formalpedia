@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2f.Thm_GlobalTheory_IntegralPull_tie_iff
 -- name    : GlobalTheory.IntegralPull.tie_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:19.739505+00:00
 -- url     : https://prove2.me/theorems/372f32c7-70b1-5712-9914-9a827b41fafe

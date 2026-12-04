@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7b.Thm_GroundTheory_ProfCoh_cdp_galois_le_two
 -- name    : GroundTheory.ProfCoh.cdp_galois_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:49:04.18105+00:00
 -- url     : https://prove2.me/theorems/b57b255d-0f04-5b6b-9c76-7d72825e642c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_GroundTheory_Global_HeckeCharacter_continuousAt_continuedLFunction_neg
 -- name    : GroundTheory.Global.HeckeCharacter.continuousAt_continuedLFunction_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:57.978925+00:00
 -- url     : https://prove2.me/theorems/3f9f05e5-c308-5e92-8b1e-8bda19d9d611

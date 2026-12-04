@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_GlobalTheory_HatNF_RadBound_nv_listSum
 -- name    : GlobalTheory.HatNF.RadBound.nv_listSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:33.56061+00:00
 -- url     : https://prove2.me/theorems/603ebf7f-f841-5b6e-99ae-4b545f1e01e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_GlobalTheory_PlaneSU_emb_one
 -- name    : GlobalTheory.PlaneSU.emb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:33:38.717207+00:00
 -- url     : https://prove2.me/theorems/e597fe45-82a2-5e66-a61f-050a223bf23b

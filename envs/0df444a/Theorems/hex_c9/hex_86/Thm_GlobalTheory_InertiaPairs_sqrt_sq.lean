@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_86.Thm_GlobalTheory_InertiaPairs_sqrt_sq
 -- name    : GlobalTheory.InertiaPairs.sqrt_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:51.510457+00:00
 -- url     : https://prove2.me/theorems/c986ceaf-c8af-51e9-bd3f-9dd01335ca83

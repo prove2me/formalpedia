@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b9.Thm_GlobalTheory_AdIsom_exists_GL_smul
 -- name    : GlobalTheory.AdIsom.exists_GL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:31.523482+00:00
 -- url     : https://prove2.me/theorems/adb995a4-1f64-5af2-a04c-53f485dc99d3

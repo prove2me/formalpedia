@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_35.Thm_GlobalTheory_LocalUnitary_loc_mem_GU
 -- name    : GlobalTheory.LocalUnitary.loc_mem_GU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:12:15.838973+00:00
 -- url     : https://prove2.me/theorems/9f35c526-9364-5768-866f-6fbda5594584

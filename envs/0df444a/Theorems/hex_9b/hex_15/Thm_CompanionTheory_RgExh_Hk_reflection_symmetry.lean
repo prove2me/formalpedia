@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_15.Thm_CompanionTheory_RgExh_Hk_reflection_symmetry
 -- name    : CompanionTheory.RgExh.Hk.reflection_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:14.745482+00:00
 -- url     : https://prove2.me/theorems/9b15aa11-ad64-52ac-92aa-195959fcbab4

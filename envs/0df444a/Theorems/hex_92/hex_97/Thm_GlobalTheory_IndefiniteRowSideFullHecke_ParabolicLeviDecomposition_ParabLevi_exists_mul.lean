@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_97.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ParabolicLeviDecomposition_ParabLevi_exists_mul
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ParabolicLeviDecomposition.ParabLevi.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:11.902727+00:00
 -- url     : https://prove2.me/theorems/9297146a-dd56-5c61-bcd0-2179efbaa7f4

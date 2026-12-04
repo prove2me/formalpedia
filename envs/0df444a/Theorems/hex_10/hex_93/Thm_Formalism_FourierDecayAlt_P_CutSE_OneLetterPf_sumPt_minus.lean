@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_93.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_sumPt_minus
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.sumPt_minus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:34.764372+00:00
 -- url     : https://prove2.me/theorems/10934015-2b88-5a71-828b-de412da4c7e6

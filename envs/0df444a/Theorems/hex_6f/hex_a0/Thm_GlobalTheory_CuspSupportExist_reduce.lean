@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a0.Thm_GlobalTheory_CuspSupportExist_reduce
 -- name    : GlobalTheory.CuspSupportExist.reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:07.993023+00:00
 -- url     : https://prove2.me/theorems/6fa09a9f-7d32-5409-8c61-afccb2f17c01

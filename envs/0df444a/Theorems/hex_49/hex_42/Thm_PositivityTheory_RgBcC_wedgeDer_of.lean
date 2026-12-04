@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_42.Thm_PositivityTheory_RgBcC_wedgeDer_of
 -- name    : PositivityTheory.RgBcC.wedgeDer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:42.826148+00:00
 -- url     : https://prove2.me/theorems/4942c80f-0b45-50f6-ad4f-a332b76793bd

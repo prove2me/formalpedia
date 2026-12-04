@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9e.Thm_GlobalTheory_CompIdem_exists_coeff_idempotent_sections
 -- name    : GlobalTheory.CompIdem.exists_coeff_idempotent_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:08.173301+00:00
 -- url     : https://prove2.me/theorems/549e269d-f0dc-51bd-9ed1-8e6a04511b18

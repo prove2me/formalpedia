@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_53.Thm_CrystallineSemistableComparison_Om_Nt2_cov_refine
 -- name    : CrystallineSemistableComparison.Om.Nt2.cov_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:38:13.053559+00:00
 -- url     : https://prove2.me/theorems/3f531501-ecdb-52c8-af48-b8839e899777

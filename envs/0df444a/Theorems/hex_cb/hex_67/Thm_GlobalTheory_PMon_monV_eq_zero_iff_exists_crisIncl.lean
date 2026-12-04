@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_67.Thm_GlobalTheory_PMon_monV_eq_zero_iff_exists_crisIncl
 -- name    : GlobalTheory.PMon.monV_eq_zero_iff_exists_crisIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:18.773236+00:00
 -- url     : https://prove2.me/theorems/cb67d806-b453-5191-9259-ac4cb94289fd

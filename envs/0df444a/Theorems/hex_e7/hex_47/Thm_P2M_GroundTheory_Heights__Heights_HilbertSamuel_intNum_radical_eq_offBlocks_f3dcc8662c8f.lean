@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_47.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_intNum_radical_eq_offBlocks_f3dcc8662c8f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_intNum_radical_eq_offBlocks_f3dcc8662c8f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:21:09.849327+00:00
 -- url     : https://prove2.me/theorems/e747563e-0707-4caa-bb5a-0ef9c3db5e30

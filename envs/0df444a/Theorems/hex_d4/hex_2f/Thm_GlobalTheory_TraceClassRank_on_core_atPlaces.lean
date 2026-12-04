@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2f.Thm_GlobalTheory_TraceClassRank_on_core_atPlaces
 -- name    : GlobalTheory.TraceClassRank.on_core_atPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:44:42.351488+00:00
 -- url     : https://prove2.me/theorems/d42fde7e-8824-5a75-be9d-914c7551b65f

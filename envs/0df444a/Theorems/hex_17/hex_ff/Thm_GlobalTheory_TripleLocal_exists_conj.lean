@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ff.Thm_GlobalTheory_TripleLocal_exists_conj
 -- name    : GlobalTheory.TripleLocal.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:53.607493+00:00
 -- url     : https://prove2.me/theorems/17ffc07e-6d93-573e-bf6b-11ca3ffb38ad

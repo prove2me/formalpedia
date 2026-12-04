@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_GlobalTheory_T_exists_tensor_decomposition_pure_type_cm_triple
 -- name    : GlobalTheory.T.exists_tensor_decomposition_pure_type_cm_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:46:13.853929+00:00
 -- url     : https://prove2.me/theorems/9effdfd9-1700-5e66-a42d-c82474e65992

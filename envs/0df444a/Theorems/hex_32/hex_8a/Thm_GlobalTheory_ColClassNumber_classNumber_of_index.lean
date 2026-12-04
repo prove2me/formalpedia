@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8a.Thm_GlobalTheory_ColClassNumber_classNumber_of_index
 -- name    : GlobalTheory.ColClassNumber.classNumber_of_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:12:03.188672+00:00
 -- url     : https://prove2.me/theorems/328ac6e1-f12f-531c-a9e1-d745cdc812f4

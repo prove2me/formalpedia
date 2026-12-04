@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3d.Thm_GlobalTheory_LatticeDuality_mem_int_iff
 -- name    : GlobalTheory.LatticeDuality.mem_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:58.170568+00:00
 -- url     : https://prove2.me/theorems/363d3f72-f650-50f0-90cd-02e04e546848

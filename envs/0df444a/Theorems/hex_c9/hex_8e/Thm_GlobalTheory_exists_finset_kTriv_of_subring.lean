@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8e.Thm_GlobalTheory_exists_finset_kTriv_of_subring
 -- name    : GlobalTheory.exists_finset_kTriv_of_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:42.010202+00:00
 -- url     : https://prove2.me/theorems/c98e2c11-df5e-5884-aa49-33880430ec10

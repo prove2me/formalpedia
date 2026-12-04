@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7e.Thm_GlobalTheory_RealGeo_Half_barTie_tieGeo
 -- name    : GlobalTheory.RealGeo.Half.barTie_tieGeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:07:29.92905+00:00
 -- url     : https://prove2.me/theorems/6c7e5af0-bea0-55c0-a20d-6751ae0f22d3

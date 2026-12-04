@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fc.Thm_UpperTheory_Gal_G3_trPushM_holds
 -- name    : UpperTheory.Gal.G3.trPushM_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:12.664552+00:00
 -- url     : https://prove2.me/theorems/94fc3514-3b13-56ba-8f0f-2d4fea1e02e2

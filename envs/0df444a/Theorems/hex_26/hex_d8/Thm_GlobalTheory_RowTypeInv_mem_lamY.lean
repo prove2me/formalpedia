@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d8.Thm_GlobalTheory_RowTypeInv_mem_lamY
 -- name    : GlobalTheory.RowTypeInv.mem_lamY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:32.903252+00:00
 -- url     : https://prove2.me/theorems/26d8c67e-0f23-5676-ad78-2cb4f98a6505

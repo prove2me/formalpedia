@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5a.Thm_GlobalTheory_ParHecke_CosetSub_colSp_le_ker_iff
 -- name    : GlobalTheory.ParHecke.CosetSub.colSp_le_ker_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:47.327198+00:00
 -- url     : https://prove2.me/theorems/5b5a60fb-c498-5000-aac6-5f0778ab1d16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1f.Thm_GlobalTheory_HeightDefinite_Generic_le_of_generic
 -- name    : GlobalTheory.HeightDefinite.Generic.le_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:27:06.687074+00:00
 -- url     : https://prove2.me/theorems/191f8aa6-11e0-57b9-89c2-adb98f64ddba

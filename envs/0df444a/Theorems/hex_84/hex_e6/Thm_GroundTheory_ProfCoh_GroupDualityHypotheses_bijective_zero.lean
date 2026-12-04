@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e6.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_bijective_zero
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.bijective_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:59.607923+00:00
 -- url     : https://prove2.me/theorems/84e6323d-1d3b-57ff-8593-69ab79fdd5ed

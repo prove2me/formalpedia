@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_43.Thm_GlobalTheory_LvT_Built_KerExt_evM_rho
 -- name    : GlobalTheory.LvT.Built.KerExt.evM_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:31.146722+00:00
 -- url     : https://prove2.me/theorems/ca438eeb-09b7-5fdd-963c-a75b8ec9f8fb

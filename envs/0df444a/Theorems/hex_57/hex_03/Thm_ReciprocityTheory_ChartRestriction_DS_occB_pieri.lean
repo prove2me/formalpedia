@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_03.Thm_ReciprocityTheory_ChartRestriction_DS_occB_pieri
 -- name    : ReciprocityTheory.ChartRestriction.DS.occB_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:05:18.789518+00:00
 -- url     : https://prove2.me/theorems/57033037-916d-5e3b-ac37-3ff4896e448f

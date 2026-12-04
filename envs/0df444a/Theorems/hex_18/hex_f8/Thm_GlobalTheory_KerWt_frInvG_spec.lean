@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f8.Thm_GlobalTheory_KerWt_frInvG_spec
 -- name    : GlobalTheory.KerWt.frInvG_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:43.208348+00:00
 -- url     : https://prove2.me/theorems/18f84fa2-fea8-5020-8d61-496db9b2fc1d

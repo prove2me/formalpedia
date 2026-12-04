@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fb.Thm_GlobalTheory_MtIn_lvlForm_eq_sum
 -- name    : GlobalTheory.MtIn.lvlForm_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:00.195478+00:00
 -- url     : https://prove2.me/theorems/a1fb9ea9-eadc-50f7-8f39-4a8246ba8219

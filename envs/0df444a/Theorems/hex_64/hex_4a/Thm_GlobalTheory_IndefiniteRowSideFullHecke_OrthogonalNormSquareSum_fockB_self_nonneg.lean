@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4a.Thm_GlobalTheory_IndefiniteRowSideFullHecke_OrthogonalNormSquareSum_fockB_self_nonneg
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.OrthogonalNormSquareSum.fockB_self_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:43.958628+00:00
 -- url     : https://prove2.me/theorems/644a7a81-cdf3-5443-9bc9-b99bb95e2a65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_ClosureGroup_exists_pre
 -- name    : GlobalTheory.ClosureGroup.exists_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:46:28.91316+00:00
 -- url     : https://prove2.me/theorems/23a68db4-9d98-5be6-a6f2-00cefe159a53

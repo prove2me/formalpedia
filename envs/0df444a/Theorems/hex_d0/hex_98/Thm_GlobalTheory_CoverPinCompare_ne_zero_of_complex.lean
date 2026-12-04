@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_98.Thm_GlobalTheory_CoverPinCompare_ne_zero_of_complex
 -- name    : GlobalTheory.CoverPinCompare.ne_zero_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:25:30.14732+00:00
 -- url     : https://prove2.me/theorems/d0985053-e200-536e-92f1-7cf28fe238bf

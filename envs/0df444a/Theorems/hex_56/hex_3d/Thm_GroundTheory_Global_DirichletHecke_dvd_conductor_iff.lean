@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3d.Thm_GroundTheory_Global_DirichletHecke_dvd_conductor_iff
 -- name    : GroundTheory.Global.DirichletHecke.dvd_conductor_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:22.401005+00:00
 -- url     : https://prove2.me/theorems/563dfc71-8f36-5a51-a66b-1f8492acab92

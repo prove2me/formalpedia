@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7a.Thm_GlobalTheory_Mem_Th_Realises_typTied
 -- name    : GlobalTheory.Mem.Th.Realises.typTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:35:56.908505+00:00
 -- url     : https://prove2.me/theorems/ae7a4004-192b-594c-8dca-1adbeb58a719

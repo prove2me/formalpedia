@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d6.Thm_GlobalTheory_PMon_vecMul_rows_repr
 -- name    : GlobalTheory.PMon.vecMul_rows_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:21.089488+00:00
 -- url     : https://prove2.me/theorems/1ad63505-059f-5061-8315-36e86dbf51d8

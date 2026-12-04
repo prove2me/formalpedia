@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_da.Thm_Formalism_L2_SG_Pf_VolPinAsm_FM_comp
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.FM_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:30.329786+00:00
 -- url     : https://prove2.me/theorems/81da0a67-ad2e-5123-81b1-2c32e5e0301b

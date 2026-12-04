@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_43.Thm_ReciprocityTheory_ChartRestriction_DS_fdCons_muG
 -- name    : ReciprocityTheory.ChartRestriction.DS.fdCons_muG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:12:05.247845+00:00
 -- url     : https://prove2.me/theorems/6a432ccb-b4a4-5575-9026-3cfdfec763bc

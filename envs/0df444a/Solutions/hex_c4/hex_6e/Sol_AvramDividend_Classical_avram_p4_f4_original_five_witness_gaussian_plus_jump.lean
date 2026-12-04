@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_original_five_witness_gaussian_plus_jump
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:08:57.615917+00:00
 -- url     : https://prove2.me/submissions/58897633-7d20-441a-8fb8-88daed4510ff
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Mathlib.Analysis.Calculus.ContDiff.Defs

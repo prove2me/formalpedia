@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_aa.Thm_GlobalTheory_ModelTypings_sab_cancel
 -- name    : GlobalTheory.ModelTypings.sab_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:58.008479+00:00
 -- url     : https://prove2.me/theorems/e1aaf212-42bd-5b0e-8b47-8d0425022207

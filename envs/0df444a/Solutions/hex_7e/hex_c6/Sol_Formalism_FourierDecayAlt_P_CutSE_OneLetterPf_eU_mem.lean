@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.eU_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-04T08:47:53.929508+00:00
+-- url     : https://prove2.me/submissions/d4fa4336-efc5-4263-a80f-a95230310fac
+
+import Definitions.hex_09.hex_48.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSE2
+import Definitions.hex_67.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PositionInsertionDiagonalCompat
+import Definitions.hex_23.hex_c9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSEOneLetterDens
+import Theorems.hex_08.hex_0e.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_action_elementary_unit_apply
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology
+open scoped Matrix ComplexConjugate
+noncomputable section
+set_option linter.unusedSimpArgs false
+set_option linter.deprecated false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt.Q Formalism.FourierDecayAlt.Wd Formalism.FourierDecayAlt.P5 Formalism.FourierDecayAlt.P5.HerA Formalism.FourierDecayAlt.P5.HerB Formalism.FourierDecayAlt.P5.HerC
+  Formalism.FourierDecayAlt.P5.HerD
+open Formalism.FourierDecayAlt.P.CutSE.OneLetterPf
+variable {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+  [InnerProductSpace ℂ Wq] [FiniteDimensional ℂ Wp] [FiniteDimensional ℂ Wq] {S : Type} [Fintype S] [DecidableEq S]
+  {k r : ℕ} {z z' : Fin (2 * r + k + 1) → ℂ} {π : Mx k r → (Wp →L[ℂ] Wp)} {π' : Mx k r → (Wq →L[ℂ] Wq)}
+theorem solution (K : Submodule ℂ (RadSp k r z z' π π')) (a : S) (i j : Fin 2) (v : Ix S → RadSp k r z z' π π')
+    (hv : ∀ b, v b ∈ K) (y : Ix S) : act (eU a i j : SlopeTestRemainingChoices S (Pr (RadSp k r z z' π π'))) v y ∈ K := by
+  rw [action_elementary_unit_apply]
+  split_ifs
+  · exact hv _
+  · exact zero_mem _

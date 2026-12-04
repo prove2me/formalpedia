@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_69.Thm_GlobalTheory_IoInj_abstract
 -- name    : GlobalTheory.IoInj.abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:56.765448+00:00
 -- url     : https://prove2.me/theorems/c769dfb1-7803-52a2-9b0a-38dfc1442b87

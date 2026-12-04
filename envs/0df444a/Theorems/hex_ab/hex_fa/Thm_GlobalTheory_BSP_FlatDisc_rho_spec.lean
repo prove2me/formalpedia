@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_GlobalTheory_BSP_FlatDisc_rho_spec
 -- name    : GlobalTheory.BSP.FlatDisc.rho_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:59.56849+00:00
 -- url     : https://prove2.me/theorems/abfa86cc-bd68-58b8-8a43-6b0127dcc48d

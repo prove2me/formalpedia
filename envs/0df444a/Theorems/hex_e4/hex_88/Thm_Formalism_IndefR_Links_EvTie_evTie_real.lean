@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_88.Thm_Formalism_IndefR_Links_EvTie_evTie_real
 -- name    : Formalism.IndefR.Links.EvTie.evTie_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:48:59.018908+00:00
 -- url     : https://prove2.me/theorems/e48838bc-41c9-57c3-a12f-05baf4f87c6b

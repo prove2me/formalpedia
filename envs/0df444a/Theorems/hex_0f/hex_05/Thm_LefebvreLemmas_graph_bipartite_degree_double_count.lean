@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_05.Thm_LefebvreLemmas_graph_bipartite_degree_double_count
 -- name    : LefebvreLemmas.graph_bipartite_degree_double_count
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:45.710759+00:00
 -- url     : https://prove2.me/theorems/0f05ca6a-ed50-54d0-a51f-e92b69978a7f

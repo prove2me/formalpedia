@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ae.Thm_GlobalTheory_InertSatInv_heckeFunI_rt_invariant_prod
 -- name    : GlobalTheory.InertSatInv.heckeFunI_rt_invariant_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:22:45.17884+00:00
 -- url     : https://prove2.me/theorems/1cae8da6-bf89-5819-8f8f-5305359971b9

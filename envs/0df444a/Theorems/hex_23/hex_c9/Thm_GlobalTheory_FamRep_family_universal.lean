@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_FamRep_family_universal
 -- name    : GlobalTheory.FamRep.family_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:31.028308+00:00
 -- url     : https://prove2.me/theorems/23c9f917-8c38-5e41-b4a0-446d9491de66

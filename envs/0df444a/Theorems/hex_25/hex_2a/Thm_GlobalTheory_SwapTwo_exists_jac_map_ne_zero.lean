@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2a.Thm_GlobalTheory_SwapTwo_exists_jac_map_ne_zero
 -- name    : GlobalTheory.SwapTwo.exists_jac_map_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:30.419483+00:00
 -- url     : https://prove2.me/theorems/252a29b5-1a00-5c87-882f-1fa19953cd3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_Formalism_L2_KerInert_IntTens_prjB_La
 -- name    : Formalism.L2.KerInert.IntTens.prjB_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:38:16.416593+00:00
 -- url     : https://prove2.me/theorems/16762d12-9e7c-5610-b944-6c9c2700c327

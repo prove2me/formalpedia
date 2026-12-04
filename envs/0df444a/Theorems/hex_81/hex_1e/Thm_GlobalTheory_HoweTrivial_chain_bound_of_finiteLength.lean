@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1e.Thm_GlobalTheory_HoweTrivial_chain_bound_of_finiteLength
 -- name    : GlobalTheory.HoweTrivial.chain_bound_of_finiteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:56:52.403396+00:00
 -- url     : https://prove2.me/theorems/811e99dd-f870-5e07-955d-f05bd98dac8e

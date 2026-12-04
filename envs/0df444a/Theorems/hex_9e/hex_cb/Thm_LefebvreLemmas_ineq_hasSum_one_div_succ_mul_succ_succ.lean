@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_LefebvreLemmas_ineq_hasSum_one_div_succ_mul_succ_succ
 -- name    : LefebvreLemmas.ineq_hasSum_one_div_succ_mul_succ_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:22.422653+00:00
 -- url     : https://prove2.me/theorems/9ecb81ca-ab69-57f2-981d-7a94264e601c

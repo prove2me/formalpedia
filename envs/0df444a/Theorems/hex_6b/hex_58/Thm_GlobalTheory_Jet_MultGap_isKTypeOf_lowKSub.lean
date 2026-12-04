@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_58.Thm_GlobalTheory_Jet_MultGap_isKTypeOf_lowKSub
 -- name    : GlobalTheory.Jet.MultGap.isKTypeOf_lowKSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:21:33.90081+00:00
 -- url     : https://prove2.me/theorems/6b58775f-1b48-5fb7-800e-ce7fe644a23c

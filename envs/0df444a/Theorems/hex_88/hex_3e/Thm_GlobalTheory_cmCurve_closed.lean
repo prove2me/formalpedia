@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_3e.Thm_GlobalTheory_cmCurve_closed
 -- name    : GlobalTheory.cmCurve_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:39:52.114045+00:00
 -- url     : https://prove2.me/theorems/883e2810-acf1-5b43-b4fd-ae8ebe3b213d

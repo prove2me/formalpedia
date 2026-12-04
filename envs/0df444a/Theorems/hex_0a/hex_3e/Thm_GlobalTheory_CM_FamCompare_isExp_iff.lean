@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3e.Thm_GlobalTheory_CM_FamCompare_isExp_iff
 -- name    : GlobalTheory.CM.FamCompare.isExp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:29.870481+00:00
 -- url     : https://prove2.me/theorems/0a3e9bab-6ce4-5170-8c2d-7935a01632a3

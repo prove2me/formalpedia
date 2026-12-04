@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_22.Thm_GlobalTheory_LTChar_orbit_cont
 -- name    : GlobalTheory.LTChar.orbit_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:38:32.720401+00:00
 -- url     : https://prove2.me/theorems/2b228ca5-5b88-566a-a888-ae2c5b1d4ded

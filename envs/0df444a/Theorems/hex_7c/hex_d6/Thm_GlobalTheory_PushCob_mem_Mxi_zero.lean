@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d6.Thm_GlobalTheory_PushCob_mem_Mxi_zero
 -- name    : GlobalTheory.PushCob.mem_Mxi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:43:19.73903+00:00
 -- url     : https://prove2.me/theorems/7cd63015-dfa2-51ed-a76f-b6bd3f5e5c63

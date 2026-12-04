@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_VB_isVB_freeModule
 -- name    : GlobalTheory.VB.isVB_freeModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:15.929678+00:00
 -- url     : https://prove2.me/theorems/1ef21672-9c9a-51bd-bbd1-ecd8e322e943

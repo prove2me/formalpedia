@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5c.Thm_GlobalTheory_GridJoin_exists_omX_of_agree
 -- name    : GlobalTheory.GridJoin.exists_omX_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:49.842515+00:00
 -- url     : https://prove2.me/theorems/b05cef7c-8f02-5231-b30c-2b04bd88fc6e

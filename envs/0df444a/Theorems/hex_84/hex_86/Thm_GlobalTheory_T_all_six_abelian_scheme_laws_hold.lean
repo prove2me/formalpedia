@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_86.Thm_GlobalTheory_T_all_six_abelian_scheme_laws_hold
 -- name    : GlobalTheory.T.all_six_abelian_scheme_laws_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:21:59.788035+00:00
 -- url     : https://prove2.me/theorems/8486da03-e3df-50d1-bd0d-1238fa5b9c54

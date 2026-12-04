@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_31.Thm_GlobalTheory_IsAmpleLB_isBig
 -- name    : GlobalTheory.IsAmpleLB.isBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:08:48.840775+00:00
 -- url     : https://prove2.me/theorems/cb31c026-2a3c-5412-909d-db34610ed6d8

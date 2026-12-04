@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_GlobalTheory_PrismS_IoDescent_tmul_algebraMap
 -- name    : GlobalTheory.PrismS.IoDescent.tmul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:14.694198+00:00
 -- url     : https://prove2.me/theorems/5ed636b1-b5cb-5a6f-bac6-d04fc253ec5f

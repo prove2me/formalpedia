@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_68.Thm_Formalism_L2_KerInert_RepFrame_coe_LBc
 -- name    : Formalism.L2.KerInert.RepFrame.coe_LBc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:07.588338+00:00
 -- url     : https://prove2.me/theorems/fa686086-db28-5f30-9063-f5b0546f9617

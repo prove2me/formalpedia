@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ba.Thm_GlobalTheory_NMulEndo_op_comm
 -- name    : GlobalTheory.NMulEndo.op_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:09.640486+00:00
 -- url     : https://prove2.me/theorems/f2ba0c7b-7b0e-5b56-9d1e-a418d24fce4f

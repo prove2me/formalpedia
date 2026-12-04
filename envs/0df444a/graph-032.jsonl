@@ -79172,7 +79172,7 @@
 {"parent": "OptHedgeGames.Supplement.theorem_3_6", "child": "OptHedgeGames_Supplement_MultiRun", "via": ["statement"]}
 {"parent": "OptHedgeGames.Supplement.theorem_6_2", "child": "OptHedgeGames_Supplement_Block", "via": ["statement"]}
 {"parent": "OptHedgeGames.Supplement.theorem_6_23", "child": "OptHedgeGames_Supplement_Cascade", "via": ["statement"]}
-{"parent": "OptHedgeGames.eq_35", "child": "OptHedgeGames_TwoPlayerRun", "via": ["statement"]}
+{"parent": "OptHedgeGames.eq_35", "child": "OptHedgeGames_TwoPlayerRun", "via": ["solution", "statement"]}
 {"parent": "OptHedgeGames.eq_43", "child": "OptHedgeGames_Interpolation", "via": ["statement"]}
 {"parent": "OptHedgeGames.eq_44_45", "child": "OptHedgeGames_Interpolation", "via": ["statement"]}
 {"parent": "OptHedgeGames.lemma_3_1", "child": "OptHedgeGames_OptimisticHedge", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_92.Thm_GlobalTheory_CM_FamCompare_hasPeriod_logOm_iff
 -- name    : GlobalTheory.CM.FamCompare.hasPeriod_logOm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:06.340861+00:00
 -- url     : https://prove2.me/theorems/9e925c91-100d-545c-993f-472c4e9b94cc

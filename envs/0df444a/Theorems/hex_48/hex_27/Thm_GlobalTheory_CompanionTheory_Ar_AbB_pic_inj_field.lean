@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_AbB_pic_inj_field
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.pic_inj_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:51:05.961231+00:00
 -- url     : https://prove2.me/theorems/48271c6e-0e31-5f7d-8bb7-87522e47de20

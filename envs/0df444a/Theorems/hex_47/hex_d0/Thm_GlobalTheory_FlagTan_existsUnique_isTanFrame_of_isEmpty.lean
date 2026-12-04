@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d0.Thm_GlobalTheory_FlagTan_existsUnique_isTanFrame_of_isEmpty
 -- name    : GlobalTheory.FlagTan.existsUnique_isTanFrame_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:29.433991+00:00
 -- url     : https://prove2.me/theorems/47d0f192-a465-5c34-b15f-80885c73ad5a

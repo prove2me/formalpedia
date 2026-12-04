@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_59.Thm_GlobalTheory_HoweTrivial_trivial_admissible
 -- name    : GlobalTheory.HoweTrivial.trivial_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:56:53.32078+00:00
 -- url     : https://prove2.me/theorems/51593f79-7ef7-51d2-bbe6-2a1881d0dc46

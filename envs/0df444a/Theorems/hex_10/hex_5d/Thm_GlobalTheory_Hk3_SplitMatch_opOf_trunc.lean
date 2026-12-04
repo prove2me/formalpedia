@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5d.Thm_GlobalTheory_Hk3_SplitMatch_opOf_trunc
 -- name    : GlobalTheory.Hk3.SplitMatch.opOf_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:28:36.92527+00:00
 -- url     : https://prove2.me/theorems/105db8d9-6ba7-5c96-b90b-ad60b57bdf49

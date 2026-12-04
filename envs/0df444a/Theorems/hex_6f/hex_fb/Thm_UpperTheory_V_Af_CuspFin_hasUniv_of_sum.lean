@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fb.Thm_UpperTheory_V_Af_CuspFin_hasUniv_of_sum
 -- name    : UpperTheory.V.Af.CuspFin.hasUniv_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:09:30.806941+00:00
 -- url     : https://prove2.me/theorems/6ffb4bf5-233f-52d9-ac13-269c30df4a84

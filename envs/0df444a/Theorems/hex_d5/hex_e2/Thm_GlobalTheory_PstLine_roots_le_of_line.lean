@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e2.Thm_GlobalTheory_PstLine_roots_le_of_line
 -- name    : GlobalTheory.PstLine.roots_le_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:09.037621+00:00
 -- url     : https://prove2.me/theorems/d5e28e6d-884b-591e-aa88-a4e3dd1b34c9

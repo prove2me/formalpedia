@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ae.Thm_GlobalTheory_RationalIsometry_gram_herm
 -- name    : GlobalTheory.RationalIsometry.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:04.543738+00:00
 -- url     : https://prove2.me/theorems/69ae4288-b0d8-534a-9346-d5beb544d827

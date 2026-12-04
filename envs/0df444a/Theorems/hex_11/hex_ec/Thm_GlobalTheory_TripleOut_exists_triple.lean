@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_GlobalTheory_TripleOut_exists_triple
 -- name    : GlobalTheory.TripleOut.exists_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:08:10.105255+00:00
 -- url     : https://prove2.me/theorems/11eccbf2-7222-5600-9855-d03ac90ec83d

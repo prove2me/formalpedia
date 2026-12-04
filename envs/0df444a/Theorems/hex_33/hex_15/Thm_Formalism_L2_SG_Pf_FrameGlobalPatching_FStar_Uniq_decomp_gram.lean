@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_15.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_decomp_gram
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.decomp_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:59.05937+00:00
 -- url     : https://prove2.me/theorems/33151fe3-fb3c-54b5-a1c6-623a0e988b0b

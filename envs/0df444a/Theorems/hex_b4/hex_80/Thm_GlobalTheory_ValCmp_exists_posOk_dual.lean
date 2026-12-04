@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_80.Thm_GlobalTheory_ValCmp_exists_posOk_dual
 -- name    : GlobalTheory.ValCmp.exists_posOk_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:16:06.340708+00:00
 -- url     : https://prove2.me/theorems/b4803979-31fc-57d5-b82f-34f4ec1ede08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_67.Thm_GlobalTheory_InertNbr_IdemOf_mul_one_sub
 -- name    : GlobalTheory.InertNbr.IdemOf.mul_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:42.550424+00:00
 -- url     : https://prove2.me/theorems/cb678f9b-d556-50a6-aa63-c647d6929a76

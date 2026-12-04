@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_89.Thm_GlobalTheory_SpehInfChar_hasInfCharGL_of_isSpehOf
 -- name    : GlobalTheory.SpehInfChar.hasInfCharGL_of_isSpehOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:41:03.924347+00:00
 -- url     : https://prove2.me/theorems/7389e281-51f8-5991-833e-5c7bfdba58d8

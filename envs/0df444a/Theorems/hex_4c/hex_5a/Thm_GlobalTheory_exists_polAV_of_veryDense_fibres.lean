@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5a.Thm_GlobalTheory_exists_polAV_of_veryDense_fibres
 -- name    : GlobalTheory.exists_polAV_of_veryDense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:59.092698+00:00
 -- url     : https://prove2.me/theorems/4c5aec09-a7e0-5237-b5c0-c2810dc89e4e

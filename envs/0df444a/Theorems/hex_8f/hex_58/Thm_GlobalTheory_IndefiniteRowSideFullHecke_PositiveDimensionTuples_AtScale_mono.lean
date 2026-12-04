@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_58.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PositiveDimensionTuples_AtScale_mono
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PositiveDimensionTuples.AtScale.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:44.132727+00:00
 -- url     : https://prove2.me/theorems/8f5834ad-9d68-5a32-8fcf-f8855978bd7a

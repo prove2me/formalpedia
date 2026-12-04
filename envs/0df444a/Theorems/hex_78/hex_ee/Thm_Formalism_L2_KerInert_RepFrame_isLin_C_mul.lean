@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ee.Thm_Formalism_L2_KerInert_RepFrame_isLin_C_mul
 -- name    : Formalism.L2.KerInert.RepFrame.isLin_C_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:13.50748+00:00
 -- url     : https://prove2.me/theorems/78ee8814-fea8-59dd-9549-da7958219769

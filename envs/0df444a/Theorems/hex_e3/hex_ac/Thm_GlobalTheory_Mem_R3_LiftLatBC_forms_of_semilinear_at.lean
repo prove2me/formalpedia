@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ac.Thm_GlobalTheory_Mem_R3_LiftLatBC_forms_of_semilinear_at
 -- name    : GlobalTheory.Mem.R3.LiftLatBC.forms_of_semilinear_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:37.80948+00:00
 -- url     : https://prove2.me/theorems/e3ac603b-e188-5710-ad85-135bbdd52327

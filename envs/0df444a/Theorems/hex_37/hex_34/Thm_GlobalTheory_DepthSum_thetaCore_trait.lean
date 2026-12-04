@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_34.Thm_GlobalTheory_DepthSum_thetaCore_trait
 -- name    : GlobalTheory.DepthSum.thetaCore_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:05:07.31328+00:00
 -- url     : https://prove2.me/theorems/37346bc0-179e-5cb0-a3df-093d7d3d0515

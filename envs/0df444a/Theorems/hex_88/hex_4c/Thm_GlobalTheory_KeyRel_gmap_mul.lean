@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4c.Thm_GlobalTheory_KeyRel_gmap_mul
 -- name    : GlobalTheory.KeyRel.gmap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:51.748007+00:00
 -- url     : https://prove2.me/theorems/884c0e07-92e0-5590-adb6-771126c1cc89

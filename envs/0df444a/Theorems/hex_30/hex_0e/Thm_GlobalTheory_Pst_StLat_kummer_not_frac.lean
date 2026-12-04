@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0e.Thm_GlobalTheory_Pst_StLat_kummer_not_frac
 -- name    : GlobalTheory.Pst.StLat.kummer_not_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:51:38.920912+00:00
 -- url     : https://prove2.me/theorems/300e6144-3cd8-5797-a181-e34516d6f2f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c4.Thm_GlobalTheory_JSW_MirPatch_cell_decomp
 -- name    : GlobalTheory.JSW.MirPatch.cell_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:00:00.615118+00:00
 -- url     : https://prove2.me/theorems/d4c4b80a-e214-5c61-8322-bd19bbf0f4a6

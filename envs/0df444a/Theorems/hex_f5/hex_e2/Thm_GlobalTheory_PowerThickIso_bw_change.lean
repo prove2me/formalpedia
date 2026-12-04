@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e2.Thm_GlobalTheory_PowerThickIso_bw_change
 -- name    : GlobalTheory.PowerThickIso.bw_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:18.851686+00:00
 -- url     : https://prove2.me/theorems/f5e29c9c-520f-5c54-a3a9-a1d94291b8da

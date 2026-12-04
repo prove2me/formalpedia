@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_33.Thm_GlobalTheory_CoverIndep_dict_onto
 -- name    : GlobalTheory.CoverIndep.dict_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:17:20.896332+00:00
 -- url     : https://prove2.me/theorems/0233789c-6b54-5de5-a9db-a4c76c44fd60

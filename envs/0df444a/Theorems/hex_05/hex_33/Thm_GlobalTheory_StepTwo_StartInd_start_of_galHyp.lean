@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_33.Thm_GlobalTheory_StepTwo_StartInd_start_of_galHyp
 -- name    : GlobalTheory.StepTwo.StartInd.start_of_galHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:45:27.7982+00:00
 -- url     : https://prove2.me/theorems/05332b5e-302c-51e4-9a97-35673f42f9f6

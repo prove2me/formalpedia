@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e4.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsInv_unique
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsInv.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:27:13.883812+00:00
 -- url     : https://prove2.me/theorems/20e4579c-77b4-5b24-89ad-e863b9a27a14

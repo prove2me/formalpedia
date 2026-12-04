@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_26.Thm_AvramDividend_Classical_avram_jump6_B_finite_activity_expected_positive_clock_reward_budget_case_nonzeroNu_finitecap
 -- name    : AvramDividend.Classical.avram_jump6_B_finite_activity_expected_positive_clock_reward_budget_case_nonzeroNu_finitecap
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T08:26:07.787658+00:00
 -- url     : https://prove2.me/theorems/5a2609ae-a4a3-4f70-a863-4d08729990c5

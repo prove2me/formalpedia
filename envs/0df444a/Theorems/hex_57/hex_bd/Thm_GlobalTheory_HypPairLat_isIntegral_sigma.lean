@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bd.Thm_GlobalTheory_HypPairLat_isIntegral_sigma
 -- name    : GlobalTheory.HypPairLat.isIntegral_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:01.678823+00:00
 -- url     : https://prove2.me/theorems/57bdfef0-f7ed-51aa-bf10-1feae416d02b

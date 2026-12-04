@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_GlobalTheory_LawDer_map_smul_coeffChange
 -- name    : GlobalTheory.LawDer.map_smul_coeffChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:21.52506+00:00
 -- url     : https://prove2.me/theorems/4bbf8344-e66c-51e1-bd0f-4288ffbcd923

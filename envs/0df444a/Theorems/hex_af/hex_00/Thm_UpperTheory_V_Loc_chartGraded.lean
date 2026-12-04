@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_00.Thm_UpperTheory_V_Loc_chartGraded
 -- name    : UpperTheory.V.Loc.chartGraded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:27.250587+00:00
 -- url     : https://prove2.me/theorems/af006ddd-7d67-51f6-8b74-4233a31ded99

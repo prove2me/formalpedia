@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ba.Thm_GlobalTheory_HWL_MatDecompl_near_pow
 -- name    : GlobalTheory.HWL.MatDecompl.near_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:05.539496+00:00
 -- url     : https://prove2.me/theorems/ffba9014-92d3-5198-87f2-e5e59363d6f4

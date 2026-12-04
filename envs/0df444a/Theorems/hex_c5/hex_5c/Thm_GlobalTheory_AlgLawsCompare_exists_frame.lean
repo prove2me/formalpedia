@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5c.Thm_GlobalTheory_AlgLawsCompare_exists_frame
 -- name    : GlobalTheory.AlgLawsCompare.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:09:55.700722+00:00
 -- url     : https://prove2.me/theorems/c55c0c19-1674-536f-8995-2a7d12ddfbdc

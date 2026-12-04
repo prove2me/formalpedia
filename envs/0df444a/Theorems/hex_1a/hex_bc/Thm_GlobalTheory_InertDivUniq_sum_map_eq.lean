@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bc.Thm_GlobalTheory_InertDivUniq_sum_map_eq
 -- name    : GlobalTheory.InertDivUniq.sum_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:43.06872+00:00
 -- url     : https://prove2.me/theorems/1abcb06d-f010-53e4-8986-8820281f7f8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_da.Thm_Formalism_L2_SG_Pf_ThresholdLevels_thrRow_holds
 -- name    : Formalism.L2.SG.Pf.ThresholdLevels.thrRow_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:02:44.128798+00:00
 -- url     : https://prove2.me/theorems/76da516f-8971-5858-842f-085a9d0a7585

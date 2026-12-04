@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_94.Thm_GlobalTheory_PlaceInt_AdaptExists_nat_smul_mem
 -- name    : GlobalTheory.PlaceInt.AdaptExists.nat_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:12.825683+00:00
 -- url     : https://prove2.me/theorems/7d94719a-b9a9-59d4-bdfc-cb4eb4c2c67e

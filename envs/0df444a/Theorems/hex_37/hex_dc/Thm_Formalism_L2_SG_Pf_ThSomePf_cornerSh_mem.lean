@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dc.Thm_Formalism_L2_SG_Pf_ThSomePf_cornerSh_mem
 -- name    : Formalism.L2.SG.Pf.ThSomePf.cornerSh_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:14.960804+00:00
 -- url     : https://prove2.me/theorems/37dc4cd9-b6eb-5235-a240-4f997b071acc

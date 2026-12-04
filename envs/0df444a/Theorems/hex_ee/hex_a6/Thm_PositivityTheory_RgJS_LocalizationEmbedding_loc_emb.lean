@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a6.Thm_PositivityTheory_RgJS_LocalizationEmbedding_loc_emb
 -- name    : PositivityTheory.RgJS.LocalizationEmbedding.loc_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:08.853886+00:00
 -- url     : https://prove2.me/theorems/eea64933-bc03-5689-8fc4-aa57be087852

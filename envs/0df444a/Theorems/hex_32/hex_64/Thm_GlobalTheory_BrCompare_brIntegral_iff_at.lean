@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_64.Thm_GlobalTheory_BrCompare_brIntegral_iff_at
 -- name    : GlobalTheory.BrCompare.brIntegral_iff_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:37:26.327124+00:00
 -- url     : https://prove2.me/theorems/3264d393-fea0-5b5c-b95e-148766f572e1

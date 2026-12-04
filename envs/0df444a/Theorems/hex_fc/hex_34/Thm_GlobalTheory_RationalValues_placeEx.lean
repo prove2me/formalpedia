@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_34.Thm_GlobalTheory_RationalValues_placeEx
 -- name    : GlobalTheory.RationalValues.placeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:33:50.326317+00:00
 -- url     : https://prove2.me/theorems/fc34a4b5-9c98-547f-b9d0-e21c1be703c6

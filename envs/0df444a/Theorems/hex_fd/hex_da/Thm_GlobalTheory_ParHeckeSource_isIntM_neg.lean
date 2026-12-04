@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_da.Thm_GlobalTheory_ParHeckeSource_isIntM_neg
 -- name    : GlobalTheory.ParHeckeSource.isIntM_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:53.725072+00:00
 -- url     : https://prove2.me/theorems/fdda4af8-c933-5884-910c-84fae5713961

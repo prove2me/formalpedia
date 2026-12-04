@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_GlobalTheory_HeckeScalarAll_tN_finset_sum
 -- name    : GlobalTheory.HeckeScalarAll.tN_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:59:17.76697+00:00
 -- url     : https://prove2.me/theorems/d61264a4-8bf8-5910-8d92-b45534cc2788

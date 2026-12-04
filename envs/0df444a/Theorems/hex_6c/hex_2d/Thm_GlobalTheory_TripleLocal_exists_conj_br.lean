@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2d.Thm_GlobalTheory_TripleLocal_exists_conj_br
 -- name    : GlobalTheory.TripleLocal.exists_conj_br
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:04.956595+00:00
 -- url     : https://prove2.me/theorems/6c2de9ad-e2d5-5160-bd07-edb2acee4f28

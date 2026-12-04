@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7a.Thm_LefebvreLemmas_ineq_integral_sin_pow_three
 -- name    : LefebvreLemmas.ineq_integral_sin_pow_three
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.325481+00:00
 -- url     : https://prove2.me/theorems/447a5f64-09b5-50fe-a1a5-82a228ae6941

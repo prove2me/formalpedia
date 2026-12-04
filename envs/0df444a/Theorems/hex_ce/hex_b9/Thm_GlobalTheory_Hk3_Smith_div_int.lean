@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b9.Thm_GlobalTheory_Hk3_Smith_div_int
 -- name    : GlobalTheory.Hk3.Smith.div_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:36.456047+00:00
 -- url     : https://prove2.me/theorems/ceb965f3-1a0f-5601-a345-e30a1d2d6c05

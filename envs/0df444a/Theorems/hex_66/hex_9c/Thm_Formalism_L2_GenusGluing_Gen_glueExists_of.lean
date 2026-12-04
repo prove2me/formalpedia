@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9c.Thm_Formalism_L2_GenusGluing_Gen_glueExists_of
 -- name    : Formalism.L2.GenusGluing.Gen.glueExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:53.988086+00:00
 -- url     : https://prove2.me/theorems/669c160c-c5ed-5c58-b799-63b94ce579fa

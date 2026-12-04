@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a1.Thm_GlobalTheory_WeilDeligne_wdOf_laws
 -- name    : GlobalTheory.WeilDeligne.wdOf_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:50.365794+00:00
 -- url     : https://prove2.me/theorems/4ea1a094-e320-5702-8f9d-079dbb44e4a0

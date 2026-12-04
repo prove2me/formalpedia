@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ec.Thm_GlobalTheory_ParHeckeTarget_torusElt_indic_int
 -- name    : GlobalTheory.ParHeckeTarget.torusElt_indic_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:35.691726+00:00
 -- url     : https://prove2.me/theorems/74ec7aae-4977-5eb8-8b7a-c7d78e0328da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_quadratic_kappa_identity
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.quadratic_kappa_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:44.11548+00:00
 -- url     : https://prove2.me/theorems/01e010ce-edc5-503d-a2b9-6e39884ff40d

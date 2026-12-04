@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a8.Thm_GlobalTheory_NonIntegralFrameExample_exists_framed
 -- name    : GlobalTheory.NonIntegralFrameExample.exists_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:30:41.138569+00:00
 -- url     : https://prove2.me/theorems/e6a87249-848d-562f-aead-8e8c628121cb

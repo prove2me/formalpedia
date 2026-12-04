@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_88.Thm_LefebvreLemmas_ineq_schur_deg_one
 -- name    : LefebvreLemmas.ineq_schur_deg_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:10.580482+00:00
 -- url     : https://prove2.me/theorems/1388d321-bb04-58e3-bbbb-177dceab7b9c

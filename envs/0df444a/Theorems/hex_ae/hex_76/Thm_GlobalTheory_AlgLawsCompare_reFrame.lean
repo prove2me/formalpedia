@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_76.Thm_GlobalTheory_AlgLawsCompare_reFrame
 -- name    : GlobalTheory.AlgLawsCompare.reFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:35:04.374786+00:00
 -- url     : https://prove2.me/theorems/ae76ecb5-8a95-5b7e-b425-cee11c77f3db

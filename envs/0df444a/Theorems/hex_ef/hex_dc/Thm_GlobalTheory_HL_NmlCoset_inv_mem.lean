@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dc.Thm_GlobalTheory_HL_NmlCoset_inv_mem
 -- name    : GlobalTheory.HL.NmlCoset.inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:45.240885+00:00
 -- url     : https://prove2.me/theorems/efdc755b-fc06-5ef3-a158-d6da9b3637d9

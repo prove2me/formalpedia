@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_29.Thm_LateralTheory_E_LeafProjModelPfImm_exists_finset_adjoin_laurent_preimage
 -- name    : LateralTheory.E.LeafProjModelPfImm.exists_finset_adjoin_laurent_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:01:38.783866+00:00
 -- url     : https://prove2.me/theorems/71297a0b-404a-522e-a84f-ef36c35f65c4

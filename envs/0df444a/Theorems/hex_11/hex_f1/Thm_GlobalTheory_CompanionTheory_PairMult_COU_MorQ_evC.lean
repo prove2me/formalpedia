@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f1.Thm_GlobalTheory_CompanionTheory_PairMult_COU_MorQ_evC
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.MorQ.evC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:19:52.250035+00:00
 -- url     : https://prove2.me/theorems/11f14dd2-c3a0-55e8-8ec9-99d551d6664f

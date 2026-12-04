@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_58.Thm_GlobalTheory_InertiaPairs_tauSg_tauPl
 -- name    : GlobalTheory.InertiaPairs.tauSg_tauPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:53.160228+00:00
 -- url     : https://prove2.me/theorems/97587aa2-18bd-534b-84c6-de00b2d3098d

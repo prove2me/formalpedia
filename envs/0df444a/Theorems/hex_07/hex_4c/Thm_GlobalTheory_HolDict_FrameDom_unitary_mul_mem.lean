@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4c.Thm_GlobalTheory_HolDict_FrameDom_unitary_mul_mem
 -- name    : GlobalTheory.HolDict.FrameDom.unitary_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:56.937592+00:00
 -- url     : https://prove2.me/theorems/074c8434-822e-5129-8445-f4bdca419772

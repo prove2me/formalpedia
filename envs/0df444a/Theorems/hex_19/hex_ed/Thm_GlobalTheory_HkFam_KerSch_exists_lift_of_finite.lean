@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ed.Thm_GlobalTheory_HkFam_KerSch_exists_lift_of_finite
 -- name    : GlobalTheory.HkFam.KerSch.exists_lift_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:17.452777+00:00
 -- url     : https://prove2.me/theorems/19eddb04-9f60-54af-b60e-d21e5fb047e2

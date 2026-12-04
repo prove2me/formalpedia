@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_37.Thm_GlobalTheory_PZ_LTModel_endo
 -- name    : GlobalTheory.PZ.LTModel.endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:01.007254+00:00
 -- url     : https://prove2.me/theorems/bb37fa8b-38c1-5549-bfba-b1d0c2fa3f5a

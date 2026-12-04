@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c1.Thm_GlobalTheory_HalfUnit_mem_conjI_of
 -- name    : GlobalTheory.HalfUnit.mem_conjI_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:50.345846+00:00
 -- url     : https://prove2.me/theorems/7fc11550-0fd7-5547-80fe-334b4b3e0a25

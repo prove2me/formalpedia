@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8b.Thm_PositivityTheory_SiegelWeilFormula_Afc_rat_frame
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.rat_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:42.575888+00:00
 -- url     : https://prove2.me/theorems/908b4e74-05d6-5a5d-97d6-8a108a9ef9fa

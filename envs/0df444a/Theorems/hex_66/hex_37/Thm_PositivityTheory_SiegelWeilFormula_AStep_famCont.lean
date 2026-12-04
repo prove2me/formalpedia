@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_37.Thm_PositivityTheory_SiegelWeilFormula_AStep_famCont
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.famCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:36.359846+00:00
 -- url     : https://prove2.me/theorems/6637457b-f99a-5806-94e2-810d23c68d4c

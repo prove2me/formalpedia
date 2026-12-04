@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_44.Thm_GlobalTheory_ExtAmple_relAmple_extension
 -- name    : GlobalTheory.ExtAmple.relAmple_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:46:03.396214+00:00
 -- url     : https://prove2.me/theorems/5d4417f8-1817-5add-947a-211624edf08c

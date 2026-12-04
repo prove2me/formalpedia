@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_04.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_row_w
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.FR.row_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:39.867588+00:00
 -- url     : https://prove2.me/theorems/24048efa-72b6-5cda-9b79-69a219b42f03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_35.Thm_GlobalTheory_HoweR_unitOn_map
 -- name    : GlobalTheory.HoweR.unitOn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:31.272485+00:00
 -- url     : https://prove2.me/theorems/2635283c-7815-5603-83cf-ba415b50a9e8

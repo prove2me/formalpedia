@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b8.Thm_GlobalTheory_JointHarm_OrbitMap_single_comm
 -- name    : GlobalTheory.JointHarm.OrbitMap.single_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:21.177843+00:00
 -- url     : https://prove2.me/theorems/abb8f46f-21f8-53bb-8be4-48eeac80599f

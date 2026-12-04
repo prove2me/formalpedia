@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_02.Thm_PositivityTheory_Gud_Symm_Pf_iso_ctr
 -- name    : PositivityTheory.Gud.Symm.Pf.iso_ctr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:37.804062+00:00
 -- url     : https://prove2.me/theorems/60020761-168a-5c09-9c47-3de3711dc2ac

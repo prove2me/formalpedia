@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a9.Thm_LefebvreLemmas_ineq_sum_inv_sq_le_two_sub
 -- name    : LefebvreLemmas.ineq_sum_inv_sq_le_two_sub
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:19.262483+00:00
 -- url     : https://prove2.me/theorems/9ba9dc18-6362-5f52-abff-db946dd0093a

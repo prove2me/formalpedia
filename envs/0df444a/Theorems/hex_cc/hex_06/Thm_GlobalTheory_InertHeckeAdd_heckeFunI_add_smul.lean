@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_06.Thm_GlobalTheory_InertHeckeAdd_heckeFunI_add_smul
 -- name    : GlobalTheory.InertHeckeAdd.heckeFunI_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:43.535889+00:00
 -- url     : https://prove2.me/theorems/cc068583-9dee-520c-9e60-365bc62cbf2e

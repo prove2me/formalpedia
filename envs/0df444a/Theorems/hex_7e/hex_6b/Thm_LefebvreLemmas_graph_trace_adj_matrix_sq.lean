@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6b.Thm_LefebvreLemmas_graph_trace_adj_matrix_sq
 -- name    : LefebvreLemmas.graph_trace_adj_matrix_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.485484+00:00
 -- url     : https://prove2.me/theorems/7e6be1c2-0a0b-5497-b3ae-bff4a708b7ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_13.Thm_GlobalTheory_HolDict_TransvGroup_nil_mulVec
 -- name    : GlobalTheory.HolDict.TransvGroup.nil_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:49.361432+00:00
 -- url     : https://prove2.me/theorems/e6139104-f7ec-593f-9e7a-9d19ce121254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P19_dividedDifference_bound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P19.dividedDifference_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:44:49.251898+00:00
 -- url     : https://prove2.me/theorems/e15a90fa-1a53-424c-a557-d3027d26a398

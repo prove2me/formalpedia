@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_allcap_positive_clock_weighted_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T06:49:54.641475+00:00
 -- url     : https://prove2.me/submissions/c5231400-a024-4a8a-8f88-4347b25f5e82
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Theorems.hex_24.hex_25.Thm_AvramDividend_Classical_avram_p4_f4_original_positive_clock_zero_vanishing_stochastic_envelope

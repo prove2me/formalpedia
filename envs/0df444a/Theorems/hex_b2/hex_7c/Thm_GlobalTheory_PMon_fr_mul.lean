@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7c.Thm_GlobalTheory_PMon_fr_mul
 -- name    : GlobalTheory.PMon.fr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:12.196127+00:00
 -- url     : https://prove2.me/theorems/b27c6440-d28b-59b7-bf2f-a55300c16d90

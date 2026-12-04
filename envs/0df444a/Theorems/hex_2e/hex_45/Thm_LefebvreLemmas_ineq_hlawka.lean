@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_45.Thm_LefebvreLemmas_ineq_hlawka
 -- name    : LefebvreLemmas.ineq_hlawka
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.742215+00:00
 -- url     : https://prove2.me/theorems/2e454554-1011-530a-ad50-03547645989e

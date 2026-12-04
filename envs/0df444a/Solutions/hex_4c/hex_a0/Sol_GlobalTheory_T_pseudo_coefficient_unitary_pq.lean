@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.T.pseudo_coefficient_unitary_pq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T09:20:58.320182+00:00
+-- url     : https://prove2.me/submissions/fc09b342-c5ed-4a64-8fdb-ffacf608cab9
+
+import Mathlib
+import Definitions.hex_40.hex_34.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PseudoCoefficientUnitaryPq
+import Definitions.hex_91.hex_9c.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PseudoCoefficientUpqTrivial
+import Definitions.hex_a2.hex_70.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter
+import Definitions.hex_59.hex_d8.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleCoefficientsAnalytic
+import Definitions.hex_40.hex_8f.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAdmOnOfFiniteDimensional
+import Definitions.hex_16.hex_63.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IrreducibleUnitaryAdmissible
+import Definitions.hex_64.hex_38.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_KFiniteCoefficientsAnalytic
+import Definitions.hex_8e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CharacterRegularityFiniteLength
+import Definitions.hex_e1.hex_c1.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PseudoCoefficientExistence
+import Definitions.hex_4a.hex_2e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CuspidalOrbitalIntegrals
+import Definitions.hex_9f.hex_69.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PseudoCoefficientUnitaryPqStatement
+import Theorems.hex_39.hex_63.Thm_GlobalTheory_Published_pseudoCoefficientUpq_of_hypotheses
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Filter Formalism.REAL Formalism.MainNotions.S Formalism.L2.Theta GlobalTheory.FlagMeas GlobalTheory.GKModule GlobalTheory.RealInd GlobalTheory.OpTrace
+open GlobalTheory.SmoothGlob (lieSet)
+open GlobalTheory.Dec (IsHaarSub HasInfChar IsSqIntIrr)
+open GlobalTheory.Orb (ujMat ujRep CcMat IsBiFinite IsUnitEquiv IsCharFn IsRegSS cent HasOrbInt quotMeas)
+open GlobalTheory.AutomorphicL2Unitary (IsTopIrreducible)
+open GlobalTheory.HCChar GlobalTheory.Published GlobalTheory.Published.Langlands
+open scoped InnerProductSpace Topology ENNReal ComplexConjugate
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : GlobalTheory.Published.IrreducibleUnitaryAdmissible → GlobalTheory.Published.KFiniteCoefficientsAnalytic → GlobalTheory.Published.CharacterRegularityFiniteLength → GlobalTheory.Published.PseudoCoefficientExistence → GlobalTheory.Published.CuspidalOrbitalIntegrals → GlobalTheory.Published.PseudoCoefficientUpq := by
+  first | exact @GlobalTheory.Published.pseudoCoefficientUpq_of_hypotheses | exact GlobalTheory.Published.pseudoCoefficientUpq_of_hypotheses | (intros; apply GlobalTheory.Published.pseudoCoefficientUpq_of_hypotheses <;> assumption)
+end _root_.GlobalTheory.T

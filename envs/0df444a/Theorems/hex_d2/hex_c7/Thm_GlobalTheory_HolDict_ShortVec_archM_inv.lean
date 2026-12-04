@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c7.Thm_GlobalTheory_HolDict_ShortVec_archM_inv
 -- name    : GlobalTheory.HolDict.ShortVec.archM_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:45.772746+00:00
 -- url     : https://prove2.me/theorems/d2c7bd1a-0673-5434-97e0-0a607409edaf

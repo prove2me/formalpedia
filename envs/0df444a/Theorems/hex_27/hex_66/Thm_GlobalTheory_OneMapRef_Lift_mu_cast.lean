@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_66.Thm_GlobalTheory_OneMapRef_Lift_mu_cast
 -- name    : GlobalTheory.OneMapRef.Lift.mu_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:08.759841+00:00
 -- url     : https://prove2.me/theorems/276688be-3802-5c63-b737-860e386658df

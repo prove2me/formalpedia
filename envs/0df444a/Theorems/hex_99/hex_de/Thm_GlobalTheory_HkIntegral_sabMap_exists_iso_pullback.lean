@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_de.Thm_GlobalTheory_HkIntegral_sabMap_exists_iso_pullback
 -- name    : GlobalTheory.HkIntegral.sabMap_exists_iso_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:37.292037+00:00
 -- url     : https://prove2.me/theorems/99def7f2-8c64-503f-b93c-fcbe51807a08

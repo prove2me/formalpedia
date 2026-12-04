@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_af.Thm_GlobalTheory_HL_AdmFrame_frame_mem_locP
 -- name    : GlobalTheory.HL.AdmFrame.frame_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:12:31.232191+00:00
 -- url     : https://prove2.me/theorems/0faf0898-6eab-52f4-aa8c-62cbec550624

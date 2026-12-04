@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b9.Thm_GlobalTheory_LevelCompare_div_coeff
 -- name    : GlobalTheory.LevelCompare.div_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:49.254643+00:00
 -- url     : https://prove2.me/theorems/5bb9dfba-a9b1-5ecc-bc0c-d833da2e50fb

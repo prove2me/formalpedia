@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_06.Thm_GlobalTheory_MonoJet_jet_snoc
 -- name    : GlobalTheory.MonoJet.jet_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:03.348243+00:00
 -- url     : https://prove2.me/theorems/c0063634-3f5f-5e92-8932-3c488debd4ec

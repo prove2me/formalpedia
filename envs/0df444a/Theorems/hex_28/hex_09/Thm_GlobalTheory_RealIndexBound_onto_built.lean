@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_09.Thm_GlobalTheory_RealIndexBound_onto_built
 -- name    : GlobalTheory.RealIndexBound.onto_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:52:52.734455+00:00
 -- url     : https://prove2.me/theorems/2809c966-9ba0-536b-8969-485bbc8475b5

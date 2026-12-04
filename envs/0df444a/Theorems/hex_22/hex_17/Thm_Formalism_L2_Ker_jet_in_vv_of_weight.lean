@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_17.Thm_Formalism_L2_Ker_jet_in_vv_of_weight
 -- name    : Formalism.L2.Ker.jet_in_vv_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:27:52.695807+00:00
 -- url     : https://prove2.me/theorems/221743ea-6d5a-5a41-9af6-31c1a994ef41

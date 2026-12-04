@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_40.Thm_GlobalTheory_RowSizeClosing_rowSize_of_unitarySphericalComponent
 -- name    : GlobalTheory.RowSizeClosing.rowSize_of_unitarySphericalComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:58:23.351131+00:00
 -- url     : https://prove2.me/theorems/584017d9-843b-5087-863a-2bd76635f99e

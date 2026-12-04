@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_49.Thm_GlobalTheory_InertLevel_idemAt_mul_self
 -- name    : GlobalTheory.InertLevel.idemAt_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:57.482505+00:00
 -- url     : https://prove2.me/theorems/ab499e1d-f367-5ef7-8308-e8c2c5e8672f

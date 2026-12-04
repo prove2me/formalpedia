@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fe.Thm_GlobalTheory_T_isCuspidal_jacquetModule_second_block_of_vanishing
 -- name    : GlobalTheory.T.isCuspidal_jacquetModule_second_block_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:54.015581+00:00
 -- url     : https://prove2.me/theorems/89fea6e6-4d2c-57b3-97f5-7fe8b6a4a657

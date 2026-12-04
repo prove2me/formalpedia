@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_gz_atMat
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.gz_atMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:18:22.465649+00:00
 -- url     : https://prove2.me/theorems/2b6bf7cc-9221-51c1-b3f3-806dd487b6a1

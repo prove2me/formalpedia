@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_GlobalTheory_ProperFinite_nonempty_coh_pushforward_equiv
 -- name    : GlobalTheory.ProperFinite.nonempty_coh_pushforward_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:17.721116+00:00
 -- url     : https://prove2.me/theorems/9a7b782d-c491-5dc0-8a9e-acc2b588647e

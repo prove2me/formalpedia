@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7e.Thm_GlobalTheory_Reg_GenInt_integral_chg
 -- name    : GlobalTheory.Reg.GenInt.integral_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:33.296152+00:00
 -- url     : https://prove2.me/theorems/837e3cdb-387d-5c14-942e-8d01c5531bb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_da.Thm_GlobalTheory_SharpFamily_exists_isSharp_of_dense
 -- name    : GlobalTheory.SharpFamily.exists_isSharp_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:29:08.556966+00:00
 -- url     : https://prove2.me/theorems/dadaf4a9-e997-542d-82a8-5d7563f87f08

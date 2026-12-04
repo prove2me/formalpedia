@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d7.Thm_GlobalTheory_GaugeShift_bilinearLogForm_eval_zero_left_eq_zero
 -- name    : GlobalTheory.GaugeShift.bilinearLogForm_eval_zero_left_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:10:27.786203+00:00
 -- url     : https://prove2.me/theorems/6fd70c83-484d-51ca-a8f5-50b0367457be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_95.Thm_GlobalTheory_JacBlockTwo_deltaHalf_mulSingle
 -- name    : GlobalTheory.JacBlockTwo.deltaHalf_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:32.8403+00:00
 -- url     : https://prove2.me/theorems/3c95120f-27a9-541c-90bd-3faf10cdb4bc

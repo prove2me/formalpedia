@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_bf.Thm_GlobalTheory_TestFibre_laws_all
 -- name    : GlobalTheory.TestFibre.laws_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:44.36261+00:00
 -- url     : https://prove2.me/theorems/3cbfb070-0847-5a22-af17-bdfce7544df3

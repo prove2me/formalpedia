@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_58.Thm_PositivityTheory_Rg_Rs_expFin_of
 -- name    : PositivityTheory.Rg.Rs.expFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:59:25.63249+00:00
 -- url     : https://prove2.me/theorems/7a58b3c1-3469-50dd-99f3-3ddb535ba4c2

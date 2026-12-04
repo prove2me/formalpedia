@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a3.Thm_GlobalTheory_T_weilDeligneParamAboveL_directSum_potSemistable
 -- name    : GlobalTheory.T.weilDeligneParamAboveL_directSum_potSemistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:22:35.141251+00:00
 -- url     : https://prove2.me/theorems/00a31397-b3ce-5147-9f86-626f454e53eb

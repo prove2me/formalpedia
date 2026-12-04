@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cb.Thm_GlobalTheory_Core_Rk_TrueD_sTies
 -- name    : GlobalTheory.Core.Rk.TrueD.sTies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:24.606487+00:00
 -- url     : https://prove2.me/theorems/88cb9ebf-716f-51b0-88df-f521d56d4099

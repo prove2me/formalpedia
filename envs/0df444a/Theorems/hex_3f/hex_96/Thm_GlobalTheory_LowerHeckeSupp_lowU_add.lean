@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_LowerHeckeSupp_lowU_add
 -- name    : GlobalTheory.LowerHeckeSupp.lowU_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:28.388935+00:00
 -- url     : https://prove2.me/theorems/3f96c186-80f7-59ed-93ed-5780d6ecfc63

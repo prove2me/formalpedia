@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1a.Thm_GlobalTheory_Katz_CoefChange_inR_const
 -- name    : GlobalTheory.Katz.CoefChange.inR_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:25:40.045611+00:00
 -- url     : https://prove2.me/theorems/f41a1ffc-d23f-5176-8e31-ba17f32aec35

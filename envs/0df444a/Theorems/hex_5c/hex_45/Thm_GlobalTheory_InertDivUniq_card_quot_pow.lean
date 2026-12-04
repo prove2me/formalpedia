@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_45.Thm_GlobalTheory_InertDivUniq_card_quot_pow
 -- name    : GlobalTheory.InertDivUniq.card_quot_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:17.149276+00:00
 -- url     : https://prove2.me/theorems/5c452706-6b25-51f1-abea-f199aebe0ab8

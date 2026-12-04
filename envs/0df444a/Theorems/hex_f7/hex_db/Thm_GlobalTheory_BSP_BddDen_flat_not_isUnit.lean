@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_db.Thm_GlobalTheory_BSP_BddDen_flat_not_isUnit
 -- name    : GlobalTheory.BSP.BddDen.flat_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:07.734587+00:00
 -- url     : https://prove2.me/theorems/f7db2fdf-8381-5e1f-a922-1f3289182fde

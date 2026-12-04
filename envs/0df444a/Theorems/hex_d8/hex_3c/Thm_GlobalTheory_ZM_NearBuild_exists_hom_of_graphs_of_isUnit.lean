@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3c.Thm_GlobalTheory_ZM_NearBuild_exists_hom_of_graphs_of_isUnit
 -- name    : GlobalTheory.ZM.NearBuild.exists_hom_of_graphs_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:22:40.114345+00:00
 -- url     : https://prove2.me/theorems/d83c0ef5-e59b-575f-9bb1-9223de7ab68b

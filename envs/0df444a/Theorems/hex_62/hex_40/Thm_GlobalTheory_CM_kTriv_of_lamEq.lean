@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_40.Thm_GlobalTheory_CM_kTriv_of_lamEq
 -- name    : GlobalTheory.CM.kTriv_of_lamEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:07:46.198639+00:00
 -- url     : https://prove2.me/theorems/624004d4-8458-529f-bbfb-b0d59c94ac83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_12.Thm_GlobalTheory_FunObj_SumModel_finEmb_eq
 -- name    : GlobalTheory.FunObj.SumModel.finEmb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:01.59148+00:00
 -- url     : https://prove2.me/theorems/2512b206-f6a2-5c97-b546-75fa50f6feec

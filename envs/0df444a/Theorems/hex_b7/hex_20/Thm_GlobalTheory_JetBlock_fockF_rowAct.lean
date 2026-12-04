@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_20.Thm_GlobalTheory_JetBlock_fockF_rowAct
 -- name    : GlobalTheory.JetBlock.fockF_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:53.802943+00:00
 -- url     : https://prove2.me/theorems/b720fde6-38bc-539e-b756-797ecf06c44e

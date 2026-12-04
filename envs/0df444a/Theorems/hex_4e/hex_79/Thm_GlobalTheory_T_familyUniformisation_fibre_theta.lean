@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_79.Thm_GlobalTheory_T_familyUniformisation_fibre_theta
 -- name    : GlobalTheory.T.familyUniformisation_fibre_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T20:40:56.530793+00:00
 -- url     : https://prove2.me/theorems/4e791bd8-ad72-4ef3-ae30-d0a37c550ac9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_02.Thm_GlobalTheory_HeckeBorelChange_isLieImg_comb
 -- name    : GlobalTheory.HeckeBorelChange.isLieImg_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:22.009488+00:00
 -- url     : https://prove2.me/theorems/600219ae-6724-52ea-93b2-89196faf1af0

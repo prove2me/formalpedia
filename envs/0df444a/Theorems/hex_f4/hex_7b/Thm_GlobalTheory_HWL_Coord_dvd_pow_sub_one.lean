@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7b.Thm_GlobalTheory_HWL_Coord_dvd_pow_sub_one
 -- name    : GlobalTheory.HWL.Coord.dvd_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:08.524511+00:00
 -- url     : https://prove2.me/theorems/f47b8dc4-c8d4-56b1-b1d4-c0b6662e42e6

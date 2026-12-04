@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_22.Thm_GlobalTheory_KerT_PStd_unramOver_of_mem
 -- name    : GlobalTheory.KerT.PStd.unramOver_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:19:41.609497+00:00
 -- url     : https://prove2.me/theorems/38227611-1664-5720-8dbf-d84c59540864

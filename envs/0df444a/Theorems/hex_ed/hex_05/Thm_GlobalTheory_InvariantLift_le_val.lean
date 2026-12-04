@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_05.Thm_GlobalTheory_InvariantLift_le_val
 -- name    : GlobalTheory.InvariantLift.le_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:24.684706+00:00
 -- url     : https://prove2.me/theorems/ed05ca26-8f49-50ea-a7c7-acadeebdc466

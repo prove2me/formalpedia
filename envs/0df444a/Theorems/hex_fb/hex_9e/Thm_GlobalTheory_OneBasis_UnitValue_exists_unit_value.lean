@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9e.Thm_GlobalTheory_OneBasis_UnitValue_exists_unit_value
 -- name    : GlobalTheory.OneBasis.UnitValue.exists_unit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:37.355599+00:00
 -- url     : https://prove2.me/theorems/fb9edb5c-56b7-5644-91e8-468671599eb6

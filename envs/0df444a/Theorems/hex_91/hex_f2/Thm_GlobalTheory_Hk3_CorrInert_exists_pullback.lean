@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_GlobalTheory_Hk3_CorrInert_exists_pullback
 -- name    : GlobalTheory.Hk3.CorrInert.exists_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:38.897505+00:00
 -- url     : https://prove2.me/theorems/91f2e999-13bf-58c1-8fdd-0a34d93ac608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_29.Thm_PositivityTheory_Xgf_lie_norm_square_of_family
 -- name    : PositivityTheory.Xgf.lie_norm_square_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:31:15.91617+00:00
 -- url     : https://prove2.me/theorems/3c2996a3-aa1c-5481-b97b-0502eca8432a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ae.Thm_GlobalTheory_HeckeScalarDC_dc_scalar_fin
 -- name    : GlobalTheory.HeckeScalarDC.dc_scalar_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:10.060047+00:00
 -- url     : https://prove2.me/theorems/66ae77a7-5fee-5a51-8097-ce2ff735d431

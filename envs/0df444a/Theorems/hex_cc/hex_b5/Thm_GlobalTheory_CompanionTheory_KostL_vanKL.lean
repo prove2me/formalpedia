@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b5.Thm_GlobalTheory_CompanionTheory_KostL_vanKL
 -- name    : GlobalTheory.CompanionTheory.KostL.vanKL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:03:05.317093+00:00
 -- url     : https://prove2.me/theorems/ccb5d16d-cbad-5d5e-919c-7b9137d02510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a6.Thm_GlobalTheory_QkNumberField_exists_numberField_qk
 -- name    : GlobalTheory.QkNumberField.exists_numberField_qk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:42.084833+00:00
 -- url     : https://prove2.me/theorems/b0a6cc4e-3c47-56c1-9b37-bcd1d07e8686

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_aa.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_det_blocks_of_ne
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.det_blocks_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:06.795487+00:00
 -- url     : https://prove2.me/theorems/edaab7ef-f5da-5fb0-bb43-d5f0fccb4ab5

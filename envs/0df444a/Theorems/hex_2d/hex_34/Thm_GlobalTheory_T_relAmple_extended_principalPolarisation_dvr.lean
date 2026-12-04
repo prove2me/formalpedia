@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_34.Thm_GlobalTheory_T_relAmple_extended_principalPolarisation_dvr
 -- name    : GlobalTheory.T.relAmple_extended_principalPolarisation_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:11.572156+00:00
 -- url     : https://prove2.me/theorems/2d34e6df-8518-581a-8134-8d8eafe98dc8

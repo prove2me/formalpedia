@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4d.Thm_GlobalTheory_PstLaws_wdL_laws
 -- name    : GlobalTheory.PstLaws.wdL_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T05:34:24.96557+00:00
 -- url     : https://prove2.me/theorems/c64d2cfb-7fde-5868-9a80-3a9fa423a65b

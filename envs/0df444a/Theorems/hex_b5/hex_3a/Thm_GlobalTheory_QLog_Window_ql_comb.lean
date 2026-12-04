@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3a.Thm_GlobalTheory_QLog_Window_ql_comb
 -- name    : GlobalTheory.QLog.Window.ql_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:15.505667+00:00
 -- url     : https://prove2.me/theorems/b53ac630-0c76-57c6-b5f7-553f468354b5

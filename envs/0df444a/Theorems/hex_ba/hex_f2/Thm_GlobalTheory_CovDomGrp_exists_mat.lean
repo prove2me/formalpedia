@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f2.Thm_GlobalTheory_CovDomGrp_exists_mat
 -- name    : GlobalTheory.CovDomGrp.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:11.133255+00:00
 -- url     : https://prove2.me/theorems/baf2a11c-3dc8-5ba7-90a4-ce9ae382d8b6

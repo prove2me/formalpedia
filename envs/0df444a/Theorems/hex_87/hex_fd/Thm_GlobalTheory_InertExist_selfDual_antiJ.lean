@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fd.Thm_GlobalTheory_InertExist_selfDual_antiJ
 -- name    : GlobalTheory.InertExist.selfDual_antiJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:21.80765+00:00
 -- url     : https://prove2.me/theorems/87fdc2fa-bd7d-5f68-b2e3-778c64745226

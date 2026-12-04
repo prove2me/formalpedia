@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0f.Thm_GlobalTheory_ClsVal_evR_eq_clsSum
 -- name    : GlobalTheory.ClsVal.evR_eq_clsSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:29:18.925155+00:00
 -- url     : https://prove2.me/theorems/940f6c03-519b-51ce-83c1-4692715f112c

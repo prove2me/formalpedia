@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0e.Thm_PositivityTheory_Gud_Symm_Pf_conjugate_product_of_pairs
 -- name    : PositivityTheory.Gud.Symm.Pf.conjugate_product_of_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:24.720582+00:00
 -- url     : https://prove2.me/theorems/810eed56-1a5a-5f7f-ba7d-3297d4a82514

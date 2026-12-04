@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_PositivityTheory_RgBcC_Cxd2_Alg_matB_zero
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.matB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:17:17.259665+00:00
 -- url     : https://prove2.me/theorems/2af19997-e48d-5a68-ac1d-d9fab5c1ae1e

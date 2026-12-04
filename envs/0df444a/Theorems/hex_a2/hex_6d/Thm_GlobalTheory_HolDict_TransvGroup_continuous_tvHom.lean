@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6d.Thm_GlobalTheory_HolDict_TransvGroup_continuous_tvHom
 -- name    : GlobalTheory.HolDict.TransvGroup.continuous_tvHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:14.265523+00:00
 -- url     : https://prove2.me/theorems/a26dd405-9977-59d8-be0a-f0a5a6c6d7c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_13.Thm_GroundTheory_ProfCoh_cdp_eq_of_isProSylow
 -- name    : GroundTheory.ProfCoh.cdp_eq_of_isProSylow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:38.815574+00:00
 -- url     : https://prove2.me/theorems/2d137124-fa89-5bc2-b05c-e7d0a8c7e9cc

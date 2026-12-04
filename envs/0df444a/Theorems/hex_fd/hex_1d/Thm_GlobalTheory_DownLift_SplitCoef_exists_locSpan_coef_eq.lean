@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1d.Thm_GlobalTheory_DownLift_SplitCoef_exists_locSpan_coef_eq
 -- name    : GlobalTheory.DownLift.SplitCoef.exists_locSpan_coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:36:29.895715+00:00
 -- url     : https://prove2.me/theorems/fd1de321-89ab-5cfb-928f-aa9b00966222

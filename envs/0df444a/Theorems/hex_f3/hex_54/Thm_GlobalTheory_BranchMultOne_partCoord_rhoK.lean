@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_54.Thm_GlobalTheory_BranchMultOne_partCoord_rhoK
 -- name    : GlobalTheory.BranchMultOne.partCoord_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:13.575214+00:00
 -- url     : https://prove2.me/theorems/f354e4d1-87f8-50e8-ab50-cac2e755caed

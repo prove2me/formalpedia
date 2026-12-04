@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7e.Thm_GlobalTheory_NormUnBor_normUn_bor
 -- name    : GlobalTheory.NormUnBor.normUn_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:18:40.42463+00:00
 -- url     : https://prove2.me/theorems/987e6d91-2efc-5a10-af07-0f215676e199

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_30.Thm_GlobalTheory_PHomCalc_slopes_const
 -- name    : GlobalTheory.PHomCalc.slopes_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:32.177726+00:00
 -- url     : https://prove2.me/theorems/10302a64-4eea-58c6-8fd6-a76a9a83baea

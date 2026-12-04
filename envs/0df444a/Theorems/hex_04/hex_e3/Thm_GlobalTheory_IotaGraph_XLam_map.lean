@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e3.Thm_GlobalTheory_IotaGraph_XLam_map
 -- name    : GlobalTheory.IotaGraph.XLam_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:59.338073+00:00
 -- url     : https://prove2.me/theorems/04e3c154-85ec-5b0c-af90-91d741b2da84

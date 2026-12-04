@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_GlobalTheory_chartIndependence_unconditional
 -- name    : GlobalTheory.chartIndependence_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:30:09.679889+00:00
 -- url     : https://prove2.me/theorems/751866ac-b738-5858-bfb1-143c09bc8951

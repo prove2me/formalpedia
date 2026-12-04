@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7c.Thm_GlobalTheory_AdIsom_Tu_ne_zero
 -- name    : GlobalTheory.AdIsom.Tu_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:41.920159+00:00
 -- url     : https://prove2.me/theorems/4f7c5e58-af21-5c38-9283-0fc7f27dd744

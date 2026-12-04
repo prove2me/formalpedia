@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_69.Thm_GlobalTheory_KerWt_colSub_blockEmb
 -- name    : GlobalTheory.KerWt.colSub_blockEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:32:33.502781+00:00
 -- url     : https://prove2.me/theorems/64697bf3-b386-55d3-a668-822db46d86e6

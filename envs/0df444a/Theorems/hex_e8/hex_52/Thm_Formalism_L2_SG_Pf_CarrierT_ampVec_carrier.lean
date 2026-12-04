@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_52.Thm_Formalism_L2_SG_Pf_CarrierT_ampVec_carrier
 -- name    : Formalism.L2.SG.Pf.CarrierT.ampVec_carrier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:34:11.47856+00:00
 -- url     : https://prove2.me/theorems/e852e73f-8afb-5902-abf5-3bcf4ed8a4ae

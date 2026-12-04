@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d4.Thm_LefebvreLemmas_graph_moore_bound_girth_five
 -- name    : LefebvreLemmas.graph_moore_bound_girth_five
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.303722+00:00
 -- url     : https://prove2.me/theorems/93d4b8da-b384-55cf-946e-36279df95e4d

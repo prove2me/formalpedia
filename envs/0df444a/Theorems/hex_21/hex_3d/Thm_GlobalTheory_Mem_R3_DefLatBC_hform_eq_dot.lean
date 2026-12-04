@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3d.Thm_GlobalTheory_Mem_R3_DefLatBC_hform_eq_dot
 -- name    : GlobalTheory.Mem.R3.DefLatBC.hform_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:02.735582+00:00
 -- url     : https://prove2.me/theorems/213ddbc2-dcab-5114-937c-a654355e5b14

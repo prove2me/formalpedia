@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5a.Thm_GlobalTheory_HatNF_MinorPoly_minor_polyOp
 -- name    : GlobalTheory.HatNF.MinorPoly.minor_polyOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:04:36.513161+00:00
 -- url     : https://prove2.me/theorems/765a5b42-bc1f-5ad2-907d-b59f8a38fc70

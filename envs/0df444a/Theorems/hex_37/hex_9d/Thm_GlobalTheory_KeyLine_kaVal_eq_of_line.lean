@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9d.Thm_GlobalTheory_KeyLine_kaVal_eq_of_line
 -- name    : GlobalTheory.KeyLine.kaVal_eq_of_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:19:25.804721+00:00
 -- url     : https://prove2.me/theorems/379d3a05-ca61-5647-8414-94038dcaf15f

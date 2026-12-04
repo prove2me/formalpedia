@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ed.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_equiv_of_corr
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.equiv_of_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:17.543635+00:00
 -- url     : https://prove2.me/theorems/feedd8de-9018-5d58-b1bb-f0638a8d3a5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_56.Thm_GroundTheory_Global_ramificationIdx_eq_one_of_units_le_ker_localSymbol
 -- name    : GroundTheory.Global.ramificationIdx_eq_one_of_units_le_ker_localSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T08:27:56.89686+00:00
 -- url     : https://prove2.me/theorems/525674c7-9114-574d-bc66-a76094aa0992

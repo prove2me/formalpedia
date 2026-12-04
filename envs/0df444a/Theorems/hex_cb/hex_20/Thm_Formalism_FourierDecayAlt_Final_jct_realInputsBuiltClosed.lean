@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_20.Thm_Formalism_FourierDecayAlt_Final_jct_realInputsBuiltClosed
 -- name    : Formalism.FourierDecayAlt.Final.jct_realInputsBuiltClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:09:56.331063+00:00
 -- url     : https://prove2.me/theorems/cb201dfd-64f5-58a2-b9ac-eb6e1e322832

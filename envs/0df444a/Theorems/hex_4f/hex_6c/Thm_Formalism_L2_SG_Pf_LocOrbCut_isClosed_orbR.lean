@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6c.Thm_Formalism_L2_SG_Pf_LocOrbCut_isClosed_orbR
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.isClosed_orbR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:18:42.510985+00:00
 -- url     : https://prove2.me/theorems/4f6c345c-db87-53c0-9afc-213e187cda7a

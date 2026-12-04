@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_79.Thm_GlobalTheory_BSP_FlatDisc_ev_coe
 -- name    : GlobalTheory.BSP.FlatDisc.ev_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:13.465484+00:00
 -- url     : https://prove2.me/theorems/1f7933fd-0a87-58ec-9a6e-9211d436af7e

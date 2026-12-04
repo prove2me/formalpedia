@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_66.Thm_GlobalTheory_PSer_reCoef_at
 -- name    : GlobalTheory.PSer.reCoef_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:54.782224+00:00
 -- url     : https://prove2.me/theorems/af66f414-22f3-54e3-8aa4-322079049ba6

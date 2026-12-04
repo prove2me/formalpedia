@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4d.Thm_PositivityTheory_Rg_Rs_C3_Fl_mem_parab_of_upper
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.mem_parab_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:07.209138+00:00
 -- url     : https://prove2.me/theorems/4c4d85cc-c95e-5b3b-831a-b1c3d05897a3

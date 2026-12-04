@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e9.Thm_GlobalTheory_Pst_count_jumpsW
 -- name    : GlobalTheory.Pst.count_jumpsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:32:03.127014+00:00
 -- url     : https://prove2.me/theorems/65e9db0d-b85d-574d-9805-7e8f3a6cc8fe

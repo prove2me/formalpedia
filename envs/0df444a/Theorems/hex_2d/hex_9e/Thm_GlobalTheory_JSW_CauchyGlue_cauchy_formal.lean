@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9e.Thm_GlobalTheory_JSW_CauchyGlue_cauchy_formal
 -- name    : GlobalTheory.JSW.CauchyGlue.cauchy_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:16.887332+00:00
 -- url     : https://prove2.me/theorems/2d9eb029-32cf-5d2b-a9d0-973cafe2351f

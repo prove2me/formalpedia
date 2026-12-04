@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9e.Thm_GlobalTheory_CoreTrace_pow_eq_one_of_kills
 -- name    : GlobalTheory.CoreTrace.pow_eq_one_of_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:22.338371+00:00
 -- url     : https://prove2.me/theorems/d99ed8e0-a8c4-5d08-98ae-8e9b6233e88b

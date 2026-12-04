@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8e.Thm_GlobalTheory_T_exists_logOnePlus_kerTheta_deRhamPlus
 -- name    : GlobalTheory.T.exists_logOnePlus_kerTheta_deRhamPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:13:57.235535+00:00
 -- url     : https://prove2.me/theorems/788e46bf-d416-5cc7-b9a0-b805e691fdb5

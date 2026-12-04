@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_15.Thm_Formalism_L2_SG_Pf_TupGlobApprox_mono_map
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.mono_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:14.871482+00:00
 -- url     : https://prove2.me/theorems/75153832-43cd-590a-a397-a6acfea6d48b

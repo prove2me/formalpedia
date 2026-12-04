@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8b.Thm_LefebvreLemmas_alg_commutator_eq_self_trace_pow_zero
 -- name    : LefebvreLemmas.alg_commutator_eq_self_trace_pow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:04.968941+00:00
 -- url     : https://prove2.me/theorems/498b2cbf-476f-5f4f-83bd-9c0dd37b83db

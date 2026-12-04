@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e7.Thm_GlobalTheory_Reg_GenInt_pullSec_mul
 -- name    : GlobalTheory.Reg.GenInt.pullSec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:38.671672+00:00
 -- url     : https://prove2.me/theorems/87e762bf-5c26-51a4-93b2-5449d04415b8

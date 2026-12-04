@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fb.Thm_GroundTheory_ProfCoh_DualityHypotheses_groupDualityHypotheses
 -- name    : GroundTheory.ProfCoh.DualityHypotheses.groupDualityHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:41:38.61036+00:00
 -- url     : https://prove2.me/theorems/27fb192e-9e1c-524c-bbeb-761da4ba5b20

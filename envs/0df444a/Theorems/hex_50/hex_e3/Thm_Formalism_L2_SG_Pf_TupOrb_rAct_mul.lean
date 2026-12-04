@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e3.Thm_Formalism_L2_SG_Pf_TupOrb_rAct_mul
 -- name    : Formalism.L2.SG.Pf.TupOrb.rAct_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:43.894218+00:00
 -- url     : https://prove2.me/theorems/50e342ae-ee76-5b38-930f-5ac4d3290de5

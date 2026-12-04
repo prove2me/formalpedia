@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_GlobalTheory_Mem_Col2_LevRead_IsRed_unique
 -- name    : GlobalTheory.Mem.Col2.LevRead.IsRed.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:08:10.478386+00:00
 -- url     : https://prove2.me/theorems/386a19a4-daa2-5ab0-bbb2-c622c963c0c4

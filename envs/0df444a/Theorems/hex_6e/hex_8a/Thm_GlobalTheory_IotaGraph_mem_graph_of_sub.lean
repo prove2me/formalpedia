@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8a.Thm_GlobalTheory_IotaGraph_mem_graph_of_sub
 -- name    : GlobalTheory.IotaGraph.mem_graph_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:50.151712+00:00
 -- url     : https://prove2.me/theorems/6e8af382-02b1-5941-aeb1-85b3d305ef3f

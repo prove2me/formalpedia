@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_01.Thm_GlobalTheory_PsCo_PcdConjLow_toM_mul_inv
 -- name    : GlobalTheory.PsCo.PcdConjLow.toM_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:46.902231+00:00
 -- url     : https://prove2.me/theorems/ee01d934-9c91-5012-b7c6-d716e1c0f109

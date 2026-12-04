@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_kappa_off_diagonal_dim_form_C
 -- name    : kappa_off_diagonal_dim_form_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:55:53.067394+00:00
 -- url     : https://prove2.me/theorems/f4bb73ba-af66-509a-992a-c37104c66d71

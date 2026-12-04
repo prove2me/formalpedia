@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_28.Thm_GlobalTheory_Mem_Th_memberBes_norm
 -- name    : GlobalTheory.Mem.Th.memberBes_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:14.98559+00:00
 -- url     : https://prove2.me/theorems/f5286a9e-2c8b-59df-8fd0-2d431559b99e

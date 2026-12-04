@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_67.Thm_GlobalTheory_ChF_exists_gen_theta_tensor_and_finite_flat_surjective_pow
 -- name    : GlobalTheory.ChF.exists_gen_theta_tensor_and_finite_flat_surjective_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:49:25.679156+00:00
 -- url     : https://prove2.me/theorems/ea67e99e-93e5-5b43-8af5-004fdcb2e483

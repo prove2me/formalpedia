@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9c.Thm_PositivityTheory_RgJS_cauchy_local_of_cauchy
 -- name    : PositivityTheory.RgJS.cauchy_local_of_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:22.032918+00:00
 -- url     : https://prove2.me/theorems/729cf67d-5550-5f73-a536-ae3157b3a4a1

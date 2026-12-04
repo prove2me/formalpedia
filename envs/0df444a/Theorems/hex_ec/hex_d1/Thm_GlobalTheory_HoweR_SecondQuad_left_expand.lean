@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d1.Thm_GlobalTheory_HoweR_SecondQuad_left_expand
 -- name    : GlobalTheory.HoweR.SecondQuad.left_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:34.524486+00:00
 -- url     : https://prove2.me/theorems/ecd15ead-88ab-5a92-923a-d3181e646f71

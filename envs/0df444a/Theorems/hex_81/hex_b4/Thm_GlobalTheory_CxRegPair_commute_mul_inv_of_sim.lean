@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b4.Thm_GlobalTheory_CxRegPair_commute_mul_inv_of_sim
 -- name    : GlobalTheory.CxRegPair.commute_mul_inv_of_sim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:45:18.255397+00:00
 -- url     : https://prove2.me/theorems/81b4fc15-947e-59c5-8e25-28db6e5c6206

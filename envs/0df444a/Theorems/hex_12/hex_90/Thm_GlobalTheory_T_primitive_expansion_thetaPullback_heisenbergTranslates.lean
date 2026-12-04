@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_90.Thm_GlobalTheory_T_primitive_expansion_thetaPullback_heisenbergTranslates
 -- name    : GlobalTheory.T.primitive_expansion_thetaPullback_heisenbergTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:33.518944+00:00
 -- url     : https://prove2.me/theorems/1290f681-7767-555e-96eb-7d8a0ff974ea

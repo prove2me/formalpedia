@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_27.Thm_GlobalTheory_HeckeLocN_TLocal_main
 -- name    : GlobalTheory.HeckeLocN.TLocal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:28:09.350616+00:00
 -- url     : https://prove2.me/theorems/352788f0-f64c-5543-a251-24a1cac0951f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_07.Thm_GlobalTheory_GridParDCount_grid_eq_num
 -- name    : GlobalTheory.GridParDCount.grid_eq_num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:36.956961+00:00
 -- url     : https://prove2.me/theorems/1107305a-d6b5-530c-b095-307f48218d4e

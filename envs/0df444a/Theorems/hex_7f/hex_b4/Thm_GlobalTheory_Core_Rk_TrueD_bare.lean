@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b4.Thm_GlobalTheory_Core_Rk_TrueD_bare
 -- name    : GlobalTheory.Core.Rk.TrueD.bare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:12.205166+00:00
 -- url     : https://prove2.me/theorems/7fb4f531-1385-509a-a2bd-64b27cb01c65

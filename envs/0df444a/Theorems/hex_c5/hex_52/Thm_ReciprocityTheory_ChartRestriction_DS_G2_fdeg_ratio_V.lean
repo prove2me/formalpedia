@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_52.Thm_ReciprocityTheory_ChartRestriction_DS_G2_fdeg_ratio_V
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.fdeg_ratio_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:24:03.816082+00:00
 -- url     : https://prove2.me/theorems/c552e1ad-befd-4df2-b684-e5cfb9312cc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_33.Thm_GlobalTheory_Mem_Col2_IdxEx_exists_chIdx_of_cst
 -- name    : GlobalTheory.Mem.Col2.IdxEx.exists_chIdx_of_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:36.33507+00:00
 -- url     : https://prove2.me/theorems/9f337696-010c-57cd-bfbf-7fa28810b397

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_56.Thm_UpperTheory_filtration_entries_of_frobenius_matrix
 -- name    : UpperTheory.filtration_entries_of_frobenius_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:59:09.759495+00:00
 -- url     : https://prove2.me/theorems/4d564d68-c704-51ee-8124-48cc8635a29c

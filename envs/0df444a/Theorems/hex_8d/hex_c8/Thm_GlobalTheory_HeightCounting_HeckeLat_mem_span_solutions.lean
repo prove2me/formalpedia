@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c8.Thm_GlobalTheory_HeightCounting_HeckeLat_mem_span_solutions
 -- name    : GlobalTheory.HeightCounting.HeckeLat.mem_span_solutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:20.742606+00:00
 -- url     : https://prove2.me/theorems/8dc899f3-9d07-5327-baf3-81ed32887500

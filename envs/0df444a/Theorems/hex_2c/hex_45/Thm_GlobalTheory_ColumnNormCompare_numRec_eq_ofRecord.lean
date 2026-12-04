@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_45.Thm_GlobalTheory_ColumnNormCompare_numRec_eq_ofRecord
 -- name    : GlobalTheory.ColumnNormCompare.numRec_eq_ofRecord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:43:23.345959+00:00
 -- url     : https://prove2.me/theorems/2c4529c9-f188-5c19-ac2a-dc3fc1952a35

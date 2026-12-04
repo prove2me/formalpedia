@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_41.Thm_GlobalTheory_NL_GradedLat_graded_of_full
 -- name    : GlobalTheory.NL.GradedLat.graded_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:21:13.689482+00:00
 -- url     : https://prove2.me/theorems/24414890-8620-5edf-9cfe-e890ffbb9cbf

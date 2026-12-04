@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_FormalTorsion_fhSt
 -- name    : GlobalTheory.FormalTorsion.fhSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:39.454098+00:00
 -- url     : https://prove2.me/theorems/17ae00f2-f7af-5222-b286-8f7dbd0397bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b4.Thm_GlobalTheory_Hk3_locVac_rel_indep
 -- name    : GlobalTheory.Hk3.locVac_rel_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:29.824488+00:00
 -- url     : https://prove2.me/theorems/2fb411c9-49a2-5d63-b710-8f6bd05befdc

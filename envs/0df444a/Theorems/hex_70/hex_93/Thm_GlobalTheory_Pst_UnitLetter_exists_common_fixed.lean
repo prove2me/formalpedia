@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_93.Thm_GlobalTheory_Pst_UnitLetter_exists_common_fixed
 -- name    : GlobalTheory.Pst.UnitLetter.exists_common_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:21.119737+00:00
 -- url     : https://prove2.me/theorems/70931d57-fbf3-5416-b338-79b0729adcf3

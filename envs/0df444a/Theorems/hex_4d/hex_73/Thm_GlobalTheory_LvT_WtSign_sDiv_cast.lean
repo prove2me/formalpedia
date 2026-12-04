@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_73.Thm_GlobalTheory_LvT_WtSign_sDiv_cast
 -- name    : GlobalTheory.LvT.WtSign.sDiv_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:38.124507+00:00
 -- url     : https://prove2.me/theorems/4d736b19-2dc0-5191-a930-2615797ebbf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a9.Thm_GlobalTheory_HeckeRecon_heckeD_zero
 -- name    : GlobalTheory.HeckeRecon.heckeD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:58.928215+00:00
 -- url     : https://prove2.me/theorems/6ba9e946-025e-5121-b208-503dcb570cc0

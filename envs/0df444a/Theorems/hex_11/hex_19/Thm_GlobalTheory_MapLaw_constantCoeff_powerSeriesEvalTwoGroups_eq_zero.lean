@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_19.Thm_GlobalTheory_MapLaw_constantCoeff_powerSeriesEvalTwoGroups_eq_zero
 -- name    : GlobalTheory.MapLaw.constantCoeff_powerSeriesEvalTwoGroups_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:31.005481+00:00
 -- url     : https://prove2.me/theorems/1119d6ad-5e0c-5373-8323-ac15debdf17f

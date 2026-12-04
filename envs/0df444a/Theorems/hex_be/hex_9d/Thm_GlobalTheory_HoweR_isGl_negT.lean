@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9d.Thm_GlobalTheory_HoweR_isGl_negT
 -- name    : GlobalTheory.HoweR.isGl_negT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:33.026639+00:00
 -- url     : https://prove2.me/theorems/be9d2f3c-b281-5b82-976f-b704a70b0493

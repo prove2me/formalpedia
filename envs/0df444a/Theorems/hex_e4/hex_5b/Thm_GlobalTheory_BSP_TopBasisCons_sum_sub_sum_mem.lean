@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5b.Thm_GlobalTheory_BSP_TopBasisCons_sum_sub_sum_mem
 -- name    : GlobalTheory.BSP.TopBasisCons.sum_sub_sum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:29.960892+00:00
 -- url     : https://prove2.me/theorems/e45b3601-45ce-5e08-a2d3-f8ab1f6b380b

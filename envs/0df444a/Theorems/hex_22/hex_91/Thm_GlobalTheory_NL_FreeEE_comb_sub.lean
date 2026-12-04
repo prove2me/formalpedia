@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_91.Thm_GlobalTheory_NL_FreeEE_comb_sub
 -- name    : GlobalTheory.NL.FreeEE.comb_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:16.166864+00:00
 -- url     : https://prove2.me/theorems/22912f66-e87d-5635-bd3f-e411af23cb9b

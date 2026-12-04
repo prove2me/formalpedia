@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d2.Thm_GlobalTheory_HoweR_unitOn_comap_locU
 -- name    : GlobalTheory.HoweR.unitOn_comap_locU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:15.243836+00:00
 -- url     : https://prove2.me/theorems/1ad20de0-8dba-54b9-888c-d2ff6612c6b9

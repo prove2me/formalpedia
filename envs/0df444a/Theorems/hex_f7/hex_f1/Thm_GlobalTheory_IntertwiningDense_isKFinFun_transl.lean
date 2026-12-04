@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f1.Thm_GlobalTheory_IntertwiningDense_isKFinFun_transl
 -- name    : GlobalTheory.IntertwiningDense.isKFinFun_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:41:04.186597+00:00
 -- url     : https://prove2.me/theorems/f7f18b7b-5135-59b6-8d6b-606624c7534e

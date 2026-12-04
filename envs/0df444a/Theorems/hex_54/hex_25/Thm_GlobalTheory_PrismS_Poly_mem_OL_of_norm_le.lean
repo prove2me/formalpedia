@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_25.Thm_GlobalTheory_PrismS_Poly_mem_OL_of_norm_le
 -- name    : GlobalTheory.PrismS.Poly.mem_OL_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:00.982319+00:00
 -- url     : https://prove2.me/theorems/5425c383-41d9-5137-836d-b5959b8be3d0

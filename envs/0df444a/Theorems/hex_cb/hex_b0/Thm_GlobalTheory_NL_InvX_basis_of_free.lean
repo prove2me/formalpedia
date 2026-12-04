@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_GlobalTheory_NL_InvX_basis_of_free
 -- name    : GlobalTheory.NL.InvX.basis_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:39.169501+00:00
 -- url     : https://prove2.me/theorems/cbb04e44-3ef7-56ab-a149-81f6b55f5320

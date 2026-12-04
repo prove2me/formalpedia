@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d5.Thm_GlobalTheory_UT_ThetaConstVal_exists_terms
 -- name    : GlobalTheory.UT.ThetaConstVal.exists_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:06:49.890636+00:00
 -- url     : https://prove2.me/theorems/10d5552f-42c3-535a-a326-5e048dc9115b

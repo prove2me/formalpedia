@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2d.Thm_Formalism_L2_Ker_thEquivP_stepT_of
 -- name    : Formalism.L2.Ker.thEquivP_stepT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:27:20.69209+00:00
 -- url     : https://prove2.me/theorems/872d03a0-9aaa-58de-ba29-2063bc396acb

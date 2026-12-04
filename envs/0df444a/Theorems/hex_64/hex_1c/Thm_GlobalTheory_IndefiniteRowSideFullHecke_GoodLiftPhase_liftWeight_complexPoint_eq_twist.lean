@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_GoodLiftPhase_liftWeight_complexPoint_eq_twist
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.GoodLiftPhase.liftWeight_complexPoint_eq_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:52.518528+00:00
 -- url     : https://prove2.me/theorems/641c8f37-1abf-5e83-9d77-71548ba9edf6

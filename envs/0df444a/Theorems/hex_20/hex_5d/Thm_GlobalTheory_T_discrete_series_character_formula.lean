@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_GlobalTheory_T_discrete_series_character_formula
 -- name    : GlobalTheory.T.discrete_series_character_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:42.253617+00:00
 -- url     : https://prove2.me/theorems/205da107-e79a-505f-b631-65969e7bdb1a

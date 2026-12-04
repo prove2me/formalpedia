@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_63.Thm_GlobalTheory_HkLie_comp_id_pow
 -- name    : GlobalTheory.HkLie.comp_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:15.990981+00:00
 -- url     : https://prove2.me/theorems/b363d5dc-9468-55d3-8d89-5e32c7ddbbc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_58.Thm_GlobalTheory_HyodoFE_fst_mem_exponential_cocycles
 -- name    : GlobalTheory.HyodoFE.fst_mem_exponential_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:44.796918+00:00
 -- url     : https://prove2.me/theorems/bc58b656-3699-5de1-95af-11c1a98bd759

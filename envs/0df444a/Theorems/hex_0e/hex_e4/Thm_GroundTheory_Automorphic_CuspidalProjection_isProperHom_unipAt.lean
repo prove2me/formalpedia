@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e4.Thm_GroundTheory_Automorphic_CuspidalProjection_isProperHom_unipAt
 -- name    : GroundTheory.Automorphic.CuspidalProjection.isProperHom_unipAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:54:09.261309+00:00
 -- url     : https://prove2.me/theorems/0ee43821-58c4-5f26-9ae3-b56b600412f7

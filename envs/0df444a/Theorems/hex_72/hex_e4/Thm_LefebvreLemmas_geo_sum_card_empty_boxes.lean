@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e4.Thm_LefebvreLemmas_geo_sum_card_empty_boxes
 -- name    : LefebvreLemmas.geo_sum_card_empty_boxes
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:02.982603+00:00
 -- url     : https://prove2.me/theorems/72e457bb-de92-532b-a1e4-df86534e0465

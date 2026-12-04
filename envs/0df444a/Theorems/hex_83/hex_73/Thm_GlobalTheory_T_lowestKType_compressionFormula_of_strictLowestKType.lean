@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_73.Thm_GlobalTheory_T_lowestKType_compressionFormula_of_strictLowestKType
 -- name    : GlobalTheory.T.lowestKType_compressionFormula_of_strictLowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:39.103804+00:00
 -- url     : https://prove2.me/theorems/837357c9-9b5a-575e-a989-5a7f9dc5dd6c

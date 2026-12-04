@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7a.Thm_GlobalTheory_HoweD_Osc_continuous_coordOf
 -- name    : GlobalTheory.HoweD.Osc.continuous_coordOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:52.358685+00:00
 -- url     : https://prove2.me/theorems/0f7aa4c7-ecb8-590e-83b1-9e6ed7312b41

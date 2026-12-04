@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_70.Thm_GlobalTheory_HeightCounting_FormsStep_eig_le_ker
 -- name    : GlobalTheory.HeightCounting.FormsStep.eig_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:21:11.999769+00:00
 -- url     : https://prove2.me/theorems/5b7071e1-b985-5a6b-a835-907b0a5e7b14

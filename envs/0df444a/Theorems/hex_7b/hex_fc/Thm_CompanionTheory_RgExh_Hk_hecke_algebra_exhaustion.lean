@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fc.Thm_CompanionTheory_RgExh_Hk_hecke_algebra_exhaustion
 -- name    : CompanionTheory.RgExh.Hk.hecke_algebra_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:34:06.242887+00:00
 -- url     : https://prove2.me/theorems/7bfc27e2-96ab-5032-9e3b-3f65546bb155

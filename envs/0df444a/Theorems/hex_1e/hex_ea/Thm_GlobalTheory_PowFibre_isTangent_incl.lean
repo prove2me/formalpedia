@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ea.Thm_GlobalTheory_PowFibre_isTangent_incl
 -- name    : GlobalTheory.PowFibre.isTangent_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:10.071577+00:00
 -- url     : https://prove2.me/theorems/1eea72bd-ec9c-5188-a0e0-fc5c83becb84

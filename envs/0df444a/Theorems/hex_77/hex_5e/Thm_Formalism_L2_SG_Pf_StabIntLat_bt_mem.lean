@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5e.Thm_Formalism_L2_SG_Pf_StabIntLat_bt_mem
 -- name    : Formalism.L2.SG.Pf.StabIntLat.bt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:34.319563+00:00
 -- url     : https://prove2.me/theorems/775eec2f-58b7-543d-b6ac-cd63e87bdc76

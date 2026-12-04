@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e8.Thm_GlobalTheory_KerT_Bar_conj_osmul
 -- name    : GlobalTheory.KerT.Bar.conj_osmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:05.606503+00:00
 -- url     : https://prove2.me/theorems/ebe88d09-f59a-556b-a9ad-ad24410cc4a5

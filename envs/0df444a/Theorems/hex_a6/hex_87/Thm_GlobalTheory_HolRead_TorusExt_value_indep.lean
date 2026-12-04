@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_87.Thm_GlobalTheory_HolRead_TorusExt_value_indep
 -- name    : GlobalTheory.HolRead.TorusExt.value_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:19.704532+00:00
 -- url     : https://prove2.me/theorems/a68763a9-45a6-5673-84d4-20595367eb81

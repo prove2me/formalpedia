@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_49.Thm_GlobalTheory_IncrZero_uniM_mul_neg
 -- name    : GlobalTheory.IncrZero.uniM_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:12:30.188667+00:00
 -- url     : https://prove2.me/theorems/7d490623-d660-52fe-ada1-8370f6a972bf

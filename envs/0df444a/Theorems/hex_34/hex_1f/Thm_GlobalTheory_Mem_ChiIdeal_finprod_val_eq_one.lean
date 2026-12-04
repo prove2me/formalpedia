@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_GlobalTheory_Mem_ChiIdeal_finprod_val_eq_one
 -- name    : GlobalTheory.Mem.ChiIdeal.finprod_val_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:29.95848+00:00
 -- url     : https://prove2.me/theorems/341f4ca1-8d52-5e38-ad2a-185f0308577d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5b.Thm_GlobalTheory_IntShell_cball_one
 -- name    : GlobalTheory.IntShell.cball_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:51.486691+00:00
 -- url     : https://prove2.me/theorems/6f5ba2bd-d65d-51a9-83a0-c079c28dc74e

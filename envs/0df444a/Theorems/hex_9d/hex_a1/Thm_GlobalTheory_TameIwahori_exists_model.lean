@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a1.Thm_GlobalTheory_TameIwahori_exists_model
 -- name    : GlobalTheory.TameIwahori.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:54.774583+00:00
 -- url     : https://prove2.me/theorems/9da17b48-103e-55a4-a317-7aae6a8649ac

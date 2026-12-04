@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_86.Thm_Formalism_L2_KerInert_WAP_exists_norm
 -- name    : Formalism.L2.KerInert.WAP.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:21.016493+00:00
 -- url     : https://prove2.me/theorems/4786d129-4a7f-5a24-be67-ac865298cfe8

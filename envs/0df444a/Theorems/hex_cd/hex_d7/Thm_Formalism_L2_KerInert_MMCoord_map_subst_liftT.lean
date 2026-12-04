@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d7.Thm_Formalism_L2_KerInert_MMCoord_map_subst_liftT
 -- name    : Formalism.L2.KerInert.MMCoord.map_subst_liftT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:40.360293+00:00
 -- url     : https://prove2.me/theorems/cdd79f72-69c5-517a-8417-88c1e61b1a47

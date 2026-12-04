@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_86.Thm_GlobalTheory_IoInj_series_form
 -- name    : GlobalTheory.IoInj.series_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:16.059466+00:00
 -- url     : https://prove2.me/theorems/f086d9e7-4008-568f-b71e-ecaa90fc63c6

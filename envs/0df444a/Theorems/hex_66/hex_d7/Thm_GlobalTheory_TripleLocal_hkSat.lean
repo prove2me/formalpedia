@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d7.Thm_GlobalTheory_TripleLocal_hkSat
 -- name    : GlobalTheory.TripleLocal.hkSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:41:43.841909+00:00
 -- url     : https://prove2.me/theorems/66d7a561-b568-5e82-bfab-9bae2cc04661

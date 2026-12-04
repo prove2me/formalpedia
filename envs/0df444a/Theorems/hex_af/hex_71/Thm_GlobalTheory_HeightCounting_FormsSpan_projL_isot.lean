@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_71.Thm_GlobalTheory_HeightCounting_FormsSpan_projL_isot
 -- name    : GlobalTheory.HeightCounting.FormsSpan.projL_isot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:36.389091+00:00
 -- url     : https://prove2.me/theorems/af715f0f-2027-560f-97d9-3fd12398e990

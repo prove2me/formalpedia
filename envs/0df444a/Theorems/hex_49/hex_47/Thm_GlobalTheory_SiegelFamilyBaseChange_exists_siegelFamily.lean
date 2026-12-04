@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_47.Thm_GlobalTheory_SiegelFamilyBaseChange_exists_siegelFamily
 -- name    : GlobalTheory.SiegelFamilyBaseChange.exists_siegelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:55.57972+00:00
 -- url     : https://prove2.me/theorems/49475334-9b2f-50e9-96f3-6363d4aae14d

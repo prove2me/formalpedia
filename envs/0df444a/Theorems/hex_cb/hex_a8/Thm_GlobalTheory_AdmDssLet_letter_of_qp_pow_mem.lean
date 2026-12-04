@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_GlobalTheory_AdmDssLet_letter_of_qp_pow_mem
 -- name    : GlobalTheory.AdmDssLet.letter_of_qp_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:31:30.280485+00:00
 -- url     : https://prove2.me/theorems/cba8641d-cd84-522e-a858-f86d3a073c65

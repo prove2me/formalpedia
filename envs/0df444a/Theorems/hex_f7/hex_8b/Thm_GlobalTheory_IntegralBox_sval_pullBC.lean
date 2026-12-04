@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8b.Thm_GlobalTheory_IntegralBox_sval_pullBC
 -- name    : GlobalTheory.IntegralBox.sval_pullBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:09.445225+00:00
 -- url     : https://prove2.me/theorems/f78bdfbd-f863-5746-a254-e9fd5dd530b6

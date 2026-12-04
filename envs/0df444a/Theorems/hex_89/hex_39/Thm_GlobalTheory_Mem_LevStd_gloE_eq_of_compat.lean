@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_39.Thm_GlobalTheory_Mem_LevStd_gloE_eq_of_compat
 -- name    : GlobalTheory.Mem.LevStd.gloE_eq_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:04.964598+00:00
 -- url     : https://prove2.me/theorems/89395d09-2157-595a-9a4c-edf956393050

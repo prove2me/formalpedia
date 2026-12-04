@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3e.Thm_GlobalTheory_LFCompare_embF_conjugate
 -- name    : GlobalTheory.LFCompare.embF_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:35.510734+00:00
 -- url     : https://prove2.me/theorems/0c3e8bf2-320d-51b8-b50e-f912b25a1a43

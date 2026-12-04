@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ac.Thm_GlobalTheory_SchurNear_tendsto_inverse
 -- name    : GlobalTheory.SchurNear.tendsto_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:32:36.626034+00:00
 -- url     : https://prove2.me/theorems/ceac44d4-90db-5abc-9911-674147b9f72c

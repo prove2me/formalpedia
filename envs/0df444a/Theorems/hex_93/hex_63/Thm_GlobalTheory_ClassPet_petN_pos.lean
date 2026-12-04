@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_ClassPet_petN_pos
 -- name    : GlobalTheory.ClassPet.petN_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:34:25.702481+00:00
 -- url     : https://prove2.me/theorems/9363c1d6-48e2-5491-afb6-f8a3c4f1f0a2

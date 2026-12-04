@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_86.Thm_GlobalTheory_JetAlg_frDet_mem
 -- name    : GlobalTheory.JetAlg.frDet_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:50.523611+00:00
 -- url     : https://prove2.me/theorems/6886397e-2122-565b-b168-02e139fc68f1

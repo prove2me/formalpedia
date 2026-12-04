@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b2.Thm_GlobalTheory_ParHeckeTarget_nlow_mul_eq
 -- name    : GlobalTheory.ParHeckeTarget.nlow_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:37.938043+00:00
 -- url     : https://prove2.me/theorems/6bb2d8ab-8526-5a7c-84e2-b363b2ed8f95

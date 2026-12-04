@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_GlobalTheory_Hk3_HoweDuality_Square_mul_int
 -- name    : GlobalTheory.Hk3.HoweDuality.Square.mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:45.404173+00:00
 -- url     : https://prove2.me/theorems/26494415-f61c-54a0-b24e-7e196feba1b4

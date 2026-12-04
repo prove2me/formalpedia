@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9f.Thm_GlobalTheory_EntryBridge_locChar_one
 -- name    : GlobalTheory.EntryBridge.locChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:40:15.297705+00:00
 -- url     : https://prove2.me/theorems/899ffa21-2e5d-5c7b-bae8-697cb9d78b9f

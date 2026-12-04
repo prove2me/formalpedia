@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_22.Thm_GlobalTheory_classPres_dcOp_adjoint_commute
 -- name    : GlobalTheory.classPres_dcOp_adjoint_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:53:43.408722+00:00
 -- url     : https://prove2.me/theorems/9522fc9f-863b-5f87-ae21-4854f5e513b0

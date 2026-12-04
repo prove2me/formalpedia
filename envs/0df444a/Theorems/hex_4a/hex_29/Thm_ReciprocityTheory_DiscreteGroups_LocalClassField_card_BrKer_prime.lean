@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_29.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_BrKer_prime
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_BrKer_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:33:49.739241+00:00
 -- url     : https://prove2.me/theorems/4a297a02-51c6-5cab-b7bf-c283ab497c5d

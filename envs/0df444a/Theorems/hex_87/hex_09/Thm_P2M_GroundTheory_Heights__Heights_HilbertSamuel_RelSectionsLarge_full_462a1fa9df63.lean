@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_09.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelSectionsLarge_full_462a1fa9df63
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelSectionsLarge_full_462a1fa9df63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:13:44.556742+00:00
 -- url     : https://prove2.me/theorems/870922a4-b60b-51f9-8183-a29b92f6bc86

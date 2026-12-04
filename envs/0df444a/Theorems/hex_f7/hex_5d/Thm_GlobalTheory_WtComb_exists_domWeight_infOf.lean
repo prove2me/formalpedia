@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5d.Thm_GlobalTheory_WtComb_exists_domWeight_infOf
 -- name    : GlobalTheory.WtComb.exists_domWeight_infOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:00:00.032329+00:00
 -- url     : https://prove2.me/theorems/f75dd9bc-905e-5090-b155-d75ae93806c3

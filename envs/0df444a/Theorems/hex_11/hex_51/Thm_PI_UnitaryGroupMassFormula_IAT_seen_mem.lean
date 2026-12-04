@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_51.Thm_PI_UnitaryGroupMassFormula_IAT_seen_mem
 -- name    : PI.UnitaryGroupMassFormula.IAT.seen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:43.45952+00:00
 -- url     : https://prove2.me/theorems/1151090a-7980-5d94-8790-968778e0b5b9

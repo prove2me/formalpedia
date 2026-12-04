@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5e.Thm_GlobalTheory_HarmonicAny_map_shortValAt
 -- name    : GlobalTheory.HarmonicAny.map_shortValAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:10:10.306972+00:00
 -- url     : https://prove2.me/theorems/465e7080-cd62-5a9f-bc62-e7ccd31b6e85

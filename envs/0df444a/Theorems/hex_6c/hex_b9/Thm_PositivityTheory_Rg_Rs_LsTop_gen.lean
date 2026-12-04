@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b9.Thm_PositivityTheory_Rg_Rs_LsTop_gen
 -- name    : PositivityTheory.Rg.Rs.LsTop.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:51.550508+00:00
 -- url     : https://prove2.me/theorems/6cb9c212-8742-547b-a2b5-9be6aad529d3

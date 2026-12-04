@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8b.Thm_GlobalTheory_HeckeStab_heckeFunI_mem
 -- name    : GlobalTheory.HeckeStab.heckeFunI_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:59.064466+00:00
 -- url     : https://prove2.me/theorems/d58b5f76-81b5-570e-b3be-1e38779ce79c

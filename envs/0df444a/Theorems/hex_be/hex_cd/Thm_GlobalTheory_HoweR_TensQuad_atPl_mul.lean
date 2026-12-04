@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cd.Thm_GlobalTheory_HoweR_TensQuad_atPl_mul
 -- name    : GlobalTheory.HoweR.TensQuad.atPl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:25:44.415572+00:00
 -- url     : https://prove2.me/theorems/becdad41-79d7-5cb9-bdd5-72a0812144e8

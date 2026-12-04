@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ac.Thm_GlobalTheory_T_exists_uniformisationData_nonempty_component
 -- name    : GlobalTheory.T.exists_uniformisationData_nonempty_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:54:02.56931+00:00
 -- url     : https://prove2.me/theorems/29ac35e5-d3d4-5749-aad5-196792d19b08

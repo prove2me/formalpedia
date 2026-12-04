@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_04.Thm_GlobalTheory_Hk3_SkewLift_cT_mul_rect
 -- name    : GlobalTheory.Hk3.SkewLift.cT_mul_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:06.729808+00:00
 -- url     : https://prove2.me/theorems/ee04be14-4c2c-5efb-8e2f-6019263169bf

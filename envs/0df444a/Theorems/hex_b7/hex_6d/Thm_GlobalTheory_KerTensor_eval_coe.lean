@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6d.Thm_GlobalTheory_KerTensor_eval_coe
 -- name    : GlobalTheory.KerTensor.eval_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:20.412992+00:00
 -- url     : https://prove2.me/theorems/b76dfa88-f769-5f50-9fc9-a7f788ae57cb

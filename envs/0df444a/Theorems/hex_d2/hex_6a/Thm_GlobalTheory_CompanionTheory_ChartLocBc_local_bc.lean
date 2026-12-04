@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_GlobalTheory_CompanionTheory_ChartLocBc_local_bc
 -- name    : GlobalTheory.CompanionTheory.ChartLocBc.local_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:58.657491+00:00
 -- url     : https://prove2.me/theorems/d26a8608-ba19-5f06-843a-a8a352c26663

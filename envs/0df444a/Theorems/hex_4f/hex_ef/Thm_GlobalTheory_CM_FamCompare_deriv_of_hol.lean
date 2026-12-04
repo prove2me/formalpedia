@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ef.Thm_GlobalTheory_CM_FamCompare_deriv_of_hol
 -- name    : GlobalTheory.CM.FamCompare.deriv_of_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:20:47.062721+00:00
 -- url     : https://prove2.me/theorems/4fef9122-5b79-5b5a-91b7-7833f1841af0

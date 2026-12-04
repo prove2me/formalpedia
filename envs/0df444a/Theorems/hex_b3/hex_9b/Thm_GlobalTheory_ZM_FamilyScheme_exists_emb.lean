@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9b.Thm_GlobalTheory_ZM_FamilyScheme_exists_emb
 -- name    : GlobalTheory.ZM.FamilyScheme.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:51:58.522025+00:00
 -- url     : https://prove2.me/theorems/b39b4f66-8d90-5319-b529-ec4b3442a0db

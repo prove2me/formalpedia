@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6a.Thm_GlobalTheory_HermIso_exists_isotropic
 -- name    : GlobalTheory.HermIso.exists_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:41.750332+00:00
 -- url     : https://prove2.me/theorems/9d6a4625-d503-5d0f-ac65-fa6e67960a28

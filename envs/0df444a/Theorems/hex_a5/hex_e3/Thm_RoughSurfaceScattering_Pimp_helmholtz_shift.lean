@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e3.Thm_RoughSurfaceScattering_Pimp_helmholtz_shift
 -- name    : RoughSurfaceScattering.Pimp_helmholtz_shift
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:54:10.389107+00:00
 -- url     : https://prove2.me/theorems/a5e31dd3-6edb-5e71-a52f-f36bc6566762

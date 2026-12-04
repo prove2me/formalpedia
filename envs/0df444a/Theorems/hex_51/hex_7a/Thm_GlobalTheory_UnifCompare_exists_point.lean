@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7a.Thm_GlobalTheory_UnifCompare_exists_point
 -- name    : GlobalTheory.UnifCompare.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:51:20.879836+00:00
 -- url     : https://prove2.me/theorems/517ad813-2cfe-561a-90f2-f5c0df355d46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_16.Thm_GlobalTheory_T_thetaUniformisation_complexAbelianVariety
 -- name    : GlobalTheory.T.thetaUniformisation_complexAbelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:36:43.934638+00:00
 -- url     : https://prove2.me/theorems/7f1604af-1f32-5d1d-be14-282be292f452

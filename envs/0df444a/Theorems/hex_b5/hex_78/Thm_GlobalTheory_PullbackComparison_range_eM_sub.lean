@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_PullbackComparison_range_eM_sub
 -- name    : GlobalTheory.PullbackComparison.range_eM_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:44.054482+00:00
 -- url     : https://prove2.me/theorems/b578ea8a-2915-5d82-8f7d-c80c2aee3d13

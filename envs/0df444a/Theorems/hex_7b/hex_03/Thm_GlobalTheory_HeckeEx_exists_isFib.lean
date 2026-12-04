@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_03.Thm_GlobalTheory_HeckeEx_exists_isFib
 -- name    : GlobalTheory.HeckeEx.exists_isFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:02:03.59517+00:00
 -- url     : https://prove2.me/theorems/7b039e88-4b6e-5b90-8196-14417e5aec97

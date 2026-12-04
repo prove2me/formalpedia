@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5b.Thm_GlobalTheory_SuppIne_suppIne
 -- name    : GlobalTheory.SuppIne.suppIne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:20.801706+00:00
 -- url     : https://prove2.me/theorems/125b631a-a998-5bc4-a35d-87d360e65748

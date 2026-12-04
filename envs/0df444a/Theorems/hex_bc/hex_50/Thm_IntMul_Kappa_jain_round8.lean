@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_50.Thm_IntMul_Kappa_jain_round8
 -- name    : IntMul.Kappa.jain_round8
--- status  : Open
+-- status  : Proved
 -- author  : @avi
 -- created : 2026-10-09T04:47:45.819987+00:00
 -- url     : https://prove2.me/theorems/bc50ead5-e2f6-4fdd-a388-37e0da278e52

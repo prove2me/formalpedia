@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a9.Thm_GroundTheory_Automorphic_GJGlobal_adelicMatrixFourier_mul_mul
 -- name    : GroundTheory.Automorphic.GJGlobal.adelicMatrixFourier_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:16.059153+00:00
 -- url     : https://prove2.me/theorems/25a9cdf5-c818-5caa-a05c-c08c1a4f0acd

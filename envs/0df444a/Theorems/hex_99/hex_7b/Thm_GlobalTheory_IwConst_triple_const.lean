@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7b.Thm_GlobalTheory_IwConst_triple_const
 -- name    : GlobalTheory.IwConst.triple_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:55:59.75334+00:00
 -- url     : https://prove2.me/theorems/997bf591-6cb1-50e1-b389-c66398a63022

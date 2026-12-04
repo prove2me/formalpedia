@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7d.Thm_Formalism_L2_SG_Pf_VolPinAsm_volume_dictionary_lu_decomposition
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.volume_dictionary_lu_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:27:05.366487+00:00
 -- url     : https://prove2.me/theorems/2e7ddc03-fff8-5170-bb0f-dd9d14c0612c

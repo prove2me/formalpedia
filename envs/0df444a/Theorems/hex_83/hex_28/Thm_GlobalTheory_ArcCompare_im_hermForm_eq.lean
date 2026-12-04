@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_28.Thm_GlobalTheory_ArcCompare_im_hermForm_eq
 -- name    : GlobalTheory.ArcCompare.im_hermForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:05:40.076136+00:00
 -- url     : https://prove2.me/theorems/83289057-9828-5a51-bf09-77bcdac44656

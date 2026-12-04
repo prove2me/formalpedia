@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fe.Thm_LefebvreLemmas_alg_positive_symmetric_part_det_ne_zero
 -- name    : LefebvreLemmas.alg_positive_symmetric_part_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.634788+00:00
 -- url     : https://prove2.me/theorems/75fea914-5d7f-5a38-8e08-7b578a5589ae

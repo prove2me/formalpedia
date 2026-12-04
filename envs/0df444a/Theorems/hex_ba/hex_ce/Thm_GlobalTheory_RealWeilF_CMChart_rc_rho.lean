@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ce.Thm_GlobalTheory_RealWeilF_CMChart_rc_rho
 -- name    : GlobalTheory.RealWeilF.CMChart.rc_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:16.946127+00:00
 -- url     : https://prove2.me/theorems/baceb450-cf8f-58cf-a03a-cc2266499aae

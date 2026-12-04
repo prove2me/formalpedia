@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_71.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_lagrange_all
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.lagrange_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:28.024482+00:00
 -- url     : https://prove2.me/theorems/f071d716-ae22-538f-a1f1-61918469d0e3

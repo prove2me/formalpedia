@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f6.Thm_GlobalTheory_PMon_Ram_norm_natCast_self_Om
 -- name    : GlobalTheory.PMon.Ram.norm_natCast_self_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:32.066867+00:00
 -- url     : https://prove2.me/theorems/b3f668ab-5617-50f8-ab52-ec0e1987eea0

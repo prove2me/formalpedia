@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0e.Thm_GlobalTheory_DepthSum_thetaFrame_trait
 -- name    : GlobalTheory.DepthSum.thetaFrame_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:02:45.795133+00:00
 -- url     : https://prove2.me/theorems/6b0ebf6c-df08-5de8-b60c-7a86a043a0e5

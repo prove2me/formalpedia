@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_be.Thm_GlobalTheory_RawSpan_idCover_isLev
 -- name    : GlobalTheory.RawSpan.idCover_isLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:46:28.526715+00:00
 -- url     : https://prove2.me/theorems/e7be010b-3533-52d8-b584-00218292283b

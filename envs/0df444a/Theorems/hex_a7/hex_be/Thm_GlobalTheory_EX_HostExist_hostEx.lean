@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_be.Thm_GlobalTheory_EX_HostExist_hostEx
 -- name    : GlobalTheory.EX.HostExist.hostEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:52:12.452148+00:00
 -- url     : https://prove2.me/theorems/a7beabe0-67e3-55e4-8947-23a22dbb33e8

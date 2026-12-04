@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bc.Thm_Formalism_L2_SG_Pf_FibQ_cj_iota
 -- name    : Formalism.L2.SG.Pf.FibQ.cj_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:38.379948+00:00
 -- url     : https://prove2.me/theorems/c3bc9997-0938-5b9f-ab85-d6a3d7eff728

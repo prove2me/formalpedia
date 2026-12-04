@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b3.Thm_GlobalTheory_WhitBump_Shear_det_lin
 -- name    : GlobalTheory.WhitBump.Shear.det_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:09:58.408706+00:00
 -- url     : https://prove2.me/theorems/08b32cf7-a8c8-56d2-ac32-09b4a78f534d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a9.Thm_GlobalTheory_ThetaSignLat_semichar_value
 -- name    : GlobalTheory.ThetaSignLat.semichar_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:51:14.438086+00:00
 -- url     : https://prove2.me/theorems/a4a9a18f-c7e1-57a5-98eb-7a41fce5dfbc

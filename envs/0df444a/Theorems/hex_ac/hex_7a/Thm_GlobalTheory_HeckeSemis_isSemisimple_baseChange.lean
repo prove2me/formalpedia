@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7a.Thm_GlobalTheory_HeckeSemis_isSemisimple_baseChange
 -- name    : GlobalTheory.HeckeSemis.isSemisimple_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:22.899085+00:00
 -- url     : https://prove2.me/theorems/ac7a6e29-4d80-5be9-a392-d63f6e7bff8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e1.Thm_GlobalTheory_HkKs_opK_comm
 -- name    : GlobalTheory.HkKs.opK_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:35.45548+00:00
 -- url     : https://prove2.me/theorems/3de18327-08dd-5d74-a95a-b5de67c2a839

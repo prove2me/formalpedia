@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e2.Thm_GlobalTheory_EigenlineBaseChange_span_eq_top
 -- name    : GlobalTheory.EigenlineBaseChange.span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:06.684378+00:00
 -- url     : https://prove2.me/theorems/8ae275a0-c4b8-59e4-9a8d-1e0130444d62

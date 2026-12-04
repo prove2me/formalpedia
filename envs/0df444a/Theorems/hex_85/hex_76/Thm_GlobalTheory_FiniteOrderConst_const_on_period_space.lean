@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_76.Thm_GlobalTheory_FiniteOrderConst_const_on_period_space
 -- name    : GlobalTheory.FiniteOrderConst.const_on_period_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:02:03.93367+00:00
 -- url     : https://prove2.me/theorems/85765647-cac3-579c-9f88-3d6b563981f9

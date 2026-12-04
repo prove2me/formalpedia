@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_GlobalTheory_CompanionTheory_FubNM_fub2
 -- name    : GlobalTheory.CompanionTheory.FubNM.fub2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:11:12.798354+00:00
 -- url     : https://prove2.me/theorems/9114803f-3750-50fa-839b-9a8a1978a947

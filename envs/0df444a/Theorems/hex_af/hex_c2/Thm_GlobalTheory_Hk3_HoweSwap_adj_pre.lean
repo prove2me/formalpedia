@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c2.Thm_GlobalTheory_Hk3_HoweSwap_adj_pre
 -- name    : GlobalTheory.Hk3.HoweSwap.adj_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:54.431622+00:00
 -- url     : https://prove2.me/theorems/afc2ef24-9570-5564-b9f0-076c0d6f054b

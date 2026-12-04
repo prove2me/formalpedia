@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bf.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_positive_clock_weighted_budget
 -- name    : AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_positive_clock_weighted_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:11:12.227958+00:00
 -- url     : https://prove2.me/theorems/3ebf2cbf-57c8-4155-a169-823e1c16fd44

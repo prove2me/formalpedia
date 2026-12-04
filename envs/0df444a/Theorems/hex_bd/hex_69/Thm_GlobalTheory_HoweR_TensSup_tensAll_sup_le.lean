@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_69.Thm_GlobalTheory_HoweR_TensSup_tensAll_sup_le
 -- name    : GlobalTheory.HoweR.TensSup.tensAll_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:42.92566+00:00
 -- url     : https://prove2.me/theorems/bd690fe3-08f5-5f75-b840-e9ead55e8f53

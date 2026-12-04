@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5c.Thm_GlobalTheory_GLq_UpperWeight_wtC_eJ_le
 -- name    : GlobalTheory.GLq.UpperWeight.wtC_eJ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:31.244842+00:00
 -- url     : https://prove2.me/theorems/b55c72b7-c0bf-5411-838b-49fbc1c81f01

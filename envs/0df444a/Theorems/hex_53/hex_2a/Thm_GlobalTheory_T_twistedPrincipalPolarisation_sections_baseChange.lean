@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2a.Thm_GlobalTheory_T_twistedPrincipalPolarisation_sections_baseChange
 -- name    : GlobalTheory.T.twistedPrincipalPolarisation_sections_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:21:55.947121+00:00
 -- url     : https://prove2.me/theorems/532a3153-e0d9-54a8-8a9c-9e207ccaed14

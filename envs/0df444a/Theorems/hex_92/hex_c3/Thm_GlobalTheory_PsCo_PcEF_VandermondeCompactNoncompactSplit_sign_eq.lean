@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c3.Thm_GlobalTheory_PsCo_PcEF_VandermondeCompactNoncompactSplit_sign_eq
 -- name    : GlobalTheory.PsCo.PcEF.VandermondeCompactNoncompactSplit.sign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:55.497045+00:00
 -- url     : https://prove2.me/theorems/92c32f68-a205-5a1f-baed-6e285b6f9a38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e1.Thm_GlobalTheory_ConjLocal_local_conj
 -- name    : GlobalTheory.ConjLocal.local_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:30:29.380998+00:00
 -- url     : https://prove2.me/theorems/f5e11c6e-1ceb-538a-bb32-ff910f50fb52

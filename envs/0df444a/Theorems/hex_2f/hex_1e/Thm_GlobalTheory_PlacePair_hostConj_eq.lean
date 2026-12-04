@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1e.Thm_GlobalTheory_PlacePair_hostConj_eq
 -- name    : GlobalTheory.PlacePair.hostConj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:32:06.7922+00:00
 -- url     : https://prove2.me/theorems/2f1efc0c-3c0d-51f4-98b2-e8a54e20cd23

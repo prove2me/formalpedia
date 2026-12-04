@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_30.Thm_LefebvreLemmas_graph_exists_degree_ge_average
 -- name    : LefebvreLemmas.graph_exists_degree_ge_average
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.886915+00:00
 -- url     : https://prove2.me/theorems/d530534d-3f39-54f1-93ea-699c3440d89b

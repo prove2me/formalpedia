@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_52.Thm_SheetDecomposition_vecOfPeriods_of
 -- name    : SheetDecomposition.vecOfPeriods_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:28:33.447728+00:00
 -- url     : https://prove2.me/theorems/ab528b53-f3f6-59d5-b24c-af9d4acdd60d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_be.Thm_GlobalTheory_TypeSum_Closed_exists_apply_eq
 -- name    : GlobalTheory.TypeSum.Closed.exists_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:53.928551+00:00
 -- url     : https://prove2.me/theorems/38be05c0-d4f4-547b-8f4a-d0ff67058d39

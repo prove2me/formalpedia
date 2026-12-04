@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_T_isSubquotient_parInd_products_flattened
 -- name    : GlobalTheory.T.isSubquotient_parInd_products_flattened
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:43:29.828562+00:00
 -- url     : https://prove2.me/theorems/6d6e3172-3852-5be2-b0ea-b5f0da61711b

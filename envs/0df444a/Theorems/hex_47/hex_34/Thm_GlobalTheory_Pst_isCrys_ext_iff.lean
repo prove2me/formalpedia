@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_34.Thm_GlobalTheory_Pst_isCrys_ext_iff
 -- name    : GlobalTheory.Pst.isCrys_ext_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:17:48.351878+00:00
 -- url     : https://prove2.me/theorems/4734184f-d502-575b-97a5-a02ceccc3b3b

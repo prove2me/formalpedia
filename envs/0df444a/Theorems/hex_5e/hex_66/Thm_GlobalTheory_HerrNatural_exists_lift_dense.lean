@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_66.Thm_GlobalTheory_HerrNatural_exists_lift_dense
 -- name    : GlobalTheory.HerrNatural.exists_lift_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T21:28:48.779113+00:00
 -- url     : https://prove2.me/theorems/5e6622af-385e-466f-ac55-39778683ddb5

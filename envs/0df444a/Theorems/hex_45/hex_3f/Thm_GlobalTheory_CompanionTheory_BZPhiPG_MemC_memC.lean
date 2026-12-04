@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemC_memC
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemC.memC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:40:11.932909+00:00
 -- url     : https://prove2.me/theorems/453fcbef-06e2-5a8f-b8a4-6a25a2f08010

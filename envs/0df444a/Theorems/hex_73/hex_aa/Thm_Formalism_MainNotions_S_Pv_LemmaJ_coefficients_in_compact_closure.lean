@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_aa.Thm_Formalism_MainNotions_S_Pv_LemmaJ_coefficients_in_compact_closure
 -- name    : Formalism.MainNotions.S.Pv.LemmaJ.coefficients_in_compact_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:16:04.289262+00:00
 -- url     : https://prove2.me/theorems/73aaa7a9-6295-501c-8265-f316e340c640

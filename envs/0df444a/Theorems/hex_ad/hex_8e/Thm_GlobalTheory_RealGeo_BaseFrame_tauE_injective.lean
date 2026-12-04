@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8e.Thm_GlobalTheory_RealGeo_BaseFrame_tauE_injective
 -- name    : GlobalTheory.RealGeo.BaseFrame.tauE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:07:23.535889+00:00
 -- url     : https://prove2.me/theorems/ad8e86df-a408-59a3-b9b5-bc25446ef451

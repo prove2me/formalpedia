@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d5.Thm_TaoFivePrimes_mawia_reciprocal_sum_lower_bound_large
 -- name    : TaoFivePrimes.mawia_reciprocal_sum_lower_bound_large
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-09-25T13:55:58.556001+00:00
 -- url     : https://prove2.me/theorems/bbd532c3-eebe-46c4-b84e-856e6c787d66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0d.Thm_GlobalTheory_RowLatTransport_mem_orth
 -- name    : GlobalTheory.RowLatTransport.mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:41.075875+00:00
 -- url     : https://prove2.me/theorems/eb0d41aa-83ee-5ade-97ae-e39294bf65bb

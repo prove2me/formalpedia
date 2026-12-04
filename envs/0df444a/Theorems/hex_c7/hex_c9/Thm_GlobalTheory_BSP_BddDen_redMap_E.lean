@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c9.Thm_GlobalTheory_BSP_BddDen_redMap_E
 -- name    : GlobalTheory.BSP.BddDen.redMap_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:20.142012+00:00
 -- url     : https://prove2.me/theorems/c7c9487b-4c96-501d-861d-53d1a5269a50

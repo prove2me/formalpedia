@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_26.Thm_GlobalTheory_LowStable_lowOne_stable
 -- name    : GlobalTheory.LowStable.lowOne_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:50.166931+00:00
 -- url     : https://prove2.me/theorems/6126eb72-06d6-55e1-9b8e-b88da09af157

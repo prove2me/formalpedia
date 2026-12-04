@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_20.Thm_GlobalTheory_FundEq_mulP_invP_mulP
 -- name    : GlobalTheory.FundEq.mulP_invP_mulP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:56:08.546598+00:00
 -- url     : https://prove2.me/theorems/5020fc1c-10c2-5737-b726-0e766b10c277

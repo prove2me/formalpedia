@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8c.Thm_GlobalTheory_Mem_ReadTwist_tameAt
 -- name    : GlobalTheory.Mem.ReadTwist.tameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:27:56.822208+00:00
 -- url     : https://prove2.me/theorems/fe8ca048-9af2-58b7-9450-b6a34b34704d

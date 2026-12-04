@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3b.Thm_GlobalTheory_HWL_Cmp_PerMap_exists_isPer
 -- name    : GlobalTheory.HWL.Cmp.PerMap.exists_isPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:08:39.704046+00:00
 -- url     : https://prove2.me/theorems/f33b1801-05fe-52dd-972a-0c6c9901eebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_42.Thm_AvramDividend_Classical_avram_jump6_B_infinite_activity_expected_positive_clock_reward_budget
 -- name    : AvramDividend.Classical.avram_jump6_B_infinite_activity_expected_positive_clock_reward_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T18:31:30.5154+00:00
 -- url     : https://prove2.me/theorems/464200c8-be79-47cd-8938-79343e0d7fce

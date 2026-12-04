@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b7.Thm_Formalism_FourierDecayAlt_P_CutSE_wOp_lcJ
 -- name    : Formalism.FourierDecayAlt.P.CutSE.wOp_lcJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:55.221761+00:00
 -- url     : https://prove2.me/theorems/5db7e80d-5696-50e0-ab7c-2446fbf6a702

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_gaussian_finitecap_physical_HJB_mean
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:51:34.36625+00:00
 -- url     : https://prove2.me/submissions/98817189-d4d9-4a88-8511-02788b78243c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Mathlib.Analysis.Calculus.ContDiff.Defs

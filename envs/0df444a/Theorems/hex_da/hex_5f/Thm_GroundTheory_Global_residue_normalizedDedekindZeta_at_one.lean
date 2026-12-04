@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5f.Thm_GroundTheory_Global_residue_normalizedDedekindZeta_at_one
 -- name    : GroundTheory.Global.residue_normalizedDedekindZeta_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:52.818374+00:00
 -- url     : https://prove2.me/theorems/da5f4a84-ba2c-5faa-9bb1-94597a7b5c75

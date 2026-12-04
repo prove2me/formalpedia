@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3c.Thm_GlobalTheory_ThetaCrit_good_reduction_of_theta_point
 -- name    : GlobalTheory.ThetaCrit.good_reduction_of_theta_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:49.641158+00:00
 -- url     : https://prove2.me/theorems/3a3c71a5-1354-5a13-a9c0-594316faab75

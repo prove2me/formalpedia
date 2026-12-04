@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_93.Thm_GlobalTheory_CoverOverField_exists_coeff_cover
 -- name    : GlobalTheory.CoverOverField.exists_coeff_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:03.06792+00:00
 -- url     : https://prove2.me/theorems/7f939210-9147-530d-a17d-3bf4a98bec38

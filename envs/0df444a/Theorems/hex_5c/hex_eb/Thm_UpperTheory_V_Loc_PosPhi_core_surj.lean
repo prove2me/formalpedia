@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_eb.Thm_UpperTheory_V_Loc_PosPhi_core_surj
 -- name    : UpperTheory.V.Loc.PosPhi.core_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:03.789402+00:00
 -- url     : https://prove2.me/theorems/5ceb0e8d-3393-5ab1-b777-e0c0c758fc9c

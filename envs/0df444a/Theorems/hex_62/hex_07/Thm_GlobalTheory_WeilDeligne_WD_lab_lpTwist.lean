@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_07.Thm_GlobalTheory_WeilDeligne_WD_lab_lpTwist
 -- name    : GlobalTheory.WeilDeligne.WD.lab_lpTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:25.201562+00:00
 -- url     : https://prove2.me/theorems/6207a6b7-4b0e-5472-9d0a-c434f06e076b

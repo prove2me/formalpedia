@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_HtInteriorNotUniversal_proof_c2c9f3bcc146
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_HtInteriorNotUniversal_proof_c2c9f3bcc146
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:04:19.052681+00:00
 -- url     : https://prove2.me/theorems/43d8d949-2eaa-507d-b1bd-f28b6634a52d

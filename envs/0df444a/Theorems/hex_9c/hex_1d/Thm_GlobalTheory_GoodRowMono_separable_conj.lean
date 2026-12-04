@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1d.Thm_GlobalTheory_GoodRowMono_separable_conj
 -- name    : GlobalTheory.GoodRowMono.separable_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:01:23.181857+00:00
 -- url     : https://prove2.me/theorems/9c1d3bbe-09da-56c6-8332-cf92e32485b0

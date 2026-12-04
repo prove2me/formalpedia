@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_44.Thm_LefebvreLemmas_ineq_imo1995_p2
 -- name    : LefebvreLemmas.ineq_imo1995_p2
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.923668+00:00
 -- url     : https://prove2.me/theorems/834428ee-bb98-56d9-8978-9fd991f6f6b9

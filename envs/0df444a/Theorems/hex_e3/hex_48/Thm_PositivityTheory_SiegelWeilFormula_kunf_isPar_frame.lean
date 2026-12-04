@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_48.Thm_PositivityTheory_SiegelWeilFormula_kunf_isPar_frame
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.isPar_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:19.259606+00:00
 -- url     : https://prove2.me/theorems/e348d359-c771-5a5b-bd54-6d39efc85ba1

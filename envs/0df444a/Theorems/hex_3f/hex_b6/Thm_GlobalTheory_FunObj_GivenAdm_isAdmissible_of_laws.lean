@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b6.Thm_GlobalTheory_FunObj_GivenAdm_isAdmissible_of_laws
 -- name    : GlobalTheory.FunObj.GivenAdm.isAdmissible_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:49.871557+00:00
 -- url     : https://prove2.me/theorems/3fb6a3e5-929d-56c4-aed0-18fbeed5f7bb

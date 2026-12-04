@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_be.Thm_GlobalTheory_FinAdIdent_Link_hecke_imp
 -- name    : GlobalTheory.FinAdIdent.Link.hecke_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:41.57171+00:00
 -- url     : https://prove2.me/theorems/8cbe9041-e006-518e-85b3-79316ad8923c

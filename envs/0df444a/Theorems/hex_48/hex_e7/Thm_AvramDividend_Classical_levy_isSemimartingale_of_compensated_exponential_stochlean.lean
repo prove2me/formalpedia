@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e7.Thm_AvramDividend_Classical_levy_isSemimartingale_of_compensated_exponential_stochlean
 -- name    : AvramDividend.Classical.levy_isSemimartingale_of_compensated_exponential_stochlean
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T14:39:26.302986+00:00
 -- url     : https://prove2.me/theorems/48e7e115-7c73-5ab7-8928-fcd6c887cef2

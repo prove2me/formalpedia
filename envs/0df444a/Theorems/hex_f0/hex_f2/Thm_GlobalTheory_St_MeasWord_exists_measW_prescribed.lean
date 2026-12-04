@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f2.Thm_GlobalTheory_St_MeasWord_exists_measW_prescribed
 -- name    : GlobalTheory.St.MeasWord.exists_measW_prescribed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:49:56.421784+00:00
 -- url     : https://prove2.me/theorems/f0f23437-719e-53cf-bbc0-574d10aab74f

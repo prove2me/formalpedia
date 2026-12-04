@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_92.Thm_GlobalTheory_FunObj_card_weightX
 -- name    : GlobalTheory.FunObj.card_weightX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:59.12015+00:00
 -- url     : https://prove2.me/theorems/3092ef08-ab06-5092-9d35-e110f4eeca81

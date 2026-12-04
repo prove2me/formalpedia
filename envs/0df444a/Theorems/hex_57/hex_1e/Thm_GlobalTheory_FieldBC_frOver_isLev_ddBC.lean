@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1e.Thm_GlobalTheory_FieldBC_frOver_isLev_ddBC
 -- name    : GlobalTheory.FieldBC.frOver_isLev_ddBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:30.156964+00:00
 -- url     : https://prove2.me/theorems/571ed96d-114e-5fb0-9879-fd38fb401083

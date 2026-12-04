@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c5.Thm_LefebvreLemmas_alg_two_by_two_real_sq_neg_one
 -- name    : LefebvreLemmas.alg_two_by_two_real_sq_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.09836+00:00
 -- url     : https://prove2.me/theorems/e0c5f3d6-e9f4-5237-b400-c050ef5e878c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8c.Thm_GlobalTheory_KerT_UK_idxExp_of_eq
 -- name    : GlobalTheory.KerT.UK.idxExp_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:49.21548+00:00
 -- url     : https://prove2.me/theorems/b58c85c2-1bf9-5ed7-88d0-17e14e94ee16

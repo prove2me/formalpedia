@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6c.Thm_P2M_GlobalTheory_TorsionBoundCompare_fixed__RW_5c54c86ec8ed
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_fixed__RW_5c54c86ec8ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:23:13.108769+00:00
 -- url     : https://prove2.me/theorems/856caaa1-bca8-4c6d-8ef4-f592a46137c3

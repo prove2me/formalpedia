@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b0.Thm_Formalism_L2_SG_Pf_Cnt_R3_mplus1_loc
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.mplus1_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:17:58.731279+00:00
 -- url     : https://prove2.me/theorems/a4b0de74-8d9f-5bca-bc38-8c393fcbf1d7

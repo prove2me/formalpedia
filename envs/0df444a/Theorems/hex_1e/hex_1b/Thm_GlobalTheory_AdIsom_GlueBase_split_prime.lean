@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1b.Thm_GlobalTheory_AdIsom_GlueBase_split_prime
 -- name    : GlobalTheory.AdIsom.GlueBase.split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:44.395486+00:00
 -- url     : https://prove2.me/theorems/1e1b8328-6a5d-58e2-a5d9-ff89f3fa8a43

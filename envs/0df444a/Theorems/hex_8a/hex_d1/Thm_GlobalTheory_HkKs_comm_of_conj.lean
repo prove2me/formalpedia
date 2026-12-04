@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d1.Thm_GlobalTheory_HkKs_comm_of_conj
 -- name    : GlobalTheory.HkKs.comm_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:59.140481+00:00
 -- url     : https://prove2.me/theorems/8ad16286-d4d9-5f37-bea7-daffb8ad52ac

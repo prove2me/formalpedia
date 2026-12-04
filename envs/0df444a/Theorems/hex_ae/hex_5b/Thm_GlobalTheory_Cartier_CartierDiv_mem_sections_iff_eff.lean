@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5b.Thm_GlobalTheory_Cartier_CartierDiv_mem_sections_iff_eff
 -- name    : GlobalTheory.Cartier.CartierDiv.mem_sections_iff_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:57.338795+00:00
 -- url     : https://prove2.me/theorems/ae5be120-a320-581a-a00f-a58cd4515667

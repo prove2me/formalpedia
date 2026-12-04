@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_02.Thm_GlobalTheory_Cartier_CartierDiv_regularAt_zero_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.regularAt_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:54.961494+00:00
 -- url     : https://prove2.me/theorems/ae0249f7-3ce5-5a22-ab91-531d07081ab8

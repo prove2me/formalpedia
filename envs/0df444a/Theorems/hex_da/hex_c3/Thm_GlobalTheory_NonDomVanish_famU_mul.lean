@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_GlobalTheory_NonDomVanish_famU_mul
 -- name    : GlobalTheory.NonDomVanish.famU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:12.655586+00:00
 -- url     : https://prove2.me/theorems/dac3b73f-a69d-5f86-b987-1690193a1227

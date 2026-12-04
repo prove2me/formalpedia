@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_42.Thm_GroundTheory_Global_completedDedekindZeta_eq_rootNumber_mul
 -- name    : GroundTheory.Global.completedDedekindZeta_eq_rootNumber_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:54.402151+00:00
 -- url     : https://prove2.me/theorems/7b4271b7-7dd7-5eb4-aaa7-ac2c5d87e208

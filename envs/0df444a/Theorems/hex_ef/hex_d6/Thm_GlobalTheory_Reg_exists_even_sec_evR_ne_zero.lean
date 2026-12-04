@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d6.Thm_GlobalTheory_Reg_exists_even_sec_evR_ne_zero
 -- name    : GlobalTheory.Reg.exists_even_sec_evR_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:12:20.601055+00:00
 -- url     : https://prove2.me/theorems/efd6ba42-5dd3-5577-97f1-334470acff71

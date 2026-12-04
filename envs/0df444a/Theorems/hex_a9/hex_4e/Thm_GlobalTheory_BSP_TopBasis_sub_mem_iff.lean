@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4e.Thm_GlobalTheory_BSP_TopBasis_sub_mem_iff
 -- name    : GlobalTheory.BSP.TopBasis.sub_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:18.520426+00:00
 -- url     : https://prove2.me/theorems/a94e93f7-7947-5d89-b0dd-96656465e632

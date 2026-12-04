@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5a.Thm_Formalism_L2_SG_Pf_LMK_blkN_sign
 -- name    : Formalism.L2.SG.Pf.LMK.blkN_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:03.630588+00:00
 -- url     : https://prove2.me/theorems/d15aedeb-237b-53ff-b9fb-2529962306f8

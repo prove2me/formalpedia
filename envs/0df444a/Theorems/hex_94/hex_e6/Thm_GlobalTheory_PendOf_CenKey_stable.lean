@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e6.Thm_GlobalTheory_PendOf_CenKey_stable
 -- name    : GlobalTheory.PendOf.CenKey.stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:30.533244+00:00
 -- url     : https://prove2.me/theorems/94e6ac5c-9317-5c30-a815-91880cc1d0c8

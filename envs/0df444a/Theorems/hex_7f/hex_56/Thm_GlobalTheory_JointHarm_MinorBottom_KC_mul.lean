@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_56.Thm_GlobalTheory_JointHarm_MinorBottom_KC_mul
 -- name    : GlobalTheory.JointHarm.MinorBottom.KC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:55.557167+00:00
 -- url     : https://prove2.me/theorems/7f56e628-1bf8-5a1a-b312-a39c2f437af1

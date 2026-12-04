@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5b.Thm_GlobalTheory_CxRegPair_local_pair_scalar_norm
 -- name    : GlobalTheory.CxRegPair.local_pair_scalar_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:57.382499+00:00
 -- url     : https://prove2.me/theorems/975bac62-19bc-5611-8af2-393845dd75c6

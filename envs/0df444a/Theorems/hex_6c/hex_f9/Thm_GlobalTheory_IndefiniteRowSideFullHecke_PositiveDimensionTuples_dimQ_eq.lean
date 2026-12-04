@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f9.Thm_GlobalTheory_IndefiniteRowSideFullHecke_PositiveDimensionTuples_dimQ_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.PositiveDimensionTuples.dimQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:00.236872+00:00
 -- url     : https://prove2.me/theorems/6cf933eb-7587-5781-b1b8-6e9bfd7e9138

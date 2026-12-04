@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_19.Thm_GlobalTheory_HeisKeepF_contDiff_char
 -- name    : GlobalTheory.HeisKeepF.contDiff_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:58.13161+00:00
 -- url     : https://prove2.me/theorems/7d192e6e-715f-5f2b-98db-121bdb65e562

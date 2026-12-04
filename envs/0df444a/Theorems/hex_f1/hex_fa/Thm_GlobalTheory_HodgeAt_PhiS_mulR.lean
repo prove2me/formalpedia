@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fa.Thm_GlobalTheory_HodgeAt_PhiS_mulR
 -- name    : GlobalTheory.HodgeAt.PhiS_mulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:44.896168+00:00
 -- url     : https://prove2.me/theorems/f1fa07ec-fe0c-5ce4-8a18-0e2968441e3e

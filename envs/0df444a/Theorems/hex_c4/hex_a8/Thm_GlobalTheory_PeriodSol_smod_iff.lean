@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a8.Thm_GlobalTheory_PeriodSol_smod_iff
 -- name    : GlobalTheory.PeriodSol.smod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:32:44.175295+00:00
 -- url     : https://prove2.me/theorems/c4a88f7a-681c-52e8-b129-b2aa52000348

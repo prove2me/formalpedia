@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_68.Thm_GlobalTheory_HeckeLatIndex_ko_mem_iff
 -- name    : GlobalTheory.HeckeLatIndex.ko_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:16:43.42873+00:00
 -- url     : https://prove2.me/theorems/236884ec-ef3a-5859-82a7-69fd062c28ed

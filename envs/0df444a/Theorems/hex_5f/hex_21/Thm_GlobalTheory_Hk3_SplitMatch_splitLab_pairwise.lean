@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_21.Thm_GlobalTheory_Hk3_SplitMatch_splitLab_pairwise
 -- name    : GlobalTheory.Hk3.SplitMatch.splitLab_pairwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:28:15.683088+00:00
 -- url     : https://prove2.me/theorems/5f21a36d-bef0-54f8-8a9a-a4de3ccbb4b8

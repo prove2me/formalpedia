@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4d.Thm_GlobalTheory_IncrZero_uniM_map
 -- name    : GlobalTheory.IncrZero.uniM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:52.447526+00:00
 -- url     : https://prove2.me/theorems/104d20ca-fa19-5650-81a7-d4643744b44b

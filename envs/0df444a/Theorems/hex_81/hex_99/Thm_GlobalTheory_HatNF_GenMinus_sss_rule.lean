@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_99.Thm_GlobalTheory_HatNF_GenMinus_sss_rule
 -- name    : GlobalTheory.HatNF.GenMinus.sss_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:10:43.410488+00:00
 -- url     : https://prove2.me/theorems/819902ad-732e-577f-9d3e-45c5b5e9527b

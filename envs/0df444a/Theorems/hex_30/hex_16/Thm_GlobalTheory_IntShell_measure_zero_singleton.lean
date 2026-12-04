@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_GlobalTheory_IntShell_measure_zero_singleton
 -- name    : GlobalTheory.IntShell.measure_zero_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:40.707744+00:00
 -- url     : https://prove2.me/theorems/30169ca5-9f3d-54ee-b212-84c6c703a475

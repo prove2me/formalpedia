@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_44.Thm_GroundTheory_PAdicHodge_PhiModule_IsPure_hom_eq_zero
 -- name    : GroundTheory.PAdicHodge.PhiModule.IsPure.hom_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:00:00.815613+00:00
 -- url     : https://prove2.me/theorems/2a44d4ee-052f-5296-99f9-49b848abffaa

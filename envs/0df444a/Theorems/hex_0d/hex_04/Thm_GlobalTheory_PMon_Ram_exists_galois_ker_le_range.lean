@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_04.Thm_GlobalTheory_PMon_Ram_exists_galois_ker_le_range
 -- name    : GlobalTheory.PMon.Ram.exists_galois_ker_le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:37.18603+00:00
 -- url     : https://prove2.me/theorems/0d04661f-5b9f-5f34-87ad-a305c3921079

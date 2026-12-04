@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_48.Thm_Formalism_L2_SG_Pf_LocUnramB_det_upU
 -- name    : Formalism.L2.SG.Pf.LocUnramB.det_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:37:44.674822+00:00
 -- url     : https://prove2.me/theorems/2a485cde-4809-5525-88fd-9cc9db48955f

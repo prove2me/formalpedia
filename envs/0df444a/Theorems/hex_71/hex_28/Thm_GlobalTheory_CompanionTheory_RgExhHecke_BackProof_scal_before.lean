@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_28.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_scal_before
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.scal_before
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:05:17.93817+00:00
 -- url     : https://prove2.me/theorems/7128c12c-ece7-597d-aa4a-809fa5e75111

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1b.Thm_GlobalTheory_AdIsom_GlueBase_mem_of_mul_sub
 -- name    : GlobalTheory.AdIsom.GlueBase.mem_of_mul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:36.521403+00:00
 -- url     : https://prove2.me/theorems/d61bdff4-ed5e-574f-9109-eb06a33ac18e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5b.Thm_GlobalTheory_T_embeddedDatum_of_term_definiteSpace
 -- name    : GlobalTheory.T.embeddedDatum_of_term_definiteSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:18:35.172754+00:00
 -- url     : https://prove2.me/theorems/b65b71f6-6cee-5fa9-ac71-20c3e574a74a

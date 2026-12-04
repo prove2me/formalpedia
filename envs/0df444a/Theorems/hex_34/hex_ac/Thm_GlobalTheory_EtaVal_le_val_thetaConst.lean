@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ac.Thm_GlobalTheory_EtaVal_le_val_thetaConst
 -- name    : GlobalTheory.EtaVal.le_val_thetaConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:37:21.816511+00:00
 -- url     : https://prove2.me/theorems/34ac548d-2c96-510d-a498-85025c360a0d

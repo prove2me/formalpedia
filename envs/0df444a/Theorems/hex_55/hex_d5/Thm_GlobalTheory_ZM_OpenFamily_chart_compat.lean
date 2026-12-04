@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d5.Thm_GlobalTheory_ZM_OpenFamily_chart_compat
 -- name    : GlobalTheory.ZM.OpenFamily.chart_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:43:53.698931+00:00
 -- url     : https://prove2.me/theorems/55d5c37a-8103-5a35-8935-e650e88c5fac

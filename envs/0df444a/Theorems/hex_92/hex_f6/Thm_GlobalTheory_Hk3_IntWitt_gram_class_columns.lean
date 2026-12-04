@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_GlobalTheory_Hk3_IntWitt_gram_class_columns
 -- name    : GlobalTheory.Hk3.IntWitt.gram_class_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:54.117313+00:00
 -- url     : https://prove2.me/theorems/92f67ad6-0f9e-5cd6-9657-2c03a5608b19

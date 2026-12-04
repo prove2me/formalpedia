@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_20.Thm_GlobalTheory_BSP_TopBasisCons_Approx_approx
 -- name    : GlobalTheory.BSP.TopBasisCons.Approx.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:16:48.176637+00:00
 -- url     : https://prove2.me/theorems/0a202d3d-de97-5feb-a462-d8418947ee1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_27.Thm_GlobalTheory_T_ruleBaseChange_section_values_semilinear
 -- name    : GlobalTheory.T.ruleBaseChange_section_values_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:03.170489+00:00
 -- url     : https://prove2.me/theorems/03272f74-00b0-5417-bdd8-b69541cc426d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6c.Thm_GlobalTheory_VolPairExists_phiJ_linearIndependent
 -- name    : GlobalTheory.VolPairExists.phiJ_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:57.265554+00:00
 -- url     : https://prove2.me/theorems/9e6c2565-57e4-5792-9317-786d3028c124

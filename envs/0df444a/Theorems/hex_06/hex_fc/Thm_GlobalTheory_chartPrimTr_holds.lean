@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fc.Thm_GlobalTheory_chartPrimTr_holds
 -- name    : GlobalTheory.chartPrimTr_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:30.917385+00:00
 -- url     : https://prove2.me/theorems/06fc3b05-7ae3-5115-8aa0-2d7696c9595d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a7.Thm_GlobalTheory_borDesc_and_wtField
 -- name    : GlobalTheory.borDesc_and_wtField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:06.089784+00:00
 -- url     : https://prove2.me/theorems/b0a776e4-737b-5bdb-a05c-23d44d833b2d

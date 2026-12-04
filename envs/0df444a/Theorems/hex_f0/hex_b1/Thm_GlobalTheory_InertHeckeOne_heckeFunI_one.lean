@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b1.Thm_GlobalTheory_InertHeckeOne_heckeFunI_one
 -- name    : GlobalTheory.InertHeckeOne.heckeFunI_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:37.44514+00:00
 -- url     : https://prove2.me/theorems/f0b103b7-86ef-58d7-9bc8-9e2f19707f31

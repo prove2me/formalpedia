@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f3.Thm_Formalism_MainNotions_RT_slope_line_under_forms
 -- name    : Formalism.MainNotions.RT.slope_line_under_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:09:37.877177+00:00
 -- url     : https://prove2.me/theorems/52f33efb-a90b-5560-8bb5-fbe7414b1ca0

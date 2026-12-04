@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_heightMU_scaled_3db603a6e5fc
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_heightMU_scaled_3db603a6e5fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:04:19.524505+00:00
 -- url     : https://prove2.me/theorems/cabf5338-ca96-5e2a-9810-8b5acc43ef11

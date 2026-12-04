@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8e.Thm_GlobalTheory_Mem_ChiIdeal_ordSub_one
 -- name    : GlobalTheory.Mem.ChiIdeal.ordSub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:49.104521+00:00
 -- url     : https://prove2.me/theorems/f38eb79f-9cb7-5389-b0a4-803bd81f59c9

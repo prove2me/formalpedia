@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_64.Thm_GlobalTheory_HolDict_HolOf_cd_det
 -- name    : GlobalTheory.HolDict.HolOf.cd_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:19.928884+00:00
 -- url     : https://prove2.me/theorems/f664293c-5246-5f56-b086-72efd993b233

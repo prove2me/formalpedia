@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_GlobalTheory_FinAdIdent_Link_opFull_imp
 -- name    : GlobalTheory.FinAdIdent.Link.opFull_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:51:22.109892+00:00
 -- url     : https://prove2.me/theorems/f7a12915-fb7f-501c-bae8-6b2c91fc4534

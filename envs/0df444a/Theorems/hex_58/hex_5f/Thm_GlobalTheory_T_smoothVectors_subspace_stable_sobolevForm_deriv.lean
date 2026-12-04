@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5f.Thm_GlobalTheory_T_smoothVectors_subspace_stable_sobolevForm_deriv
 -- name    : GlobalTheory.T.smoothVectors_subspace_stable_sobolevForm_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:57:24.167152+00:00
 -- url     : https://prove2.me/theorems/585f53de-3c12-588d-a22d-537a456007af

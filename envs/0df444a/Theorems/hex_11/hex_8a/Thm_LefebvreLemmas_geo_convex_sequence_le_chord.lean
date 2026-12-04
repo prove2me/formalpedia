@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8a.Thm_LefebvreLemmas_geo_convex_sequence_le_chord
 -- name    : LefebvreLemmas.geo_convex_sequence_le_chord
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:00.582579+00:00
 -- url     : https://prove2.me/theorems/118a93eb-77ec-506f-be30-024a5cbcadb7

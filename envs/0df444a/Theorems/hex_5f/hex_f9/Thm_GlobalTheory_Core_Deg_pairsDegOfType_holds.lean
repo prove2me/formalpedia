@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f9.Thm_GlobalTheory_Core_Deg_pairsDegOfType_holds
 -- name    : GlobalTheory.Core.Deg.pairsDegOfType_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:09:08.095688+00:00
 -- url     : https://prove2.me/theorems/5ff9c161-50bc-5f64-ad6d-0720c0e32be6

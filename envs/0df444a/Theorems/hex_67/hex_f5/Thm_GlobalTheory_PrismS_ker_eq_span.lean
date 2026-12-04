@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f5.Thm_GlobalTheory_PrismS_ker_eq_span
 -- name    : GlobalTheory.PrismS.ker_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:16.652602+00:00
 -- url     : https://prove2.me/theorems/67f5d20a-4c41-5e27-af78-0517b74bfe77

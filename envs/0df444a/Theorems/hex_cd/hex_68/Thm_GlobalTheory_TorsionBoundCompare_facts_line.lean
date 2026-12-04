@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_68.Thm_GlobalTheory_TorsionBoundCompare_facts_line
 -- name    : GlobalTheory.TorsionBoundCompare.facts_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:57:43.216165+00:00
 -- url     : https://prove2.me/theorems/cd683ef0-c4ee-4643-86e3-2a894d95f5b7

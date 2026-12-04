@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ec.Thm_Formalism_L2_SG_Pf_Cnt_R3_xlam1
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.xlam1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:56:29.589349+00:00
 -- url     : https://prove2.me/theorems/c3ecd63b-1c92-50ea-b027-57f53fca22e1

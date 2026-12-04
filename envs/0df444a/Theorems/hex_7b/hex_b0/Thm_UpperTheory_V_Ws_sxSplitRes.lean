@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b0.Thm_UpperTheory_V_Ws_sxSplitRes
 -- name    : UpperTheory.V.Ws.sxSplitRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:56.356881+00:00
 -- url     : https://prove2.me/theorems/7bb030c9-654b-5520-a8ea-80c4c2531a40

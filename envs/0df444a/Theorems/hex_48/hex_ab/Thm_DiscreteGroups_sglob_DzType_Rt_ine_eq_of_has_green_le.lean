@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ab.Thm_DiscreteGroups_sglob_DzType_Rt_ine_eq_of_has_green_le
 -- name    : DiscreteGroups.sglob.DzType.Rt.ine_eq_of_has_green_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:31.629359+00:00
 -- url     : https://prove2.me/theorems/48ab11c7-431f-5718-9632-77f485399dda

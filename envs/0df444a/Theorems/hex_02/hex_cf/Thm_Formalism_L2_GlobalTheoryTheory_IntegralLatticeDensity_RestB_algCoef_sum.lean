@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cf.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestB_algCoef_sum
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestB.algCoef_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:57.463511+00:00
 -- url     : https://prove2.me/theorems/02cfacd8-74b9-5c48-9b3d-1ed2d1564ede

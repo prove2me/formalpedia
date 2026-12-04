@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_35.Thm_GlobalTheory_Cartier_Presents_add_principal
 -- name    : GlobalTheory.Cartier.Presents.add_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:29.228613+00:00
 -- url     : https://prove2.me/theorems/303527dd-11e2-56a9-9eac-eb451a4e50c2

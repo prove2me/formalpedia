@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_LocOver_UnipOnto_z_perp
 -- name    : GlobalTheory.LocOver.UnipOnto.z_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:35.57791+00:00
 -- url     : https://prove2.me/theorems/715409fb-30d4-5803-b5f7-7a20cdddfe6a

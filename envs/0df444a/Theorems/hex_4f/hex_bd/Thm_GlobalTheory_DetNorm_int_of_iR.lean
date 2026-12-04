@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_GlobalTheory_DetNorm_int_of_iR
 -- name    : GlobalTheory.DetNorm.int_of_iR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:28:26.050579+00:00
 -- url     : https://prove2.me/theorems/4fbdeec5-6c61-5eb0-876a-0b3f9e5c69d4

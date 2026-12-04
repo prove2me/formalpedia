@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_df.Thm_GlobalTheory_KaIndep_kaVal_independent
 -- name    : GlobalTheory.KaIndep.kaVal_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:38.757574+00:00
 -- url     : https://prove2.me/theorems/3edf62de-af45-53c7-95e1-7711c71d3267

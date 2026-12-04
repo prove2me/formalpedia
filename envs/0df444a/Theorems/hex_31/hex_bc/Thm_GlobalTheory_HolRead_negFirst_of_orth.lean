@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bc.Thm_GlobalTheory_HolRead_negFirst_of_orth
 -- name    : GlobalTheory.HolRead.negFirst_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:03.087724+00:00
 -- url     : https://prove2.me/theorems/31bcbd02-fb09-5dfc-8442-41b23542cd45

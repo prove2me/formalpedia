@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_GlobalTheory_HkIntegral_PullScalar_rep_rigVal
 -- name    : GlobalTheory.HkIntegral.PullScalar.rep_rigVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:47.034832+00:00
 -- url     : https://prove2.me/theorems/5ab587ae-951a-5f66-80f9-077840048935

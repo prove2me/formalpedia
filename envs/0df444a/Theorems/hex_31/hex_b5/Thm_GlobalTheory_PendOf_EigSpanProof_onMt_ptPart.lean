@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b5.Thm_GlobalTheory_PendOf_EigSpanProof_onMt_ptPart
 -- name    : GlobalTheory.PendOf.EigSpanProof.onMt_ptPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:26.909741+00:00
 -- url     : https://prove2.me/theorems/31b5ce62-6046-5eca-a937-6fff5aaedf04

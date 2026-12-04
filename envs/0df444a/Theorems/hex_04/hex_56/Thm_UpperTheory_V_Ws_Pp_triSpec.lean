@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_56.Thm_UpperTheory_V_Ws_Pp_triSpec
 -- name    : UpperTheory.V.Ws.Pp.triSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:53.623311+00:00
 -- url     : https://prove2.me/theorems/04561977-0b65-513d-a951-05cb596b9d19

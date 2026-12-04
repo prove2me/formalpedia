@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b6.Thm_GlobalTheory_ZetaGL_zeta_sum_GL_complex
 -- name    : GlobalTheory.ZetaGL.zeta_sum_GL_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:17:00.190646+00:00
 -- url     : https://prove2.me/theorems/bcb6c06d-7549-5dbb-818d-fcc296d75cbf

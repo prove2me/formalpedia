@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_27.Thm_GlobalTheory_T_finiteType_spanned_by_splitPlace_localComponent
 -- name    : GlobalTheory.T.finiteType_spanned_by_splitPlace_localComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:15:00.448604+00:00
 -- url     : https://prove2.me/theorems/d6272713-4da1-5e38-8b62-1d5d9faf55f7

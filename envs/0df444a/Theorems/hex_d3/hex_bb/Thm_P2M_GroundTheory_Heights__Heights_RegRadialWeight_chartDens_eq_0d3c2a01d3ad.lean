@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad
 -- name    : P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:17:22.194854+00:00
 -- url     : https://prove2.me/theorems/d3bb1ffb-bdd0-44f6-83a8-a3ea1191c373

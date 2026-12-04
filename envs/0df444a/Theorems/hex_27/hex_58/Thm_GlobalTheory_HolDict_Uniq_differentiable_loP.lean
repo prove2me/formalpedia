@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_58.Thm_GlobalTheory_HolDict_Uniq_differentiable_loP
 -- name    : GlobalTheory.HolDict.Uniq.differentiable_loP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:36:57.206395+00:00
 -- url     : https://prove2.me/theorems/275831db-bc98-5ffb-ae35-8704a96b3e9a

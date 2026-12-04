@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_80.Thm_ReciprocityTheory_ChartRestriction_DS_DecInf_pm_induction
 -- name    : ReciprocityTheory.ChartRestriction.DS.DecInf.pm_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T17:12:01.151024+00:00
 -- url     : https://prove2.me/theorems/3d800076-a9bd-59bb-a3f1-a878913df081

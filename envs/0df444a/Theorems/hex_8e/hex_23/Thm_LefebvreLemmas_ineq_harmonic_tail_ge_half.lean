@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_23.Thm_LefebvreLemmas_ineq_harmonic_tail_ge_half
 -- name    : LefebvreLemmas.ineq_harmonic_tail_ge_half
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.663488+00:00
 -- url     : https://prove2.me/theorems/8e23838b-3382-5514-b0ad-3039ab717516

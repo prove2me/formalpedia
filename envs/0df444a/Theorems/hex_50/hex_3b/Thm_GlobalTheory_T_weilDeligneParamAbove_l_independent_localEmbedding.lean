@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3b.Thm_GlobalTheory_T_weilDeligneParamAbove_l_independent_localEmbedding
 -- name    : GlobalTheory.T.weilDeligneParamAbove_l_independent_localEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:40:44.005746+00:00
 -- url     : https://prove2.me/theorems/503befe7-28ca-5b26-b51c-9d4e9a986cda

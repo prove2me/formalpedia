@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_GlobalTheory_AbLaw_LbSheafModel_subsingleton_div_negOne
 -- name    : GlobalTheory.AbLaw.LbSheafModel.subsingleton_div_negOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:10:02.27766+00:00
 -- url     : https://prove2.me/theorems/ad3cc60e-b3c9-5fa0-b5a4-f3b33d86f0e7

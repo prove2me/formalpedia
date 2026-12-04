@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_77.Thm_GlobalTheory_LowRow_CompactDualCoef_permFrame_herm
 -- name    : GlobalTheory.LowRow.CompactDualCoef.permFrame_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:26.368488+00:00
 -- url     : https://prove2.me/theorems/f777a774-dc8b-534c-9ad4-e3137359ae85

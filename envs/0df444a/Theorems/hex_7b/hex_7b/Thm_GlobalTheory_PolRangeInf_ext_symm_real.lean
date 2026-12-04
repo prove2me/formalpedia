@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7b.Thm_GlobalTheory_PolRangeInf_ext_symm_real
 -- name    : GlobalTheory.PolRangeInf.ext_symm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:13.386499+00:00
 -- url     : https://prove2.me/theorems/7b7b0c42-5e7d-57a8-baa4-2238abd3df71

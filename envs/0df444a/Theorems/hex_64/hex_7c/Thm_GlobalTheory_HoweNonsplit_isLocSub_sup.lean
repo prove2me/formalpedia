@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7c.Thm_GlobalTheory_HoweNonsplit_isLocSub_sup
 -- name    : GlobalTheory.HoweNonsplit.isLocSub_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:34.191018+00:00
 -- url     : https://prove2.me/theorems/647c19d9-6d4e-58c4-828f-41fcc4d98a0a

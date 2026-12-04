@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_38.Thm_GlobalTheory_JointHarm_MinorBottom_isLo_one
 -- name    : GlobalTheory.JointHarm.MinorBottom.isLo_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:50.596213+00:00
 -- url     : https://prove2.me/theorems/7238ab27-e9b9-51a3-8b1b-069fd1fb7392

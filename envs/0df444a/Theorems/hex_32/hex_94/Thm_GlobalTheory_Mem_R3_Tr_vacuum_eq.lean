@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_94.Thm_GlobalTheory_Mem_R3_Tr_vacuum_eq
 -- name    : GlobalTheory.Mem.R3.Tr.vacuum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:56.907423+00:00
 -- url     : https://prove2.me/theorems/3294cf0f-4e9d-52e0-aa1f-a006d664a0ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_50.Thm_Formalism_L2_GlobalTheoryTheory_ColValS_colTie_of_colTieW
 -- name    : Formalism.L2.GlobalTheoryTheory.ColValS.colTie_of_colTieW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:35:36.563558+00:00
 -- url     : https://prove2.me/theorems/1050636e-29a0-57bc-99ea-aa4fca2ba52a

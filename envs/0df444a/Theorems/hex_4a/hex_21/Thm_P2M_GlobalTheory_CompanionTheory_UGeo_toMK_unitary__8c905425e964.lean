@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_21.Thm_P2M_GlobalTheory_CompanionTheory_UGeo_toMK_unitary__8c905425e964
 -- name    : P2M_GlobalTheory_CompanionTheory_UGeo_toMK_unitary__8c905425e964
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:42:56.386898+00:00
 -- url     : https://prove2.me/theorems/4a21dc1a-755f-4e53-b448-ca03d2d102b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LiftFormsMainTerm_omegaP_triv
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LiftFormsMainTerm.omegaP_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:27.103866+00:00
 -- url     : https://prove2.me/theorems/38d08f40-98ce-5b25-a9cc-87cccb55466e

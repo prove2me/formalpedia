@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_01.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_coef_e
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.coef_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:29.638545+00:00
 -- url     : https://prove2.me/theorems/a1013d6e-c450-5928-be45-c7d9e0e40c2a

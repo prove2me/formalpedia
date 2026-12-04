@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fc.Thm_GlobalTheory_Pst_UnitLetter_exists_unit_Dpst
 -- name    : GlobalTheory.Pst.UnitLetter.exists_unit_Dpst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:56.759816+00:00
 -- url     : https://prove2.me/theorems/bafc0968-3f5b-5e62-8de4-916eb0573bc2

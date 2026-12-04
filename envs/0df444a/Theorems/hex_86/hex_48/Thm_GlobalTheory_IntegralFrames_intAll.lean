@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_48.Thm_GlobalTheory_IntegralFrames_intAll
 -- name    : GlobalTheory.IntegralFrames.intAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:45:42.040456+00:00
 -- url     : https://prove2.me/theorems/86487725-cd15-561f-b099-3b460d045d76

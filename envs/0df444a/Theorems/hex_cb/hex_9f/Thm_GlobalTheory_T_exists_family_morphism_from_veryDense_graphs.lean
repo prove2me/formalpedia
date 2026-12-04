@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9f.Thm_GlobalTheory_T_exists_family_morphism_from_veryDense_graphs
 -- name    : GlobalTheory.T.exists_family_morphism_from_veryDense_graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:39:33.916235+00:00
 -- url     : https://prove2.me/theorems/cb9f92e8-0006-544d-b8b6-7b14a379f68c

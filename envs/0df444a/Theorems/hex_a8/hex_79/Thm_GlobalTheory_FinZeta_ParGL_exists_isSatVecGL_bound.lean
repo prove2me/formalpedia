@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_79.Thm_GlobalTheory_FinZeta_ParGL_exists_isSatVecGL_bound
 -- name    : GlobalTheory.FinZeta.ParGL.exists_isSatVecGL_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:48:12.865767+00:00
 -- url     : https://prove2.me/theorems/a8796be2-cbaa-5e7e-9798-7328f97f3bf5

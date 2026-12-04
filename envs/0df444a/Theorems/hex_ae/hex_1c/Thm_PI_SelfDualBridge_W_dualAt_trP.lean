@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1c.Thm_PI_SelfDualBridge_W_dualAt_trP
 -- name    : PI.SelfDualBridge.W.dualAt_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:26:11.534588+00:00
 -- url     : https://prove2.me/theorems/ae1c8159-7501-5bfa-b92a-fdf55613109d

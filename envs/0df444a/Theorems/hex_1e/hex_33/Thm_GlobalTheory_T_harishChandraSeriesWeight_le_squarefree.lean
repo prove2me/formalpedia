@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_33.Thm_GlobalTheory_T_harishChandraSeriesWeight_le_squarefree
 -- name    : GlobalTheory.T.harishChandraSeriesWeight_le_squarefree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:50.894892+00:00
 -- url     : https://prove2.me/theorems/1e339226-4f40-5299-a55a-53b08d31aef1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_90.Thm_Formalism_L2_SG_Pf_TupOrb_n0rel_iff
 -- name    : Formalism.L2.SG.Pf.TupOrb.n0rel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:14.090586+00:00
 -- url     : https://prove2.me/theorems/0a9005fe-863a-5ebc-86b2-b9dad83fc5f1

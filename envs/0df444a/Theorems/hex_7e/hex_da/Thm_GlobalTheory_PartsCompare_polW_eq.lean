@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_da.Thm_GlobalTheory_PartsCompare_polW_eq
 -- name    : GlobalTheory.PartsCompare.polW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:19.597659+00:00
 -- url     : https://prove2.me/theorems/7eda8f66-6239-5a72-aa34-c0787e913e57

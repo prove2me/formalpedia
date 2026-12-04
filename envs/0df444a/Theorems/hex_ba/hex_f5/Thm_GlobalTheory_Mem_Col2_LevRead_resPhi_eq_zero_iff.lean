@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f5.Thm_GlobalTheory_Mem_Col2_LevRead_resPhi_eq_zero_iff
 -- name    : GlobalTheory.Mem.Col2.LevRead.resPhi_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:12.59241+00:00
 -- url     : https://prove2.me/theorems/baf55bef-52e1-5d45-8703-5a30a801894c

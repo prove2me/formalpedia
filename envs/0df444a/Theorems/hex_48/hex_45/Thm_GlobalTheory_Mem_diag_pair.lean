@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_45.Thm_GlobalTheory_Mem_diag_pair
 -- name    : GlobalTheory.Mem.diag_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:10.056801+00:00
 -- url     : https://prove2.me/theorems/48450ae6-f534-5428-89d9-2489f3967e63

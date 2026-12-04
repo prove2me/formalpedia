@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_87.Thm_GlobalTheory_MomT_norm_phiT_le
 -- name    : GlobalTheory.MomT.norm_phiT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:48.375643+00:00
 -- url     : https://prove2.me/theorems/f387c95b-32e1-5f39-ae80-d73b9d0dd4ee

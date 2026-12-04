@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_50.Thm_Formalism_L2_SG_Pf_AllRowsEtOne_val_e
 -- name    : Formalism.L2.SG.Pf.AllRowsEtOne.val_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:53.557048+00:00
 -- url     : https://prove2.me/theorems/93505663-9a55-5a9a-bcaa-42c2ef2eb542

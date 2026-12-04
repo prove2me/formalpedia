@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a6.Thm_GlobalTheory_FunObj_GivenAdm_stepFn_periodic
 -- name    : GlobalTheory.FunObj.GivenAdm.stepFn_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:39.512491+00:00
 -- url     : https://prove2.me/theorems/09a6da1e-2518-5743-b01d-8541d605d86c

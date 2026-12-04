@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d5.Thm_GlobalTheory_SwapTwo_isIrreducible_multiProd_two
 -- name    : GlobalTheory.SwapTwo.isIrreducible_multiProd_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:29.728892+00:00
 -- url     : https://prove2.me/theorems/dcd527f4-c451-5903-9a54-32bc29a85a69

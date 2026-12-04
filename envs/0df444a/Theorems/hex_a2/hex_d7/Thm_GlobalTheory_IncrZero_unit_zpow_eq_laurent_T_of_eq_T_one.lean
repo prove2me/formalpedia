@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d7.Thm_GlobalTheory_IncrZero_unit_zpow_eq_laurent_T_of_eq_T_one
 -- name    : GlobalTheory.IncrZero.unit_zpow_eq_laurent_T_of_eq_T_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:58.077663+00:00
 -- url     : https://prove2.me/theorems/a2d720e8-2dfa-5f87-980d-eb3beab22098

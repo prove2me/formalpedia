@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c5.Thm_UpperTheory_Gal_Gen_symEx_pf
 -- name    : UpperTheory.Gal.Gen.symEx_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:37.794882+00:00
 -- url     : https://prove2.me/theorems/4ac55c0a-c20c-52f1-a4b2-8f4b80adc0d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1b.Thm_GlobalTheory_FlagUnfold_sum_latGroup_le
 -- name    : GlobalTheory.FlagUnfold.sum_latGroup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:44:55.821309+00:00
 -- url     : https://prove2.me/theorems/8a1bf51e-784a-5639-b504-c13329e59adc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_be.Thm_GlobalTheory_IntUnitCpt_fp_mul
 -- name    : GlobalTheory.IntUnitCpt.fp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:51.634015+00:00
 -- url     : https://prove2.me/theorems/03bed517-92a3-5bc1-ac02-a823cef35da0

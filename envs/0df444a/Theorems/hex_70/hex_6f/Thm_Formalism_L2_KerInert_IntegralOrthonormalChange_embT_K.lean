@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6f.Thm_Formalism_L2_KerInert_IntegralOrthonormalChange_embT_K
 -- name    : Formalism.L2.KerInert.IntegralOrthonormalChange.embT_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:43:58.778347+00:00
 -- url     : https://prove2.me/theorems/706ff061-55c1-55fa-8ba9-5fcb6dc7e14b

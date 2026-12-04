@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3a.Thm_Formalism_FourierDecayAlt_P_CutSE_SmoothOn_fderiv_apply
 -- name    : Formalism.FourierDecayAlt.P.CutSE.SmoothOn.fderiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:20:18.905883+00:00
 -- url     : https://prove2.me/theorems/d83a0646-6eff-5ce7-8a03-f54451c27d62

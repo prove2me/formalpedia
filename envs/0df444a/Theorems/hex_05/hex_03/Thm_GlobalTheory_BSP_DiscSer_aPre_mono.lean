@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_03.Thm_GlobalTheory_BSP_DiscSer_aPre_mono
 -- name    : GlobalTheory.BSP.DiscSer.aPre_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:50.924828+00:00
 -- url     : https://prove2.me/theorems/0503a385-5faa-5bde-b112-0a66aed46eb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ac.Thm_GlobalTheory_HeightCounting_FormsStep_CoverPl_v_nonneg_iff
 -- name    : GlobalTheory.HeightCounting.FormsStep.CoverPl.v_nonneg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:33.889256+00:00
 -- url     : https://prove2.me/theorems/99ac6fc1-3e35-5a96-82d1-f58be942e20a

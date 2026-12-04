@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2d.Thm_GlobalTheory_ThetaFrameCompare_fibreGenerator
 -- name    : GlobalTheory.ThetaFrameCompare.fibreGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:31:59.778304+00:00
 -- url     : https://prove2.me/theorems/182de3f2-489d-520b-84d1-0a7ba81632a1

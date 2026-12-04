@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_db.Thm_GlobalTheory_HolRead_exp_unitary_of_lie
 -- name    : GlobalTheory.HolRead.exp_unitary_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:41.824507+00:00
 -- url     : https://prove2.me/theorems/bcdb8dd2-c20b-57fa-8379-3b5f70a92eca

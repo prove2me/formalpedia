@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_26.Thm_GlobalTheory_PullExpLoc_main
 -- name    : GlobalTheory.PullExpLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T07:46:53.975665+00:00
 -- url     : https://prove2.me/theorems/cf26f9a5-f559-51b2-b397-df6d58831dd3

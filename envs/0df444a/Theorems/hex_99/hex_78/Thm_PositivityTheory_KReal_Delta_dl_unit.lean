@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_78.Thm_PositivityTheory_KReal_Delta_dl_unit
 -- name    : PositivityTheory.KReal.Delta.dl_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:27:59.249557+00:00
 -- url     : https://prove2.me/theorems/99789dc5-d739-52e2-8eaf-be6a992c2250

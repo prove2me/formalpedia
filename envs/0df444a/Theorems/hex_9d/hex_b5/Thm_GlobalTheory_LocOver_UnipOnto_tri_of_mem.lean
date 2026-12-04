@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b5.Thm_GlobalTheory_LocOver_UnipOnto_tri_of_mem
 -- name    : GlobalTheory.LocOver.UnipOnto.tri_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:54.275492+00:00
 -- url     : https://prove2.me/theorems/9db59586-8cdf-5d83-8502-753f80c54f2a

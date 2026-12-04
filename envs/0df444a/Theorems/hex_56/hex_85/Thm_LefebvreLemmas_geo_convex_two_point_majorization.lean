@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_85.Thm_LefebvreLemmas_geo_convex_two_point_majorization
 -- name    : LefebvreLemmas.geo_convex_two_point_majorization
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:00.93162+00:00
 -- url     : https://prove2.me/theorems/5685ee04-4117-5d8c-94cc-fd74a075c35d

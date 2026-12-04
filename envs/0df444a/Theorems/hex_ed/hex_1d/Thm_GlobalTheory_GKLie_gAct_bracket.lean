@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1d.Thm_GlobalTheory_GKLie_gAct_bracket
 -- name    : GlobalTheory.GKLie.gAct_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:29.431381+00:00
 -- url     : https://prove2.me/theorems/ed1ded2d-405c-5a02-a618-84926661c04e

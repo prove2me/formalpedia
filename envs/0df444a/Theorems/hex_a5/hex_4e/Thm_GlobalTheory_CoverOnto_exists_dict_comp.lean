@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4e.Thm_GlobalTheory_CoverOnto_exists_dict_comp
 -- name    : GlobalTheory.CoverOnto.exists_dict_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:44:27.0235+00:00
 -- url     : https://prove2.me/theorems/a54e1336-a209-55fc-b33d-2312c94ad250

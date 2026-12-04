@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5c.Thm_PositivityTheory_RgBcC_Sder_f
 -- name    : PositivityTheory.RgBcC.Sder_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:28:38.60596+00:00
 -- url     : https://prove2.me/theorems/ed5c1c73-8fcb-54a8-9505-e5c9bfe87cd3

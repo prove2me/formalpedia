@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_12.Thm_GlobalTheory_IsomTransport_conj_unitary
 -- name    : GlobalTheory.IsomTransport.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:14.340075+00:00
 -- url     : https://prove2.me/theorems/6712c158-c2cd-5cf3-9e1b-de7108e023a3

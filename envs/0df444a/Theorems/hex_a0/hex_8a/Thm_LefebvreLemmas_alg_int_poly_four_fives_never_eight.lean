@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8a.Thm_LefebvreLemmas_alg_int_poly_four_fives_never_eight
 -- name    : LefebvreLemmas.alg_int_poly_four_fives_never_eight
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:27.168562+00:00
 -- url     : https://prove2.me/theorems/a08a2d32-8c3c-550e-9172-e5fb2cdf88d9

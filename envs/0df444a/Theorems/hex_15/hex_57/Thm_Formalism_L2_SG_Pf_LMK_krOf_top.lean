@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_57.Thm_Formalism_L2_SG_Pf_LMK_krOf_top
 -- name    : Formalism.L2.SG.Pf.LMK.krOf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:06.259943+00:00
 -- url     : https://prove2.me/theorems/1557ed9a-915c-5705-82cd-0d4a2db29b6e

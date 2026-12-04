@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c0.Thm_GlobalTheory_LFCompare_vacChar_congr
 -- name    : GlobalTheory.LFCompare.vacChar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.180232+00:00
 -- url     : https://prove2.me/theorems/5fc0765c-9215-5840-b1cc-9f6c2f92ce24

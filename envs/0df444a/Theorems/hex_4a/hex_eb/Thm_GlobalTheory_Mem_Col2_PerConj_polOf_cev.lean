@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_eb.Thm_GlobalTheory_Mem_Col2_PerConj_polOf_cev
 -- name    : GlobalTheory.Mem.Col2.PerConj.polOf_cev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:05.37248+00:00
 -- url     : https://prove2.me/theorems/4aeb2244-2ea3-5329-b25b-ec447fc4003d

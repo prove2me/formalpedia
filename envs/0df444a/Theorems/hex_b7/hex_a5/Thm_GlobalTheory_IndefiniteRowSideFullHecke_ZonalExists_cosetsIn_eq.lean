@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a5.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZonalExists_cosetsIn_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZonalExists.cosetsIn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:53.576523+00:00
 -- url     : https://prove2.me/theorems/b7a5e40a-fb39-5d3a-8291-638f6b9256b3

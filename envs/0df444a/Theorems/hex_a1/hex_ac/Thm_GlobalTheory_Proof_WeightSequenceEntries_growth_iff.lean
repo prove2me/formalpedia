@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ac.Thm_GlobalTheory_Proof_WeightSequenceEntries_growth_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.growth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:03.160687+00:00
 -- url     : https://prove2.me/theorems/a1acdc97-27f6-546e-8bc7-8a7dccf95bec

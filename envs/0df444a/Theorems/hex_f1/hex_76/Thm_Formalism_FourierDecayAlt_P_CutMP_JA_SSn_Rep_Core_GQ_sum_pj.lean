@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_76.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_sum_pj
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.sum_pj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:47.882679+00:00
 -- url     : https://prove2.me/theorems/f1767e15-f389-5abf-86cf-f55842e51140

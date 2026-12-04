@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2a.Thm_GlobalTheory_QCoh_pow_le_annihilator_kernel_unit
 -- name    : GlobalTheory.QCoh.pow_le_annihilator_kernel_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:25.269086+00:00
 -- url     : https://prove2.me/theorems/902a0412-6a0c-5e40-84cc-376abff0b62e

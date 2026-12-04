@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_31.Thm_Formalism_L2_SG_Pf_LMK_clS_pull
 -- name    : Formalism.L2.SG.Pf.LMK.clS_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:28.411431+00:00
 -- url     : https://prove2.me/theorems/0d318c9b-9168-5413-bd14-ffea1a176cd4

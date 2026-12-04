@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_76.Thm_GlobalTheory_NonIntegralFrameExample_all_hold
 -- name    : GlobalTheory.NonIntegralFrameExample.all_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:59.320956+00:00
 -- url     : https://prove2.me/theorems/7376e161-704b-55b3-82b0-81d4dd047654

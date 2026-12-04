@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_GlobalTheory_HWLCris_exists_tensor_acris
 -- name    : GlobalTheory.HWLCris.exists_tensor_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:17:05.61953+00:00
 -- url     : https://prove2.me/theorems/539cfa83-b659-5f6b-ae31-2a851174b2b4

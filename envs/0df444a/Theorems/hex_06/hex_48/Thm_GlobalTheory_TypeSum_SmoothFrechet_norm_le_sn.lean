@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_48.Thm_GlobalTheory_TypeSum_SmoothFrechet_norm_le_sn
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.norm_le_sn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:29:00.388254+00:00
 -- url     : https://prove2.me/theorems/064875db-7f01-521f-a04e-d0b7ded8823a

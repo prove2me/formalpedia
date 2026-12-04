@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_15.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_Hd_thetaCInt_inv
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.Hd.thetaCInt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:05.325684+00:00
 -- url     : https://prove2.me/theorems/cb15ebb2-601b-5e44-8eda-0cb939960e21

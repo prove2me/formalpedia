@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_dd.Thm_GlobalTheory_QLog_KLift_map_swap
 -- name    : GlobalTheory.QLog.KLift.map_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:59:56.479193+00:00
 -- url     : https://prove2.me/theorems/a8dd9b71-b5aa-590d-9755-2847042aac96

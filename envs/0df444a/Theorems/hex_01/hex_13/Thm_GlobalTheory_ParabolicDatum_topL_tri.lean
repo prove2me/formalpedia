@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_13.Thm_GlobalTheory_ParabolicDatum_topL_tri
 -- name    : GlobalTheory.ParabolicDatum.topL_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:10.858267+00:00
 -- url     : https://prove2.me/theorems/011363f9-b8ae-5b86-9069-468cc37af8c7

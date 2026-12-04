@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c2.Thm_GlobalTheory_HeightCounting_FormsStep_eLop_idem
 -- name    : GlobalTheory.HeightCounting.FormsStep.eLop_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:57.593579+00:00
 -- url     : https://prove2.me/theorems/7ac2d466-f791-5add-a242-15bc3a184bab

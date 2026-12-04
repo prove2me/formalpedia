@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ec.Thm_LefebvreLemmas_nt_sum_two_coprime_gt_one
 -- name    : LefebvreLemmas.nt_sum_two_coprime_gt_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:05:58.400467+00:00
 -- url     : https://prove2.me/theorems/c0ec33cd-50d6-54cf-a6f0-89f1b5418312

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1a.Thm_GlobalTheory_HoweR_fock_lie_wts_comm
 -- name    : GlobalTheory.HoweR.fock_lie_wts_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:54.853339+00:00
 -- url     : https://prove2.me/theorems/ad1a5efb-8f1e-534e-8e6d-93e6a19a53fc

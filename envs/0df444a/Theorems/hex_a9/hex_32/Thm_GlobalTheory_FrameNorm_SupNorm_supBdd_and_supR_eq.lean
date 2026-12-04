@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_32.Thm_GlobalTheory_FrameNorm_SupNorm_supBdd_and_supR_eq
 -- name    : GlobalTheory.FrameNorm.SupNorm.supBdd_and_supR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:40:18.321509+00:00
 -- url     : https://prove2.me/theorems/a9327583-425c-52f2-92c8-8bb14916b9e9

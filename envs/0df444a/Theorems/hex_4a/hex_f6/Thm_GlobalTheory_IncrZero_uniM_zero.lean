@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f6.Thm_GlobalTheory_IncrZero_uniM_zero
 -- name    : GlobalTheory.IncrZero.uniM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:12:08.837191+00:00
 -- url     : https://prove2.me/theorems/4af65ec5-9eec-5a24-8b86-a68e62f5617f

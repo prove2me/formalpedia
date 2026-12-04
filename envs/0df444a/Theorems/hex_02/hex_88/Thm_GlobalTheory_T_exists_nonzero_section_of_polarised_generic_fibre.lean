@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_88.Thm_GlobalTheory_T_exists_nonzero_section_of_polarised_generic_fibre
 -- name    : GlobalTheory.T.exists_nonzero_section_of_polarised_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:53:56.183878+00:00
 -- url     : https://prove2.me/theorems/0288dbb9-f354-55ad-984d-8e395d34b623

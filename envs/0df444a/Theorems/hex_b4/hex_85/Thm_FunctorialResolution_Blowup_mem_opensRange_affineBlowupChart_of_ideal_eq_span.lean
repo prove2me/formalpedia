@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_85.Thm_FunctorialResolution_Blowup_mem_opensRange_affineBlowupChart_of_ideal_eq_span
 -- name    : FunctorialResolution.Blowup.mem_opensRange_affineBlowupChart_of_ideal_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T13:09:20.036494+00:00
 -- url     : https://prove2.me/theorems/b48507e3-28d9-45d7-91bd-391a14dc5322

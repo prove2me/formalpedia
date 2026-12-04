@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c2.Thm_GlobalTheory_HatNF_LetterEntries_letterCol_mem
 -- name    : GlobalTheory.HatNF.LetterEntries.letterCol_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:57:50.377454+00:00
 -- url     : https://prove2.me/theorems/82c24965-de43-5973-8333-f5ee4a1177d5

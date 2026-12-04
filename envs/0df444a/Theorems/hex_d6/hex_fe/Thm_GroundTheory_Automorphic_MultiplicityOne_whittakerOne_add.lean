@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fe.Thm_GroundTheory_Automorphic_MultiplicityOne_whittakerOne_add
 -- name    : GroundTheory.Automorphic.MultiplicityOne.whittakerOne_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:11.13697+00:00
 -- url     : https://prove2.me/theorems/d6fe6465-b4ce-5daf-a268-d80290a4bede

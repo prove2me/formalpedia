@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1a.Thm_GlobalTheory_LevelEquivCompare_isBC_rulBC
 -- name    : GlobalTheory.LevelEquivCompare.isBC_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:15:02.025488+00:00
 -- url     : https://prove2.me/theorems/081a4af9-1b03-5438-95d2-db86c2856f56

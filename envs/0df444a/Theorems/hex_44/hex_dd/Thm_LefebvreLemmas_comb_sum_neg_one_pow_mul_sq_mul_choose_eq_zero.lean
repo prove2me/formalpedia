@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_dd.Thm_LefebvreLemmas_comb_sum_neg_one_pow_mul_sq_mul_choose_eq_zero
 -- name    : LefebvreLemmas.comb_sum_neg_one_pow_mul_sq_mul_choose_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:02.96759+00:00
 -- url     : https://prove2.me/theorems/44dd5379-3151-5985-849b-c39fe826d7ef

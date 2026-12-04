@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a9.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_std_cocycle
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_std_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:26.619906+00:00
 -- url     : https://prove2.me/theorems/2ba9f90e-b649-5e81-a188-49bf52295d7a

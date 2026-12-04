@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_24.Thm_GroundTheory_Automorphic_GJGlobal_Twist_integral_comp_mul_mul
 -- name    : GroundTheory.Automorphic.GJGlobal.Twist.integral_comp_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:34.005414+00:00
 -- url     : https://prove2.me/theorems/d32446bb-3a58-5f44-a249-648f029ac26a

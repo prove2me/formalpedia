@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e6.Thm_GlobalTheory_Dec_countHyp_isKTypeOf_lowKSub
 -- name    : GlobalTheory.Dec.countHyp_isKTypeOf_lowKSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:24:09.363417+00:00
 -- url     : https://prove2.me/theorems/94e6997d-1804-57a8-aaf2-b0fdde62c6e1

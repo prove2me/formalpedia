@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_28.Thm_GlobalTheory_GeoActRoad_liftsExist_of_half
 -- name    : GlobalTheory.GeoActRoad.liftsExist_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:15:46.377513+00:00
 -- url     : https://prove2.me/theorems/43285437-e975-5749-92a7-44be6088b7ed

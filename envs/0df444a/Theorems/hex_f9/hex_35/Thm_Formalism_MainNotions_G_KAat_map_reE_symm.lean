@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_35.Thm_Formalism_MainNotions_G_KAat_map_reE_symm
 -- name    : Formalism.MainNotions.G.KAat.map_reE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:42:18.716948+00:00
 -- url     : https://prove2.me/theorems/f93592d1-7bab-5d69-a10b-99145e082d84

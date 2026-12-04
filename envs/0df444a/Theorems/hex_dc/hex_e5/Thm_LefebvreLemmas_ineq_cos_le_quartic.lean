@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e5.Thm_LefebvreLemmas_ineq_cos_le_quartic
 -- name    : LefebvreLemmas.ineq_cos_le_quartic
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.195859+00:00
 -- url     : https://prove2.me/theorems/dce53e49-36b3-5435-9da2-88cd099fcd36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0a.Thm_GlobalTheory_TameQuot_tame_symbol_formula
 -- name    : GlobalTheory.TameQuot.tame_symbol_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:49.282063+00:00
 -- url     : https://prove2.me/theorems/be0ae4fa-ed93-5c12-a2a8-0c8945d34cca

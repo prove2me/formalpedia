@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_03.Thm_GlobalTheory_HeckeWeight_comp_listProd
 -- name    : GlobalTheory.HeckeWeight.comp_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:33.932695+00:00
 -- url     : https://prove2.me/theorems/5c030edc-fe4b-5e02-8b96-1455604cb190

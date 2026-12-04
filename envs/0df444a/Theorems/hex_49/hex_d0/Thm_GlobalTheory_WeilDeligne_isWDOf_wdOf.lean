@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d0.Thm_GlobalTheory_WeilDeligne_isWDOf_wdOf
 -- name    : GlobalTheory.WeilDeligne.isWDOf_wdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:17.83121+00:00
 -- url     : https://prove2.me/theorems/49d04eea-0e40-55da-b920-be6882dc7779

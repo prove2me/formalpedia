@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ad.Thm_GlobalTheory_TorsionIso_exists_tors_closed
 -- name    : GlobalTheory.TorsionIso.exists_tors_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:26.708671+00:00
 -- url     : https://prove2.me/theorems/b9ad9654-59c0-546e-94ab-0415d5e71730

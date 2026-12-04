@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_97.Thm_LefebvreLemmas_geo_primitive_segment_no_interior_lattice_point
 -- name    : LefebvreLemmas.geo_primitive_segment_no_interior_lattice_point
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:31.73736+00:00
 -- url     : https://prove2.me/theorems/bb979665-0e91-57c2-a013-92e982c133fd

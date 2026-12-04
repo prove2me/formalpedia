@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e8.Thm_GlobalTheory_HeckeSemis_map_aeval_apply
 -- name    : GlobalTheory.HeckeSemis.map_aeval_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:52.606838+00:00
 -- url     : https://prove2.me/theorems/a3e8a81b-199b-543f-8aa5-c29ed76eb605

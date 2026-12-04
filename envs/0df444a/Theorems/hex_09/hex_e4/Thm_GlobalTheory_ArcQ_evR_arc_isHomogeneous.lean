@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e4.Thm_GlobalTheory_ArcQ_evR_arc_isHomogeneous
 -- name    : GlobalTheory.ArcQ.evR_arc_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:52:09.091304+00:00
 -- url     : https://prove2.me/theorems/09e45fe4-f6f5-598d-bd4c-3a1266c5aec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_UT_EndTors_main
 -- name    : GlobalTheory.UT.EndTors.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:15:59.812622+00:00
 -- url     : https://prove2.me/theorems/495a99aa-cabd-5bc6-99a2-b67d2e32af3f

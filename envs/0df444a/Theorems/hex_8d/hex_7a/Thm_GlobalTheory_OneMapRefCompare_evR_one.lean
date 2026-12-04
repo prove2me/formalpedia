@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_GlobalTheory_OneMapRefCompare_evR_one
 -- name    : GlobalTheory.OneMapRefCompare.evR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:46:54.974702+00:00
 -- url     : https://prove2.me/theorems/8d7a9c99-2349-58d4-8106-5b901dc806b9

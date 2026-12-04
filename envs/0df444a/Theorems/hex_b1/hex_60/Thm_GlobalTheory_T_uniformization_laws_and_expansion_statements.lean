@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_60.Thm_GlobalTheory_T_uniformization_laws_and_expansion_statements
 -- name    : GlobalTheory.T.uniformization_laws_and_expansion_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:16.42637+00:00
 -- url     : https://prove2.me/theorems/b1604998-b80c-5907-b08e-016a7750fee6

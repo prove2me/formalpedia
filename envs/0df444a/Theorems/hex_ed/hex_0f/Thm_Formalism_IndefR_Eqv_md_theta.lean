@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0f.Thm_Formalism_IndefR_Eqv_md_theta
 -- name    : Formalism.IndefR.Eqv.md_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:15.362374+00:00
 -- url     : https://prove2.me/theorems/ed0fd833-744c-562f-8aac-97aa0d974919

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c9.Thm_GlobalTheory_ConjGal_wdAt_conj
 -- name    : GlobalTheory.ConjGal.wdAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:52:41.735148+00:00
 -- url     : https://prove2.me/theorems/a8c97518-5877-5d79-9de1-86d8e7f6c8ef

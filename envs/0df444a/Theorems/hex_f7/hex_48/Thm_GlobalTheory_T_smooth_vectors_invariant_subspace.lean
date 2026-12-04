@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_48.Thm_GlobalTheory_T_smooth_vectors_invariant_subspace
 -- name    : GlobalTheory.T.smooth_vectors_invariant_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:34:46.583158+00:00
 -- url     : https://prove2.me/theorems/f748c57e-fa1f-54a6-abbf-7b02bddbf316

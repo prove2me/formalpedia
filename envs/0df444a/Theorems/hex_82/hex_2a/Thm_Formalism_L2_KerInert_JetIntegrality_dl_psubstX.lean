@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2a.Thm_Formalism_L2_KerInert_JetIntegrality_dl_psubstX
 -- name    : Formalism.L2.KerInert.JetIntegrality.dl_psubstX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:51.156493+00:00
 -- url     : https://prove2.me/theorems/822add7b-29a3-5e1e-8fc2-cec47a0a7d84

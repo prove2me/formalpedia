@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_Formalism_MainNotions_BridgeCS3dBOW_besselOfW_of_jsz
 -- name    : Formalism.MainNotions.BridgeCS3dBOW.besselOfW_of_jsz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:42.728619+00:00
 -- url     : https://prove2.me/theorems/9ca0ffdb-c96c-55df-af4e-0c8be7d6bf3b

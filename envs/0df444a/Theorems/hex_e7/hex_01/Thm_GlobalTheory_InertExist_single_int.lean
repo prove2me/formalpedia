@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_01.Thm_GlobalTheory_InertExist_single_int
 -- name    : GlobalTheory.InertExist.single_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:40.215581+00:00
 -- url     : https://prove2.me/theorems/e701eff8-93dd-5ae9-abe9-fd7ff07e88a4

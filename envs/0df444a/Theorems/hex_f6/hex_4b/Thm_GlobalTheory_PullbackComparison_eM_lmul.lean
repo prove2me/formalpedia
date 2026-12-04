@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4b.Thm_GlobalTheory_PullbackComparison_eM_lmul
 -- name    : GlobalTheory.PullbackComparison.eM_lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:34.686407+00:00
 -- url     : https://prove2.me/theorems/f64b7348-9c74-5985-af41-34fd61767159

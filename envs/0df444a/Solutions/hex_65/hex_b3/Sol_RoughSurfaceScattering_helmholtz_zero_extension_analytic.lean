@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.helmholtz_zero_extension_analytic
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T04:20:11.45394+00:00
 -- url     : https://prove2.me/submissions/54fad70d-0441-485d-9aac-93357f0ffc0f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

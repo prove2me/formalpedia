@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_85.Thm_GlobalTheory_MomT_ChiUnit_symm_conj
 -- name    : GlobalTheory.MomT.ChiUnit.symm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:21.839113+00:00
 -- url     : https://prove2.me/theorems/1785cc73-560f-55ef-8aa8-49dda1d60992

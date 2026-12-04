@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5b.Thm_GlobalTheory_LevGeo_Laws_evalWD
 -- name    : GlobalTheory.LevGeo.Laws.evalWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:45:37.763851+00:00
 -- url     : https://prove2.me/theorems/1c5bb75c-a30a-5113-9829-a8214b4fdfc5

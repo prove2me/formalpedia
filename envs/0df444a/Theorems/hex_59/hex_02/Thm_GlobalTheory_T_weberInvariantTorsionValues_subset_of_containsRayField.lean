@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_GlobalTheory_T_weberInvariantTorsionValues_subset_of_containsRayField
 -- name    : GlobalTheory.T.weberInvariantTorsionValues_subset_of_containsRayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:56.517487+00:00
 -- url     : https://prove2.me/theorems/59026594-c7a7-51b4-90c6-b44255b87a86

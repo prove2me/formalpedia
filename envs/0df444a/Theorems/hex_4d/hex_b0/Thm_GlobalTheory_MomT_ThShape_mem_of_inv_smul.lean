@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b0.Thm_GlobalTheory_MomT_ThShape_mem_of_inv_smul
 -- name    : GlobalTheory.MomT.ThShape.mem_of_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:58.933527+00:00
 -- url     : https://prove2.me/theorems/4db06307-f397-59ca-bf88-1377ab9d6ceb

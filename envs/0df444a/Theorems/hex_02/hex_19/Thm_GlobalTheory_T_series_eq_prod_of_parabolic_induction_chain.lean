@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_19.Thm_GlobalTheory_T_series_eq_prod_of_parabolic_induction_chain
 -- name    : GlobalTheory.T.series_eq_prod_of_parabolic_induction_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:23.795243+00:00
 -- url     : https://prove2.me/theorems/02193de0-d42f-5311-991a-eaf4b57b7efd

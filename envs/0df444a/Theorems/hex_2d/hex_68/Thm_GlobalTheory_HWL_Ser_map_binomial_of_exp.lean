@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_68.Thm_GlobalTheory_HWL_Ser_map_binomial_of_exp
 -- name    : GlobalTheory.HWL.Ser.map_binomial_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:52.656466+00:00
 -- url     : https://prove2.me/theorems/2d687a65-c300-5369-9bbb-e0c77ed604b3

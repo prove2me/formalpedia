@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dc.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_Xa_le_X
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.Xa_le_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:06.073855+00:00
 -- url     : https://prove2.me/theorems/11dc1e7b-2b23-5b00-a746-2e7197b02efd

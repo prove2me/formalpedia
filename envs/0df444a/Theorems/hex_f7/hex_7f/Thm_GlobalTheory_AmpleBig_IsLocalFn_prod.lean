@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7f.Thm_GlobalTheory_AmpleBig_IsLocalFn_prod
 -- name    : GlobalTheory.AmpleBig.IsLocalFn.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:00.098086+00:00
 -- url     : https://prove2.me/theorems/f77f6af3-e933-56b4-9fd7-944fc5c26296

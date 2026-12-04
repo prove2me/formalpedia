@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_93.Thm_GlobalTheory_HypLattice_IsHyp_pairing
 -- name    : GlobalTheory.HypLattice.IsHyp.pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:56.757576+00:00
 -- url     : https://prove2.me/theorems/0b93edb0-318f-5794-bf50-c9e262518a4e

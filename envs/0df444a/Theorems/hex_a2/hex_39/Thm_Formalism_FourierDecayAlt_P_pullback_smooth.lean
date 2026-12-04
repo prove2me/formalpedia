@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_39.Thm_Formalism_FourierDecayAlt_P_pullback_smooth
 -- name    : Formalism.FourierDecayAlt.P.pullback_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:06.028367+00:00
 -- url     : https://prove2.me/theorems/a2396ce3-15db-5f8b-a07c-6d5f020021d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_bf.Thm_LefebvreLemmas_alg_index_two_contains_commutator
 -- name    : LefebvreLemmas.alg_index_two_contains_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.90163+00:00
 -- url     : https://prove2.me/theorems/fdbf987c-52e5-5ce8-8243-4f4973edc306

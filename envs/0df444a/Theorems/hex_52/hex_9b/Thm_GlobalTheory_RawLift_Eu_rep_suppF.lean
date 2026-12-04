@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9b.Thm_GlobalTheory_RawLift_Eu_rep_suppF
 -- name    : GlobalTheory.RawLift.Eu.rep_suppF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:26.515484+00:00
 -- url     : https://prove2.me/theorems/529b5060-7284-59b0-a635-d20f96e47aaa

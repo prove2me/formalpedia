@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_47.Thm_GroundTheory_Automorphic_GJGlobal_mul_mul_mem_matrixSchwartzBruhat
 -- name    : GroundTheory.Automorphic.GJGlobal.mul_mul_mem_matrixSchwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:07.953653+00:00
 -- url     : https://prove2.me/theorems/1047188c-6652-5c3b-ab6b-6f50f15433ea

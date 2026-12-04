@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bd.Thm_GlobalTheory_Hk3_ConjMatch_isPrimeIdem_conj
 -- name    : GlobalTheory.Hk3.ConjMatch.isPrimeIdem_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:24.92679+00:00
 -- url     : https://prove2.me/theorems/3bbd0296-a778-55cd-9915-b4bee7f6b8fe

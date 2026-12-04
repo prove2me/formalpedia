@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4a.Thm_GlobalTheory_HWL_Ser_map_gam_X
 -- name    : GlobalTheory.HWL.Ser.map_gam_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:11:10.626902+00:00
 -- url     : https://prove2.me/theorems/3c4aeaf4-1e8c-5411-8712-650ddeb84759

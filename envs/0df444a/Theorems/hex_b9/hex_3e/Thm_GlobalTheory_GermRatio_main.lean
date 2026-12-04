@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3e.Thm_GlobalTheory_GermRatio_main
 -- name    : GlobalTheory.GermRatio.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:26.256032+00:00
 -- url     : https://prove2.me/theorems/b93e1a55-c48f-5d48-a748-0e183082e688

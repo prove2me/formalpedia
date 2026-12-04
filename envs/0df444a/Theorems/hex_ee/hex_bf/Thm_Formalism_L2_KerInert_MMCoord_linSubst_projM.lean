@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bf.Thm_Formalism_L2_KerInert_MMCoord_linSubst_projM
 -- name    : Formalism.L2.KerInert.MMCoord.linSubst_projM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:06.160515+00:00
 -- url     : https://prove2.me/theorems/eebf7e3f-9f97-593a-8cb3-7b6b649f21c1

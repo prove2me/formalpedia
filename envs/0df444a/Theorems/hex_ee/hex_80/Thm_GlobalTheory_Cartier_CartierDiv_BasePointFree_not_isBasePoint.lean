@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_80.Thm_GlobalTheory_Cartier_CartierDiv_BasePointFree_not_isBasePoint
 -- name    : GlobalTheory.Cartier.CartierDiv.BasePointFree.not_isBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:47.707573+00:00
 -- url     : https://prove2.me/theorems/ee805ba1-adf8-55e5-86df-0f607cca49b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_04.Thm_GlobalTheory_PZ_LTModel_bij
 -- name    : GlobalTheory.PZ.LTModel.bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:16.342588+00:00
 -- url     : https://prove2.me/theorems/7904dbb2-73be-55ed-96ff-9c217798d8c5

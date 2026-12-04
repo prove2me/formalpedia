@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_10.Thm_GlobalTheory_JetPoint_blockAct_sharp
 -- name    : GlobalTheory.JetPoint.blockAct_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:16.464666+00:00
 -- url     : https://prove2.me/theorems/a610923e-b9e0-5331-8c69-a59c34993a30

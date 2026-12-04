@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_32.Thm_GlobalTheory_T_frameNorms_continuousOn_holomorphic_framedFamily
 -- name    : GlobalTheory.T.frameNorms_continuousOn_holomorphic_framedFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:51:13.796599+00:00
 -- url     : https://prove2.me/theorems/11327ab2-dbd6-53f2-aa44-ab6d739b71d8

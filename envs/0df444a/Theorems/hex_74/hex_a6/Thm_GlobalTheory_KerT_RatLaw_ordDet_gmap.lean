@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a6.Thm_GlobalTheory_KerT_RatLaw_ordDet_gmap
 -- name    : GlobalTheory.KerT.RatLaw.ordDet_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:31.184559+00:00
 -- url     : https://prove2.me/theorems/74a6c840-1fad-5d05-888b-f67c3b636ae5

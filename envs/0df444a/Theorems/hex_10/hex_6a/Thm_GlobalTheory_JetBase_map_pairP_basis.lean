@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6a.Thm_GlobalTheory_JetBase_map_pairP_basis
 -- name    : GlobalTheory.JetBase.map_pairP_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:40.821002+00:00
 -- url     : https://prove2.me/theorems/106a874b-3b5b-572f-9751-e8a245271974

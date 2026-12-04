@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_77.Thm_GlobalTheory_IwConst_triple_mono
 -- name    : GlobalTheory.IwConst.triple_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:56:00.898488+00:00
 -- url     : https://prove2.me/theorems/12776640-5514-5567-a035-8560c8731b2a

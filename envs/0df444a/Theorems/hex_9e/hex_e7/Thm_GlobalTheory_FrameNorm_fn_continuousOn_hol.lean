@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e7.Thm_GlobalTheory_FrameNorm_fn_continuousOn_hol
 -- name    : GlobalTheory.FrameNorm.fn_continuousOn_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:09.56551+00:00
 -- url     : https://prove2.me/theorems/9ee77cee-472d-5ee9-869f-d7aca4202157

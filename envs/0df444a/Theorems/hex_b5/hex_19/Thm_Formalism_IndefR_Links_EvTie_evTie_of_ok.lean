@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_19.Thm_Formalism_IndefR_Links_EvTie_evTie_of_ok
 -- name    : Formalism.IndefR.Links.EvTie.evTie_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:40.065967+00:00
 -- url     : https://prove2.me/theorems/b51967a2-b9c3-5d79-a103-29e04586431e

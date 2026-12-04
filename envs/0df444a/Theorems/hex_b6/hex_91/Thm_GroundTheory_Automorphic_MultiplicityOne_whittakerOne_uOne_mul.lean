@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_91.Thm_GroundTheory_Automorphic_MultiplicityOne_whittakerOne_uOne_mul
 -- name    : GroundTheory.Automorphic.MultiplicityOne.whittakerOne_uOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:11.442269+00:00
 -- url     : https://prove2.me/theorems/b691a44b-f24a-5778-8f2f-9311aad9ef59

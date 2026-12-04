@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_db.Thm_GlobalTheory_ProjHol_rv_pt
 -- name    : GlobalTheory.ProjHol.rv_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:49.393477+00:00
 -- url     : https://prove2.me/theorems/33db65bd-243d-5c03-a89f-e09e8aaeb05b

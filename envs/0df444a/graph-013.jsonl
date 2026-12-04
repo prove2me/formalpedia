@@ -21530,17 +21530,17 @@
 {"parent": "GlobalTheory.HL.CoordMass.transport", "child": "GlobalTheory.HL.CoordUnip.transport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CoordMass.transport", "child": "GlobalTheory.HL.FrameOnto.exists_matrix", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.CoordMass.transport", "child": "GlobalTheory.HL.FrameOnto.mem_spanTo", "via": ["solution"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsWtEqMulNuStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerData", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairTsumRepsEqConstMulOrbits", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_InfStabilizerSmulEqConj", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TsumTransversalEqTsumOrbitQuotientGeneral", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsWtEqMulNuStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairTsumRepsEqConstMulOrbits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_InfStabilizerSmulEqConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TsumTransversalEqTsumOrbitQuotientGeneral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.CoordSum.tsum_reps_eq", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CoordTerm.grp_e", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CoordTerm.grp_e", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.CoordTerm.grp_e", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["solution", "statement"]}
@@ -26590,12 +26590,12 @@
 {"parent": "GlobalTheory.HL.LatDet.resQ_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RelativeLatticeVolumeOfDetValuation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LatDet.resQ_ne_zero", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CardQuotPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LatDet.resQ_ne_zero", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDatumEqOfSameLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerData", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NotField", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespond", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDatumEqOfSameLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NotField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LatUniq.datum_of_lattice", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LevelFamilies.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LevelFamilies.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LevelFamilies.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CardEqPowAndIndexGe", "via": ["solution", "statement"]}
@@ -26683,18 +26683,18 @@
 {"parent": "GlobalTheory.HL.LevelRep.spanTo_mono", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermLevelZeroAndBoundedRepresentatives", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LevelRep.spanTo_mono", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LevelRep.spanTo_mono", "child": "GlobalTheory.HL.TermBasic.spanTo_mono", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FramePairCoordinatesTransportUnitaryMassStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFactsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerDataStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermStabilizerCommensurable", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NotField", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerCommensurableInvVolumeSmulComplementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FramePairCoordinatesTransportUnitaryMassStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFactsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramePairCoordinatesTransportInnerDataStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermStabilizerCommensurable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NotField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerCommensurableInvVolumeSmulComplementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermsCorrespondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LocComm.stab_commensurable", "child": "GlobalTheory.LatComm.stab_commensurable", "via": ["statement"]}
 {"parent": "GlobalTheory.HL.LocCongApprox.approx_int", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.LocCongApprox.approx_int", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
@@ -30567,29 +30567,29 @@
 {"parent": "GlobalTheory.HL.StdStab.mem_span_iff", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.StdStab.mem_span_iff", "child": "GlobalTheory.HL.StdLat.stdLat_spec", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.StdStab.mem_span_iff", "child": "GlobalTheory.HL.StdStab.image_all", "via": ["solution"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasisOfIsCompl", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsEqZpowMulUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsEquivOfRetractions", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsGluingHomomorphismDefectGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FramesCommonStabiliserEqPairingMatrixStabiliser", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HmUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegralOfMulVec", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsIntegralOfQuad", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrthonormalBasisAndOneOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalExtend", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SelfDualLatticeUnipotentTranslateStandard", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerFramesCoordinateLatticeGoodPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBound", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermInvariantsIndependentOfWitnesses", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitEntries", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BasisOfIsCompl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsEqZpowMulUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsEquivOfRetractions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsGluingHomomorphismDefectGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FramesCommonStabiliserEqPairingMatrixStabiliser", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HmUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegralOfMulVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsIntegralOfQuad", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrthonormalBasisAndOneOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RationalExtend", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SelfDualLatticeUnipotentTranslateStandard", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerFramesCoordinateLatticeGoodPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermInvariantsIndependentOfWitnesses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitEntries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.StdStab.stab_coordLat", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.StdStab.th_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.StdStab.th_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.StdStab.th_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}
@@ -30946,16 +30946,16 @@
 {"parent": "GlobalTheory.HL.TermCount.encard_le_mul", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeCountBoundFramesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.TermCount.encard_le_mul", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.TermCount.encard_le_mul", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EncardGluingHomKernelsLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingCountStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetFrameClassProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLe", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeCountBoundFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_EncardGluingHomKernelsLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingCountStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetFrameClassProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeCountBoundFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.TermCount.nT_cardI_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.ThickSplit.cont_iUnion_cosets", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.ThickSplit.cont_iUnion_cosets", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.ThickSplit.cont_iUnion_cosets", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_HermLat", "via": ["solution", "statement"]}
@@ -32344,15 +32344,15 @@
 {"parent": "GlobalTheory.HL.sumData_mass_eq_sumCls", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.sumData_mass_eq_sumCls", "child": "GlobalTheory.FrameAct.stabiliser_acts_on_terms", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.sumData_mass_eq_sumCls", "child": "GlobalTheory.HL.mass_eq_sumCls", "via": ["solution"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_HermLat", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassOrbitsEqTsumFiber", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerCommensurableInvVolumeSmulComplement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumOverDataTermCountEqLatticeMass", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_HermLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesComplementUnitaryActsOnTerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassOrbitsEqTsumFiber", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_StabilizerCommensurableInvVolumeSmulComplement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumOverDataTermCountEqLatticeMass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.sumData_nT_eq_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.sum_eq_sum_of_symm_rel", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.sum_eq_sum_of_symm_rel", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_InvVolMulPosLeConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.sum_eq_sum_of_symm_rel", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormOrbitSumLeOfSymmKernel", "via": ["solution", "statement"]}
@@ -54434,18 +54434,18 @@
 {"parent": "GlobalTheory.InsepDescent.exists_isWt", "child": "ReciprocityTheory.ChartRestriction.G.DVR.NuGe.add", "via": ["solution"]}
 {"parent": "GlobalTheory.InsepDescent.exists_isWt", "child": "ReciprocityTheory.ChartRestriction.G.DVR.VGe.add", "via": ["solution"]}
 {"parent": "GlobalTheory.InsepDescent.exists_isWt", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.exists_torus", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["solution", "statement"]}

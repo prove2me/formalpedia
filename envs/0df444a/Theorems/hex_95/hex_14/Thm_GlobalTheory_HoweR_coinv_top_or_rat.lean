@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_14.Thm_GlobalTheory_HoweR_coinv_top_or_rat
 -- name    : GlobalTheory.HoweR.coinv_top_or_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:33.050642+00:00
 -- url     : https://prove2.me/theorems/95148bd5-6ec7-5f06-b076-dcdbfff080a1

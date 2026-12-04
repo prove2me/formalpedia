@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_18.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_hasSupport_unique_bae9e04147a6
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_hasSupport_unique_bae9e04147a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:24.018072+00:00
 -- url     : https://prove2.me/theorems/b6185cdb-8cf1-5d5a-a68b-0954bf71d7c4

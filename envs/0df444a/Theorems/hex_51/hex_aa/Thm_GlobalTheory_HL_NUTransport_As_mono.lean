@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_aa.Thm_GlobalTheory_HL_NUTransport_As_mono
 -- name    : GlobalTheory.HL.NUTransport.As_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:24.142488+00:00
 -- url     : https://prove2.me/theorems/51aa11e2-aef9-534a-97db-f1210ba1ed99

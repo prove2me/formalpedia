@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e1.Thm_GlobalTheory_T_marking_component_unique_frame_unique_arithmeticGroup
 -- name    : GlobalTheory.T.marking_component_unique_frame_unique_arithmeticGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:07:53.810782+00:00
 -- url     : https://prove2.me/theorems/a6e1b926-404f-5120-8c26-23e72bd898b5

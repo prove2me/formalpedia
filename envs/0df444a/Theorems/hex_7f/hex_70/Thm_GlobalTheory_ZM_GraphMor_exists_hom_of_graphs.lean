@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_70.Thm_GlobalTheory_ZM_GraphMor_exists_hom_of_graphs
 -- name    : GlobalTheory.ZM.GraphMor.exists_hom_of_graphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:37:37.0318+00:00
 -- url     : https://prove2.me/theorems/7f70f190-fa0d-5d96-901c-1f20f82b9748

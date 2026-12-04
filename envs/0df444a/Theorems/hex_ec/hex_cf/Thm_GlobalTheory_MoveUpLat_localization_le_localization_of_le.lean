@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cf.Thm_GlobalTheory_MoveUpLat_localization_le_localization_of_le
 -- name    : GlobalTheory.MoveUpLat.localization_le_localization_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:00.642816+00:00
 -- url     : https://prove2.me/theorems/eccf3e36-c56a-5675-90b9-4ff0232c10cc

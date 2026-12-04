@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_HoweR_JointKer_contr_atPl
 -- name    : GlobalTheory.HoweR.JointKer.contr_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:52.725497+00:00
 -- url     : https://prove2.me/theorems/117727dd-660e-5d92-b1e8-6015604888f3

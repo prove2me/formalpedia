@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c2.Thm_GlobalTheory_IdentifiedValues_rel_invIso
 -- name    : GlobalTheory.IdentifiedValues.rel_invIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:15.885944+00:00
 -- url     : https://prove2.me/theorems/12c2dc4e-532c-5b95-abf7-ab4e047b822e

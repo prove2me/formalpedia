@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0c.Thm_GlobalTheory_LocOver_TermLat_change_of
 -- name    : GlobalTheory.LocOver.TermLat.change_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:35.84918+00:00
 -- url     : https://prove2.me/theorems/8b0ce328-287e-5c99-b7b8-92daef089741

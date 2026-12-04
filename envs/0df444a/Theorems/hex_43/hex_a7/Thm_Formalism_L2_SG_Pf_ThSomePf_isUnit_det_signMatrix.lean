@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a7.Thm_Formalism_L2_SG_Pf_ThSomePf_isUnit_det_signMatrix
 -- name    : Formalism.L2.SG.Pf.ThSomePf.isUnit_det_signMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:06.242581+00:00
 -- url     : https://prove2.me/theorems/43a761fa-bb50-5406-89b9-b6499d02a6af

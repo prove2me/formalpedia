@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_85.Thm_Formalism_L2_KerInert_basisInv_of
 -- name    : Formalism.L2.KerInert.basisInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:35.504208+00:00
 -- url     : https://prove2.me/theorems/4c852327-2c8b-570a-bdf2-cf950b366710

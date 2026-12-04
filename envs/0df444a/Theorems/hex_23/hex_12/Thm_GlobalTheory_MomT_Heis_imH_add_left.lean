@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_12.Thm_GlobalTheory_MomT_Heis_imH_add_left
 -- name    : GlobalTheory.MomT.Heis.imH_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:52.308662+00:00
 -- url     : https://prove2.me/theorems/23121977-3da3-5806-b6a4-1daa16556615

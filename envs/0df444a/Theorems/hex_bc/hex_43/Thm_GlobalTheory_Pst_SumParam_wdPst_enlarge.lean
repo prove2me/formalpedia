@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_43.Thm_GlobalTheory_Pst_SumParam_wdPst_enlarge
 -- name    : GlobalTheory.Pst.SumParam.wdPst_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:32:56.420261+00:00
 -- url     : https://prove2.me/theorems/bc437f64-eeb0-56b0-a791-50562281cc82

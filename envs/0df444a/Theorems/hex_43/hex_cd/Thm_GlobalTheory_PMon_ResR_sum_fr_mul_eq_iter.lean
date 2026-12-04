@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cd.Thm_GlobalTheory_PMon_ResR_sum_fr_mul_eq_iter
 -- name    : GlobalTheory.PMon.ResR.sum_fr_mul_eq_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:30.839897+00:00
 -- url     : https://prove2.me/theorems/43cdca25-40c2-5e51-a55e-1b03d32e439f

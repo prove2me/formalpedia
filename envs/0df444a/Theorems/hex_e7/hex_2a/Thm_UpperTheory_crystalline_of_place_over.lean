@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2a.Thm_UpperTheory_crystalline_of_place_over
 -- name    : UpperTheory.crystalline_of_place_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:43:08.015924+00:00
 -- url     : https://prove2.me/theorems/e72afd0d-06f7-571f-b29f-61ad1c01bc16

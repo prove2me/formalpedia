@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_14.Thm_GlobalTheory_DecoClassCount_exists_span_quot
 -- name    : GlobalTheory.DecoClassCount.exists_span_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:45.726631+00:00
 -- url     : https://prove2.me/theorems/1c146cdc-5785-508a-8028-971acf9e372c

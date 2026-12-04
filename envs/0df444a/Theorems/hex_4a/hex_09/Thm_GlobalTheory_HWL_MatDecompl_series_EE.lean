@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_GlobalTheory_HWL_MatDecompl_series_EE
 -- name    : GlobalTheory.HWL.MatDecompl.series_EE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:09:12.691044+00:00
 -- url     : https://prove2.me/theorems/4a09ffe3-b87b-5503-aaa8-d90275fbacf7

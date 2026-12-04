@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_92.Thm_GlobalTheory_Hk3_ResWitt_hform_eq_entry
 -- name    : GlobalTheory.Hk3.ResWitt.hform_eq_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:11.665928+00:00
 -- url     : https://prove2.me/theorems/17923bc9-bbb3-533e-b65c-b1a524cfd759

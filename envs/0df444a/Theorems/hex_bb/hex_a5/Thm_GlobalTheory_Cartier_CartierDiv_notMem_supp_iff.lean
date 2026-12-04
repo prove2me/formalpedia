@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a5.Thm_GlobalTheory_Cartier_CartierDiv_notMem_supp_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.notMem_supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:16.996664+00:00
 -- url     : https://prove2.me/theorems/bba522b8-da12-5070-8772-f4fb676a882d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_63.Thm_GlobalTheory_TypeRec_TwistInert_isUnram_push
 -- name    : GlobalTheory.TypeRec.TwistInert.isUnram_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:10.809366+00:00
 -- url     : https://prove2.me/theorems/336335cd-0442-5840-9374-32330d84b451

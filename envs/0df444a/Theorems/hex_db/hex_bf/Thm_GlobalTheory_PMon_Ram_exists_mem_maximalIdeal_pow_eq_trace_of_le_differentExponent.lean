@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bf.Thm_GlobalTheory_PMon_Ram_exists_mem_maximalIdeal_pow_eq_trace_of_le_differentExponent
 -- name    : GlobalTheory.PMon.Ram.exists_mem_maximalIdeal_pow_eq_trace_of_le_differentExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:34.3808+00:00
 -- url     : https://prove2.me/theorems/dbbf4796-cf38-5684-b3f2-9e2747a536b4

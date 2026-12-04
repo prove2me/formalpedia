@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_92.Thm_GlobalTheory_JointHarm_Sph_exp_mem
 -- name    : GlobalTheory.JointHarm.Sph.exp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:31.614645+00:00
 -- url     : https://prove2.me/theorems/7c9231fc-d121-5794-8e1f-9345383c36f7

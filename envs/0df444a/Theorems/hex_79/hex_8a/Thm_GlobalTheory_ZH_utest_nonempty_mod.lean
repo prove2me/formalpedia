@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8a.Thm_GlobalTheory_ZH_utest_nonempty_mod
 -- name    : GlobalTheory.ZH.utest_nonempty_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:44:30.576533+00:00
 -- url     : https://prove2.me/theorems/798ab05b-a5fc-5b53-9e4f-85c22256372b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_70.Thm_GlobalTheory_HkTuple_range_subset_iff
 -- name    : GlobalTheory.HkTuple.range_subset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:48:27.920133+00:00
 -- url     : https://prove2.me/theorems/8870894c-a7f3-542c-82e8-223693de5eb5

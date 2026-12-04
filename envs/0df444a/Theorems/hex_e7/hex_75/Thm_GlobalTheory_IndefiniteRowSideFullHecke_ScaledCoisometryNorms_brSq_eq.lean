@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_75.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScaledCoisometryNorms_brSq_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScaledCoisometryNorms.brSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:42.707403+00:00
 -- url     : https://prove2.me/theorems/e7756147-48dc-5b16-ac8d-0ed1ec7f333c

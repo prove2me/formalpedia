@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f0.Thm_LefebvreLemmas_ineq_discrete_gronwall
 -- name    : LefebvreLemmas.ineq_discrete_gronwall
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.571753+00:00
 -- url     : https://prove2.me/theorems/bbf0b46d-0d01-5da2-915d-62573a0e97e5

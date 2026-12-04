@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7d.Thm_AvramDividend_Classical_levy_boundedStopping_continuousReward_scalar_markov
 -- name    : AvramDividend.Classical.levy_boundedStopping_continuousReward_scalar_markov
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-25T13:01:26.436569+00:00
 -- url     : https://prove2.me/theorems/c57d488f-424a-44e8-9b27-11cb7c848adc

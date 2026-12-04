@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GroundTheory.Global.IdeleClassLimit.ideleClassMap_self_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T09:05:34.902628+00:00
+-- url     : https://prove2.me/submissions/7444599e-041e-4860-afc4-701d712f8774
+
+import Mathlib
+import Definitions.hex_bf.hex_e4.Def_GroundTheory_GlobalFields_IdeleClassGroup_NatCardTateOfIsCyclic
+import Definitions.hex_08.hex_97.Def_GroundTheory_GlobalFields_NormResidueSymbol_Cyclotomic
+import Definitions.hex_18.hex_7a.Def_GroundTheory_LocalFields_AbstractLocalReciprocity_Valuation
+import Definitions.hex_25.hex_56.Def_GroundTheory_LocalFields_AbstractLocalReciprocity_ExistsEqNsmulOfProjEqZero
+import Definitions.hex_72.hex_6b.Def_GroundTheory_GlobalFields_IdeleClassGroup_Theory
+import Theorems.hex_ca.hex_93.Thm_GroundTheory_Global_ideleClassMap_ideleClassMap
+import Theorems.hex_3a.hex_3b.Thm_GroundTheory_Global_ideleClassMap_injective
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+-- END pinned source Lake options
+set_option autoImplicit false
+open GroundTheory GroundTheory.Global
+open NumberField IntermediateField GroundTheory.LocalField.Abstract
+open scoped GroundTheory.LocalField.Abstract
+local notation "ℚ̄" => AlgebraicClosure ℚ
+noncomputable section
+open GroundTheory.Global.IdeleClassLimit
+open FiniteSubfield RationalSymbol CyclotomicSymbol _root_.GroundTheory.Global.Cyclotomic
+namespace GroundTheory.Global.IdeleClassLimit
+theorem _root_.solution (K : Type*) [Field K] [NumberField K] (c : IdeleClassGroup K) :
+    ideleClassMap K K c = c :=
+  ideleClassMap_injective (ideleClassMap_ideleClassMap (K := K) (L := K) (M := K) c)
+end GroundTheory.Global.IdeleClassLimit

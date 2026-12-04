@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_99.Thm_GlobalTheory_ZM_OpenFamily_Covered_hasTh_iff
 -- name    : GlobalTheory.ZM.OpenFamily.Covered.hasTh_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:43:31.305246+00:00
 -- url     : https://prove2.me/theorems/4a992c89-e52b-5dbd-afb2-a5854c7d3a27

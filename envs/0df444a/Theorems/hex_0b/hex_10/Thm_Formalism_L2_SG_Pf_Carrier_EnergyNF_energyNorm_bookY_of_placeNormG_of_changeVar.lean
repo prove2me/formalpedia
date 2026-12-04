@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_10.Thm_Formalism_L2_SG_Pf_Carrier_EnergyNF_energyNorm_bookY_of_placeNormG_of_changeVar
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyNF.energyNorm_bookY_of_placeNormG_of_changeVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:40:44.982484+00:00
 -- url     : https://prove2.me/theorems/0b109084-626f-507d-a262-98bc25d727ac

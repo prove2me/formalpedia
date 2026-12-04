@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_94.Thm_GlobalTheory_IdxHom_chg_mulVec
 -- name    : GlobalTheory.IdxHom.chg_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:04.445959+00:00
 -- url     : https://prove2.me/theorems/0394e697-a178-5179-a050-f7d92e7bef69

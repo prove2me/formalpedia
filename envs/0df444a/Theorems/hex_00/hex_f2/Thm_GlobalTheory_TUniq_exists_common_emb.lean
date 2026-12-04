@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f2.Thm_GlobalTheory_TUniq_exists_common_emb
 -- name    : GlobalTheory.TUniq.exists_common_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:06.894384+00:00
 -- url     : https://prove2.me/theorems/00f2eaf1-d420-5e7c-bdcf-92533f3f9c63

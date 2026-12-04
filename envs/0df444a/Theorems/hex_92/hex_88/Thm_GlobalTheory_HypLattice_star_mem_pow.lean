@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_88.Thm_GlobalTheory_HypLattice_star_mem_pow
 -- name    : GlobalTheory.HypLattice.star_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:28.128964+00:00
 -- url     : https://prove2.me/theorems/92885d85-3dfa-5f76-b6d7-b31c78c244ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_Mem_ChiIdeal_ordSub_conj
 -- name    : GlobalTheory.Mem.ChiIdeal.ordSub_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:34.607485+00:00
 -- url     : https://prove2.me/theorems/43251351-a5d1-5a8a-be0f-37fae2d021d5

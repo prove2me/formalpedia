@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b9.Thm_GlobalTheory_UPel_Sm_Model_exists_not_infUniv
 -- name    : GlobalTheory.UPel.Sm.Model.exists_not_infUniv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:06:17.324628+00:00
 -- url     : https://prove2.me/theorems/a2b9de31-95c2-5e93-b714-e74d6b639a67

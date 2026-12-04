@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b5.Thm_GlobalTheory_IntegralPull_eig_iff
 -- name    : GlobalTheory.IntegralPull.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:16.883624+00:00
 -- url     : https://prove2.me/theorems/8ab58bcd-3103-5dad-8ef4-ff2dbd0a38a5

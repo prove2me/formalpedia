@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_FieldBCModel_evR_rulBC
 -- name    : GlobalTheory.FieldBCModel.evR_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:43:35.852484+00:00
 -- url     : https://prove2.me/theorems/86d2bb09-0d86-5a74-8813-52435fb317e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9a.Thm_GlobalTheory_SchurExt_prS_prO_supS
 -- name    : GlobalTheory.SchurExt.prS_prO_supS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:31:02.775598+00:00
 -- url     : https://prove2.me/theorems/369a89a3-6b5d-5281-886a-02c2f5e4523b

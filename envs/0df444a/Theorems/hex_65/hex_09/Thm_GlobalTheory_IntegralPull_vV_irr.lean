@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_09.Thm_GlobalTheory_IntegralPull_vV_irr
 -- name    : GlobalTheory.IntegralPull.vV_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:25:25.98382+00:00
 -- url     : https://prove2.me/theorems/650995ee-d395-5787-8650-5ed33525c06d

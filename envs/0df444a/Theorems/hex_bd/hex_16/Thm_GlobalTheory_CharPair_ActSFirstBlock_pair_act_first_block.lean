@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_GlobalTheory_CharPair_ActSFirstBlock_pair_act_first_block
 -- name    : GlobalTheory.CharPair.ActSFirstBlock.pair_act_first_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:03:03.99603+00:00
 -- url     : https://prove2.me/theorems/bd16d0f1-e51f-5083-a2a3-833776ef9958

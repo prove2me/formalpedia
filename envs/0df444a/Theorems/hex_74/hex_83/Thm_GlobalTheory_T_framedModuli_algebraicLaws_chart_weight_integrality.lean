@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_83.Thm_GlobalTheory_T_framedModuli_algebraicLaws_chart_weight_integrality
 -- name    : GlobalTheory.T.framedModuli_algebraicLaws_chart_weight_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:50:26.606712+00:00
 -- url     : https://prove2.me/theorems/748385a1-4fa0-52f5-9f99-e8d45fd0b94a

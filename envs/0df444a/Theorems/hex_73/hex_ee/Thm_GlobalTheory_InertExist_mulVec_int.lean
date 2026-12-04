@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ee.Thm_GlobalTheory_InertExist_mulVec_int
 -- name    : GlobalTheory.InertExist.mulVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:34.546713+00:00
 -- url     : https://prove2.me/theorems/73eea525-9894-5512-9bad-4c8c64cad4ae

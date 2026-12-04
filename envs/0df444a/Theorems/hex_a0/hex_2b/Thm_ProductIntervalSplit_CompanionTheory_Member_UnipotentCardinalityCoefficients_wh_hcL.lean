@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2b.Thm_ProductIntervalSplit_CompanionTheory_Member_UnipotentCardinalityCoefficients_wh_hcL
 -- name    : ProductIntervalSplit.CompanionTheory.Member.UnipotentCardinalityCoefficients.wh_hcL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:46.596064+00:00
 -- url     : https://prove2.me/theorems/a02bc43b-82d8-53e0-9fca-e7671e1791af

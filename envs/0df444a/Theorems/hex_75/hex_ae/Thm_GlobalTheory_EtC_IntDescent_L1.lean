@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ae.Thm_GlobalTheory_EtC_IntDescent_L1
 -- name    : GlobalTheory.EtC.IntDescent.L1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:42:00.716397+00:00
 -- url     : https://prove2.me/theorems/75ae4801-ca84-540a-bad8-95b73a727f93

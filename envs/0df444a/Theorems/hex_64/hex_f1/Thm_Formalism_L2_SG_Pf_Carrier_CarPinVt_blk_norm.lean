@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f1.Thm_Formalism_L2_SG_Pf_Carrier_CarPinVt_blk_norm
 -- name    : Formalism.L2.SG.Pf.Carrier.CarPinVt.blk_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:01:30.648489+00:00
 -- url     : https://prove2.me/theorems/64f1b265-6701-5863-b06f-09b9210ac156

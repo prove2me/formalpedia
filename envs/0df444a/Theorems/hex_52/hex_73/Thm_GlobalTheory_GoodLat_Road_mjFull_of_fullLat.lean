@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_GoodLat_Road_mjFull_of_fullLat
 -- name    : GlobalTheory.GoodLat.Road.mjFull_of_fullLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:53.61079+00:00
 -- url     : https://prove2.me/theorems/5273d318-8c07-5d9d-8ce8-c67fba124116

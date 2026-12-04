@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e0.Thm_GlobalTheory_SenCompare_mem_Ni
 -- name    : GlobalTheory.SenCompare.mem_Ni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:11:23.452934+00:00
 -- url     : https://prove2.me/theorems/96e030d5-222a-5786-a3e5-94e7ee8f3643

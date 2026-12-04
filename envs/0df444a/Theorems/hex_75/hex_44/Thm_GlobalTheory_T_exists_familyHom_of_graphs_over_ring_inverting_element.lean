@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_44.Thm_GlobalTheory_T_exists_familyHom_of_graphs_over_ring_inverting_element
 -- name    : GlobalTheory.T.exists_familyHom_of_graphs_over_ring_inverting_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:43.525562+00:00
 -- url     : https://prove2.me/theorems/75447a85-e9ec-5020-bfcf-ff9d174166a2

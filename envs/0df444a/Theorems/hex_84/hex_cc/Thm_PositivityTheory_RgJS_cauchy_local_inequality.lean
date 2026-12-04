@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cc.Thm_PositivityTheory_RgJS_cauchy_local_inequality
 -- name    : PositivityTheory.RgJS.cauchy_local_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:10.695732+00:00
 -- url     : https://prove2.me/theorems/84cce1de-7db6-5852-b4f2-a66920f14ebf

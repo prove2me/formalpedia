@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_41.Thm_GlobalTheory_PsCo_PcdConjLow_jm_ne
 -- name    : GlobalTheory.PsCo.PcdConjLow.jm_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:08.836734+00:00
 -- url     : https://prove2.me/theorems/b841f911-7d98-50aa-952e-ebf19080b345

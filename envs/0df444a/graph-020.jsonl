@@ -27937,8 +27937,8 @@
 {"parent": "LowRankMisspec.RankOne.proposition_A_10", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_4", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_4", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Rank", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}

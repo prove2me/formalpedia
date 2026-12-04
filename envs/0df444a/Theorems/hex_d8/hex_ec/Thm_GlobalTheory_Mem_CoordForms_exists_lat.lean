@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ec.Thm_GlobalTheory_Mem_CoordForms_exists_lat
 -- name    : GlobalTheory.Mem.CoordForms.exists_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:38.559366+00:00
 -- url     : https://prove2.me/theorems/d8ecf8eb-2d47-581c-8b86-96b5559a634d

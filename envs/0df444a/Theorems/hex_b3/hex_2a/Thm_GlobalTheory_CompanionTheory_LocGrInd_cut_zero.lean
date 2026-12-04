@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2a.Thm_GlobalTheory_CompanionTheory_LocGrInd_cut_zero
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.cut_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:33.038585+00:00
 -- url     : https://prove2.me/theorems/b32aca9e-2094-5890-8517-62228d60d250

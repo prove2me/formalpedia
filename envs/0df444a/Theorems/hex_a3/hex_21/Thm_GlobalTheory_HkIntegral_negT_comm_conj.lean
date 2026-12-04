@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_21.Thm_GlobalTheory_HkIntegral_negT_comm_conj
 -- name    : GlobalTheory.HkIntegral.negT_comm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:27.149513+00:00
 -- url     : https://prove2.me/theorems/a3213a3c-e325-5551-907a-47e34025e3ac

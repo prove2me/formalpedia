@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1c.Thm_GlobalTheory_Mem_Col2_exists_chIdx
 -- name    : GlobalTheory.Mem.Col2.exists_chIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:55:41.744895+00:00
 -- url     : https://prove2.me/theorems/be1cc98c-20ac-5a90-b9ae-07c3c0d50052

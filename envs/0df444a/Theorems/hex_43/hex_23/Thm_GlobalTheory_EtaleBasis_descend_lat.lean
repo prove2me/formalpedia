@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_23.Thm_GlobalTheory_EtaleBasis_descend_lat
 -- name    : GlobalTheory.EtaleBasis.descend_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:09:46.940612+00:00
 -- url     : https://prove2.me/theorems/43231bb4-4499-5e92-9964-92595282a28c

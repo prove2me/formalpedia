@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a1.Thm_GroundTheory_Global_CyclotomicSymbol_range_diagonal_le_ker_ideleSymbol
 -- name    : GroundTheory.Global.CyclotomicSymbol.range_diagonal_le_ker_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:22:24.531069+00:00
 -- url     : https://prove2.me/theorems/fba19d89-6c51-5980-94b1-c8aaf4a22373

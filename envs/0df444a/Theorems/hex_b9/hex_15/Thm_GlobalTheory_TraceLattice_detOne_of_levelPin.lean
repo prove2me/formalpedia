@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_15.Thm_GlobalTheory_TraceLattice_detOne_of_levelPin
 -- name    : GlobalTheory.TraceLattice.detOne_of_levelPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:13:06.668297+00:00
 -- url     : https://prove2.me/theorems/b91591be-551b-50be-8de4-38691999dec1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c6.Thm_UpperTheory_V_Ws_X1_coefEx
 -- name    : UpperTheory.V.Ws.X1.coefEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:27.710731+00:00
 -- url     : https://prove2.me/theorems/acc68011-30d5-5d63-bbc3-33ed4573813c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_40.Thm_GlobalTheory_PowFibre_incl_pull
 -- name    : GlobalTheory.PowFibre.incl_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:09.593021+00:00
 -- url     : https://prove2.me/theorems/d14036f9-4552-5796-92bb-c4ebdc186332

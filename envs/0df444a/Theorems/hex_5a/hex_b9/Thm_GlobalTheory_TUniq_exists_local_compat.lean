@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b9.Thm_GlobalTheory_TUniq_exists_local_compat
 -- name    : GlobalTheory.TUniq.exists_local_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:04.961986+00:00
 -- url     : https://prove2.me/theorems/5ab922e9-9044-546a-8d0a-a3dc593b70dc

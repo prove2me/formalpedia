@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f0.Thm_GlobalTheory_HeightCounting_apply_mem_Kur
 -- name    : GlobalTheory.HeightCounting.apply_mem_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:19.493183+00:00
 -- url     : https://prove2.me/theorems/fef06a22-58e0-5e0a-900f-5a76309f7650

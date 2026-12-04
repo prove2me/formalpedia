@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b6.Thm_GlobalTheory_InterpCompare_continuousAt_levi
 -- name    : GlobalTheory.InterpCompare.continuousAt_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:13.899845+00:00
 -- url     : https://prove2.me/theorems/5eb64ce6-a597-5f1b-9223-e3616d760993

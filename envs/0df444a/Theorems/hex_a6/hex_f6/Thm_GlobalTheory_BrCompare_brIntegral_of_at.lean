@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f6.Thm_GlobalTheory_BrCompare_brIntegral_of_at
 -- name    : GlobalTheory.BrCompare.brIntegral_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:37:22.956006+00:00
 -- url     : https://prove2.me/theorems/a6f605fb-0c6a-5e50-b466-4283cee93b33

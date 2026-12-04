@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b2.Thm_GlobalTheory_KeyGeneric_kaVal_eq_of_generic
 -- name    : GlobalTheory.KeyGeneric.kaVal_eq_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:46:08.531935+00:00
 -- url     : https://prove2.me/theorems/3bb22ce3-f815-56b2-b412-b744b1c2eaf6

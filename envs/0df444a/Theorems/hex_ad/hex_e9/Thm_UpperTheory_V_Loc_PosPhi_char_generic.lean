@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e9.Thm_UpperTheory_V_Loc_PosPhi_char_generic
 -- name    : UpperTheory.V.Loc.PosPhi.char_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:51.942153+00:00
 -- url     : https://prove2.me/theorems/ade9f2c2-e836-5bbb-af93-90b61857c49a

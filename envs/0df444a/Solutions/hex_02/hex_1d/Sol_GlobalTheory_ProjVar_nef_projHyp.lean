@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.ProjVar.nef_projHyp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T09:20:50.728478+00:00
+-- url     : https://prove2.me/submissions/2370ea31-0c5c-49c5-ad48-143e708f0762
+
+import Mathlib
+import Definitions.hex_73.hex_05.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemRiemannRochSpaceIffRegularAtEverywhere
+import Definitions.hex_47.hex_a7.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NotHasNonzeroSecOfIsEmpty
+import Definitions.hex_12.hex_eb.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FinrankRiemannRochNsmulHyperplane
+import Theorems.hex_9d.hex_01.Thm_GlobalTheory_ProjVar_ample_projHyp
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite Filter
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory.CechPic GlobalTheory.Adelic GlobalTheory.Cartier GlobalTheory.Cartier.CartierDiv GlobalTheory.QCoh
+open GlobalTheory GlobalTheory.ProjVar
+open ProjSpace
+variable (F : Type) [Field F] (n : ℕ)
+namespace GlobalTheory.ProjVar
+theorem _root_.solution : (proj F n).nef (projHyp F n) := (ample_projHyp F n).nef
+end GlobalTheory.ProjVar

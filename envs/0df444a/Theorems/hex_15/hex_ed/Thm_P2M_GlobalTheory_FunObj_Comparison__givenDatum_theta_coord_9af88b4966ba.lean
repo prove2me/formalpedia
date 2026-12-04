@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ed.Thm_P2M_GlobalTheory_FunObj_Comparison__givenDatum_theta_coord_9af88b4966ba
 -- name    : P2M_GlobalTheory_FunObj_Comparison__givenDatum_theta_coord_9af88b4966ba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:01.355796+00:00
 -- url     : https://prove2.me/theorems/15ed4fb7-3371-54f8-ab8d-20a6bf1f6e8b

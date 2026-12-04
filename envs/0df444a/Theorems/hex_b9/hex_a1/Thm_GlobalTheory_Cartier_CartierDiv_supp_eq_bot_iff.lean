@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a1.Thm_GlobalTheory_Cartier_CartierDiv_supp_eq_bot_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.supp_eq_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:55.348613+00:00
 -- url     : https://prove2.me/theorems/b9a18810-680e-53e4-8aa4-f41e8ba57efb

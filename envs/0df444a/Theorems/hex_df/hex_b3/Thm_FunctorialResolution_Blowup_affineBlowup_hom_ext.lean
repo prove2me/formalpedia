@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b3.Thm_FunctorialResolution_Blowup_affineBlowup_hom_ext
 -- name    : FunctorialResolution.Blowup.affineBlowup_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T13:09:02.390819+00:00
 -- url     : https://prove2.me/theorems/dfb37024-dff1-447d-89c1-27bcbace9496

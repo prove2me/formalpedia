@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8b.Thm_UpperTheory_V_Loc_crWt0
 -- name    : UpperTheory.V.Loc.crWt0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:34:01.80857+00:00
 -- url     : https://prove2.me/theorems/a68bc472-f9f6-5c21-933e-55eac7b72115

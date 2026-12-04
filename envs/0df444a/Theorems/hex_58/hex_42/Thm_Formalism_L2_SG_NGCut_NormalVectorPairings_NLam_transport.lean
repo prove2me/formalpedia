@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_42.Thm_Formalism_L2_SG_NGCut_NormalVectorPairings_NLam_transport
 -- name    : Formalism.L2.SG.NGCut.NormalVectorPairings.NLam_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:11.634584+00:00
 -- url     : https://prove2.me/theorems/5842feab-db53-52fd-81d8-05c320bb8294

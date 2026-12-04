@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_eb.Thm_Formalism_L2_SG_KappaOffDiagonal_kloostermanDiagonal_of_typeCond
 -- name    : Formalism.L2.SG.KappaOffDiagonal.kloostermanDiagonal_of_typeCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:29:23.520901+00:00
 -- url     : https://prove2.me/theorems/d2eb98d1-f18b-5646-83a8-dba08a219fa4

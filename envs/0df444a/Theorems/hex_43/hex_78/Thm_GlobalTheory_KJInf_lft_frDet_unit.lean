@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_78.Thm_GlobalTheory_KJInf_lft_frDet_unit
 -- name    : GlobalTheory.KJInf.lft_frDet_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:45.226622+00:00
 -- url     : https://prove2.me/theorems/4378323c-45ef-5060-b257-e26862b5e10d

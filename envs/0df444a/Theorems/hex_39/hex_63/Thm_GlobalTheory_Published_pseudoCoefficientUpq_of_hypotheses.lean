@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_63.Thm_GlobalTheory_Published_pseudoCoefficientUpq_of_hypotheses
 -- name    : GlobalTheory.Published.pseudoCoefficientUpq_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:15.984771+00:00
 -- url     : https://prove2.me/theorems/39634f2d-5155-5ec1-a8fc-7bd8a92f3cbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c9.Thm_GlobalTheory_CuspSupportExist_L_stage
 -- name    : GlobalTheory.CuspSupportExist.L_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:21.211125+00:00
 -- url     : https://prove2.me/theorems/fac944fe-7050-5ef5-8e37-4a4d241d1ea0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2f.Thm_GlobalTheory_T_intertwiner_of_k_finite_vectors
 -- name    : GlobalTheory.T.intertwiner_of_k_finite_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:10.212252+00:00
 -- url     : https://prove2.me/theorems/142f9dde-0e2f-5d8b-bd00-0749bfbfa24e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c5.Thm_GlobalTheory_OneMapAll_geo_add
 -- name    : GlobalTheory.OneMapAll.geo_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:24:05.418698+00:00
 -- url     : https://prove2.me/theorems/56c57c11-dc1b-5afa-83a7-e07ee6009180

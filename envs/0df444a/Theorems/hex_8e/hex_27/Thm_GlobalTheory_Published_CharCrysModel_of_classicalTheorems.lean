@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_27.Thm_GlobalTheory_Published_CharCrysModel_of_classicalTheorems
 -- name    : GlobalTheory.Published.CharCrysModel.of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:45:31.877598+00:00
 -- url     : https://prove2.me/theorems/8e27b3f1-51b3-575c-8107-09f68740e317

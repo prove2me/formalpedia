@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_P2M_GlobalTheory_FunObj_Comparison__v_oToS_le_9bad53cc04e7
 -- name    : P2M_GlobalTheory_FunObj_Comparison__v_oToS_le_9bad53cc04e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:18.891676+00:00
 -- url     : https://prove2.me/theorems/449c0941-72b5-5d5f-853f-7be890dd6e8d

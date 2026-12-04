@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a4.Thm_GlobalTheory_Balanced_keeps_of_add
 -- name    : GlobalTheory.Balanced.keeps_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:23.570016+00:00
 -- url     : https://prove2.me/theorems/53a4ca83-715e-5298-9c76-3887c4a9db1b

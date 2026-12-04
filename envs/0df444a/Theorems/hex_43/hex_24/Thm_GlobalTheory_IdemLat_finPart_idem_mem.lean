@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_24.Thm_GlobalTheory_IdemLat_finPart_idem_mem
 -- name    : GlobalTheory.IdemLat.finPart_idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:42.255419+00:00
 -- url     : https://prove2.me/theorems/4324b08e-2fa7-5217-bf58-0fa29f0a1612

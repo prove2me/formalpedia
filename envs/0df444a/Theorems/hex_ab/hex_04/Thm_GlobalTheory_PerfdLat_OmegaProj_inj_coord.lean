@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_04.Thm_GlobalTheory_PerfdLat_OmegaProj_inj_coord
 -- name    : GlobalTheory.PerfdLat.OmegaProj.inj_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:29.110105+00:00
 -- url     : https://prove2.me/theorems/ab042e06-8e53-5cb3-b78b-2f678f4fd350

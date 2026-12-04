@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c7.Thm_GlobalTheory_ColNorms_periodLattices
 -- name    : GlobalTheory.ColNorms.periodLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:48:36.708544+00:00
 -- url     : https://prove2.me/theorems/30c72ad2-a2a5-5916-bdd5-ce09806ad798

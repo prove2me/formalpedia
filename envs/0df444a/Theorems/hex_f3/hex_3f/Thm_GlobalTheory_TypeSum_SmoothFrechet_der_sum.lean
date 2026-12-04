@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3f.Thm_GlobalTheory_TypeSum_SmoothFrechet_der_sum
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.der_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:31:56.486417+00:00
 -- url     : https://prove2.me/theorems/f33ffcdb-08b2-5acc-8868-3d6fc373d360

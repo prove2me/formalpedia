@@ -1,0 +1,65 @@
+-- Prove2me | solution 1 for GlobalTheory.RealIndexBound.onto_of_tied
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T08:03:55.909255+00:00
+-- url     : https://prove2.me/submissions/acedf2ce-a25f-4baf-967a-36c71a069ca1
+
+import Mathlib
+import Definitions.hex_9e.hex_f2.Def_Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec
+import Definitions.hex_f0.hex_74.Def_Formalism_LocalToGlobal_IndefiniteReal_FWExist
+import Definitions.hex_ce.hex_7c.Def_Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_ONLeaves
+import Definitions.hex_e9.hex_1a.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LiftWeightComplexPointEqTwist
+import Definitions.hex_ea.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Foundations_ThetaSeriesTies
+import Definitions.hex_25.hex_16.Def_Development_AbelianVarietyTheory_Counterexamples_RotationExamples_ExistsCharNotOnto
+import Definitions.hex_0f.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ClassPresBasic
+import Definitions.hex_3b.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NotOntoOfCharAlone
+import Theorems.hex_1a.hex_eb.Thm_GlobalTheory_RealIndexBound_phasedLift_one
+import Theorems.hex_82.hex_ea.Thm_GlobalTheory_RealIndexBound_onto_of_tied_phase
+import Theorems.hex_14.hex_f0.Thm_GlobalTheory_RealIndexBoundProbe_char_withErr
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Module
+open GlobalTheory GlobalTheory.RealIndexBound
+open Formalism.BasicNotions Formalism.DivisionValues Formalism.EigenvalueLevelCeiling Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Indef.Tree Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Cx
+open GlobalTheory.OntoChain GlobalTheory.RealIndexBoundProbe
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {G : Type} [Group G] [Fintype G] {Pl0 T0 : Type} {A : FamIn D.what₂.LL G Pl0 T0 D.R.m}
+open Formalism.MainNotions Formalism.MainNotions.DIV.Cons Formalism.L2.Pj Formalism.IndefR.FWT Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta GlobalTheory.OnTies GlobalTheory.FormTies
+open scoped TensorProduct
+variable {J : CoreJ D} [inst : Algebra J.Q.c.F D.what₂.LL] {R : RealDat D A J.Q.c.F} {F : Face D A}
+  {κ : ∀ i : Fin D.R.m, WeightFamilies.Wt D ((i : ℕ) + 1)} {v₀ : ∀ (i : Fin D.R.m) (σ : D.what₂.LL →+* ℂ), (R.MW i σ).Vec}
+attribute [local instance] GlobalTheory.RealIndexBound.runAlg
+variable {fw : FWTie J R κ v₀} {hc : LawsCore J.toCore} {run : HeightOneSpectrum (𝓞 D.what₂.LL) → RunData J}
+  {h : ∀ v, LawsP (run v).full.toTop} {hinj : Function.Injective D.what₂.OtoLL} {EX : ErrX D}
+  {p : HeightOneSpectrum (𝓞 D.what₂.LL) → ℕ}
+  {wL wF : HeightOneSpectrum (𝓞 D.what₂.LL) → ∀ i : Fin D.R.m, WeightFamilies.Wt D ((i : ℕ) + 1)} {nT : ℕ}
+  {ℓ : ∀ i : Fin D.R.m, G → (LaMod (J.Q.Dw ((i : ℕ) + 1)) J.Q.l ≃ₗ[𝓞 D.host.E] LaMod (J.Q.Dw ((i : ℕ) + 1)) J.Q.l)}
+  {ph : Fin D.R.m → ℂ} {c : OnConst} {s : ℕ}
+namespace GlobalTheory.RealIndexBound
+theorem _root_.solution {O : OnObj ((R.toCx F).data F.cr false) (Mir R) c} (C CH : ℝ)
+    (hC : R.Char F) (hOk : A.fam.Ok s)
+    (ht : OnObjLevelCompatibility F fw hc run h hinj EX p wL wF nT ℓ (fun _ => 1) (mirIncl R) O)
+    (hU : R.LUnif) (h5 : R.LTheta F) (hr : R.LRatTh F) (hrat : TwistedRational R F fun _ => 1)
+    (hRk : RankRows ((R.toCx F).data F.cr false))
+    (hN : TieLevelNum O (rankPred D.R) D.R.f) (hSq : LeafLevelSq O (Res R) D.R.f) (hY : LeafYBound O)
+    (hSup : LeafSup O) (hSp : LeafSpan O) (hS : LeafLemmaS O) (hT0 : LatticeIndexBoundAtPairs O) (hD : LeafData O) (hJ : LeafRankJ O)
+    (hI : LeafIdentity O) (hT2 : LeafTW2 O) (hT1 : LeafTW1 O) (hSh : LeafShareI O) (hBS : LeafBadShare O)
+    (hDG : LeafDepthGood (R.num F C CH) O) (hDR : LeafDepthRam (R.num F C CH) O) (hD2 : LeafDepth2 (R.num F C CH) O)
+    (hDL : LeafDepthLevel (R.num F C CH) O) (hPg : LeafPage O) (hSz : LeafSizes O) (hX : LeafX O) (hBad : LeafBad O)
+    (hJS : LeafJSum O) (hJE : LeafJExp (R.num F C CH) O) (hCE : c.CE ≤ C) (tE1 : ErrorConstantMatchesDefinition (R.num F C CH) O C) :
+    ((withErr R O.errOn).Char F ∧ (withErr R O.errOn).LOnto F C CH) ∧ (TieErr O → R.LOnto F C CH) :=
+  have k := onto_of_tied_phase C CH ht hOk hC.grp.levels hC.grp.chiW hC.models.HV hC.models.jV hC.models.HW hC.tup.mu_conj
+    (phasedLift_one hC.thP.thG) hU h5 hr hrat hRk hN hSq hY hSup hSp hS hT0 hD hJ hI hT2 hT1 hSh hBS hDG hDR hD2 hDL hPg hSz hX
+    hBad hJS hJE hCE tE1
+  ⟨⟨char_withErr hC _, k.1⟩, k.2⟩
+end GlobalTheory.RealIndexBound

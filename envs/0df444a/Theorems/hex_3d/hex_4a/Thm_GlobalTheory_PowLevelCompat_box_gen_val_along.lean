@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4a.Thm_GlobalTheory_PowLevelCompat_box_gen_val_along
 -- name    : GlobalTheory.PowLevelCompat.box_gen_val_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:20.909526+00:00
 -- url     : https://prove2.me/theorems/3d4afe03-e4e3-5563-b7bc-c1b431652152

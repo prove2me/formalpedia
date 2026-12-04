@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8e.Thm_GlobalTheory_PullExpLoc_tG_lin
 -- name    : GlobalTheory.PullExpLoc.tG_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:42:52.504413+00:00
 -- url     : https://prove2.me/theorems/c18efc1f-ce0b-5460-86c2-b36383b587e0

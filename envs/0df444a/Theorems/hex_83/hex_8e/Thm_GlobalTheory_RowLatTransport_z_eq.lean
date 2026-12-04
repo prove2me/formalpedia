@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8e.Thm_GlobalTheory_RowLatTransport_z_eq
 -- name    : GlobalTheory.RowLatTransport.z_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:38.713569+00:00
 -- url     : https://prove2.me/theorems/838e79c9-9e64-55f5-b0c0-9218acd38b7d

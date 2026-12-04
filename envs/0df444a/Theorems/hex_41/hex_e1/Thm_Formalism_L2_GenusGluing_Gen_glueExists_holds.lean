@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e1.Thm_Formalism_L2_GenusGluing_Gen_glueExists_holds
 -- name    : Formalism.L2.GenusGluing.Gen.glueExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:21:56.644805+00:00
 -- url     : https://prove2.me/theorems/41e11e91-4d85-583f-b861-54a825f30eb9

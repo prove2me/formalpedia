@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e0.Thm_PI_UnitaryGroupMassFormula_IAT_intInv_of_loc
 -- name    : PI.UnitaryGroupMassFormula.IAT.intInv_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:03:12.089534+00:00
 -- url     : https://prove2.me/theorems/fde0fe0a-33b2-56ad-980e-e52eb759ef40

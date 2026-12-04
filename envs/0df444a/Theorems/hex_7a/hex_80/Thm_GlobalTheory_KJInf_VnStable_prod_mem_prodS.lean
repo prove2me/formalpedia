@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_80.Thm_GlobalTheory_KJInf_VnStable_prod_mem_prodS
 -- name    : GlobalTheory.KJInf.VnStable.prod_mem_prodS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:15.163385+00:00
 -- url     : https://prove2.me/theorems/7a807f63-d7d3-5810-bb64-18df06cffeb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_87.Thm_GlobalTheory_IncrZero_poly_mem
 -- name    : GlobalTheory.IncrZero.poly_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:50.632689+00:00
 -- url     : https://prove2.me/theorems/9c87cfdc-ff1a-5bd2-85b7-c1b8fef5edbd

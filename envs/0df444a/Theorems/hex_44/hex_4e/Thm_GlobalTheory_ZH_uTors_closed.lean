@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4e.Thm_GlobalTheory_ZH_uTors_closed
 -- name    : GlobalTheory.ZH.uTors_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:53.536214+00:00
 -- url     : https://prove2.me/theorems/444eb99c-d892-597d-ae98-8365d439217e

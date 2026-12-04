@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b5.Thm_GlobalTheory_RawLift_Eig_mk_eq_iff
 -- name    : GlobalTheory.RawLift.Eig.mk_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:20.971086+00:00
 -- url     : https://prove2.me/theorems/b3b53176-0e3b-5e45-8f1e-549a847d6e87

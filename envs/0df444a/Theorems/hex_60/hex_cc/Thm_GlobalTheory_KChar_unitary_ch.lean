@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cc.Thm_GlobalTheory_KChar_unitary_ch
 -- name    : GlobalTheory.KChar.unitary_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:08.185591+00:00
 -- url     : https://prove2.me/theorems/60cc503c-7cf3-53e9-a36b-3074bed2a6a7

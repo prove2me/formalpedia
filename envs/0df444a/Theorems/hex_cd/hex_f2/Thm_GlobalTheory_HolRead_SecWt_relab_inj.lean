@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f2.Thm_GlobalTheory_HolRead_SecWt_relab_inj
 -- name    : GlobalTheory.HolRead.SecWt.relab_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:41.899077+00:00
 -- url     : https://prove2.me/theorems/cdf2b5c7-ae47-5675-9a3c-3d042a3ed0ae

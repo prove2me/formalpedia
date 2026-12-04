@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_66.Thm_GlobalTheory_GoodLat_Road_memLp_kapRec
 -- name    : GlobalTheory.GoodLat.Road.memLp_kapRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:00:56.124081+00:00
 -- url     : https://prove2.me/theorems/d4669f3f-c361-589a-b546-96bb29448429

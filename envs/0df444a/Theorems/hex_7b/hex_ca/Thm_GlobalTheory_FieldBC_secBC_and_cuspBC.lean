@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ca.Thm_GlobalTheory_FieldBC_secBC_and_cuspBC
 -- name    : GlobalTheory.FieldBC.secBC_and_cuspBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:03:35.621634+00:00
 -- url     : https://prove2.me/theorems/7bca6684-5523-5d91-8b53-4d53112e300d

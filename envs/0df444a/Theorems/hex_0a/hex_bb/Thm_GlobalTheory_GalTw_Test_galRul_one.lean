@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bb.Thm_GlobalTheory_GalTw_Test_galRul_one
 -- name    : GlobalTheory.GalTw.Test.galRul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:10:56.205587+00:00
 -- url     : https://prove2.me/theorems/0abb21d4-95d6-5e10-8df9-299411333a73

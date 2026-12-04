@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f1.Thm_GlobalTheory_HWL_IoLayer_io_zl
 -- name    : GlobalTheory.HWL.IoLayer.io_zl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:21.559055+00:00
 -- url     : https://prove2.me/theorems/33f12a3f-c011-5e9a-8bae-02379fcad26b

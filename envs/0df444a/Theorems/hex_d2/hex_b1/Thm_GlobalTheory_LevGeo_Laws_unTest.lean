@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b1.Thm_GlobalTheory_LevGeo_Laws_unTest
 -- name    : GlobalTheory.LevGeo.Laws.unTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:45:45.614484+00:00
 -- url     : https://prove2.me/theorems/d2b1815e-0190-58a9-9923-c0c4f4e97358

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1b.Thm_GlobalTheory_PMon_CrisPlus_plus_alt
 -- name    : GlobalTheory.PMon.CrisPlus.plus_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:19:38.315744+00:00
 -- url     : https://prove2.me/theorems/891befea-0ea7-5e6b-aebc-8282cdd1a3f5

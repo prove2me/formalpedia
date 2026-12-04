@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_PresRat_conj_eq_inv_of_pow
 -- name    : GlobalTheory.PresRat.conj_eq_inv_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:39.645601+00:00
 -- url     : https://prove2.me/theorems/12d4a786-08a5-519d-b806-ed188097296b

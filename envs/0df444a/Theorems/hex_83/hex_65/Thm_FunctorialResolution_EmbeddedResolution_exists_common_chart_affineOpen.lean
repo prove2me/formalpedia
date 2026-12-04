@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_65.Thm_FunctorialResolution_EmbeddedResolution_exists_common_chart_affineOpen
 -- name    : FunctorialResolution.EmbeddedResolution.exists_common_chart_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T13:24:45.213798+00:00
 -- url     : https://prove2.me/theorems/8365b40b-945d-4dc1-8741-5a50e4e7a36a

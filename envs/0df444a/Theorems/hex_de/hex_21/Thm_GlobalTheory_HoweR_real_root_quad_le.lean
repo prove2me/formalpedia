@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_21.Thm_GlobalTheory_HoweR_real_root_quad_le
 -- name    : GlobalTheory.HoweR.real_root_quad_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:51.552862+00:00
 -- url     : https://prove2.me/theorems/de214d84-3c1b-5bdd-a841-527a184692db

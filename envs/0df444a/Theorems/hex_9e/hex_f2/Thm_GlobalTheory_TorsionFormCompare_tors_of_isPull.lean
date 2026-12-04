@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f2.Thm_GlobalTheory_TorsionFormCompare_tors_of_isPull
 -- name    : GlobalTheory.TorsionFormCompare.tors_of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:42:02.846399+00:00
 -- url     : https://prove2.me/theorems/9ef2df31-5890-5551-a993-18f72b564f84

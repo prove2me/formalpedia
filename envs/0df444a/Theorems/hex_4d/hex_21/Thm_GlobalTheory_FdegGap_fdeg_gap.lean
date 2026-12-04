@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_21.Thm_GlobalTheory_FdegGap_fdeg_gap
 -- name    : GlobalTheory.FdegGap.fdeg_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:13:20.999361+00:00
 -- url     : https://prove2.me/theorems/4d2173c1-371b-55fd-8731-ff444e4682ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e6.Thm_GlobalTheory_Hk3_FiniteHeis_lineAt_fin
 -- name    : GlobalTheory.Hk3.FiniteHeis.lineAt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:49.044791+00:00
 -- url     : https://prove2.me/theorems/4ce698db-11e7-5e51-a411-0f2290bb8779

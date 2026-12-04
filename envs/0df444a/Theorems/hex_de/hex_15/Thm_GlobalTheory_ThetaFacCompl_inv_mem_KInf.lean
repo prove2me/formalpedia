@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_15.Thm_GlobalTheory_ThetaFacCompl_inv_mem_KInf
 -- name    : GlobalTheory.ThetaFacCompl.inv_mem_KInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:12:01.446928+00:00
 -- url     : https://prove2.me/theorems/de151cc6-484f-5fb6-a309-08385e7bc74d

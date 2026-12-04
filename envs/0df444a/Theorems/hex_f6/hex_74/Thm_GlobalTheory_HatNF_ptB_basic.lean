@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_74.Thm_GlobalTheory_HatNF_ptB_basic
 -- name    : GlobalTheory.HatNF.ptB_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:05.81656+00:00
 -- url     : https://prove2.me/theorems/f674c9bc-7408-55d8-b1aa-be55ee8a72ce

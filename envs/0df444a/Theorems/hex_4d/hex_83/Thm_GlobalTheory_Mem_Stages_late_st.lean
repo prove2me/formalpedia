@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_83.Thm_GlobalTheory_Mem_Stages_late_st
 -- name    : GlobalTheory.Mem.Stages.late_st
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:08.064665+00:00
 -- url     : https://prove2.me/theorems/4d83d250-ac17-57a1-aeea-6f35a6a3f3e2

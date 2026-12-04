@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5e.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_nIsoO_some
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.nIsoO_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:16:34.968491+00:00
 -- url     : https://prove2.me/theorems/5b5ebae5-6867-5324-af75-170cdc1f25be

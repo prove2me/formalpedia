@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9f.Thm_GlobalTheory_HolDict_PrincLev_mem_levG_triv_iff
 -- name    : GlobalTheory.HolDict.PrincLev.mem_levG_triv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:02.197589+00:00
 -- url     : https://prove2.me/theorems/219ffc8a-3e29-5952-a099-58a3f4791a32

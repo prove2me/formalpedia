@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ed.Thm_GroundTheory_Global_hasSum_artinTerm_artinLogL
 -- name    : GroundTheory.Global.hasSum_artinTerm_artinLogL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:45:43.332405+00:00
 -- url     : https://prove2.me/theorems/94ed0ae4-330a-5c84-8b24-1f259fa1e0bb

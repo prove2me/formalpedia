@@ -36870,9 +36870,9 @@
 {"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_IsClean", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_4_5", "child": "VecBalPoly_Phi", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly.proposition_5_1", "child": "VecBalPoly_IsPrefixRun", "via": ["solution", "statement"]}
-{"parent": "VecBalPoly.theorem_1_1", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
-{"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_Admissible", "via": ["statement"]}
-{"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_layout", "via": ["statement"]}
+{"parent": "VecBalPoly.theorem_1_1", "child": "MatMulTimeLP_RealRAM", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_Admissible", "via": ["solution", "statement"]}
+{"parent": "VecBalPoly.theorem_1_1", "child": "VecBalPoly_layout", "via": ["solution", "statement"]}
 {"parent": "VecBalPoly_Admissible", "child": "MatMulTimeLP_RealRAM", "via": ["statement"]}
 {"parent": "VecBalPoly_Alg22Output", "child": "VecBalPoly_IsPrefixRun", "via": ["statement"]}
 {"parent": "VecBalPoly_GoodDir", "child": "VecBalPoly_Phi", "via": ["statement"]}
@@ -37572,10 +37572,10 @@
 {"parent": "VeinottNoDiscount.Overtake.display_y_telescoping", "child": "BlackwellDiscreteDP_NearOne_LimitMatrix", "via": ["statement"]}
 {"parent": "VeinottNoDiscount.Overtake.display_y_telescoping", "child": "BlackwellDiscreteDP_NearOne_Model", "via": ["statement"]}
 {"parent": "VeinottNoDiscount.Overtake.display_y_telescoping", "child": "VeinottNoDiscount_Overtake_Criteria", "via": ["statement"]}
-{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_GainBias", "via": ["statement"]}
-{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_LimitMatrix", "via": ["statement"]}
-{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_Model", "via": ["statement"]}
-{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "VeinottNoDiscount_Overtake_Criteria", "via": ["statement"]}
+{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_GainBias", "via": ["solution", "statement"]}
+{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_LimitMatrix", "via": ["solution", "statement"]}
+{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "BlackwellDiscreteDP_NearOne_Model", "via": ["solution", "statement"]}
+{"parent": "VeinottNoDiscount.Overtake.theorem_4", "child": "VeinottNoDiscount_Overtake_Criteria", "via": ["solution", "statement"]}
 {"parent": "VeinottNoDiscount.Overtake.theorem_7", "child": "BlackwellDiscreteDP.NearOne.theorem_4b", "via": ["solution"]}
 {"parent": "VeinottNoDiscount.Overtake.theorem_7", "child": "BlackwellDiscreteDP.NearOne.theorem_4e", "via": ["solution"]}
 {"parent": "VeinottNoDiscount.Overtake.theorem_7", "child": "BlackwellDiscreteDP_NearOne_GainBias", "via": ["solution", "statement"]}

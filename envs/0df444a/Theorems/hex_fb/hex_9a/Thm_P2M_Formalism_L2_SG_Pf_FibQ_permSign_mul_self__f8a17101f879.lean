@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9a.Thm_P2M_Formalism_L2_SG_Pf_FibQ_permSign_mul_self__f8a17101f879
 -- name    : P2M_Formalism_L2_SG_Pf_FibQ_permSign_mul_self__f8a17101f879
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:58.501555+00:00
 -- url     : https://prove2.me/theorems/fb9a220a-d34b-53e7-9a59-a66ce858b496

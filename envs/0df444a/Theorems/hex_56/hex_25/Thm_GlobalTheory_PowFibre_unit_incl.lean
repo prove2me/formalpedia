@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_25.Thm_GlobalTheory_PowFibre_unit_incl
 -- name    : GlobalTheory.PowFibre.unit_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:17.555925+00:00
 -- url     : https://prove2.me/theorems/562588c1-cfe7-579a-a102-1ce6a7c93093

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_GroundTheory_ProfCoh_bijective_dualityMap_coind
 -- name    : GroundTheory.ProfCoh.bijective_dualityMap_coind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:16.710505+00:00
 -- url     : https://prove2.me/theorems/d7c59a80-586b-510a-a1c3-865056d76a5b

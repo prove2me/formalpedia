@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d4.Thm_GlobalTheory_PeriodTransport_matT_smul
 -- name    : GlobalTheory.PeriodTransport.matT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:24.734565+00:00
 -- url     : https://prove2.me/theorems/bad49f6e-a627-5e22-af24-4e72a01fb2e4

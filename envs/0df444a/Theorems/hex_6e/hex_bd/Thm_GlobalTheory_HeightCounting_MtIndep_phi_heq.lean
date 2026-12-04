@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bd.Thm_GlobalTheory_HeightCounting_MtIndep_phi_heq
 -- name    : GlobalTheory.HeightCounting.MtIndep.phi_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:25.52848+00:00
 -- url     : https://prove2.me/theorems/6ebd8ff5-be86-5b7c-b844-fd581e7ae874

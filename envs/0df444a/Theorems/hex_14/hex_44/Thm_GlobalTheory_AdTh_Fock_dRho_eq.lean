@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_44.Thm_GlobalTheory_AdTh_Fock_dRho_eq
 -- name    : GlobalTheory.AdTh.Fock.dRho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:01.136923+00:00
 -- url     : https://prove2.me/theorems/14446699-8344-54ae-b411-0815bf1a2bc1

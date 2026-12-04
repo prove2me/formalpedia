@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_21.Thm_GlobalTheory_InertiaPairs_embT_tauPl
 -- name    : GlobalTheory.InertiaPairs.embT_tauPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:03.890948+00:00
 -- url     : https://prove2.me/theorems/8d219677-6f40-53ba-8a2c-7c78e2e6727e

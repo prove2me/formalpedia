@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_73.Thm_GlobalTheory_Mem_Th_Realises_weilUnrTied
 -- name    : GlobalTheory.Mem.Th.Realises.weilUnrTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:35:56.136672+00:00
 -- url     : https://prove2.me/theorems/aa73c3ac-3a7a-55b4-879f-031dd0b1d90e

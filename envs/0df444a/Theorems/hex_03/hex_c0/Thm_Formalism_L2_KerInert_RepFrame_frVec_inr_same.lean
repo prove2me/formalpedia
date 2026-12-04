@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c0.Thm_Formalism_L2_KerInert_RepFrame_frVec_inr_same
 -- name    : Formalism.L2.KerInert.RepFrame.frVec_inr_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:49.35382+00:00
 -- url     : https://prove2.me/theorems/03c01662-9438-5fae-a066-a7e0153a86b6

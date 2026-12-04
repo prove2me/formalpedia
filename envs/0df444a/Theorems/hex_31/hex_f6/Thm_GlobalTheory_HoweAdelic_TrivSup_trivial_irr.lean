@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f6.Thm_GlobalTheory_HoweAdelic_TrivSup_trivial_irr
 -- name    : GlobalTheory.HoweAdelic.TrivSup.trivial_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:44.936439+00:00
 -- url     : https://prove2.me/theorems/31f6ec2c-301e-5380-86a2-c37c4f3ce2be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1f.Thm_GlobalTheory_TripleLocal_IsAttachedAway_frob
 -- name    : GlobalTheory.TripleLocal.IsAttachedAway.frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:30:12.200222+00:00
 -- url     : https://prove2.me/theorems/1f1f11c2-f111-557d-b479-a9fc530418f8

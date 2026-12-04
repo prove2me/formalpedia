@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_44.Thm_Formalism_L2_SG_Pf_TupGlobApprox_conj_sub_one
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.conj_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:09.654627+00:00
 -- url     : https://prove2.me/theorems/0544c7e2-cb3a-526f-84cd-eb0c03ec720f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fa.Thm_GlobalTheory_LN_ega_of_laws
 -- name    : GlobalTheory.LN.ega_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:08:21.858988+00:00
 -- url     : https://prove2.me/theorems/f8fa2c60-603f-510f-ba69-34cb2947b870

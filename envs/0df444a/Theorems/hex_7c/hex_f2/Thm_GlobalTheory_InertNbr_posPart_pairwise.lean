@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f2.Thm_GlobalTheory_InertNbr_posPart_pairwise
 -- name    : GlobalTheory.InertNbr.posPart_pairwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:49.77449+00:00
 -- url     : https://prove2.me/theorems/7cf2047e-f586-54d2-9dbd-fa33a1b6823c

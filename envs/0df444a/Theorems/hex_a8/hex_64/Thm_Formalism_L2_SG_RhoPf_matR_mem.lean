@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_64.Thm_Formalism_L2_SG_RhoPf_matR_mem
 -- name    : Formalism.L2.SG.RhoPf.matR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:41:45.446512+00:00
 -- url     : https://prove2.me/theorems/a86489cd-6ac1-5b87-9c37-6e8ef598cf87

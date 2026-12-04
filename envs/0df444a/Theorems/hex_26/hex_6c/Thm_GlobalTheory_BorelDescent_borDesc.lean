@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6c.Thm_GlobalTheory_BorelDescent_borDesc
 -- name    : GlobalTheory.BorelDescent.borDesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:07:18.730998+00:00
 -- url     : https://prove2.me/theorems/266c1207-2ff7-53f9-a469-66bc43f6480b

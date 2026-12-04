@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f8.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_span_Lb_le
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.CovolumeSpans.span_Lb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:36.893481+00:00
 -- url     : https://prove2.me/theorems/81f80c8c-cb18-5d72-9036-3296607b3270

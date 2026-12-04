@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fe.Thm_GlobalTheory_LatReflection_latHat_eq_lamHat
 -- name    : GlobalTheory.LatReflection.latHat_eq_lamHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:14.084756+00:00
 -- url     : https://prove2.me/theorems/b0fe563c-a76a-55ac-9cb8-3ba92b81acb5

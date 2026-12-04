@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_de.Thm_GlobalTheory_HWL_LevExp_lev_isExp
 -- name    : GlobalTheory.HWL.LevExp.lev_isExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:08:37.906386+00:00
 -- url     : https://prove2.me/theorems/70de4d90-856b-541a-9727-387e1b48c52d

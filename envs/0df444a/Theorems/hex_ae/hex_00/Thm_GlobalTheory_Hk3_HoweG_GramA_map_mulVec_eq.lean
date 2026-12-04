@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_00.Thm_GlobalTheory_Hk3_HoweG_GramA_map_mulVec_eq
 -- name    : GlobalTheory.Hk3.HoweG.GramA.map_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:31:05.787005+00:00
 -- url     : https://prove2.me/theorems/ae003cf9-f366-5e46-ad49-1b8c5b87fc43

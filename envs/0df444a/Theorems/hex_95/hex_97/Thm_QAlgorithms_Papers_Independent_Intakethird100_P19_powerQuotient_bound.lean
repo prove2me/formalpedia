@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_97.Thm_QAlgorithms_Papers_Independent_Intakethird100_P19_powerQuotient_bound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P19.powerQuotient_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T07:45:35.798546+00:00
 -- url     : https://prove2.me/theorems/95976b9c-acda-4778-bb15-25644da61d15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_26.Thm_QuantumLTF_Membership_Supplement_dirAmp_clean_high_bits
 -- name    : QuantumLTF.Membership.Supplement.dirAmp_clean_high_bits
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T23:55:11.225898+00:00
 -- url     : https://prove2.me/theorems/8e26bd17-f94f-57ce-9a22-402e4daa3e03

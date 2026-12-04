@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6a.Thm_AdlerVonStengel2026_cook_shift_dual
 -- name    : AdlerVonStengel2026.cook_shift_dual
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:39:03.274484+00:00
 -- url     : https://prove2.me/theorems/d76a9d56-5dc9-508b-96ac-b2bfde771854

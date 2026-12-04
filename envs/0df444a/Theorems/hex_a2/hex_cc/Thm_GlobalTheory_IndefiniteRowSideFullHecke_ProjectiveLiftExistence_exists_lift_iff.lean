@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cc.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ProjectiveLiftExistence_exists_lift_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ProjectiveLiftExistence.exists_lift_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:14.73758+00:00
 -- url     : https://prove2.me/theorems/a2cc53c8-3128-5ec7-95cd-32655480dddc

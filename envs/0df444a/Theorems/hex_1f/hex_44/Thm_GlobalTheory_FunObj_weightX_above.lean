@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_44.Thm_GlobalTheory_FunObj_weightX_above
 -- name    : GlobalTheory.FunObj.weightX_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:03:42.35583+00:00
 -- url     : https://prove2.me/theorems/1f4413d4-cbdf-5208-b251-443366afe2d6

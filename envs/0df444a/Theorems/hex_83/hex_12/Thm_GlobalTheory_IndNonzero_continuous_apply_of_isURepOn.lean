@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_12.Thm_GlobalTheory_IndNonzero_continuous_apply_of_isURepOn
 -- name    : GlobalTheory.IndNonzero.continuous_apply_of_isURepOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:32.186532+00:00
 -- url     : https://prove2.me/theorems/8312f110-253c-575c-b1b1-cb8a6fa5615c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dc.Thm_GlobalTheory_PelCoordPull_psiCoord_pull
 -- name    : GlobalTheory.PelCoordPull.psiCoord_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:06:57.56018+00:00
 -- url     : https://prove2.me/theorems/61dc8a9c-7142-5008-b6cf-d40291e772ad

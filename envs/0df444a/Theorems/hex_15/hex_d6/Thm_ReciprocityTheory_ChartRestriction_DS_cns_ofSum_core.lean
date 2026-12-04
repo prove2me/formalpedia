@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d6.Thm_ReciprocityTheory_ChartRestriction_DS_cns_ofSum_core
 -- name    : ReciprocityTheory.ChartRestriction.DS.cns_ofSum_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:08:33.443027+00:00
 -- url     : https://prove2.me/theorems/15d6b019-ed2e-5964-8784-baa8f393c2a8

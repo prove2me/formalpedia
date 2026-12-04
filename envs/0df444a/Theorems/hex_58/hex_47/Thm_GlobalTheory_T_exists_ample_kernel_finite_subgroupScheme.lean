@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_47.Thm_GlobalTheory_T_exists_ample_kernel_finite_subgroupScheme
 -- name    : GlobalTheory.T.exists_ample_kernel_finite_subgroupScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:21:39.00176+00:00
 -- url     : https://prove2.me/theorems/58470790-4e41-5653-85bd-e91378a5e3ca

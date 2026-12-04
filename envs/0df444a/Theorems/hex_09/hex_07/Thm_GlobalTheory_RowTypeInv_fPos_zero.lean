@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_07.Thm_GlobalTheory_RowTypeInv_fPos_zero
 -- name    : GlobalTheory.RowTypeInv.fPos_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:37.653891+00:00
 -- url     : https://prove2.me/theorems/090782c0-92cd-5cd0-b4fe-7edd1ce4b29d

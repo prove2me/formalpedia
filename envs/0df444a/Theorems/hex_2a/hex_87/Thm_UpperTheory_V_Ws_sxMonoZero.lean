@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_87.Thm_UpperTheory_V_Ws_sxMonoZero
 -- name    : UpperTheory.V.Ws.sxMonoZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:40.859488+00:00
 -- url     : https://prove2.me/theorems/2a87f385-d596-587a-a8b4-0fc4dc74fff8

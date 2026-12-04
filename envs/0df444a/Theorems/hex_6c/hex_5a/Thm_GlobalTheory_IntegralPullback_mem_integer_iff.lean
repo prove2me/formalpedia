@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5a.Thm_GlobalTheory_IntegralPullback_mem_integer_iff
 -- name    : GlobalTheory.IntegralPullback.mem_integer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:27.221617+00:00
 -- url     : https://prove2.me/theorems/6c5a203d-11aa-54cb-8d99-12a194d1726d

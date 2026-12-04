@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_40.Thm_CompanionTheory_RgExh_Dec_N_S_line_formula
 -- name    : CompanionTheory.RgExh.Dec.N.S.line_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:59.193051+00:00
 -- url     : https://prove2.me/theorems/86408d23-aa39-519b-8445-9aad40f34753

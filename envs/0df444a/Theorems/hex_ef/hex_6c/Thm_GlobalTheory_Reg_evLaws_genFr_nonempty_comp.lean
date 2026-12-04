@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6c.Thm_GlobalTheory_Reg_evLaws_genFr_nonempty_comp
 -- name    : GlobalTheory.Reg.evLaws_genFr_nonempty_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:57:35.71492+00:00
 -- url     : https://prove2.me/theorems/ef6c3070-7fca-5767-83c5-b26456c6ca53

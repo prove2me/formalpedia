@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5e.Thm_GlobalTheory_PrismS_map_act
 -- name    : GlobalTheory.PrismS.map_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:40:31.506071+00:00
 -- url     : https://prove2.me/theorems/5d5e94c3-37c8-58da-8f1b-a67027583130

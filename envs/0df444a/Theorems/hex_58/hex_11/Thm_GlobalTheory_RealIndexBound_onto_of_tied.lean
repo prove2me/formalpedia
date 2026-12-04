@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_11.Thm_GlobalTheory_RealIndexBound_onto_of_tied
 -- name    : GlobalTheory.RealIndexBound.onto_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:52:53.68631+00:00
 -- url     : https://prove2.me/theorems/58116638-2cac-50dd-bba0-6f5e81215864

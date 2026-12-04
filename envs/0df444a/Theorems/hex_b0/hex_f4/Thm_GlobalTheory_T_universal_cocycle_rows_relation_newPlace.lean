@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f4.Thm_GlobalTheory_T_universal_cocycle_rows_relation_newPlace
 -- name    : GlobalTheory.T.universal_cocycle_rows_relation_newPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:35.646277+00:00
 -- url     : https://prove2.me/theorems/b0f4db38-8803-562e-ae2e-1bfa6b60ab6d

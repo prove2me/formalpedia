@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ef.Thm_GroundTheory_Global_DirichletHecke_coe_heckeCharacter_uniformizer
 -- name    : GroundTheory.Global.DirichletHecke.coe_heckeCharacter_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:12.511209+00:00
 -- url     : https://prove2.me/theorems/54efba9a-9e13-5680-a7d4-080f72096f3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_db.Thm_GlobalTheory_ThetaBound_norm_theta_le
 -- name    : GlobalTheory.ThetaBound.norm_theta_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:23.814817+00:00
 -- url     : https://prove2.me/theorems/1edb22cd-4e80-5754-bb12-6792d3a3436c

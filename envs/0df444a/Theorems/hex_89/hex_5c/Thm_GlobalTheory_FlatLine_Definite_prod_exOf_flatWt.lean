@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5c.Thm_GlobalTheory_FlatLine_Definite_prod_exOf_flatWt
 -- name    : GlobalTheory.FlatLine.Definite.prod_exOf_flatWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:09.511818+00:00
 -- url     : https://prove2.me/theorems/895cd46b-7f99-5145-8501-7e670d35fcf1

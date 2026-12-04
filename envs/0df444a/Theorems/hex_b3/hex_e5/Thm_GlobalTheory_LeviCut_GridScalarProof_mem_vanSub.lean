@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e5.Thm_GlobalTheory_LeviCut_GridScalarProof_mem_vanSub
 -- name    : GlobalTheory.LeviCut.GridScalarProof.mem_vanSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:22.215669+00:00
 -- url     : https://prove2.me/theorems/b3e5a44c-dafe-5b69-9cff-7eef10aaaca7

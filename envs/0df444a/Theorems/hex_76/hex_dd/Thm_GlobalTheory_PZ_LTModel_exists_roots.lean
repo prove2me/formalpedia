@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dd.Thm_GlobalTheory_PZ_LTModel_exists_roots
 -- name    : GlobalTheory.PZ.LTModel.exists_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:10.449814+00:00
 -- url     : https://prove2.me/theorems/76ddd929-2c75-5ef7-9509-b27f0c38fb76

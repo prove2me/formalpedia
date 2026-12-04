@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_GlobalTheory_IndefiniteRowSideFullHecke_GoodLiftPhase_twMap_smul
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.GoodLiftPhase.twMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:16.238153+00:00
 -- url     : https://prove2.me/theorems/eae1bca5-336a-54c3-a1b5-80c67e1bfbbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_91.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_exists_ann
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.exists_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:11.920464+00:00
 -- url     : https://prove2.me/theorems/d2912a5a-868f-5cd7-9faa-6024e30ba783

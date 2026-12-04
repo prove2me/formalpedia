@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fe.Thm_GlobalTheory_FunObj_GivenAdm_intM_frames
 -- name    : GlobalTheory.FunObj.GivenAdm.intM_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:26.034697+00:00
 -- url     : https://prove2.me/theorems/45fe44d4-6413-5bc5-9c2e-fd12be52f418

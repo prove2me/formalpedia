@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_64.Thm_GlobalTheory_HL_NUTransport_X_eq
 -- name    : GlobalTheory.HL.NUTransport.X_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:23.668629+00:00
 -- url     : https://prove2.me/theorems/0264a398-918b-5cb8-9d13-6aa2cc799b06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_08.Thm_GlobalTheory_CoverTrace_norm_zC
 -- name    : GlobalTheory.CoverTrace.norm_zC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:03.782896+00:00
 -- url     : https://prove2.me/theorems/29085cf5-886a-582a-baac-85538541c446

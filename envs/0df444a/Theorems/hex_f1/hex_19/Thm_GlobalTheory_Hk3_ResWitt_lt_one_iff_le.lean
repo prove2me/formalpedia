@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_19.Thm_GlobalTheory_Hk3_ResWitt_lt_one_iff_le
 -- name    : GlobalTheory.Hk3.ResWitt.lt_one_iff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:30.190061+00:00
 -- url     : https://prove2.me/theorems/f1193e10-347f-5355-9d2c-2b790054f77f

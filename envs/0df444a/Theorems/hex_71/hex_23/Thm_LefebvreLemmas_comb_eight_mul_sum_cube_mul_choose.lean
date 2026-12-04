@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_23.Thm_LefebvreLemmas_comb_eight_mul_sum_cube_mul_choose
 -- name    : LefebvreLemmas.comb_eight_mul_sum_cube_mul_choose
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:24.576671+00:00
 -- url     : https://prove2.me/theorems/71239d4a-f104-5a0a-9655-053d829efb1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_98.Thm_GlobalTheory_ExportSeries_HarmInj_aeval_delta_unitri
 -- name    : GlobalTheory.ExportSeries.HarmInj.aeval_delta_unitri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:36.346094+00:00
 -- url     : https://prove2.me/theorems/69982f77-7a46-59fc-b7bb-3e2df1d9e272

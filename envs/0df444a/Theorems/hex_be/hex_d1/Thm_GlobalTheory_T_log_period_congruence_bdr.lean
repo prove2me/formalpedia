@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d1.Thm_GlobalTheory_T_log_period_congruence_bdr
 -- name    : GlobalTheory.T.log_period_congruence_bdr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:09.93611+00:00
 -- url     : https://prove2.me/theorems/bed18069-d15c-5448-be59-a3f5fb9be2c4

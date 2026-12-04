@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d4.Thm_LefebvreLemmas_graph_tree_leaf_count
 -- name    : LefebvreLemmas.graph_tree_leaf_count
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.53209+00:00
 -- url     : https://prove2.me/theorems/ecd43a8d-1d26-5056-9f1e-8dcc75eb5818

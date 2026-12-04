@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_09.Thm_GlobalTheory_JoinArrows_weil_arrow_transport
 -- name    : GlobalTheory.JoinArrows.weil_arrow_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:36.804494+00:00
 -- url     : https://prove2.me/theorems/d609a1eb-5d07-5ade-808b-8e85710d7d45

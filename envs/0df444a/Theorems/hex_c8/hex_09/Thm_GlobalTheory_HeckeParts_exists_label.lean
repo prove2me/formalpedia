@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_09.Thm_GlobalTheory_HeckeParts_exists_label
 -- name    : GlobalTheory.HeckeParts.exists_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:41:10.836158+00:00
 -- url     : https://prove2.me/theorems/c809b891-5aee-5903-9b30-25e53321658a

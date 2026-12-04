@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_02.Thm_Formalism_L2_SG_Pf_FCount_toR_one
 -- name    : Formalism.L2.SG.Pf.FCount.toR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:48.714272+00:00
 -- url     : https://prove2.me/theorems/5f02d43d-f2e9-56db-831c-7f2b234c6974

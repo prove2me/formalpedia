@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_60.Thm_Formalism_MainStatements_RowRest_lamB_pos
 -- name    : Formalism.MainStatements.RowRest.lamB_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:17:22.274702+00:00
 -- url     : https://prove2.me/theorems/13605c2e-577e-58bc-8ca2-78019acd5a47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a4.Thm_GlobalTheory_ChartLink_link
 -- name    : GlobalTheory.ChartLink.link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:12:43.570744+00:00
 -- url     : https://prove2.me/theorems/84a4484b-e29c-5fb8-8d10-5b87b2d7fec8

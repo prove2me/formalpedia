@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_41.Thm_GlobalTheory_T_cmModuli_consequence_of_abelianSchemeLaws
 -- name    : GlobalTheory.T.cmModuli_consequence_of_abelianSchemeLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:06:30.826149+00:00
 -- url     : https://prove2.me/theorems/db41557b-1b20-5fb8-bc3e-8655bb9b3ae8

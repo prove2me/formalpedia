@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_dd.Thm_GlobalTheory_IntegralPull_dual_comp
 -- name    : GlobalTheory.IntegralPull.dual_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:43.683557+00:00
 -- url     : https://prove2.me/theorems/9fddee79-6a6c-5b11-827d-ee155615980e

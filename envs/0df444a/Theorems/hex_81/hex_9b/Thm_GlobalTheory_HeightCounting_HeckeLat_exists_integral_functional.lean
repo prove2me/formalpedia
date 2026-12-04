@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9b.Thm_GlobalTheory_HeightCounting_HeckeLat_exists_integral_functional
 -- name    : GlobalTheory.HeightCounting.HeckeLat.exists_integral_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:47.808495+00:00
 -- url     : https://prove2.me/theorems/819b5607-9099-58f7-b509-08ff0b5ef223

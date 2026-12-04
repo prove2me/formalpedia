@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ac.Thm_GlobalTheory_InertUmaxInt_compAt_mem_tensInt
 -- name    : GlobalTheory.InertUmaxInt.compAt_mem_tensInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:42.910104+00:00
 -- url     : https://prove2.me/theorems/e3ac06dd-e97e-5f7e-a124-2f172068f33a

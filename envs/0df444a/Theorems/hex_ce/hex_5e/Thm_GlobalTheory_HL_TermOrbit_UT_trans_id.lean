@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5e.Thm_GlobalTheory_HL_TermOrbit_UT_trans_id
 -- name    : GlobalTheory.HL.TermOrbit.UT.trans_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:23.902381+00:00
 -- url     : https://prove2.me/theorems/ce5e59c2-99d7-51b0-9d78-fc2e4de23ea7

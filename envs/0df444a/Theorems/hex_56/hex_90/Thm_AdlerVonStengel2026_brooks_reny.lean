@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_90.Thm_AdlerVonStengel2026_brooks_reny
 -- name    : AdlerVonStengel2026.brooks_reny
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:39:15.199898+00:00
 -- url     : https://prove2.me/theorems/56901a93-2016-5741-a4c9-d8759af21767

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d9.Thm_GlobalTheory_LvT_Built_IntPPass_ev_smul
 -- name    : GlobalTheory.LvT.Built.IntPPass.ev_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:22.668011+00:00
 -- url     : https://prove2.me/theorems/63d9b7a3-e962-5b60-8a89-d0d39c880b74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_37.Thm_GlobalTheory_ZH_WeightBound_support
 -- name    : GlobalTheory.ZH.WeightBound.support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:16.507619+00:00
 -- url     : https://prove2.me/theorems/db370a8d-2e7e-5caf-bec4-c978eb43fe89

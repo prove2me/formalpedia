@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_55.Thm_GroundTheory_Global_CyclotomicSymbol_ideleSymbol_diagonal_eq_one_of_isCyclotomicExtension_singleton
 -- name    : GroundTheory.Global.CyclotomicSymbol.ideleSymbol_diagonal_eq_one_of_isCyclotomicExtension_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:15.566406+00:00
 -- url     : https://prove2.me/theorems/00554031-d5c1-59f1-a516-c7bf832f0fec

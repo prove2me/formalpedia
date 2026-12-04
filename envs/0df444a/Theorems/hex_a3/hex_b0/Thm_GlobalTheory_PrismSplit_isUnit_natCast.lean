@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b0.Thm_GlobalTheory_PrismSplit_isUnit_natCast
 -- name    : GlobalTheory.PrismSplit.isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:57.25248+00:00
 -- url     : https://prove2.me/theorems/a3b0612d-5d1d-5eac-aef7-f7824dcc0f46

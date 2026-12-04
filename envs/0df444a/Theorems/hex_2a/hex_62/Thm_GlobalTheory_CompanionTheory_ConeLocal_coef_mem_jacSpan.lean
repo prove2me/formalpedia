@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_62.Thm_GlobalTheory_CompanionTheory_ConeLocal_coef_mem_jacSpan
 -- name    : GlobalTheory.CompanionTheory.ConeLocal.coef_mem_jacSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:08.468149+00:00
 -- url     : https://prove2.me/theorems/2a6276cb-4e99-52c6-9ab5-7b834e7d3f36

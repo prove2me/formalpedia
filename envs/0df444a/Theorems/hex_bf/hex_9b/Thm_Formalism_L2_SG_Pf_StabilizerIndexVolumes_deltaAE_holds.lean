@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9b.Thm_Formalism_L2_SG_Pf_StabilizerIndexVolumes_deltaAE_holds
 -- name    : Formalism.L2.SG.Pf.StabilizerIndexVolumes.deltaAE_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:45:16.579623+00:00
 -- url     : https://prove2.me/theorems/bf9be4e5-1e5f-5eb0-9840-3c36c0b1a433

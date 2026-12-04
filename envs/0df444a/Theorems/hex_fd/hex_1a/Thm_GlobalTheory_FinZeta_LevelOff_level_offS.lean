@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1a.Thm_GlobalTheory_FinZeta_LevelOff_level_offS
 -- name    : GlobalTheory.FinZeta.LevelOff.level_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:21:39.676337+00:00
 -- url     : https://prove2.me/theorems/fd1a7fc9-e6d2-56fd-bf58-bfc0cea6c0d5

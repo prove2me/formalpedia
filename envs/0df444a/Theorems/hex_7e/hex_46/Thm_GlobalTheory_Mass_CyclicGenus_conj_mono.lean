@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_46.Thm_GlobalTheory_Mass_CyclicGenus_conj_mono
 -- name    : GlobalTheory.Mass.CyclicGenus.conj_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:52.197373+00:00
 -- url     : https://prove2.me/theorems/7e46d009-ca65-5654-b798-fe24c9edf559

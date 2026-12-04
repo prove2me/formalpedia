@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4a.Thm_GlobalTheory_ColumnNormCompare_mem_tops_rec
 -- name    : GlobalTheory.ColumnNormCompare.mem_tops_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:26.730684+00:00
 -- url     : https://prove2.me/theorems/3e4a3f35-b3c1-5b49-9f64-de4437e9fa50

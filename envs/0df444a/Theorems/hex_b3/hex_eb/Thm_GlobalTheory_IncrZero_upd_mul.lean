@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_eb.Thm_GlobalTheory_IncrZero_upd_mul
 -- name    : GlobalTheory.IncrZero.upd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:00.135536+00:00
 -- url     : https://prove2.me/theorems/b3eb4657-3224-5a79-9c64-f10b6dee02a0

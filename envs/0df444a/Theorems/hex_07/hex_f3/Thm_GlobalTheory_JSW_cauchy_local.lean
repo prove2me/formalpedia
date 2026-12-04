@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f3.Thm_GlobalTheory_JSW_cauchy_local
 -- name    : GlobalTheory.JSW.cauchy_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:14.72643+00:00
 -- url     : https://prove2.me/theorems/07f39f36-810f-52e2-8081-369fdb70cd64

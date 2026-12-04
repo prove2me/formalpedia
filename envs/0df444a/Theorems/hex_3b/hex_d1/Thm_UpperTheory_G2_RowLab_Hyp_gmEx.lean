@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d1.Thm_UpperTheory_G2_RowLab_Hyp_gmEx
 -- name    : UpperTheory.G2.RowLab.Hyp.gmEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:10:34.186541+00:00
 -- url     : https://prove2.me/theorems/3bd168c1-8466-5fc5-ab2d-15fb6f7fa3bd

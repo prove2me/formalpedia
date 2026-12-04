@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c1.Thm_Formalism_L2_KerInert_weakApprox_of
 -- name    : Formalism.L2.KerInert.weakApprox_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:18:37.768481+00:00
 -- url     : https://prove2.me/theorems/51c13c1e-423a-5855-897e-862221376dcc

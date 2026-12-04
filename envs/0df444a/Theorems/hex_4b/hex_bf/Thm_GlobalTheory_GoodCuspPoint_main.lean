@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_GlobalTheory_GoodCuspPoint_main
 -- name    : GlobalTheory.GoodCuspPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:03:08.705125+00:00
 -- url     : https://prove2.me/theorems/4bbfb581-9968-5ae3-bbd9-2683dce9e46f

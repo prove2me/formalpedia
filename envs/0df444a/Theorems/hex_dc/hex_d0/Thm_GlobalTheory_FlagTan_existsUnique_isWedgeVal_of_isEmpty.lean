@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d0.Thm_GlobalTheory_FlagTan_existsUnique_isWedgeVal_of_isEmpty
 -- name    : GlobalTheory.FlagTan.existsUnique_isWedgeVal_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:07:35.720703+00:00
 -- url     : https://prove2.me/theorems/dcd0c777-cd08-588c-8c01-2f1e80a368d0

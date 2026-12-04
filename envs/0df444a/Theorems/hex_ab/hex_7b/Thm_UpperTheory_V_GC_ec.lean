@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7b.Thm_UpperTheory_V_GC_ec
 -- name    : UpperTheory.V.GC.ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:40.455695+00:00
 -- url     : https://prove2.me/theorems/ab7b898d-afc4-588b-b148-d1b5382cd87a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_44.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_dZ_exponential_character
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.dZ_exponential_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:20:57.026421+00:00
 -- url     : https://prove2.me/theorems/cb44c0da-0eda-54af-ac4e-fdd89f740f93

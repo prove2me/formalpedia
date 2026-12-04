@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_GlobalTheory_MapNMul_cc_subst
 -- name    : GlobalTheory.MapNMul.cc_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:37.612673+00:00
 -- url     : https://prove2.me/theorems/153a20fc-9541-5b8b-bef8-c2f946c8bdb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c8.Thm_GlobalTheory_IncrZero_triM_mul_swpM
 -- name    : GlobalTheory.IncrZero.triM_mul_swpM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:07.890044+00:00
 -- url     : https://prove2.me/theorems/b8c84880-9dad-52f6-92e6-35e676e187d9

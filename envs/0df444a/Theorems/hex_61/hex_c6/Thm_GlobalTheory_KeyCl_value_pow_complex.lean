@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c6.Thm_GlobalTheory_KeyCl_value_pow_complex
 -- name    : GlobalTheory.KeyCl.value_pow_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:32.652739+00:00
 -- url     : https://prove2.me/theorems/61c6eeff-035d-5026-b4d4-b86db75d4adb

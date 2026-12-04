@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_PowFibre_exists_pow_pullback
 -- name    : GlobalTheory.PowFibre.exists_pow_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:49:43.256334+00:00
 -- url     : https://prove2.me/theorems/8c194cad-33b8-5d08-94cd-bdb3ff4dd8fe

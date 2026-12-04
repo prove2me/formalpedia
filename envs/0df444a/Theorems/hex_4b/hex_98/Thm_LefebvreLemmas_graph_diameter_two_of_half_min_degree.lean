@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_98.Thm_LefebvreLemmas_graph_diameter_two_of_half_min_degree
 -- name    : LefebvreLemmas.graph_diameter_two_of_half_min_degree
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:47.163461+00:00
 -- url     : https://prove2.me/theorems/4b98de12-c6e6-53a9-bc74-cbd8f08ee1a1

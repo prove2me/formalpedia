@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ab.Thm_GlobalTheory_IotaLocA_xi_mem
 -- name    : GlobalTheory.IotaLocA.xi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:08.796049+00:00
 -- url     : https://prove2.me/theorems/f0abaa4f-cba3-5e18-94b2-e6f1b2af4be8

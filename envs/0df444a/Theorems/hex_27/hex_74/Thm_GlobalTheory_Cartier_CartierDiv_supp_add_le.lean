@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_74.Thm_GlobalTheory_Cartier_CartierDiv_supp_add_le
 -- name    : GlobalTheory.Cartier.CartierDiv.supp_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:11.276798+00:00
 -- url     : https://prove2.me/theorems/2774e76d-6194-504c-ad5c-3136f81d52ba

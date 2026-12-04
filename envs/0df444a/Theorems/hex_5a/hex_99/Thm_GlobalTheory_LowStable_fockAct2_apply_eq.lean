@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_99.Thm_GlobalTheory_LowStable_fockAct2_apply_eq
 -- name    : GlobalTheory.LowStable.fockAct2_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:44.854877+00:00
 -- url     : https://prove2.me/theorems/5a99d6ee-56a5-581f-a027-50275034fca0

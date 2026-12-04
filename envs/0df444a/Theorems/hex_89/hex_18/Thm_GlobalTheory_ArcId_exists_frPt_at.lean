@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_18.Thm_GlobalTheory_ArcId_exists_frPt_at
 -- name    : GlobalTheory.ArcId.exists_frPt_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:50:05.710537+00:00
 -- url     : https://prove2.me/theorems/89182736-2f28-544d-b1cd-9a407026bacb

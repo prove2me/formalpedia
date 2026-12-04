@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_db.Thm_GlobalTheory_HL_LocalMove_main
 -- name    : GlobalTheory.HL.LocalMove.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:39.023606+00:00
 -- url     : https://prove2.me/theorems/4adb79b8-a7e6-5ae4-a826-82e29b401a69

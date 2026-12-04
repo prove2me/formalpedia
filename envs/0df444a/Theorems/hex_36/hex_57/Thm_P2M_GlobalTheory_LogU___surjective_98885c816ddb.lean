@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_57.Thm_P2M_GlobalTheory_LogU___surjective_98885c816ddb
 -- name    : P2M_GlobalTheory_LogU___surjective_98885c816ddb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:01:45.220478+00:00
 -- url     : https://prove2.me/theorems/36570ab6-2c05-5000-834c-e92e22c5f504

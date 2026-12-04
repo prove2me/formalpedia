@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7b.Thm_GlobalTheory_finite_torsion_special_fibre_of_unif
 -- name    : GlobalTheory.finite_torsion_special_fibre_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:33.06372+00:00
 -- url     : https://prove2.me/theorems/6e7b5ae2-4f7b-5aaf-9100-6956754bcb52

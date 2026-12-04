@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_49.Thm_GlobalTheory_BigOn_isTup_reScal
 -- name    : GlobalTheory.BigOn.isTup_reScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:39:13.550192+00:00
 -- url     : https://prove2.me/theorems/37490cbb-054e-5ae2-b45d-94275b99c99e

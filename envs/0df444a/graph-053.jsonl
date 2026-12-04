@@ -85171,9 +85171,9 @@
 {"parent": "unitary_approximation_finite", "child": "PI.UnitaryApproxFinWork.unitaryApproxFin_of", "via": ["solution"]}
 {"parent": "unitary_approximation_finite", "child": "PI.UnitaryApproxFinWork.unitary_scalars", "via": ["solution"]}
 {"parent": "unitary_approximation_finite", "child": "PI.UnitaryApproxFinWork.weak_approximation_finite_unitary", "via": ["solution"]}
-{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UnitaryClassMassHermitian", "via": ["statement"]}
-{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_UJClassMassAlt", "via": ["statement"]}
-{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass", "via": ["statement"]}
+{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UnitaryClassMassHermitian", "via": ["solution", "statement"]}
+{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_UJClassMassAlt", "via": ["solution", "statement"]}
+{"parent": "unitary_class_mass_hermitian", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass", "via": ["solution", "statement"]}
 {"parent": "unitary_class_set_finite", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UJClassFin", "via": ["solution", "statement"]}
 {"parent": "unitary_class_set_finite", "child": "Formalism_PeriodIntegrals_UJClassFin", "via": ["solution", "statement"]}
 {"parent": "unitary_class_set_finite", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_AdelicBounds", "via": ["solution", "statement"]}
@@ -87003,13 +87003,13 @@
 {"parent": "Formalism.MainNotions.WeightDegreeSizes.Eval_off", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScalarColsMinor.sum_perm_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_AntisymProdEqSumQuantumMinor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScalarColsMinor.sum_perm_eq", "child": "Development_AbelianVarietyTheory_Definitions_Jets_BasicLiftAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_PluckerCoord", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_ModelPushforwardFibreDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_SameGenericSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_TrivFlagMod", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsBundles", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FieldExtensionIntersectionInvariance", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_FlagMinor", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_PluckerCoord", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_ModelPushforwardFibreDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_SameGenericSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_TrivFlagMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsBundles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FieldExtensionIntersectionInvariance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.field_extension_intersection_invariance", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_FlagMinor", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.MC.mem_Nl_of", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_IndepOfSpan", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.MC.mem_Nl_of", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalizationQuotientSeparatedDvd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.MC.mem_Nl_of", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_ConstantCoeffQZeroEqP", "via": ["solution", "statement"]}
@@ -90696,28 +90696,28 @@
 {"parent": "GlobalTheory.T.flag_model_base_projection_points", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.flag_model_base_projection_points", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.Close.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MapAevalNab", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MapAevalNab", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.PolarCount.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.SenAdd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelObjAndAbcStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelObjAndAbcStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.AbelianStatement.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PowerMembershipInertiaEigenvalues.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.LatticeComap.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.Models.PolarBound.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.Sat.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPhiGammaModelExtensionCocyclePairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ResBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPhiGammaModelExtensionCocyclePairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.GmultAdd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SmulAddStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedPhiGammaModelSenWeightCountStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemCoboundariesOfHerrPairCoboundaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SmulAddStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedPhiGammaModelSenWeightCountStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemCoboundariesOfHerrPairCoboundaryStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.CloseTw.main", "via": ["statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.PolarKernel.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDims", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLargestModelStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleCocyclesCardLeSumDims", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLargestModelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.QuotShift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardCocyclesIndependentModCoboundariesLeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Models.AdmBound.main", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardCocyclesIndependentModCoboundariesLeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Models.AdmBound.main", "child": "GlobalTheory.PhiGam.Gauge.main", "via": ["statement"]}
 {"parent": "LateralTheory.DivDb.GenSpecProof.GenSpec_of", "child": "Development_EtaleCohomology_DivisorCycles_GenSpecProof", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.DivDb.GenSpecProof.GenSpec_of", "child": "Development_EtaleCohomology_DivisorCycles_CycleCount", "via": ["solution", "statement"]}

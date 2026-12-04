@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d0.Thm_GlobalTheory_ZH_exists_parAt
 -- name    : GlobalTheory.ZH.exists_parAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:42:54.728527+00:00
 -- url     : https://prove2.me/theorems/cad02fa7-4992-596b-ae4c-bb71fb6ebc4f

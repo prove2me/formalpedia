@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_68.Thm_GlobalTheory_TraceLattice_detOneOn_of_pins
 -- name    : GlobalTheory.TraceLattice.detOneOn_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:22:51.140917+00:00
 -- url     : https://prove2.me/theorems/a3682ff2-fcf0-556a-9718-06e301f3626b

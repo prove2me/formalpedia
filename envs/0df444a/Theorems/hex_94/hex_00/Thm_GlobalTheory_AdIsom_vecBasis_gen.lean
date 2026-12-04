@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_00.Thm_GlobalTheory_AdIsom_vecBasis_gen
 -- name    : GlobalTheory.AdIsom.vecBasis_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:50.634959+00:00
 -- url     : https://prove2.me/theorems/9400053c-7e05-508e-9e59-f55039e9e014

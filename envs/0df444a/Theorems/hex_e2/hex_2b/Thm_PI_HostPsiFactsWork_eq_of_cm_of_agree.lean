@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2b.Thm_PI_HostPsiFactsWork_eq_of_cm_of_agree
 -- name    : PI.HostPsiFactsWork.eq_of_cm_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:30:25.965636+00:00
 -- url     : https://prove2.me/theorems/e22bd7ae-af9b-4f64-b2ed-b01255b3a7dd

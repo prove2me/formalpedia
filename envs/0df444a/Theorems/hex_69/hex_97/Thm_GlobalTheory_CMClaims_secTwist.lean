@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_97.Thm_GlobalTheory_CMClaims_secTwist
 -- name    : GlobalTheory.CMClaims.secTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:57:12.393279+00:00
 -- url     : https://prove2.me/theorems/69974565-b425-5971-a6e9-8810133b40f1

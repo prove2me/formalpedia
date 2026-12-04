@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a3.Thm_GlobalTheory_HkUp_adjoint_apply_of_normal_eigen
 -- name    : GlobalTheory.HkUp.adjoint_apply_of_normal_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:28:40.325495+00:00
 -- url     : https://prove2.me/theorems/9ca32db1-2963-569d-9e73-a05066530112

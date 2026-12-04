@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.L2.KerInert.RepFrame.iter_rot
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T10:15:17.567577+00:00
+-- url     : https://prove2.me/submissions/00e6116c-1042-4493-ba08-5a457eeab74f
+
+import Definitions.hex_c1.hex_11.Def_Formalism_LocalToGlobal_InertKernelTheory_FrameLatMap
+import Definitions.hex_fc.hex_19.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_LocalLevelIsKOneAtT
+import Definitions.hex_86.hex_9c.Def_Formalism_LocalToGlobal_InertKernelTheory_StatementJets
+import Definitions.hex_d4.hex_df.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntBasis
+import Definitions.hex_ee.hex_83.Def_Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_RepFrame
+import Theorems.hex_6e.hex_54.Thm_Formalism_L2_KerInert_RepFrame_val_finRotate
+import Theorems.hex_16.hex_6f.Thm_Formalism_L2_G_Pend_dualT
+import Theorems.hex_69.hex_c9.Thm_Formalism_L2_G_Pend_mAt_mul
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.KerInert Formalism.L2.KerInert.RepFrame
+open Formalism.MainNotions.FormalGroupSystem Formalism.L2.Th1.D Formalism.L2.Th1.Top Formalism.L2.KerInert.K1
+open Formalism.L2.G.Pend (k0ToC wittFractionAlgebraCp Frm invF zOfX tw mAt rank_eq mAt_mul Pi Qi dualT)
+open Formalism.L2.Th1.CM (MaximalUnramifiedExtension)
+open NumberField Formalism.BasicNotions Formalism.MainNotions.TaylorLogMetric Formalism.L2.Ker
+namespace Formalism.L2.KerInert.RepFrame
+theorem _root_.solution {R : Type} (f : R → R) {n : ℕ} (w : R) (hfix : f^[n] w = w) (s : Fin n) :
+    f^[s.val + 1] w = f^[(finRotate n s).val] w := by
+  rw [val_finRotate]
+  split_ifs with h
+  · rw [h, hfix]; rfl
+  · rfl
+end Formalism.L2.KerInert.RepFrame

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_77.Thm_Formalism_MainNotions_Inhab_resCharW_conjW
 -- name    : Formalism.MainNotions.Inhab.resCharW_conjW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:49.043477+00:00
 -- url     : https://prove2.me/theorems/f277b87b-9186-5ea5-a8f0-cef283c35f21

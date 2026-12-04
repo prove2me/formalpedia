@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ce.Thm_GlobalTheory_NL_CompD_mu_sub
 -- name    : GlobalTheory.NL.CompD.mu_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:25.375739+00:00
 -- url     : https://prove2.me/theorems/49ced7ea-0fc0-53d2-943f-e0a5cf229533

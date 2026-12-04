@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9e.Thm_GlobalTheory_CompanionTheory_CrisCmp_main
 -- name    : GlobalTheory.CompanionTheory.CrisCmp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:08:44.54655+00:00
 -- url     : https://prove2.me/theorems/449e1aa4-f3a9-5584-8b91-88158bedfde6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_aa.Thm_GlobalTheory_InertHomIdx_mem_intMat
 -- name    : GlobalTheory.InertHomIdx.mem_intMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:53.515051+00:00
 -- url     : https://prove2.me/theorems/12aa1bf3-da08-5baf-8080-f98438d71785

@@ -1,10 +1,8 @@
 -- Prove2me | solution 4 for AvramDividend.Classical.avram_p4_f5_original_stopped_fatou_localisation_certificate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T08:18:42.306205+00:00
 -- url     : https://prove2.me/submissions/f6e5f668-f7b0-4dbf-9333-83a3d8bb9f81
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Theorems.hex_ef.hex_fd.Thm_AvramDividend_Classical_avram_p4_f6_original_cofinal_compact_ito_mean_budget_certificate

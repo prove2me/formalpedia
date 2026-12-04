@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_GlobalTheory_PerfdCompletion_exists_cycPerfd
 -- name    : GlobalTheory.PerfdCompletion.exists_cycPerfd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:08:52.540153+00:00
 -- url     : https://prove2.me/theorems/efb42b92-4716-5ad6-a8bf-fbc1fcaec00a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_71.Thm_GlobalTheory_IncrZero_upd_one
 -- name    : GlobalTheory.IncrZero.upd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:17.735909+00:00
 -- url     : https://prove2.me/theorems/f371119d-1cd2-51b2-af51-392c47a7e24a

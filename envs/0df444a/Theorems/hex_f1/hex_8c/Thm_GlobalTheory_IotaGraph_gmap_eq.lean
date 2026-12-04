@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8c.Thm_GlobalTheory_IotaGraph_gmap_eq
 -- name    : GlobalTheory.IotaGraph.gmap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:14.419164+00:00
 -- url     : https://prove2.me/theorems/f18c00d8-6716-5ddf-ba69-941935372a11

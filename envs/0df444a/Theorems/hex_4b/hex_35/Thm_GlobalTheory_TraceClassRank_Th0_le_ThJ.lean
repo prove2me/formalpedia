@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_35.Thm_GlobalTheory_TraceClassRank_Th0_le_ThJ
 -- name    : GlobalTheory.TraceClassRank.Th0_le_ThJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:43:12.680735+00:00
 -- url     : https://prove2.me/theorems/4b352b45-6df2-5fd1-a09a-131a4802038c

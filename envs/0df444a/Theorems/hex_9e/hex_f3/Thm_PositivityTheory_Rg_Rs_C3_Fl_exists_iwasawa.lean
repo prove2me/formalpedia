@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f3.Thm_PositivityTheory_Rg_Rs_C3_Fl_exists_iwasawa
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.exists_iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:38.217359+00:00
 -- url     : https://prove2.me/theorems/9ef3a4a3-0b1a-5847-a792-636b6b9654a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_67.Thm_GlobalTheory_InertLift_conj_lift
 -- name    : GlobalTheory.InertLift.conj_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:29.169397+00:00
 -- url     : https://prove2.me/theorems/6f678c48-eefa-5a14-ab06-3024e888d3ed

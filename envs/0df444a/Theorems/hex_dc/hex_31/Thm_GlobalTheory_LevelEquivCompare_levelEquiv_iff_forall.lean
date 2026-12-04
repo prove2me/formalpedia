@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_GlobalTheory_LevelEquivCompare_levelEquiv_iff_forall
 -- name    : GlobalTheory.LevelEquivCompare.levelEquiv_iff_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:56.020611+00:00
 -- url     : https://prove2.me/theorems/dc313d9b-80f6-5202-89b9-b35786ec9355

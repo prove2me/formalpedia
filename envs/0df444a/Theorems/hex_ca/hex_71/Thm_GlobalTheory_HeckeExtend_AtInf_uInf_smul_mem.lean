@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_71.Thm_GlobalTheory_HeckeExtend_AtInf_uInf_smul_mem
 -- name    : GlobalTheory.HeckeExtend.AtInf.uInf_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:42.926126+00:00
 -- url     : https://prove2.me/theorems/ca71d0cd-318f-5534-9fe6-485901444245

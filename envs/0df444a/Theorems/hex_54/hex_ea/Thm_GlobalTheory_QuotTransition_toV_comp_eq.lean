@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ea.Thm_GlobalTheory_QuotTransition_toV_comp_eq
 -- name    : GlobalTheory.QuotTransition.toV_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:35:00.161068+00:00
 -- url     : https://prove2.me/theorems/54eaa95b-9247-59af-8c56-a1852bc4040b

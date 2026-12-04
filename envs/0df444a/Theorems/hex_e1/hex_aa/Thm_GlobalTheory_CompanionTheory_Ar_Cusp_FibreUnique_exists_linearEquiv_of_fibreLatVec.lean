@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FibreUnique_exists_linearEquiv_of_fibreLatVec
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FibreUnique.exists_linearEquiv_of_fibreLatVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:09:09.550363+00:00
 -- url     : https://prove2.me/theorems/e1aabfc1-f422-57e1-a1b4-89ba7e29e38f

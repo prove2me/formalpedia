@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_49.Thm_GlobalTheory_LevelHecke_PairToLevel_unit_fun
 -- name    : GlobalTheory.LevelHecke.PairToLevel.unit_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:28.870522+00:00
 -- url     : https://prove2.me/theorems/4d4975fb-ea61-5e98-a046-9e6c91bab098

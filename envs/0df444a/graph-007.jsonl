@@ -62839,7 +62839,7 @@
 {"parent": "FeinbergPOMDP.Setwise.belief_laws", "child": "FeinbergPOMDP_Setwise_Model", "via": ["statement"]}
 {"parent": "FeinbergPOMDP.Setwise.dyadic_setwise", "child": "FeinbergPOMDP_Setwise_Model", "via": ["statement"]}
 {"parent": "FeinbergPOMDP.Setwise.example_4_1", "child": "FeinbergPOMDP_Setwise_Model", "via": ["solution", "statement"]}
-{"parent": "FeinbergPOMDP.Setwise.observation_setwise", "child": "FeinbergPOMDP_Setwise_Model", "via": ["statement"]}
+{"parent": "FeinbergPOMDP.Setwise.observation_setwise", "child": "FeinbergPOMDP_Setwise_Model", "via": ["solution", "statement"]}
 {"parent": "FeinbergPOMDP.Setwise.posterior_values", "child": "FeinbergPOMDP_Setwise_Model", "via": ["statement"]}
 {"parent": "FeinbergPOMDP.WStar.Supplement.theorem_3_1", "child": "FeinbergLiang_ACOE_MDP", "via": ["solution", "statement"]}
 {"parent": "FeinbergPOMDP.WStar.Supplement.theorem_3_1", "child": "FeinbergPOMDP_WStar_Model", "via": ["solution", "statement"]}

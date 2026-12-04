@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_64.Thm_GlobalTheory_T_ideal_count_under_extension
 -- name    : GlobalTheory.T.ideal_count_under_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:59.541427+00:00
 -- url     : https://prove2.me/theorems/5e64bc42-8406-573d-a179-e9c864ded533

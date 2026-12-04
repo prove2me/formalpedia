@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_24.Thm_GlobalTheory_HeckePointLaw_epsZero_eps
 -- name    : GlobalTheory.HeckePointLaw.epsZero_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:42.703481+00:00
 -- url     : https://prove2.me/theorems/d224420f-c0db-5486-8b46-754859ec3703

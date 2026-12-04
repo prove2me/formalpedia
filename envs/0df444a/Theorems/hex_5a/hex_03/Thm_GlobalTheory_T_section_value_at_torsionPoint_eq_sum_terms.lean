@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_03.Thm_GlobalTheory_T_section_value_at_torsionPoint_eq_sum_terms
 -- name    : GlobalTheory.T.section_value_at_torsionPoint_eq_sum_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:06:39.373602+00:00
 -- url     : https://prove2.me/theorems/5a032934-179b-5271-b5ae-75e778859387

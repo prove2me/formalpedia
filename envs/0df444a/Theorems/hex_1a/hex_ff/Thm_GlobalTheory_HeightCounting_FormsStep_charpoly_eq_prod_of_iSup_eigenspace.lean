@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_GlobalTheory_HeightCounting_FormsStep_charpoly_eq_prod_of_iSup_eigenspace
 -- name    : GlobalTheory.HeightCounting.FormsStep.charpoly_eq_prod_of_iSup_eigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:42:07.940723+00:00
 -- url     : https://prove2.me/theorems/1aff6106-35f9-590a-af03-681d9545da79

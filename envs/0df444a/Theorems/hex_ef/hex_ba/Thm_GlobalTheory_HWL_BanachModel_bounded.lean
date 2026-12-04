@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ba.Thm_GlobalTheory_HWL_BanachModel_bounded
 -- name    : GlobalTheory.HWL.BanachModel.bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:08:24.281482+00:00
 -- url     : https://prove2.me/theorems/efba8a5e-4336-5ff7-aec0-58547de3e995

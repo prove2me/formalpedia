@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fe.Thm_GlobalTheory_frame_complement_change_of_basis
 -- name    : GlobalTheory.frame_complement_change_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:47:10.349849+00:00
 -- url     : https://prove2.me/theorems/b6fef0e2-822d-41a3-8051-b6b33ca0eae9

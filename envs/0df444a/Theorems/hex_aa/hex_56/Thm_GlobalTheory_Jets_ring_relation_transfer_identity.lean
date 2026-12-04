@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_56.Thm_GlobalTheory_Jets_ring_relation_transfer_identity
 -- name    : GlobalTheory.Jets.ring_relation_transfer_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:46.876656+00:00
 -- url     : https://prove2.me/theorems/aa561095-9812-5b41-af96-94fdc8867f3b

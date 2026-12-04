@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_86.Thm_GlobalTheory_StepTwo_StartInd_unrAt_eq_top
 -- name    : GlobalTheory.StepTwo.StartInd.unrAt_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:45:07.215723+00:00
 -- url     : https://prove2.me/theorems/8f86e204-4e0f-5627-876d-2b3923313040

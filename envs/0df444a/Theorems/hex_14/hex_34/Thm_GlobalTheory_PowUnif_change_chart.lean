@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_34.Thm_GlobalTheory_PowUnif_change_chart
 -- name    : GlobalTheory.PowUnif.change_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:50:55.887483+00:00
 -- url     : https://prove2.me/theorems/143456a0-15c8-5ef8-b31e-7fad8f22c8a9

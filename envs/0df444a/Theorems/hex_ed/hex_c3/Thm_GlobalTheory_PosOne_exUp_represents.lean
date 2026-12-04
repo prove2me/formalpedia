@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c3.Thm_GlobalTheory_PosOne_exUp_represents
 -- name    : GlobalTheory.PosOne.exUp_represents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:39.119023+00:00
 -- url     : https://prove2.me/theorems/edc37c3f-d076-5ce4-83eb-90d8053b4c34

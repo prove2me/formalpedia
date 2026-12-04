@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_43.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_wdRep_iso_of_equiv
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.wdRep_iso_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:42:16.133382+00:00
 -- url     : https://prove2.me/theorems/a543e612-221b-51b8-a4df-2199c7f26343

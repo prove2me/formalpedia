@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2e.Thm_GlobalTheory_FunObj_GivenAdm_chi_condLE
 -- name    : GlobalTheory.FunObj.GivenAdm.chi_condLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:25:09.808303+00:00
 -- url     : https://prove2.me/theorems/5e2e9f10-46d7-5844-9000-34663ac3d77a

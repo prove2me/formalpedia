@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_18.Thm_GlobalTheory_LieEigenspaceFinrank_lie_type_of_unif
 -- name    : GlobalTheory.LieEigenspaceFinrank.lie_type_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:31:41.732495+00:00
 -- url     : https://prove2.me/theorems/69183f3b-110f-51e8-a270-fc937637994b

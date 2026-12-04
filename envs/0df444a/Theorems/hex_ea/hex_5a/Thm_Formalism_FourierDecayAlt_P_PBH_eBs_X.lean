@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5a.Thm_Formalism_FourierDecayAlt_P_PBH_eBs_X
 -- name    : Formalism.FourierDecayAlt.P.PBH.eBs_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:13:38.116078+00:00
 -- url     : https://prove2.me/theorems/ea5af4f5-a5dd-5c10-ad02-7c5afef91fd5

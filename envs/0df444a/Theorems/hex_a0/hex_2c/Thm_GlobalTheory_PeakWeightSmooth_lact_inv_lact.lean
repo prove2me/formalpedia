@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2c.Thm_GlobalTheory_PeakWeightSmooth_lact_inv_lact
 -- name    : GlobalTheory.PeakWeightSmooth.lact_inv_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:12.537545+00:00
 -- url     : https://prove2.me/theorems/a02cc338-1ad7-51c4-ad7d-059226c44b2c

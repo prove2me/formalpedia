@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b0.Thm_GlobalTheory_T_exists_torsionPoint_unit_value_primitive_integral_family
 -- name    : GlobalTheory.T.exists_torsionPoint_unit_value_primitive_integral_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:47.217559+00:00
 -- url     : https://prove2.me/theorems/24b0676f-0209-5346-bd05-dcb5c41a1399

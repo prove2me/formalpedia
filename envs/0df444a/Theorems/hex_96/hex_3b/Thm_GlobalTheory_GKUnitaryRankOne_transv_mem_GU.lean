@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3b.Thm_GlobalTheory_GKUnitaryRankOne_transv_mem_GU
 -- name    : GlobalTheory.GKUnitaryRankOne.transv_mem_GU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:56:09.9269+00:00
 -- url     : https://prove2.me/theorems/963b0138-7d3d-57f5-972d-6af50a72a6a1

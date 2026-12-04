@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_GlobalTheory_HkIntegral_PairBC_exists_isBC_and_isPair_iff
 -- name    : GlobalTheory.HkIntegral.PairBC.exists_isBC_and_isPair_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:56:14.167152+00:00
 -- url     : https://prove2.me/theorems/c8155ee4-d4a9-5e9e-b571-b7538e3202d1

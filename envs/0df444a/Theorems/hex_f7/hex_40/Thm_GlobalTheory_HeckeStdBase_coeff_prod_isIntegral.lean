@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_40.Thm_GlobalTheory_HeckeStdBase_coeff_prod_isIntegral
 -- name    : GlobalTheory.HeckeStdBase.coeff_prod_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:29:51.859178+00:00
 -- url     : https://prove2.me/theorems/f7405a60-78fe-52f1-ab9e-474917c29d17

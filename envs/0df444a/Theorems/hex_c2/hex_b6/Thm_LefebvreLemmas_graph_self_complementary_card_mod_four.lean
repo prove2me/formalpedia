@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b6.Thm_LefebvreLemmas_graph_self_complementary_card_mod_four
 -- name    : LefebvreLemmas.graph_self_complementary_card_mod_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:45.358487+00:00
 -- url     : https://prove2.me/theorems/c2b6dbdf-e3a6-561c-9a7c-a177e148c5fb

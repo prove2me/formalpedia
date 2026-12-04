@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_09.Thm_GlobalTheory_HeightCounting_FormsStep_psiUT_eq_thSide
 -- name    : GlobalTheory.HeightCounting.FormsStep.psiUT_eq_thSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:04.281734+00:00
 -- url     : https://prove2.me/theorems/3509c4b3-6fa2-583c-93a3-fd23fd9da35c

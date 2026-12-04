@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b3.Thm_GlobalTheory_NonDomVanish_famU_map
 -- name    : GlobalTheory.NonDomVanish.famU_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:42.804478+00:00
 -- url     : https://prove2.me/theorems/59b355f3-f468-5e14-a47b-e8c0d0aaea9f

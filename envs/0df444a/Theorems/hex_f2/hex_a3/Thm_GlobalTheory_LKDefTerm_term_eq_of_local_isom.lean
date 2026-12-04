@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a3.Thm_GlobalTheory_LKDefTerm_term_eq_of_local_isom
 -- name    : GlobalTheory.LKDefTerm.term_eq_of_local_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:32:28.303759+00:00
 -- url     : https://prove2.me/theorems/f2a3bba9-1f47-5225-8dcf-4195ce3033a7

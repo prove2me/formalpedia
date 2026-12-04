@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_GlobalTheory_T_weightSpace_values_integralTorsion_bound_shortestVector
 -- name    : GlobalTheory.T.weightSpace_values_integralTorsion_bound_shortestVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:47:17.871878+00:00
 -- url     : https://prove2.me/theorems/3147f913-62e7-5970-b160-89f79a89ca0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_01.Thm_Formalism_L2_SG_NGCut_NormalIntegrality_NmlInt_holds
 -- name    : Formalism.L2.SG.NGCut.NormalIntegrality.NmlInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:18:55.144394+00:00
 -- url     : https://prove2.me/theorems/5401786e-2abb-5c5c-8f8c-0fdcf29883f6

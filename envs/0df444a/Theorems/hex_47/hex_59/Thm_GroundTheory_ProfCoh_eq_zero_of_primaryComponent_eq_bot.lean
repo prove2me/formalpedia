@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_59.Thm_GroundTheory_ProfCoh_eq_zero_of_primaryComponent_eq_bot
 -- name    : GroundTheory.ProfCoh.eq_zero_of_primaryComponent_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:49:16.430165+00:00
 -- url     : https://prove2.me/theorems/47591baa-e370-513b-977d-c63be2d028f5

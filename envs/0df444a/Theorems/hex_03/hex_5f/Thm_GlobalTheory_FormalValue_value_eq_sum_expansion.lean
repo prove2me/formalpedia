@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5f.Thm_GlobalTheory_FormalValue_value_eq_sum_expansion
 -- name    : GlobalTheory.FormalValue.value_eq_sum_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:45:48.907848+00:00
 -- url     : https://prove2.me/theorems/035f6fb4-df36-54e1-b628-dc2e2bf7a66f

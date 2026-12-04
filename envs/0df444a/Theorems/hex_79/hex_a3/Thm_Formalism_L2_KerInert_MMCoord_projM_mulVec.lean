@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a3.Thm_Formalism_L2_KerInert_MMCoord_projM_mulVec
 -- name    : Formalism.L2.KerInert.MMCoord.projM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:49.548866+00:00
 -- url     : https://prove2.me/theorems/79a35a3f-7b8e-5b6d-9ed0-651871e4d70e

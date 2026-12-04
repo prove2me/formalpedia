@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3c.Thm_GlobalTheory_EtC_hInv_of_directed_union
 -- name    : GlobalTheory.EtC.hInv_of_directed_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:16.498908+00:00
 -- url     : https://prove2.me/theorems/e73c9583-8d62-5707-8e3f-4c08c663506e

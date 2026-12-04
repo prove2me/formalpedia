@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3f.Thm_GlobalTheory_DefTransfer_LatMove_mem_hat_colLat_iff
 -- name    : GlobalTheory.DefTransfer.LatMove.mem_hat_colLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:38:43.807393+00:00
 -- url     : https://prove2.me/theorems/593fbb14-f60f-5d92-add3-aff9ac152021

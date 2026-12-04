@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_70.Thm_Formalism_FourierDecayAlt_P_CutSH_inC_seed
 -- name    : Formalism.FourierDecayAlt.P.CutSH.inC_seed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:10:58.641153+00:00
 -- url     : https://prove2.me/theorems/43701c94-7521-5f47-a675-30659af828ff

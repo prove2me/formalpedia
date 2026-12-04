@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f3.Thm_GlobalTheory_PrincipalSections_finrank_secM_le_one
 -- name    : GlobalTheory.PrincipalSections.finrank_secM_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:48:44.735416+00:00
 -- url     : https://prove2.me/theorems/0ff3916d-ce9b-5dd2-9f2c-e62e8e32d61d

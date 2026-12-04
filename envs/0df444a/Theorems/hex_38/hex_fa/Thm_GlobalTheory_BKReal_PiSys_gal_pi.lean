@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_GlobalTheory_BKReal_PiSys_gal_pi
 -- name    : GlobalTheory.BKReal.PiSys.gal_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:38:49.678103+00:00
 -- url     : https://prove2.me/theorems/38fa025e-c837-5607-8301-0f0bc2f41333

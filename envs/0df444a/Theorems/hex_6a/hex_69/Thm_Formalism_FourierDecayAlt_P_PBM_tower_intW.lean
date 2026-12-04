@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_69.Thm_Formalism_FourierDecayAlt_P_PBM_tower_intW
 -- name    : Formalism.FourierDecayAlt.P.PBM.tower_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:26:19.043133+00:00
 -- url     : https://prove2.me/theorems/6a6924ff-5542-5b97-9fd7-89327c8b1877

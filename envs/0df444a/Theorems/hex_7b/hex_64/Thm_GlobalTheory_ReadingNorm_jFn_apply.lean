@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_64.Thm_GlobalTheory_ReadingNorm_jFn_apply
 -- name    : GlobalTheory.ReadingNorm.jFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:50.921683+00:00
 -- url     : https://prove2.me/theorems/7b64b2ba-a6eb-5667-abfe-2d96fb9ac0a5

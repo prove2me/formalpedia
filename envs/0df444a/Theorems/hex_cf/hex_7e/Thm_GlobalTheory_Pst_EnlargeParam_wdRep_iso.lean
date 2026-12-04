@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7e.Thm_GlobalTheory_Pst_EnlargeParam_wdRep_iso
 -- name    : GlobalTheory.Pst.EnlargeParam.wdRep_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:33:08.759027+00:00
 -- url     : https://prove2.me/theorems/cf7ee07e-0768-526c-888b-65c76287c529

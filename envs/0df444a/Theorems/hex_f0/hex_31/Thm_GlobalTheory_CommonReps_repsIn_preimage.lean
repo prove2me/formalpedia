@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_31.Thm_GlobalTheory_CommonReps_repsIn_preimage
 -- name    : GlobalTheory.CommonReps.repsIn_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:13:04.482361+00:00
 -- url     : https://prove2.me/theorems/f031b76c-a786-5448-8878-2dd2b923c509

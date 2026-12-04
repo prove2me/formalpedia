@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2a.Thm_GlobalTheory_FibreUnif_weil_eq_of_grpPullback
 -- name    : GlobalTheory.FibreUnif.weil_eq_of_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T13:24:58.710846+00:00
 -- url     : https://prove2.me/theorems/842aa3fc-88ea-498e-b1a6-f979c38dca77

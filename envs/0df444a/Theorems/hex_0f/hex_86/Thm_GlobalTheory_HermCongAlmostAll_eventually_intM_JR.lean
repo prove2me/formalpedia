@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_86.Thm_GlobalTheory_HermCongAlmostAll_eventually_intM_JR
 -- name    : GlobalTheory.HermCongAlmostAll.eventually_intM_JR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:37:42.08412+00:00
 -- url     : https://prove2.me/theorems/0f864891-4aec-5553-a6dd-77dbc6858e2e

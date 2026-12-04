@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8d.Thm_GlobalTheory_TransferCompare_allTest_framed
 -- name    : GlobalTheory.TransferCompare.allTest_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:35:05.580681+00:00
 -- url     : https://prove2.me/theorems/ee8d5dde-5b2f-5863-8c07-8f4eb5960395

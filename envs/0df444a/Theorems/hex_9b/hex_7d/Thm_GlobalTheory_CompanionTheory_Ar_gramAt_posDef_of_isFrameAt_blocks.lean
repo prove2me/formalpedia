@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_gramAt_posDef_of_isFrameAt_blocks
 -- name    : GlobalTheory.CompanionTheory.Ar.gramAt_posDef_of_isFrameAt_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:06.142437+00:00
 -- url     : https://prove2.me/theorems/9b7dd2c5-3d3a-5871-9787-5c377cffb753

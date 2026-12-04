@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e6.Thm_GlobalTheory_Mem_DiagSp_rankY_eq_N_add
 -- name    : GlobalTheory.Mem.DiagSp.rankY_eq_N_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:54.75126+00:00
 -- url     : https://prove2.me/theorems/1fe68739-47a3-5688-b503-9c99d7c82da0

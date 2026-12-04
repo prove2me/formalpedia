@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_GlobalTheory_FamRep_isTM_unique
 -- name    : GlobalTheory.FamRep.isTM_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:41.334165+00:00
 -- url     : https://prove2.me/theorems/b9faf7a8-5905-5c92-9749-db1ca76c97d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e6.Thm_GlobalTheory_XiQuotient_ainf_complete
 -- name    : GlobalTheory.XiQuotient.ainf_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:45:57.669868+00:00
 -- url     : https://prove2.me/theorems/0ee63ca3-da9e-510d-91cc-5a5dd5843447

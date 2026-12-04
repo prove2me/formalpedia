@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ba.Thm_Formalism_L2_KerInert_RepFrame_hasSubst_hypLin
 -- name    : Formalism.L2.KerInert.RepFrame.hasSubst_hypLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:51.379475+00:00
 -- url     : https://prove2.me/theorems/43ba6077-e989-585d-9a84-b859eb28e10a

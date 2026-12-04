@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9a.Thm_GlobalTheory_PsCo_PcEF_PhysicalTorus_star_tor
 -- name    : GlobalTheory.PsCo.PcEF.PhysicalTorus.star_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:46.899624+00:00
 -- url     : https://prove2.me/theorems/a69a75e0-bfc3-5bb5-b1c3-407e6b5901b1

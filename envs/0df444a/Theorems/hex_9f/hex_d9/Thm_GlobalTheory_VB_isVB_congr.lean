@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d9.Thm_GlobalTheory_VB_isVB_congr
 -- name    : GlobalTheory.VB.isVB_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:24.978592+00:00
 -- url     : https://prove2.me/theorems/9fd96330-2834-5d74-bbda-d86a2ac4ade5

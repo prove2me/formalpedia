@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f0.Thm_Formalism_L2_SG_Pf_LocUnramB_clsOf_triv
 -- name    : Formalism.L2.SG.Pf.LocUnramB.clsOf_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:34:34.991751+00:00
 -- url     : https://prove2.me/theorems/7bf063b0-f8c0-5185-9b53-f3a34dedc91e

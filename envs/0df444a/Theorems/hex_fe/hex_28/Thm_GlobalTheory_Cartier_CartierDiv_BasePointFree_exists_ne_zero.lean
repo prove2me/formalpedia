@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_28.Thm_GlobalTheory_Cartier_CartierDiv_BasePointFree_exists_ne_zero
 -- name    : GlobalTheory.Cartier.CartierDiv.BasePointFree.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:34:46.840068+00:00
 -- url     : https://prove2.me/theorems/fe280bc5-d844-53d3-8681-20dd1351e192

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e1.Thm_GlobalTheory_Mem_Col2_ChartLevel_latS_eq_std
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.latS_eq_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:06.854477+00:00
 -- url     : https://prove2.me/theorems/75e18800-6e96-5160-be04-469363ea3670

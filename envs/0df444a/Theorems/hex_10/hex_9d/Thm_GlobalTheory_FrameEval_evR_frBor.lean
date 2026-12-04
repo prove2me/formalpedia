@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9d.Thm_GlobalTheory_FrameEval_evR_frBor
 -- name    : GlobalTheory.FrameEval.evR_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:48:51.958701+00:00
 -- url     : https://prove2.me/theorems/109d869a-820f-512a-a758-b163338559ef

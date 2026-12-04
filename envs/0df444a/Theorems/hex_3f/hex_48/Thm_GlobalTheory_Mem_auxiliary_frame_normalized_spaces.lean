@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_48.Thm_GlobalTheory_Mem_auxiliary_frame_normalized_spaces
 -- name    : GlobalTheory.Mem.auxiliary_frame_normalized_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:35:05.136487+00:00
 -- url     : https://prove2.me/theorems/3f4874f9-e32b-5342-9552-a54db7bff9d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_07.Thm_GlobalTheory_HWL_MatDecompl_conj_mod
 -- name    : GlobalTheory.HWL.MatDecompl.conj_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:32.830098+00:00
 -- url     : https://prove2.me/theorems/ec074efd-10a6-595e-a2be-42961a372213

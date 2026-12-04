@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a2.Thm_GlobalTheory_LamLoc_LieIntBC_sp_comp
 -- name    : GlobalTheory.LamLoc.LieIntBC.sp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:18.820487+00:00
 -- url     : https://prove2.me/theorems/cfa230d5-11bd-5274-8af3-b98aa760bee8

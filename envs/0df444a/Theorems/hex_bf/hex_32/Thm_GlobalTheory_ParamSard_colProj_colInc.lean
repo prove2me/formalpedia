@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_32.Thm_GlobalTheory_ParamSard_colProj_colInc
 -- name    : GlobalTheory.ParamSard.colProj_colInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:32:43.742516+00:00
 -- url     : https://prove2.me/theorems/bf326d50-8eda-5ffa-bf89-42aa3337f7c9

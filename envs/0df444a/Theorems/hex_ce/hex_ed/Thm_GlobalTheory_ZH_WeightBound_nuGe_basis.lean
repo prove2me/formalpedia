@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ed.Thm_GlobalTheory_ZH_WeightBound_nuGe_basis
 -- name    : GlobalTheory.ZH.WeightBound.nuGe_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:42.410932+00:00
 -- url     : https://prove2.me/theorems/ceed4585-3839-5e1e-85d1-3fc7e16e753b

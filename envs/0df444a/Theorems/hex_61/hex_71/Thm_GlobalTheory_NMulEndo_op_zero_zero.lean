@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_71.Thm_GlobalTheory_NMulEndo_op_zero_zero
 -- name    : GlobalTheory.NMulEndo.op_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:11.468636+00:00
 -- url     : https://prove2.me/theorems/6171c77d-a13a-53f9-a0c7-16ff8ea42c9b

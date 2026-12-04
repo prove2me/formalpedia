@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ae.Thm_GlobalTheory_AlgGroup_isAbelianScheme_of_thickenings_local
 -- name    : GlobalTheory.AlgGroup.isAbelianScheme_of_thickenings_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:35:41.728606+00:00
 -- url     : https://prove2.me/theorems/4faeca98-1bdd-5b9d-b2c7-2a8f77703af8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d8.Thm_GlobalTheory_NFrameTri_flag_zero
 -- name    : GlobalTheory.NFrameTri.flag_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:18.817189+00:00
 -- url     : https://prove2.me/theorems/d3d83582-a4ca-5612-a0f9-b9e9fe12f1d9

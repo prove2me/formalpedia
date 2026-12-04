@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_23.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_mem_hermitianStandardLattice_iff_pairing_integral
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.mem_hermitianStandardLattice_iff_pairing_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:23.173317+00:00
 -- url     : https://prove2.me/theorems/5f23fc81-e4f3-5e98-a231-2540ee3f866e

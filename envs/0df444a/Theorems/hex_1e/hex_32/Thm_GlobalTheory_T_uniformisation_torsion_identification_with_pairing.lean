@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_32.Thm_GlobalTheory_T_uniformisation_torsion_identification_with_pairing
 -- name    : GlobalTheory.T.uniformisation_torsion_identification_with_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:47:51.33192+00:00
 -- url     : https://prove2.me/theorems/1e32bdb9-5063-5744-8628-7e418cd0ba9d

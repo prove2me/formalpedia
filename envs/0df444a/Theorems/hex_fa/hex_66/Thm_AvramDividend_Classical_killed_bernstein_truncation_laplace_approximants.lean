@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_66.Thm_AvramDividend_Classical_killed_bernstein_truncation_laplace_approximants
 -- name    : AvramDividend.Classical.killed_bernstein_truncation_laplace_approximants
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T15:38:34.655506+00:00
 -- url     : https://prove2.me/theorems/fa660c84-f7f0-460b-8391-1b6d4b24a414

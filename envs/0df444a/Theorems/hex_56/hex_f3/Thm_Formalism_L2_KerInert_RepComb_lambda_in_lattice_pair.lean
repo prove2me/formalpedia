@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f3.Thm_Formalism_L2_KerInert_RepComb_lambda_in_lattice_pair
 -- name    : Formalism.L2.KerInert.RepComb.lambda_in_lattice_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:11.55825+00:00
 -- url     : https://prove2.me/theorems/56f3b7c9-16df-5b78-ad0a-f80865f21a9b

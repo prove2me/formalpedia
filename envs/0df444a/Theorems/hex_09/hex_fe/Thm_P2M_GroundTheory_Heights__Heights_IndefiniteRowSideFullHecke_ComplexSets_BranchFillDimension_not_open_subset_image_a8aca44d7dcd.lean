@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fe.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_BranchFillDimension_not_open_subset_image_a8aca44d7dcd
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_BranchFillDimension_not_open_subset_image_a8aca44d7dcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:12:42.431807+00:00
 -- url     : https://prove2.me/theorems/09fed418-3267-5e37-8c35-9faee9c1ff33

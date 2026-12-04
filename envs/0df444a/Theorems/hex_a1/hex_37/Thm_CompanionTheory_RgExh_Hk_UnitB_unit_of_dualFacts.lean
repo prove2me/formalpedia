@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_37.Thm_CompanionTheory_RgExh_Hk_UnitB_unit_of_dualFacts
 -- name    : CompanionTheory.RgExh.Hk.UnitB.unit_of_dualFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:17.820145+00:00
 -- url     : https://prove2.me/theorems/a13799bd-427b-5e75-95d7-f49fb438efb0

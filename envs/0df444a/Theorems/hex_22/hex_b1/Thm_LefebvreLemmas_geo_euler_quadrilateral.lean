@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b1.Thm_LefebvreLemmas_geo_euler_quadrilateral
 -- name    : LefebvreLemmas.geo_euler_quadrilateral
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:01.603858+00:00
 -- url     : https://prove2.me/theorems/22b1da5c-1254-56f7-90d7-0aecbd4ce996

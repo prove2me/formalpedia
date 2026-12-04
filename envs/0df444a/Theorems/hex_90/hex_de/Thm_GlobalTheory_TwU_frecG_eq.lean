@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_de.Thm_GlobalTheory_TwU_frecG_eq
 -- name    : GlobalTheory.TwU.frecG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:04.192841+00:00
 -- url     : https://prove2.me/theorems/90de4171-2ba5-5b89-b4ca-810e0491dea2

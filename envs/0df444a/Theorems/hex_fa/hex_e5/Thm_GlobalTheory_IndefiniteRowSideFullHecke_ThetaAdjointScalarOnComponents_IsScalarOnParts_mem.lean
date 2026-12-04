@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e5.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ThetaAdjointScalarOnComponents_IsScalarOnParts_mem
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ThetaAdjointScalarOnComponents.IsScalarOnParts.mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:50.498479+00:00
 -- url     : https://prove2.me/theorems/fae5c1b9-35ff-5fe1-903a-03f90ba86439

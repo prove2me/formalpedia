@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_26.Thm_ReciprocityTheory_ChartRestriction_DS_fdCons_cd
 -- name    : ReciprocityTheory.ChartRestriction.DS.fdCons_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:12:05.106216+00:00
 -- url     : https://prove2.me/theorems/ea26b8c7-9717-5fcc-95c5-814e64be6e11

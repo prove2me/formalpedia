@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e9.Thm_GlobalTheory_AdIsom_GlueBase_mem_of_sub
 -- name    : GlobalTheory.AdIsom.GlueBase.mem_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:43.977596+00:00
 -- url     : https://prove2.me/theorems/39e96da8-e4b2-5546-aa30-76af272bb3a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_clsE_lc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.clsE_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:21.283128+00:00
 -- url     : https://prove2.me/theorems/18aa6519-ef0b-5278-8d82-d2e14a401624

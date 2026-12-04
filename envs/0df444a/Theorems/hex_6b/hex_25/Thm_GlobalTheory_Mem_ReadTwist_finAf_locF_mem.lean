@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_25.Thm_GlobalTheory_Mem_ReadTwist_finAf_locF_mem
 -- name    : GlobalTheory.Mem.ReadTwist.finAf_locF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:43.569499+00:00
 -- url     : https://prove2.me/theorems/6b25982f-53d7-5041-a861-f9ef9d8c9905

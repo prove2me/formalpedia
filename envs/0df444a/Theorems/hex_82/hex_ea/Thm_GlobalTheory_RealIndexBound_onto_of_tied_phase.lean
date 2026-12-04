@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ea.Thm_GlobalTheory_RealIndexBound_onto_of_tied_phase
 -- name    : GlobalTheory.RealIndexBound.onto_of_tied_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:21.874576+00:00
 -- url     : https://prove2.me/theorems/82eac513-5346-51f0-8ec9-89f51d40da28

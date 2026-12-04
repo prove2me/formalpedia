@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_de.Thm_GlobalTheory_InertNbr_pullV_mul_idem
 -- name    : GlobalTheory.InertNbr.pullV_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:33.895163+00:00
 -- url     : https://prove2.me/theorems/23de9b7f-de88-5717-8449-f78d6e57c0a7

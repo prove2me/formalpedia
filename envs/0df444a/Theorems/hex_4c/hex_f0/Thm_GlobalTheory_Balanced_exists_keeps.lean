@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f0.Thm_GlobalTheory_Balanced_exists_keeps
 -- name    : GlobalTheory.Balanced.exists_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:29.656573+00:00
 -- url     : https://prove2.me/theorems/4cf0f6bd-cfef-547c-961d-21e6374faf10

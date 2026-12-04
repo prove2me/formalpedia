@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b2.Thm_GlobalTheory_QLog_subst_nmul_eq
 -- name    : GlobalTheory.QLog.subst_nmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:10:44.162421+00:00
 -- url     : https://prove2.me/theorems/29b244b3-b548-597f-b5ee-8d9a43965b2b

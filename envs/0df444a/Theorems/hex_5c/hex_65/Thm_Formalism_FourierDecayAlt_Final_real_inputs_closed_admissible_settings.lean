@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_Formalism_FourierDecayAlt_Final_real_inputs_closed_admissible_settings
 -- name    : Formalism.FourierDecayAlt.Final.real_inputs_closed_admissible_settings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:22:08.086275+00:00
 -- url     : https://prove2.me/theorems/5c65568b-a2d7-5561-8f1f-338e399d5f51

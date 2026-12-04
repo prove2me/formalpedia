@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_83.Thm_GlobalTheory_LocOver_MoveTerm_h_symm
 -- name    : GlobalTheory.LocOver.MoveTerm.h_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:02.260334+00:00
 -- url     : https://prove2.me/theorems/3783a82f-a7cf-5e53-a458-08cb9ea0b7e1

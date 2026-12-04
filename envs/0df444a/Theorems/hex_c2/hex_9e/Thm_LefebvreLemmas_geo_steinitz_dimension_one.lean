@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9e.Thm_LefebvreLemmas_geo_steinitz_dimension_one
 -- name    : LefebvreLemmas.geo_steinitz_dimension_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:35.327522+00:00
 -- url     : https://prove2.me/theorems/c29e92b2-643b-55fd-851a-59ece776663c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_75.Thm_GlobalTheory_WachExp_ringHom_gam_X
 -- name    : GlobalTheory.WachExp.ringHom_gam_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:24:43.354461+00:00
 -- url     : https://prove2.me/theorems/c5754749-ab92-5a3d-9ce0-3695fdc571ae

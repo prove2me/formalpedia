@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_da.Thm_GlobalTheory_QLog_NmulSubst_constantCoeff_nmul
 -- name    : GlobalTheory.QLog.NmulSubst.constantCoeff_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:50.794512+00:00
 -- url     : https://prove2.me/theorems/55da3610-dd57-5486-b869-d25daaaaff47

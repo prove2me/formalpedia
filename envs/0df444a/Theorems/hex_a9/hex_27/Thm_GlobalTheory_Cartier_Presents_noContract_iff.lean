@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_27.Thm_GlobalTheory_Cartier_Presents_noContract_iff
 -- name    : GlobalTheory.Cartier.Presents.noContract_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:43.743256+00:00
 -- url     : https://prove2.me/theorems/a927bea4-5b77-55af-a743-1f3c6d8de3f9

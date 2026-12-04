@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_48.Thm_GlobalTheory_PHomCalc_RightAffine_sub_mul
 -- name    : GlobalTheory.PHomCalc.RightAffine.sub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:06.983613+00:00
 -- url     : https://prove2.me/theorems/fb48a594-afa7-55e4-aa96-d14060fc0c8a

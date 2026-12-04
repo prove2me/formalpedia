@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_eb.Thm_GlobalTheory_FlatLine_Definite_inv_mem_secZ_on
 -- name    : GlobalTheory.FlatLine.Definite.inv_mem_secZ_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:39.309862+00:00
 -- url     : https://prove2.me/theorems/65eb2cf7-0ceb-5e7a-bb6a-a306dcb3d82d

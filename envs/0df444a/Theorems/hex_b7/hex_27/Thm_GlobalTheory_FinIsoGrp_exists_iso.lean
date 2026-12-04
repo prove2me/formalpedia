@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_27.Thm_GlobalTheory_FinIsoGrp_exists_iso
 -- name    : GlobalTheory.FinIsoGrp.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:45:58.142565+00:00
 -- url     : https://prove2.me/theorems/b727bb42-c2c6-5385-a079-d06e0e2ed926

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_41.Thm_GlobalTheory_AutomorphismSplitting_tieAut_and_split
 -- name    : GlobalTheory.AutomorphismSplitting.tieAut_and_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:16.090438+00:00
 -- url     : https://prove2.me/theorems/8841ee43-f7c0-5190-a904-cd26908c0f01

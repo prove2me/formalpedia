@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_38.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_integral_tensor_basis_lin_indep
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.integral_tensor_basis_lin_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:33.939716+00:00
 -- url     : https://prove2.me/theorems/383882f6-d841-5cfd-9c72-842d7f5db7a0

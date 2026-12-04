@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4f.Thm_Formalism_L2_KerInert_WAP_map_mem_UPts
 -- name    : Formalism.L2.KerInert.WAP.map_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:30.293631+00:00
 -- url     : https://prove2.me/theorems/7d4ff5b9-b142-50b8-b911-88019ede6419

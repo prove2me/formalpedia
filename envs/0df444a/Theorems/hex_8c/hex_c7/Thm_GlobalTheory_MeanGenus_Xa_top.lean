@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c7.Thm_GlobalTheory_MeanGenus_Xa_top
 -- name    : GlobalTheory.MeanGenus.Xa_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:48.062485+00:00
 -- url     : https://prove2.me/theorems/8cc7324a-1433-507f-9b93-94268ead9fde

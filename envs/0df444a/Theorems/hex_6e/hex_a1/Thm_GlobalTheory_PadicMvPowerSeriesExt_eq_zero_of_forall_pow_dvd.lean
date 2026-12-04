@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a1.Thm_GlobalTheory_PadicMvPowerSeriesExt_eq_zero_of_forall_pow_dvd
 -- name    : GlobalTheory.PadicMvPowerSeriesExt.eq_zero_of_forall_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:38.405653+00:00
 -- url     : https://prove2.me/theorems/6ea11f9a-c7ef-58fb-a663-478e6d90fc1c

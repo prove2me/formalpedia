@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b6.Thm_GlobalTheory_Reg_genFrEx_and_genFromTest
 -- name    : GlobalTheory.Reg.genFrEx_and_genFromTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:04.964101+00:00
 -- url     : https://prove2.me/theorems/08b6a670-2775-5e6d-ab3d-777b9370684a

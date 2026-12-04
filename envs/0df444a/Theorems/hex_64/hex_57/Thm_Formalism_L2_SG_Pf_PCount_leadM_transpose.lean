@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_57.Thm_Formalism_L2_SG_Pf_PCount_leadM_transpose
 -- name    : Formalism.L2.SG.Pf.PCount.leadM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:19:38.126672+00:00
 -- url     : https://prove2.me/theorems/6457d7a9-2b41-5366-ba06-b63d2e1aa5a9

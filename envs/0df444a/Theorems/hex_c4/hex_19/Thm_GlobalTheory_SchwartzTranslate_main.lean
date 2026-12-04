@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_19.Thm_GlobalTheory_SchwartzTranslate_main
 -- name    : GlobalTheory.SchwartzTranslate.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:18:53.429709+00:00
 -- url     : https://prove2.me/theorems/c419ef0d-e6ae-5d93-859b-92d58e300941

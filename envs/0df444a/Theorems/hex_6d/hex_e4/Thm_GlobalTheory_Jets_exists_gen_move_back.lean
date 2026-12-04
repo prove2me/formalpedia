@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e4.Thm_GlobalTheory_Jets_exists_gen_move_back
 -- name    : GlobalTheory.Jets.exists_gen_move_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:45.140654+00:00
 -- url     : https://prove2.me/theorems/6de4a720-a2df-5dee-b56f-53bb444b06db

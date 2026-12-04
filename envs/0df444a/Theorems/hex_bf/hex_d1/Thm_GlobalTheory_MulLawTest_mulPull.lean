@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d1.Thm_GlobalTheory_MulLawTest_mulPull
 -- name    : GlobalTheory.MulLawTest.mulPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:28.589724+00:00
 -- url     : https://prove2.me/theorems/bfd121f1-1829-514e-9c3e-f8678b33e111

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cc.Thm_GlobalTheory_KeyGroup_gmap_eq_of_iff
 -- name    : GlobalTheory.KeyGroup.gmap_eq_of_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:30:27.99048+00:00
 -- url     : https://prove2.me/theorems/1cccae6f-a7dd-57df-ba69-62add7298b32

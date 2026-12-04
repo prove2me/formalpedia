@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_25.Thm_GlobalTheory_SSRank_bn_gen
 -- name    : GlobalTheory.SSRank.bn_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:46:58.349072+00:00
 -- url     : https://prove2.me/theorems/a525f1a0-2dcd-4fe5-861e-62121707d4c3

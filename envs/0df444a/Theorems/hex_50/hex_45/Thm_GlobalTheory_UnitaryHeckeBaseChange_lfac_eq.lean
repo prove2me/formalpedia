@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_45.Thm_GlobalTheory_UnitaryHeckeBaseChange_lfac_eq
 -- name    : GlobalTheory.UnitaryHeckeBaseChange.lfac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:03:00.847183+00:00
 -- url     : https://prove2.me/theorems/50459ed1-3e37-589d-af4c-7d1285f23cf2

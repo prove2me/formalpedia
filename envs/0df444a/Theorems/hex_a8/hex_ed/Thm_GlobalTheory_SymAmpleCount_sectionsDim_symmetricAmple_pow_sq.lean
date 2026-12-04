@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ed.Thm_GlobalTheory_SymAmpleCount_sectionsDim_symmetricAmple_pow_sq
 -- name    : GlobalTheory.SymAmpleCount.sectionsDim_symmetricAmple_pow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:24:48.454433+00:00
 -- url     : https://prove2.me/theorems/a8ed145c-c925-53c7-85bd-a76a0bb33a2b

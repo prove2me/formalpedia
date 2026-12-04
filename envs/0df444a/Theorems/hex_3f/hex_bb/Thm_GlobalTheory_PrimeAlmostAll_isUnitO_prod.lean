@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_bb.Thm_GlobalTheory_PrimeAlmostAll_isUnitO_prod
 -- name    : GlobalTheory.PrimeAlmostAll.isUnitO_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:05.254721+00:00
 -- url     : https://prove2.me/theorems/3fbb1624-ea08-5e84-a0f0-d7ab1ba45b20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e5.Thm_GlobalTheory_LtCharCont_norm_th_le_of_mem_Lat
 -- name    : GlobalTheory.LtCharCont.norm_th_le_of_mem_Lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:50:42.349721+00:00
 -- url     : https://prove2.me/theorems/00e5bf91-0c5e-5813-b1ca-5ce6a83e9320

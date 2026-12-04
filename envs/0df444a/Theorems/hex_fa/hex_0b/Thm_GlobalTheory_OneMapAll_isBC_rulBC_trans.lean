@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0b.Thm_GlobalTheory_OneMapAll_isBC_rulBC_trans
 -- name    : GlobalTheory.OneMapAll.isBC_rulBC_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:02.605587+00:00
 -- url     : https://prove2.me/theorems/fa0b1ea5-5ab1-513e-88e9-c2e130bf3678

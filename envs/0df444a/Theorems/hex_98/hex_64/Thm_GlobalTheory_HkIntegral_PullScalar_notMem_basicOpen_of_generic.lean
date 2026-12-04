@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_64.Thm_GlobalTheory_HkIntegral_PullScalar_notMem_basicOpen_of_generic
 -- name    : GlobalTheory.HkIntegral.PullScalar.notMem_basicOpen_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:46.896289+00:00
 -- url     : https://prove2.me/theorems/9864fc75-f78a-5a75-849a-90861c34adeb

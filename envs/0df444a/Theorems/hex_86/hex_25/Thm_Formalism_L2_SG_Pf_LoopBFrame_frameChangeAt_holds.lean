@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_25.Thm_Formalism_L2_SG_Pf_LoopBFrame_frameChangeAt_holds
 -- name    : Formalism.L2.SG.Pf.LoopBFrame.frameChangeAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:41:44.469043+00:00
 -- url     : https://prove2.me/theorems/8625dd4f-71a5-5a6c-ab30-dd4d0201ff6f

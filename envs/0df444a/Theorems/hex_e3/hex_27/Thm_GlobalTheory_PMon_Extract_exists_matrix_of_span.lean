@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_27.Thm_GlobalTheory_PMon_Extract_exists_matrix_of_span
 -- name    : GlobalTheory.PMon.Extract.exists_matrix_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:22.423144+00:00
 -- url     : https://prove2.me/theorems/e32782e1-b9c8-5b72-aa80-80654b494b85

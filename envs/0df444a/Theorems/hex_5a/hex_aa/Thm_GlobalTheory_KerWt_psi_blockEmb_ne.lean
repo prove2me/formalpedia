@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_aa.Thm_GlobalTheory_KerWt_psi_blockEmb_ne
 -- name    : GlobalTheory.KerWt.psi_blockEmb_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:13.480906+00:00
 -- url     : https://prove2.me/theorems/5aaa6cc6-3dd7-575e-81aa-ff6b8a286f9d

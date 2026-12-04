@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_07.Thm_LefebvreLemmas_geo_empirical_cantelli
 -- name    : LefebvreLemmas.geo_empirical_cantelli
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:01.9588+00:00
 -- url     : https://prove2.me/theorems/e907c790-0414-5fcc-8b5b-8844b37de41c

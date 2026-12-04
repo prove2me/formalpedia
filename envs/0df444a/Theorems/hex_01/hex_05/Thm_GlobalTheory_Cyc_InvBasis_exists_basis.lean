@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_05.Thm_GlobalTheory_Cyc_InvBasis_exists_basis
 -- name    : GlobalTheory.Cyc.InvBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:37:38.895751+00:00
 -- url     : https://prove2.me/theorems/0105f664-fc71-5fd6-b73b-d5008225dd95

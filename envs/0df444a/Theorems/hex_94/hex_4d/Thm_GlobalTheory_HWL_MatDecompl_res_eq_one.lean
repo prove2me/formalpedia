@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_GlobalTheory_HWL_MatDecompl_res_eq_one
 -- name    : GlobalTheory.HWL.MatDecompl.res_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:26.379119+00:00
 -- url     : https://prove2.me/theorems/944d3a40-8dd6-545a-aa10-166b71779ef7

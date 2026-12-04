@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6f.Thm_GlobalTheory_QLog_ValEx_nat_bound
 -- name    : GlobalTheory.QLog.ValEx.nat_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:44.571526+00:00
 -- url     : https://prove2.me/theorems/516f29fb-96d2-5b19-bbbc-280ef6206faf

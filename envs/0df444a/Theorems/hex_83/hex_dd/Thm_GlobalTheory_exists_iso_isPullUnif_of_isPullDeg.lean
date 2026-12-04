@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_dd.Thm_GlobalTheory_exists_iso_isPullUnif_of_isPullDeg
 -- name    : GlobalTheory.exists_iso_isPullUnif_of_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:43.30218+00:00
 -- url     : https://prove2.me/theorems/83dd0e7b-2ce5-5ab8-be56-0692a56470f9

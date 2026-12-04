@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_db.Thm_Formalism_L2_S_Pv_MSTypP_lemmaMSStd_holds
 -- name    : Formalism.L2.S.Pv.MSTypP.lemmaMSStd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:04.953146+00:00
 -- url     : https://prove2.me/theorems/95dbb0ff-0576-5c36-a0a5-0e5592f3d2ea

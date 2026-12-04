@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_34.Thm_GlobalTheory_IsAmpleLB_eventually_isGenerated_tens_lbPow
 -- name    : GlobalTheory.IsAmpleLB.eventually_isGenerated_tens_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:33.250723+00:00
 -- url     : https://prove2.me/theorems/8234d6e5-5661-519b-9994-e2e3468dc568

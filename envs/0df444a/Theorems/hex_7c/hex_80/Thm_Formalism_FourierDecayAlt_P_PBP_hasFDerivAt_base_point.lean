@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_80.Thm_Formalism_FourierDecayAlt_P_PBP_hasFDerivAt_base_point
 -- name    : Formalism.FourierDecayAlt.P.PBP.hasFDerivAt_base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:57.018156+00:00
 -- url     : https://prove2.me/theorems/7c803e68-1421-5c6c-b9e1-45e8450fc4fa

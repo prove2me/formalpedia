@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0c.Thm_GlobalTheory_HeightTop_Generic_le_of_generic
 -- name    : GlobalTheory.HeightTop.Generic.le_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:55.958668+00:00
 -- url     : https://prove2.me/theorems/dd0c40e9-5e7f-592b-a40b-4f21624e9ad2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_InertLocUnitary_compAt_conjAL
 -- name    : GlobalTheory.InertLocUnitary.compAt_conjAL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:01.213214+00:00
 -- url     : https://prove2.me/theorems/93f505f7-8b63-5a4e-bb11-0d03e8c1146c

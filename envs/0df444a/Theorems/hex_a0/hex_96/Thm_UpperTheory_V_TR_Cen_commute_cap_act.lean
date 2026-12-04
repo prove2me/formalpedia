@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_96.Thm_UpperTheory_V_TR_Cen_commute_cap_act
 -- name    : UpperTheory.V.TR.Cen.commute_cap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:10:08.460682+00:00
 -- url     : https://prove2.me/theorems/a0962ebd-fcb2-5329-81a5-7037342c798a

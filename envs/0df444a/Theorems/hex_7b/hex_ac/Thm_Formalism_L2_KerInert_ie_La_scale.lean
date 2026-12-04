@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ac.Thm_Formalism_L2_KerInert_ie_La_scale
 -- name    : Formalism.L2.KerInert.ie_La_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:52.653907+00:00
 -- url     : https://prove2.me/theorems/7baca999-942c-5b37-9368-9c186cff55a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b6.Thm_GlobalTheory_exists_sab_glue_of_common_generic
 -- name    : GlobalTheory.exists_sab_glue_of_common_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:49:30.659422+00:00
 -- url     : https://prove2.me/theorems/bfb69207-c0d4-513e-8bb8-634dcca4def1

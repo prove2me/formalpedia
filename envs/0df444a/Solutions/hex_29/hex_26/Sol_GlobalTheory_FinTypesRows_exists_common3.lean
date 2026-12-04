@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for GlobalTheory.FinTypesRows.exists_common3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T10:16:25.293913+00:00
+-- url     : https://prove2.me/submissions/b65b9764-ba49-4ad3-946c-0c38ba784339
+
+import Definitions.hex_86.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq
+import Definitions.hex_3c.hex_20.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsFiniteClass
+import Definitions.hex_d4.hex_35.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RePosOfIsMultIP
+import Definitions.hex_be.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffSetIntegralNat
+import Definitions.hex_6f.hex_61.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffDerivSnoc
+import Definitions.hex_93.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PostOnMemGoodPart
+import Definitions.hex_c8.hex_2a.Def_Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq
+import Definitions.hex_cd.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealisationPrincipalLevelEqCoreLevelOpen
+import Definitions.hex_8b.hex_29.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryCongruenceConjContainsCongruenceStatement
+import Definitions.hex_17.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCongruenceLevelMapsIntoLatticeCongruenceStatement
+import Definitions.hex_7a.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PrincipalCongruenceLevelContainedStatement
+import Definitions.hex_fb.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLatticeCongruenceInLevelCharacterOneStatement
+import Definitions.hex_af.hex_08.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SchurPairingInvariantUnderStandardGroupStatement
+import Definitions.hex_67.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothAdmissibleUnitaryMemSupIsotypicPartsStatement
+import Definitions.hex_e1.hex_df.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KernelVectorSumOfIsotypicPiecesStatement
+import Definitions.hex_53.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RowFiniteTypesIsotypicPartsSpanOrthogonal
+import Theorems.hex_f7.hex_7f.Thm_GlobalTheory_FinTypesRows_mult_levN_mono
+import Theorems.hex_c8.hex_e0.Thm_GlobalTheory_FinTypesRows_mem_Minf_iff
+import Theorems.hex_24.hex_b2.Thm_GlobalTheory_FinTypesRows_exists_common
+import Theorems.hex_19.hex_a8.Thm_GlobalTheory_Ker_HatLat_exists_common
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum Formalism.IndefR.Cx
+open scoped TensorProduct InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open Formalism.IndefR.RecTie Formalism.IndefR.Lev Formalism.L2.Rows GlobalTheory.Mem GlobalTheory.Mem.R3
+open GlobalTheory GlobalTheory.FinTypesRows
+variable {D : D7} {V : HSp D} {S : D.what₂.Tau → SPar} {θ : InfFam D} {M : DSModel V S} {n : ℕ}
+namespace GlobalTheory.FinTypesRows
+theorem _root_.solution (P : principalLevelFrame.RowPsi V n) {x y z : MMap M} (hx : x ∈ principalLevelFrame.Minf θ P M)
+    (hy : y ∈ principalLevelFrame.Minf θ P M) (hz : z ∈ principalLevelFrame.Minf θ P M) :
+    ∃ N : ℕ, 0 < N ∧ x ∈ Mult θ M (principalLevelFrame.levN P N) (fun _ => 1) ∧ y ∈ Mult θ M (principalLevelFrame.levN P N) (fun _ => 1) ∧
+      z ∈ Mult θ M (principalLevelFrame.levN P N) (fun _ => 1) := by
+  obtain ⟨a, ha, hx, hy⟩ := exists_common P hx hy
+  obtain ⟨b, hb, hz⟩ := (mem_Minf_iff P z).1 hz
+  exact ⟨a * b, Nat.mul_pos ha hb, mult_levN_mono P (Dvd.intro _ rfl) hx, mult_levN_mono P (Dvd.intro _ rfl) hy,
+    mult_levN_mono P (Dvd.intro_left _ rfl) hz⟩
+end GlobalTheory.FinTypesRows

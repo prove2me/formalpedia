@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b0.Thm_NonstatNV_lemma_4
 -- name    : NonstatNV.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T14:02:50.474829+00:00
 -- url     : https://prove2.me/theorems/2db03332-ad90-4706-8595-60a6971c67de

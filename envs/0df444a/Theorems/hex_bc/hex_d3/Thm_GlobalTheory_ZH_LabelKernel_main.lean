@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d3.Thm_GlobalTheory_ZH_LabelKernel_main
 -- name    : GlobalTheory.ZH.LabelKernel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:09:01.58988+00:00
 -- url     : https://prove2.me/theorems/bcd309a6-270c-5397-b18b-71535f3c3d1b

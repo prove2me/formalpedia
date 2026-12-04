@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9a.Thm_GlobalTheory_Limits_smod_pow_iff
 -- name    : GlobalTheory.Limits.smod_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:24.317575+00:00
 -- url     : https://prove2.me/theorems/7a9aff03-d8ff-5299-8c5d-33584eb8c530

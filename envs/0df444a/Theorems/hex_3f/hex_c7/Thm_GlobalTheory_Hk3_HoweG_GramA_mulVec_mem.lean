@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c7.Thm_GlobalTheory_Hk3_HoweG_GramA_mulVec_mem
 -- name    : GlobalTheory.Hk3.HoweG.GramA.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:37.185087+00:00
 -- url     : https://prove2.me/theorems/3fc7a971-6066-52b0-9f18-65737260d96e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a4.Thm_GlobalTheory_AbelianLocusNormalisation_exists_finite_map
 -- name    : GlobalTheory.AbelianLocusNormalisation.exists_finite_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T12:32:10.016027+00:00
 -- url     : https://prove2.me/theorems/9da400ae-b980-5633-a7a6-799a3bd3c657

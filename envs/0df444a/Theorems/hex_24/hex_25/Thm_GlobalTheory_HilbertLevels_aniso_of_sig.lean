@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_25.Thm_GlobalTheory_HilbertLevels_aniso_of_sig
 -- name    : GlobalTheory.HilbertLevels.aniso_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:29:43.358513+00:00
 -- url     : https://prove2.me/theorems/2425338b-2d54-5d8b-b2cf-84ef6703121e

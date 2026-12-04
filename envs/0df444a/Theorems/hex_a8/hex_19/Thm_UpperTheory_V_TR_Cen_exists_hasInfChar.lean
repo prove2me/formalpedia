@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_19.Thm_UpperTheory_V_TR_Cen_exists_hasInfChar
 -- name    : UpperTheory.V.TR.Cen.exists_hasInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:35:23.085727+00:00
 -- url     : https://prove2.me/theorems/a819f5a6-e0f8-5a2d-93dc-5d1b1c81a7f1

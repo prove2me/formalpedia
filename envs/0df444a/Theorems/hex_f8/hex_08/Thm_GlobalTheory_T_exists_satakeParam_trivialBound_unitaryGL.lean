@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_08.Thm_GlobalTheory_T_exists_satakeParam_trivialBound_unitaryGL
 -- name    : GlobalTheory.T.exists_satakeParam_trivialBound_unitaryGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:43:54.656746+00:00
 -- url     : https://prove2.me/theorems/f808e7ea-952a-58fd-90c8-122b95fb2c75

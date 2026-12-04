@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c1.Thm_GlobalTheory_FunObj_funExp_add
 -- name    : GlobalTheory.FunObj.funExp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:46:42.43548+00:00
 -- url     : https://prove2.me/theorems/89c11597-99c9-5535-8576-59a465f40f30

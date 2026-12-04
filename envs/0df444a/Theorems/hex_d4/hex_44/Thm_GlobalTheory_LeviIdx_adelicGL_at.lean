@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_44.Thm_GlobalTheory_LeviIdx_adelicGL_at
 -- name    : GlobalTheory.LeviIdx.adelicGL_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:26.874397+00:00
 -- url     : https://prove2.me/theorems/d4443922-c80f-55a7-8ca7-734bcb165ec5

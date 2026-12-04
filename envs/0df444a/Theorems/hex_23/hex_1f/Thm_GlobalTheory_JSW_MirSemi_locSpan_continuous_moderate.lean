@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1f.Thm_GlobalTheory_JSW_MirSemi_locSpan_continuous_moderate
 -- name    : GlobalTheory.JSW.MirSemi.locSpan_continuous_moderate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:08.067138+00:00
 -- url     : https://prove2.me/theorems/231ffa8a-8c92-5480-a353-3837324e41d1

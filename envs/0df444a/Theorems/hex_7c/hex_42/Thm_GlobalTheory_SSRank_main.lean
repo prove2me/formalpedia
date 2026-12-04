@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_GlobalTheory_SSRank_main
 -- name    : GlobalTheory.SSRank.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:28:50.986336+00:00
 -- url     : https://prove2.me/theorems/7c420c0b-09d3-5d79-8747-8ba7e0a9c918

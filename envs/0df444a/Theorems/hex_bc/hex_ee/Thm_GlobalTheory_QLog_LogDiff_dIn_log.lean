@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ee.Thm_GlobalTheory_QLog_LogDiff_dIn_log
 -- name    : GlobalTheory.QLog.LogDiff.dIn_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:10:38.064577+00:00
 -- url     : https://prove2.me/theorems/bcee8496-2434-56bf-92a7-55f31aeaa658

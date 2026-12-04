@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ae.Thm_GlobalTheory_DetNorm_fixed_mem
 -- name    : GlobalTheory.DetNorm.fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:02.586485+00:00
 -- url     : https://prove2.me/theorems/3fae419b-632d-5d8a-b485-ab9121543a0a

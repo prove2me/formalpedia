@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_14.Thm_GlobalTheory_LogGrowth_d_const_fun
 -- name    : GlobalTheory.LogGrowth.d_const_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:05:04.130213+00:00
 -- url     : https://prove2.me/theorems/6c14837c-9f1f-52ef-8c42-f67c4118e512

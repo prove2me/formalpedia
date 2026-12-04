@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5a.Thm_Formalism_L2_SG_Pf_NcVal_volTypV_of_box
 -- name    : Formalism.L2.SG.Pf.NcVal.volTypV_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:16.434353+00:00
 -- url     : https://prove2.me/theorems/f85a8392-481b-53f1-8ab8-5b15a0ecb6b2

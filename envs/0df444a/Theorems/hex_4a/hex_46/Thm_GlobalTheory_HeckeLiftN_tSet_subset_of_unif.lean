@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_46.Thm_GlobalTheory_HeckeLiftN_tSet_subset_of_unif
 -- name    : GlobalTheory.HeckeLiftN.tSet_subset_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:30.017487+00:00
 -- url     : https://prove2.me/theorems/4a463be0-b5f0-5bee-8666-c33574779623

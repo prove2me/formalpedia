@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fc.Thm_GlobalTheory_HeckeSplit_val_eq_inv_of_split
 -- name    : GlobalTheory.HeckeSplit.val_eq_inv_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:15:44.636156+00:00
 -- url     : https://prove2.me/theorems/04fc7e5f-7d08-5204-b627-593eb8b2d5c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_dRep_eq_d37f3c72403a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_dRep_eq_d37f3c72403a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:28:36.300254+00:00
 -- url     : https://prove2.me/theorems/e65b4197-9f74-544a-9cad-65901f09b033

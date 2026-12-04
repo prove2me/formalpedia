@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_24.Thm_GlobalTheory_Ker_LevMove_Rat_smul_sandwich
 -- name    : GlobalTheory.Ker.LevMove.Rat.smul_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:56.460558+00:00
 -- url     : https://prove2.me/theorems/7f245997-c29b-5908-aa5f-d55c717e4f51

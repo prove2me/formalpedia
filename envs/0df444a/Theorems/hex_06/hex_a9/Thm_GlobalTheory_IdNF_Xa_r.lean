@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a9.Thm_GlobalTheory_IdNF_Xa_r
 -- name    : GlobalTheory.IdNF.Xa_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:52.716259+00:00
 -- url     : https://prove2.me/theorems/06a95ca7-ed46-59ac-9584-1e5a06163e48

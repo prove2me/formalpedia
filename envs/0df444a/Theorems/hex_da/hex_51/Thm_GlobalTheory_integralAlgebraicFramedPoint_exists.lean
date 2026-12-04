@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_51.Thm_GlobalTheory_integralAlgebraicFramedPoint_exists
 -- name    : GlobalTheory.integralAlgebraicFramedPoint_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:50:17.100761+00:00
 -- url     : https://prove2.me/theorems/da51007b-79aa-5f9b-a633-12fd8eeec614

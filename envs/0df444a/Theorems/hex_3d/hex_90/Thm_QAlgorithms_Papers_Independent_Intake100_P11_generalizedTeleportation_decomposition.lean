@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_90.Thm_QAlgorithms_Papers_Independent_Intake100_P11_generalizedTeleportation_decomposition
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.generalizedTeleportation_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:53:25.186067+00:00
 -- url     : https://prove2.me/theorems/3d907133-78ed-4ebc-b8b0-95bf262e6f5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_82.Thm_GlobalTheory_Pst_BridgeParam_wdAt_eq
 -- name    : GlobalTheory.Pst.BridgeParam.wdAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:33:10.503972+00:00
 -- url     : https://prove2.me/theorems/e582568a-4dc0-5db4-850e-8cea3abd5ecc

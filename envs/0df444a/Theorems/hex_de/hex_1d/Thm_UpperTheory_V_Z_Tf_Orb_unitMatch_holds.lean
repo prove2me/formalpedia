@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1d.Thm_UpperTheory_V_Z_Tf_Orb_unitMatch_holds
 -- name    : UpperTheory.V.Z.Tf.Orb.unitMatch_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:23.519986+00:00
 -- url     : https://prove2.me/theorems/de1d1292-d40f-5926-8309-1758e43a054b

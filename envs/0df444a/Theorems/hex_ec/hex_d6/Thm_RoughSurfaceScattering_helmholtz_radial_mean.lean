@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d6.Thm_RoughSurfaceScattering_helmholtz_radial_mean
 -- name    : RoughSurfaceScattering.helmholtz_radial_mean
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T05:38:14.594624+00:00
 -- url     : https://prove2.me/theorems/ecd608c4-696e-5dc1-bde0-6e47041f2af8

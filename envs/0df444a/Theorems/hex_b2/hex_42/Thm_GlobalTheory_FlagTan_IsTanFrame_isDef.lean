@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_42.Thm_GlobalTheory_FlagTan_IsTanFrame_isDef
 -- name    : GlobalTheory.FlagTan.IsTanFrame.isDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:12:39.368167+00:00
 -- url     : https://prove2.me/theorems/b2427f64-50ee-5f75-8416-57096db97637

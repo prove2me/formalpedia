@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_91.Thm_UpperTheory_V_Loc_abStruct
 -- name    : UpperTheory.V.Loc.abStruct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:38.484484+00:00
 -- url     : https://prove2.me/theorems/ce914228-e78e-531a-ad0e-858f5fe54f69

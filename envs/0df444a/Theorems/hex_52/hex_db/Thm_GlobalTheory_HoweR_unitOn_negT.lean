@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_db.Thm_GlobalTheory_HoweR_unitOn_negT
 -- name    : GlobalTheory.HoweR.unitOn_negT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:14.002624+00:00
 -- url     : https://prove2.me/theorems/52db10c5-80ed-5ed9-8c48-1305adfc1224

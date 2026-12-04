@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c4.Thm_GlobalTheory_T_appellHumbertMeanSquare_eq_of_proportional_sections
 -- name    : GlobalTheory.T.appellHumbertMeanSquare_eq_of_proportional_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:29:40.318922+00:00
 -- url     : https://prove2.me/theorems/dfc42bad-9f7f-551b-a72a-1620f6ff5770

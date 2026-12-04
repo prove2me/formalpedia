@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7b.Thm_GlobalTheory_KFinSmoothModel_smoothVec_of_kFin
 -- name    : GlobalTheory.KFinSmoothModel.smoothVec_of_kFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:30.162594+00:00
 -- url     : https://prove2.me/theorems/2a7b89c7-cc73-516d-bafc-65fc3a6aae1d

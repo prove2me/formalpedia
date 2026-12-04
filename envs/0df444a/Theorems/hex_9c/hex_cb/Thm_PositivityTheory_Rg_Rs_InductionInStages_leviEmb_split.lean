@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cb.Thm_PositivityTheory_Rg_Rs_InductionInStages_leviEmb_split
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.leviEmb_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:15.407952+00:00
 -- url     : https://prove2.me/theorems/9ccb14b6-bd1a-5b79-a99e-25d835747c56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_IndefiniteRowSideFullHecke_StandardKernelAtTorus_adj_single
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.StandardKernelAtTorus.adj_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:50.415189+00:00
 -- url     : https://prove2.me/theorems/3816ecc6-e769-5a64-8a3b-31a4bc0385a7

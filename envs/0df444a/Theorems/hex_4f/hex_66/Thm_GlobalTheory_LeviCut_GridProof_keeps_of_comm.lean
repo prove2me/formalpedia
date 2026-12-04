@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_66.Thm_GlobalTheory_LeviCut_GridProof_keeps_of_comm
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:42.548176+00:00
 -- url     : https://prove2.me/theorems/4f66b847-c0cc-5382-915b-a0c221a19a26

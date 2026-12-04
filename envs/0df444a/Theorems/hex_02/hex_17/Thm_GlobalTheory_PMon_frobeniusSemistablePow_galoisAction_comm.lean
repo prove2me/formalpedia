@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_17.Thm_GlobalTheory_PMon_frobeniusSemistablePow_galoisAction_comm
 -- name    : GlobalTheory.PMon.frobeniusSemistablePow_galoisAction_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:20.041133+00:00
 -- url     : https://prove2.me/theorems/0217f286-394d-59fc-bcdf-aca8a2685ff0

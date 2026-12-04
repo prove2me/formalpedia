@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_80.Thm_GlobalTheory_CuspSupportExist_glue
 -- name    : GlobalTheory.CuspSupportExist.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:31:31.729955+00:00
 -- url     : https://prove2.me/theorems/8880c6bc-a8aa-5cf0-9a00-6519c4830325

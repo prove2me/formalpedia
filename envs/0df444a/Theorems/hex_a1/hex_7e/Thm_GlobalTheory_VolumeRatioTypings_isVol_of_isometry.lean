@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7e.Thm_GlobalTheory_VolumeRatioTypings_isVol_of_isometry
 -- name    : GlobalTheory.VolumeRatioTypings.isVol_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:27.837481+00:00
 -- url     : https://prove2.me/theorems/a17ef402-50c6-566e-9945-3043038b537a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f4.Thm_GlobalTheory_TorsionFormCompare_exists_unif_move
 -- name    : GlobalTheory.TorsionFormCompare.exists_unif_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:45:58.879962+00:00
 -- url     : https://prove2.me/theorems/6ef454b2-d4db-5b84-b10b-056fb3c771f2

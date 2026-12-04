@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_42.Thm_GlobalTheory_OneMapBase_oneMapRow0_of_rows
 -- name    : GlobalTheory.OneMapBase.oneMapRow0_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:17:36.102201+00:00
 -- url     : https://prove2.me/theorems/6c42b37f-7eb4-56be-b9c5-708686442ac5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c7.Thm_GlobalTheory_HolDict_HolTo_herm_of_orth
 -- name    : GlobalTheory.HolDict.HolTo.herm_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:22:10.217103+00:00
 -- url     : https://prove2.me/theorems/7ac7d9ef-3c6a-542b-8370-8813585c7521

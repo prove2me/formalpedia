@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_GlobalTheory_TorsionFormCompare_exists_represents
 -- name    : GlobalTheory.TorsionFormCompare.exists_represents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:16.614372+00:00
 -- url     : https://prove2.me/theorems/da5daee1-4ec9-5f1b-ba23-c7f31f0ca849

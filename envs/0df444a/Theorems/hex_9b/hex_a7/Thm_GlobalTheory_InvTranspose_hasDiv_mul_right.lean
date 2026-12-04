@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a7.Thm_GlobalTheory_InvTranspose_hasDiv_mul_right
 -- name    : GlobalTheory.InvTranspose.hasDiv_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:41.252171+00:00
 -- url     : https://prove2.me/theorems/9ba72dc9-357c-51de-98b7-8b858c4671be

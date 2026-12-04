@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_41.Thm_PositivityTheory_Xgp_t_c_bm_exists_gram
 -- name    : PositivityTheory.Xgp.t_c_bm_exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:16:48.475699+00:00
 -- url     : https://prove2.me/theorems/c241fbc2-ba27-5f70-b67a-423d33f2427d

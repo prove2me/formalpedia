@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5b.Thm_GlobalTheory_HeisDerivZero_actsD_eq_zero
 -- name    : GlobalTheory.HeisDerivZero.actsD_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:09.931588+00:00
 -- url     : https://prove2.me/theorems/dc5b5325-b85a-5aa0-9a5a-3b5b401c9fdf

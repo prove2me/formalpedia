@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d1.Thm_GroundTheory_Automorphic_GJStandardL_exists_satakeParameter_contragredient
 -- name    : GroundTheory.Automorphic.GJStandardL.exists_satakeParameter_contragredient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:20:51.933144+00:00
 -- url     : https://prove2.me/theorems/8fd1ffa8-2e9c-594c-a674-097b0d0a8b2d

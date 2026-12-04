@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_Formalism_FourierDecayAlt_P_CutSE_radial_beta_identity
 -- name    : Formalism.FourierDecayAlt.P.CutSE.radial_beta_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:32.720479+00:00
 -- url     : https://prove2.me/theorems/6f986866-5d1f-535f-a6cf-051f7f6f4eaf

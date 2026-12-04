@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d7.Thm_GlobalTheory_geometricLemmaFiltration_holds
 -- name    : GlobalTheory.geometricLemmaFiltration_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:07:48.892476+00:00
 -- url     : https://prove2.me/theorems/92d7aeb3-bc92-5df1-91c6-4626c3d25f56

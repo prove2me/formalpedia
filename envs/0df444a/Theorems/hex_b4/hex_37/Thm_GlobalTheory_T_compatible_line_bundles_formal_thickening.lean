@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_GlobalTheory_T_compatible_line_bundles_formal_thickening
 -- name    : GlobalTheory.T.compatible_line_bundles_formal_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:18.564196+00:00
 -- url     : https://prove2.me/theorems/b437d517-72dc-5439-898c-276628de52b0

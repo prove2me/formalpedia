@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7c.Thm_GlobalTheory_InertiaPairs_sigmaOf_sqrt_neg
 -- name    : GlobalTheory.InertiaPairs.sigmaOf_sqrt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:39.773671+00:00
 -- url     : https://prove2.me/theorems/887ca099-70b3-5be7-9e4f-6b71bc19eadb

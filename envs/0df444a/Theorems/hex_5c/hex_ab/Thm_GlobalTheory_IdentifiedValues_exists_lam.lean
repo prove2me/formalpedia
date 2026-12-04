@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ab.Thm_GlobalTheory_IdentifiedValues_exists_lam
 -- name    : GlobalTheory.IdentifiedValues.exists_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:49.570566+00:00
 -- url     : https://prove2.me/theorems/5cabf357-7bfc-57c2-bfce-a6ab8bf583b4

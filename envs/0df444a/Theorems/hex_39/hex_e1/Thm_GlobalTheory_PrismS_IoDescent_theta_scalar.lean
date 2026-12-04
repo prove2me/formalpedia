@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e1.Thm_GlobalTheory_PrismS_IoDescent_theta_scalar
 -- name    : GlobalTheory.PrismS.IoDescent.theta_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:53:57.713361+00:00
 -- url     : https://prove2.me/theorems/39e11dc7-b6e0-5b98-bd8d-cddec4df7e72

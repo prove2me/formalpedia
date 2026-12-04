@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_22.Thm_GlobalTheory_CompanionTheory_Ar_HtDvr_main
 -- name    : GlobalTheory.CompanionTheory.Ar.HtDvr.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:05.315943+00:00
 -- url     : https://prove2.me/theorems/42224f26-efc4-5096-bb2c-e5983d5da62c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ad.Thm_GlobalTheory_PrismS_map_cyc
 -- name    : GlobalTheory.PrismS.map_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:23.153658+00:00
 -- url     : https://prove2.me/theorems/43ad2d5c-bd34-5076-aa1d-88ae67d2028f

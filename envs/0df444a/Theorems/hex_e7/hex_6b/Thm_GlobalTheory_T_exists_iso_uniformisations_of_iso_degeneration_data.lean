@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6b.Thm_GlobalTheory_T_exists_iso_uniformisations_of_iso_degeneration_data
 -- name    : GlobalTheory.T.exists_iso_uniformisations_of_iso_degeneration_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:04:59.042174+00:00
 -- url     : https://prove2.me/theorems/e76b2d22-673e-56c3-9467-a4caa305e8d3

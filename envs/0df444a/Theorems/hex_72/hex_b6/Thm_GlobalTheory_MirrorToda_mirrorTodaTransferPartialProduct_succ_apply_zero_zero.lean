@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b6.Thm_GlobalTheory_MirrorToda_mirrorTodaTransferPartialProduct_succ_apply_zero_zero
 -- name    : GlobalTheory.MirrorToda.mirrorTodaTransferPartialProduct_succ_apply_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:11.449012+00:00
 -- url     : https://prove2.me/theorems/72b65667-026a-5d80-a9f0-57b30f947c7b

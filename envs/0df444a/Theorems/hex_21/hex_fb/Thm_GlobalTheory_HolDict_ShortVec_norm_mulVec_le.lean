@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fb.Thm_GlobalTheory_HolDict_ShortVec_norm_mulVec_le
 -- name    : GlobalTheory.HolDict.ShortVec.norm_mulVec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:16.936462+00:00
 -- url     : https://prove2.me/theorems/21fbf15b-4477-5337-bd12-9e21d973332c

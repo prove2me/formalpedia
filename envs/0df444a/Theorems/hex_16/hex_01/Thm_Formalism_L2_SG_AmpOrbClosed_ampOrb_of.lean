@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_01.Thm_Formalism_L2_SG_AmpOrbClosed_ampOrb_of
 -- name    : Formalism.L2.SG.AmpOrbClosed.ampOrb_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:59:54.775248+00:00
 -- url     : https://prove2.me/theorems/1601d20d-5c6b-5b5f-ad56-a10490b42343

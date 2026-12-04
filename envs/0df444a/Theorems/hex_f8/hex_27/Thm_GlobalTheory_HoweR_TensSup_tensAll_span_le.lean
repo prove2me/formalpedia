@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_27.Thm_GlobalTheory_HoweR_TensSup_tensAll_span_le
 -- name    : GlobalTheory.HoweR.TensSup.tensAll_span_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:14.866222+00:00
 -- url     : https://prove2.me/theorems/f8272e0e-3414-5bc2-882c-e82a97bea94a

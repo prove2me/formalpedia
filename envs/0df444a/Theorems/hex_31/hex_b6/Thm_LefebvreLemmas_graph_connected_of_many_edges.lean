@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b6.Thm_LefebvreLemmas_graph_connected_of_many_edges
 -- name    : LefebvreLemmas.graph_connected_of_many_edges
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:47.177936+00:00
 -- url     : https://prove2.me/theorems/31b6a46c-63a1-524e-81ae-ec8e9baaf7d2

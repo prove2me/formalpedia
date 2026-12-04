@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1e.Thm_GlobalTheory_allSixLaws
 -- name    : GlobalTheory.allSixLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:12:14.915381+00:00
 -- url     : https://prove2.me/theorems/f91ead94-062d-5250-8f62-06fb0a6a971a

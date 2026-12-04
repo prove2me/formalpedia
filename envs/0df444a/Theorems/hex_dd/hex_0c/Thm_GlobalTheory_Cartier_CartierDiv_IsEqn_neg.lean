@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0c.Thm_GlobalTheory_Cartier_CartierDiv_IsEqn_neg
 -- name    : GlobalTheory.Cartier.CartierDiv.IsEqn.neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:57.269676+00:00
 -- url     : https://prove2.me/theorems/dd0cbfae-ef1d-567d-8c44-73283f3dd2d1

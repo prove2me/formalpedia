@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.FieldSize.SmallField.sz_mono
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T08:01:32.657026+00:00
+-- url     : https://prove2.me/submissions/0b1fccac-f841-4542-988a-9338438fbc69
+
+import Mathlib
+import Definitions.hex_1e.hex_aa.Def_Development_AbelianVarietyTheory_PublishedTheorems_WeberRayClassFields_WeberRayFieldSt
+import Definitions.hex_80.hex_8f.Def_Development_AbelianVarietyTheory_Definitions_HeightFunctions_JointQ
+import Definitions.hex_f6.hex_70.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_AssembleLattice
+import Definitions.hex_9e.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_DisjointExceptional
+import Definitions.hex_e4.hex_44.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConjugateEmbApply
+import Definitions.hex_b6.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_LogClassNumberLeLogAbsDiscrDiv
+import Definitions.hex_d7.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsFieldIdealsPrincipalStatement
+import Definitions.hex_c3.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_SzAdjoinRootOfUnity
+import Definitions.hex_1b.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_SzFieldRangeEmbedding
+import Definitions.hex_f9.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCapitulationFieldSizeStatement
+import Definitions.hex_e9.hex_40.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsImagQuadraticHostStatement
+import Definitions.hex_a2.hex_65.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSizeMonotoneStatement
+import Definitions.hex_77.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_SumSizesLeRingPolynomial
+import Definitions.hex_69.hex_11.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_HostXiOrderBoundsStatement
+import Definitions.hex_d4.hex_42.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSizeSupAddStatement
+import Definitions.hex_69.hex_47.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSizeWeberRay
+import Definitions.hex_5b.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsRichSmall
+import Theorems.hex_6f.hex_9b.Thm_GlobalTheory_T_field_size_monotone
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj GlobalTheory.Mem GlobalTheory.FinalJoin GlobalTheory.FinalJoin2 GlobalTheory.FieldSize
+open scoped IntermediateField
+open GlobalTheory GlobalTheory.FieldSize GlobalTheory.FieldSize.SmallField
+namespace GlobalTheory.FieldSize.SmallField
+theorem _root_.solution {F : IntermediateField ℚ ℂ} {a b a' b' : ℝ} (h : Sz F a b) (ha : a ≤ a') (hb : b ≤ b') :
+    Sz F a' b' := GlobalTheory.T.field_size_monotone.1 F a b a' b' h ha hb
+end GlobalTheory.FieldSize.SmallField

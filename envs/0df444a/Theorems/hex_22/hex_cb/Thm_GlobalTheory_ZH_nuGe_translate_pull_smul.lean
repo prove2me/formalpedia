@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cb.Thm_GlobalTheory_ZH_nuGe_translate_pull_smul
 -- name    : GlobalTheory.ZH.nuGe_translate_pull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:49.146409+00:00
 -- url     : https://prove2.me/theorems/22cbf2dd-b3bb-5f02-b062-9d08ceb83312

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e8.Thm_GlobalTheory_BKReal_sigma_pow_eq_one
 -- name    : GlobalTheory.BKReal.sigma_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:18.626869+00:00
 -- url     : https://prove2.me/theorems/6ee88828-7868-5839-a46f-f1aae7fae80e

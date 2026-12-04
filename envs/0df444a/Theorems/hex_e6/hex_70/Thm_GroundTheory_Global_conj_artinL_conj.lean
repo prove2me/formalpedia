@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_70.Thm_GroundTheory_Global_conj_artinL_conj
 -- name    : GroundTheory.Global.conj_artinL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:49.700437+00:00
 -- url     : https://prove2.me/theorems/e67013b8-30b3-534b-a58e-c6299e49b58f

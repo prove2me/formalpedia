@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_88.Thm_GlobalTheory_HcPort_clause2
 -- name    : GlobalTheory.HcPort.clause2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:18:44.186477+00:00
 -- url     : https://prove2.me/theorems/8a880af9-705c-5322-9464-1394ba6046a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_77.Thm_GlobalTheory_AdIsom_mem_hat_of_idem
 -- name    : GlobalTheory.AdIsom.mem_hat_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:36:12.870257+00:00
 -- url     : https://prove2.me/theorems/9a77701d-f593-5663-b226-029d06b24453

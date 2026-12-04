@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7c.Thm_GlobalTheory_Models_RankZero_zeta_one
 -- name    : GlobalTheory.Models.RankZero.zeta_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:29.211122+00:00
 -- url     : https://prove2.me/theorems/497c9fa8-c686-55a9-880f-320d6d8b99f6

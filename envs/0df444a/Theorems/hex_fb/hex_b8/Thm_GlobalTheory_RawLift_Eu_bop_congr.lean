@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b8.Thm_GlobalTheory_RawLift_Eu_bop_congr
 -- name    : GlobalTheory.RawLift.Eu.bop_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:37.98351+00:00
 -- url     : https://prove2.me/theorems/fbb8b522-f7ce-5b1d-b98e-9543078e3a7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_65.Thm_GlobalTheory_hwAt_conj_swap
 -- name    : GlobalTheory.hwAt_conj_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:30:40.35439+00:00
 -- url     : https://prove2.me/theorems/5465f1da-b8a8-4d2a-acb1-0f0f2b7f6663

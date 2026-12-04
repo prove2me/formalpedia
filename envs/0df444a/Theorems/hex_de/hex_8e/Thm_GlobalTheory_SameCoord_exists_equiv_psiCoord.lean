@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8e.Thm_GlobalTheory_SameCoord_exists_equiv_psiCoord
 -- name    : GlobalTheory.SameCoord.exists_equiv_psiCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:22:36.284504+00:00
 -- url     : https://prove2.me/theorems/de8ec003-9d34-5403-b344-0b46db8772ea

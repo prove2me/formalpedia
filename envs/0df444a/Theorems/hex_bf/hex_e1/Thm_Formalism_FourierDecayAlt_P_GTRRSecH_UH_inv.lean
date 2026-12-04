@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e1.Thm_Formalism_FourierDecayAlt_P_GTRRSecH_UH_inv
 -- name    : Formalism.FourierDecayAlt.P.GTRRSecH.UH_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:53.038811+00:00
 -- url     : https://prove2.me/theorems/bfe197d0-a4c0-5fc7-a387-1104c75acd75

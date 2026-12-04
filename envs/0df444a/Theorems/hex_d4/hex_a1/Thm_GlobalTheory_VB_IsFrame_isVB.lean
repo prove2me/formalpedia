@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a1.Thm_GlobalTheory_VB_IsFrame_isVB
 -- name    : GlobalTheory.VB.IsFrame.isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:11.060477+00:00
 -- url     : https://prove2.me/theorems/d4a19b6d-d923-5e20-b2ca-01fcfba738cf

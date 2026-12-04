@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_de.Thm_GlobalTheory_IdemIntegral_conj_mem_at
 -- name    : GlobalTheory.IdemIntegral.conj_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:43.948736+00:00
 -- url     : https://prove2.me/theorems/dede2032-53ed-55af-a65e-40a68ca24570

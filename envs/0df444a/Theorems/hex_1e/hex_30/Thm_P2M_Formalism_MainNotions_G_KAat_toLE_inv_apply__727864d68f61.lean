@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_30.Thm_P2M_Formalism_MainNotions_G_KAat_toLE_inv_apply__727864d68f61
 -- name    : P2M_Formalism_MainNotions_G_KAat_toLE_inv_apply__727864d68f61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:32.842732+00:00
 -- url     : https://prove2.me/theorems/1e30d274-068a-5815-baf9-e28ad12f020a

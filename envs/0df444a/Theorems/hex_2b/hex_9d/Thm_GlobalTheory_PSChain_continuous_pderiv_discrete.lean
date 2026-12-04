@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9d.Thm_GlobalTheory_PSChain_continuous_pderiv_discrete
 -- name    : GlobalTheory.PSChain.continuous_pderiv_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:48.999732+00:00
 -- url     : https://prove2.me/theorems/2b9dfd1e-399d-5110-9642-14c9d86b20da

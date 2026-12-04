@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f6.Thm_Formalism_L2_SG_Pf_LMK_B_eq
 -- name    : Formalism.L2.SG.Pf.LMK.B_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:57.305423+00:00
 -- url     : https://prove2.me/theorems/7ef64567-b16e-5c5d-bb5f-894e401a330d

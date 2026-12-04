@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e3.Thm_GlobalTheory_LiftOther_map_inv_mul_self
 -- name    : GlobalTheory.LiftOther.map_inv_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:36:55.809647+00:00
 -- url     : https://prove2.me/theorems/d7e3e1b2-a6b2-59ec-8e1f-702d2d6dfcf8

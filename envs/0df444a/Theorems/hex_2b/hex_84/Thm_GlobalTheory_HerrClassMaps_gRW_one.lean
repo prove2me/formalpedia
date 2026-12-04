@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_84.Thm_GlobalTheory_HerrClassMaps_gRW_one
 -- name    : GlobalTheory.HerrClassMaps.gRW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:02.774773+00:00
 -- url     : https://prove2.me/theorems/2b843404-5396-551f-b459-0fbb6f910bfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9e.Thm_GlobalTheory_HtMinPf_entry_bound
 -- name    : GlobalTheory.HtMinPf.entry_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:42.084713+00:00
 -- url     : https://prove2.me/theorems/919e9c5b-a609-53ad-bc36-4cef32c9e825

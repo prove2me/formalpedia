@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_33.Thm_GlobalTheory_Reg_GenInt_exists_finset_of_lift
 -- name    : GlobalTheory.Reg.GenInt.exists_finset_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:28.527844+00:00
 -- url     : https://prove2.me/theorems/4533bc3d-a927-500e-b0e6-88bbb1e72d0c

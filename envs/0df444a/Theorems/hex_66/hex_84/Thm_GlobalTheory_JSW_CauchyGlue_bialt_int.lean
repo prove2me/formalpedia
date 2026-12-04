@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_84.Thm_GlobalTheory_JSW_CauchyGlue_bialt_int
 -- name    : GlobalTheory.JSW.CauchyGlue.bialt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:02.13887+00:00
 -- url     : https://prove2.me/theorems/66840fe4-69b8-584a-b57d-736fc1b240b9

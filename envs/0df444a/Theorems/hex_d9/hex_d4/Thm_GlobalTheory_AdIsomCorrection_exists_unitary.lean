@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d4.Thm_GlobalTheory_AdIsomCorrection_exists_unitary
 -- name    : GlobalTheory.AdIsomCorrection.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:02:07.132804+00:00
 -- url     : https://prove2.me/theorems/d9d44c02-efa9-5eb8-8df4-7dcad91a640a

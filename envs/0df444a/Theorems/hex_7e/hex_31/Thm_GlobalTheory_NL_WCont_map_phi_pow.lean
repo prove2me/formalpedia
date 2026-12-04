@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_31.Thm_GlobalTheory_NL_WCont_map_phi_pow
 -- name    : GlobalTheory.NL.WCont.map_phi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:46:19.509483+00:00
 -- url     : https://prove2.me/theorems/7e3145f8-1cff-4ace-8d65-fadae2a4e805

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_90.Thm_GlobalTheory_HCF_Decay_decay
 -- name    : GlobalTheory.HCF.Decay.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:43:33.449861+00:00
 -- url     : https://prove2.me/theorems/cd905996-8b4d-5553-9023-f7c5f0239cbb

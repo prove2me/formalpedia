@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b8.Thm_GlobalTheory_LetterBasis_dlog_eq_zero
 -- name    : GlobalTheory.LetterBasis.dlog_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:38:29.865967+00:00
 -- url     : https://prove2.me/theorems/b5b8c90e-3fb3-558e-8772-8e64b9d8144b

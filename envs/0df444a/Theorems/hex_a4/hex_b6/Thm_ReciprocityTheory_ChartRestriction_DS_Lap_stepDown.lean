@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b6.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_stepDown
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.stepDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:44:54.419927+00:00
 -- url     : https://prove2.me/theorems/a4b6e3ec-e92b-509e-a998-d829aa102241

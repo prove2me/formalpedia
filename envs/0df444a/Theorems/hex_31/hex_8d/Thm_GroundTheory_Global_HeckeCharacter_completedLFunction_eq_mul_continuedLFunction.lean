@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8d.Thm_GroundTheory_Global_HeckeCharacter_completedLFunction_eq_mul_continuedLFunction
 -- name    : GroundTheory.Global.HeckeCharacter.completedLFunction_eq_mul_continuedLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:59.835577+00:00
 -- url     : https://prove2.me/theorems/318db826-670f-50d5-b0c2-37d78455d035

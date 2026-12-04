@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6e.Thm_GlobalTheory_CoverOnto_frBor_of_isometry
 -- name    : GlobalTheory.CoverOnto.frBor_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:15:44.876056+00:00
 -- url     : https://prove2.me/theorems/fe6ed644-04b3-5e9e-a49d-076800224f03

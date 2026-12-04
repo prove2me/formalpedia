@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_81.Thm_GlobalTheory_HWL_FixedBasis_base
 -- name    : GlobalTheory.HWL.FixedBasis.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:52:11.708168+00:00
 -- url     : https://prove2.me/theorems/c281932e-27a4-5469-a48e-b839a081c699

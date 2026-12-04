@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_63.Thm_GlobalTheory_HkTuple_listed_iff
 -- name    : GlobalTheory.HkTuple.listed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:02.548504+00:00
 -- url     : https://prove2.me/theorems/be639525-2ac5-560b-b845-7c7b2798c93f

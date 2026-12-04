@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_66.Thm_GlobalTheory_HL_CoordSum_tsum_reps_eq
 -- name    : GlobalTheory.HL.CoordSum.tsum_reps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:44:44.126596+00:00
 -- url     : https://prove2.me/theorems/326657a7-a536-5a09-addd-d08764aff901

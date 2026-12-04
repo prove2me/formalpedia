@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_70.Thm_GlobalTheory_HolDict_FlowGS_partial_nonneg
 -- name    : GlobalTheory.HolDict.FlowGS.partial_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:58.269416+00:00
 -- url     : https://prove2.me/theorems/eb70ebcc-e15a-50cb-8bdd-43677f7389ef

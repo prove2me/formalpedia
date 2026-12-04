@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5c.Thm_GlobalTheory_T_exists_numberField_qkPoints_complex_degeneration
 -- name    : GlobalTheory.T.exists_numberField_qkPoints_complex_degeneration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:16.045882+00:00
 -- url     : https://prove2.me/theorems/635c76e8-f155-5409-a2e5-f7a66dd260c4

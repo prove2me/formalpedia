@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c8.Thm_GlobalTheory_HatNF_RadBound_nv_pow
 -- name    : GlobalTheory.HatNF.RadBound.nv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:17:56.001777+00:00
 -- url     : https://prove2.me/theorems/69c8a7fc-ae57-5e3c-a4c3-34d7ff5d6088

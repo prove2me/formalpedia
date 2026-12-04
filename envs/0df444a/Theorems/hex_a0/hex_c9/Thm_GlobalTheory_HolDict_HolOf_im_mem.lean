@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c9.Thm_GlobalTheory_HolDict_HolOf_im_mem
 -- name    : GlobalTheory.HolDict.HolOf.im_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:19.54817+00:00
 -- url     : https://prove2.me/theorems/a0c95128-2f1a-5358-96a9-2d494a3b67f0

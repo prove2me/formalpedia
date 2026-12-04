@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_07.Thm_GlobalTheory_KaExists_exists_kaVal_dvr
 -- name    : GlobalTheory.KaExists.exists_kaVal_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:10.07138+00:00
 -- url     : https://prove2.me/theorems/92074e88-7ffb-5d75-b944-d23841a4da2c

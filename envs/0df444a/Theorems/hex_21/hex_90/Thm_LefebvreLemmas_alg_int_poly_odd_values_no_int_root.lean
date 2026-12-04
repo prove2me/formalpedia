@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_90.Thm_LefebvreLemmas_alg_int_poly_odd_values_no_int_root
 -- name    : LefebvreLemmas.alg_int_poly_odd_values_no_int_root
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.020495+00:00
 -- url     : https://prove2.me/theorems/21901398-fb16-5005-a13d-d23b4b3e4beb

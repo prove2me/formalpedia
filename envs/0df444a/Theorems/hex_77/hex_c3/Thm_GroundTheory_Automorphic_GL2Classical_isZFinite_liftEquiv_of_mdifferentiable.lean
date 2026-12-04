@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c3.Thm_GroundTheory_Automorphic_GL2Classical_isZFinite_liftEquiv_of_mdifferentiable
 -- name    : GroundTheory.Automorphic.GL2Classical.isZFinite_liftEquiv_of_mdifferentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:26.795129+00:00
 -- url     : https://prove2.me/theorems/77c38e82-c664-590f-8443-9e9c1e9bf55a

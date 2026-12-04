@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_30.Thm_GlobalTheory_HeckeEx_appLE_eq_mul_of_sv
 -- name    : GlobalTheory.HeckeEx.appLE_eq_mul_of_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:16:44.585912+00:00
 -- url     : https://prove2.me/theorems/4e3087f9-4f7f-5779-8aff-147e42be41b1

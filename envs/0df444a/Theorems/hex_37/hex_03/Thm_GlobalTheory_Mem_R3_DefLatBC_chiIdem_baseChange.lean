@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_03.Thm_GlobalTheory_Mem_R3_DefLatBC_chiIdem_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.chiIdem_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:50.321964+00:00
 -- url     : https://prove2.me/theorems/3703c771-9b5c-5dde-99e6-f2c21da77763

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_58.Thm_GlobalTheory_KeyVal_valuation_eq_of_isLocGen
 -- name    : GlobalTheory.KeyVal.valuation_eq_of_isLocGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:08.240787+00:00
 -- url     : https://prove2.me/theorems/1058280b-f193-56e9-b81c-144a838a7ff2

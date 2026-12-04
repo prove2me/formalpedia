@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d3.Thm_GlobalTheory_PMon_Ram_ringChar_residue_eq_of_ordIs
 -- name    : GlobalTheory.PMon.Ram.ringChar_residue_eq_of_ordIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:52.974852+00:00
 -- url     : https://prove2.me/theorems/b1d334fc-dbaf-5028-9398-edba7009c98f

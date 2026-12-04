@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_62.Thm_GlobalTheory_CompanionTheory_UGeo_tau_right_inv
 -- name    : GlobalTheory.CompanionTheory.UGeo.tau_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:35.531553+00:00
 -- url     : https://prove2.me/theorems/4162a710-04b5-554d-af02-3a6546be4450

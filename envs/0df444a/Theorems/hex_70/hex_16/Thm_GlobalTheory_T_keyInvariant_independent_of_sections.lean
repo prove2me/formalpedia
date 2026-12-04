@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_16.Thm_GlobalTheory_T_keyInvariant_independent_of_sections
 -- name    : GlobalTheory.T.keyInvariant_independent_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:43.455087+00:00
 -- url     : https://prove2.me/theorems/7016ea85-a602-56ec-a726-fed2d91c5b27

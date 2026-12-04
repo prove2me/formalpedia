@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_09.Thm_GlobalTheory_HoweR_SecondQuad_fockFirstAction_matrixUnit_eq
 -- name    : GlobalTheory.HoweR.SecondQuad.fockFirstAction_matrixUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:25:45.701989+00:00
 -- url     : https://prove2.me/theorems/3f09273d-76c5-5e20-8eb2-efc42460f2ed

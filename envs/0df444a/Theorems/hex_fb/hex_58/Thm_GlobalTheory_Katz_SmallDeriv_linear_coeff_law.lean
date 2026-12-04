@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_GlobalTheory_Katz_SmallDeriv_linear_coeff_law
 -- name    : GlobalTheory.Katz.SmallDeriv.linear_coeff_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:05.847791+00:00
 -- url     : https://prove2.me/theorems/fb583b19-85b6-5bd8-817f-d5e058400627

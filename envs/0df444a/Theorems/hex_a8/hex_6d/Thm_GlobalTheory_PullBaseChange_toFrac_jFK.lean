@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6d.Thm_GlobalTheory_PullBaseChange_toFrac_jFK
 -- name    : GlobalTheory.PullBaseChange.toFrac_jFK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:04.606481+00:00
 -- url     : https://prove2.me/theorems/a86d01a6-a8be-5198-adb4-1e4796aa3fa8

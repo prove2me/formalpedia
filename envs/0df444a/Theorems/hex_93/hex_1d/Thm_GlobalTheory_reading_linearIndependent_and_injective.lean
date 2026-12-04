@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1d.Thm_GlobalTheory_reading_linearIndependent_and_injective
 -- name    : GlobalTheory.reading_linearIndependent_and_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:57.09085+00:00
 -- url     : https://prove2.me/theorems/931d7582-4dec-5f61-80b6-db2ba7fed551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d3.Thm_GlobalTheory_LastPeriod_sqAt_nonneg
 -- name    : GlobalTheory.LastPeriod.sqAt_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:54.902622+00:00
 -- url     : https://prove2.me/theorems/f1d3cc13-07b9-50b9-a784-3e04aacaa41e

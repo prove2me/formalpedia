@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_05.Thm_GlobalTheory_CompanionTheory_ExhGood_exh_good
 -- name    : GlobalTheory.CompanionTheory.ExhGood.exh_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:26.300164+00:00
 -- url     : https://prove2.me/theorems/350568d9-8c64-5d30-abca-e9d5288e099a

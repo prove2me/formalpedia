@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e9.Thm_GlobalTheory_HoweD_QuadFockD_cv_true
 -- name    : GlobalTheory.HoweD.QuadFockD.cv_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:25:45.723304+00:00
 -- url     : https://prove2.me/theorems/7ae9e15e-f607-5ac9-a4e5-98306238f3f6

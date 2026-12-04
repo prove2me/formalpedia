@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0a.Thm_GlobalTheory_PolDvr_relAmple_kTriv_of_generic_fibre
 -- name    : GlobalTheory.PolDvr.relAmple_kTriv_of_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:31:01.56759+00:00
 -- url     : https://prove2.me/theorems/380a83ce-e5b7-5776-ac32-bab9e52f409e

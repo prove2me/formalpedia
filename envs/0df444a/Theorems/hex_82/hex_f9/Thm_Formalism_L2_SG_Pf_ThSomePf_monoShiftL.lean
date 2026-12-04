@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f9.Thm_Formalism_L2_SG_Pf_ThSomePf_monoShiftL
 -- name    : Formalism.L2.SG.Pf.ThSomePf.monoShiftL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:21.788627+00:00
 -- url     : https://prove2.me/theorems/82f910a7-3c34-5800-8f03-bc433b1f932d

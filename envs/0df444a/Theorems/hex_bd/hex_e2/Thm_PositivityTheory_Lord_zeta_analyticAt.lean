@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e2.Thm_PositivityTheory_Lord_zeta_analyticAt
 -- name    : PositivityTheory.Lord.zeta_analyticAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:52:54.260702+00:00
 -- url     : https://prove2.me/theorems/bde2534e-03e6-540e-8df9-a2e32452a2c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_60.Thm_GlobalTheory_Cartier_CartierDiv_IsEqn_generatesAt_aeval_iff
 -- name    : GlobalTheory.Cartier.CartierDiv.IsEqn.generatesAt_aeval_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:35:05.450502+00:00
 -- url     : https://prove2.me/theorems/6d60e2c9-4dc8-576d-9571-39fab910008e

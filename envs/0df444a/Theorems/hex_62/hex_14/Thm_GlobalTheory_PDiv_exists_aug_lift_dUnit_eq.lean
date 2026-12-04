@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_14.Thm_GlobalTheory_PDiv_exists_aug_lift_dUnit_eq
 -- name    : GlobalTheory.PDiv.exists_aug_lift_dUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:35.890189+00:00
 -- url     : https://prove2.me/theorems/62140bf7-4e00-5abd-be63-24f0ef2b1891

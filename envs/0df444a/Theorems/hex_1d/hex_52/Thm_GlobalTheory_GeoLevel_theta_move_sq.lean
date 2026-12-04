@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_52.Thm_GlobalTheory_GeoLevel_theta_move_sq
 -- name    : GlobalTheory.GeoLevel.theta_move_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:55:18.353795+00:00
 -- url     : https://prove2.me/theorems/1d52f731-0b10-5989-80e3-2dc839a0ce43

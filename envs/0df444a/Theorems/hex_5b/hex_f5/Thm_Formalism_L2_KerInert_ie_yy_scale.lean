@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f5.Thm_Formalism_L2_KerInert_ie_yy_scale
 -- name    : Formalism.L2.KerInert.ie_yy_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:15:14.693486+00:00
 -- url     : https://prove2.me/theorems/5bf52de3-fad3-5e02-b694-95bae9b89b03

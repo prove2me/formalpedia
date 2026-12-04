@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_18.Thm_LefebvreLemmas_alg_symmetric_sq_eq_zero
 -- name    : LefebvreLemmas.alg_symmetric_sq_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.141481+00:00
 -- url     : https://prove2.me/theorems/d81884b8-73be-5ace-9f03-b83ba7b61c8b

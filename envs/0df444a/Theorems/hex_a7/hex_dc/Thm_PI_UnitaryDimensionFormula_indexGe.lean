@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dc.Thm_PI_UnitaryDimensionFormula_indexGe
 -- name    : PI.UnitaryDimensionFormula.indexGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:02:03.036294+00:00
 -- url     : https://prove2.me/theorems/a7dcc67d-e824-5762-a101-bf08c0805269

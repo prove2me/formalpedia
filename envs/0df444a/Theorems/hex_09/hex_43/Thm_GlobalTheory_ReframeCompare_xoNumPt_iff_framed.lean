@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_43.Thm_GlobalTheory_ReframeCompare_xoNumPt_iff_framed
 -- name    : GlobalTheory.ReframeCompare.xoNumPt_iff_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:06:37.080297+00:00
 -- url     : https://prove2.me/theorems/0943c924-7ef4-5e63-9eca-ae4c430f2622

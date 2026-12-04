@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_DiscreteGroups_sglob_DzRed_rep_mul_apply
 -- name    : DiscreteGroups.sglob.DzRed.rep_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:05:05.809991+00:00
 -- url     : https://prove2.me/theorems/a111fa84-57af-543b-9f2c-bfbc5833fd46

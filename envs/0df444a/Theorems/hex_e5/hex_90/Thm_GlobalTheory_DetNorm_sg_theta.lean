@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_90.Thm_GlobalTheory_DetNorm_sg_theta
 -- name    : GlobalTheory.DetNorm.sg_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:16:45.738481+00:00
 -- url     : https://prove2.me/theorems/e5908790-b373-5538-b97d-4939e8ccfe9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b8.Thm_ReciprocityTheory_ChartRestriction_DS_DecInf_decSm
 -- name    : ReciprocityTheory.ChartRestriction.DS.DecInf.decSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:13:32.145281+00:00
 -- url     : https://prove2.me/theorems/68b85e80-32c6-5ae9-a492-839ebe6e72a2

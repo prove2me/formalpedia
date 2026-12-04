@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c6.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_eU_mem
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.eU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:47.381653+00:00
 -- url     : https://prove2.me/theorems/7ec6e516-94a3-555f-8166-caf6326d38ed

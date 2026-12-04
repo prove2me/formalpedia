@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b7.Thm_GlobalTheory_PMon_kroneckerMap_mul_map_ringHom
 -- name    : GlobalTheory.PMon.kroneckerMap_mul_map_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:18.685773+00:00
 -- url     : https://prove2.me/theorems/2ab7156a-a182-5a61-a591-5831918ac81d

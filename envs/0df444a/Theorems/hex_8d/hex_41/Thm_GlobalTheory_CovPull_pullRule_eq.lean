@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_41.Thm_GlobalTheory_CovPull_pullRule_eq
 -- name    : GlobalTheory.CovPull.pullRule_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:43:33.336484+00:00
 -- url     : https://prove2.me/theorems/8d41415c-e556-5963-98d3-edc9bff1e39d

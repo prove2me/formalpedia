@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_GlobalTheory_AmpleBig_IsLocalFn_card_le_globalSectionsDim_of_localFnOfPowerSection
 -- name    : GlobalTheory.AmpleBig.IsLocalFn.card_le_globalSectionsDim_of_localFnOfPowerSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:48.278485+00:00
 -- url     : https://prove2.me/theorems/ab468b6a-ddd3-5a9d-8ab4-6ad36bc4e3ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d7.Thm_GlobalTheory_PowUnif_compat_box
 -- name    : GlobalTheory.PowUnif.compat_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:26.486169+00:00
 -- url     : https://prove2.me/theorems/aed7e861-cc91-5aa9-a2b6-6c9affab2263

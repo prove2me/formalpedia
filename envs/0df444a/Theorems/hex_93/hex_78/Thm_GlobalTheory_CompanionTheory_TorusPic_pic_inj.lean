@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_78.Thm_GlobalTheory_CompanionTheory_TorusPic_pic_inj
 -- name    : GlobalTheory.CompanionTheory.TorusPic.pic_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:19:17.123636+00:00
 -- url     : https://prove2.me/theorems/937824b0-c797-5ef2-acaa-4f63b70089c7

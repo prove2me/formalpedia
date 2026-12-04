@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ed.Thm_GlobalTheory_HL_StdStab_stab_coordLat
 -- name    : GlobalTheory.HL.StdStab.stab_coordLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:37:45.68843+00:00
 -- url     : https://prove2.me/theorems/f1ed7cb4-edc2-463f-9303-47cb1c5fed31

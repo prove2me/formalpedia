@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4d.Thm_GlobalTheory_T_cusp_form_moderate_growth_compact
 -- name    : GlobalTheory.T.cusp_form_moderate_growth_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:43:49.417487+00:00
 -- url     : https://prove2.me/theorems/0b4d6f6d-f7e0-5f84-bf38-5564dc3578eb

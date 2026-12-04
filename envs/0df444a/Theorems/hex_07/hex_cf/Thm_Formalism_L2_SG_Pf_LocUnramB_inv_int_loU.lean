@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cf.Thm_Formalism_L2_SG_Pf_LocUnramB_inv_int_loU
 -- name    : Formalism.L2.SG.Pf.LocUnramB.inv_int_loU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:37:27.415815+00:00
 -- url     : https://prove2.me/theorems/07cfcaf3-10ab-5e3f-b526-3a1cd7f30c15

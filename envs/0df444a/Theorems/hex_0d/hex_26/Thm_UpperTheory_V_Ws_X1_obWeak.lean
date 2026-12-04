@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_26.Thm_UpperTheory_V_Ws_X1_obWeak
 -- name    : UpperTheory.V.Ws.X1.obWeak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:39.453689+00:00
 -- url     : https://prove2.me/theorems/0d26ca66-ab69-5027-a54d-33c02059b9f4

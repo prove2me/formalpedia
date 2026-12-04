@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_87.Thm_GlobalTheory_QLog_map_algebraMap_powerSeriesEvalTwoGroups
 -- name    : GlobalTheory.QLog.map_algebraMap_powerSeriesEvalTwoGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:31.933708+00:00
 -- url     : https://prove2.me/theorems/1b87af94-3837-5520-8033-cea151035524

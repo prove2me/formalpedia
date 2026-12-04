@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b0.Thm_GlobalTheory_PMon_Ram_doublingArith_step
 -- name    : GlobalTheory.PMon.Ram.doublingArith_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:31.808959+00:00
 -- url     : https://prove2.me/theorems/17b0f45e-d4b2-52ca-a7da-c2ee314353aa

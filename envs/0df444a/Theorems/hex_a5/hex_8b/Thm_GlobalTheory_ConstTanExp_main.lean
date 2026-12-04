@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8b.Thm_GlobalTheory_ConstTanExp_main
 -- name    : GlobalTheory.ConstTanExp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:01:51.206978+00:00
 -- url     : https://prove2.me/theorems/a58bf764-609c-5bca-af3e-9dc2e733b01c

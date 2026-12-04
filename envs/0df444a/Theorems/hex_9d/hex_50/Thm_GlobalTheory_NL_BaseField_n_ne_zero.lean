@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_50.Thm_GlobalTheory_NL_BaseField_n_ne_zero
 -- name    : GlobalTheory.NL.BaseField.n_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:48.478858+00:00
 -- url     : https://prove2.me/theorems/9d50c358-d980-5ca3-b980-6acf64896dc7

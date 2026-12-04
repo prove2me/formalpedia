@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a4.Thm_PositivityTheory_UnitaryDecomposition_Com_smooth_map
 -- name    : PositivityTheory.UnitaryDecomposition.Com.smooth_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:42:11.044112+00:00
 -- url     : https://prove2.me/theorems/65a4ab67-c874-552a-9b7a-4f690fadcf02

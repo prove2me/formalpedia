@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ac.Thm_GlobalTheory_Reg_exists_countable_atlas
 -- name    : GlobalTheory.Reg.exists_countable_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:31.27007+00:00
 -- url     : https://prove2.me/theorems/71acde5c-7a04-5fd6-88c5-85fd65a63964

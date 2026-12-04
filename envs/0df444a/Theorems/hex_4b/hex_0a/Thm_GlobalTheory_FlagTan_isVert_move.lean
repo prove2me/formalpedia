@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0a.Thm_GlobalTheory_FlagTan_isVert_move
 -- name    : GlobalTheory.FlagTan.isVert_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:55.57213+00:00
 -- url     : https://prove2.me/theorems/4b0a439f-35cc-594e-8feb-2062ccc6b488

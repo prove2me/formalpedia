@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4f.Thm_GlobalTheory_JSW_SpanModel_mspan_left
 -- name    : GlobalTheory.JSW.SpanModel.mspan_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:30.518755+00:00
 -- url     : https://prove2.me/theorems/1b4f93c8-e0ec-5e64-88d5-3a5b3f68aefb

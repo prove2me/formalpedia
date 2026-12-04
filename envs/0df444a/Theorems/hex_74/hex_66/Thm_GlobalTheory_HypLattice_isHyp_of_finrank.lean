@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_66.Thm_GlobalTheory_HypLattice_isHyp_of_finrank
 -- name    : GlobalTheory.HypLattice.isHyp_of_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:53.811935+00:00
 -- url     : https://prove2.me/theorems/7466903a-706b-5e0f-9eeb-e227e16e482f

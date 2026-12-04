@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_28.Thm_GlobalTheory_HerrNatural_norm_eq_of_v_eq
 -- name    : GlobalTheory.HerrNatural.norm_eq_of_v_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T21:10:10.861448+00:00
 -- url     : https://prove2.me/theorems/f72812ae-171e-5e4c-905f-6c41f07cc32e

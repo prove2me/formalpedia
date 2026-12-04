@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a3.Thm_Formalism_L2_SG_Pf_TupOrb_flagStabilizer_mul_mem
 -- name    : Formalism.L2.SG.Pf.TupOrb.flagStabilizer_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:43.434483+00:00
 -- url     : https://prove2.me/theorems/0da3ee27-b478-5ccc-89a0-5a11df129531

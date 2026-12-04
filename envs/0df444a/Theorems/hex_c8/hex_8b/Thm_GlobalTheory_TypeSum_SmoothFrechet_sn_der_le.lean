@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8b.Thm_GlobalTheory_TypeSum_SmoothFrechet_sn_der_le
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.sn_der_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:48:10.640303+00:00
 -- url     : https://prove2.me/theorems/c88b24a6-219d-5a99-b909-da0dcd21fba4

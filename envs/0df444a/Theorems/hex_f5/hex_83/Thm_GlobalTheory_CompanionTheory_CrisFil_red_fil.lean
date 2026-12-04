@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_83.Thm_GlobalTheory_CompanionTheory_CrisFil_red_fil
 -- name    : GlobalTheory.CompanionTheory.CrisFil.red_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:55.339534+00:00
 -- url     : https://prove2.me/theorems/f5830501-b26e-5f0c-ba1b-2993161ab034

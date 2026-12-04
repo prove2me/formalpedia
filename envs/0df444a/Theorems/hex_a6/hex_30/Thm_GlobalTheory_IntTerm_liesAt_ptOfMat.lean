@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_30.Thm_GlobalTheory_IntTerm_liesAt_ptOfMat
 -- name    : GlobalTheory.IntTerm.liesAt_ptOfMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:33.231927+00:00
 -- url     : https://prove2.me/theorems/a6302c50-a14b-5727-9a05-02629812ec70

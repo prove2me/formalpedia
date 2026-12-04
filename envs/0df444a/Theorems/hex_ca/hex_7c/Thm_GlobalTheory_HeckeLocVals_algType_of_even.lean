@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7c.Thm_GlobalTheory_HeckeLocVals_algType_of_even
 -- name    : GlobalTheory.HeckeLocVals.algType_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:51.994043+00:00
 -- url     : https://prove2.me/theorems/ca7cd7f9-4238-56ba-91cc-c57b6329da5f

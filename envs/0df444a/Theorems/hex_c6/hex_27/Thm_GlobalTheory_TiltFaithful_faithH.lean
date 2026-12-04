@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_27.Thm_GlobalTheory_TiltFaithful_faithH
 -- name    : GlobalTheory.TiltFaithful.faithH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:29:22.962402+00:00
 -- url     : https://prove2.me/theorems/c62798db-e366-58cd-ac30-196ef311c175

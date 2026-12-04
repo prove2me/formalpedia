@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_GlobalTheory_ConjGal_wd_conj_above
 -- name    : GlobalTheory.ConjGal.wd_conj_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:54:00.71156+00:00
 -- url     : https://prove2.me/theorems/53a94c26-fe77-5940-b9cc-36bf7fcdafb7

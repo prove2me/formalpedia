@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2f.Thm_GlobalTheory_LocOver_TermOver_img_one
 -- name    : GlobalTheory.LocOver.TermOver.img_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:49.062637+00:00
 -- url     : https://prove2.me/theorems/7c2f1c18-2462-5e03-a73c-57da07329884

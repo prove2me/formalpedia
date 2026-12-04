@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_45.Thm_GlobalTheory_CoverTrace_norm_gal_C
 -- name    : GlobalTheory.CoverTrace.norm_gal_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:26.265994+00:00
 -- url     : https://prove2.me/theorems/3445b4fd-ebfb-5646-896f-6391202b0ef2

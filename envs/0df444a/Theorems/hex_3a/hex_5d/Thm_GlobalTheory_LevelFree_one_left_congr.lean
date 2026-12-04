@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5d.Thm_GlobalTheory_LevelFree_one_left_congr
 -- name    : GlobalTheory.LevelFree.one_left_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:07.281087+00:00
 -- url     : https://prove2.me/theorems/3a5d89e5-3439-5ef6-af88-57464ee5cdf4

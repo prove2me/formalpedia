@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_89.Thm_GlobalTheory_FrameNorm_abs_fn_frBor
 -- name    : GlobalTheory.FrameNorm.abs_fn_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:54:19.443868+00:00
 -- url     : https://prove2.me/theorems/08892ade-ef5e-5a73-8612-b5f556f44a64

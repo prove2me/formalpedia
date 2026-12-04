@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_39.Thm_GlobalTheory_LocDual_frameD_exists
 -- name    : GlobalTheory.LocDual.frameD_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:24.733157+00:00
 -- url     : https://prove2.me/theorems/1639a0f6-4468-56c0-9855-669c9ade619e

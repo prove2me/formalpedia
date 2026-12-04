@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_13.Thm_GlobalTheory_PMon_Ram_card_le_index_mul_card_map_inf
 -- name    : GlobalTheory.PMon.Ram.card_le_index_mul_card_map_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:23.645941+00:00
 -- url     : https://prove2.me/theorems/c813657f-eae4-534f-a239-fd44590bb7ce

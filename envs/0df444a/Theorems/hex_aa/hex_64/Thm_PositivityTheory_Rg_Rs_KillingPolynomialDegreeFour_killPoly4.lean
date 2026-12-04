@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_64.Thm_PositivityTheory_Rg_Rs_KillingPolynomialDegreeFour_killPoly4
 -- name    : PositivityTheory.Rg.Rs.KillingPolynomialDegreeFour.killPoly4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:13.346118+00:00
 -- url     : https://prove2.me/theorems/aa64c13b-8a8c-5ae2-8f5a-6f7302c721fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_83.Thm_GlobalTheory_GeoLevel_exists_root_half
 -- name    : GlobalTheory.GeoLevel.exists_root_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:41:12.67178+00:00
 -- url     : https://prove2.me/theorems/2583326a-72f0-5b05-96d1-c91f7f0bec1b

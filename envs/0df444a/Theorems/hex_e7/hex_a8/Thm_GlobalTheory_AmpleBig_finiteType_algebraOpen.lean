@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a8.Thm_GlobalTheory_AmpleBig_finiteType_algebraOpen
 -- name    : GlobalTheory.AmpleBig.finiteType_algebraOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:57:53.04148+00:00
 -- url     : https://prove2.me/theorems/e7a85b9b-9ad1-5cd6-91d6-a37ac862c1bd

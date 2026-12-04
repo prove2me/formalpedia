@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_68.Thm_GlobalTheory_T_eventually_kottwitz_lattice_separable_minpoly
 -- name    : GlobalTheory.T.eventually_kottwitz_lattice_separable_minpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:16:59.163497+00:00
 -- url     : https://prove2.me/theorems/a6688385-3013-5c83-a16d-76720a486fbd

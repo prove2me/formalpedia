@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_05.Thm_GlobalTheory_FieldBCModel_wd
 -- name    : GlobalTheory.FieldBCModel.wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:40:41.824201+00:00
 -- url     : https://prove2.me/theorems/fb05a98f-710d-549c-834a-4a80c1649c64

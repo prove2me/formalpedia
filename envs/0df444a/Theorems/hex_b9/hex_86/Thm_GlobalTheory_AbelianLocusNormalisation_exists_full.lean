@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_86.Thm_GlobalTheory_AbelianLocusNormalisation_exists_full
 -- name    : GlobalTheory.AbelianLocusNormalisation.exists_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:56:08.796903+00:00
 -- url     : https://prove2.me/theorems/b986b450-a847-54cc-b796-133619e4cdb0

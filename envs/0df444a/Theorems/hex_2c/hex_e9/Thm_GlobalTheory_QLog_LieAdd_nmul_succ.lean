@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e9.Thm_GlobalTheory_QLog_LieAdd_nmul_succ
 -- name    : GlobalTheory.QLog.LieAdd.nmul_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:47.74759+00:00
 -- url     : https://prove2.me/theorems/2ce98017-91ef-5051-adf8-f0f5dcbd0a82

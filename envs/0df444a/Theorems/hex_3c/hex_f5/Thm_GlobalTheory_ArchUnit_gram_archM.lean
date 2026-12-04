@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f5.Thm_GlobalTheory_ArchUnit_gram_archM
 -- name    : GlobalTheory.ArchUnit.gram_archM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:44.994508+00:00
 -- url     : https://prove2.me/theorems/3cf5fa4c-7398-5456-9372-2c8975f78031

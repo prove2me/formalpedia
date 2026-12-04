@@ -47282,8 +47282,8 @@
 {"parent": "PositivityTheory.KReal.Delta.dl_raiL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_raiR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.dl_raiR", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_unit", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.Delta.dl_unit", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_unit", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.Delta.dl_unit", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.eq_sum_units", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.eq_sum_units", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDelta", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.Delta.mulL", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreDefs", "via": ["solution", "statement"]}
@@ -48011,13 +48011,13 @@
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.star_trace", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreRoot", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreStar", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.star_tw", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.sum_upd", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreCasC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.sum_upd", "child": "PositivityTheory.KReal.updInv", "via": ["solution"]}
-{"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["statement"]}
-{"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["statement"]}
+{"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.KReal.supp2", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_col_neg", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreSupp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.KReal.supp_col_pos", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_CoreLie", "via": ["solution", "statement"]}
@@ -54631,8 +54631,8 @@
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.deg_add", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_ZeroRight", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.exists_q", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymKEqZeroOfOm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.mem_S_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_EquivLift", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.mem_S_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_SymbolFirstFamilyOfMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.LC.CoreD.mem_S_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_ZeroRight", "via": ["solution", "statement"]}

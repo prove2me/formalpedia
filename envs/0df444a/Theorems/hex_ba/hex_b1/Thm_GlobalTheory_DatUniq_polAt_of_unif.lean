@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b1.Thm_GlobalTheory_DatUniq_polAt_of_unif
 -- name    : GlobalTheory.DatUniq.polAt_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:29.963007+00:00
 -- url     : https://prove2.me/theorems/bab18249-f2a3-5398-8c1f-f9f1430d6ee9

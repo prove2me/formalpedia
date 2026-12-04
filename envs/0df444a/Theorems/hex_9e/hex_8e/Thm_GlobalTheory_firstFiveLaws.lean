@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8e.Thm_GlobalTheory_firstFiveLaws
 -- name    : GlobalTheory.firstFiveLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:30:01.689334+00:00
 -- url     : https://prove2.me/theorems/9e8e6708-8e26-54a6-b27b-b907cb06fb55

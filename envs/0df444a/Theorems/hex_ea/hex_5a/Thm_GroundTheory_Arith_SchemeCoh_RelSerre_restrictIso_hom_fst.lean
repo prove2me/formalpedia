@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5a.Thm_GroundTheory_Arith_SchemeCoh_RelSerre_restrictIso_hom_fst
 -- name    : GroundTheory.Arith.SchemeCoh.RelSerre.restrictIso_hom_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:39:54.141994+00:00
 -- url     : https://prove2.me/theorems/ea5ac397-271f-5f2e-b874-df54f69cd7ff

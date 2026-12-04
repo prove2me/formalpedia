@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_02.Thm_GlobalTheory_Mem_Th_Realises_formSub
 -- name    : GlobalTheory.Mem.Th.Realises.formSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:36:00.002499+00:00
 -- url     : https://prove2.me/theorems/85021d80-770f-5fd1-8eec-8ef4b11c6ec4

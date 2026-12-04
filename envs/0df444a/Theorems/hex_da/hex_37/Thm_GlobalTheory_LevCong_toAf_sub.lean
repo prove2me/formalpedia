@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_37.Thm_GlobalTheory_LevCong_toAf_sub
 -- name    : GlobalTheory.LevCong.toAf_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:40.833489+00:00
 -- url     : https://prove2.me/theorems/da3760f4-05f8-537f-b9bd-c716e4885301

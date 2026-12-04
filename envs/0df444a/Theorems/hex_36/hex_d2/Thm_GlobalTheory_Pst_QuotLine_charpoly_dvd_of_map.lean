@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d2.Thm_GlobalTheory_Pst_QuotLine_charpoly_dvd_of_map
 -- name    : GlobalTheory.Pst.QuotLine.charpoly_dvd_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:03:38.956562+00:00
 -- url     : https://prove2.me/theorems/36d21b4d-602e-5e4d-a802-c49faab14bcf

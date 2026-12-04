@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_exists_flagStep
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_flagStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:39.324001+00:00
 -- url     : https://prove2.me/theorems/c6e27bc1-86b1-53a0-ba17-3ba1332922ab

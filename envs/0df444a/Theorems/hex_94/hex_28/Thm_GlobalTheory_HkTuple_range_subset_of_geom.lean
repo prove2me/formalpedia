@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_28.Thm_GlobalTheory_HkTuple_range_subset_of_geom
 -- name    : GlobalTheory.HkTuple.range_subset_of_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:28:50.997579+00:00
 -- url     : https://prove2.me/theorems/9428dc1e-a5db-5ddc-a24c-a00d96bb0b5e

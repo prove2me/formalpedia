@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1c.Thm_GlobalTheory_AbLaw_finrank_sections_principal_polarisation_eq_one
 -- name    : GlobalTheory.AbLaw.finrank_sections_principal_polarisation_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:03:18.234424+00:00
 -- url     : https://prove2.me/theorems/a81cb41a-9a1b-5d2e-9e08-d1a3008137a2

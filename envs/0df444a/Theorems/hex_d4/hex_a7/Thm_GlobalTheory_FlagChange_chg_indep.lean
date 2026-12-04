@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a7.Thm_GlobalTheory_FlagChange_chg_indep
 -- name    : GlobalTheory.FlagChange.chg_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:24:49.860866+00:00
 -- url     : https://prove2.me/theorems/d4a7f12b-2e00-5707-9476-8f03b8206a95

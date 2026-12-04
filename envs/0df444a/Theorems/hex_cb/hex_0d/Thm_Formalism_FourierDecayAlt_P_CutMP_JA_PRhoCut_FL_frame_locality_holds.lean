@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_PRhoCut_FL_frame_locality_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.PRhoCut.FL.frame_locality_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:15:17.096566+00:00
 -- url     : https://prove2.me/theorems/cb0d3799-2ea0-56df-88e9-af60fd397dd0

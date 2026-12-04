@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ec.Thm_GlobalTheory_FieldSize_curveOver_of_weberSet
 -- name    : GlobalTheory.FieldSize.curveOver_of_weberSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:43:46.747844+00:00
 -- url     : https://prove2.me/theorems/f9ec9472-6f67-58f7-accd-604ce596048b

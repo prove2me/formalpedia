@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_54.Thm_GlobalTheory_CompRed_isoTyp_subrep
 -- name    : GlobalTheory.CompRed.isoTyp_subrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:43.890653+00:00
 -- url     : https://prove2.me/theorems/4e5474c4-27ff-5a7e-a279-8e405194c556

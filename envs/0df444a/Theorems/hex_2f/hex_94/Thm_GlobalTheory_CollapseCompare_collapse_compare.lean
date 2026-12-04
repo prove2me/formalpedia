@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_94.Thm_GlobalTheory_CollapseCompare_collapse_compare
 -- name    : GlobalTheory.CollapseCompare.collapse_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:00:39.550394+00:00
 -- url     : https://prove2.me/theorems/2f944a8b-4efc-5d2a-9606-bd962fe11b3d

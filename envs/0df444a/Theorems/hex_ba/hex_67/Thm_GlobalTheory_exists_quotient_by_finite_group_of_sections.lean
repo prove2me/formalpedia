@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_67.Thm_GlobalTheory_exists_quotient_by_finite_group_of_sections
 -- name    : GlobalTheory.exists_quotient_by_finite_group_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:08.839541+00:00
 -- url     : https://prove2.me/theorems/ba670f70-a829-53d6-a444-d74d94c5abcd

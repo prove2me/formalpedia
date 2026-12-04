@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_29.Thm_GlobalTheory_QLog_ValLin_eval_map_hom
 -- name    : GlobalTheory.QLog.ValLin.eval_map_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:11.721506+00:00
 -- url     : https://prove2.me/theorems/7529af84-5241-5761-ab7b-0b342ab5c631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0a.Thm_GlobalTheory_HeckeCompl_fin_inv_mul
 -- name    : GlobalTheory.HeckeCompl.fin_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:23.622991+00:00
 -- url     : https://prove2.me/theorems/b90a1b41-379b-5272-82ce-dad249839364

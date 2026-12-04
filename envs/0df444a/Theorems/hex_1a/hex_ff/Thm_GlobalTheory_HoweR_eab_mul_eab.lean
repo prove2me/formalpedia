@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_GlobalTheory_HoweR_eab_mul_eab
 -- name    : GlobalTheory.HoweR.eab_mul_eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:53.875243+00:00
 -- url     : https://prove2.me/theorems/1aff287f-dc0f-58cc-b2e0-381a9288ed8c

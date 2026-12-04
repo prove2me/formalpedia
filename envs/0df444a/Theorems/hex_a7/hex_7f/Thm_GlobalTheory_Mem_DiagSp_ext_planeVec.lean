@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7f.Thm_GlobalTheory_Mem_DiagSp_ext_planeVec
 -- name    : GlobalTheory.Mem.DiagSp.ext_planeVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:05.824738+00:00
 -- url     : https://prove2.me/theorems/a77f51e2-5e3e-5cae-9749-2e22d89eec89

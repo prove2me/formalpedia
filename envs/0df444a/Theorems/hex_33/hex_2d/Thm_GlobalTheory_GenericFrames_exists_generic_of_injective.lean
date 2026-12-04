@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2d.Thm_GlobalTheory_GenericFrames_exists_generic_of_injective
 -- name    : GlobalTheory.GenericFrames.exists_generic_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:03:33.76471+00:00
 -- url     : https://prove2.me/theorems/332dbcd0-fe24-598d-9597-d6a581b8e27e

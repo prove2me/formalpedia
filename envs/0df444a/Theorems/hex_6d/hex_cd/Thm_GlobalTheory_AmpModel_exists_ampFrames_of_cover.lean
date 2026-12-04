@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cd.Thm_GlobalTheory_AmpModel_exists_ampFrames_of_cover
 -- name    : GlobalTheory.AmpModel.exists_ampFrames_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:44:02.317133+00:00
 -- url     : https://prove2.me/theorems/6dcdc07e-4539-548d-a62b-9f241d87bb8c

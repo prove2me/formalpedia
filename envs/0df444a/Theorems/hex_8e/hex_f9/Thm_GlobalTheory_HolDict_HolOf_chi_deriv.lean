@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f9.Thm_GlobalTheory_HolDict_HolOf_chi_deriv
 -- name    : GlobalTheory.HolDict.HolOf.chi_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:26.321552+00:00
 -- url     : https://prove2.me/theorems/8ef9d6d4-12b5-5147-b242-b1740e756298

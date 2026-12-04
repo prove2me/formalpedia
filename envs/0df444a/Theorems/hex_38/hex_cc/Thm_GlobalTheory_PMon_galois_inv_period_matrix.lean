@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cc.Thm_GlobalTheory_PMon_galois_inv_period_matrix
 -- name    : GlobalTheory.PMon.galois_inv_period_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:13.66266+00:00
 -- url     : https://prove2.me/theorems/38ccb5bd-8085-5c65-acf0-3b0d2b28d095

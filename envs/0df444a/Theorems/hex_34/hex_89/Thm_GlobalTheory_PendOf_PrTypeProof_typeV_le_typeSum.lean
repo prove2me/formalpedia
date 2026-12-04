@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_89.Thm_GlobalTheory_PendOf_PrTypeProof_typeV_le_typeSum
 -- name    : GlobalTheory.PendOf.PrTypeProof.typeV_le_typeSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:43:02.451637+00:00
 -- url     : https://prove2.me/theorems/348979c9-6086-5f31-bd69-7090e46dcc0f

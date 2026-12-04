@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_44.Thm_GlobalTheory_FormalAlgebraise_algebraisation
 -- name    : GlobalTheory.FormalAlgebraise.algebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:53.657073+00:00
 -- url     : https://prove2.me/theorems/984409d0-fb57-5494-b008-75ed81767f8f

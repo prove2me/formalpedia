@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cb.Thm_GlobalTheory_ThetaAffineGlue_unique_affine
 -- name    : GlobalTheory.ThetaAffineGlue.unique_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:42:49.998255+00:00
 -- url     : https://prove2.me/theorems/7bcbb6d7-d2a8-5fb7-a5db-7706e830320b

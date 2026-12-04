@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_AbB_exists_act
 -- name    : GlobalTheory.CompanionTheory.Ar.AbB.exists_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:32:24.435585+00:00
 -- url     : https://prove2.me/theorems/f8a934c9-2d70-5d4a-b0fe-69c7c23123a1

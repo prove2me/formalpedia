@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4e.Thm_GlobalTheory_GivenXi_levelForm_cutoff_tendsto_below
 -- name    : GlobalTheory.GivenXi.levelForm_cutoff_tendsto_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:55:22.562149+00:00
 -- url     : https://prove2.me/theorems/f14e9c39-3598-5563-99fa-2fd36aacde04

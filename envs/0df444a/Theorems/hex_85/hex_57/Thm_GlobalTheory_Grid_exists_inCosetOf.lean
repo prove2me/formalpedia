@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_57.Thm_GlobalTheory_Grid_exists_inCosetOf
 -- name    : GlobalTheory.Grid.exists_inCosetOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:49:58.062872+00:00
 -- url     : https://prove2.me/theorems/8557aa8b-9756-5922-bb61-9499cad990c5

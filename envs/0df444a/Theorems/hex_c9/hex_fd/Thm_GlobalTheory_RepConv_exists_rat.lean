@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fd.Thm_GlobalTheory_RepConv_exists_rat
 -- name    : GlobalTheory.RepConv.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:17:38.641813+00:00
 -- url     : https://prove2.me/theorems/c9fd3038-d490-5246-8b02-6139248e7594

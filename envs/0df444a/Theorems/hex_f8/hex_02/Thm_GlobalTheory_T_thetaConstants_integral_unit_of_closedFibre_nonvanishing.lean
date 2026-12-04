@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_02.Thm_GlobalTheory_T_thetaConstants_integral_unit_of_closedFibre_nonvanishing
 -- name    : GlobalTheory.T.thetaConstants_integral_unit_of_closedFibre_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:34.583299+00:00
 -- url     : https://prove2.me/theorems/f80241a1-378f-558b-8caa-c85271385ae3

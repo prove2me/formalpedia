@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_19.Thm_GlobalTheory_HWL_Cmp_OpenDisc_lev_pi
 -- name    : GlobalTheory.HWL.Cmp.OpenDisc.lev_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:54:50.001283+00:00
 -- url     : https://prove2.me/theorems/4d19b3c7-aef2-52ba-8712-57097792215a

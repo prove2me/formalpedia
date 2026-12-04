@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fc.Thm_GlobalTheory_PsCo_PcEF_MatrixRepresentation_isEmbedding_mat
 -- name    : GlobalTheory.PsCo.PcEF.MatrixRepresentation.isEmbedding_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:26.253253+00:00
 -- url     : https://prove2.me/theorems/b3fc3643-a086-54da-b445-461dc48bb968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0d.Thm_GlobalTheory_CoverTrace_trace_sum_smul_map
 -- name    : GlobalTheory.CoverTrace.trace_sum_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:38.276634+00:00
 -- url     : https://prove2.me/theorems/750d27f9-07dc-5a84-bc85-fdf7ed4dc0ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_17.Thm_GlobalTheory_T_kernelTrivial_of_every_point_covered
 -- name    : GlobalTheory.T.kernelTrivial_of_every_point_covered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:35:34.051503+00:00
 -- url     : https://prove2.me/theorems/9017da5e-73b3-54fc-b30a-8a1a6351c2e7

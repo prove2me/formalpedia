@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b0.Thm_GlobalTheory_SplitCompositum_ncard_eq_finrank_adjoin
 -- name    : GlobalTheory.SplitCompositum.ncard_eq_finrank_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:49.09574+00:00
 -- url     : https://prove2.me/theorems/42b06e1c-e454-5819-a84f-b283c1d13476

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4c.Thm_GlobalTheory_PrismSplit_existsUnique_of_separated
 -- name    : GlobalTheory.PrismSplit.existsUnique_of_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:04.552484+00:00
 -- url     : https://prove2.me/theorems/ca4caa71-d124-5ac3-a831-1b8921762845

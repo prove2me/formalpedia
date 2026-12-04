@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_56.Thm_GlobalTheory_Core_Rk_miPinned_withFin_iff
 -- name    : GlobalTheory.Core.Rk.miPinned_withFin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:28.410486+00:00
 -- url     : https://prove2.me/theorems/e8564038-67af-57c3-b675-9c262ae6a014

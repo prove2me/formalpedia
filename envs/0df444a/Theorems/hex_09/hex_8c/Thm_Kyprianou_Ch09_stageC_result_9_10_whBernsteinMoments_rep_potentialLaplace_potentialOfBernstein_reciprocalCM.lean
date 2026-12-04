@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8c.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_potentialOfBernstein_reciprocalCM
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_potentialOfBernstein_reciprocalCM
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-04T07:42:48.253247+00:00
 -- url     : https://prove2.me/theorems/098c6a1c-1674-53ec-849c-7ce4185402f3

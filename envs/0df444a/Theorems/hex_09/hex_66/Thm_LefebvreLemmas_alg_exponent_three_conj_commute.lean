@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_66.Thm_LefebvreLemmas_alg_exponent_three_conj_commute
 -- name    : LefebvreLemmas.alg_exponent_three_conj_commute
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.474502+00:00
 -- url     : https://prove2.me/theorems/096693db-5c0f-5fc2-b23d-9a32444fd842

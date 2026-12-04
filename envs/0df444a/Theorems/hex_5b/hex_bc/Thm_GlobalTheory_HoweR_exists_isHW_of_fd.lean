@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bc.Thm_GlobalTheory_HoweR_exists_isHW_of_fd
 -- name    : GlobalTheory.HoweR.exists_isHW_of_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:01.057118+00:00
 -- url     : https://prove2.me/theorems/5bbcff71-7542-56a6-a758-ecb1563490d3

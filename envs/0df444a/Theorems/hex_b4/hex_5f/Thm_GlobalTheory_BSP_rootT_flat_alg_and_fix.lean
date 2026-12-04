@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5f.Thm_GlobalTheory_BSP_rootT_flat_alg_and_fix
 -- name    : GlobalTheory.BSP.rootT_flat_alg_and_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:13:44.924482+00:00
 -- url     : https://prove2.me/theorems/b45fcbc0-d121-5e6d-b3b1-412eb99b3dc8

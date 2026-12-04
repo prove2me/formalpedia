@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_66.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScaledCoisometryNorms_sumGram_entries
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScaledCoisometryNorms.sumGram_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:46.238054+00:00
 -- url     : https://prove2.me/theorems/4f66d498-3271-5b75-bf96-4ac96584f020

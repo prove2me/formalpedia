@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_dc.Thm_GlobalTheory_LFun_singleAt_add
 -- name    : GlobalTheory.LFun.singleAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:14.593487+00:00
 -- url     : https://prove2.me/theorems/b1dccd4e-d571-58db-aba8-faffda0b0447

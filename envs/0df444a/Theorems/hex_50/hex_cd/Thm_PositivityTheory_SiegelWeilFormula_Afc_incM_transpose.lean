@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cd.Thm_PositivityTheory_SiegelWeilFormula_Afc_incM_transpose
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:35:07.261681+00:00
 -- url     : https://prove2.me/theorems/50cdd6a8-c1d2-527c-976f-210b5caa493f

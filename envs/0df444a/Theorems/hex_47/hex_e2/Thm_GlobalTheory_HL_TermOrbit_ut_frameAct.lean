@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e2.Thm_GlobalTheory_HL_TermOrbit_ut_frameAct
 -- name    : GlobalTheory.HL.TermOrbit.ut_frameAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:01:59.99649+00:00
 -- url     : https://prove2.me/theorems/47e20bd8-50b6-5ea7-bf27-be2a42bf9b59

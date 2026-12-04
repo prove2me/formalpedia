@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_dc.Thm_GlobalTheory_GO_SplitGlue_sameAt_symm
 -- name    : GlobalTheory.GO.SplitGlue.sameAt_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:43.951331+00:00
 -- url     : https://prove2.me/theorems/a9dc4654-aeff-55ef-aa65-4f9eddc9b5c3

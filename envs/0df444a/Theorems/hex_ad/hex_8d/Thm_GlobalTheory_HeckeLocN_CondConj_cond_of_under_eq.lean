@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8d.Thm_GlobalTheory_HeckeLocN_CondConj_cond_of_under_eq
 -- name    : GlobalTheory.HeckeLocN.CondConj.cond_of_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:11.883566+00:00
 -- url     : https://prove2.me/theorems/ad8d27cc-d770-5165-ad88-f0293d74e868

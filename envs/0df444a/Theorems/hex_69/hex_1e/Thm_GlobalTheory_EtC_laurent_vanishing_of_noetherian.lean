@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1e.Thm_GlobalTheory_EtC_laurent_vanishing_of_noetherian
 -- name    : GlobalTheory.EtC.laurent_vanishing_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:45:09.079814+00:00
 -- url     : https://prove2.me/theorems/691e3663-b0d5-5aaa-8554-b6bca4434af8

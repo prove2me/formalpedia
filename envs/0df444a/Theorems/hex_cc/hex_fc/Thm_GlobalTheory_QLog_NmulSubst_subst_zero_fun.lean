@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fc.Thm_GlobalTheory_QLog_NmulSubst_subst_zero_fun
 -- name    : GlobalTheory.QLog.NmulSubst.subst_zero_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:23.252373+00:00
 -- url     : https://prove2.me/theorems/ccfc1b79-2aba-5fc7-bd8f-9f4f90ca45b0

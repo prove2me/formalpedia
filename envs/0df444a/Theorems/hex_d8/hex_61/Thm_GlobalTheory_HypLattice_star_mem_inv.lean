@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_61.Thm_GlobalTheory_HypLattice_star_mem_inv
 -- name    : GlobalTheory.HypLattice.star_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:31.391208+00:00
 -- url     : https://prove2.me/theorems/d861177a-54a7-5072-88f6-d51dd18b2b45

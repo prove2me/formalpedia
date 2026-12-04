@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_86.Thm_GlobalTheory_PosOne_exUp_bilPos
 -- name    : GlobalTheory.PosOne.exUp_bilPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:33.689526+00:00
 -- url     : https://prove2.me/theorems/ca86ac79-df88-563c-9b5a-3e044687a17c

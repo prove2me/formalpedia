@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_13.Thm_GlobalTheory_CobHom_coeff_cob1_homogeneous_binomial
 -- name    : GlobalTheory.CobHom.coeff_cob1_homogeneous_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:02:42.551497+00:00
 -- url     : https://prove2.me/theorems/dd139284-36ab-5287-ba93-d1e69c2b275c

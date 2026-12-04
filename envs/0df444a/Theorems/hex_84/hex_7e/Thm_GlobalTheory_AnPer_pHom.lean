@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7e.Thm_GlobalTheory_AnPer_pHom
 -- name    : GlobalTheory.AnPer.pHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:59:57.066459+00:00
 -- url     : https://prove2.me/theorems/847e2328-c542-56d8-8134-9d9a90f9d8ee

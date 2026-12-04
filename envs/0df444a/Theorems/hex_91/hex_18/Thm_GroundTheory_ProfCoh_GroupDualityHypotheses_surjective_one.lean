@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_18.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_surjective_one
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.surjective_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:44.585949+00:00
 -- url     : https://prove2.me/theorems/91187e4e-d343-5073-bad0-2146906f4cc4

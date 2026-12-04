@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_88.Thm_GlobalTheory_MajCols_sum_eq_dot
 -- name    : GlobalTheory.MajCols.sum_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:46.000479+00:00
 -- url     : https://prove2.me/theorems/8b88ce5e-8476-5301-a72f-58af676d356a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8d.Thm_P2M_GlobalTheory_CompanionTheory_AdjQuot_HasNGQuot_of_ind__right_e4d48828d6d8
 -- name    : P2M_GlobalTheory_CompanionTheory_AdjQuot_HasNGQuot_of_ind__right_e4d48828d6d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:46.693532+00:00
 -- url     : https://prove2.me/theorems/c08d68ff-cbb4-5f71-a90c-a1bc7900d153

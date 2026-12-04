@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_85.Thm_GlobalTheory_T_thetaIdealFamily_universal_property
 -- name    : GlobalTheory.T.thetaIdealFamily_universal_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:36.164324+00:00
 -- url     : https://prove2.me/theorems/2485ae85-b1f1-52cc-a52d-88f6789cfca1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_90.Thm_GlobalTheory_BrCompare_fock_gen
 -- name    : GlobalTheory.BrCompare.fock_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:37:22.101545+00:00
 -- url     : https://prove2.me/theorems/5d90f9a1-34d2-58cb-9165-464d619038df

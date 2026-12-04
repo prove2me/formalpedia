@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_43.Thm_GlobalTheory_Ex_OneGen_theta_at_trait
 -- name    : GlobalTheory.Ex.OneGen.theta_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:10:42.912571+00:00
 -- url     : https://prove2.me/theorems/5243022a-9040-5211-8774-e4b83bcfb945

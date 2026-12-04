@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ee.Thm_GlobalTheory_BSP_DiscSer_phi_alg
 -- name    : GlobalTheory.BSP.DiscSer.phi_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:37.630216+00:00
 -- url     : https://prove2.me/theorems/c4ee44b0-afcc-5184-adc6-0ca21c301d7f

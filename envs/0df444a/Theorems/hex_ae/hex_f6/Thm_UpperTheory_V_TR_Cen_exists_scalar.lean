@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f6.Thm_UpperTheory_V_TR_Cen_exists_scalar
 -- name    : UpperTheory.V.TR.Cen.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:18:04.612028+00:00
 -- url     : https://prove2.me/theorems/aef69cff-3c59-5a91-aa0a-9147ddc2264f

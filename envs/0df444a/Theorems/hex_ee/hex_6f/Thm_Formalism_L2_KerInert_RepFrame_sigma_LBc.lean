@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6f.Thm_Formalism_L2_KerInert_RepFrame_sigma_LBc
 -- name    : Formalism.L2.KerInert.RepFrame.sigma_LBc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:15:38.309621+00:00
 -- url     : https://prove2.me/theorems/ee6fe0fd-be54-5ead-955c-c3604130993e

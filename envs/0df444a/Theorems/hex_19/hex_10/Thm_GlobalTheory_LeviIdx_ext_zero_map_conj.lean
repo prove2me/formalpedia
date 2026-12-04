@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_10.Thm_GlobalTheory_LeviIdx_ext_zero_map_conj
 -- name    : GlobalTheory.LeviIdx.ext_zero_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:36.66286+00:00
 -- url     : https://prove2.me/theorems/191001ab-cedf-5a41-bb0b-c4e88621a75d

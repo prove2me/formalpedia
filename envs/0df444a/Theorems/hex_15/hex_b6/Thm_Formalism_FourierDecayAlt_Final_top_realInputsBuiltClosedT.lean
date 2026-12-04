@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b6.Thm_Formalism_FourierDecayAlt_Final_top_realInputsBuiltClosedT
 -- name    : Formalism.FourierDecayAlt.Final.top_realInputsBuiltClosedT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:22:56.256203+00:00
 -- url     : https://prove2.me/theorems/15b6a577-d2d7-55ca-b0c6-6f7442975077

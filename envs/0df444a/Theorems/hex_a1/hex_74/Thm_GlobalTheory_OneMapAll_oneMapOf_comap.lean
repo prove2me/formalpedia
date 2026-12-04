@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_74.Thm_GlobalTheory_OneMapAll_oneMapOf_comap
 -- name    : GlobalTheory.OneMapAll.oneMapOf_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:25:12.306478+00:00
 -- url     : https://prove2.me/theorems/a1742879-af18-5e43-8e3c-b08152f0ddc9

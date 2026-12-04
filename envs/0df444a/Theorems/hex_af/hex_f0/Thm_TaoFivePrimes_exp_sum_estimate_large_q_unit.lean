@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_TaoFivePrimes_exp_sum_estimate_large_q_unit
 -- name    : TaoFivePrimes.exp_sum_estimate_large_q_unit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-09-07T09:10:44.434808+00:00
 -- url     : https://prove2.me/theorems/aff0354f-39ac-428b-b93a-57fc43055689

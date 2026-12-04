@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_54.Thm_PI_VolStabSW_detAdm_holds
 -- name    : PI.VolStabSW.detAdm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:36:52.557823+00:00
 -- url     : https://prove2.me/theorems/1b54a7cb-8b25-4bf1-a655-fad8e81db778

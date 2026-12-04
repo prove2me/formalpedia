@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7a.Thm_GlobalTheory_CovDomGrp_flag_iff
 -- name    : GlobalTheory.CovDomGrp.flag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:00.110981+00:00
 -- url     : https://prove2.me/theorems/367afa03-ec37-5992-98e5-43dbb9e37798

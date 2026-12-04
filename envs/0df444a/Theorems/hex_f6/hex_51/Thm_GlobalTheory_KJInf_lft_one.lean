@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_51.Thm_GlobalTheory_KJInf_lft_one
 -- name    : GlobalTheory.KJInf.lft_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:52.10142+00:00
 -- url     : https://prove2.me/theorems/f6511afd-e1b2-5ed6-a936-b4477286a4ad

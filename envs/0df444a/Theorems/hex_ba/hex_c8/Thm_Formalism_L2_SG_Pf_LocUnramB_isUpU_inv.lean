@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c8.Thm_Formalism_L2_SG_Pf_LocUnramB_isUpU_inv
 -- name    : Formalism.L2.SG.Pf.LocUnramB.isUpU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:41:53.701478+00:00
 -- url     : https://prove2.me/theorems/bac86396-e825-59ab-b16c-717686c4c5fc

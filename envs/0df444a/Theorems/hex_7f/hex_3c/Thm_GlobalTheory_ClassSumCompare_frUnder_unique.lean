@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_GlobalTheory_ClassSumCompare_frUnder_unique
 -- name    : GlobalTheory.ClassSumCompare.frUnder_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:55:03.060635+00:00
 -- url     : https://prove2.me/theorems/7f3ce9b2-94be-5802-a3ea-c5d2dfb23acb

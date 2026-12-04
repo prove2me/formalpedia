@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6c.Thm_Formalism_L2_SG_RowsConc_diagonal_contribution_of_equal_words
 -- name    : Formalism.L2.SG.RowsConc.diagonal_contribution_of_equal_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:54.974899+00:00
 -- url     : https://prove2.me/theorems/fd6ccf63-668b-5b26-b287-9071ba525f8e

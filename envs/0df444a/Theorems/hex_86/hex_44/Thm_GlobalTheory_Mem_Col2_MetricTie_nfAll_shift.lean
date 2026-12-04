@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_44.Thm_GlobalTheory_Mem_Col2_MetricTie_nfAll_shift
 -- name    : GlobalTheory.Mem.Col2.MetricTie.nfAll_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:38.271481+00:00
 -- url     : https://prove2.me/theorems/86441125-bbc1-580c-b4ae-a81474256d0a

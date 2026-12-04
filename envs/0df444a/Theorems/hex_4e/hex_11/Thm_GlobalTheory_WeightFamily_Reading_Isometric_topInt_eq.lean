@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_11.Thm_GlobalTheory_WeightFamily_Reading_Isometric_topInt_eq
 -- name    : GlobalTheory.WeightFamily.Reading.Isometric.topInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:27:51.511566+00:00
 -- url     : https://prove2.me/theorems/4e11e3d0-1313-5d40-865c-537ba6bf8951

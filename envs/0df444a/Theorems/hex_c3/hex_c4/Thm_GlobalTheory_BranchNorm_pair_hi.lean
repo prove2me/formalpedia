@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c4.Thm_GlobalTheory_BranchNorm_pair_hi
 -- name    : GlobalTheory.BranchNorm.pair_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:08:54.483491+00:00
 -- url     : https://prove2.me/theorems/c3c4feda-d961-571d-9266-9a9aa73cf12a

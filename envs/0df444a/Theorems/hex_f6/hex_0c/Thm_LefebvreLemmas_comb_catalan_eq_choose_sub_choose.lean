@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0c.Thm_LefebvreLemmas_comb_catalan_eq_choose_sub_choose
 -- name    : LefebvreLemmas.comb_catalan_eq_choose_sub_choose
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:02.973476+00:00
 -- url     : https://prove2.me/theorems/f60cf195-f677-53bf-92e6-31226252c145

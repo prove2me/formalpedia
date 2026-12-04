@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_70.Thm_GlobalTheory_JointHarm_FMul_fmat_mul
 -- name    : GlobalTheory.JointHarm.FMul.fmat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:40.458419+00:00
 -- url     : https://prove2.me/theorems/947015b2-2f0f-59d4-bb63-8b3c8ea2d022

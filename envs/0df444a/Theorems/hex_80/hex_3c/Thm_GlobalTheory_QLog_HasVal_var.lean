@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3c.Thm_GlobalTheory_QLog_HasVal_var
 -- name    : GlobalTheory.QLog.HasVal.var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:59.097762+00:00
 -- url     : https://prove2.me/theorems/803c9cf0-de87-52da-9177-068e770917da

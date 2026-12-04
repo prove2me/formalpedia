@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c1.Thm_Formalism_FourierDecayAlt_P_CutSE_sliceGood_dT
 -- name    : Formalism.FourierDecayAlt.P.CutSE.sliceGood_dT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:56:35.745503+00:00
 -- url     : https://prove2.me/theorems/16c164ae-13ad-5a2b-ae1d-6e933ee5b751

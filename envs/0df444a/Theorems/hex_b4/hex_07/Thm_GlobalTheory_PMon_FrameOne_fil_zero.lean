@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_PMon_FrameOne_fil_zero
 -- name    : GlobalTheory.PMon.FrameOne.fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:22.26023+00:00
 -- url     : https://prove2.me/theorems/b4074e4e-3642-5591-9496-7c3f74e80c29

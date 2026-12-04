@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_54.Thm_GlobalTheory_T_weylLattice_exists_cofactorTwist_dual
 -- name    : GlobalTheory.T.weylLattice_exists_cofactorTwist_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:34:55.773146+00:00
 -- url     : https://prove2.me/theorems/7254ba50-ca78-59db-a630-243d9410f43a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_dd.Thm_GlobalTheory_MtIn_mem_lvlNab_iff
 -- name    : GlobalTheory.MtIn.mem_lvlNab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:39.468799+00:00
 -- url     : https://prove2.me/theorems/95dde16c-1dcf-56e3-b00b-2e54e1708caf

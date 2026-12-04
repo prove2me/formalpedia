@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_74.Thm_GlobalTheory_Mem_Col2_MemChart_cosetIn_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.cosetIn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:19:30.592479+00:00
 -- url     : https://prove2.me/theorems/6a74dbc5-3d2e-5dc2-8b57-8124e951ffd7

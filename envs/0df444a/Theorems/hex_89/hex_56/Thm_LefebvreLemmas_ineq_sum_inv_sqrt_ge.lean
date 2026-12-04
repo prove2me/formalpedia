@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_56.Thm_LefebvreLemmas_ineq_sum_inv_sqrt_ge
 -- name    : LefebvreLemmas.ineq_sum_inv_sqrt_ge
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:19.807567+00:00
 -- url     : https://prove2.me/theorems/8956c38e-56bc-59dd-9939-94e16df07eec

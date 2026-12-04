@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4f.Thm_GlobalTheory_RankZeroFrames_exists_model_int
 -- name    : GlobalTheory.RankZeroFrames.exists_model_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:30.071364+00:00
 -- url     : https://prove2.me/theorems/2a4f2e31-a822-5076-809f-a9c727507c67

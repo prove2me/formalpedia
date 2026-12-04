@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_12.Thm_GlobalTheory_T_familyUniformisation_isComplexUniformisation
 -- name    : GlobalTheory.T.familyUniformisation_isComplexUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:47:03.13326+00:00
 -- url     : https://prove2.me/theorems/7912e063-6bcc-5021-9e4d-02506f77d397

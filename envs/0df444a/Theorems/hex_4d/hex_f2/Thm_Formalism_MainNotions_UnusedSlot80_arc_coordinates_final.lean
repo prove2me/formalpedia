@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f2.Thm_Formalism_MainNotions_UnusedSlot80_arc_coordinates_final
 -- name    : Formalism.MainNotions.UnusedSlot80.arc_coordinates_final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:38:16.291403+00:00
 -- url     : https://prove2.me/theorems/4df2dce6-60f8-5a3d-b75c-ae2323457382

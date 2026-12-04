@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_89.Thm_GlobalTheory_Pst_StLat_log_trunc_pow
 -- name    : GlobalTheory.Pst.StLat.log_trunc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:33:41.496866+00:00
 -- url     : https://prove2.me/theorems/f0894bde-5ac1-5894-9a2b-2da22d222b9c

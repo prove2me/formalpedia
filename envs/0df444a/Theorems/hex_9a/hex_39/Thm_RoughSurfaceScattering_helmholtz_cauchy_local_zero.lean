@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_39.Thm_RoughSurfaceScattering_helmholtz_cauchy_local_zero
 -- name    : RoughSurfaceScattering.helmholtz_cauchy_local_zero
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:00:03.444751+00:00
 -- url     : https://prove2.me/theorems/9a3940e8-8bda-5380-8a72-c32b81d71509

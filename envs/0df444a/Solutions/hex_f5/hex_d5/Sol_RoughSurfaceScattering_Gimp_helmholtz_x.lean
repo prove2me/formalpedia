@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.Gimp_helmholtz_x
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T00:54:45.648514+00:00
 -- url     : https://prove2.me/submissions/628401e9-9ca6-4b21-8113-6defafa8ef67
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

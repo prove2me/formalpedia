@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d5.Thm_GlobalTheory_WeilDeligne_unr_wdOf_iff
 -- name    : GlobalTheory.WeilDeligne.unr_wdOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:30.996847+00:00
 -- url     : https://prove2.me/theorems/f0d55452-aa10-59e8-b8e2-933f3c8bfc9e

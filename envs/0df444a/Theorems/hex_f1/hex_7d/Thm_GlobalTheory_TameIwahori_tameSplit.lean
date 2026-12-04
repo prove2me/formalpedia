@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7d.Thm_GlobalTheory_TameIwahori_tameSplit
 -- name    : GlobalTheory.TameIwahori.tameSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:43:46.215486+00:00
 -- url     : https://prove2.me/theorems/f17d5b2c-18eb-5de9-ae4f-9adaf480c95d

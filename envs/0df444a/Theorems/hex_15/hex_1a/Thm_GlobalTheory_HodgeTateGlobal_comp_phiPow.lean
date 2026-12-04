@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1a.Thm_GlobalTheory_HodgeTateGlobal_comp_phiPow
 -- name    : GlobalTheory.HodgeTateGlobal.comp_phiPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:25:38.36423+00:00
 -- url     : https://prove2.me/theorems/151a618b-75c8-55a2-a2f8-b161db6e5371

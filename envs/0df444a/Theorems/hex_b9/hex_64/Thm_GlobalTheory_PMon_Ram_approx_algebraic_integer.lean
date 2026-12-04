@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_64.Thm_GlobalTheory_PMon_Ram_approx_algebraic_integer
 -- name    : GlobalTheory.PMon.Ram.approx_algebraic_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:51.131889+00:00
 -- url     : https://prove2.me/theorems/b9643d2b-ae05-5f1b-a4eb-b000d67e758c

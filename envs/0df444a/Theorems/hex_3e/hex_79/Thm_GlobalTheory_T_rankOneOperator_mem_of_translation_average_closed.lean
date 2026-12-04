@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_GlobalTheory_T_rankOneOperator_mem_of_translation_average_closed
 -- name    : GlobalTheory.T.rankOneOperator_mem_of_translation_average_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:46:37.917474+00:00
 -- url     : https://prove2.me/theorems/3e793f97-9465-50cf-b637-acae2c885e2a

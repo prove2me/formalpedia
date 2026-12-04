@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_96.Thm_GlobalTheory_ThetaFacCompl_exists_orth
 -- name    : GlobalTheory.ThetaFacCompl.exists_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:29:13.630331+00:00
 -- url     : https://prove2.me/theorems/8696243f-531b-5237-b36a-16864bc77cb8

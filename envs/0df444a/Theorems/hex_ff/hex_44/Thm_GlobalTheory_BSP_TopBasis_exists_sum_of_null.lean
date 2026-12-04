@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_44.Thm_GlobalTheory_BSP_TopBasis_exists_sum_of_null
 -- name    : GlobalTheory.BSP.TopBasis.exists_sum_of_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:55.887904+00:00
 -- url     : https://prove2.me/theorems/ff440d8a-c8a4-52ee-a3ba-dfbff7d79b27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_61.Thm_PositivityTheory_SiegelWeilFormula_Afc_not_herm_skew
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.not_herm_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:35.026562+00:00
 -- url     : https://prove2.me/theorems/9d61d5e6-e6a7-56df-971d-f2c356572d99

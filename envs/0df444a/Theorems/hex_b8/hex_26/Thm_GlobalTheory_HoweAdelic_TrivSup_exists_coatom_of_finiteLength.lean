@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_26.Thm_GlobalTheory_HoweAdelic_TrivSup_exists_coatom_of_finiteLength
 -- name    : GlobalTheory.HoweAdelic.TrivSup.exists_coatom_of_finiteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:23.700478+00:00
 -- url     : https://prove2.me/theorems/b82631dd-4acb-5c2b-ba23-f3b2fc070163

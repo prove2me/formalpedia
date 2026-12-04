@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_08.Thm_GlobalTheory_GoodLat_mLat_of_full
 -- name    : GlobalTheory.GoodLat.mLat_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:42.486484+00:00
 -- url     : https://prove2.me/theorems/2608137e-79b4-58f4-9502-865604eb7481

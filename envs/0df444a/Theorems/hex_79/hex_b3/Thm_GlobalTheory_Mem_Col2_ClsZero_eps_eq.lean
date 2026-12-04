@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b3.Thm_GlobalTheory_Mem_Col2_ClsZero_eps_eq
 -- name    : GlobalTheory.Mem.Col2.ClsZero.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:41.276852+00:00
 -- url     : https://prove2.me/theorems/79b33ecc-2f64-533c-ac89-7ea4ca485a52

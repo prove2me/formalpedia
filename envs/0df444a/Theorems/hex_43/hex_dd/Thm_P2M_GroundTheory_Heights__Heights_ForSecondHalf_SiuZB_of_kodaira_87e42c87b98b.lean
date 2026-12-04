@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_SiuZB_of_kodaira_87e42c87b98b
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_SiuZB_of_kodaira_87e42c87b98b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:31:50.473038+00:00
 -- url     : https://prove2.me/theorems/43dda81c-9a67-5818-8cb7-5615a3a47575

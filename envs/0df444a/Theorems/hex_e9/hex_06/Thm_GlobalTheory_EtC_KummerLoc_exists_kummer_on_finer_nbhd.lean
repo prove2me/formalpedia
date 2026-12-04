@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_06.Thm_GlobalTheory_EtC_KummerLoc_exists_kummer_on_finer_nbhd
 -- name    : GlobalTheory.EtC.KummerLoc.exists_kummer_on_finer_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:43:55.59719+00:00
 -- url     : https://prove2.me/theorems/e9069193-9f20-583b-b6a3-5cead2e55eaf

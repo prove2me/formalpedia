@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_00.Thm_GlobalTheory_HtMinPf_vec_one
 -- name    : GlobalTheory.HtMinPf.vec_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:26.173054+00:00
 -- url     : https://prove2.me/theorems/2800b302-c6e8-50e4-b95a-e10f60e389c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_99.Thm_GlobalTheory_T_abelianScheme_laws_unconditional
 -- name    : GlobalTheory.T.abelianScheme_laws_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:17:57.683832+00:00
 -- url     : https://prove2.me/theorems/6199dea7-abd7-5055-beba-38eb85a948a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ec.Thm_UpperTheory_map_center_envelopingProductGL_mem_capelliAlgebra
 -- name    : UpperTheory.map_center_envelopingProductGL_mem_capelliAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:10:36.659172+00:00
 -- url     : https://prove2.me/theorems/00ec1e97-1f9c-5818-8703-b02658aa7f33

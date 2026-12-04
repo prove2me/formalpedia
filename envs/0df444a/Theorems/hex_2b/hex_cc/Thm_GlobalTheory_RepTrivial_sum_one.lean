@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_RepTrivial_sum_one
 -- name    : GlobalTheory.RepTrivial.sum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:56.30012+00:00
 -- url     : https://prove2.me/theorems/2bcc5860-6257-5d7b-b638-8805019c3fe5

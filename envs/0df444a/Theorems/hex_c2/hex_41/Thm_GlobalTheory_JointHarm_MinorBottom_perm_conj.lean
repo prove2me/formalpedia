@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_41.Thm_GlobalTheory_JointHarm_MinorBottom_perm_conj
 -- name    : GlobalTheory.JointHarm.MinorBottom.perm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:21.759042+00:00
 -- url     : https://prove2.me/theorems/c24140be-42c2-569d-8a99-344eff506880

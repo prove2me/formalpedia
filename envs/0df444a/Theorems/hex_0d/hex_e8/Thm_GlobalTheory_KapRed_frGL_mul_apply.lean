@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e8.Thm_GlobalTheory_KapRed_frGL_mul_apply
 -- name    : GlobalTheory.KapRed.frGL_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:24.880455+00:00
 -- url     : https://prove2.me/theorems/0de80b2a-0703-5627-81cb-997438febee1

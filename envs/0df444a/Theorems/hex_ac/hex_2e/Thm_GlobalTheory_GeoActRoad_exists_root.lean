@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2e.Thm_GlobalTheory_GeoActRoad_exists_root
 -- name    : GlobalTheory.GeoActRoad.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:03:30.168713+00:00
 -- url     : https://prove2.me/theorems/ac2e83c8-eec6-5fa2-a80a-aa88c1cc6d01

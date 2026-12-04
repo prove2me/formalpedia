@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c8.Thm_GlobalTheory_PowerThickIso_germ_change
 -- name    : GlobalTheory.PowerThickIso.germ_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:13:51.429982+00:00
 -- url     : https://prove2.me/theorems/afc83a99-9356-5910-a2f5-bcb833c854ec

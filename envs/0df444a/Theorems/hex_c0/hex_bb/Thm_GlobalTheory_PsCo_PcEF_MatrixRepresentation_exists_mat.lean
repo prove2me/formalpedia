@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bb.Thm_GlobalTheory_PsCo_PcEF_MatrixRepresentation_exists_mat
 -- name    : GlobalTheory.PsCo.PcEF.MatrixRepresentation.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:48.429425+00:00
 -- url     : https://prove2.me/theorems/c0bba6f7-3fb8-5822-926a-43289c009d88

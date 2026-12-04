@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2a.Thm_GlobalTheory_HkLoc_weilIs_one
 -- name    : GlobalTheory.HkLoc.weilIs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:24:43.07574+00:00
 -- url     : https://prove2.me/theorems/e92a8c86-94f1-50f8-bc2f-7bdd762a63dc

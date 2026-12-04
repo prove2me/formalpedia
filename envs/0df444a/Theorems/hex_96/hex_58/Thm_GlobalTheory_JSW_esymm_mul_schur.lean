@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_58.Thm_GlobalTheory_JSW_esymm_mul_schur
 -- name    : GlobalTheory.JSW.esymm_mul_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:46.772484+00:00
 -- url     : https://prove2.me/theorems/96580f63-ce59-5591-9f98-e2a05eddf826

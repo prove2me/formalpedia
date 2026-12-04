@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_83.Thm_Formalism_L2_GenusGluing_Gen_intAt_congr
 -- name    : Formalism.L2.GenusGluing.Gen.intAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:24.392947+00:00
 -- url     : https://prove2.me/theorems/f383167b-9fc4-599e-8a3b-2d51625b46f1

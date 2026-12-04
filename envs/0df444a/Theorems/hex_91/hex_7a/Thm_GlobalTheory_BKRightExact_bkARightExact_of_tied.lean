@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7a.Thm_GlobalTheory_BKRightExact_bkARightExact_of_tied
 -- name    : GlobalTheory.BKRightExact.bkARightExact_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:27:58.806906+00:00
 -- url     : https://prove2.me/theorems/917a565c-46a2-5486-9927-2e84ad11c1e5

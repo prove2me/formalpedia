@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6f.Thm_GlobalTheory_PowUnif_idIso_rig
 -- name    : GlobalTheory.PowUnif.idIso_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:24.184078+00:00
 -- url     : https://prove2.me/theorems/d56fb993-411c-52c5-953f-5a20f3963dbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_54.Thm_Formalism_L2_KerInert_RepFrame_val_finRotate
 -- name    : Formalism.L2.KerInert.RepFrame.val_finRotate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:35.807626+00:00
 -- url     : https://prove2.me/theorems/6e54a7ac-917f-5d2f-b02a-5b9f057d0e36

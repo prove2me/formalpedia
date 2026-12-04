@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f9.Thm_GlobalTheory_AmpleBig_IsLocalFn_monomial
 -- name    : GlobalTheory.AmpleBig.IsLocalFn.monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:56.915489+00:00
 -- url     : https://prove2.me/theorems/63f9ea38-c78d-5fcf-bab7-4f2ca3bdcf33

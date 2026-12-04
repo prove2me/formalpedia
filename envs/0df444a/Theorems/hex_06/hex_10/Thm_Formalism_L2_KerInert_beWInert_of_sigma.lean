@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_10.Thm_Formalism_L2_KerInert_beWInert_of_sigma
 -- name    : Formalism.L2.KerInert.beWInert_of_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:27:05.549864+00:00
 -- url     : https://prove2.me/theorems/0610b1ff-e4c8-5fab-8c7c-ded748654c4d

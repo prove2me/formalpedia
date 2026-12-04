@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_05.Thm_P2M_GlobalTheory_Fon_isUnit__E_Qs_46033fbe6b71
 -- name    : P2M_GlobalTheory_Fon_isUnit__E_Qs_46033fbe6b71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:49:34.505265+00:00
 -- url     : https://prove2.me/theorems/e70500fd-355f-5fe5-8f40-80ca0cad9b05

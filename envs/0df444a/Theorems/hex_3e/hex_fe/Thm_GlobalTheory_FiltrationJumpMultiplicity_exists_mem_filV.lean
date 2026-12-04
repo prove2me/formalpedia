@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fe.Thm_GlobalTheory_FiltrationJumpMultiplicity_exists_mem_filV
 -- name    : GlobalTheory.FiltrationJumpMultiplicity.exists_mem_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:49:12.833641+00:00
 -- url     : https://prove2.me/theorems/3efe9411-5042-52e2-8ef4-a337d25d3dd2

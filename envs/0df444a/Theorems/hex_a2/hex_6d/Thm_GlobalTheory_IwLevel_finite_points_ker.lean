@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6d.Thm_GlobalTheory_IwLevel_finite_points_ker
 -- name    : GlobalTheory.IwLevel.finite_points_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:55:23.033741+00:00
 -- url     : https://prove2.me/theorems/a26d7fc8-9115-5cc2-bc2e-f83d6f719bed

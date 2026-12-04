@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_48.Thm_GlobalTheory_TorsionFormCompare_finitePart_of_isFinitePart
 -- name    : GlobalTheory.TorsionFormCompare.finitePart_of_isFinitePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:06:16.305248+00:00
 -- url     : https://prove2.me/theorems/e948cc4e-8817-5208-91b8-2100015a2708

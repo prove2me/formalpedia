@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_PMon_matrixHomRepresentationCocycleCoords_cocycle
 -- name    : GlobalTheory.PMon.matrixHomRepresentationCocycleCoords_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:35.048861+00:00
 -- url     : https://prove2.me/theorems/63fde2e5-6057-5d11-94be-d7d29379ba74

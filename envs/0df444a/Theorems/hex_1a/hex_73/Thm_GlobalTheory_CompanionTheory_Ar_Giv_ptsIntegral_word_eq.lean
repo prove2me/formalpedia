@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ptsIntegral_word_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ptsIntegral_word_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:45.092352+00:00
 -- url     : https://prove2.me/theorems/1a737eef-4923-5db2-a4db-4349ba6d28c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5a.Thm_GlobalTheory_T_ainfAdjoinBetaImage_div_beta_pow
 -- name    : GlobalTheory.T.ainfAdjoinBetaImage_div_beta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:52.262831+00:00
 -- url     : https://prove2.me/theorems/b55a7e42-ce0e-5327-9086-c1220a45aa18

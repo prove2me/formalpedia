@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a4.Thm_GroundTheory_ProfCoh_dualityMap_two_eq
 -- name    : GroundTheory.ProfCoh.dualityMap_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:41:52.352011+00:00
 -- url     : https://prove2.me/theorems/baa40845-7dc7-5e16-ad7f-71d63fdf6e53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_66.Thm_GlobalTheory_DetNorm_isN_neg_one
 -- name    : GlobalTheory.DetNorm.isN_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:16:44.468907+00:00
 -- url     : https://prove2.me/theorems/6366b612-4f68-5766-9eb3-58958e6948f4

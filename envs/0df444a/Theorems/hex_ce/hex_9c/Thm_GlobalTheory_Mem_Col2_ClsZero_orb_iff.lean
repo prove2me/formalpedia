@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9c.Thm_GlobalTheory_Mem_Col2_ClsZero_orb_iff
 -- name    : GlobalTheory.Mem.Col2.ClsZero.orb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:22:13.417486+00:00
 -- url     : https://prove2.me/theorems/ce9ce8bc-3954-5d22-ad8f-13246a6b4011

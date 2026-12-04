@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_00.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_bas_eq_X_02c09f951b55
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_bas_eq_X_02c09f951b55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:44:07.819637+00:00
 -- url     : https://prove2.me/theorems/a000e408-8c27-5a56-b675-e4a4fce6c94d

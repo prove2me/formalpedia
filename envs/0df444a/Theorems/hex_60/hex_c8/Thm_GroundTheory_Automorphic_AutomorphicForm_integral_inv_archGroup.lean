@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c8.Thm_GroundTheory_Automorphic_AutomorphicForm_integral_inv_archGroup
 -- name    : GroundTheory.Automorphic.AutomorphicForm.integral_inv_archGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:54:07.28785+00:00
 -- url     : https://prove2.me/theorems/60c89900-94e9-5e8a-8fc1-927b7591f7bc

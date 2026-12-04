@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_15.Thm_GlobalTheory_SchurEquiv_isUnit_Dof_mul_iff
 -- name    : GlobalTheory.SchurEquiv.isUnit_Dof_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:31:07.445547+00:00
 -- url     : https://prove2.me/theorems/5b1547d4-14ec-5657-90f7-8226632ae118

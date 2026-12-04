@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_59.Thm_GlobalTheory_Mem_Col2_TC_dualL_one_eq_dual
 -- name    : GlobalTheory.Mem.Col2.TC.dualL_one_eq_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:55.921152+00:00
 -- url     : https://prove2.me/theorems/f2599577-f08e-5e54-b896-f9652cb2287d

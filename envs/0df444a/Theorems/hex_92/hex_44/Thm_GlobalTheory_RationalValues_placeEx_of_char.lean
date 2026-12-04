@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_44.Thm_GlobalTheory_RationalValues_placeEx_of_char
 -- name    : GlobalTheory.RationalValues.placeEx_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:06:41.091501+00:00
 -- url     : https://prove2.me/theorems/92447fd2-ae48-54a3-9565-fa6b72ea1565

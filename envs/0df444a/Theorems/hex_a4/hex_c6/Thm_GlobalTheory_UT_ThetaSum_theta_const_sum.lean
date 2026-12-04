@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c6.Thm_GlobalTheory_UT_ThetaSum_theta_const_sum
 -- name    : GlobalTheory.UT.ThetaSum.theta_const_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:47:58.754978+00:00
 -- url     : https://prove2.me/theorems/a4c6f8bf-ce78-5ef4-a6c8-a59c3db94ec7

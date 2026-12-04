@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TaoFivePrimes.reciprocal_prime_sum_upper_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yuxuan Xu
 -- created : 2026-09-24T15:56:20.20979+00:00
 -- url     : https://prove2.me/submissions/ebbdeec3-7b73-4184-962e-9b64cff4c51d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a1.hex_82.Thm_TaoFivePrimes_mawia_reciprocal_sum_bound
 import Mathlib

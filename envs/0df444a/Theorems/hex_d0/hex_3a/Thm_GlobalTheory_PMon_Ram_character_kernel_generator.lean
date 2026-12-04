@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_GlobalTheory_PMon_Ram_character_kernel_generator
 -- name    : GlobalTheory.PMon.Ram.character_kernel_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:30.794479+00:00
 -- url     : https://prove2.me/theorems/d03ae8c3-23f0-5f21-ab3b-03c4fdcb5d50

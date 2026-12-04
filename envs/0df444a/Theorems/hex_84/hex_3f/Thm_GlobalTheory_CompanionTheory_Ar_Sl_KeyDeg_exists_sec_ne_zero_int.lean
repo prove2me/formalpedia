@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyDeg_exists_sec_ne_zero_int
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyDeg.exists_sec_ne_zero_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:20:03.187695+00:00
 -- url     : https://prove2.me/theorems/843f3a7e-5641-561f-8372-d77d782061c1

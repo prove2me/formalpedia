@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_72.Thm_GlobalTheory_sectionsDim_symmetricAmple_pow_eq_mul_pow
 -- name    : GlobalTheory.sectionsDim_symmetricAmple_pow_eq_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:37:31.615477+00:00
 -- url     : https://prove2.me/theorems/91724cd2-07e0-5845-b374-aaee260272ab

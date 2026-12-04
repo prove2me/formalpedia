@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_37.Thm_GlobalTheory_T_supNorm_definite_on_cuspForms_goodEmbedding
 -- name    : GlobalTheory.T.supNorm_definite_on_cuspForms_goodEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:44:23.629464+00:00
 -- url     : https://prove2.me/theorems/cd37c66c-1ca1-5c70-9e72-f2bb1d02f065

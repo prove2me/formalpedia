@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_30.Thm_GlobalTheory_HolFrameLift_mix_col_eq
 -- name    : GlobalTheory.HolFrameLift.mix_col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:43.921068+00:00
 -- url     : https://prove2.me/theorems/0430f517-035b-50d5-b9b6-94d05340ebb1

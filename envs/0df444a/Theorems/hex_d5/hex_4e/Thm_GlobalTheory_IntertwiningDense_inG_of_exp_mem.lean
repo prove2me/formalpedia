@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4e.Thm_GlobalTheory_IntertwiningDense_inG_of_exp_mem
 -- name    : GlobalTheory.IntertwiningDense.inG_of_exp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:41.19139+00:00
 -- url     : https://prove2.me/theorems/d54eface-b812-5ff9-b1f1-ae53cd20b4c3

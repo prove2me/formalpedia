@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_29.Thm_GlobalTheory_QuotientMax_thetaFac_bdd
 -- name    : GlobalTheory.QuotientMax.thetaFac_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:38.99881+00:00
 -- url     : https://prove2.me/theorems/22299ff8-e02a-533d-b531-0cc316019c61

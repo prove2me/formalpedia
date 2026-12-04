@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_21.Thm_GlobalTheory_PsCo_PcEF_sumTypes_mul_conjT
 -- name    : GlobalTheory.PsCo.PcEF.sumTypes_mul_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:06.64349+00:00
 -- url     : https://prove2.me/theorems/f7212023-be40-5538-8929-a4778a61f920

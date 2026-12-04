@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6a.Thm_GlobalTheory_RawLift_Eu_rightTranslatePairingOperator_eq_of_forms
 -- name    : GlobalTheory.RawLift.Eu.rightTranslatePairingOperator_eq_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:01.727488+00:00
 -- url     : https://prove2.me/theorems/926ab11f-53ad-591f-a296-959abfde9d96

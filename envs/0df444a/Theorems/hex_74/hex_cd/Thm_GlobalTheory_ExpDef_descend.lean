@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cd.Thm_GlobalTheory_ExpDef_descend
 -- name    : GlobalTheory.ExpDef.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:01.924894+00:00
 -- url     : https://prove2.me/theorems/74cdb2fc-4514-52a8-8a3b-d0839e590d69

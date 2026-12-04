@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_64.Thm_GlobalTheory_Mem_Th_Realises_tieRowIsom
 -- name    : GlobalTheory.Mem.Th.Realises.tieRowIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:13.943476+00:00
 -- url     : https://prove2.me/theorems/1e6445d6-2e10-57aa-8d0a-8a16bb17d96d

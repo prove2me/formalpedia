@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_30.Thm_GlobalTheory_CovDomGrp_coordMat_place
 -- name    : GlobalTheory.CovDomGrp.coordMat_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:16:57.398567+00:00
 -- url     : https://prove2.me/theorems/ea30465f-5d0e-5f7d-acff-cae9440bba20

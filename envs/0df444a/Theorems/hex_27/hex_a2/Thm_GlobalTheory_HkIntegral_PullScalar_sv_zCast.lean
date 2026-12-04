@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a2.Thm_GlobalTheory_HkIntegral_PullScalar_sv_zCast
 -- name    : GlobalTheory.HkIntegral.PullScalar.sv_zCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:46.03095+00:00
 -- url     : https://prove2.me/theorems/27a298fd-d6c0-54e7-9713-7f46ba0adbdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_70.Thm_GlobalTheory_ZM_OpenFamily_exists_covered
 -- name    : GlobalTheory.ZM.OpenFamily.exists_covered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:20.683045+00:00
 -- url     : https://prove2.me/theorems/3870cff1-5062-58a0-838f-89031bad9325

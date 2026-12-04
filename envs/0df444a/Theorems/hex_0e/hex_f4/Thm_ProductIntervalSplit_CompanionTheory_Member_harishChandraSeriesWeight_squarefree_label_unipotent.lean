@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f4.Thm_ProductIntervalSplit_CompanionTheory_Member_harishChandraSeriesWeight_squarefree_label_unipotent
 -- name    : ProductIntervalSplit.CompanionTheory.Member.harishChandraSeriesWeight_squarefree_label_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:49.567769+00:00
 -- url     : https://prove2.me/theorems/0ef49b3f-06aa-5ad6-b6ad-f5773811bc22

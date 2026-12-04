@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_74.Thm_GlobalTheory_Pst_SumParam_wdAt_sumRep
 -- name    : GlobalTheory.Pst.SumParam.wdAt_sumRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:09:15.015702+00:00
 -- url     : https://prove2.me/theorems/0f74c8d6-25ab-548f-83b4-61af5cf3b9d2

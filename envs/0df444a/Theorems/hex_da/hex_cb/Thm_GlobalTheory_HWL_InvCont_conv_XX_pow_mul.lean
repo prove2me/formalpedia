@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cb.Thm_GlobalTheory_HWL_InvCont_conv_XX_pow_mul
 -- name    : GlobalTheory.HWL.InvCont.conv_XX_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:22:39.122679+00:00
 -- url     : https://prove2.me/theorems/dacb7d95-85a3-5720-b81b-34747951641c

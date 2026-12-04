@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_24.Thm_GlobalTheory_GeoLevel_LiftChar_det_pullGen
 -- name    : GlobalTheory.GeoLevel.LiftChar.det_pullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:06:50.402619+00:00
 -- url     : https://prove2.me/theorems/5524d408-612d-5cc7-8df0-decaeb74e2f9

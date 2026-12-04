@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_72.Thm_GlobalTheory_Mem_DiagSp_signSpace_false_eq
 -- name    : GlobalTheory.Mem.DiagSp.signSpace_false_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:01.037407+00:00
 -- url     : https://prove2.me/theorems/5472b9f4-9dae-5394-8d15-6e512914dc1a

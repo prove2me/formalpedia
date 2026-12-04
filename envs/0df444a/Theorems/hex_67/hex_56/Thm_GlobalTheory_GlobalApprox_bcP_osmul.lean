@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_56.Thm_GlobalTheory_GlobalApprox_bcP_osmul
 -- name    : GlobalTheory.GlobalApprox.bcP_osmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:54.961942+00:00
 -- url     : https://prove2.me/theorems/67569dcd-e507-55f9-8420-e05ecf2b6328

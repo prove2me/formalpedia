@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_65.Thm_GlobalTheory_SchwartzBox_boxFun_mem_schA
 -- name    : GlobalTheory.SchwartzBox.boxFun_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:12:54.165466+00:00
 -- url     : https://prove2.me/theorems/7d659014-4f4c-516b-8b7a-ec68b85c5e50

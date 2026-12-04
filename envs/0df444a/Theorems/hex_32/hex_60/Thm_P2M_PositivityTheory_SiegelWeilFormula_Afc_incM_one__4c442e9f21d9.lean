@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_60.Thm_P2M_PositivityTheory_SiegelWeilFormula_Afc_incM_one__4c442e9f21d9
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Afc_incM_one__4c442e9f21d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:45:18.062486+00:00
 -- url     : https://prove2.me/theorems/3260158d-b49e-5147-8047-7e9ad84e1853

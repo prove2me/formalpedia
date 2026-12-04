@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_98.Thm_GlobalTheory_T_exists_ringHom_order_pi_matrix_embeddings
 -- name    : GlobalTheory.T.exists_ringHom_order_pi_matrix_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:18.784919+00:00
 -- url     : https://prove2.me/theorems/79986c27-fcaa-5724-ae4c-f65d23749de8

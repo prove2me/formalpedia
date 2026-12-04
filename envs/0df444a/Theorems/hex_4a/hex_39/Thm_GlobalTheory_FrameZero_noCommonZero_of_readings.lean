@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_39.Thm_GlobalTheory_FrameZero_noCommonZero_of_readings
 -- name    : GlobalTheory.FrameZero.noCommonZero_of_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:58:45.556405+00:00
 -- url     : https://prove2.me/theorems/4a39b910-b7a9-52d2-8924-12d4b149843e

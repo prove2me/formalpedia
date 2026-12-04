@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_72.Thm_GlobalTheory_PotCrysRankOne_isPotCrystalline_of_deRham_character
 -- name    : GlobalTheory.PotCrysRankOne.isPotCrystalline_of_deRham_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:49:48.50081+00:00
 -- url     : https://prove2.me/theorems/81723a06-fe22-4ad0-8443-d05c142dba77

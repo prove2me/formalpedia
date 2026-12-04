@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_GlobalTheory_PadicCard_mk_padic_le
 -- name    : GlobalTheory.PadicCard.mk_padic_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:22:54.986758+00:00
 -- url     : https://prove2.me/theorems/4631708f-d89e-58da-8dcf-f7aa4f7e48ab

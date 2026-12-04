@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_88.Thm_GlobalTheory_T_relAmple_principal_of_genericFibre_dvr
 -- name    : GlobalTheory.T.relAmple_principal_of_genericFibre_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:28.879148+00:00
 -- url     : https://prove2.me/theorems/7e882cc4-6316-5ec4-acb2-cbbb540b07ea

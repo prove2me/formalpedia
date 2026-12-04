@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_37.Thm_GlobalTheory_MsRepsFwd_latOf_congr
 -- name    : GlobalTheory.MsRepsFwd.latOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:18.330522+00:00
 -- url     : https://prove2.me/theorems/4837875b-1a53-50d2-a4fb-6d23246e8c63

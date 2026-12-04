@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_80.Thm_GlobalTheory_HeightCounting_FormsStep_ksInt_mem
 -- name    : GlobalTheory.HeightCounting.FormsStep.ksInt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:45:55.623607+00:00
 -- url     : https://prove2.me/theorems/c58053ce-cb82-54a5-814b-1e4936807b2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_04.Thm_GlobalTheory_KerWt_map_frDet
 -- name    : GlobalTheory.KerWt.map_frDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:42.233146+00:00
 -- url     : https://prove2.me/theorems/3d0401ae-9853-507e-838a-f154e20ef2d3

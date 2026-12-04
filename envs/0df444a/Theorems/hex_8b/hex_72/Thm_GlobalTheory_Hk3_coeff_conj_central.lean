@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_72.Thm_GlobalTheory_Hk3_coeff_conj_central
 -- name    : GlobalTheory.Hk3.coeff_conj_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:12.366935+00:00
 -- url     : https://prove2.me/theorems/8b7237c4-a810-5c77-982e-da7156880de5

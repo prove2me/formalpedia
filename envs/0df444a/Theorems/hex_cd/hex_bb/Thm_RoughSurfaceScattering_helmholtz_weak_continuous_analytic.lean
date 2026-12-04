@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bb.Thm_RoughSurfaceScattering_helmholtz_weak_continuous_analytic
 -- name    : RoughSurfaceScattering.helmholtz_weak_continuous_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:07:43.362028+00:00
 -- url     : https://prove2.me/theorems/cdbb1050-2272-5552-bcce-812874db2e0b

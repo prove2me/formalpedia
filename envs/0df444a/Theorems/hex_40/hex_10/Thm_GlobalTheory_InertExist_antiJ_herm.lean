@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_GlobalTheory_InertExist_antiJ_herm
 -- name    : GlobalTheory.InertExist.antiJ_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:02.598348+00:00
 -- url     : https://prove2.me/theorems/4010b890-e9ca-50a1-bcf4-d86dcf244311

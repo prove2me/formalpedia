@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_08.Thm_GlobalTheory_Member_exists_finite_mark
 -- name    : GlobalTheory.Member.exists_finite_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:05.297657+00:00
 -- url     : https://prove2.me/theorems/7c08c1a7-ae7b-5d43-baed-c842db44a1ea

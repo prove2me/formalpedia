@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_af.Thm_GlobalTheory_TateDualCrys_crystalline_and_jumps
 -- name    : GlobalTheory.TateDualCrys.crystalline_and_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:29:01.872237+00:00
 -- url     : https://prove2.me/theorems/53af8ced-8a5b-5e71-b84b-39d38503ce01

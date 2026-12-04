@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b6.Thm_PositivityTheory_Xgn_model_pushforward_fibre_degree
 -- name    : PositivityTheory.Xgn.model_pushforward_fibre_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:36:38.376775+00:00
 -- url     : https://prove2.me/theorems/0fb6d838-f85b-5ccc-b058-a1cda6862bb8

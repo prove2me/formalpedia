@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8d.Thm_Formalism_L2_KerInert_RepFrame_cols_of_trace
 -- name    : Formalism.L2.KerInert.RepFrame.cols_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:31.746348+00:00
 -- url     : https://prove2.me/theorems/9f8d7e89-32d0-514e-bb50-9701addb0096

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a8.Thm_GlobalTheory_RationalValuesObj_exists_basis_val
 -- name    : GlobalTheory.RationalValuesObj.exists_basis_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:15.625482+00:00
 -- url     : https://prove2.me/theorems/19a8ca46-d7e2-5d0a-9dee-910d05e69ce0

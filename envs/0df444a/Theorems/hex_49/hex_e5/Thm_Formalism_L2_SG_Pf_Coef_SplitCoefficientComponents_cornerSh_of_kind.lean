@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e5.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cornerSh_of_kind
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cornerSh_of_kind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:45.329581+00:00
 -- url     : https://prove2.me/theorems/49e529bb-f0b2-5114-b375-589b72c9b2e4

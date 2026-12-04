@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a2.Thm_GlobalTheory_PolarisationModuleProof_sizePart
 -- name    : GlobalTheory.PolarisationModuleProof.sizePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:17:06.523513+00:00
 -- url     : https://prove2.me/theorems/ada22268-6d63-5e2c-b1ea-7e6db74c3d58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bf.Thm_GlobalTheory_HolDict_VoganRoot_rhoN_add_rhoC
 -- name    : GlobalTheory.HolDict.VoganRoot.rhoN_add_rhoC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:50.849558+00:00
 -- url     : https://prove2.me/theorems/d3bfe672-5052-597b-8fa4-b8dc85f704e3

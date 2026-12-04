@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b3.Thm_GlobalTheory_ArcNormOne_normOne_of_tauCan
 -- name    : GlobalTheory.ArcNormOne.normOne_of_tauCan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:01:42.666357+00:00
 -- url     : https://prove2.me/theorems/35b32ce9-55ec-5b05-938a-7c845cdb3f19

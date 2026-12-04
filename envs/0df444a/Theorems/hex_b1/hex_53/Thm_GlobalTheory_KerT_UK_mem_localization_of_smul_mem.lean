@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_53.Thm_GlobalTheory_KerT_UK_mem_localization_of_smul_mem
 -- name    : GlobalTheory.KerT.UK.mem_localization_of_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:38.71748+00:00
 -- url     : https://prove2.me/theorems/b153fc8d-fbd8-574f-92db-e6771dbf8fdb

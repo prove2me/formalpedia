@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a8.Thm_GlobalTheory_HeckeFrob_mem_iSup_range_locMap
 -- name    : GlobalTheory.HeckeFrob.mem_iSup_range_locMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:15:21.086482+00:00
 -- url     : https://prove2.me/theorems/92a8770f-1e09-54ff-ae35-178fda609119

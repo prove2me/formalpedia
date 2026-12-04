@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3c.Thm_PositivityTheory_SiegelWeilFormula_kunf_incM_map_cA
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:01.072457+00:00
 -- url     : https://prove2.me/theorems/183ce387-7004-5fd6-acf7-198735c6455a

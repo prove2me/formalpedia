@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cb.Thm_GlobalTheory_HL_gval_eq_of_movesTo
 -- name    : GlobalTheory.HL.gval_eq_of_movesTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:36.335038+00:00
 -- url     : https://prove2.me/theorems/57cb4c95-fe0b-56aa-9164-8ca8bcf45b9e

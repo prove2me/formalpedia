@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f8.Thm_Formalism_L2_KerInert_PullbackComparison_RP_eq
 -- name    : Formalism.L2.KerInert.PullbackComparison.RP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:25.999785+00:00
 -- url     : https://prove2.me/theorems/3cf8512e-0e56-5fd2-ab91-bb2240ffcc41

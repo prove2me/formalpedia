@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b6.Thm_GlobalTheory_HalfUnit_adj_eq
 -- name    : GlobalTheory.HalfUnit.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:10:04.00563+00:00
 -- url     : https://prove2.me/theorems/1fb64a9d-7e52-57a9-9802-d03b814bde0b

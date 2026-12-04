@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_hsVec_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.hsVec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:15.565731+00:00
 -- url     : https://prove2.me/theorems/7b446c6b-8dc9-5d18-a564-259b2b9330e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_GlobalTheory_JSW_Cut_cuts_mir_of_res
 -- name    : GlobalTheory.JSW.Cut.cuts_mir_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:50.071505+00:00
 -- url     : https://prove2.me/theorems/3f241550-18cb-5f3a-a5f1-9805d01cd965

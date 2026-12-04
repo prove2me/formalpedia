@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_06.Thm_GlobalTheory_PosOne_app_eq_dite
 -- name    : GlobalTheory.PosOne.app_eq_dite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:33.220666+00:00
 -- url     : https://prove2.me/theorems/8b06bcbc-96e3-54dc-8418-1044b4f8cf75

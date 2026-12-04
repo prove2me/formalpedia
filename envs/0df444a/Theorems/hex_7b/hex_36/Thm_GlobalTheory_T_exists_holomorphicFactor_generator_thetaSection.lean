@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_36.Thm_GlobalTheory_T_exists_holomorphicFactor_generator_thetaSection
 -- name    : GlobalTheory.T.exists_holomorphicFactor_generator_thetaSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:57.809732+00:00
 -- url     : https://prove2.me/theorems/7b36b0ae-217c-590f-96f7-598147d19c0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cb.Thm_PositivityTheory_RgBcC_Cxd2_Alg_trace_comm
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.trace_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:36:56.634176+00:00
 -- url     : https://prove2.me/theorems/f8cb8a5a-183b-5f30-8ee8-24a29b64d762

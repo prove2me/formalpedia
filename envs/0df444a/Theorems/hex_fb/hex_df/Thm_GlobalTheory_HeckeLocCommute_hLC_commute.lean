@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_df.Thm_GlobalTheory_HeckeLocCommute_hLC_commute
 -- name    : GlobalTheory.HeckeLocCommute.hLC_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:30.091072+00:00
 -- url     : https://prove2.me/theorems/fbdf83c2-1d2c-5b03-a287-507699fed071

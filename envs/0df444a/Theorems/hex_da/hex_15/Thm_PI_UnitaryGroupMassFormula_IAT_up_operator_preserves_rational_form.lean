@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_15.Thm_PI_UnitaryGroupMassFormula_IAT_up_operator_preserves_rational_form
 -- name    : PI.UnitaryGroupMassFormula.IAT.up_operator_preserves_rational_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:03:16.347114+00:00
 -- url     : https://prove2.me/theorems/da15c707-725e-503e-8a0a-4a68655b656d

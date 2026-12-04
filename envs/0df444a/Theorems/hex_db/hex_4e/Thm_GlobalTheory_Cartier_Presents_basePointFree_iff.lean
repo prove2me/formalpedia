@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_GlobalTheory_Cartier_Presents_basePointFree_iff
 -- name    : GlobalTheory.Cartier.Presents.basePointFree_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:34:45.902957+00:00
 -- url     : https://prove2.me/theorems/db4e2e26-9500-56ec-a5ce-320269975b83

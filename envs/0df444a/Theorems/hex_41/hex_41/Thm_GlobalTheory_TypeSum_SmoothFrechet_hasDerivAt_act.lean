@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_41.Thm_GlobalTheory_TypeSum_SmoothFrechet_hasDerivAt_act
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.hasDerivAt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:18.670159+00:00
 -- url     : https://prove2.me/theorems/4141cbd7-0597-5c35-a5ce-d917c24494f3

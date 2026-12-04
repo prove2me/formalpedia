@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_66.Thm_GlobalTheory_T_arcGenericPoint_descends_to_powerSeries
 -- name    : GlobalTheory.T.arcGenericPoint_descends_to_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:14:25.249782+00:00
 -- url     : https://prove2.me/theorems/3b66672e-e5d4-5e03-8e2c-757bb75b9fef

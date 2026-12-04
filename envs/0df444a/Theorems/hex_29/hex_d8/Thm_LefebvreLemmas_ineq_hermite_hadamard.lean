@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d8.Thm_LefebvreLemmas_ineq_hermite_hadamard
 -- name    : LefebvreLemmas.ineq_hermite_hadamard
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:14.99251+00:00
 -- url     : https://prove2.me/theorems/29d867c5-f977-5856-b5ad-1ca8b48f6aab

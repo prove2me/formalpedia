@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_GlobalTheory_Mem_spacesNorm_T
 -- name    : GlobalTheory.Mem.spacesNorm_T
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:28.579579+00:00
 -- url     : https://prove2.me/theorems/3b81b65d-3f11-599b-84cf-5fb0a361668c

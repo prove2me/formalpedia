@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_84.Thm_AvramDividend_Classical_avram_p4_f5_finitecap_components_given_terminal_l1
 -- name    : AvramDividend.Classical.avram_p4_f5_finitecap_components_given_terminal_l1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T07:28:29.242474+00:00
 -- url     : https://prove2.me/theorems/55844858-4600-4322-bd8c-a96568f2723f

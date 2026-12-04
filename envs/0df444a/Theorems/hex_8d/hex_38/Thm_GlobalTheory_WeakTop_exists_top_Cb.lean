@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_38.Thm_GlobalTheory_WeakTop_exists_top_Cb
 -- name    : GlobalTheory.WeakTop.exists_top_Cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:19:33.743127+00:00
 -- url     : https://prove2.me/theorems/8d383755-3a69-5b89-88da-6649e02ecf15

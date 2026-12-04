@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_dc.Thm_GlobalTheory_T_integralFrame_change_integral_invertible_matrix
 -- name    : GlobalTheory.T.integralFrame_change_integral_invertible_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:28.60318+00:00
 -- url     : https://prove2.me/theorems/f9dc04f8-155c-5559-98cd-2d9c64b1708c

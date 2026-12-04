@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_48.Thm_GlobalTheory_T_exists_principallyPolarised_of_veryDense_fibres
 -- name    : GlobalTheory.T.exists_principallyPolarised_of_veryDense_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:33.54867+00:00
 -- url     : https://prove2.me/theorems/c9488fda-a9a6-5695-8976-28a27a1a0ff6

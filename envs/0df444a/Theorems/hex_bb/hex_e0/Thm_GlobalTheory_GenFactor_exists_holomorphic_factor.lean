@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e0.Thm_GlobalTheory_GenFactor_exists_holomorphic_factor
 -- name    : GlobalTheory.GenFactor.exists_holomorphic_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:16.80082+00:00
 -- url     : https://prove2.me/theorems/bbe05ba4-6426-55f0-a492-813d286fedb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a5.Thm_GlobalTheory_KerJ_applyAt0_const_mul
 -- name    : GlobalTheory.KerJ.applyAt0_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:07.289942+00:00
 -- url     : https://prove2.me/theorems/f7a5c6e5-fbb1-57f5-9c7b-9b2a9c65809a

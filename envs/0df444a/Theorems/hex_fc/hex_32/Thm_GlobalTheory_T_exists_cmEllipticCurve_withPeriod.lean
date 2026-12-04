@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_32.Thm_GlobalTheory_T_exists_cmEllipticCurve_withPeriod
 -- name    : GlobalTheory.T.exists_cmEllipticCurve_withPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:29:52.854654+00:00
 -- url     : https://prove2.me/theorems/fc32afd0-23c5-5f3b-b035-7a4fb59ec907

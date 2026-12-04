@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c8.Thm_Formalism_L2_SG_Pf_PCount_inOrbP_shape
 -- name    : Formalism.L2.SG.Pf.PCount.inOrbP_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:43:31.623137+00:00
 -- url     : https://prove2.me/theorems/e8c84778-3178-5916-bfa1-3d1398563d50

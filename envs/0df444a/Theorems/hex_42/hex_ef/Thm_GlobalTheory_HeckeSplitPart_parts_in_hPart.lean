@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ef.Thm_GlobalTheory_HeckeSplitPart_parts_in_hPart
 -- name    : GlobalTheory.HeckeSplitPart.parts_in_hPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:43.188237+00:00
 -- url     : https://prove2.me/theorems/42ef39f7-01cf-5089-9858-ce1854e93f6b

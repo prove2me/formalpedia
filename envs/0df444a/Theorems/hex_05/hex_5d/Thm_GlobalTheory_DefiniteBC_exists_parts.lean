@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5d.Thm_GlobalTheory_DefiniteBC_exists_parts
 -- name    : GlobalTheory.DefiniteBC.exists_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:11.825379+00:00
 -- url     : https://prove2.me/theorems/055d54c8-175f-5a34-85e7-7e2a7a21e7cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_13.Thm_GlobalTheory_HWL_Rational_phi_iter_teich
 -- name    : GlobalTheory.HWL.Rational.phi_iter_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:27.528668+00:00
 -- url     : https://prove2.me/theorems/f413db6f-cd02-5800-98ee-429282ae6b99

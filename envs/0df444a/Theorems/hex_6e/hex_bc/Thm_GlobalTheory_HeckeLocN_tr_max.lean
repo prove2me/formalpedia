@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bc.Thm_GlobalTheory_HeckeLocN_tr_max
 -- name    : GlobalTheory.HeckeLocN.tr_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:48.540504+00:00
 -- url     : https://prove2.me/theorems/6ebc373f-4ca6-5d6b-9d36-562663ea1514

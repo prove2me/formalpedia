@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_35.Thm_GlobalTheory_ShortSpanCompare_evR_of_frMap
 -- name    : GlobalTheory.ShortSpanCompare.evR_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:45:46.790883+00:00
 -- url     : https://prove2.me/theorems/8e35ad67-75ac-5eaf-b921-f42c7719c282

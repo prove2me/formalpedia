@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_60.Thm_GlobalTheory_MarkUniq_mark_unique
 -- name    : GlobalTheory.MarkUniq.mark_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:46:27.860889+00:00
 -- url     : https://prove2.me/theorems/7160b037-a36d-5de2-8f89-8b95d3e81d05

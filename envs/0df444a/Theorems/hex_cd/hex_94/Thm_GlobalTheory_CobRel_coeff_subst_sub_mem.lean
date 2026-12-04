@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_94.Thm_GlobalTheory_CobRel_coeff_subst_sub_mem
 -- name    : GlobalTheory.CobRel.coeff_subst_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:30.395488+00:00
 -- url     : https://prove2.me/theorems/cd94124c-2b5a-5122-96bd-db443f729e85

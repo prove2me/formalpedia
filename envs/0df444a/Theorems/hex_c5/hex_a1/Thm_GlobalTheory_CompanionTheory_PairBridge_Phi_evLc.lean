@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a1.Thm_GlobalTheory_CompanionTheory_PairBridge_Phi_evLc
 -- name    : GlobalTheory.CompanionTheory.PairBridge.Phi_evLc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:31:55.55683+00:00
 -- url     : https://prove2.me/theorems/c5a1fe1c-0a79-5454-a668-af097eabaea7

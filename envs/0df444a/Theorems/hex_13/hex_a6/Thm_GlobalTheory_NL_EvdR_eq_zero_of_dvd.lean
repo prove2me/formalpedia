@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a6.Thm_GlobalTheory_NL_EvdR_eq_zero_of_dvd
 -- name    : GlobalTheory.NL.EvdR.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:23.689483+00:00
 -- url     : https://prove2.me/theorems/13a645f7-7173-53e6-9b05-3550b3f41bed

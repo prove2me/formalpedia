@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ef.Thm_GlobalTheory_CentralShift_isLab_of_shift
 -- name    : GlobalTheory.CentralShift.isLab_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:11:04.802944+00:00
 -- url     : https://prove2.me/theorems/71ef6a6f-98e4-5d2e-b4ae-6ecdda96ef2a

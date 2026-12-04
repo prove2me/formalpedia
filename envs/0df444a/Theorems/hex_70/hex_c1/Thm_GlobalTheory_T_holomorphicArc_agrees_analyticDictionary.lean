@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c1.Thm_GlobalTheory_T_holomorphicArc_agrees_analyticDictionary
 -- name    : GlobalTheory.T.holomorphicArc_agrees_analyticDictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:09:41.553481+00:00
 -- url     : https://prove2.me/theorems/70c11172-3ea1-58db-8eb7-3ad0d13fa32d

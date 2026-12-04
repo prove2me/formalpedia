@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_GlobalTheory_T_exists_initialSegment_not_inf_le_filtration
 -- name    : GlobalTheory.T.exists_initialSegment_not_inf_le_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:19.92471+00:00
 -- url     : https://prove2.me/theorems/32eb872e-9c71-5fe4-8b74-df834655b7c4

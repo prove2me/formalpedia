@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d5.Thm_GlobalTheory_FrobDescent_mem_perfE_of_io
 -- name    : GlobalTheory.FrobDescent.mem_perfE_of_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:53:12.243406+00:00
 -- url     : https://prove2.me/theorems/8dd5cfc0-d48e-5390-ad4e-e2cd0cdc6360

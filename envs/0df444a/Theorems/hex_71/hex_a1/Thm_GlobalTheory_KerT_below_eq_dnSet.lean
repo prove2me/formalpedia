@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a1.Thm_GlobalTheory_KerT_below_eq_dnSet
 -- name    : GlobalTheory.KerT.below_eq_dnSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:48.091398+00:00
 -- url     : https://prove2.me/theorems/71a19379-2931-5b2c-99d0-5a2d8c44a27e

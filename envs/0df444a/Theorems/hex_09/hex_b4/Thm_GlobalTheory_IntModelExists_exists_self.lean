@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b4.Thm_GlobalTheory_IntModelExists_exists_self
 -- name    : GlobalTheory.IntModelExists.exists_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:38:20.543818+00:00
 -- url     : https://prove2.me/theorems/09b4eda5-3005-52b5-91fe-653d0f0489fa

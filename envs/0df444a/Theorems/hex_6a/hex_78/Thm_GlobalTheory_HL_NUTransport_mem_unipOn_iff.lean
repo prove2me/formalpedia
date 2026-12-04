@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_78.Thm_GlobalTheory_HL_NUTransport_mem_unipOn_iff
 -- name    : GlobalTheory.HL.NUTransport.mem_unipOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:18:04.739482+00:00
 -- url     : https://prove2.me/theorems/6a7894d3-126b-579f-8b3a-23c3d5b4a6a1

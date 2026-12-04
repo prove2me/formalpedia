@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ca.Thm_GlobalTheory_T_rdU_linearIndependent_and_injective
 -- name    : GlobalTheory.T.rdU_linearIndependent_and_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:59.142025+00:00
 -- url     : https://prove2.me/theorems/7ecaa3fa-4a10-5e9c-bf8c-adfd48b71531

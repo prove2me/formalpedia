@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7a.Thm_GlobalTheory_BSP_TopBasis_injective
 -- name    : GlobalTheory.BSP.TopBasis.injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:48.113476+00:00
 -- url     : https://prove2.me/theorems/5e7a7a6d-5e34-528b-bd60-16ae3c84a276

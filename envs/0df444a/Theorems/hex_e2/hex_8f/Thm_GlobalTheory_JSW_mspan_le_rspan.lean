@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8f.Thm_GlobalTheory_JSW_mspan_le_rspan
 -- name    : GlobalTheory.JSW.mspan_le_rspan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:15.488415+00:00
 -- url     : https://prove2.me/theorems/e28f6811-5ba9-5eb7-bb4f-b0450bf8bf51

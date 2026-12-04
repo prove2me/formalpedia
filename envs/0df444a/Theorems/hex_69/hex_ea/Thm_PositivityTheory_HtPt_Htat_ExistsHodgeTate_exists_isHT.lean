@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ea.Thm_PositivityTheory_HtPt_Htat_ExistsHodgeTate_exists_isHT
 -- name    : PositivityTheory.HtPt.Htat.ExistsHodgeTate.exists_isHT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:25:38.847004+00:00
 -- url     : https://prove2.me/theorems/69eae395-7c97-5bac-80c2-b365e7de7bef

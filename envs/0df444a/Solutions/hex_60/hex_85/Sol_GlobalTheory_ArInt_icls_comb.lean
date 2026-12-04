@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.ArInt.icls_comb
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T09:42:59.787569+00:00
+-- url     : https://prove2.me/submissions/2e8496f3-7101-4ef2-a049-55f3e642c7dc
+
+import Mathlib
+import Definitions.hex_9c.hex_a9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db
+import Definitions.hex_ab.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NontrivialIsomClassInt
+import Theorems.hex_c8.hex_71.Thm_GlobalTheory_HermLB_icls_tens
+import Theorems.hex_45.hex_82.Thm_GlobalTheory_ArInt_icls_zp
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MvPolynomial
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.ArInt GlobalTheory.Cartier GlobalTheory.CxPts GlobalTheory.CechPic GlobalTheory.Points GlobalTheory.ChartGlue
+open GlobalTheory
+variable {k : Type} [CommRing k] {X Y : Scheme.{0}} {p : X ⟶ Sp k} {q : Y ⟶ Sp k} {σ : k →+* ℂ}
+open GlobalTheory.ArInt
+open HermLB
+variable {ι : Type} [Fintype ι]
+namespace GlobalTheory.ArInt
+theorem _root_.solution (L : ι → HermLB p) (n : ι → ℤ) : (comb L n).icls = ∑ i, n i • (L i).icls := by
+  rw [← Finset.sum_map_toList, comb]
+  induction (Finset.univ : Finset ι).toList with
+  | nil => rfl
+  | cons i l ih => rw [List.foldr_cons, icls_tens, ih, icls_zp, List.map_cons, List.sum_cons]
+end GlobalTheory.ArInt

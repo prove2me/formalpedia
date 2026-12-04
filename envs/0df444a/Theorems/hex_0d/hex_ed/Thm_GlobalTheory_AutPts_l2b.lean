@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ed.Thm_GlobalTheory_AutPts_l2b
 -- name    : GlobalTheory.AutPts.l2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:04.803642+00:00
 -- url     : https://prove2.me/theorems/0ded5998-579e-504d-882c-a562560404b3

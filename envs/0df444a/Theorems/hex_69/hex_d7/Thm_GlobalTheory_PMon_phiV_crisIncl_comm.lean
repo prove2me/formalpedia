@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d7.Thm_GlobalTheory_PMon_phiV_crisIncl_comm
 -- name    : GlobalTheory.PMon.phiV_crisIncl_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:39:21.092666+00:00
 -- url     : https://prove2.me/theorems/69d78be3-73c2-5f7d-a6fd-cb18b7d4ddd3

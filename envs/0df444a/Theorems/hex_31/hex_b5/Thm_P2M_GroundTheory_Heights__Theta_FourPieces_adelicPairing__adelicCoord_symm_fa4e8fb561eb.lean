@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b5.Thm_P2M_GroundTheory_Heights__Theta_FourPieces_adelicPairing__adelicCoord_symm_fa4e8fb561eb
 -- name    : P2M_GroundTheory_Heights__Theta_FourPieces_adelicPairing__adelicCoord_symm_fa4e8fb561eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:21.771277+00:00
 -- url     : https://prove2.me/theorems/31b5207b-d3af-5b4a-8bf3-9d10beb9acfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b2.Thm_GlobalTheory_exists_sabMap_id_of_common_generic
 -- name    : GlobalTheory.exists_sabMap_id_of_common_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:31:04.617846+00:00
 -- url     : https://prove2.me/theorems/5cb290c6-579f-5d1f-ad23-4de467c1afce

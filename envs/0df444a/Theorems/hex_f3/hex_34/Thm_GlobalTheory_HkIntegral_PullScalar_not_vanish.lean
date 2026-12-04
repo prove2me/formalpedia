@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_34.Thm_GlobalTheory_HkIntegral_PullScalar_not_vanish
 -- name    : GlobalTheory.HkIntegral.PullScalar.not_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:46:41.268525+00:00
 -- url     : https://prove2.me/theorems/f334b211-c452-522a-980f-8257cf3cc944

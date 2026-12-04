@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HodgeFr_gram_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HodgeFr.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:17:45.476932+00:00
 -- url     : https://prove2.me/theorems/12b959d6-036c-506b-bd60-abddc9a54423

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bb.Thm_GlobalTheory_MomT_finite_quot_divLat_mulLat_homAt
 -- name    : GlobalTheory.MomT.finite_quot_divLat_mulLat_homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:28:00.260515+00:00
 -- url     : https://prove2.me/theorems/1fbb4d55-2885-5b13-bbc9-c3df0da305fd

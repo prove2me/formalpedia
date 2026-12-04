@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7b.Thm_GlobalTheory_CompSystem_exists_orthogonal_idempotents
 -- name    : GlobalTheory.CompSystem.exists_orthogonal_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:13:54.642628+00:00
 -- url     : https://prove2.me/theorems/807bbb99-d6f1-5ba3-811f-6a8c1e65e4b2

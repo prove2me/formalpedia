@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a6.Thm_LowRankMisspec_RankOne_proposition_A_7
 -- name    : LowRankMisspec.RankOne.proposition_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:17:52.400402+00:00
 -- url     : https://prove2.me/theorems/94a67b99-13d1-46d3-9841-f93123c74a18

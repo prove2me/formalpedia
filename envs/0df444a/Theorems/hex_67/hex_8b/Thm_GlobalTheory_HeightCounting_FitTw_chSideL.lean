@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8b.Thm_GlobalTheory_HeightCounting_FitTw_chSideL
 -- name    : GlobalTheory.HeightCounting.FitTw.chSideL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:10:09.892702+00:00
 -- url     : https://prove2.me/theorems/678bbb92-bbfd-5908-b69a-ef8c7128d5e2

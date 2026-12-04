@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_47.Thm_SameDiaZero_eSame
 -- name    : SameDiaZero.eSame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:44.541428+00:00
 -- url     : https://prove2.me/theorems/c247ad46-a43b-5959-8e0e-89f543d3f8d8

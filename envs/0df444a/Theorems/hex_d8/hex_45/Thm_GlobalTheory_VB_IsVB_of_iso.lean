@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_GlobalTheory_VB_IsVB_of_iso
 -- name    : GlobalTheory.VB.IsVB.of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:13.251427+00:00
 -- url     : https://prove2.me/theorems/d8452734-238d-5b0a-9640-421472ccf2ba

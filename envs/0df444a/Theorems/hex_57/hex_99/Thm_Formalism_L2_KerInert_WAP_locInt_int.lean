@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_99.Thm_Formalism_L2_KerInert_WAP_locInt_int
 -- name    : Formalism.L2.KerInert.WAP.locInt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:54:15.585608+00:00
 -- url     : https://prove2.me/theorems/5799f8a8-7ea3-5de2-920e-e63db5d22396

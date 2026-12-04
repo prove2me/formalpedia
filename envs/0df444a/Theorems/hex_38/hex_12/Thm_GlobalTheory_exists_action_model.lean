@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_12.Thm_GlobalTheory_exists_action_model
 -- name    : GlobalTheory.exists_action_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:39:26.574272+00:00
 -- url     : https://prove2.me/theorems/38123493-64dd-513d-8dde-caf3426e4171

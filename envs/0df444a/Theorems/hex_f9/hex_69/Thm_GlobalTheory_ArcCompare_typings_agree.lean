@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_69.Thm_GlobalTheory_ArcCompare_typings_agree
 -- name    : GlobalTheory.ArcCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:03:38.585239+00:00
 -- url     : https://prove2.me/theorems/f96938e6-b4af-520b-bd0d-67983b7423f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3b.Thm_GlobalTheory_IntegralPull_generates_of_nonzero_on_special_fibre
 -- name    : GlobalTheory.IntegralPull.generates_of_nonzero_on_special_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:11.049476+00:00
 -- url     : https://prove2.me/theorems/283ba6d4-fde3-5edb-97e5-14fa66050609

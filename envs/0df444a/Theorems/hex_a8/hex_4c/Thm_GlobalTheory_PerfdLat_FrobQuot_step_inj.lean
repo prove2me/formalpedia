@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4c.Thm_GlobalTheory_PerfdLat_FrobQuot_step_inj
 -- name    : GlobalTheory.PerfdLat.FrobQuot.step_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:31:47.785489+00:00
 -- url     : https://prove2.me/theorems/a84c46cf-7e10-5be2-b98a-962d724e50ae

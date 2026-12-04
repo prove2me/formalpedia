@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_46.Thm_GlobalTheory_Ker_OntoLat_exists_mov_of_selfD
 -- name    : GlobalTheory.Ker.OntoLat.exists_mov_of_selfD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:18:07.810415+00:00
 -- url     : https://prove2.me/theorems/6f463beb-22e9-52c1-9d7d-5d63d7ae5d9d

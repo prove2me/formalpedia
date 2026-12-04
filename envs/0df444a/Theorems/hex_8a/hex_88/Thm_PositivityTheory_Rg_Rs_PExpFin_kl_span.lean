@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_88.Thm_PositivityTheory_Rg_Rs_PExpFin_kl_span
 -- name    : PositivityTheory.Rg.Rs.PExpFin.kl_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:00:00.228884+00:00
 -- url     : https://prove2.me/theorems/8a885675-0ac9-5c01-a49d-55234ee5cb33

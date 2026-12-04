@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2e.Thm_GlobalTheory_TransferCompare_compare
 -- name    : GlobalTheory.TransferCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:34:53.431841+00:00
 -- url     : https://prove2.me/theorems/af2e64fb-4489-52e2-932c-c158ff478a6f

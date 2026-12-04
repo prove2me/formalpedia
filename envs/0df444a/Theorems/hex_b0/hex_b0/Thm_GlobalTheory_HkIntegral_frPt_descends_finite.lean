@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b0.Thm_GlobalTheory_HkIntegral_frPt_descends_finite
 -- name    : GlobalTheory.HkIntegral.frPt_descends_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:32.99259+00:00
 -- url     : https://prove2.me/theorems/b0b0b185-280a-5cbe-b1e2-06bae156fde6

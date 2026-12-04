@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_76.Thm_Formalism_L2_SG_Pf_AmpWinGlob_place_all
 -- name    : Formalism.L2.SG.Pf.AmpWinGlob.place_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:32:34.827459+00:00
 -- url     : https://prove2.me/theorems/4676aebf-e3b5-54fc-b7be-58f5f9f57773

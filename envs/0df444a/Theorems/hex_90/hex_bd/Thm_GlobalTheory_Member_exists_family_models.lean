@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_GlobalTheory_Member_exists_family_models
 -- name    : GlobalTheory.Member.exists_family_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:33.859843+00:00
 -- url     : https://prove2.me/theorems/90bd67b0-d2e6-54d4-bf98-d5d6ad115f58

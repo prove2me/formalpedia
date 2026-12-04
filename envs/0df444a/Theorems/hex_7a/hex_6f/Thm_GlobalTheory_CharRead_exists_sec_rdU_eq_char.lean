@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6f.Thm_GlobalTheory_CharRead_exists_sec_rdU_eq_char
 -- name    : GlobalTheory.CharRead.exists_sec_rdU_eq_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:37:25.16118+00:00
 -- url     : https://prove2.me/theorems/7a6fff5d-3029-57b0-baf6-fe267f414f45

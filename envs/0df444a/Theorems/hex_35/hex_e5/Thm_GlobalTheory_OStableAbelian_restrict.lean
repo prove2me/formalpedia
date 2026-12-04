@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e5.Thm_GlobalTheory_OStableAbelian_restrict
 -- name    : GlobalTheory.OStableAbelian.restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:02.096546+00:00
 -- url     : https://prove2.me/theorems/35e57c0a-cc5f-5b52-951a-5a494aac2e34

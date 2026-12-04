@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_86.Thm_Formalism_L2_KerInert_IntTens_integralMv_prod
 -- name    : Formalism.L2.KerInert.IntTens.integralMv_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:36:56.915976+00:00
 -- url     : https://prove2.me/theorems/ea861b50-5d0b-5048-8b6f-4e5880b2dbc0

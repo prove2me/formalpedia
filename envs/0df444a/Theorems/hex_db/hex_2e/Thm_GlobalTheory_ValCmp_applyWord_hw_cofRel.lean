@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2e.Thm_GlobalTheory_ValCmp_applyWord_hw_cofRel
 -- name    : GlobalTheory.ValCmp.applyWord_hw_cofRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:51:07.578094+00:00
 -- url     : https://prove2.me/theorems/db2ebbc9-7f25-5b35-bb5f-e242ae441d2b

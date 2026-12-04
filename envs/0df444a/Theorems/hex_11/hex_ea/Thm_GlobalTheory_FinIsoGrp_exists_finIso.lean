@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ea.Thm_GlobalTheory_FinIsoGrp_exists_finIso
 -- name    : GlobalTheory.FinIsoGrp.exists_finIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:05:31.464657+00:00
 -- url     : https://prove2.me/theorems/11ea310c-b361-53a1-ae03-4d536c9d8f46

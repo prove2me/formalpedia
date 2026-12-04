@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_32.Thm_GlobalTheory_HeckeStdFacts_conj_mem_tSet
 -- name    : GlobalTheory.HeckeStdFacts.conj_mem_tSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:32.821391+00:00
 -- url     : https://prove2.me/theorems/4832fc9f-175d-55a9-8419-4e559a15a055

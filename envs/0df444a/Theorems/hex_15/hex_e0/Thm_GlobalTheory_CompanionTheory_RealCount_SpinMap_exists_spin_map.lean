@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e0.Thm_GlobalTheory_CompanionTheory_RealCount_SpinMap_exists_spin_map
 -- name    : GlobalTheory.CompanionTheory.RealCount.SpinMap.exists_spin_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:31:41.589594+00:00
 -- url     : https://prove2.me/theorems/15e06e05-39c5-5eba-ae14-48931bc38b75

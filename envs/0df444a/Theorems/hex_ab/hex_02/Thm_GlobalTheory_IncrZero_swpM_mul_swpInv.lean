@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_02.Thm_GlobalTheory_IncrZero_swpM_mul_swpInv
 -- name    : GlobalTheory.IncrZero.swpM_mul_swpInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:50.532925+00:00
 -- url     : https://prove2.me/theorems/ab020dff-94f1-56e3-9cd2-91bafaceb45f

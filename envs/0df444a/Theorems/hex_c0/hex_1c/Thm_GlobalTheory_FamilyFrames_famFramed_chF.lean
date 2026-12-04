@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1c.Thm_GlobalTheory_FamilyFrames_famFramed_chF
 -- name    : GlobalTheory.FamilyFrames.famFramed_chF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:23.013831+00:00
 -- url     : https://prove2.me/theorems/c01c5d29-4d68-5f82-a337-7a38f9d3d2f2

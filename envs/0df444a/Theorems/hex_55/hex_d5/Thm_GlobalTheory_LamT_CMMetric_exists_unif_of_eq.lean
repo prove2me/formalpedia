@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d5.Thm_GlobalTheory_LamT_CMMetric_exists_unif_of_eq
 -- name    : GlobalTheory.LamT.CMMetric.exists_unif_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.43053+00:00
 -- url     : https://prove2.me/theorems/55d5886e-2313-5da6-a904-42ebb15ceb25

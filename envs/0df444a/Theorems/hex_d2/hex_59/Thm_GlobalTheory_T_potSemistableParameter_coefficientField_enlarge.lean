@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_59.Thm_GlobalTheory_T_potSemistableParameter_coefficientField_enlarge
 -- name    : GlobalTheory.T.potSemistableParameter_coefficientField_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:05:43.290328+00:00
 -- url     : https://prove2.me/theorems/d259e5db-2e41-5680-8283-08c22aacf60c

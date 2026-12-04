@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2f.Thm_GlobalTheory_HeightCounting_FormsStep_hkT_zero
 -- name    : GlobalTheory.HeightCounting.FormsStep.hkT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:30:34.547467+00:00
 -- url     : https://prove2.me/theorems/4a2f85d5-998a-581f-9fba-7333104be277

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_01.Thm_Formalism_L2_SG_Pf_StabIntLat_condX_third
 -- name    : Formalism.L2.SG.Pf.StabIntLat.condX_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:10:13.078686+00:00
 -- url     : https://prove2.me/theorems/e001a375-a052-5189-b091-2bbd9e1db6ed

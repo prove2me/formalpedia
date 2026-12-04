@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a2.Thm_LefebvreLemmas_comb_four_mul_card_edgeFinset_le_sq_of_cliqueFree_three
 -- name    : LefebvreLemmas.comb_four_mul_card_edgeFinset_le_sq_of_cliqueFree_three
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.855338+00:00
 -- url     : https://prove2.me/theorems/eba203e7-9e33-5440-a4c1-ed4b9d7aac49

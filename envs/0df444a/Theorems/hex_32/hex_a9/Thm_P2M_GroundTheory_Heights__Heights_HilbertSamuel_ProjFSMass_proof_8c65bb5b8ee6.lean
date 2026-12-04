@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFSMass_proof_8c65bb5b8ee6
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFSMass_proof_8c65bb5b8ee6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:11:14.057431+00:00
 -- url     : https://prove2.me/theorems/32a939b6-fa0a-51ec-87ab-e9b05839318f

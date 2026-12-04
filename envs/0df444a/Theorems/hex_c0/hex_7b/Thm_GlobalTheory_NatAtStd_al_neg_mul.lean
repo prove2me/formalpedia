@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7b.Thm_GlobalTheory_NatAtStd_al_neg_mul
 -- name    : GlobalTheory.NatAtStd.al_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:19.792634+00:00
 -- url     : https://prove2.me/theorems/c07bfba3-4422-5051-8c8a-ba1468c86289

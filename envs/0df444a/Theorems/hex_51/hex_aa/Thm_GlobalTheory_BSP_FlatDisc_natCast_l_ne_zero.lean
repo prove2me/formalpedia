@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_aa.Thm_GlobalTheory_BSP_FlatDisc_natCast_l_ne_zero
 -- name    : GlobalTheory.BSP.FlatDisc.natCast_l_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:14.468232+00:00
 -- url     : https://prove2.me/theorems/51aa2301-5fb2-561a-9fed-50871b79b340

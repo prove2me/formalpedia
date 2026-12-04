@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3e.Thm_GlobalTheory_T_psi_comp_endomorphism_eq_pow_of_pullback_iso
 -- name    : GlobalTheory.T.psi_comp_endomorphism_eq_pow_of_pullback_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:48.035207+00:00
 -- url     : https://prove2.me/theorems/ac3e6593-45a3-5aef-b844-5e34e2be1e82

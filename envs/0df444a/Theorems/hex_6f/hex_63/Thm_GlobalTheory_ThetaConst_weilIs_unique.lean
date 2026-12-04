@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_GlobalTheory_ThetaConst_weilIs_unique
 -- name    : GlobalTheory.ThetaConst.weilIs_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:35:18.622154+00:00
 -- url     : https://prove2.me/theorems/6f63b3dc-19ff-5274-b5fd-79a25e944e8e

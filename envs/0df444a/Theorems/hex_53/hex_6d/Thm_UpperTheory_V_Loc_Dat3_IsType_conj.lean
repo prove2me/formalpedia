@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6d.Thm_UpperTheory_V_Loc_Dat3_IsType_conj
 -- name    : UpperTheory.V.Loc.Dat3.IsType.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:14:28.899168+00:00
 -- url     : https://prove2.me/theorems/536d9958-185d-5d58-918b-dd2442b3c95f

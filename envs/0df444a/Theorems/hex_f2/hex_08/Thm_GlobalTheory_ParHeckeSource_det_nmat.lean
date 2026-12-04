@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_08.Thm_GlobalTheory_ParHeckeSource_det_nmat
 -- name    : GlobalTheory.ParHeckeSource.det_nmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:21:59.641193+00:00
 -- url     : https://prove2.me/theorems/f2089a68-193f-5c05-87ea-c2e251da5498

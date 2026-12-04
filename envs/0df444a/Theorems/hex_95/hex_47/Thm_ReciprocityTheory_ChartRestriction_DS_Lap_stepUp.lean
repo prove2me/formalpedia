@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_47.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_stepUp
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.stepUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:47:02.503145+00:00
 -- url     : https://prove2.me/theorems/95479b6f-4779-577c-8f85-f059392b557a

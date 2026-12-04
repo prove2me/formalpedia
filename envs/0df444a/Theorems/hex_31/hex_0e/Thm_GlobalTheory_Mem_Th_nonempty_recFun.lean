@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0e.Thm_GlobalTheory_Mem_Th_nonempty_recFun
 -- name    : GlobalTheory.Mem.Th.nonempty_recFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:33.699485+00:00
 -- url     : https://prove2.me/theorems/310e156f-1569-500a-b87d-c119debb4202

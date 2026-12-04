@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0d.Thm_GlobalTheory_SymFrameClause_exists_symLift
 -- name    : GlobalTheory.SymFrameClause.exists_symLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:52.18626+00:00
 -- url     : https://prove2.me/theorems/fa0d6f6f-f83a-5344-9690-5952838f49fe

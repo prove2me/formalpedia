@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ab.Thm_GlobalTheory_HeckePointLawRing_eps_comm
 -- name    : GlobalTheory.HeckePointLawRing.eps_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:45:50.573492+00:00
 -- url     : https://prove2.me/theorems/acab7ef3-8836-51bc-9650-be3d36b11c71

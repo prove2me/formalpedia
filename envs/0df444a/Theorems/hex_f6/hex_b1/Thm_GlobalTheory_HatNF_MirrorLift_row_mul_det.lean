@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b1.Thm_GlobalTheory_HatNF_MirrorLift_row_mul_det
 -- name    : GlobalTheory.HatNF.MirrorLift.row_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:36.760685+00:00
 -- url     : https://prove2.me/theorems/f6b1b4e6-b91e-53ba-85d2-6215d7540ecf

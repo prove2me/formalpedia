@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c2.Thm_Formalism_L2_SG_Pf_Carrier_EnergyNF_energy_norm_bound_third_form
 -- name    : Formalism.L2.SG.Pf.Carrier.EnergyNF.energy_norm_bound_third_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:39:54.747487+00:00
 -- url     : https://prove2.me/theorems/8fc287e4-1701-540c-a2fb-59bc641e6cb0

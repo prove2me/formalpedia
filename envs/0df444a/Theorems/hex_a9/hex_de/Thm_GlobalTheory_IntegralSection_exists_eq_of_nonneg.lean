@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_de.Thm_GlobalTheory_IntegralSection_exists_eq_of_nonneg
 -- name    : GlobalTheory.IntegralSection.exists_eq_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:21.053+00:00
 -- url     : https://prove2.me/theorems/a9de8fe3-1d6c-583a-91b4-520bb5f6f5e6

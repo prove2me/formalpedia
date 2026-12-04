@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_87.Thm_UpperTheory_V_Ws_Pp_triIwa
 -- name    : UpperTheory.V.Ws.Pp.triIwa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:20:49.358484+00:00
 -- url     : https://prove2.me/theorems/ef876e7c-4a7d-5ffb-88c5-7479b0a16fa4

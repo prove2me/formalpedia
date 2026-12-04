@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_65.Thm_GlobalTheory_Cartier_baseForm_ne_zero
 -- name    : GlobalTheory.Cartier.baseForm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:28:45.833986+00:00
 -- url     : https://prove2.me/theorems/be655615-8338-52e1-9559-1ca4508208a1

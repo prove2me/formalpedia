@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a1.Thm_LefebvreLemmas_alg_fourth_power_eq_self_ring_comm
 -- name    : LefebvreLemmas.alg_fourth_power_eq_self_ring_comm
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.332691+00:00
 -- url     : https://prove2.me/theorems/2ba14461-7071-576c-9a6b-62a3fcd56515

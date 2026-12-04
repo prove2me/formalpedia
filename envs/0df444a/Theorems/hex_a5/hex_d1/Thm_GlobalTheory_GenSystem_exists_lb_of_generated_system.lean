@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_GlobalTheory_GenSystem_exists_lb_of_generated_system
 -- name    : GlobalTheory.GenSystem.exists_lb_of_generated_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:03.780231+00:00
 -- url     : https://prove2.me/theorems/a5d13d7b-e697-5774-b527-bd63e5357beb

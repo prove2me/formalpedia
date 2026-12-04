@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b0.Thm_Formalism_FourierDecayAlt_P_CutSE_act_mem_of_entSub
 -- name    : Formalism.FourierDecayAlt.P.CutSE.act_mem_of_entSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:56:15.467526+00:00
 -- url     : https://prove2.me/theorems/97b0dc50-01f7-5704-a608-3332bdf4e0bb

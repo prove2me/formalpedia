@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8a.Thm_Formalism_L2_KerInert_WAP_lift_fixed
 -- name    : Formalism.L2.KerInert.WAP.lift_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:26.790172+00:00
 -- url     : https://prove2.me/theorems/df8a6729-a35d-529f-ad9b-7cc728c6fc2c

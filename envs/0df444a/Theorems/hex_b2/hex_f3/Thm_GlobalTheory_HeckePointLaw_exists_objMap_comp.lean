@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f3.Thm_GlobalTheory_HeckePointLaw_exists_objMap_comp
 -- name    : GlobalTheory.HeckePointLaw.exists_objMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:36.187898+00:00
 -- url     : https://prove2.me/theorems/b2f35255-11be-55fe-b038-299c50050ffa

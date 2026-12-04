@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3c.Thm_GlobalTheory_Mem_R3_Tr_inertTie_eq
 -- name    : GlobalTheory.Mem.R3.Tr.inertTie_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:26:56.199165+00:00
 -- url     : https://prove2.me/theorems/723c279d-001b-56a6-9a1f-cd2f2204c9f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4f.Thm_GlobalTheory_BSP_TopBasis_coeff_unitIndex_baseMap
 -- name    : GlobalTheory.BSP.TopBasis.coeff_unitIndex_baseMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:12:45.585786+00:00
 -- url     : https://prove2.me/theorems/d94f30ab-3104-51bc-9628-ed2e6ad37714

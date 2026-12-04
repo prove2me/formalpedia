@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b7.Thm_GlobalTheory_Published_DeRhamPotSemistable_pi
 -- name    : GlobalTheory.Published.DeRhamPotSemistable.pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:51:07.241659+00:00
 -- url     : https://prove2.me/theorems/b7b70d60-002a-55a2-b55d-18d5300687ce

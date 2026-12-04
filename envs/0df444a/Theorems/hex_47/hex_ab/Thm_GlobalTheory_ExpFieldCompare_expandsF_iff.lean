@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ab.Thm_GlobalTheory_ExpFieldCompare_expandsF_iff
 -- name    : GlobalTheory.ExpFieldCompare.expandsF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:53:57.238751+00:00
 -- url     : https://prove2.me/theorems/47abd3dc-ad6c-5118-a204-4c9a6092b542

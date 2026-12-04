@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3c.Thm_GlobalTheory_Published_ParamAboveModel_conclusion_finite
 -- name    : GlobalTheory.Published.ParamAboveModel.conclusion_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:52:44.318463+00:00
 -- url     : https://prove2.me/theorems/153ce7ae-e2d4-59f5-b928-05fe7c399500

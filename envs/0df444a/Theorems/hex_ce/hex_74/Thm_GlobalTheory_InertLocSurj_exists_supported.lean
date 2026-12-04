@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_74.Thm_GlobalTheory_InertLocSurj_exists_supported
 -- name    : GlobalTheory.InertLocSurj.exists_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:38.253656+00:00
 -- url     : https://prove2.me/theorems/ce74a4a3-981c-5f79-86e2-a2844f3c212f

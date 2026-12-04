@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_GlobalTheory_Mem_Col2_TC_ChTw_finite_chart
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.finite_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:19:18.206227+00:00
 -- url     : https://prove2.me/theorems/386a2736-f439-5241-9622-aea9f14f03f3

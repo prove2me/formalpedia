@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6e.Thm_GlobalTheory_T_liftWeightParam_eq_infinitesimalCharacter_of_halfInt
 -- name    : GlobalTheory.T.liftWeightParam_eq_infinitesimalCharacter_of_halfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:28:00.694678+00:00
 -- url     : https://prove2.me/theorems/7d6e57a7-0bd7-5247-a0ab-126b702fe1b8

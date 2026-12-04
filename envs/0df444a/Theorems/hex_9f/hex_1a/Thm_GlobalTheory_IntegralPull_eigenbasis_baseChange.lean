@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1a.Thm_GlobalTheory_IntegralPull_eigenbasis_baseChange
 -- name    : GlobalTheory.IntegralPull.eigenbasis_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:15.413574+00:00
 -- url     : https://prove2.me/theorems/9f1a85d1-a5be-58c6-a143-f5b347011721

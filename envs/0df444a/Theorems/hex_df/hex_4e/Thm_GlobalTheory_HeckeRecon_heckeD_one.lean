@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4e.Thm_GlobalTheory_HeckeRecon_heckeD_one
 -- name    : GlobalTheory.HeckeRecon.heckeD_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:49.43986+00:00
 -- url     : https://prove2.me/theorems/df4e73c0-c254-5b0a-8d41-7f8a9152a6a3

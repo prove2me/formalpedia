@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_63.Thm_GlobalTheory_PMon_Gauss_gA_term_le_one
 -- name    : GlobalTheory.PMon.Gauss.gA_term_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:02.333498+00:00
 -- url     : https://prove2.me/theorems/8b63d15a-74cb-5ed2-abc8-8cb8142b7421

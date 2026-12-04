@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9e.Thm_GroundTheory_ProfCoh_subsingleton_cohomology_three_rootsOfUnity
 -- name    : GroundTheory.ProfCoh.subsingleton_cohomology_three_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:49:05.838251+00:00
 -- url     : https://prove2.me/theorems/3f9e47d6-dea2-5b6d-b920-c6f3e1c03c50

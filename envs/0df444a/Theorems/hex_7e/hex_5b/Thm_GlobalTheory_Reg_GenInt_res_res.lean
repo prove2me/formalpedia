@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5b.Thm_GlobalTheory_Reg_GenInt_res_res
 -- name    : GlobalTheory.Reg.GenInt.res_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:07.75251+00:00
 -- url     : https://prove2.me/theorems/7e5b7f1b-79fb-54e8-94ae-733007518324

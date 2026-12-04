@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f3.Thm_GlobalTheory_AlgLawsCompare_exists_baseChange
 -- name    : GlobalTheory.AlgLawsCompare.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:44:39.653827+00:00
 -- url     : https://prove2.me/theorems/a0f3b2d4-d3ac-5586-9927-014cac99e1f2

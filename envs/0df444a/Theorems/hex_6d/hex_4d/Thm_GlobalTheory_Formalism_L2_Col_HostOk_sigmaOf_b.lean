@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4d.Thm_GlobalTheory_Formalism_L2_Col_HostOk_sigmaOf_b
 -- name    : GlobalTheory.Formalism.L2.Col.HostOk.sigmaOf_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:32.980391+00:00
 -- url     : https://prove2.me/theorems/6d4d5416-b846-51ea-837c-32b73dfb4314

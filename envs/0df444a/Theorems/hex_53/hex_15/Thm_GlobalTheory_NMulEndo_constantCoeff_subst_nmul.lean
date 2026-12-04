@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_15.Thm_GlobalTheory_NMulEndo_constantCoeff_subst_nmul
 -- name    : GlobalTheory.NMulEndo.constantCoeff_subst_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:03.8064+00:00
 -- url     : https://prove2.me/theorems/53150a19-035b-5646-8bf6-5d1ee8c7509f

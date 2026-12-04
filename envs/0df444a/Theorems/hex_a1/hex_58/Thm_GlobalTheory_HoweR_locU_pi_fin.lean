@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_58.Thm_GlobalTheory_HoweR_locU_pi_fin
 -- name    : GlobalTheory.HoweR.locU_pi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:01.347969+00:00
 -- url     : https://prove2.me/theorems/a158e3a9-e349-5150-8707-01d5a82b3bdb

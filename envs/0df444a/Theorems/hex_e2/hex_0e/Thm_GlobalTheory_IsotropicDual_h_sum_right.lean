@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0e.Thm_GlobalTheory_IsotropicDual_h_sum_right
 -- name    : GlobalTheory.IsotropicDual.h_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:24.888862+00:00
 -- url     : https://prove2.me/theorems/e20ef523-80de-5e93-8c53-ec98ba58a60b

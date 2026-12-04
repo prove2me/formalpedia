@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_10.Thm_GlobalTheory_PSChain_pderiv_subst_chain
 -- name    : GlobalTheory.PSChain.pderiv_subst_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:24:47.726476+00:00
 -- url     : https://prove2.me/theorems/00104ddd-50f7-57ac-ac7b-686b4f8dd069

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_72.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_wirt_comp_smul
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.wirt_comp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:44.417668+00:00
 -- url     : https://prove2.me/theorems/91727c5e-a6be-51bc-9d7e-8eedf9e41080

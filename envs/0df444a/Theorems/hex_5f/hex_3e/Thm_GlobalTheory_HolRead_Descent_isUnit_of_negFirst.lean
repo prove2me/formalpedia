@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3e.Thm_GlobalTheory_HolRead_Descent_isUnit_of_negFirst
 -- name    : GlobalTheory.HolRead.Descent.isUnit_of_negFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:29.418483+00:00
 -- url     : https://prove2.me/theorems/5f3ef030-8472-543a-b344-28c68ea7bb54

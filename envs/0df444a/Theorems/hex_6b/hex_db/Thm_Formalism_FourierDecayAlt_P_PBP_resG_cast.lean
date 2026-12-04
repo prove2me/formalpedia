@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_db.Thm_Formalism_FourierDecayAlt_P_PBP_resG_cast
 -- name    : Formalism.FourierDecayAlt.P.PBP.resG_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:50:09.983635+00:00
 -- url     : https://prove2.me/theorems/6bdb2b06-b4bc-57cb-a03e-7fdb8d51e899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5c.Thm_GlobalTheory_KeyTest_value_of_normalAt
 -- name    : GlobalTheory.KeyTest.value_of_normalAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:26.572722+00:00
 -- url     : https://prove2.me/theorems/fa5cb075-c2de-54cf-9d56-ddd34ac1b58b

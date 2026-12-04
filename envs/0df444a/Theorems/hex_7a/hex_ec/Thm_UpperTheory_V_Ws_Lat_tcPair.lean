@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ec.Thm_UpperTheory_V_Ws_Lat_tcPair
 -- name    : UpperTheory.V.Ws.Lat.tcPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:20.703769+00:00
 -- url     : https://prove2.me/theorems/7aec6f80-4061-5b7a-aa58-4416ac019654

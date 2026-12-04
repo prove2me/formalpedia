@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_00.Thm_GlobalTheory_SchurExt_SmoothPart_chart_schurF_eq
 -- name    : GlobalTheory.SchurExt.SmoothPart.chart_schurF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:31:00.875263+00:00
 -- url     : https://prove2.me/theorems/ac00d04a-56b5-5a45-ace1-0c07e8d6b123

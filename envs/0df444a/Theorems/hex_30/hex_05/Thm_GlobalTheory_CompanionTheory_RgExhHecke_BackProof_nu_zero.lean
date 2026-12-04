@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_05.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_nu_zero
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.nu_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:08:23.841886+00:00
 -- url     : https://prove2.me/theorems/300580e1-7b99-5aa3-9693-670147fb3477

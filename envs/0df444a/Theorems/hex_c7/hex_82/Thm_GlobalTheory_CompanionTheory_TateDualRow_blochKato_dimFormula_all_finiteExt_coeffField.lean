@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_82.Thm_GlobalTheory_CompanionTheory_TateDualRow_blochKato_dimFormula_all_finiteExt_coeffField
 -- name    : GlobalTheory.CompanionTheory.TateDualRow.blochKato_dimFormula_all_finiteExt_coeffField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:28:01.158485+00:00
 -- url     : https://prove2.me/theorems/c7829624-ea78-5342-ad44-add59f306f3a

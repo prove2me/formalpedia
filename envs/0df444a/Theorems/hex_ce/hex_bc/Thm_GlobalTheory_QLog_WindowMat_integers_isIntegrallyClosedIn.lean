@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bc.Thm_GlobalTheory_QLog_WindowMat_integers_isIntegrallyClosedIn
 -- name    : GlobalTheory.QLog.WindowMat.integers_isIntegrallyClosedIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:04:35.114585+00:00
 -- url     : https://prove2.me/theorems/cebc470d-4dee-508f-8549-d4b25b621949

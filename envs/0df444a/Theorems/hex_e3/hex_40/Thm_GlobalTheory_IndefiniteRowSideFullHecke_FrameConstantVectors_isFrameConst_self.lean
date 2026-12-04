@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_40.Thm_GlobalTheory_IndefiniteRowSideFullHecke_FrameConstantVectors_isFrameConst_self
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.FrameConstantVectors.isFrameConst_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:49.888395+00:00
 -- url     : https://prove2.me/theorems/e340505e-2e6b-55e5-a379-413a9774a71f

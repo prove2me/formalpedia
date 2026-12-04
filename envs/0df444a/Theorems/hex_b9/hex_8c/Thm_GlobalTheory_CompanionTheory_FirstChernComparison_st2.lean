@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8c.Thm_GlobalTheory_CompanionTheory_FirstChernComparison_st2
 -- name    : GlobalTheory.CompanionTheory.FirstChernComparison.st2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:31:25.114886+00:00
 -- url     : https://prove2.me/theorems/b98c1d4b-4622-501b-ae50-15837debe50e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e6.Thm_GlobalTheory_T_family_period_riemann_lattice
 -- name    : GlobalTheory.T.family_period_riemann_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:45.264152+00:00
 -- url     : https://prove2.me/theorems/cce624cf-c0f5-5a73-9eda-5ee44b4b2264

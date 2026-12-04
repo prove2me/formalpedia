@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1c.Thm_GlobalTheory_LetterBasis_isPull_smulPt_split
 -- name    : GlobalTheory.LetterBasis.isPull_smulPt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:00.479334+00:00
 -- url     : https://prove2.me/theorems/cd1c75fb-9959-5ee3-bffb-d29942470b93

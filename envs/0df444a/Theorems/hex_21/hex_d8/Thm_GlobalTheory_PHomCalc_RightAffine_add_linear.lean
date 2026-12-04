@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d8.Thm_GlobalTheory_PHomCalc_RightAffine_add_linear
 -- name    : GlobalTheory.PHomCalc.RightAffine.add_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:20:05.341534+00:00
 -- url     : https://prove2.me/theorems/21d861ba-bbf2-575c-8c40-4eae035e6463

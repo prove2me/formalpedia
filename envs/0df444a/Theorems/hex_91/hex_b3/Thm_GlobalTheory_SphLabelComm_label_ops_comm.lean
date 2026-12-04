@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_GlobalTheory_SphLabelComm_label_ops_comm
 -- name    : GlobalTheory.SphLabelComm.label_ops_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:22.014877+00:00
 -- url     : https://prove2.me/theorems/91b35ac2-d4d6-5e08-a884-70de40ebed27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ce.Thm_GlobalTheory_PeakOrbit_testFn_meas
 -- name    : GlobalTheory.PeakOrbit.testFn_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:07.712577+00:00
 -- url     : https://prove2.me/theorems/44ce04ff-64ae-5a88-8af9-64ccea0abd6a

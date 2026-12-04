@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4e.Thm_GlobalTheory_Hk3_Inh_exists_ne
 -- name    : GlobalTheory.Hk3.Inh.exists_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:57:47.961009+00:00
 -- url     : https://prove2.me/theorems/784eda00-1842-5e21-9161-83c3b8f3251d

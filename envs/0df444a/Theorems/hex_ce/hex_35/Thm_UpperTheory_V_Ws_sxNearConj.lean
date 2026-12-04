@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_35.Thm_UpperTheory_V_Ws_sxNearConj
 -- name    : UpperTheory.V.Ws.sxNearConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:31.330485+00:00
 -- url     : https://prove2.me/theorems/ce357aa8-101c-5fa5-8844-7c33baa40976

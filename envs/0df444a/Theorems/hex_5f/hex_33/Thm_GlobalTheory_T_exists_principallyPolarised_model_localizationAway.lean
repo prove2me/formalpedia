@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_33.Thm_GlobalTheory_T_exists_principallyPolarised_model_localizationAway
 -- name    : GlobalTheory.T.exists_principallyPolarised_model_localizationAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:47.243247+00:00
 -- url     : https://prove2.me/theorems/5f3310a5-eae3-57cd-b9d2-54c7ec781730

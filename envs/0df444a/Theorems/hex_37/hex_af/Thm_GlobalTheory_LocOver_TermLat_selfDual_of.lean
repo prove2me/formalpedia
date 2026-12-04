@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_af.Thm_GlobalTheory_LocOver_TermLat_selfDual_of
 -- name    : GlobalTheory.LocOver.TermLat.selfDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:38.213945+00:00
 -- url     : https://prove2.me/theorems/37af3d25-c17a-5f72-8591-fe0124c3258f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_Formalism_RepresentationBoundsCohomology_SF_sf_abs
 -- name    : Formalism.RepresentationBoundsCohomology.SF.sf_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:34:52.482287+00:00
 -- url     : https://prove2.me/theorems/14576ee3-d162-5df6-be8f-6aced5e6254d

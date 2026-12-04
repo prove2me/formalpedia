@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7c.Thm_GlobalTheory_ParHecke_CosetSub_div_mem_iff
 -- name    : GlobalTheory.ParHecke.CosetSub.div_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:52.419773+00:00
 -- url     : https://prove2.me/theorems/5d7cc2d0-3a4b-54f9-929e-5597d27bdb85

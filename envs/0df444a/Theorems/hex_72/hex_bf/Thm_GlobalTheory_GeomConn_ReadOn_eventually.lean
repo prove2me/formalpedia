@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_bf.Thm_GlobalTheory_GeomConn_ReadOn_eventually
 -- name    : GlobalTheory.GeomConn.ReadOn.eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:39:55.070567+00:00
 -- url     : https://prove2.me/theorems/72bf725e-6293-5e84-b27c-7ea72edcd400

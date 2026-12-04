@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_db.Thm_GroundTheory_Global_CyclotomicSymbol_ideleSymbol_diagonal_eq_one_of_le
 -- name    : GroundTheory.Global.CyclotomicSymbol.ideleSymbol_diagonal_eq_one_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:43.311944+00:00
 -- url     : https://prove2.me/theorems/acdb6dd3-c6e7-5021-b0f0-b463876ada56

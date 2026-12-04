@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5a.Thm_GlobalTheory_HWL_EtMod_oneT_comp
 -- name    : GlobalTheory.HWL.EtMod.oneT_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:50:53.269892+00:00
 -- url     : https://prove2.me/theorems/5d5a9912-4fe7-5163-a15e-ae11f1deee45

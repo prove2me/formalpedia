@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_20.Thm_GlobalTheory_PMon_Ram_ordIs_padic_self
 -- name    : GlobalTheory.PMon.Ram.ordIs_padic_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:55.60703+00:00
 -- url     : https://prove2.me/theorems/84206112-9a8e-5d84-9344-94b23000d65d

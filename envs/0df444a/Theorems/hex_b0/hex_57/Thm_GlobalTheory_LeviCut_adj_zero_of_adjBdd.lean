@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_57.Thm_GlobalTheory_LeviCut_adj_zero_of_adjBdd
 -- name    : GlobalTheory.LeviCut.adj_zero_of_adjBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:09.014714+00:00
 -- url     : https://prove2.me/theorems/b057034c-d6f2-5a41-b715-d02d14211de3

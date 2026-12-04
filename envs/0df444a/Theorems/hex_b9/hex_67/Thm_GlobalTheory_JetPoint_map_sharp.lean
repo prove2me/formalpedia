@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_GlobalTheory_JetPoint_map_sharp
 -- name    : GlobalTheory.JetPoint.map_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:51.92114+00:00
 -- url     : https://prove2.me/theorems/b967e58c-efd5-5584-b928-d4fa3a8a5e49

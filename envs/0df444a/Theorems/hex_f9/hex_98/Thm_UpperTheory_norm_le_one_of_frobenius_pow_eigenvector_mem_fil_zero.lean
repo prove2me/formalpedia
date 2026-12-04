@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_98.Thm_UpperTheory_norm_le_one_of_frobenius_pow_eigenvector_mem_fil_zero
 -- name    : UpperTheory.norm_le_one_of_frobenius_pow_eigenvector_mem_fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:40.718487+00:00
 -- url     : https://prove2.me/theorems/f998f551-df2e-5d9b-87a2-edeaca270578

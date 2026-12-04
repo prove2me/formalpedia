@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a8.Thm_Formalism_FourierDecayAlt_P_PBP_operators_at_base_point
 -- name    : Formalism.FourierDecayAlt.P.PBP.operators_at_base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:09:13.451559+00:00
 -- url     : https://prove2.me/theorems/f4a8b147-c4fb-55f1-a1c2-4880086b587d

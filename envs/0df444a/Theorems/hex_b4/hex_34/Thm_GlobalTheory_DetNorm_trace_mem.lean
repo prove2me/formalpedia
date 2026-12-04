@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_34.Thm_GlobalTheory_DetNorm_trace_mem
 -- name    : GlobalTheory.DetNorm.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:25:18.580721+00:00
 -- url     : https://prove2.me/theorems/b4347399-32b6-5744-8a0d-d1306f868542

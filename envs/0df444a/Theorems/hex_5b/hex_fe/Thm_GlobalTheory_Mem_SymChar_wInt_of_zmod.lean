@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fe.Thm_GlobalTheory_Mem_SymChar_wInt_of_zmod
 -- name    : GlobalTheory.Mem.SymChar.wInt_of_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:51.777481+00:00
 -- url     : https://prove2.me/theorems/5bfefaaa-684c-53af-afe3-359377eec722

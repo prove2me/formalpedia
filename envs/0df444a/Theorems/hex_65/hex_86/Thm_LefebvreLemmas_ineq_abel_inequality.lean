@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_86.Thm_LefebvreLemmas_ineq_abel_inequality
 -- name    : LefebvreLemmas.ineq_abel_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.352529+00:00
 -- url     : https://prove2.me/theorems/6586a416-8b39-5186-9647-17bd6d0f2958

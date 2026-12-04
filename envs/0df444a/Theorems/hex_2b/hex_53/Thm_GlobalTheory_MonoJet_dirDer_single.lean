@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_53.Thm_GlobalTheory_MonoJet_dirDer_single
 -- name    : GlobalTheory.MonoJet.dirDer_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:17:57.006501+00:00
 -- url     : https://prove2.me/theorems/2b53e5a3-5e3a-5fd7-aa6c-df8256b2592c

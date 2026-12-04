@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_GlobalTheory_IncrZero_trunc_T_mul_aeval
 -- name    : GlobalTheory.IncrZero.trunc_T_mul_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:51.461989+00:00
 -- url     : https://prove2.me/theorems/eaaa276c-7eae-5567-86c4-4028600412dc

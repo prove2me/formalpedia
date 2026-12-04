@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_74.Thm_Formalism_L2_SG_Pf_LocUnramB_Mono_inv_mul
 -- name    : Formalism.L2.SG.Pf.LocUnramB.Mono.inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:34:31.662775+00:00
 -- url     : https://prove2.me/theorems/ad7455a8-00f9-5f00-9233-339f467fcb81

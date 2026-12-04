@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7f.Thm_GlobalTheory_GalSup_evR_rulBC
 -- name    : GlobalTheory.GalSup.evR_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:18:48.478626+00:00
 -- url     : https://prove2.me/theorems/ac7fac6e-0f55-54cf-bb1c-6077d8b39f01

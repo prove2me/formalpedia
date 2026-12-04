@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_03.Thm_LefebvreLemmas_comb_card_subset_pairs_eq_three_pow
 -- name    : LefebvreLemmas.comb_card_subset_pairs_eq_three_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.066784+00:00
 -- url     : https://prove2.me/theorems/ba032db0-fff1-5b46-8a1d-a60eacdaf67a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1f.Thm_GlobalTheory_JetCharScale_jetLin_left
 -- name    : GlobalTheory.JetCharScale.jetLin_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:43.814478+00:00
 -- url     : https://prove2.me/theorems/6c1f0543-222e-5d6f-b55f-f7e77724370d

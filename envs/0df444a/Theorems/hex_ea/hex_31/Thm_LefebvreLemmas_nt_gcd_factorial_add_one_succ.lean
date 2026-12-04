@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_LefebvreLemmas_nt_gcd_factorial_add_one_succ
 -- name    : LefebvreLemmas.nt_gcd_factorial_add_one_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:48:47.781587+00:00
 -- url     : https://prove2.me/theorems/ea31449c-850f-58b2-be5e-171a90917d82

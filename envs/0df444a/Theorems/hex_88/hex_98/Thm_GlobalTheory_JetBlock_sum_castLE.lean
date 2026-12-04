@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_98.Thm_GlobalTheory_JetBlock_sum_castLE
 -- name    : GlobalTheory.JetBlock.sum_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:31.537998+00:00
 -- url     : https://prove2.me/theorems/88983e09-4c6f-5e75-a9db-8f7af95cc7b5

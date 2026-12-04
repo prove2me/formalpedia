@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_95.Thm_GlobalTheory_PZ_LTModel_commGroup_mul_eq_mul_mul_div
 -- name    : GlobalTheory.PZ.LTModel.commGroup_mul_eq_mul_mul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:15.466618+00:00
 -- url     : https://prove2.me/theorems/f1957679-8284-5a2a-83b1-825fef9d3052

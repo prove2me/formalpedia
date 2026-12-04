@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_78.Thm_GlobalTheory_HtMahler_vInf_seen_le
 -- name    : GlobalTheory.HtMahler.vInf_seen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:25.881518+00:00
 -- url     : https://prove2.me/theorems/2b78d2d5-dab8-50f6-8cac-44e7873a5d2e

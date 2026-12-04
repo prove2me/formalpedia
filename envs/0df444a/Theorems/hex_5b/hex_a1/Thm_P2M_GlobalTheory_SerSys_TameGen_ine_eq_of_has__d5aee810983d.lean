@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a1.Thm_P2M_GlobalTheory_SerSys_TameGen_ine_eq_of_has__d5aee810983d
 -- name    : P2M_GlobalTheory_SerSys_TameGen_ine_eq_of_has__d5aee810983d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:39.639763+00:00
 -- url     : https://prove2.me/theorems/5ba16c4b-7c69-564f-8b49-ada02efca39a

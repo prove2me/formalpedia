@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c7.Thm_GlobalTheory_JSW_WhitModel_whit_mul
 -- name    : GlobalTheory.JSW.WhitModel.whit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:14.86929+00:00
 -- url     : https://prove2.me/theorems/c1c737d3-88aa-58d1-a66a-c6106c8370ac

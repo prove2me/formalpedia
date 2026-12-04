@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c7.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_lead_at
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.lead_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:44.234934+00:00
 -- url     : https://prove2.me/theorems/bec77a57-f607-5081-9712-366c4de2e312

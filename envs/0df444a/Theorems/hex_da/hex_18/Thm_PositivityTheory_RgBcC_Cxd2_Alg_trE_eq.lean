@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_18.Thm_PositivityTheory_RgBcC_Cxd2_Alg_trE_eq
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.trE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:08:53.402461+00:00
 -- url     : https://prove2.me/theorems/da18b4ca-99be-5902-8e22-2cd1041f12f2

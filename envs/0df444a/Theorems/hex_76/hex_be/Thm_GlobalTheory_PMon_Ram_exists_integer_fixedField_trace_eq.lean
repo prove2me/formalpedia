@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_be.Thm_GlobalTheory_PMon_Ram_exists_integer_fixedField_trace_eq
 -- name    : GlobalTheory.PMon.Ram.exists_integer_fixedField_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:25.913489+00:00
 -- url     : https://prove2.me/theorems/76be3d87-94b2-5a8d-a671-9416afc70d45

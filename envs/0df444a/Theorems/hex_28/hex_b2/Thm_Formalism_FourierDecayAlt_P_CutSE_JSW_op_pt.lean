@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b2.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_op_pt
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.op_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:26:18.515747+00:00
 -- url     : https://prove2.me/theorems/28b2f999-75c0-5f5e-aa8f-28620242b7c6

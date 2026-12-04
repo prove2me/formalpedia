@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_GlobalTheory_QCoh_exists_pow_vanishingIdeal_le_annihilator
 -- name    : GlobalTheory.QCoh.exists_pow_vanishingIdeal_le_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:35.594482+00:00
 -- url     : https://prove2.me/theorems/5a9e8bba-7960-5b92-9b10-0b1b4f7099d4

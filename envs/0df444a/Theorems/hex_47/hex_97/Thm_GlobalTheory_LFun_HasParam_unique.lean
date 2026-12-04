@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_97.Thm_GlobalTheory_LFun_HasParam_unique
 -- name    : GlobalTheory.LFun.HasParam.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:59.217967+00:00
 -- url     : https://prove2.me/theorems/47976d5b-9835-5132-be1d-562627d9e078

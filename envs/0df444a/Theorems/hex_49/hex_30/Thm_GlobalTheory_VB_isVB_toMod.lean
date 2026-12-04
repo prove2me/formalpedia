@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_30.Thm_GlobalTheory_VB_isVB_toMod
 -- name    : GlobalTheory.VB.isVB_toMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:48:03.759598+00:00
 -- url     : https://prove2.me/theorems/49306923-a3eb-5455-b971-d0220527abfc

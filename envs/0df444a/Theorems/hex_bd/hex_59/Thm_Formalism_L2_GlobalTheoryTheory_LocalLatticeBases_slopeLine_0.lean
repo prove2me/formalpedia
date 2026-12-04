@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_59.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_slopeLine_0
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.slopeLine_0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:58:23.39295+00:00
 -- url     : https://prove2.me/theorems/bd599d61-ba06-541e-8ea1-afe4e7286d0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3c.Thm_GlobalTheory_LevelVecNorm_NormFac_mem_blockTri_blkOf
 -- name    : GlobalTheory.LevelVecNorm.NormFac.mem_blockTri_blkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:46.527489+00:00
 -- url     : https://prove2.me/theorems/9a3c904f-7cd9-5a02-90f5-011d4d868aef

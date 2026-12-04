@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c7.Thm_GlobalTheory_AdIsom_hA_add_left
 -- name    : GlobalTheory.AdIsom.hA_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:40.905486+00:00
 -- url     : https://prove2.me/theorems/9cc70df1-bacf-5405-abbd-3446b7f82afe

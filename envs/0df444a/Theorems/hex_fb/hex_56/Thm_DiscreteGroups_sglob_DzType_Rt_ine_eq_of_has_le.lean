@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_56.Thm_DiscreteGroups_sglob_DzType_Rt_ine_eq_of_has_le
 -- name    : DiscreteGroups.sglob.DzType.Rt.ine_eq_of_has_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:43:10.381289+00:00
 -- url     : https://prove2.me/theorems/fb56c4dc-5f6a-5894-9053-c6d26b8b8b35

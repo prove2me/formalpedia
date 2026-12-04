@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_ThcInt_continuousOn_thetaC
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.ThcInt.continuousOn_thetaC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:02.06533+00:00
 -- url     : https://prove2.me/theorems/9314b230-2c17-581b-b41a-38237b0f6e44

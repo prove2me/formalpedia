@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_db.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRCentre_hpart1_single
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRCentre.hpart1_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:28.663608+00:00
 -- url     : https://prove2.me/theorems/afdbc86b-4d8f-5f8e-aa11-5ab0cc68da49

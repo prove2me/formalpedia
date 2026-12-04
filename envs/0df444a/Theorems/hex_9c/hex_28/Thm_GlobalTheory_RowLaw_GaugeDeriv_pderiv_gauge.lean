@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_28.Thm_GlobalTheory_RowLaw_GaugeDeriv_pderiv_gauge
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.pderiv_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T05:19:18.931801+00:00
 -- url     : https://prove2.me/theorems/9c284899-d09d-5016-b1e1-621631388d65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_49.Thm_GlobalTheory_PerfdLat_FrobQuot_psi_injective
 -- name    : GlobalTheory.PerfdLat.FrobQuot.psi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:30:31.419564+00:00
 -- url     : https://prove2.me/theorems/51491c49-3584-5d7a-91f4-e7e3aea110ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e2.Thm_GlobalTheory_HeightCounting_rightCongr_symm_apply
 -- name    : GlobalTheory.HeightCounting.rightCongr_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:29.763168+00:00
 -- url     : https://prove2.me/theorems/06e2790c-234c-5dc6-ad33-5a1ae255a010

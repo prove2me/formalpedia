@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0c.Thm_GlobalTheory_IsotConjFix_zero_or_inj
 -- name    : GlobalTheory.IsotConjFix.zero_or_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:00.786485+00:00
 -- url     : https://prove2.me/theorems/440cb23e-2688-55c4-96f1-7c570d0ea289

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2a.Thm_Formalism_L2_SG_Pf_TupOrb_modG_move
 -- name    : Formalism.L2.SG.Pf.TupOrb.modG_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:15:04.353478+00:00
 -- url     : https://prove2.me/theorems/992acdf2-6261-5302-b404-7c62b1dbfe2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d3.Thm_P2M_GlobalTheory_T_jacquetOfInducedFiltration__5823028b6abb
 -- name    : P2M_GlobalTheory_T_jacquetOfInducedFiltration__5823028b6abb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:41:18.759058+00:00
 -- url     : https://prove2.me/theorems/ebd30a30-8db7-5ad3-a628-3e9739a23711

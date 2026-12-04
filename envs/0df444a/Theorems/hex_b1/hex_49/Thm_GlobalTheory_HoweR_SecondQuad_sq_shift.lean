@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_49.Thm_GlobalTheory_HoweR_SecondQuad_sq_shift
 -- name    : GlobalTheory.HoweR.SecondQuad.sq_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:27.3873+00:00
 -- url     : https://prove2.me/theorems/b149da3c-6c7f-5d24-b5d7-5de79e053c72

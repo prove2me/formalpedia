@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ac.Thm_GlobalTheory_HkLie_tan_image
 -- name    : GlobalTheory.HkLie.tan_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:24.42856+00:00
 -- url     : https://prove2.me/theorems/24acafdd-743b-5bc1-80f2-47c8f055a379

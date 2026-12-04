@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_Formalism_L2_SG_Pf_StabIntLat_E_q
 -- name    : Formalism.L2.SG.Pf.StabIntLat.E_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:53.716974+00:00
 -- url     : https://prove2.me/theorems/a2560f59-f881-575c-90f3-23e30387356d

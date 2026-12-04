@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_51.Thm_GlobalTheory_ConjPermutesAnyLevel_exists_perm
 -- name    : GlobalTheory.ConjPermutesAnyLevel.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:11:16.657293+00:00
 -- url     : https://prove2.me/theorems/2d5139c5-dbad-5133-988c-607c155beb60

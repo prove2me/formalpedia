@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b4.Thm_Formalism_L2_SG_Pf_TupOrb_zhat_move
 -- name    : Formalism.L2.SG.Pf.TupOrb.zhat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:07.911946+00:00
 -- url     : https://prove2.me/theorems/dfb43f9d-9efc-51a4-8aeb-b3abb2199afe

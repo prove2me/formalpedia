@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8d.Thm_GlobalTheory_PMon_StPairing_induction_two
 -- name    : GlobalTheory.PMon.StPairing.induction_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:16.023513+00:00
 -- url     : https://prove2.me/theorems/958dc78b-21de-5a88-8a76-65b2f9e7847e

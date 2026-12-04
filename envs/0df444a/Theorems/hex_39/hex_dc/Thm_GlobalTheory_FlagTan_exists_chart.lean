@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_dc.Thm_GlobalTheory_FlagTan_exists_chart
 -- name    : GlobalTheory.FlagTan.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:43:35.451156+00:00
 -- url     : https://prove2.me/theorems/39dc8bf5-7629-502f-a3dd-dbace18a0069

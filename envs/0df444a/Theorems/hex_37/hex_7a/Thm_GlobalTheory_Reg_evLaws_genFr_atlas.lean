@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7a.Thm_GlobalTheory_Reg_evLaws_genFr_atlas
 -- name    : GlobalTheory.Reg.evLaws_genFr_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:56:26.63986+00:00
 -- url     : https://prove2.me/theorems/377a82a0-614e-577e-8ea9-f7e438ba4c06

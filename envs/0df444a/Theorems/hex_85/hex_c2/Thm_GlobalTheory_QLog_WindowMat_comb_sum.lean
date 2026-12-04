@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c2.Thm_GlobalTheory_QLog_WindowMat_comb_sum
 -- name    : GlobalTheory.QLog.WindowMat.comb_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:26.05148+00:00
 -- url     : https://prove2.me/theorems/85c22bf8-0266-5a5e-9993-e09a29dae09a

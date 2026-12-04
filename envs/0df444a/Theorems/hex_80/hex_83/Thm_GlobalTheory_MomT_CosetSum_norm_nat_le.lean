@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_83.Thm_GlobalTheory_MomT_CosetSum_norm_nat_le
 -- name    : GlobalTheory.MomT.CosetSum.norm_nat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:21.783479+00:00
 -- url     : https://prove2.me/theorems/80833db4-f92b-5bf7-933a-4103acfe070c

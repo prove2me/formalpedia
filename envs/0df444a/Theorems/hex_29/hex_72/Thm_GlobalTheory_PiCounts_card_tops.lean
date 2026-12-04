@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_72.Thm_GlobalTheory_PiCounts_card_tops
 -- name    : GlobalTheory.PiCounts.card_tops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:34.161647+00:00
 -- url     : https://prove2.me/theorems/297263d9-c096-5fc5-9678-d5e1e4a0bd32

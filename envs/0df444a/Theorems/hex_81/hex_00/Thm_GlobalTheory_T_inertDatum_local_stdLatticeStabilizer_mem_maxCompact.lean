@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_00.Thm_GlobalTheory_T_inertDatum_local_stdLatticeStabilizer_mem_maxCompact
 -- name    : GlobalTheory.T.inertDatum_local_stdLatticeStabilizer_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:19:21.716298+00:00
 -- url     : https://prove2.me/theorems/8100796a-86f5-5f2e-b013-3198c1cbfde9

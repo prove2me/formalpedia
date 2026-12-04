@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f7.Thm_GlobalTheory_Hk3_ResWitt_redM_one
 -- name    : GlobalTheory.Hk3.ResWitt.redM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:29:48.439152+00:00
 -- url     : https://prove2.me/theorems/02f7cf05-aa77-5c40-9313-0fea30ebe0f9

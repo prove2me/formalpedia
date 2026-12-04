@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fe.Thm_GlobalTheory_Mem_ReadTwist_mem_qprime_iff
 -- name    : GlobalTheory.Mem.ReadTwist.mem_qprime_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:25.831249+00:00
 -- url     : https://prove2.me/theorems/aefed48d-a13c-590e-ae05-baaee50e34f6

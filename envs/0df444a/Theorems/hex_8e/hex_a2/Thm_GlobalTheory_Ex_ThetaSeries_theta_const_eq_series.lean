@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a2.Thm_GlobalTheory_Ex_ThetaSeries_theta_const_eq_series
 -- name    : GlobalTheory.Ex.ThetaSeries.theta_const_eq_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:06:08.414956+00:00
 -- url     : https://prove2.me/theorems/8ea2d150-e61f-5e63-b544-54a5cfa1e816

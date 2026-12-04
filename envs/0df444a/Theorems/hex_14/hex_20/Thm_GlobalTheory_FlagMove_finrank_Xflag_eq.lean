@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_20.Thm_GlobalTheory_FlagMove_finrank_Xflag_eq
 -- name    : GlobalTheory.FlagMove.finrank_Xflag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:18:22.201623+00:00
 -- url     : https://prove2.me/theorems/14208db3-e4da-5eb8-86a9-ac0e67c402ba

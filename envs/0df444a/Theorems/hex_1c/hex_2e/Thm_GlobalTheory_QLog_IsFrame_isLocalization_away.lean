@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2e.Thm_GlobalTheory_QLog_IsFrame_isLocalization_away
 -- name    : GlobalTheory.QLog.IsFrame.isLocalization_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:58:24.699609+00:00
 -- url     : https://prove2.me/theorems/1c2e7609-c130-5866-97fb-93757ee9a9d7

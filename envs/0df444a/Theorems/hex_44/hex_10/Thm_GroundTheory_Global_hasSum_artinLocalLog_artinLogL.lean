@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_10.Thm_GroundTheory_Global_hasSum_artinLocalLog_artinLogL
 -- name    : GroundTheory.Global.hasSum_artinLocalLog_artinLogL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:45:43.334651+00:00
 -- url     : https://prove2.me/theorems/4410e374-72a6-55ed-b124-d4db4d6e2b91

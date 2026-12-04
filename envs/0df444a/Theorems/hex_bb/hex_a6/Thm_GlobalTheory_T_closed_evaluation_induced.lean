@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a6.Thm_GlobalTheory_T_closed_evaluation_induced
 -- name    : GlobalTheory.T.closed_evaluation_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:15:03.424067+00:00
 -- url     : https://prove2.me/theorems/bba69e41-87ef-59fe-81c5-fb1de88f212f

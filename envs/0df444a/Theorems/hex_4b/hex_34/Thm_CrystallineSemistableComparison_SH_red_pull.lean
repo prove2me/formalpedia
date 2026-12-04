@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_CrystallineSemistableComparison_SH_red_pull
 -- name    : CrystallineSemistableComparison.SH.red_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:23:03.969639+00:00
 -- url     : https://prove2.me/theorems/4b34b392-0db2-5d25-b35e-d29bd6a24877

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_06.Thm_Formalism_FourierDecayAlt_P_CutSE_hsVec_smul_rd
 -- name    : Formalism.FourierDecayAlt.P.CutSE.hsVec_smul_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:23.142346+00:00
 -- url     : https://prove2.me/theorems/ad06ce24-73a0-5b64-b18f-d9097a41fad8

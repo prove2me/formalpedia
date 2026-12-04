@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_83.Thm_GlobalTheory_VolPoly_exists_polynomial_sectionsDim_linComb
 -- name    : GlobalTheory.VolPoly.exists_polynomial_sectionsDim_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:51:09.249409+00:00
 -- url     : https://prove2.me/theorems/5c83c568-7502-5fb9-ba1a-81daaced1d85

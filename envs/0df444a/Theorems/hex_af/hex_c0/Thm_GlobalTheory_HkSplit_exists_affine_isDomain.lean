@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c0.Thm_GlobalTheory_HkSplit_exists_affine_isDomain
 -- name    : GlobalTheory.HkSplit.exists_affine_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:47.673967+00:00
 -- url     : https://prove2.me/theorems/afc00c60-92f1-55c0-b367-53886fd22238

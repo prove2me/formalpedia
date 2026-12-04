@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8f.Thm_Formalism_L2_KerInert_WAP_Phi_tensInt
 -- name    : Formalism.L2.KerInert.WAP.Phi_tensInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:13.105267+00:00
 -- url     : https://prove2.me/theorems/dd8f3364-1c71-56bf-89de-5a6ba7df2374

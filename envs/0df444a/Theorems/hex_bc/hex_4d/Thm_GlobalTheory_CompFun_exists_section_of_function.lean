@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4d.Thm_GlobalTheory_CompFun_exists_section_of_function
 -- name    : GlobalTheory.CompFun.exists_section_of_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:29.04707+00:00
 -- url     : https://prove2.me/theorems/bc4dc9b8-6ee3-5918-b181-267cee064127

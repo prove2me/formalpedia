@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9e.Thm_GroundTheory_Arith_SchemeCoh_RelSerre_pasteIso_hom_fst
 -- name    : GroundTheory.Arith.SchemeCoh.RelSerre.pasteIso_hom_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:43:26.488373+00:00
 -- url     : https://prove2.me/theorems/389efee6-372b-5432-8a7f-853ae858bc3d

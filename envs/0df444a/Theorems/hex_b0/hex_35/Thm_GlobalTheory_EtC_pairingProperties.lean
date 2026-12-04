@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_35.Thm_GlobalTheory_EtC_pairingProperties
 -- name    : GlobalTheory.EtC.pairingProperties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:04:05.557753+00:00
 -- url     : https://prove2.me/theorems/b03548c7-2df1-56e6-a795-1d80d2c83b7b

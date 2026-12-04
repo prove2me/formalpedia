@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_78.Thm_GlobalTheory_TypeSum_SmoothFrechet_smooth_frechet_rep
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.smooth_frechet_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:31:36.551721+00:00
 -- url     : https://prove2.me/theorems/437825da-07cf-5b3b-bb05-c89e53680d03

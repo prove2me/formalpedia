@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_75.Thm_GlobalTheory_LevelRatio_exists_integral
 -- name    : GlobalTheory.LevelRatio.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:57:14.910335+00:00
 -- url     : https://prove2.me/theorems/74752d3b-f563-5599-8b89-38c871919a72

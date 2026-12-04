@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fa.Thm_GlobalTheory_PrismS_embW_injective
 -- name    : GlobalTheory.PrismS.embW_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:19.748919+00:00
 -- url     : https://prove2.me/theorems/c3fa86d5-f7d4-5941-adba-72a9599da58f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_03.Thm_AvramDividend_Classical_avram_p4_f4_original_gaussian_small_large_jump_stopped_components_zero_clock
 -- name    : AvramDividend.Classical.avram_p4_f4_original_gaussian_small_large_jump_stopped_components_zero_clock
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:44:09.318435+00:00
 -- url     : https://prove2.me/theorems/5703d537-228c-40aa-83f9-54410a349aa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5c.Thm_GlobalTheory_PadicUnfold_atN_eq
 -- name    : GlobalTheory.PadicUnfold.atN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:23:09.407698+00:00
 -- url     : https://prove2.me/theorems/d85c3fcb-51e5-5411-a0a1-e2137f24e616

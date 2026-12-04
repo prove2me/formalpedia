@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_df.Thm_GlobalTheory_ZM_UnivProp_exists_common
 -- name    : GlobalTheory.ZM.UnivProp.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:13:33.048166+00:00
 -- url     : https://prove2.me/theorems/fedf647c-8391-51f6-91de-037cf302605d

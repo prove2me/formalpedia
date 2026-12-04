@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_ThetaFrameCompare_typings_iff
 -- name    : GlobalTheory.ThetaFrameCompare.typings_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:06:06.828096+00:00
 -- url     : https://prove2.me/theorems/22033023-e31f-5534-843f-1de436e81368

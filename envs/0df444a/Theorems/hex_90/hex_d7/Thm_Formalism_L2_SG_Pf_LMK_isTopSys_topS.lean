@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d7.Thm_Formalism_L2_SG_Pf_LMK_isTopSys_topS
 -- name    : Formalism.L2.SG.Pf.LMK.isTopSys_topS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:25.937797+00:00
 -- url     : https://prove2.me/theorems/90d76e16-8b1c-5142-a0b7-0b227c5031fe

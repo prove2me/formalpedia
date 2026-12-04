@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_47.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_gb_integrand_ae
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gb_integrand_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:13:44.609869+00:00
 -- url     : https://prove2.me/theorems/9b47c5f9-eb1c-4e6d-b58e-cf5362c932ff

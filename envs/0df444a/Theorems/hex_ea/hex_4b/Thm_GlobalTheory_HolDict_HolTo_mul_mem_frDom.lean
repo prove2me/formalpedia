@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4b.Thm_GlobalTheory_HolDict_HolTo_mul_mem_frDom
 -- name    : GlobalTheory.HolDict.HolTo.mul_mem_frDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:21:59.266599+00:00
 -- url     : https://prove2.me/theorems/ea4b50c1-5084-5304-a2fa-eecb81386648

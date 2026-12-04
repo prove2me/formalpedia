@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b7.Thm_GlobalTheory_FlagTan_IsDef_baseChange
 -- name    : GlobalTheory.FlagTan.IsDef.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:28.935148+00:00
 -- url     : https://prove2.me/theorems/4db7ec03-c80a-5980-8164-e3488cda75b0

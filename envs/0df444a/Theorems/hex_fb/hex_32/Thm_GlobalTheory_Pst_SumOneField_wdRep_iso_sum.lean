@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_32.Thm_GlobalTheory_Pst_SumOneField_wdRep_iso_sum
 -- name    : GlobalTheory.Pst.SumOneField.wdRep_iso_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:32:51.849169+00:00
 -- url     : https://prove2.me/theorems/fb32574d-dae2-5df6-be54-ac031e46c008

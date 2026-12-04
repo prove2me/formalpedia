@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_00.Thm_GlobalTheory_Mem_Th_nonempty_tow
 -- name    : GlobalTheory.Mem.Th.nonempty_tow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:35:33.896307+00:00
 -- url     : https://prove2.me/theorems/9600d3f8-b8fb-52f2-be0d-3aec321f1294

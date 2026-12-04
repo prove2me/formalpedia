@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_16.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedTrace_ptEx_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedTrace.ptEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:26:19.301745+00:00
 -- url     : https://prove2.me/theorems/ad16c656-6b68-5207-9409-e5322adb5704

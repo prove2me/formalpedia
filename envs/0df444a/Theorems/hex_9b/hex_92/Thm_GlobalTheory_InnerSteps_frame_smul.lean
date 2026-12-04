@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_92.Thm_GlobalTheory_InnerSteps_frame_smul
 -- name    : GlobalTheory.InnerSteps.frame_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:47.738128+00:00
 -- url     : https://prove2.me/theorems/9b92dd83-dfea-5a6f-a16f-0c5a0a1fcfac

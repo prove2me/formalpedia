@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a9.Thm_GlobalTheory_Hk3_GramConv_hform_mulVec_mulVec
 -- name    : GlobalTheory.Hk3.GramConv.hform_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:44.849224+00:00
 -- url     : https://prove2.me/theorems/36a9e59b-57b6-5567-9aa6-47d6142a1c8c

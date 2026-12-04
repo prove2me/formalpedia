@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_80.Thm_GlobalTheory_AdIsomImage_imageSt
 -- name    : GlobalTheory.AdIsomImage.imageSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:27.720524+00:00
 -- url     : https://prove2.me/theorems/b3803cc6-8f4b-5b2c-9dc6-76015390ff47

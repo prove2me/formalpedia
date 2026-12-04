@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c9.Thm_LefebvreLemmas_geo_sum_card_fixed_points_perm
 -- name    : LefebvreLemmas.geo_sum_card_fixed_points_perm
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:02.955216+00:00
 -- url     : https://prove2.me/theorems/25c91e90-43ad-59d2-add7-b787568740f1

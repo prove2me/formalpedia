@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e0.Thm_GroundTheory_Automorphic_AutomorphicForm_complexCompM_inv
 -- name    : GroundTheory.Automorphic.AutomorphicForm.complexCompM_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:54:01.689481+00:00
 -- url     : https://prove2.me/theorems/bee0939b-40ab-5be8-bd1c-9e2b8ae89450

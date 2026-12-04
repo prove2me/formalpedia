@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6f.Thm_GlobalTheory_RelDetIdeal_gen_one
 -- name    : GlobalTheory.RelDetIdeal.gen_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:35.982325+00:00
 -- url     : https://prove2.me/theorems/546f05fa-c7a1-5692-a7a0-94c1a4ddd7cf

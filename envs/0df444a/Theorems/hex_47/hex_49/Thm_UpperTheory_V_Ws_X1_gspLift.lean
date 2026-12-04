@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_49.Thm_UpperTheory_V_Ws_X1_gspLift
 -- name    : UpperTheory.V.Ws.X1.gspLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:33.666006+00:00
 -- url     : https://prove2.me/theorems/47498157-24f6-5ea7-8ba9-6c7c8700367f

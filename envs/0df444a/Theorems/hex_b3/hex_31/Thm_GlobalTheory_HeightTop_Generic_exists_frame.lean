@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_31.Thm_GlobalTheory_HeightTop_Generic_exists_frame
 -- name    : GlobalTheory.HeightTop.Generic.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:37:44.142822+00:00
 -- url     : https://prove2.me/theorems/b33131ff-e1db-5439-a62c-7d0df53c0395

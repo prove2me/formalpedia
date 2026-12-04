@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_64.Thm_GlobalTheory_ArcOfPoint_exists_rational_pair
 -- name    : GlobalTheory.ArcOfPoint.exists_rational_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:35:32.957084+00:00
 -- url     : https://prove2.me/theorems/de649196-cb3e-563f-a2a1-22fb7a5df9ba

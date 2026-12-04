@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d7.Thm_GlobalTheory_OpenFiniteIndex_compactSpace_fixing
 -- name    : GlobalTheory.OpenFiniteIndex.compactSpace_fixing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:45:58.559469+00:00
 -- url     : https://prove2.me/theorems/5dd707cf-c0db-523a-9eb1-da20d06ed24b

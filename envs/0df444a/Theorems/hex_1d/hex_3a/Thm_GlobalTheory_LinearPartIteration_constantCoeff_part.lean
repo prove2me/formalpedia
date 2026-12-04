@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3a.Thm_GlobalTheory_LinearPartIteration_constantCoeff_part
 -- name    : GlobalTheory.LinearPartIteration.constantCoeff_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:33:59.916557+00:00
 -- url     : https://prove2.me/theorems/1d3ad4a3-6fcb-5c47-81ca-fe7785542cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_68.Thm_GlobalTheory_HeisKeepF_smul_finF
 -- name    : GlobalTheory.HeisKeepF.smul_finF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:37:21.19627+00:00
 -- url     : https://prove2.me/theorems/b468cb1d-bef1-53bc-9fce-942ee7285c57

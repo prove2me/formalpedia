@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c5.Thm_GlobalTheory_T_deRham_characterTwist_iff_localEmbedding
 -- name    : GlobalTheory.T.deRham_characterTwist_iff_localEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:22.413532+00:00
 -- url     : https://prove2.me/theorems/f5c5efa5-a89e-592d-ab70-ba2246ca8b53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ec.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stRel_holds
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stRel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:50:42.098948+00:00
 -- url     : https://prove2.me/theorems/1cec8c58-750e-5de5-8797-5fc6534b493a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_78.Thm_GroundTheory_Global_rootNumber_mul_volume
 -- name    : GroundTheory.Global.rootNumber_mul_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:29:55.578154+00:00
 -- url     : https://prove2.me/theorems/e578aa10-c480-51ce-86db-f67d53a8ca8e

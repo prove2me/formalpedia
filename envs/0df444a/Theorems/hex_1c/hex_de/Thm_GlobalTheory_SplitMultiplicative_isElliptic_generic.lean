@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_de.Thm_GlobalTheory_SplitMultiplicative_isElliptic_generic
 -- name    : GlobalTheory.SplitMultiplicative.isElliptic_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:48.411487+00:00
 -- url     : https://prove2.me/theorems/1cdef472-52d8-5dbd-928d-601ca86675e1

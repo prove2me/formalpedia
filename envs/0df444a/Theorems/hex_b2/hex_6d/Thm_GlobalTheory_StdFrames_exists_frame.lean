@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6d.Thm_GlobalTheory_StdFrames_exists_frame
 -- name    : GlobalTheory.StdFrames.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:32.721848+00:00
 -- url     : https://prove2.me/theorems/b26dd4a5-7893-5745-9fe9-4a973afabc55

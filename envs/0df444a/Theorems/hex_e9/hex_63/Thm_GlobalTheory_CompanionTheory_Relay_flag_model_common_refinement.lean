@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_63.Thm_GlobalTheory_CompanionTheory_Relay_flag_model_common_refinement
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_model_common_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:42:16.521975+00:00
 -- url     : https://prove2.me/theorems/e9636c66-5d19-5713-80c3-2ef35a16f76d

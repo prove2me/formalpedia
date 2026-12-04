@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_29.Thm_GlobalTheory_CompanionTheory_RgCOBlock_LeviBd_levi_commutator_bracket_part
 -- name    : GlobalTheory.CompanionTheory.RgCOBlock.LeviBd.levi_commutator_bracket_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:03:41.498421+00:00
 -- url     : https://prove2.me/theorems/6d29eb41-8816-53ef-bec2-b06902ffd498

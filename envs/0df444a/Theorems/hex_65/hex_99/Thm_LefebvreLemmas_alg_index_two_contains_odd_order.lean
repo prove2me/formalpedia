@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_99.Thm_LefebvreLemmas_alg_index_two_contains_odd_order
 -- name    : LefebvreLemmas.alg_index_two_contains_odd_order
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:26.638482+00:00
 -- url     : https://prove2.me/theorems/65998cb0-b1c8-5cc7-9492-1f993b05f76e

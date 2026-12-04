@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7e.Thm_GlobalTheory_Hk3_HoweDuality_latIdx_GLint_mul
 -- name    : GlobalTheory.Hk3.HoweDuality.latIdx_GLint_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:24.940972+00:00
 -- url     : https://prove2.me/theorems/667e9450-aaad-5d33-abee-fc85efef783b

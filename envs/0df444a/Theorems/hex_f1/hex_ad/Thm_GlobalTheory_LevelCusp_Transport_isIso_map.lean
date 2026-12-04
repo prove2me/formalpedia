@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_GlobalTheory_LevelCusp_Transport_isIso_map
 -- name    : GlobalTheory.LevelCusp.Transport.isIso_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:01.747114+00:00
 -- url     : https://prove2.me/theorems/f1ad3c4d-3e33-58d0-b9b4-2815e021cf90

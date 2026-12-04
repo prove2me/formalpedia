@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_77.Thm_Formalism_L2_SG_Closed_NormExpSat_of_decay
 -- name    : Formalism.L2.SG.Closed.NormExpSat_of_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:28.792551+00:00
 -- url     : https://prove2.me/theorems/2d779e4a-be4b-5932-ac0e-f93c01900b12

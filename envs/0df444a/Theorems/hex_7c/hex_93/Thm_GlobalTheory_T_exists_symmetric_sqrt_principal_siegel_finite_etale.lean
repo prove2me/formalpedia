@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_T_exists_symmetric_sqrt_principal_siegel_finite_etale
 -- name    : GlobalTheory.T.exists_symmetric_sqrt_principal_siegel_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:53.649215+00:00
 -- url     : https://prove2.me/theorems/7c93a08c-d367-5e97-8289-5b49867fc035

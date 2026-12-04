@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_01.Thm_GlobalTheory_BSP_DiscCoeff_continuous_discCoeff
 -- name    : GlobalTheory.BSP.DiscCoeff.continuous_discCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:37.121493+00:00
 -- url     : https://prove2.me/theorems/d601d4d6-cabc-5616-8557-130d001fedc4

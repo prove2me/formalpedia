@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_36.Thm_GlobalTheory_KFinDual_ext_types
 -- name    : GlobalTheory.KFinDual.ext_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:25.303042+00:00
 -- url     : https://prove2.me/theorems/0e36aed6-d81f-5286-8eb2-3e282ef52414

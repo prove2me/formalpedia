@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c1.Thm_CompanionTheory_RgExh_Dec_N_S_exhaustion_start
 -- name    : CompanionTheory.RgExh.Dec.N.S.exhaustion_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:29:20.60117+00:00
 -- url     : https://prove2.me/theorems/00c19e7b-ad36-53da-87c1-093d441891b0

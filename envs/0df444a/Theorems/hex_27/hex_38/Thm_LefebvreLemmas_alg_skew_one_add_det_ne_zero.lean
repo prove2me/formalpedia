@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_38.Thm_LefebvreLemmas_alg_skew_one_add_det_ne_zero
 -- name    : LefebvreLemmas.alg_skew_one_add_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.992478+00:00
 -- url     : https://prove2.me/theorems/2738e2d8-25af-5752-a902-ed0e82618b60

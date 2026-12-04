@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_81.Thm_GlobalTheory_HkIso_exists_gen_axis
 -- name    : GlobalTheory.HkIso.exists_gen_axis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:27:05.32713+00:00
 -- url     : https://prove2.me/theorems/a4812de3-4de2-5abc-8f58-add9eeb3549b

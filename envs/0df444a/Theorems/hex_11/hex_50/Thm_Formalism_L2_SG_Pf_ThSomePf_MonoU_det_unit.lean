@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_50.Thm_Formalism_L2_SG_Pf_ThSomePf_MonoU_det_unit
 -- name    : Formalism.L2.SG.Pf.ThSomePf.MonoU.det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:11.096205+00:00
 -- url     : https://prove2.me/theorems/1150b693-e835-53f9-b09f-2561bba1b3c7

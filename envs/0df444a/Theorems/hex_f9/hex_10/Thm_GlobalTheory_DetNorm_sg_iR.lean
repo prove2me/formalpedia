@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_10.Thm_GlobalTheory_DetNorm_sg_iR
 -- name    : GlobalTheory.DetNorm.sg_iR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:02.651642+00:00
 -- url     : https://prove2.me/theorems/f910203a-7c03-5b78-a958-86abd44b1b92

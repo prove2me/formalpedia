@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f5.Thm_GlobalTheory_HolRead_lastPos_wtA_of_kapIs
 -- name    : GlobalTheory.HolRead.lastPos_wtA_of_kapIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:07:00.456613+00:00
 -- url     : https://prove2.me/theorems/7ef5b091-f05a-579c-958e-cd0c22c23950

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dc.Thm_GlobalTheory_AdIsom_GlueBase_inc_inv_mul
 -- name    : GlobalTheory.AdIsom.GlueBase.inc_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:57:57.23779+00:00
 -- url     : https://prove2.me/theorems/fedcfd79-4fd8-550d-870c-75d6bdb1b504

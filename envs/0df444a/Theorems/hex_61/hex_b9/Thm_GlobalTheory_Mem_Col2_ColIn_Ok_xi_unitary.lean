@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b9.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_xi_unitary
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.xi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:19.627615+00:00
 -- url     : https://prove2.me/theorems/61b99816-e510-5c8a-bd30-bbd415908917

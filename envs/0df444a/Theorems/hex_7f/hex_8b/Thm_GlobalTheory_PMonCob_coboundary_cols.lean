@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8b.Thm_GlobalTheory_PMonCob_coboundary_cols
 -- name    : GlobalTheory.PMonCob.coboundary_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:45.534394+00:00
 -- url     : https://prove2.me/theorems/7f8b421e-722f-57eb-802d-1a9d319224dd

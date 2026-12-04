@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e9.Thm_Formalism_FourierDecayAlt_Final_jct_realInputsBuilt
 -- name    : Formalism.FourierDecayAlt.Final.jct_realInputsBuilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:09:50.865065+00:00
 -- url     : https://prove2.me/theorems/38e9b9f8-8117-5a10-8fc3-aab95e96c2b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c9.Thm_GlobalTheory_LocOver_UnipOnto_Fj_le_spanf
 -- name    : GlobalTheory.LocOver.UnipOnto.Fj_le_spanf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:25.801639+00:00
 -- url     : https://prove2.me/theorems/90c9e0cf-c923-599a-a72a-26a0c8ec046c

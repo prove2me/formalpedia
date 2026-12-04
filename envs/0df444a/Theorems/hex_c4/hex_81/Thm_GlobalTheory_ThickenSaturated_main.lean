@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_81.Thm_GlobalTheory_ThickenSaturated_main
 -- name    : GlobalTheory.ThickenSaturated.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:40:25.466232+00:00
 -- url     : https://prove2.me/theorems/c481ff3c-2363-5905-91b0-befba0e171a4

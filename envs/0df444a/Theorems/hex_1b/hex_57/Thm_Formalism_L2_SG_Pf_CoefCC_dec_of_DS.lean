@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_57.Thm_Formalism_L2_SG_Pf_CoefCC_dec_of_DS
 -- name    : Formalism.L2.SG.Pf.CoefCC.dec_of_DS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:15:34.911134+00:00
 -- url     : https://prove2.me/theorems/1b5784f5-7e17-55f4-9250-c5784959df25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_37.Thm_GlobalTheory_LagrFormLine_yform_line
 -- name    : GlobalTheory.LagrFormLine.yform_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:52.896226+00:00
 -- url     : https://prove2.me/theorems/1d379e4d-b109-5a00-bc79-258be9d8aa31

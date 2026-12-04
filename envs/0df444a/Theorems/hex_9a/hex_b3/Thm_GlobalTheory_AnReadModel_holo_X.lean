@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b3.Thm_GlobalTheory_AnReadModel_holo_X
 -- name    : GlobalTheory.AnReadModel.holo_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:13.276942+00:00
 -- url     : https://prove2.me/theorems/9ab3febe-a8fa-5826-b8b8-028b6718b54c

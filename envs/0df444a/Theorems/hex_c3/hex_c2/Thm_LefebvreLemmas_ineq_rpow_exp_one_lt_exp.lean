@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c2.Thm_LefebvreLemmas_ineq_rpow_exp_one_lt_exp
 -- name    : LefebvreLemmas.ineq_rpow_exp_one_lt_exp
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:09.33571+00:00
 -- url     : https://prove2.me/theorems/c3c2acb9-a2b0-5c30-a0ef-7f034d4e2e14

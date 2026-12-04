@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ad.Thm_P2M_GlobalTheory_T_exists_largest_model__84ed8c9e81cb
 -- name    : P2M_GlobalTheory_T_exists_largest_model__84ed8c9e81cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:53:02.511087+00:00
 -- url     : https://prove2.me/theorems/6cadf9e5-9be2-52e2-b44d-ebf063aead99

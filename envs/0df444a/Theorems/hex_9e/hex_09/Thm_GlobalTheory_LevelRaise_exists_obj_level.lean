@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_09.Thm_GlobalTheory_LevelRaise_exists_obj_level
 -- name    : GlobalTheory.LevelRaise.exists_obj_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:44:03.495828+00:00
 -- url     : https://prove2.me/theorems/9e09cc55-3a2e-583d-8bb6-49a2b3ff920c

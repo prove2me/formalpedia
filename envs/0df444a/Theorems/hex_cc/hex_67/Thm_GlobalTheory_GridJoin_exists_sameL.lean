@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_67.Thm_GlobalTheory_GridJoin_exists_sameL
 -- name    : GlobalTheory.GridJoin.exists_sameL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:08:43.716417+00:00
 -- url     : https://prove2.me/theorems/cc6771ac-7188-5351-9859-9eda50ced343

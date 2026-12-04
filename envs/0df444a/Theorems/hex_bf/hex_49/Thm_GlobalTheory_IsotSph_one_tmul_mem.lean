@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_49.Thm_GlobalTheory_IsotSph_one_tmul_mem
 -- name    : GlobalTheory.IsotSph.one_tmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:17.8685+00:00
 -- url     : https://prove2.me/theorems/bf496e9e-54ce-529a-8e2a-cbba5f334c3e

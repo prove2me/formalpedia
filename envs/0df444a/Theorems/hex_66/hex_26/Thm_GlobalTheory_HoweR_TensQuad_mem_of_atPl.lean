@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_26.Thm_GlobalTheory_HoweR_TensQuad_mem_of_atPl
 -- name    : GlobalTheory.HoweR.TensQuad.mem_of_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:25:52.223938+00:00
 -- url     : https://prove2.me/theorems/66268cdf-6cd1-541a-8b9a-6cbb2d948de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0a.Thm_UpperTheory_crystalline_period_matrix_relation
 -- name    : UpperTheory.crystalline_period_matrix_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:59:55.169557+00:00
 -- url     : https://prove2.me/theorems/330a7a3c-5af6-5c36-9c85-dd6c254302c8

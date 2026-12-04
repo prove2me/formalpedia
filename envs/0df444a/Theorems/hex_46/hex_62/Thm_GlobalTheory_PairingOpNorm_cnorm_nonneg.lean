@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_62.Thm_GlobalTheory_PairingOpNorm_cnorm_nonneg
 -- name    : GlobalTheory.PairingOpNorm.cnorm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:27:40.353615+00:00
 -- url     : https://prove2.me/theorems/4662d2c2-01d5-55db-a70d-59138c0b63c0

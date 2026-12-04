@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_30.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LiftFormsMainTerm_conjRes_id
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LiftFormsMainTerm.conjRes_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:42.806485+00:00
 -- url     : https://prove2.me/theorems/e230511e-0144-530f-aac9-c8f9cb68cf60

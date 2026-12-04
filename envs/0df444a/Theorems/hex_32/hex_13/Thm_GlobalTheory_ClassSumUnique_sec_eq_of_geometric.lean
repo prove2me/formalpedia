@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_13.Thm_GlobalTheory_ClassSumUnique_sec_eq_of_geometric
 -- name    : GlobalTheory.ClassSumUnique.sec_eq_of_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:03:57.410188+00:00
 -- url     : https://prove2.me/theorems/32132bef-594b-5a87-82c1-ccbdf2c11375

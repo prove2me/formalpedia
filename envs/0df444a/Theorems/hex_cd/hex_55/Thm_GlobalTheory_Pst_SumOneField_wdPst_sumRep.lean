@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_55.Thm_GlobalTheory_Pst_SumOneField_wdPst_sumRep
 -- name    : GlobalTheory.Pst.SumOneField.wdPst_sumRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:47:39.127532+00:00
 -- url     : https://prove2.me/theorems/cd558f28-7ddb-5281-a8dc-c843551cfd6f

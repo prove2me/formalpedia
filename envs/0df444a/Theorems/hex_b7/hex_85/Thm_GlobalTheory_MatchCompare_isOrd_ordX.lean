@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_85.Thm_GlobalTheory_MatchCompare_isOrd_ordX
 -- name    : GlobalTheory.MatchCompare.isOrd_ordX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:10:07.271405+00:00
 -- url     : https://prove2.me/theorems/b785faa6-1118-5e20-bd8e-e0f54dbebdb5

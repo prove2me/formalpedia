@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_29.Thm_GlobalTheory_CM_EllExists_exists_ell
 -- name    : GlobalTheory.CM.EllExists.exists_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:50:29.549473+00:00
 -- url     : https://prove2.me/theorems/f22954b8-06cb-5342-8cfc-568cfc826ce9

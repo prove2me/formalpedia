@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_GlobalTheory_PsCo_Pc3_ReproPf_star_evL
 -- name    : GlobalTheory.PsCo.Pc3.ReproPf.star_evL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:42.612916+00:00
 -- url     : https://prove2.me/theorems/1b1d9d8e-0c46-5e5f-96f7-cef2c7509d35

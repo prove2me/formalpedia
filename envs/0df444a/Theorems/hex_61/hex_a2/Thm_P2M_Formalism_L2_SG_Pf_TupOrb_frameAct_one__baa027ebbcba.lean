@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a2.Thm_P2M_Formalism_L2_SG_Pf_TupOrb_frameAct_one__baa027ebbcba
 -- name    : P2M_Formalism_L2_SG_Pf_TupOrb_frameAct_one__baa027ebbcba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:11:23.862999+00:00
 -- url     : https://prove2.me/theorems/61a247f9-69ec-5dc3-93b7-0019500296f8

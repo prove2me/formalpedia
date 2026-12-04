@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_29.Thm_GlobalTheory_UPel_Sm_Model_kottwitzDim_signatureOneOne
 -- name    : GlobalTheory.UPel.Sm.Model.kottwitzDim_signatureOneOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:06:17.825005+00:00
 -- url     : https://prove2.me/theorems/5729f462-65ce-56ce-aec2-7b35c499647d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fc.Thm_GlobalTheory_HeckeLift_exists_linearMap_of_isHkIsog
 -- name    : GlobalTheory.HeckeLift.exists_linearMap_of_isHkIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:17:34.615609+00:00
 -- url     : https://prove2.me/theorems/93fc4564-d7ab-5be8-b8f9-aad4d55688e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4f.Thm_GlobalTheory_ShortSpanCompare_valueLaw_iff
 -- name    : GlobalTheory.ShortSpanCompare.valueLaw_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:44:35.541624+00:00
 -- url     : https://prove2.me/theorems/7c4f0201-dff2-57df-9ab9-4a63a5148d5f

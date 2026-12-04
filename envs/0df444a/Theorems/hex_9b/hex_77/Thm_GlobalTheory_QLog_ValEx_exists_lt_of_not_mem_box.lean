@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_77.Thm_GlobalTheory_QLog_ValEx_exists_lt_of_not_mem_box
 -- name    : GlobalTheory.QLog.ValEx.exists_lt_of_not_mem_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:36.081369+00:00
 -- url     : https://prove2.me/theorems/9b7742a5-a403-568e-b333-6920a97eae33

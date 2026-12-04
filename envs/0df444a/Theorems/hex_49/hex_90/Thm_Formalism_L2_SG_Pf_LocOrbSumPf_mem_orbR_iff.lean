@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_90.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_mem_orbR_iff
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.mem_orbR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:16:04.217672+00:00
 -- url     : https://prove2.me/theorems/4990f469-b0b8-552c-b4a4-749af6007bb9

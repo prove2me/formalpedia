@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_GlobalTheory_LevelCoverCompare_fnRule_injective
 -- name    : GlobalTheory.LevelCoverCompare.fnRule_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:48:50.132326+00:00
 -- url     : https://prove2.me/theorems/121af060-bfaa-58bb-bf7b-9b4b32a63855

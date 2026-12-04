@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_95.Thm_GlobalTheory_GoodRowMono_mono0_of_separable
 -- name    : GlobalTheory.GoodRowMono.mono0_of_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:07.379478+00:00
 -- url     : https://prove2.me/theorems/4795215a-7a96-563a-9e0b-54ee4c2c6880

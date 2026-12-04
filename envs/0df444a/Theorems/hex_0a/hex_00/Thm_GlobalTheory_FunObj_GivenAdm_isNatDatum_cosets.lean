@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_00.Thm_GlobalTheory_FunObj_GivenAdm_isNatDatum_cosets
 -- name    : GlobalTheory.FunObj.GivenAdm.isNatDatum_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:52.686579+00:00
 -- url     : https://prove2.me/theorems/0a00337b-42c9-555c-a89b-897bb0cca459

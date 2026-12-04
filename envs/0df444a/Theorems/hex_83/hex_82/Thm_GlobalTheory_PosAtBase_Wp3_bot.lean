@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_82.Thm_GlobalTheory_PosAtBase_Wp3_bot
 -- name    : GlobalTheory.PosAtBase.Wp3_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:55.339492+00:00
 -- url     : https://prove2.me/theorems/8382602d-1cbe-5fc2-91eb-d48f8f14e172

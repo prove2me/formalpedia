@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_01.Thm_GlobalTheory_Katz_SmallDeriv_constantCoeff_pderiv
 -- name    : GlobalTheory.Katz.SmallDeriv.constantCoeff_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:54.688126+00:00
 -- url     : https://prove2.me/theorems/c00177cb-a86f-5da8-a4b4-9ed3c2ad80e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_62.Thm_GlobalTheory_Published_ParamAboveModel_conclusion_abs
 -- name    : GlobalTheory.Published.ParamAboveModel.conclusion_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:53:00.705565+00:00
 -- url     : https://prove2.me/theorems/6a62653b-7e02-5358-bc8a-4d3ff1b4813d

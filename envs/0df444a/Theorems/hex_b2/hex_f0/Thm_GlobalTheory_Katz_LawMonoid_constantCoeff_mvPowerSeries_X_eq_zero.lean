@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f0.Thm_GlobalTheory_Katz_LawMonoid_constantCoeff_mvPowerSeries_X_eq_zero
 -- name    : GlobalTheory.Katz.LawMonoid.constantCoeff_mvPowerSeries_X_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:18:53.734967+00:00
 -- url     : https://prove2.me/theorems/b2f06398-900c-526a-85b8-76dc2742406a

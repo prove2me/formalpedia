@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_93.Thm_GlobalTheory_KapRed_castGA_mem
 -- name    : GlobalTheory.KapRed.castGA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:21.069348+00:00
 -- url     : https://prove2.me/theorems/f8935774-a49d-5777-a1aa-d9cc04cd8dbb

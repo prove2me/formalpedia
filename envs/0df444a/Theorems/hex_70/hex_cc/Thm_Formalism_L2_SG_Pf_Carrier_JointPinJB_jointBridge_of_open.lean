@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cc.Thm_Formalism_L2_SG_Pf_Carrier_JointPinJB_jointBridge_of_open
 -- name    : Formalism.L2.SG.Pf.Carrier.JointPinJB.jointBridge_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:03:38.108821+00:00
 -- url     : https://prove2.me/theorems/70ccd10b-682f-5e91-a396-b17d2b52cd8b

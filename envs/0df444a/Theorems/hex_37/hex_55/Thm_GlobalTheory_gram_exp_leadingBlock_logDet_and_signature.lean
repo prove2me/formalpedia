@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_55.Thm_GlobalTheory_gram_exp_leadingBlock_logDet_and_signature
 -- name    : GlobalTheory.gram_exp_leadingBlock_logDet_and_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:45:51.281806+00:00
 -- url     : https://prove2.me/theorems/3755ce65-974f-4336-bed1-477abc4ee54d

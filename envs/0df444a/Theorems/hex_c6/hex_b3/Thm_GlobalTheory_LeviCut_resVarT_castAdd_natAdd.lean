@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b3.Thm_GlobalTheory_LeviCut_resVarT_castAdd_natAdd
 -- name    : GlobalTheory.LeviCut.resVarT_castAdd_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:40.585619+00:00
 -- url     : https://prove2.me/theorems/c6b3664a-a3b3-5ef3-b944-96215c1af04b

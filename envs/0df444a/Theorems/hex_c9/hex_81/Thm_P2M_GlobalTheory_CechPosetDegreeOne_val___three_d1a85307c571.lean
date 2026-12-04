@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_P2M_GlobalTheory_CechPosetDegreeOne_val___three_d1a85307c571
 -- name    : P2M_GlobalTheory_CechPosetDegreeOne_val___three_d1a85307c571
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:01:15.924345+00:00
 -- url     : https://prove2.me/theorems/c98120d0-e36b-5249-96a5-601f5137f12b

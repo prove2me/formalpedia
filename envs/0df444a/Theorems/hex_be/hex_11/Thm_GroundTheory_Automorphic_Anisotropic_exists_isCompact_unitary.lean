@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_11.Thm_GroundTheory_Automorphic_Anisotropic_exists_isCompact_unitary
 -- name    : GroundTheory.Automorphic.Anisotropic.exists_isCompact_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:42:54.897134+00:00
 -- url     : https://prove2.me/theorems/be110319-a3e3-563f-a52a-8b05cd183c63

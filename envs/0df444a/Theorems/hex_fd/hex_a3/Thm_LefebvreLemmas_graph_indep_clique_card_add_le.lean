@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a3.Thm_LefebvreLemmas_graph_indep_clique_card_add_le
 -- name    : LefebvreLemmas.graph_indep_clique_card_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.598595+00:00
 -- url     : https://prove2.me/theorems/fda39f59-d464-584e-8dbe-5c44908fd6dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9a.Thm_GlobalTheory_T_diagonalize_of_distinct_eigenvalues
 -- name    : GlobalTheory.T.diagonalize_of_distinct_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:38:47.866993+00:00
 -- url     : https://prove2.me/theorems/359aab60-5b3f-542a-bd4c-30a00a26d0dd

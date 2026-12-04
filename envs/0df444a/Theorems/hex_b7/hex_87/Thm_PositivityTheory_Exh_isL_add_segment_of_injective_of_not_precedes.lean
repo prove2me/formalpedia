@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_87.Thm_PositivityTheory_Exh_isL_add_segment_of_injective_of_not_precedes
 -- name    : PositivityTheory.Exh.isL_add_segment_of_injective_of_not_precedes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:59.263867+00:00
 -- url     : https://prove2.me/theorems/b78791a7-57f0-53a7-a4a8-63ad0e00e3c0

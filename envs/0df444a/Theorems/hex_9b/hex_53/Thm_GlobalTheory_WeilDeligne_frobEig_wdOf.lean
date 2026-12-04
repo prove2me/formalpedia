@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_53.Thm_GlobalTheory_WeilDeligne_frobEig_wdOf
 -- name    : GlobalTheory.WeilDeligne.frobEig_wdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:18.112993+00:00
 -- url     : https://prove2.me/theorems/9b539d5f-af68-51ea-8aab-f2e3df0178fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d1.Thm_GlobalTheory_SchwartzBox_exists_schwartz_box
 -- name    : GlobalTheory.SchwartzBox.exists_schwartz_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:14:36.82244+00:00
 -- url     : https://prove2.me/theorems/4bd17589-628d-5f07-baf1-9922aa5d31d0

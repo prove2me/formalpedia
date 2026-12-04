@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_original_components_given_terminal_l1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:31:46.699139+00:00
 -- url     : https://prove2.me/submissions/6f3f8b83-4ded-471f-8aee-ecd38dc85a55
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_55.hex_84.Thm_AvramDividend_Classical_avram_p4_f5_finitecap_components_given_terminal_l1
 import Theorems.hex_ad.hex_6e.Thm_AvramDividend_Classical_avram_p4_f5_topcap_components_given_terminal_l1

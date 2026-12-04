@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_85.Thm_GlobalTheory_HypLattice_isSelfDualC_crdLat
 -- name    : GlobalTheory.HypLattice.isSelfDualC_crdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:33.470162+00:00
 -- url     : https://prove2.me/theorems/a885fa60-6760-518c-918f-18f0d29230c7

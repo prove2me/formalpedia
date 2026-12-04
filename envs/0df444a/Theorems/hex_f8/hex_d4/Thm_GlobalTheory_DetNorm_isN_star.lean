@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d4.Thm_GlobalTheory_DetNorm_isN_star
 -- name    : GlobalTheory.DetNorm.isN_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:15:42.242201+00:00
 -- url     : https://prove2.me/theorems/f8d4682c-1066-5833-8fc2-c04c6329edb1

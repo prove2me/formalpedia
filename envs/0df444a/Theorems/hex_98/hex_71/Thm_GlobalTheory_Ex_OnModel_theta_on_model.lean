@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_71.Thm_GlobalTheory_Ex_OnModel_theta_on_model
 -- name    : GlobalTheory.Ex.OnModel.theta_on_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T12:32:03.881035+00:00
 -- url     : https://prove2.me/theorems/9871bf3a-fd71-519d-9451-cc3e6722c767

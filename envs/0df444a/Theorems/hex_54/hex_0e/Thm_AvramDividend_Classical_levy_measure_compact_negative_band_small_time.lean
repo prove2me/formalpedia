@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_AvramDividend_Classical_levy_measure_compact_negative_band_small_time
 -- name    : AvramDividend.Classical.levy_measure_compact_negative_band_small_time
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-27T11:58:07.569314+00:00
 -- url     : https://prove2.me/theorems/540e2a63-e12e-4d40-a029-dc6b8ef1137d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_50.Thm_Formalism_L2_SG_Pf_LocUnramB_mul_inv_upU
 -- name    : Formalism.L2.SG.Pf.LocUnramB.mul_inv_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:30:40.42748+00:00
 -- url     : https://prove2.me/theorems/ea509fbb-b889-55c3-a65f-d42c3cfcf86f

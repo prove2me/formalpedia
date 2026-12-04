@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f8.Thm_GlobalTheory_GoodLat_Road_j_mem_l2_under_datum_change
 -- name    : GlobalTheory.GoodLat.Road.j_mem_l2_under_datum_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:50:21.418134+00:00
 -- url     : https://prove2.me/theorems/73f88a7a-01ac-5a23-b851-303f41318b02

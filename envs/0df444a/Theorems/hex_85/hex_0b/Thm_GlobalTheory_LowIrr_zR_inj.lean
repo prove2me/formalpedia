@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0b.Thm_GlobalTheory_LowIrr_zR_inj
 -- name    : GlobalTheory.LowIrr.zR_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:43.857126+00:00
 -- url     : https://prove2.me/theorems/850b10e7-7d95-50b4-8bf7-84e0a499b642

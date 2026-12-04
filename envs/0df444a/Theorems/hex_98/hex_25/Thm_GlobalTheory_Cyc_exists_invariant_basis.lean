@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_25.Thm_GlobalTheory_Cyc_exists_invariant_basis
 -- name    : GlobalTheory.Cyc.exists_invariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:17.208325+00:00
 -- url     : https://prove2.me/theorems/9825fb17-5500-5540-be7d-6fef4c3c7a1c

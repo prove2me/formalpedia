@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_54.Thm_GlobalTheory_Dict_unitC_of_finite_character
 -- name    : GlobalTheory.Dict.unitC_of_finite_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:20:41.314299+00:00
 -- url     : https://prove2.me/theorems/6854c9c0-8a8d-5ed8-9cbd-a157845a0b62

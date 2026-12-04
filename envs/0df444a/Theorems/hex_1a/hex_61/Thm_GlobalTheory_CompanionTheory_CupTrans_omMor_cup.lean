@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_61.Thm_GlobalTheory_CompanionTheory_CupTrans_omMor_cup
 -- name    : GlobalTheory.CompanionTheory.CupTrans.omMor_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:06.914823+00:00
 -- url     : https://prove2.me/theorems/1a610ca5-8310-51d9-89cd-a18eeefe22e4

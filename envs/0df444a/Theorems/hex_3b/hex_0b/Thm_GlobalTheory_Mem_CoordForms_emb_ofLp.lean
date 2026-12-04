@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_GlobalTheory_Mem_CoordForms_emb_ofLp
 -- name    : GlobalTheory.Mem.CoordForms.emb_ofLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:30.646486+00:00
 -- url     : https://prove2.me/theorems/3b0babbe-ba89-54a2-86b9-021a5c6010a7

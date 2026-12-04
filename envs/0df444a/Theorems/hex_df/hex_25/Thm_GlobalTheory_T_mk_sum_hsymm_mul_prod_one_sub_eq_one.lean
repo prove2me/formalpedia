@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_25.Thm_GlobalTheory_T_mk_sum_hsymm_mul_prod_one_sub_eq_one
 -- name    : GlobalTheory.T.mk_sum_hsymm_mul_prod_one_sub_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:50:59.220728+00:00
 -- url     : https://prove2.me/theorems/df25f078-ae3e-54bd-a6c5-25477c3265de

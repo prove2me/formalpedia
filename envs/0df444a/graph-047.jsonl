@@ -76062,8 +76062,8 @@
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q", "child": "TaoFivePrimes_RepresentationCount", "via": ["solution", "statement"]}
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q", "child": "TaoFivePrimes_SmoothedExpSum", "via": ["solution", "statement"]}
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit", "child": "TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope", "via": ["solution"]}
-{"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit", "child": "TaoFivePrimes_RepresentationCount", "via": ["statement"]}
-{"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit", "child": "TaoFivePrimes_SmoothedExpSum", "via": ["statement"]}
+{"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit", "child": "TaoFivePrimes_RepresentationCount", "via": ["solution", "statement"]}
+{"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit", "child": "TaoFivePrimes_SmoothedExpSum", "via": ["solution", "statement"]}
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope", "child": "TaoFivePrimes.small_q_modulus_transfer_source_envelope", "via": ["solution"]}
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope", "child": "TaoFivePrimes.theorem51_unit_numerator_bound", "via": ["solution"]}
 {"parent": "TaoFivePrimes.exp_sum_estimate_large_q_unit_source_envelope", "child": "TaoFivePrimes_RepresentationCount", "via": ["solution", "statement"]}
@@ -87442,10 +87442,10 @@
 {"parent": "TemporalVoter.Supplement.theorem_4_7", "child": "TemporalVoter_voterLaw", "via": ["statement"]}
 {"parent": "TemporalVoter.conductance_sup_attained", "child": "TemporalVoter_temporalConductance", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter.corollary_2_7", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
-{"parent": "TemporalVoter.corollary_3_11", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
+{"parent": "TemporalVoter.corollary_3_11", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter.corollary_3_6", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
-{"parent": "TemporalVoter.lemma_2_4", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
-{"parent": "TemporalVoter.lemma_2_8", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
+{"parent": "TemporalVoter.lemma_2_4", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
+{"parent": "TemporalVoter.lemma_2_8", "child": "TemporalVoter_minoritySet", "via": ["solution", "statement"]}
 {"parent": "TemporalVoter.lemma_3_5", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
 {"parent": "TemporalVoter.lemma_3_7", "child": "TemporalVoter_minoritySet", "via": ["statement"]}
 {"parent": "TemporalVoter.lemma_3_8", "child": "TemporalVoter_minoritySet", "via": ["statement"]}

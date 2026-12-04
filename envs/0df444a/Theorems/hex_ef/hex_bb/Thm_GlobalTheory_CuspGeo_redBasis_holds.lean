@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bb.Thm_GlobalTheory_CuspGeo_redBasis_holds
 -- name    : GlobalTheory.CuspGeo.redBasis_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:16.734037+00:00
 -- url     : https://prove2.me/theorems/efbb611c-45d1-53fa-903d-fa1b113452f8

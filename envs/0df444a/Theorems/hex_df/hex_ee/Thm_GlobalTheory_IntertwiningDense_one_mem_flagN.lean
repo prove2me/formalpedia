@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ee.Thm_GlobalTheory_IntertwiningDense_one_mem_flagN
 -- name    : GlobalTheory.IntertwiningDense.one_mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:16.924854+00:00
 -- url     : https://prove2.me/theorems/dfee6e8c-fbff-5236-8680-c4f9c9de41e2

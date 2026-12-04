@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_98.Thm_NonsmoothLojasiewicz_Continuous_crit_isSubanalytic
 -- name    : NonsmoothLojasiewicz.Continuous.crit_isSubanalytic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T09:14:39.52666+00:00
 -- url     : https://prove2.me/theorems/99987d9b-a524-4da0-8cc2-4b7cbe110766

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_55.Thm_GlobalTheory_T_theorem_of_cube_two_projective_factors
 -- name    : GlobalTheory.T.theorem_of_cube_two_projective_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:47:54.531395+00:00
 -- url     : https://prove2.me/theorems/be5505b1-ee9e-5c6e-a5cf-2fbbefb17820

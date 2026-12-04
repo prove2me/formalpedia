@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b2.Thm_GlobalTheory_PHomCalc_RightAffine_unique
 -- name    : GlobalTheory.PHomCalc.RightAffine.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:26.874481+00:00
 -- url     : https://prove2.me/theorems/54b27158-2664-52e1-b9b9-921e5f9025e5

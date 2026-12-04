@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6d.Thm_GroundTheory_ProfCoh_GroupDualityHypotheses_exists_devissage
 -- name    : GroundTheory.ProfCoh.GroupDualityHypotheses.exists_devissage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:11:41.784837+00:00
 -- url     : https://prove2.me/theorems/0b6d7a02-3db6-5862-8af7-f31b596e4d96

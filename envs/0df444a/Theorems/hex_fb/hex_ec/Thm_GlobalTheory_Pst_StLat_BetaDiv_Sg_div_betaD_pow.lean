@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ec.Thm_GlobalTheory_Pst_StLat_BetaDiv_Sg_div_betaD_pow
 -- name    : GlobalTheory.Pst.StLat.BetaDiv.Sg_div_betaD_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:34:36.220747+00:00
 -- url     : https://prove2.me/theorems/fbece09d-6ded-574a-b363-1d4394a54bc9

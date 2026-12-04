@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_GlobalTheory_HeckeCharsOfSquare_resEta_pow
 -- name    : GlobalTheory.HeckeCharsOfSquare.resEta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:09.325284+00:00
 -- url     : https://prove2.me/theorems/37d59f04-9ec1-50d6-b003-1c1ed77e05d6

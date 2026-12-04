@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ff.Thm_Formalism_L2_Col_stdDelL_ne_bot
 -- name    : Formalism.L2.Col.stdDelL_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:15:01.120154+00:00
 -- url     : https://prove2.me/theorems/7dffebae-63bb-5fb2-9c03-ddbd6aee6433

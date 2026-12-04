@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3a.Thm_LefebvreLemmas_comb_sum_choose_mul_choose_add_eq
 -- name    : LefebvreLemmas.comb_sum_choose_mul_choose_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:24.941723+00:00
 -- url     : https://prove2.me/theorems/1f3af635-f66d-5787-808b-4a2bdcceff5a

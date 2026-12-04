@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fd.Thm_GlobalTheory_Mem_Col2_Crd_Ortho_mem_standardLattice_iff_integral_coords
 -- name    : GlobalTheory.Mem.Col2.Crd.Ortho.mem_standardLattice_iff_integral_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:04.244748+00:00
 -- url     : https://prove2.me/theorems/36fd1b09-ba79-50b5-a9b8-53be800166ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_36.Thm_GlobalTheory_symmetricCocycle_additive_eq_coboundary_add_alt
 -- name    : GlobalTheory.symmetricCocycle_additive_eq_coboundary_add_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:55.779578+00:00
 -- url     : https://prove2.me/theorems/0236031c-b8a8-5460-8458-174cc8840bee

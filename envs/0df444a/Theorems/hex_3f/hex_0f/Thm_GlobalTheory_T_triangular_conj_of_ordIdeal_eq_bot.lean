@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0f.Thm_GlobalTheory_T_triangular_conj_of_ordIdeal_eq_bot
 -- name    : GlobalTheory.T.triangular_conj_of_ordIdeal_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:44.191931+00:00
 -- url     : https://prove2.me/theorems/3f0fdc68-40d5-5e66-bfbd-4163d08b3c0f

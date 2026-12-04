@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_25.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_eq_of_hasSupport_ee73d0cb30e4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_eq_of_hasSupport_ee73d0cb30e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:01.110264+00:00
 -- url     : https://prove2.me/theorems/82252a98-3759-5b68-8aef-929ef4863b85

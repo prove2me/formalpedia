@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e2.Thm_GlobalTheory_KatzCongr_pow_add_sub_pow
 -- name    : GlobalTheory.KatzCongr.pow_add_sub_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:25:52.572298+00:00
 -- url     : https://prove2.me/theorems/08e23cc7-a36b-52ff-b499-ed828d926cc0

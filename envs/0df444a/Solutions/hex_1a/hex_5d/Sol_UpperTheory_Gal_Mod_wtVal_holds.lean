@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.Mod.wtVal_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T08:57:17.498481+00:00
+-- url     : https://prove2.me/submissions/f3fadc39-0352-4fd9-ac74-8e904ebdd8e3
+
+import Definitions.hex_f8.hex_d5.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PResClosed
+import Definitions.hex_a8.hex_2b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PHensSplit
+import Definitions.hex_3e.hex_ae.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PValLiftB
+import Definitions.hex_4e.hex_20.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PFibExt
+import Definitions.hex_7a.hex_fb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PSecGen
+import Definitions.hex_b5.hex_91.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PClopenAt
+import Definitions.hex_71.hex_5b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PWtVal
+import Definitions.hex_a6.hex_b5.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycRes
+import Definitions.hex_fa.hex_c1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycExt
+import Definitions.hex_37.hex_d6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PCycAll
+import Definitions.hex_bf.hex_90.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PNwtOne
+import Definitions.hex_47.hex_f8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_PullHQComp
+import Definitions.hex_d6.hex_4c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_BasicOpenSections_CycAllHolds
+import Theorems.hex_45.hex_ac.Thm_UpperTheory_Gal_Mod_clopenAt
+import Theorems.hex_fc.hex_ad.Thm_UpperTheory_Gal_Mod_fibExt
+import Theorems.hex_f6.hex_ed.Thm_UpperTheory_Gal_Mod_hensSplit
+import Theorems.hex_89.hex_4e.Thm_UpperTheory_Gal_Mod_resClosed
+import Theorems.hex_bc.hex_d6.Thm_UpperTheory_Gal_Mod_secGen
+import Theorems.hex_e0.hex_a5.Thm_UpperTheory_Gal_Mod_wtVal
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.Mod
+namespace UpperTheory.Gal.Mod
+theorem _root_.solution : WtVal := by
+  exact wtVal fibExt secGen (clopenAt resClosed hensSplit)
+end UpperTheory.Gal.Mod

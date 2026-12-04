@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f3.Thm_GlobalTheory_T_degree_lieLattices_cmTriple_baseChange
 -- name    : GlobalTheory.T.degree_lieLattices_cmTriple_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:44:38.289783+00:00
 -- url     : https://prove2.me/theorems/76f3b934-3643-5c40-8898-75fa4049224e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c2.Thm_GlobalTheory_Hk3_HoweG_gram_entry_eq_hform
 -- name    : GlobalTheory.Hk3.HoweG.gram_entry_eq_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:32.849827+00:00
 -- url     : https://prove2.me/theorems/32c220b7-3c98-5327-86d8-de16979d3c85

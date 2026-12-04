@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2a.Thm_GlobalTheory_ParHeckeTarget_inSupp_mul_iff
 -- name    : GlobalTheory.ParHeckeTarget.inSupp_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:55.499577+00:00
 -- url     : https://prove2.me/theorems/3a2aad72-1dee-5a90-8d1e-158fc4ffd270

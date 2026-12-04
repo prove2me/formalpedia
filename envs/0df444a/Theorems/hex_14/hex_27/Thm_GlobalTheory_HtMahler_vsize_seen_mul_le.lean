@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_27.Thm_GlobalTheory_HtMahler_vsize_seen_mul_le
 -- name    : GlobalTheory.HtMahler.vsize_seen_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:47.304591+00:00
 -- url     : https://prove2.me/theorems/1427d77d-18cd-55f8-a67e-a6b292bfd15f

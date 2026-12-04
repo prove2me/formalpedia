@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e8.Thm_GlobalTheory_T_test_point_value_eq_const_mul_reading
 -- name    : GlobalTheory.T.test_point_value_eq_const_mul_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:44:30.212796+00:00
 -- url     : https://prove2.me/theorems/33e84b5c-6b05-54f5-b6ff-6d92dacd4553

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_10.Thm_GlobalTheory_T_exists_semiAbelianTriple_glue_common_genericPart
 -- name    : GlobalTheory.T.exists_semiAbelianTriple_glue_common_genericPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:11.902803+00:00
 -- url     : https://prove2.me/theorems/3810d1d6-3b6b-53a5-a971-628d8c733222

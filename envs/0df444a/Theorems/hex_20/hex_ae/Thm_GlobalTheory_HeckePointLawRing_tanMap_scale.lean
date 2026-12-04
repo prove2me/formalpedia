@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ae.Thm_GlobalTheory_HeckePointLawRing_tanMap_scale
 -- name    : GlobalTheory.HeckePointLawRing.tanMap_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:43.308478+00:00
 -- url     : https://prove2.me/theorems/20ae22b0-8e79-54b0-b2b0-e2ec9e0ee4c3

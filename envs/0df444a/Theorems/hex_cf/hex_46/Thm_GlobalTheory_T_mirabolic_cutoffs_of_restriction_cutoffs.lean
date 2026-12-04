@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_46.Thm_GlobalTheory_T_mirabolic_cutoffs_of_restriction_cutoffs
 -- name    : GlobalTheory.T.mirabolic_cutoffs_of_restriction_cutoffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:09.605482+00:00
 -- url     : https://prove2.me/theorems/cf46c220-96d1-5d97-a137-8ccc2f81b399

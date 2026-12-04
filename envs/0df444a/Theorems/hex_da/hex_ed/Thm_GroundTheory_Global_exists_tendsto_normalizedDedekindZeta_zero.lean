@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ed.Thm_GroundTheory_Global_exists_tendsto_normalizedDedekindZeta_zero
 -- name    : GroundTheory.Global.exists_tendsto_normalizedDedekindZeta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:57.072072+00:00
 -- url     : https://prove2.me/theorems/daed338a-3622-55ed-a130-d6b3c6f2b11b

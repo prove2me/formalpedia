@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b2.Thm_PI_GoodTwo_HalfW_half
 -- name    : PI.GoodTwo.HalfW.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:59:11.222489+00:00
 -- url     : https://prove2.me/theorems/77b288d1-4b7d-5177-a673-c19b7673ab03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_90.Thm_GlobalTheory_TypeSum_admitted_finiteDimensional_of_smooth
 -- name    : GlobalTheory.TypeSum.admitted.finiteDimensional_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:21.110153+00:00
 -- url     : https://prove2.me/theorems/d29078f3-be0f-5600-a692-fce97367dc44

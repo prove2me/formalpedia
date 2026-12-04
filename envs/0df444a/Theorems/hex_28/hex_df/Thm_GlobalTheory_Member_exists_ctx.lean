@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_df.Thm_GlobalTheory_Member_exists_ctx
 -- name    : GlobalTheory.Member.exists_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:46:16.233277+00:00
 -- url     : https://prove2.me/theorems/28df1d14-6511-5d48-8209-35ce82e0c749

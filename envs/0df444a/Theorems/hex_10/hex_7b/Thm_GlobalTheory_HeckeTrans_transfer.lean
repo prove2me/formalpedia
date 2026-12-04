@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7b.Thm_GlobalTheory_HeckeTrans_transfer
 -- name    : GlobalTheory.HeckeTrans.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:19:58.880802+00:00
 -- url     : https://prove2.me/theorems/107b7907-d58f-5735-a4a2-67a685899bdf

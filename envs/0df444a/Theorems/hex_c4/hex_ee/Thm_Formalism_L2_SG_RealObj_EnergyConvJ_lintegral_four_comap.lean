@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ee.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_lintegral_four_comap
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.lintegral_four_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:26.585021+00:00
 -- url     : https://prove2.me/theorems/c4eee15c-f657-52e9-b559-83e1ca655e8c

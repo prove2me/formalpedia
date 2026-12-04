@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_02.Thm_GlobalTheory_HoweR_QuadT_fockAct2_Eab_eq
 -- name    : GlobalTheory.HoweR.QuadT.fockAct2_Eab_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:56.110342+00:00
 -- url     : https://prove2.me/theorems/f4026d6b-fa21-59fe-9536-2620b27848cc

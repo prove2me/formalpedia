@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f6.Thm_Formalism_L2_KerInert_taylor_product_over_blocks
 -- name    : Formalism.L2.KerInert.taylor_product_over_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:36:55.504409+00:00
 -- url     : https://prove2.me/theorems/47f6cfe1-9103-535c-b828-bc9407e7d5d6

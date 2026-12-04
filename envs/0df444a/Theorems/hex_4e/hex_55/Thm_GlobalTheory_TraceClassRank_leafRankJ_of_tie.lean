@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_55.Thm_GlobalTheory_TraceClassRank_leafRankJ_of_tie
 -- name    : GlobalTheory.TraceClassRank.leafRankJ_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:46:10.244072+00:00
 -- url     : https://prove2.me/theorems/4e555365-1e66-5c9f-852a-66e5c3fab84e

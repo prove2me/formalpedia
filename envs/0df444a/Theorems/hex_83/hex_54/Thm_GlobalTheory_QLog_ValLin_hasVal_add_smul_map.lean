@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_GlobalTheory_QLog_ValLin_hasVal_add_smul_map
 -- name    : GlobalTheory.QLog.ValLin.hasVal_add_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:10:27.921075+00:00
 -- url     : https://prove2.me/theorems/8354c6ce-db1f-5185-b745-cb6e3183e2f9

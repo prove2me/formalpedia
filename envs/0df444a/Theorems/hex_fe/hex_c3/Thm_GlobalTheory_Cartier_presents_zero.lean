@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c3.Thm_GlobalTheory_Cartier_presents_zero
 -- name    : GlobalTheory.Cartier.presents_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:15.942487+00:00
 -- url     : https://prove2.me/theorems/fec3da2b-7989-5a4f-9876-174ef04a8136

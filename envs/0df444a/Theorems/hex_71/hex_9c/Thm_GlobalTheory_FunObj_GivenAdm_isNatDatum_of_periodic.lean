@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9c.Thm_GlobalTheory_FunObj_GivenAdm_isNatDatum_of_periodic
 -- name    : GlobalTheory.FunObj.GivenAdm.isNatDatum_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:52:22.730874+00:00
 -- url     : https://prove2.me/theorems/719c6ec0-f168-556f-a8c4-ea9c5d9f1860

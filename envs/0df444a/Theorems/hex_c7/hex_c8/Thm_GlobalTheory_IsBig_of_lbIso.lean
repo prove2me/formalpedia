@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c8.Thm_GlobalTheory_IsBig_of_lbIso
 -- name    : GlobalTheory.IsBig.of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:15:59.909783+00:00
 -- url     : https://prove2.me/theorems/c7c81f2e-fe3e-5c8c-a03f-fd48ec37b436

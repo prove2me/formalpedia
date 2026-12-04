@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_T_exists_hom_birational_models_ampleFrames
 -- name    : GlobalTheory.T.exists_hom_birational_models_ampleFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:39.670162+00:00
 -- url     : https://prove2.me/theorems/7b76ac16-41c6-55f8-b80a-7f1e83237df2

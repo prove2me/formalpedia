@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3e.Thm_GlobalTheory_T_card_mul_herbrandPhi_natCast_totallyRamified
 -- name    : GlobalTheory.T.card_mul_herbrandPhi_natCast_totallyRamified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:21:11.987375+00:00
 -- url     : https://prove2.me/theorems/013e636a-1960-57a9-96e1-fb2976ea275b

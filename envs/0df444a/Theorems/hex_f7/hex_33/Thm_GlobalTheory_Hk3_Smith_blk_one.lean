@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_33.Thm_GlobalTheory_Hk3_Smith_blk_one
 -- name    : GlobalTheory.Hk3.Smith.blk_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:04.47216+00:00
 -- url     : https://prove2.me/theorems/f733ebcf-99df-503c-a599-bad9f553b1cb

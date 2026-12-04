@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_71.Thm_GlobalTheory_AmpleBig_IsLocalFn_mul
 -- name    : GlobalTheory.AmpleBig.IsLocalFn.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:55.332126+00:00
 -- url     : https://prove2.me/theorems/43710a92-11ac-56b7-b3bb-205bebcb3448

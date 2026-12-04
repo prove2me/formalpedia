@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6d.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZonalExists_dosetInd_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZonalExists.dosetInd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:55.990492+00:00
 -- url     : https://prove2.me/theorems/b16dffff-4f30-52cc-a274-655c76574cf2

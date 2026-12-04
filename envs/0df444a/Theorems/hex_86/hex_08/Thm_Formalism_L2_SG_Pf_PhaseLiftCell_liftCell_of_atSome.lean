@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_08.Thm_Formalism_L2_SG_Pf_PhaseLiftCell_liftCell_of_atSome
 -- name    : Formalism.L2.SG.Pf.PhaseLiftCell.liftCell_of_atSome
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:46.850656+00:00
 -- url     : https://prove2.me/theorems/8608f3d4-e23b-5e0b-bb23-7b96da70e854

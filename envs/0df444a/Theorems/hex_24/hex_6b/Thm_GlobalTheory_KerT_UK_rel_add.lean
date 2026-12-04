@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6b.Thm_GlobalTheory_KerT_UK_rel_add
 -- name    : GlobalTheory.KerT.UK.rel_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:22.965195+00:00
 -- url     : https://prove2.me/theorems/246bccbf-d562-5253-8ef5-5f31ec36588f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cf.Thm_GlobalTheory_FrameSpanLat_fix_span
 -- name    : GlobalTheory.FrameSpanLat.fix_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:13.160735+00:00
 -- url     : https://prove2.me/theorems/fbcf7319-94b9-5ae5-88bd-e4a1730f19ac

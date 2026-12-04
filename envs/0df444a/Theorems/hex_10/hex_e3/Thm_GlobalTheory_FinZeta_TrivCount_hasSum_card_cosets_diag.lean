@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e3.Thm_GlobalTheory_FinZeta_TrivCount_hasSum_card_cosets_diag
 -- name    : GlobalTheory.FinZeta.TrivCount.hasSum_card_cosets_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:07:47.411622+00:00
 -- url     : https://prove2.me/theorems/10e38d64-4c98-5eeb-a915-731922888722

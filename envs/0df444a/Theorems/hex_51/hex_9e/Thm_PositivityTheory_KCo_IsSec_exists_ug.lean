@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9e.Thm_PositivityTheory_KCo_IsSec_exists_ug
 -- name    : PositivityTheory.KCo.IsSec.exists_ug
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:35.574736+00:00
 -- url     : https://prove2.me/theorems/519e25de-3f52-52ee-ad36-71e155bce0cb

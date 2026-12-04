@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_34.Thm_GlobalTheory_OrdLoc_triangular_of_ordIdeal_eq_bot
 -- name    : GlobalTheory.OrdLoc.triangular_of_ordIdeal_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:08.021619+00:00
 -- url     : https://prove2.me/theorems/ba34c7e8-bec8-53cb-ac41-787371640342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_db.Thm_GlobalTheory_UT_Cl_galois_holds
 -- name    : GlobalTheory.UT.Cl.galois_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:39:59.389948+00:00
 -- url     : https://prove2.me/theorems/58dbaa18-c387-5499-b291-4e2236a89335

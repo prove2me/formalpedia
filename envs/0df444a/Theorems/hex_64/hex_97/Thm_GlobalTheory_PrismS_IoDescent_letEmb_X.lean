@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_97.Thm_GlobalTheory_PrismS_IoDescent_letEmb_X
 -- name    : GlobalTheory.PrismS.IoDescent.letEmb_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:38.873332+00:00
 -- url     : https://prove2.me/theorems/6497c196-630d-5c61-a79c-9b7796a7f626

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3c.Thm_GlobalTheory_NL_SatPhiSpan_Qpow_mem_of_mem_image
 -- name    : GlobalTheory.NL.SatPhiSpan.Qpow_mem_of_mem_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:21:02.382482+00:00
 -- url     : https://prove2.me/theorems/e13c301f-3942-5ccb-9bd9-ba9665ab13f2

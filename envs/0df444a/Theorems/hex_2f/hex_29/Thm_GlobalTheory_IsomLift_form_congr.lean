@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_29.Thm_GlobalTheory_IsomLift_form_congr
 -- name    : GlobalTheory.IsomLift.form_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:42.561953+00:00
 -- url     : https://prove2.me/theorems/2f295cb2-7348-5fe0-a77e-8794102e59c6

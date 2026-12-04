@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fe.Thm_GlobalTheory_JacBlock_blk_castAdd
 -- name    : GlobalTheory.JacBlock.blk_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:37.935391+00:00
 -- url     : https://prove2.me/theorems/f8feb727-e7cc-5b71-994c-57f5440d75cb

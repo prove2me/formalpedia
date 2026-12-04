@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_49.Thm_GlobalTheory_FormInner_classSum_compare
 -- name    : GlobalTheory.FormInner.classSum_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:59:56.03114+00:00
 -- url     : https://prove2.me/theorems/6b49468f-a55d-56bb-ab2c-03aaeac496ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a1.Thm_PositivityTheory_Rg_Rs_SatakeVectors_unrAt_absC
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.unrAt_absC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:23.208355+00:00
 -- url     : https://prove2.me/theorems/d6a12453-d2a5-5438-af0a-006b1a1ca426

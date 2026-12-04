@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_eb.Thm_Formalism_L2_SG_Pf_ThSomePf_firstProj_det_corner
 -- name    : Formalism.L2.SG.Pf.ThSomePf.firstProj_det_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:59.365959+00:00
 -- url     : https://prove2.me/theorems/53ebf852-20fb-5aaa-9848-1f29e3576f4a

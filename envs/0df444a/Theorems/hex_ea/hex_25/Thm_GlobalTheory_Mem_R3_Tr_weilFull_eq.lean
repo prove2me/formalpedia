@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_25.Thm_GlobalTheory_Mem_R3_Tr_weilFull_eq
 -- name    : GlobalTheory.Mem.R3.Tr.weilFull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:13.404885+00:00
 -- url     : https://prove2.me/theorems/ea2584b8-1a81-5e8f-9e6a-b595be219f3b

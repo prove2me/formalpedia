@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2f.Thm_Formalism_L2_SG_Pf_AllRowsEtAlg_eT_inv
 -- name    : Formalism.L2.SG.Pf.AllRowsEtAlg.eT_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:45.949663+00:00
 -- url     : https://prove2.me/theorems/f32f62e1-f19c-59d6-b7c3-16757f2fba26

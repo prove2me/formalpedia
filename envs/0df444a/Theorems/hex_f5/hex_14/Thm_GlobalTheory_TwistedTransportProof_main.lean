@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_14.Thm_GlobalTheory_TwistedTransportProof_main
 -- name    : GlobalTheory.TwistedTransportProof.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:00.70726+00:00
 -- url     : https://prove2.me/theorems/f51478fb-65d0-541f-81d4-a3e568ce9b6e

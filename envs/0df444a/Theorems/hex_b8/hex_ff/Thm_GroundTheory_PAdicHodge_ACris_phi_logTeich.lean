@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ff.Thm_GroundTheory_PAdicHodge_ACris_phi_logTeich
 -- name    : GroundTheory.PAdicHodge.ACris.phi_logTeich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:51:57.181586+00:00
 -- url     : https://prove2.me/theorems/b8ffc446-4dc0-4681-8b22-86ddc84f8f41

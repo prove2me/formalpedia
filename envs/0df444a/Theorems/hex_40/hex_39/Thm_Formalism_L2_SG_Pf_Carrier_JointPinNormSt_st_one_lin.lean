@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_39.Thm_Formalism_L2_SG_Pf_Carrier_JointPinNormSt_st_one_lin
 -- name    : Formalism.L2.SG.Pf.Carrier.JointPinNormSt.st_one_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:30:11.25722+00:00
 -- url     : https://prove2.me/theorems/4039772a-3fba-563c-a77f-ba7e0212dcb3

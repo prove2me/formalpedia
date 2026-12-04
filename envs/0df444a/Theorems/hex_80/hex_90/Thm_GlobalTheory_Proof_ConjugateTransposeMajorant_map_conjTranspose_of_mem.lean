@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_90.Thm_GlobalTheory_Proof_ConjugateTransposeMajorant_map_conjTranspose_of_mem
 -- name    : GlobalTheory.Proof.ConjugateTransposeMajorant.map_conjTranspose_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:55.692664+00:00
 -- url     : https://prove2.me/theorems/80905929-9515-50c2-a93d-d9754fd3bfc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_22.Thm_GlobalTheory_Pst_StLat_gal_log
 -- name    : GlobalTheory.Pst.StLat.gal_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:33:23.956078+00:00
 -- url     : https://prove2.me/theorems/0e22d44a-060b-5dcd-aeca-90c18e36c5c4

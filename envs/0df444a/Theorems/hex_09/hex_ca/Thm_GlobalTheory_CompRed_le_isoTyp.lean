@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ca.Thm_GlobalTheory_CompRed_le_isoTyp
 -- name    : GlobalTheory.CompRed.le_isoTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:49.089122+00:00
 -- url     : https://prove2.me/theorems/09cabcad-034a-5fbd-9f34-cf1c14e1c144

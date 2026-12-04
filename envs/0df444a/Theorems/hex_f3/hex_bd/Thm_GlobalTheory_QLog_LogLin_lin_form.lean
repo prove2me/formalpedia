@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bd.Thm_GlobalTheory_QLog_LogLin_lin_form
 -- name    : GlobalTheory.QLog.LogLin.lin_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:04:26.479249+00:00
 -- url     : https://prove2.me/theorems/f3bdab3d-73b6-53d2-9bf6-66faf5c603a5

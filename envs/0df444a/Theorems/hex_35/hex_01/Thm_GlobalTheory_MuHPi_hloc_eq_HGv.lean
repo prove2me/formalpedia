@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_01.Thm_GlobalTheory_MuHPi_hloc_eq_HGv
 -- name    : GlobalTheory.MuHPi.hloc_eq_HGv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:55.240841+00:00
 -- url     : https://prove2.me/theorems/35017414-db30-5938-9a4c-d55bc2e97b5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a3.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_coef_span_f
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.coef_span_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:30.889139+00:00
 -- url     : https://prove2.me/theorems/0ea37597-c9b5-5b07-bd31-12a4f229e9a4

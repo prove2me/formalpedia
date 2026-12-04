@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_59.Thm_GlobalTheory_twistBaseChange_and_valuation_statements
 -- name    : GlobalTheory.twistBaseChange_and_valuation_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:23:48.917975+00:00
 -- url     : https://prove2.me/theorems/68593899-6069-54f4-8cd4-3077a36d8807

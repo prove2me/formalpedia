@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0d.Thm_GlobalTheory_Core_AtG_builtG_intro
 -- name    : GlobalTheory.Core.AtG.builtG_intro
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:22:42.606492+00:00
 -- url     : https://prove2.me/theorems/9b0de8e0-39f2-5704-b37c-13bbf60ee0b6

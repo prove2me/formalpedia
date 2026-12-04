@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_72.Thm_GlobalTheory_TopStep_TopEquiv_cp2Equiv
 -- name    : GlobalTheory.TopStep.TopEquiv.cp2Equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:15:21.87909+00:00
 -- url     : https://prove2.me/theorems/aa72b740-1dbb-51c2-a402-de28ef3aa22a

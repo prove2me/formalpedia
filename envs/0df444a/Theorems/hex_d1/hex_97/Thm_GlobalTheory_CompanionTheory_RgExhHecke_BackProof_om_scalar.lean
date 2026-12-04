@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_97.Thm_GlobalTheory_CompanionTheory_RgExhHecke_BackProof_om_scalar
 -- name    : GlobalTheory.CompanionTheory.RgExhHecke.BackProof.om_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:07:32.942617+00:00
 -- url     : https://prove2.me/theorems/d197fade-f4a3-53af-8375-6e727071c32e

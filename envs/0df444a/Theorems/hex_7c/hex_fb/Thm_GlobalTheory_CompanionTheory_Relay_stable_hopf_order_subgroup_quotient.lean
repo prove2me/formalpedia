@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fb.Thm_GlobalTheory_CompanionTheory_Relay_stable_hopf_order_subgroup_quotient
 -- name    : GlobalTheory.CompanionTheory.Relay.stable_hopf_order_subgroup_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T12:28:30.783671+00:00
 -- url     : https://prove2.me/theorems/7cfb9cf6-cafb-53da-b182-2171d62f9a3d

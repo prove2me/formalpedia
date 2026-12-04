@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2b.Thm_GlobalTheory_Mem_DiagSp_planeVec_planeVec
 -- name    : GlobalTheory.Mem.DiagSp.planeVec_planeVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:02.961653+00:00
 -- url     : https://prove2.me/theorems/242b2af2-d195-581c-b4e7-64295cda5ff9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ea.Thm_GlobalTheory_Katz_LawMonoid_powerSeriesEvalTwoGroups_swapVariableGroups
 -- name    : GlobalTheory.Katz.LawMonoid.powerSeriesEvalTwoGroups_swapVariableGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:33.302519+00:00
 -- url     : https://prove2.me/theorems/87ea6507-65ef-5873-a056-90517d3f7e64

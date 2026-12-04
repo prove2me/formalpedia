@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2a.Thm_GlobalTheory_TameQuot_exists_isInvariantMap
 -- name    : GlobalTheory.TameQuot.exists_isInvariantMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:39.696877+00:00
 -- url     : https://prove2.me/theorems/ff2a172a-ea63-5c18-943b-f253400d1680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fb.Thm_GlobalTheory_IsotropicDual_h_smul_right
 -- name    : GlobalTheory.IsotropicDual.h_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:16.001988+00:00
 -- url     : https://prove2.me/theorems/4afbd180-2f33-5ed7-830f-13d5b6a13faa

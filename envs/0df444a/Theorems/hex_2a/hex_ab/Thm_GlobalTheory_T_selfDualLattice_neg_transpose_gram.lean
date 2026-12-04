@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ab.Thm_GlobalTheory_T_selfDualLattice_neg_transpose_gram
 -- name    : GlobalTheory.T.selfDualLattice_neg_transpose_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:48.372557+00:00
 -- url     : https://prove2.me/theorems/2aab35d5-ee61-51d3-97da-2b4b4104184e

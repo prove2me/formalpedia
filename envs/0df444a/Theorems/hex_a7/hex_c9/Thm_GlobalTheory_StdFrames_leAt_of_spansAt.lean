@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c9.Thm_GlobalTheory_StdFrames_leAt_of_spansAt
 -- name    : GlobalTheory.StdFrames.leAt_of_spansAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:39:55.191553+00:00
 -- url     : https://prove2.me/theorems/a7c9d909-15b9-54c0-8b7e-5a3128a4bc93

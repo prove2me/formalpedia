@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9f.Thm_Formalism_L2_SG_Pf_ThresholdAtPlaceBounds_thrSet_pos_at
 -- name    : Formalism.L2.SG.Pf.ThresholdAtPlaceBounds.thrSet_pos_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:15:18.978167+00:00
 -- url     : https://prove2.me/theorems/f79fdd51-2d83-50e9-887c-656d0328cb1a

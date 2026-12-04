@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b8.Thm_Formalism_L2_SG_Pf_ScalKindPf_scalarZeta
 -- name    : Formalism.L2.SG.Pf.ScalKindPf.scalarZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:22:02.080561+00:00
 -- url     : https://prove2.me/theorems/ecb8c40e-b9ec-5f22-a3f1-d33a5e6b644b

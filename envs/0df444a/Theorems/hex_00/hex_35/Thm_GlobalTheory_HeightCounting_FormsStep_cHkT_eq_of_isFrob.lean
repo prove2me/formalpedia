@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_35.Thm_GlobalTheory_HeightCounting_FormsStep_cHkT_eq_of_isFrob
 -- name    : GlobalTheory.HeightCounting.FormsStep.cHkT_eq_of_isFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:27.435998+00:00
 -- url     : https://prove2.me/theorems/00359d20-442c-58fc-82e9-c1aea588234d

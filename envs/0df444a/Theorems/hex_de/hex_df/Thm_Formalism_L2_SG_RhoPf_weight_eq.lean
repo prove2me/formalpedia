@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_df.Thm_Formalism_L2_SG_RhoPf_weight_eq
 -- name    : Formalism.L2.SG.RhoPf.weight_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:55:29.442337+00:00
 -- url     : https://prove2.me/theorems/dedfb3a9-0d8c-5543-be47-ad538a55f9a3

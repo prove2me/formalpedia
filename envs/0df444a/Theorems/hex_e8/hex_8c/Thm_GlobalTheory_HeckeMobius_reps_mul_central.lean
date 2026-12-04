@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_GlobalTheory_HeckeMobius_reps_mul_central
 -- name    : GlobalTheory.HeckeMobius.reps_mul_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:43.509237+00:00
 -- url     : https://prove2.me/theorems/e88cb2fa-b100-5093-85af-5021421c0265

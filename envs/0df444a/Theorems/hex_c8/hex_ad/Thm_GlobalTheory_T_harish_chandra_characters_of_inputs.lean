@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ad.Thm_GlobalTheory_T_harish_chandra_characters_of_inputs
 -- name    : GlobalTheory.T.harish_chandra_characters_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:38.459494+00:00
 -- url     : https://prove2.me/theorems/c8ad1054-0255-56e4-8ad6-403f64cbb171

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d8.Thm_GlobalTheory_TypeSum_SmoothFrechet_map_der_eq
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.map_der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:18.776687+00:00
 -- url     : https://prove2.me/theorems/0bd8bcb3-3165-5a9d-a00c-b35b4cd4136a

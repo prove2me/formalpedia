@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_51.hex_c2.Thm_GroundTheory_Global_IdeleClassLimit_degree_eq_valuation_pow
+-- name    : GroundTheory.Global.IdeleClassLimit.degree_eq_valuation_pow
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T09:22:50.039486+00:00
+-- url     : https://prove2.me/theorems/51c2fbab-474e-5834-bd06-392bee3fcf3f
+-- title:
+--   Idele Class Limit: degree eq valuation pow
+-- statement:
+--   The Idele Class Limit construction uses the degree eq valuation pow property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/GlobalFields/GlobalReciprocity/Layers.lean#L23-L33
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/GlobalFields/GlobalReciprocity/Layers.lean#L23-L33
+
+import Mathlib
+import Definitions.hex_b8.hex_f1.Def_GroundTheory_GlobalFields_GlobalReciprocity_InfKerDegreeLeOfLeSupZhatField
+import Definitions.hex_85.hex_77.Def_GroundTheory_GlobalFields_GlobalReciprocity_Layers
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+-- END pinned source Lake options
+set_option autoImplicit false
+open GroundTheory GroundTheory.Global
+open NumberField IntermediateField GroundTheory.LocalField.Abstract IdeleGroup
+open scoped GroundTheory.LocalField.Abstract
+local notation "ℚ̄" => AlgebraicClosure ℚ
+noncomputable section
+open GroundTheory.Global.IdeleClassLimit
+open FiniteSubfield RationalSymbol CyclotomicSymbol _root_.GroundTheory.Global.Cyclotomic ProfiniteInteger
+
+theorem GroundTheory.Global.IdeleClassLimit.degree_eq_valuation_pow (K : FiniteSubfield) (a : IdeleClassGroup K.1) {g : ℚ̄ ≃ₐ[ℚ] ℚ̄}
+    (hg : cycRestrict g = cycSymbol K a) :
+    classFieldTheory.deg g =
+      classFieldTheory.valuation K.openSubgroup (fixedEquiv K a) ^
+        inertiaDegree classFieldTheory.deg (K.openSubgroup : Subgroup (ℚ̄ ≃ₐ[ℚ] ℚ̄)) := by sorry

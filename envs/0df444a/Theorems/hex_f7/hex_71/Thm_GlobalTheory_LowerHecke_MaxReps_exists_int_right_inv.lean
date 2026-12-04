@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_71.Thm_GlobalTheory_LowerHecke_MaxReps_exists_int_right_inv
 -- name    : GlobalTheory.LowerHecke.MaxReps.exists_int_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:18.334123+00:00
 -- url     : https://prove2.me/theorems/f771f642-fa64-5586-98e4-4a9c76143f7a

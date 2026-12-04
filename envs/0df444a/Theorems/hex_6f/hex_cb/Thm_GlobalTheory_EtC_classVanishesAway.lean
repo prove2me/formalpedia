@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cb.Thm_GlobalTheory_EtC_classVanishesAway
 -- name    : GlobalTheory.EtC.classVanishesAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:41:58.309948+00:00
 -- url     : https://prove2.me/theorems/6fcb9b4a-7f31-57d2-a31a-74d712d588d8

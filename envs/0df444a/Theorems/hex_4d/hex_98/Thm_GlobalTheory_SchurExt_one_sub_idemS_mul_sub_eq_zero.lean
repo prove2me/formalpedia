@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_98.Thm_GlobalTheory_SchurExt_one_sub_idemS_mul_sub_eq_zero
 -- name    : GlobalTheory.SchurExt.one_sub_idemS_mul_sub_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:31:02.771204+00:00
 -- url     : https://prove2.me/theorems/4d98407f-5b16-592b-b8a1-00cd110d12f5

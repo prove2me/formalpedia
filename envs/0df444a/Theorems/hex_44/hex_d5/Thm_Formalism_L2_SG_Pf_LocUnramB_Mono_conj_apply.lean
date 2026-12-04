@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d5.Thm_Formalism_L2_SG_Pf_LocUnramB_Mono_conj_apply
 -- name    : Formalism.L2.SG.Pf.LocUnramB.Mono.conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:44.912997+00:00
 -- url     : https://prove2.me/theorems/44d502b5-a5f0-5b18-818a-8edffbb99487

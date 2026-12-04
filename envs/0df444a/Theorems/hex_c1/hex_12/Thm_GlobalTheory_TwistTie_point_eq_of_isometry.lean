@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_12.Thm_GlobalTheory_TwistTie_point_eq_of_isometry
 -- name    : GlobalTheory.TwistTie.point_eq_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:16.909663+00:00
 -- url     : https://prove2.me/theorems/c112b67e-e5a4-5a20-af97-1b778c990d93

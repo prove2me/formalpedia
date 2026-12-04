@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_hasSncBoundary_reTie
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.hasSncBoundary_reTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:25.666485+00:00
 -- url     : https://prove2.me/theorems/1d352ad8-b0ed-5e79-a92a-6d42b2bf563c

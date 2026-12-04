@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_haarParabolicCoordinates_closed_d5cc8b6f65a2
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_haarParabolicCoordinates_closed_d5cc8b6f65a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:12:50.758232+00:00
 -- url     : https://prove2.me/theorems/ad2c74ab-dbde-53b8-a724-9ef0f65cad08

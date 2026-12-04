@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e3.Thm_GlobalTheory_BSP_BK_eq_zero_of_forall_pow_dvd
 -- name    : GlobalTheory.BSP.BK.eq_zero_of_forall_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:56.967263+00:00
 -- url     : https://prove2.me/theorems/b5e379ef-4bdf-52e2-837e-603346dcfbe0

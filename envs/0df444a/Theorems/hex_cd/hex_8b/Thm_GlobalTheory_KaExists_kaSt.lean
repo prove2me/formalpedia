@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8b.Thm_GlobalTheory_KaExists_kaSt
 -- name    : GlobalTheory.KaExists.kaSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:45:00.448263+00:00
 -- url     : https://prove2.me/theorems/cd8b79a8-1bfa-5a4d-90a5-7c15d65e61d7

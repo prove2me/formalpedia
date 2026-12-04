@@ -7517,8 +7517,8 @@
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_H_exact__8bc15c0024ca", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_H_map_f___5f0aedcbf060", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_H_map_f___5f0aedcbf060", "child": "P2M_GroundTheory_Arith_SchemeCoh_H___apply_db07d4b535cc", "via": ["solution"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_corr_fromOfGlobalSections__ce9e3ee9af8b", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_corr_fromOfGlobalSections__ce9e3ee9af8b", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_corr_fromOfGlobalSections__ce9e3ee9af8b", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_corr_fromOfGlobalSections__ce9e3ee9af8b", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_isUnit___appTop_b013236f49ec", "child": "GroundTheory.Arith.SchemeCoh.ProjHom.isUnit_of_basicOpen_eq_top", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_isUnit___appTop_b013236f49ec", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Arith_SchemeCoh_ProjHom_isUnit___appTop_b013236f49ec", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_ProjHom", "via": ["solution", "statement"]}
@@ -72288,12 +72288,12 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_left_f5fa1d80af90", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_MdiscSt", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_left_f5fa1d80af90", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_left_f5fa1d80af90", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CasChainA", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsBilinear", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PtsIntegrable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StPtsBilinear", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_MdiscSt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CasChainA", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsBilinear", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PtsIntegrable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StPtsBilinear", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_MdiscSt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CasChainA", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PointwiseLelong_continuous_coordAlong_729188be789e", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_ContinuousHermNormGroup", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PointwiseLelong_continuous_coordAlong_729188be789e", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_MahlerMul", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PointwiseLelong_continuous_coordAlong_729188be789e", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SphereMean", "via": ["solution", "statement"]}
@@ -72898,12 +72898,12 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_ProperSymm_proof_b0183563c887", "child": "P2M_GroundTheory_Heights__Heights_localMult_ne_zero_of_mem_minimalPrimes_0d5be1cc02d3", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Proportionality_AmplePerturbation_continuous_line_e6fc808a5ce1", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_PAmplePerturbation", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Proportionality_AmplePerturbation_continuous_line_e6fc808a5ce1", "child": "GroundTheory_HeightsAndTheta_Heights_Proportionality_Statements", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsBilinear", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PtsIntegrable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StPtsBilinear", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_MdiscSt", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CasChainA", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsBilinear", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PtsIntegrable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StPtsBilinear", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_MdiscSt", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_PtsBilinear_proof_48e4943e32d8", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CasChainA", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PtsIntegrable_of_found_b82b619ee420", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StPtsAbsIntegrable", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PtsIntegrable_of_found_b82b619ee420", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PtsIntegrable", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_PtsIntegrable_of_found_b82b619ee420", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StPtsSumMeasurable", "via": ["solution", "statement"]}
@@ -74316,18 +74316,18 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_RegMassNearSmall_proof_2e152794035e", "child": "P2M_GroundTheory_Heights__Heights_SheetSumMeasurable_proof_de88497bcca1", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegMassNearSmall_proof_2e152794035e", "child": "P2M_GroundTheory_Heights__Heights_VarIntAdd_abs_chartDens_le_0d8d1be60cc4", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegMassNearSmall_proof_2e152794035e", "child": "P2M_GroundTheory_Heights__Heights_VarIntAdd_proof_5f0bc402ccc8", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaDensChain", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegRadialWeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StChartMassCompact", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StMaDensLogPow", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRadialPrimitive", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegRadialWeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StStokesOnChart", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_LintegralImageEqLintegralNormSqDetMul", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaDensChain", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegRadialWeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StChartMassCompact", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StMaDensLogPow", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRadialPrimitive", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegRadialWeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StStokesOnChart", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_chartDens_eq_0d3c2a01d3ad", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_LintegralImageEqLintegralNormSqDetMul", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_euclPot_nonneg__3fdbce663d88", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_euclPot_nonneg__3fdbce663d88", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_euclPot_nonneg__3fdbce663d88", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["solution", "statement"]}
@@ -74443,29 +74443,29 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_norm_chartDens_le_6c280917503f", "child": "P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionCluster_fibre_finite_7d46f66826ee", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_norm_chartDens_le_6c280917503f", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_fibre_finite_20785c71949c", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_norm_chartDens_le_6c280917503f", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_LintegralImageEqLintegralNormSqDetMul", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaDensChain", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegRadialWeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StChartMassCompact", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StMaDensLogPow", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRadialPrimitive", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegRadialWeight", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StStokesOnChart", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ChartMassCompact_proof_637e1cfa7406", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ComplexSets_FibreBound_proof_4038dff927b3", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionCluster_proof_477bb4961448", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOffBoundaryBound_proof_36490bd2ce50", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOffGradient_proof_81aaa98bdfc1", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOff_proof_fa25535eea0a", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_NormalModelProper_proof_63b250feae60", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_MaDensChain_proof_02ae5b013220", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_MaDensLeibniz_proof_683f795c1327", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_Regular_RiemannExtensionSlices_proof_5560ddb795d4", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_SheetSumMeasurable_proof_de88497bcca1", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_LintegralImageEqLintegralNormSqDetMul", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PMaDensChain", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegRadialWeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StChartMassCompact", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StMaDensLogPow", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRadialPrimitive", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegRadialWeight", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StStokesOnChart", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ChartMassCompact_proof_637e1cfa7406", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ComplexSets_FibreBound_proof_4038dff927b3", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionCluster_proof_477bb4961448", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOffBoundaryBound_proof_36490bd2ce50", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOffGradient_proof_81aaa98bdfc1", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_CutOff_proof_fa25535eea0a", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_NormalModelProper_proof_63b250feae60", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_MaDensChain_proof_02ae5b013220", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_MaDensLeibniz_proof_683f795c1327", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_Regular_RiemannExtensionSlices_proof_5560ddb795d4", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "P2M_GroundTheory_Heights__Heights_SheetSumMeasurable_proof_de88497bcca1", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40", "child": "ReciprocityTheory_AnalyticForms_PlurisubharmonicFunctions_LintegralImageEqLintegralNormSqDetMul", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_sheet_identity_7b656e23952e", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PChartMassCompact", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_sheet_identity_7b656e23952e", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCutOffBoundaryBound", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_RegRadialWeight_sheet_identity_7b656e23952e", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionCluster", "via": ["solution", "statement"]}

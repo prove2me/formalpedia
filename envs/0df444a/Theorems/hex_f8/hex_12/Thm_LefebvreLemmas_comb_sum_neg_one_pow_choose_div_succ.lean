@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_12.Thm_LefebvreLemmas_comb_sum_neg_one_pow_choose_div_succ
 -- name    : LefebvreLemmas.comb_sum_neg_one_pow_choose_div_succ
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:02.936758+00:00
 -- url     : https://prove2.me/theorems/f81265c2-9eda-5187-b915-1e2b0559726f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ba.Thm_GlobalTheory_ThetaDomain_exists_sec_ne_zero_of_polAt
 -- name    : GlobalTheory.ThetaDomain.exists_sec_ne_zero_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:30:10.736908+00:00
 -- url     : https://prove2.me/theorems/1eba294b-caf9-565a-908c-e342c7aebc26

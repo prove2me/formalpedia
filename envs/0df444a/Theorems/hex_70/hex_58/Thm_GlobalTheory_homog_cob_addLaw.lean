@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_58.Thm_GlobalTheory_homog_cob_addLaw
 -- name    : GlobalTheory.homog_cob_addLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:54:08.100357+00:00
 -- url     : https://prove2.me/theorems/7058003b-67f3-50c8-88ce-90d9a8885e2c

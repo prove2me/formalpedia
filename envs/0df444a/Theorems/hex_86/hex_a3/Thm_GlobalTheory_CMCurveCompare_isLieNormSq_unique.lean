@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a3.Thm_GlobalTheory_CMCurveCompare_isLieNormSq_unique
 -- name    : GlobalTheory.CMCurveCompare.isLieNormSq_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:02:44.94528+00:00
 -- url     : https://prove2.me/theorems/86a33cdb-c75b-5cbd-9dcf-ef1cd0bde8af

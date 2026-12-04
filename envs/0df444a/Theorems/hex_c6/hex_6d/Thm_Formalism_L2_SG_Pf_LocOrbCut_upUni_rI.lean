@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_Formalism_L2_SG_Pf_LocOrbCut_upUni_rI
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.upUni_rI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:04.90466+00:00
 -- url     : https://prove2.me/theorems/c66d5627-2f29-5c5e-adb3-51bdb68cec6f

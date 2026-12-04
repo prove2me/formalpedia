@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_42.Thm_GlobalTheory_T_FubiniParabolicMultiple
 -- name    : GlobalTheory.T.FubiniParabolicMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:52:07.062241+00:00
 -- url     : https://prove2.me/theorems/6d4277d5-8f6c-56ec-a3fa-91c54506bf98

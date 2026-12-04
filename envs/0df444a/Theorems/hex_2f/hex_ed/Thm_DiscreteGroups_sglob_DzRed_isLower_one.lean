@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ed.Thm_DiscreteGroups_sglob_DzRed_isLower_one
 -- name    : DiscreteGroups.sglob.DzRed.isLower_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:34.084188+00:00
 -- url     : https://prove2.me/theorems/2fedd319-ee82-56c1-b669-1b9054f9d636

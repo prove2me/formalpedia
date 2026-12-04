@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0d.Thm_GlobalTheory_RowFrame_ddIdeal_ne_bot
 -- name    : GlobalTheory.RowFrame.ddIdeal_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:48.845762+00:00
 -- url     : https://prove2.me/theorems/930de450-534b-5f8e-b464-a799f64a102f

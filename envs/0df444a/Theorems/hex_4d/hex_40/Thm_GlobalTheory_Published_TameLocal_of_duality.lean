@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_40.Thm_GlobalTheory_Published_TameLocal_of_duality
 -- name    : GlobalTheory.Published.TameLocal_of_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:42:59.009579+00:00
 -- url     : https://prove2.me/theorems/4d405e2e-7781-5f4d-bbd3-735b8c287c9b

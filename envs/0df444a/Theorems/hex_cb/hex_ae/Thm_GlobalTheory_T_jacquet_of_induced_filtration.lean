@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ae.Thm_GlobalTheory_T_jacquet_of_induced_filtration
 -- name    : GlobalTheory.T.jacquet_of_induced_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:42:57.20886+00:00
 -- url     : https://prove2.me/theorems/cbae8e83-cefb-5e8b-a726-f41af323fecc

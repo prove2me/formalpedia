@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_77.Thm_GlobalTheory_PMon_Gauss_rpow_mul_rpow_one_sub_self
 -- name    : GlobalTheory.PMon.Gauss.rpow_mul_rpow_one_sub_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:21.582488+00:00
 -- url     : https://prove2.me/theorems/cb7734df-3dce-5b30-96ca-d5904ed99c83

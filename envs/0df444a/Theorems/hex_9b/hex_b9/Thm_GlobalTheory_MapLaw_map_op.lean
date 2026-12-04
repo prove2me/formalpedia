@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b9.Thm_GlobalTheory_MapLaw_map_op
 -- name    : GlobalTheory.MapLaw.map_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:38.843392+00:00
 -- url     : https://prove2.me/theorems/9bb948ac-15fb-5fd9-8008-ab962787dacc

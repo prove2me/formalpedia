@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_17.Thm_GlobalTheory_UU_SettingConsistentExample_good_of_polAV
 -- name    : GlobalTheory.UU.SettingConsistentExample.good_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:06:13.689867+00:00
 -- url     : https://prove2.me/theorems/82170613-4054-5a6d-8328-5e0ad76a3e28

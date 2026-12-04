@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a1.Thm_GroundTheory_Automorphic_GodementJacquet_hasSum_sum_antidiagonalTuple
 -- name    : GroundTheory.Automorphic.GodementJacquet.hasSum_sum_antidiagonalTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:05:56.131996+00:00
 -- url     : https://prove2.me/theorems/a7a18173-0d60-5501-b64e-61683d799497

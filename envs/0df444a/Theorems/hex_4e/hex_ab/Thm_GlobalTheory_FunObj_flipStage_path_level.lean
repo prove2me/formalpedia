@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ab.Thm_GlobalTheory_FunObj_flipStage_path_level
 -- name    : GlobalTheory.FunObj.flipStage_path_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:41:52.154857+00:00
 -- url     : https://prove2.me/theorems/4eab3dfc-7657-5109-a43f-10480310ccc3

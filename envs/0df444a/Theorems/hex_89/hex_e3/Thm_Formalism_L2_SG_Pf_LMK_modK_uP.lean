@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e3.Thm_Formalism_L2_SG_Pf_LMK_modK_uP
 -- name    : Formalism.L2.SG.Pf.LMK.modK_uP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:31:54.451498+00:00
 -- url     : https://prove2.me/theorems/89e3391b-b413-58e0-9930-9dc2f7d17436

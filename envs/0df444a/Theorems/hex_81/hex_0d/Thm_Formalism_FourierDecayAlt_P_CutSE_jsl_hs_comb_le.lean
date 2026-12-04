@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutSE_jsl_hs_comb_le
 -- name    : Formalism.FourierDecayAlt.P.CutSE.jsl_hs_comb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:57:22.538565+00:00
 -- url     : https://prove2.me/theorems/810d4887-3360-5631-85f7-00a33651c75a

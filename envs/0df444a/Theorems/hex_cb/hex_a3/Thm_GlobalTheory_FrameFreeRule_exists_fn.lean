@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a3.Thm_GlobalTheory_FrameFreeRule_exists_fn
 -- name    : GlobalTheory.FrameFreeRule.exists_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:00:43.858004+00:00
 -- url     : https://prove2.me/theorems/cba34623-20fb-5f57-9e4b-68a6526c1cd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b8.Thm_GlobalTheory_HL_AbsGenMass_exists_wt_one
 -- name    : GlobalTheory.HL.AbsGenMass.exists_wt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:54:41.670598+00:00
 -- url     : https://prove2.me/theorems/22b85196-3278-5630-9aaa-23082bee6f5d

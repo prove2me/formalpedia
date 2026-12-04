@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_55.Thm_GlobalTheory_allClassesSt_of_landherr_of_hasseNorm
 -- name    : GlobalTheory.allClassesSt_of_landherr_of_hasseNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:38:44.820076+00:00
 -- url     : https://prove2.me/theorems/ed555050-13c4-5717-a075-2aaa74418ae2

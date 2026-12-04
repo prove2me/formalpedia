@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c6.Thm_GlobalTheory_LFCompare_mult_le
 -- name    : GlobalTheory.LFCompare.mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:52.821634+00:00
 -- url     : https://prove2.me/theorems/e7c60ec3-59fa-5072-9ac0-47cdf8016578

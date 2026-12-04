@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ca.Thm_GlobalTheory_Mem_ReadTwist_local_mem_wildAt
 -- name    : GlobalTheory.Mem.ReadTwist.local_mem_wildAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:31.224276+00:00
 -- url     : https://prove2.me/theorems/13cae73c-a2f2-5d81-9888-dbb075f165a1

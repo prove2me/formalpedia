@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f9.Thm_GlobalTheory_NormBC_isUnit_of_isUnit_norm
 -- name    : GlobalTheory.NormBC.isUnit_of_isUnit_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:57.218488+00:00
 -- url     : https://prove2.me/theorems/c8f9aa7d-ccc9-5ee1-aa7a-0d2743a17397

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_GlobalTheory_HolRead_AdExt_conjAt_unitLie
 -- name    : GlobalTheory.HolRead.AdExt.conjAt_unitLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:53:05.761351+00:00
 -- url     : https://prove2.me/theorems/786843fa-d8b4-5a4a-aafe-2acd57cfb835

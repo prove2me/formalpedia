@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_86.Thm_PositivityTheory_Pf1_CLGD_WdRestrict_phiU_zpow_res
 -- name    : PositivityTheory.Pf1.CLGD.WdRestrict.phiU_zpow_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:40:20.808123+00:00
 -- url     : https://prove2.me/theorems/f886fee7-6cd0-56a9-bf9f-344299cf3afd

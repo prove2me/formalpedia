@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6e.Thm_ReciprocityTheory_ChartRestriction_DS_fdc_step
 -- name    : ReciprocityTheory.ChartRestriction.DS.fdc_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:11:11.203354+00:00
 -- url     : https://prove2.me/theorems/926e923d-e28c-5250-af70-7fa181a0f51a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8d.Thm_P2M_GroundTheory_Heights__Theta_schwartzBruhatPoints_prodSlice_mem_162b7c40287a
 -- name    : P2M_GroundTheory_Heights__Theta_schwartzBruhatPoints_prodSlice_mem_162b7c40287a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:52:34.089558+00:00
 -- url     : https://prove2.me/theorems/c98d47a4-aca1-598f-ac50-2e0b8d0f31a4

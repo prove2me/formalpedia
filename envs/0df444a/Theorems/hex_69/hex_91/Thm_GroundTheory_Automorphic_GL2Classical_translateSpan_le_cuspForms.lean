@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_91.Thm_GroundTheory_Automorphic_GL2Classical_translateSpan_le_cuspForms
 -- name    : GroundTheory.Automorphic.GL2Classical.translateSpan_le_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:06.206584+00:00
 -- url     : https://prove2.me/theorems/69915b15-fa7d-5396-a768-fb0262acadfb

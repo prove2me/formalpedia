@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_89.Thm_GlobalTheory_PendOf_EigSpanProof_conjSum_smul
 -- name    : GlobalTheory.PendOf.EigSpanProof.conjSum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:08.874481+00:00
 -- url     : https://prove2.me/theorems/a4899916-5e01-53a4-bc6a-40c459dfa8db

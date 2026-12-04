@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_PositivityTheory_SiegelWeilFormula_kunf_map_cA_mul
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.map_cA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:23.515879+00:00
 -- url     : https://prove2.me/theorems/633c3d39-eb54-5f04-bb79-2e819668e568

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_02.Thm_GlobalTheory_Proof_PlaceExtensionValues_CoefPins_of_thPinsR
 -- name    : GlobalTheory.Proof.PlaceExtensionValues.CoefPins.of_thPinsR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:40:03.591696+00:00
 -- url     : https://prove2.me/theorems/7b024111-3e01-53e2-8657-96b7abf8970e

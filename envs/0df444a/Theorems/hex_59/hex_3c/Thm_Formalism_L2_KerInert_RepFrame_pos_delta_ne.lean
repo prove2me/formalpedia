@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3c.Thm_Formalism_L2_KerInert_RepFrame_pos_delta_ne
 -- name    : Formalism.L2.KerInert.RepFrame.pos_delta_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:37.635487+00:00
 -- url     : https://prove2.me/theorems/593cd692-82ab-5aed-9200-6ecf317ff7fa

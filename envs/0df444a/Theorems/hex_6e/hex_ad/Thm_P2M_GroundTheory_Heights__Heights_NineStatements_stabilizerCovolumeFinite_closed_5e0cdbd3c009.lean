@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ad.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_stabilizerCovolumeFinite_closed_5e0cdbd3c009
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_stabilizerCovolumeFinite_closed_5e0cdbd3c009
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:12:36.801464+00:00
 -- url     : https://prove2.me/theorems/6ead6a21-3133-5fbd-8ce6-4be5b6f44905

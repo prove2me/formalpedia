@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6e.Thm_GlobalTheory_HeckeExtend_continuous_circle_toUnits
 -- name    : GlobalTheory.HeckeExtend.continuous_circle_toUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:10.411756+00:00
 -- url     : https://prove2.me/theorems/d36e4742-71e1-5a60-ab41-856a7949c42d

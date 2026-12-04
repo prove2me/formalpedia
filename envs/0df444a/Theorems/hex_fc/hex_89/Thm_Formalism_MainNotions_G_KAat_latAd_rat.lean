@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_89.Thm_Formalism_MainNotions_G_KAat_latAd_rat
 -- name    : Formalism.MainNotions.G.KAat.latAd_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:37:55.395492+00:00
 -- url     : https://prove2.me/theorems/fc8941ad-4c0a-5dd1-8cc2-ba2457419180

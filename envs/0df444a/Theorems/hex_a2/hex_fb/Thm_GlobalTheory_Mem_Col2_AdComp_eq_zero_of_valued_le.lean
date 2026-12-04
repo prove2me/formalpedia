@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fb.Thm_GlobalTheory_Mem_Col2_AdComp_eq_zero_of_valued_le
 -- name    : GlobalTheory.Mem.Col2.AdComp.eq_zero_of_valued_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:48.783768+00:00
 -- url     : https://prove2.me/theorems/a2fb5bd6-4840-523b-9832-500025ab7eb0

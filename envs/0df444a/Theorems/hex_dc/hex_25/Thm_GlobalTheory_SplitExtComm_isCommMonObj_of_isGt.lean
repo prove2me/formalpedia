@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_25.Thm_GlobalTheory_SplitExtComm_isCommMonObj_of_isGt
 -- name    : GlobalTheory.SplitExtComm.isCommMonObj_of_isGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T15:54:47.464416+00:00
 -- url     : https://prove2.me/theorems/dc254d3d-ffb2-4c33-a5fd-cb94de6771da

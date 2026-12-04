@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_GlobalTheory_T_exists_homogeneousPolynomial_volume_pullback_combinations
 -- name    : GlobalTheory.T.exists_homogeneousPolynomial_volume_pullback_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:36.485443+00:00
 -- url     : https://prove2.me/theorems/b0edbc25-fb1e-5837-98d9-ced2d92f2c52

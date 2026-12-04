@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b6.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemO_eO_equiv
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemO.eO_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:35.999398+00:00
 -- url     : https://prove2.me/theorems/adb6037f-6488-5ae0-940d-acfff7e64edd

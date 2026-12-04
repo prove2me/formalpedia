@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_64.Thm_GlobalTheory_HolDict_ShortVec_exists_rat_vec
 -- name    : GlobalTheory.HolDict.ShortVec.exists_rat_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:14.131592+00:00
 -- url     : https://prove2.me/theorems/196436e7-9215-5b64-b658-00750bf3089c

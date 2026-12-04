@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_da.Thm_GroundTheory_PAdicHodge_WittTilt_exists_lower_bound
 -- name    : GroundTheory.PAdicHodge.WittTilt.exists_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:08:56.146197+00:00
 -- url     : https://prove2.me/theorems/bcda4367-d0b3-428c-b991-052d47bca759

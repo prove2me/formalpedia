@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for AvramDividend.Classical.avram_jump6_B_original_natural_ruinclock_strong_ito_component_witness
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-20T08:03:39.767654+00:00
 -- url     : https://prove2.me/submissions/e19d15c9-37fb-436d-a0d1-d98e5ce988f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_72.hex_ad.Thm_AvramDividend_Classical_avram_sweep16_20261106_original_right_payment_secant_from_gradient

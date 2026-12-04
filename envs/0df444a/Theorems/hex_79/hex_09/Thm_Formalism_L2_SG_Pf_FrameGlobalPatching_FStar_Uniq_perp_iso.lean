@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_09.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_perp_iso
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.perp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:18:22.496488+00:00
 -- url     : https://prove2.me/theorems/790926b8-83f1-518f-8b53-4fb86f7c0daa

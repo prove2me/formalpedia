@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3f.Thm_GlobalTheory_OnePlaceRead_constantCoeff_psubst
 -- name    : GlobalTheory.OnePlaceRead.constantCoeff_psubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:48:02.502988+00:00
 -- url     : https://prove2.me/theorems/df3fc6fb-38f7-5800-a343-a700b182f3bf

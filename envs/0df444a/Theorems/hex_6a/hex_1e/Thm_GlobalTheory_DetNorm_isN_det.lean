@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1e.Thm_GlobalTheory_DetNorm_isN_det
 -- name    : GlobalTheory.DetNorm.isN_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:17:38.744759+00:00
 -- url     : https://prove2.me/theorems/6a1e492e-dc18-52ef-beab-9b0302fefb04

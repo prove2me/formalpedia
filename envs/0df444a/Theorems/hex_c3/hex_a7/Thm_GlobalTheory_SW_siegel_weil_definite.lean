@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a7.Thm_GlobalTheory_SW_siegel_weil_definite
 -- name    : GlobalTheory.SW.siegel_weil_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:46:31.561056+00:00
 -- url     : https://prove2.me/theorems/c3a74c8a-5663-4e26-aeeb-2ce22c2d9707

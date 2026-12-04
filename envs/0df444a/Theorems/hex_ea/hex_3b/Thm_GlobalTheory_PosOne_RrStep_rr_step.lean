@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_GlobalTheory_PosOne_RrStep_rr_step
 -- name    : GlobalTheory.PosOne.RrStep.rr_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:54:35.360478+00:00
 -- url     : https://prove2.me/theorems/ea3b28c7-8f47-5f57-8c9e-2d82a6344b72

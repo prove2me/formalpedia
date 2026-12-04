@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_24.Thm_GlobalTheory_Pst_local_of_isModel
 -- name    : GlobalTheory.Pst.local_of_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:33:29.330203+00:00
 -- url     : https://prove2.me/theorems/5024a5a0-309c-5668-b695-bd8f0faf2130

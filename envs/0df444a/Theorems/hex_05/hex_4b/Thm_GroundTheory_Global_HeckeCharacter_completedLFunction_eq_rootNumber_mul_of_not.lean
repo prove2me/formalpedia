@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_GroundTheory_Global_HeckeCharacter_completedLFunction_eq_rootNumber_mul_of_not
 -- name    : GroundTheory.Global.HeckeCharacter.completedLFunction_eq_rootNumber_mul_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:40:11.094548+00:00
 -- url     : https://prove2.me/theorems/054b1445-322e-5163-868e-cc77ebee0513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5f.Thm_GlobalTheory_HWL_EtMod_span_phi
 -- name    : GlobalTheory.HWL.EtMod.span_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:27:04.071695+00:00
 -- url     : https://prove2.me/theorems/1f5fb585-4c80-58de-ab73-b3f94b6a9b64

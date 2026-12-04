@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_69.Thm_GlobalTheory_AnReadModel_levi_sq
 -- name    : GlobalTheory.AnReadModel.levi_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:43.762353+00:00
 -- url     : https://prove2.me/theorems/4469fdba-c076-51a3-a1d3-218f0f2404c8

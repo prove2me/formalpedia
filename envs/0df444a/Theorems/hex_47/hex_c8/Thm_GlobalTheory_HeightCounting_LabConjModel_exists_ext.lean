@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_GlobalTheory_HeightCounting_LabConjModel_exists_ext
 -- name    : GlobalTheory.HeightCounting.LabConjModel.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:38.209479+00:00
 -- url     : https://prove2.me/theorems/47c819e2-f3ed-5670-a810-8d21883d1b5b

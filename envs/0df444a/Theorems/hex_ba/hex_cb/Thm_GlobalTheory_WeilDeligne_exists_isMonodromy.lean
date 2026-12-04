@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cb.Thm_GlobalTheory_WeilDeligne_exists_isMonodromy
 -- name    : GlobalTheory.WeilDeligne.exists_isMonodromy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:02.517855+00:00
 -- url     : https://prove2.me/theorems/bacb6e68-82a1-580d-a073-286def8c9c2e

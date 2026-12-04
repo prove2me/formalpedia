@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c0.Thm_PositivityTheory_RgJS_LocalizationEmbedding_diag
 -- name    : PositivityTheory.RgJS.LocalizationEmbedding.diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:03.70001+00:00
 -- url     : https://prove2.me/theorems/30c02c88-ba8b-5b51-a051-43da98385f7c

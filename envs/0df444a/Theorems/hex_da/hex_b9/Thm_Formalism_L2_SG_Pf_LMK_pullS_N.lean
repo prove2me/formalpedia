@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b9.Thm_Formalism_L2_SG_Pf_LMK_pullS_N
 -- name    : Formalism.L2.SG.Pf.LMK.pullS_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:58.91743+00:00
 -- url     : https://prove2.me/theorems/dab9bbda-be9d-506b-90ae-bd224a2c1399

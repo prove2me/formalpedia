@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2d.Thm_GlobalTheory_NL_WCont_Bded_phi_pow
 -- name    : GlobalTheory.NL.WCont.Bded.phi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:31.621186+00:00
 -- url     : https://prove2.me/theorems/4f2d5618-3edc-58a3-bcb0-c521a8dba29d

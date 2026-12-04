@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b5.Thm_ReciprocityTheory_ChartRestriction_DS_fdc_cd
 -- name    : ReciprocityTheory.ChartRestriction.DS.fdc_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T17:12:05.289164+00:00
 -- url     : https://prove2.me/theorems/45b5dec3-7625-5be8-9c56-48a042747394

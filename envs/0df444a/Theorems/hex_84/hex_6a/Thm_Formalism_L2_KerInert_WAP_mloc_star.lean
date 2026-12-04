@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6a.Thm_Formalism_L2_KerInert_WAP_mloc_star
 -- name    : Formalism.L2.KerInert.WAP.mloc_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:57.069731+00:00
 -- url     : https://prove2.me/theorems/846af989-b5b7-5c7e-9d37-65bb0bfb751d

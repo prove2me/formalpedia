@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_39.Thm_GlobalTheory_HL_LocGenMass_mass_class_eq_weight_count
 -- name    : GlobalTheory.HL.LocGenMass.mass_class_eq_weight_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:52.115127+00:00
 -- url     : https://prove2.me/theorems/d239bd5c-0379-5728-9b34-ff4ddf91dc74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3b.Thm_GlobalTheory_CharacterFunction_isLev_psiTie
 -- name    : GlobalTheory.CharacterFunction.isLev_psiTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:11:17.968104+00:00
 -- url     : https://prove2.me/theorems/423b62bb-0fab-5052-864d-e3a9a19e38d7

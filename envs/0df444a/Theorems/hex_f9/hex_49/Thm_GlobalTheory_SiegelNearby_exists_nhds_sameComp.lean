@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_49.Thm_GlobalTheory_SiegelNearby_exists_nhds_sameComp
 -- name    : GlobalTheory.SiegelNearby.exists_nhds_sameComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:16.42986+00:00
 -- url     : https://prove2.me/theorems/f9494def-e3f2-503e-997c-7068fefe0012

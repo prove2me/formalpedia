@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_slope_formula_of_character_finite
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.slope_formula_of_character_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:00:27.682175+00:00
 -- url     : https://prove2.me/theorems/dcf5253f-5653-5f9f-be7d-7a5562064c2e

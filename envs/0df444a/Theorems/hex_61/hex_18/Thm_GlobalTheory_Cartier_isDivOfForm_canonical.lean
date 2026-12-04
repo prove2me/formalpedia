@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_18.Thm_GlobalTheory_Cartier_isDivOfForm_canonical
 -- name    : GlobalTheory.Cartier.isDivOfForm_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:28:15.377058+00:00
 -- url     : https://prove2.me/theorems/611844ae-5038-5a31-903f-5ef99711134e

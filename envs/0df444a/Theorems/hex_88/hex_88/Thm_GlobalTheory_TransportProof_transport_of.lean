@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_88.Thm_GlobalTheory_TransportProof_transport_of
 -- name    : GlobalTheory.TransportProof.transport_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:33.438378+00:00
 -- url     : https://prove2.me/theorems/8888e51e-2ccb-5a78-a4c3-9f19df3aea0a

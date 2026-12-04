@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_86.Thm_GlobalTheory_Pst_IsModel_isPotCrysAt_iff
 -- name    : GlobalTheory.Pst.IsModel.isPotCrysAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:17:58.120898+00:00
 -- url     : https://prove2.me/theorems/4686750b-4a69-5dba-bf70-199e255ed27a

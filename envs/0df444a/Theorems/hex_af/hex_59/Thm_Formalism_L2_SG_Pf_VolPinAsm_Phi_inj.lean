@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_59.Thm_Formalism_L2_SG_Pf_VolPinAsm_Phi_inj
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.Phi_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:35.805792+00:00
 -- url     : https://prove2.me/theorems/af59d8bb-29d4-5d4a-bc2a-154aaaab972b

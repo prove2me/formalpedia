@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5e.Thm_GlobalTheory_HostImage_host_image_mem
 -- name    : GlobalTheory.HostImage.host_image_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:57.462513+00:00
 -- url     : https://prove2.me/theorems/515efeb9-e1f2-512b-b865-0afbd9aad4d8

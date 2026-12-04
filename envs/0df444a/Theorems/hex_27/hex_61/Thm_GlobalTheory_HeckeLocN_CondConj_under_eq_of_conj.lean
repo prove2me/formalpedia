@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_61.Thm_GlobalTheory_HeckeLocN_CondConj_under_eq_of_conj
 -- name    : GlobalTheory.HeckeLocN.CondConj.under_eq_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:54.128851+00:00
 -- url     : https://prove2.me/theorems/2761e9ca-e82a-5507-9ab0-46a0f5d11574

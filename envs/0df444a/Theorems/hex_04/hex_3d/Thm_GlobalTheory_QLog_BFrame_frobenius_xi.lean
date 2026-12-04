@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3d.Thm_GlobalTheory_QLog_BFrame_frobenius_xi
 -- name    : GlobalTheory.QLog.BFrame.frobenius_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:09.066972+00:00
 -- url     : https://prove2.me/theorems/043d8d52-96ee-57ad-9bd9-3ae2892637e9

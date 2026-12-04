@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_89.Thm_GlobalTheory_LamT_evalFr_mul_tri
 -- name    : GlobalTheory.LamT.evalFr_mul_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:07.175478+00:00
 -- url     : https://prove2.me/theorems/f989bf9f-10fe-5e9b-9e9d-fb3b5ac56b99

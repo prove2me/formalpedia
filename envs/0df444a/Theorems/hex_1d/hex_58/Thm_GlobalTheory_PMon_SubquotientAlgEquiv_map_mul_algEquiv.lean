@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_58.Thm_GlobalTheory_PMon_SubquotientAlgEquiv_map_mul_algEquiv
 -- name    : GlobalTheory.PMon.SubquotientAlgEquiv.map_mul_algEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:29.856394+00:00
 -- url     : https://prove2.me/theorems/1d58e0e6-5520-5413-8df4-bdcbcc67c957

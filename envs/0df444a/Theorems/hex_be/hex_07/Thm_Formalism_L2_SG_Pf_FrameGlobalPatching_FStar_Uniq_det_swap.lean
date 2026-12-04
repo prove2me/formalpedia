@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_07.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_det_swap
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.det_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:57.253914+00:00
 -- url     : https://prove2.me/theorems/be071408-f8bd-58ae-a5fe-f86fd8e01a0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fa.Thm_GlobalTheory_LBReductions_triv_of_levels
 -- name    : GlobalTheory.LBReductions.triv_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:29.464144+00:00
 -- url     : https://prove2.me/theorems/5afaf79d-0d8e-596d-9391-b8a487fc53f2

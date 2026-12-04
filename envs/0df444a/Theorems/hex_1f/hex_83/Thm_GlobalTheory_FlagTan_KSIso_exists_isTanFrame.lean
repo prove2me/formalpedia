@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_83.Thm_GlobalTheory_FlagTan_KSIso_exists_isTanFrame
 -- name    : GlobalTheory.FlagTan.KSIso.exists_isTanFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:12:18.467641+00:00
 -- url     : https://prove2.me/theorems/1f83ca9e-7402-5f63-b8dd-f5c2079eb1a2

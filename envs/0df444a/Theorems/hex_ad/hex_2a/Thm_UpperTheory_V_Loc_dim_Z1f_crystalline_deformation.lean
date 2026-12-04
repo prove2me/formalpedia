@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2a.Thm_UpperTheory_V_Loc_dim_Z1f_crystalline_deformation
 -- name    : UpperTheory.V.Loc.dim_Z1f_crystalline_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:18.029385+00:00
 -- url     : https://prove2.me/theorems/ad2aa637-3772-580e-b48d-4eb5be2dd0b0

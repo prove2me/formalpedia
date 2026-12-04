@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0c.Thm_GlobalTheory_HkKs_baseChange_inj
 -- name    : GlobalTheory.HkKs.baseChange_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:25.360303+00:00
 -- url     : https://prove2.me/theorems/330c3026-ebf2-5a14-b2f8-0f41bcf9cb2c

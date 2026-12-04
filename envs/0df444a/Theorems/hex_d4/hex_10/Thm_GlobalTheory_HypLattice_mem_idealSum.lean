@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_10.Thm_GlobalTheory_HypLattice_mem_idealSum
 -- name    : GlobalTheory.HypLattice.mem_idealSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:27.858733+00:00
 -- url     : https://prove2.me/theorems/d410c445-c3f4-56cf-b1db-9dc3d7b95b85

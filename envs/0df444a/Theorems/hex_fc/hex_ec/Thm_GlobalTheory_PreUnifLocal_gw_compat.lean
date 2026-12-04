@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ec.Thm_GlobalTheory_PreUnifLocal_gw_compat
 -- name    : GlobalTheory.PreUnifLocal.gw_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:27:18.58031+00:00
 -- url     : https://prove2.me/theorems/fcec55d7-7cf8-5ddc-9799-c4245b1899b8

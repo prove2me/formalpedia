@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_p4_f4_mixed_gaussian_jump_top_cap_ennreal_expected_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T06:23:36.290713+00:00
 -- url     : https://prove2.me/submissions/76e2c881-8119-4c8c-88bb-76f6171a7251
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Theorems.hex_3e.hex_bf.Thm_AvramDividend_Classical_avram_p4_f4_mixed_gaussian_jump_positive_clock_weighted_budget

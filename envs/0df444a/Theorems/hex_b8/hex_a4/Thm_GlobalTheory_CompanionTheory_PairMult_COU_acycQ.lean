@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a4.Thm_GlobalTheory_CompanionTheory_PairMult_COU_acycQ
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.acycQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:07:32.785614+00:00
 -- url     : https://prove2.me/theorems/b8a46be2-900f-527f-8e3a-cf2ff61ba8b0

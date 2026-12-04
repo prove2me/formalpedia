@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_82.Thm_Formalism_L2_GenusGluing_Gen_unitNearOne_holds
 -- name    : Formalism.L2.GenusGluing.Gen.unitNearOne_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:50.256639+00:00
 -- url     : https://prove2.me/theorems/558279aa-450c-5e4e-aef8-1bae1f457da8

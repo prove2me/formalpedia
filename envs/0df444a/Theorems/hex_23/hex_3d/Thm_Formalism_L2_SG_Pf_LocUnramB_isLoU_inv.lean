@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3d.Thm_Formalism_L2_SG_Pf_LocUnramB_isLoU_inv
 -- name    : Formalism.L2.SG.Pf.LocUnramB.isLoU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:41:45.455827+00:00
 -- url     : https://prove2.me/theorems/233dd0ed-3eeb-50b0-893f-b63e5dc407e6

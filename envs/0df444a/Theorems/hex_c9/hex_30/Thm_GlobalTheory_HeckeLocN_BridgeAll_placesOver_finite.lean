@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_30.Thm_GlobalTheory_HeckeLocN_BridgeAll_placesOver_finite
 -- name    : GlobalTheory.HeckeLocN.BridgeAll.placesOver_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:58.800147+00:00
 -- url     : https://prove2.me/theorems/c9309eb5-0d02-5ef1-b8d2-18a5626ea92c

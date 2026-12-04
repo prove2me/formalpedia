@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_99.Thm_GlobalTheory_QLog_map_sum_smul
 -- name    : GlobalTheory.QLog.map_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:20.90127+00:00
 -- url     : https://prove2.me/theorems/5099b57e-6220-59c4-b42b-ded69563e862

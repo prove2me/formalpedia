@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_71.Thm_GlobalTheory_ThetaSignLat_psi_fin_rat
 -- name    : GlobalTheory.ThetaSignLat.psi_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:45:09.529577+00:00
 -- url     : https://prove2.me/theorems/f771683b-2106-534d-8122-3dac6f744a64

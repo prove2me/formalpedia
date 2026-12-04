@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_11.Thm_GlobalTheory_BKReal_PiSys_gal_teich
 -- name    : GlobalTheory.BKReal.PiSys.gal_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:49:17.622496+00:00
 -- url     : https://prove2.me/theorems/4e118cc1-9e33-596a-903b-b09124124237

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ec.Thm_GlobalTheory_Mem_Col2_CurveLat_mem_lamOf_top
 -- name    : GlobalTheory.Mem.Col2.CurveLat.mem_lamOf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:20:14.799486+00:00
 -- url     : https://prove2.me/theorems/f0ec33e4-e41b-5218-bade-cf5a0e976b5d

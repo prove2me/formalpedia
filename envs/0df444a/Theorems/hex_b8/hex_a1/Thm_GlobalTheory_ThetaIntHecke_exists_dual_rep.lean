@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a1.Thm_GlobalTheory_ThetaIntHecke_exists_dual_rep
 -- name    : GlobalTheory.ThetaIntHecke.exists_dual_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:25:18.643148+00:00
 -- url     : https://prove2.me/theorems/b8a1e349-5e73-5550-93a2-23f9ac7d6d8f

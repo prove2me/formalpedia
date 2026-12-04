@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_60.Thm_GlobalTheory_Proof_ModelAtPrimeToLevel_modelAtBare_iff
 -- name    : GlobalTheory.Proof.ModelAtPrimeToLevel.modelAtBare_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:15.995624+00:00
 -- url     : https://prove2.me/theorems/ed60e9ac-bd1f-5610-b213-3ded51164e45

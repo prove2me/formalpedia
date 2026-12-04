@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_01.Thm_PositivityTheory_Rg_Rs_killPoly_holds
 -- name    : PositivityTheory.Rg.Rs.killPoly_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:55:51.201372+00:00
 -- url     : https://prove2.me/theorems/a5010b1a-276a-5f95-866d-277ef611a9b4

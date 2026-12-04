@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5d.Thm_GlobalTheory_Mem_DiagSp_spacesNorm_T
 -- name    : GlobalTheory.Mem.DiagSp.spacesNorm_T
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:02.362899+00:00
 -- url     : https://prove2.me/theorems/a85d4f0a-f27a-57b5-bfb1-1bc7fa79435f

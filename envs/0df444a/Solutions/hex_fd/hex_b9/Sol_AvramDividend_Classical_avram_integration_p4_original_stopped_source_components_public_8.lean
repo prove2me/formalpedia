@@ -1,10 +1,8 @@
 -- Prove2me | solution 8 for AvramDividend.Classical.avram_integration_p4_original_stopped_source_components_public
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T08:41:06.988028+00:00
 -- url     : https://prove2.me/submissions/4a6bb5af-7497-406f-a149-6896f6e04853
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Theorems.hex_fa.hex_70.Thm_AvramDividend_Classical_avram_p4_f5_original_stopped_fatou_localisation_certificate

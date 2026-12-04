@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6e.Thm_GlobalTheory_HWL_EtMem_mem_range
 -- name    : GlobalTheory.HWL.EtMem.mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:50:55.927673+00:00
 -- url     : https://prove2.me/theorems/cd6e217d-8c5a-5524-9f1a-69ecb6698e2c

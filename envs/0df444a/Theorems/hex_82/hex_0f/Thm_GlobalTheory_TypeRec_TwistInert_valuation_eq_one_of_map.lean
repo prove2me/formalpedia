@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0f.Thm_GlobalTheory_TypeRec_TwistInert_valuation_eq_one_of_map
 -- name    : GlobalTheory.TypeRec.TwistInert.valuation_eq_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:42:24.982805+00:00
 -- url     : https://prove2.me/theorems/820f5f86-103a-555a-8291-8616d0898e58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_08.Thm_GlobalTheory_EntryBridge_omPhi_one
 -- name    : GlobalTheory.EntryBridge.omPhi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:40:14.767899+00:00
 -- url     : https://prove2.me/theorems/c708f493-b4ca-58c7-b4fb-5ab5430014a9

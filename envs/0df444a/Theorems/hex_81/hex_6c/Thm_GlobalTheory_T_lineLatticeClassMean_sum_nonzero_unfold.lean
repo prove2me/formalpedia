@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6c.Thm_GlobalTheory_T_lineLatticeClassMean_sum_nonzero_unfold
 -- name    : GlobalTheory.T.lineLatticeClassMean_sum_nonzero_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:34.764284+00:00
 -- url     : https://prove2.me/theorems/816c39a9-81ad-5303-bf67-05453f65564a

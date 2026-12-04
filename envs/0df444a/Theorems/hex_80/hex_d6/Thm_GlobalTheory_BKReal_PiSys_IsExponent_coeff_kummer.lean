@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d6.Thm_GlobalTheory_BKReal_PiSys_IsExponent_coeff_kummer
 -- name    : GlobalTheory.BKReal.PiSys.IsExponent.coeff_kummer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:39:02.506634+00:00
 -- url     : https://prove2.me/theorems/80d6e869-05cc-5441-8064-1d2084d39a8f

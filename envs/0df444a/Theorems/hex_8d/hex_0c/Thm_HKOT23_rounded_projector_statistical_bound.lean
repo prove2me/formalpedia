@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0c.Thm_HKOT23_rounded_projector_statistical_bound
 -- name    : HKOT23.rounded_projector_statistical_bound
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T23:53:06.958235+00:00
 -- url     : https://prove2.me/theorems/8d0cd2a3-e305-537f-a9f5-16ad5007b2fe

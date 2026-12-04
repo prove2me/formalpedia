@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_29.Thm_GlobalTheory_AdIsom_isBasisAt_lat
 -- name    : GlobalTheory.AdIsom.isBasisAt_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:15.845788+00:00
 -- url     : https://prove2.me/theorems/f6297597-4716-5044-aeb6-fa45117c59b5

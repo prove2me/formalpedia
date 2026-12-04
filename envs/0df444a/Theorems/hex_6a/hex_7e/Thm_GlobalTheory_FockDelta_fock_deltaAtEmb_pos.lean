@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7e.Thm_GlobalTheory_FockDelta_fock_deltaAtEmb_pos
 -- name    : GlobalTheory.FockDelta.fock_deltaAtEmb_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:51:24.481487+00:00
 -- url     : https://prove2.me/theorems/6a7ec4bd-5c7f-599b-bca8-935ccd367b9e

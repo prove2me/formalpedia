@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_50.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_lintegral_three_comap
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.lintegral_three_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:56.293591+00:00
 -- url     : https://prove2.me/theorems/2d50720a-1aba-5dca-a4fa-c58069216b80

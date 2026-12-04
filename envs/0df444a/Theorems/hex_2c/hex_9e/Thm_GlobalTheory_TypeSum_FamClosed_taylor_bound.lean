@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9e.Thm_GlobalTheory_TypeSum_FamClosed_taylor_bound
 -- name    : GlobalTheory.TypeSum.FamClosed.taylor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:26:05.885007+00:00
 -- url     : https://prove2.me/theorems/2c9e2ac7-3f31-587b-9aa5-7dc27669eef6

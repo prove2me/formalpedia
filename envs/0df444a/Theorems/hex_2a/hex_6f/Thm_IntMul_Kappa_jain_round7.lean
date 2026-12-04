@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6f.Thm_IntMul_Kappa_jain_round7
 -- name    : IntMul.Kappa.jain_round7
--- status  : Open
+-- status  : Proved
 -- author  : @avi
 -- created : 2026-10-09T02:16:38.180368+00:00
 -- url     : https://prove2.me/theorems/2a6f671f-d2e8-4d0c-ac71-175f8e055072

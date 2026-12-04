@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f8.Thm_Formalism_L2_SG_Pf_LMK_isOut_outS
 -- name    : Formalism.L2.SG.Pf.LMK.isOut_outS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:27:57.918676+00:00
 -- url     : https://prove2.me/theorems/9af83284-6191-5704-a572-c4e62224c146

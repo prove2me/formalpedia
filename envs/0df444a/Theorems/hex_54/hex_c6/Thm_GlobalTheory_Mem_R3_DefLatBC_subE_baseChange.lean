@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c6.Thm_GlobalTheory_Mem_R3_DefLatBC_subE_baseChange
 -- name    : GlobalTheory.Mem.R3.DefLatBC.subE_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:19.104749+00:00
 -- url     : https://prove2.me/theorems/54c6e8d3-50d3-5cd9-a0fd-687a6300b2c2

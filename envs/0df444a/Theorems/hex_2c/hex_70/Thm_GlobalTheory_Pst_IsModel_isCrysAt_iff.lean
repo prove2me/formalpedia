@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_70.Thm_GlobalTheory_Pst_IsModel_isCrysAt_iff
 -- name    : GlobalTheory.Pst.IsModel.isCrysAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:21:54.181509+00:00
 -- url     : https://prove2.me/theorems/2c70bf75-cda2-5821-ac5c-35482ea5d9db

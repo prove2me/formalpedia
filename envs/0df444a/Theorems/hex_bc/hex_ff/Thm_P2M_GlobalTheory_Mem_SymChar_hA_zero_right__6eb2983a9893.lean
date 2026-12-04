@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ff.Thm_P2M_GlobalTheory_Mem_SymChar_hA_zero_right__6eb2983a9893
 -- name    : P2M_GlobalTheory_Mem_SymChar_hA_zero_right__6eb2983a9893
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:42.197489+00:00
 -- url     : https://prove2.me/theorems/bcffdddd-a5b1-5787-8976-3bea15b10609

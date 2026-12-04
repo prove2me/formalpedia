@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3e.Thm_GlobalTheory_JetBlock_dominance
 -- name    : GlobalTheory.JetBlock.dominance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:50.156021+00:00
 -- url     : https://prove2.me/theorems/2f3ea5d2-c40a-5b94-ac32-31819286053c

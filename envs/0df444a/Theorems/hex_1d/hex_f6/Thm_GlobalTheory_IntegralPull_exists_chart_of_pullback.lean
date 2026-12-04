@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f6.Thm_GlobalTheory_IntegralPull_exists_chart_of_pullback
 -- name    : GlobalTheory.IntegralPull.exists_chart_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:26:16.519704+00:00
 -- url     : https://prove2.me/theorems/1df63fce-0faa-5517-86c4-162a8e556f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_66.Thm_GlobalTheory_HkLie_combT_image
 -- name    : GlobalTheory.HkLie.combT_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:29:24.208479+00:00
 -- url     : https://prove2.me/theorems/7366bbe5-23de-5c08-832b-4a859931561f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_eb.Thm_GlobalTheory_MomT_CosetBar_exp_int
 -- name    : GlobalTheory.MomT.CosetBar.exp_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:04.548688+00:00
 -- url     : https://prove2.me/theorems/5feb60a0-f575-5d70-a0c7-6c17ad24e181

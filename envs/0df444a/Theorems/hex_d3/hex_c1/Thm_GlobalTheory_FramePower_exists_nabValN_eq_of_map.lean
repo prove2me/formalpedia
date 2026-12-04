@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c1.Thm_GlobalTheory_FramePower_exists_nabValN_eq_of_map
 -- name    : GlobalTheory.FramePower.exists_nabValN_eq_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:00:06.032301+00:00
 -- url     : https://prove2.me/theorems/d3c1fc67-d946-51b7-9755-b7e3c1d05578

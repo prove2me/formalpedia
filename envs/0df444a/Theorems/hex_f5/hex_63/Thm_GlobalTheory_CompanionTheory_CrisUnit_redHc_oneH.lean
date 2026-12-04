@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_GlobalTheory_CompanionTheory_CrisUnit_redHc_oneH
 -- name    : GlobalTheory.CompanionTheory.CrisUnit.redHc_oneH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:10.852924+00:00
 -- url     : https://prove2.me/theorems/f5634a3b-bc8c-5851-97d9-14091c447942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_67.Thm_Formalism_L2_SG_Pf_VolPinAsm_conjW_blk
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.conjW_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:28:32.459923+00:00
 -- url     : https://prove2.me/theorems/536751fa-8aa9-57f4-8b62-d0eb65844e8c

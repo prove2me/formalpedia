@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e8.Thm_GlobalTheory_PMon_mem_S0_of_sum_eq
 -- name    : GlobalTheory.PMon.mem_S0_of_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:33.03071+00:00
 -- url     : https://prove2.me/theorems/12e8c2c7-fbf4-5c65-8ab6-804a65f003c7

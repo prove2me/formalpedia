@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4a.Thm_Formalism_IndefR_Links_base_lifts_package_of_primitive_links
 -- name    : Formalism.IndefR.Links.base_lifts_package_of_primitive_links
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:16:28.487955+00:00
 -- url     : https://prove2.me/theorems/ee4a733b-ab7c-5492-8279-ce410eef0990

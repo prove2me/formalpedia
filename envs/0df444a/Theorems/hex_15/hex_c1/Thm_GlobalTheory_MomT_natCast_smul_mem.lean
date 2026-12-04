@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c1.Thm_GlobalTheory_MomT_natCast_smul_mem
 -- name    : GlobalTheory.MomT.natCast_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:26.675958+00:00
 -- url     : https://prove2.me/theorems/15c180fa-6a3a-5413-bd40-4ab8189bd7d0

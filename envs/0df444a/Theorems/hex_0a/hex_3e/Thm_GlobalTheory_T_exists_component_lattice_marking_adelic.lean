@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3e.Thm_GlobalTheory_T_exists_component_lattice_marking_adelic
 -- name    : GlobalTheory.T.exists_component_lattice_marking_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:53.106668+00:00
 -- url     : https://prove2.me/theorems/0a3ebdf1-6729-5f6d-9293-f34a108a2721

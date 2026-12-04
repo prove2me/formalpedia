@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c1.Thm_GlobalTheory_PerfdLat_frobenius_quot_T
 -- name    : GlobalTheory.PerfdLat.frobenius_quot_T
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:32:04.872012+00:00
 -- url     : https://prove2.me/theorems/2cc1ae7d-ee96-5099-946d-9f432de28ef1

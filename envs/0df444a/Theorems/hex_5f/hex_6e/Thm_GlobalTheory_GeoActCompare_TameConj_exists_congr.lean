@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_6e.Thm_GlobalTheory_GeoActCompare_TameConj_exists_congr
 -- name    : GlobalTheory.GeoActCompare.TameConj.exists_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:35.693528+00:00
 -- url     : https://prove2.me/theorems/5f6e4c98-2a30-5e4a-ae34-28e2b686d694

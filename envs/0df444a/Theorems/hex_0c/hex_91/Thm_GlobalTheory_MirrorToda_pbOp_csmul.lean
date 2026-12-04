@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_91.Thm_GlobalTheory_MirrorToda_pbOp_csmul
 -- name    : GlobalTheory.MirrorToda.pbOp_csmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:55.657427+00:00
 -- url     : https://prove2.me/theorems/0c9168d8-013f-55b4-afb1-6a3a9bfb3fea

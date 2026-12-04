@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d6.Thm_GlobalTheory_HookDiagram_hookProd_eq_of_mem
 -- name    : GlobalTheory.HookDiagram.hookProd_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:09.911577+00:00
 -- url     : https://prove2.me/theorems/73d62b15-1644-5664-9ecf-75836deeab71

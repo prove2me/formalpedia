@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.LN.ega_of_laws
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T09:13:06.281592+00:00
+-- url     : https://prove2.me/submissions/d5a3c782-12ee-4f3c-8ca8-df5ba5ac4fda
+
+import Mathlib
+import Definitions.hex_66.hex_5a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys
+import Definitions.hex_6e.hex_57.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_81.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul
+import Definitions.hex_96.hex_31.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU
+import Definitions.hex_5e.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf
+import Definitions.hex_11.hex_c8.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_MorAlgSt
+import Definitions.hex_62.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_CompatibleLineBundlesFormalThickeningStatement
+import Definitions.hex_0b.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniqueHomOfThickeningsStatement
+import Definitions.hex_97.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSectionPrimitiveBundleTranslateLocalRingStatement
+import Definitions.hex_b3.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniqueSec
+import Definitions.hex_98.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_EgaBundleFromLaws
+import Theorems.hex_15.hex_46.Thm_GlobalTheory_SecAlg_existsUnique_sec
+import Theorems.hex_b4.hex_37.Thm_GlobalTheory_T_compatible_line_bundles_formal_thickening
+import Theorems.hex_ca.hex_e7.Thm_GlobalTheory_T_exists_section_primitiveBundle_translate_localRing
+import Theorems.hex_1b.hex_50.Thm_P2M_GlobalTheory_T_existsUnique_hom_of_thickenings__df702b68e83d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.LN
+namespace GlobalTheory.LN
+theorem _root_.solution : Laws → Laws2 → Ega := fun h₁ h₂ =>
+  ⟨GlobalTheory.T.compatible_line_bundles_formal_thickening h₁ h₂, GlobalTheory.T.existsUnique_hom_of_thickenings' h₁ h₂, GlobalTheory.SecAlg.existsUnique_sec, GlobalTheory.T.exists_section_primitiveBundle_translate_localRing h₁ h₂⟩
+end GlobalTheory.LN

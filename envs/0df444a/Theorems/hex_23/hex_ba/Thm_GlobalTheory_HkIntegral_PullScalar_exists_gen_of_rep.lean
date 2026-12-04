@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ba.Thm_GlobalTheory_HkIntegral_PullScalar_exists_gen_of_rep
 -- name    : GlobalTheory.HkIntegral.PullScalar.exists_gen_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:30.8972+00:00
 -- url     : https://prove2.me/theorems/23ba3021-9dcd-5ad1-9e26-3f4e0c3032d8

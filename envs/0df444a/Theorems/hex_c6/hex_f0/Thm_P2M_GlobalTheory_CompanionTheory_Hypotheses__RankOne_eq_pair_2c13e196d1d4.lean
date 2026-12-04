@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f0.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_eq_pair_2c13e196d1d4
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__RankOne_eq_pair_2c13e196d1d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:17.508484+00:00
 -- url     : https://prove2.me/theorems/c6f05a19-562d-5ee7-b3c5-4bfea505d2d2

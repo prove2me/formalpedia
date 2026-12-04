@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_51.Thm_LefebvreLemmas_alg_normal_order_two_central
 -- name    : LefebvreLemmas.alg_normal_order_two_central
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.298359+00:00
 -- url     : https://prove2.me/theorems/965133e8-3e6e-5a30-91b3-dc76b8c11bd1

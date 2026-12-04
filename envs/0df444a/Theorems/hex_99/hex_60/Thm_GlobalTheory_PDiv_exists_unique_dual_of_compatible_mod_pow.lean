@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_60.Thm_GlobalTheory_PDiv_exists_unique_dual_of_compatible_mod_pow
 -- name    : GlobalTheory.PDiv.exists_unique_dual_of_compatible_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:16.297487+00:00
 -- url     : https://prove2.me/theorems/9960a043-97ee-5c6b-9aa0-edf2a7edf61f

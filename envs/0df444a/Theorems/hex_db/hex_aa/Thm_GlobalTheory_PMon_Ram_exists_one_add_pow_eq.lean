@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_aa.Thm_GlobalTheory_PMon_Ram_exists_one_add_pow_eq
 -- name    : GlobalTheory.PMon.Ram.exists_one_add_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:39.551745+00:00
 -- url     : https://prove2.me/theorems/dbaa3631-aa5f-56db-bf61-925e861736ef

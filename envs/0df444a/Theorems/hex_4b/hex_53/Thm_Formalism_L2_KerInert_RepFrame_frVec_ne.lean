@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_53.Thm_Formalism_L2_KerInert_RepFrame_frVec_ne
 -- name    : Formalism.L2.KerInert.RepFrame.frVec_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:09.615478+00:00
 -- url     : https://prove2.me/theorems/4b53769c-19bf-50e5-97c3-a09d1c9b857a

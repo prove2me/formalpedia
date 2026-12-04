@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ee.Thm_GlobalTheory_GalTw_galRul_sec_val_semilinear
 -- name    : GlobalTheory.GalTw.galRul_sec_val_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:54:46.529859+00:00
 -- url     : https://prove2.me/theorems/deeee9a2-d33a-543d-890f-3e83558752ea

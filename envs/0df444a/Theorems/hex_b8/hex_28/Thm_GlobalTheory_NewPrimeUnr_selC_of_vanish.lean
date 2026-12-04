@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_28.Thm_GlobalTheory_NewPrimeUnr_selC_of_vanish
 -- name    : GlobalTheory.NewPrimeUnr.selC_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:31.761941+00:00
 -- url     : https://prove2.me/theorems/b8285523-c314-564f-ac3d-b26fb863a0cd

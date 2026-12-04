@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_29.Thm_GlobalTheory_Glob_JetChainLin_constr_prod_X
 -- name    : GlobalTheory.Glob.JetChainLin.constr_prod_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:01:34.052578+00:00
 -- url     : https://prove2.me/theorems/a0294d42-44cf-5327-83d0-a627a0003efe

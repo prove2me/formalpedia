@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_42.Thm_GlobalTheory_FlagTan_evR_frMap
 -- name    : GlobalTheory.FlagTan.evR_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:44:01.887856+00:00
 -- url     : https://prove2.me/theorems/5242997b-9b7d-59ed-b29a-3d214ad49c4d

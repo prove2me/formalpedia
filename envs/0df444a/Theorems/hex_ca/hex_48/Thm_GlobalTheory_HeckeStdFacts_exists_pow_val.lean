@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_48.Thm_GlobalTheory_HeckeStdFacts_exists_pow_val
 -- name    : GlobalTheory.HeckeStdFacts.exists_pow_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:35.818413+00:00
 -- url     : https://prove2.me/theorems/ca4824a8-7569-5f58-b3f3-30dc09cd48fb

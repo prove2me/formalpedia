@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fb.Thm_GlobalTheory_QLogDiff_pderiv_map_eq
 -- name    : GlobalTheory.QLogDiff.pderiv_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:16.199131+00:00
 -- url     : https://prove2.me/theorems/41fb8c53-f52b-5dd6-818c-32963ae434bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_GlobalTheory_BSP_DiscExpand_small
 -- name    : GlobalTheory.BSP.DiscExpand.small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:03.248477+00:00
 -- url     : https://prove2.me/theorems/61482058-3d2c-50ac-8639-73250b791934

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_21.Thm_UpperTheory_V_Ws_X1_muIff
 -- name    : UpperTheory.V.Ws.X1.muIff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:04.095757+00:00
 -- url     : https://prove2.me/theorems/3b217580-e93f-5257-9208-202c4260f8ec

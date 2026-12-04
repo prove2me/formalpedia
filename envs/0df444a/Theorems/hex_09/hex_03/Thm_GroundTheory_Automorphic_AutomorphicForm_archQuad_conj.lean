@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_03.Thm_GroundTheory_Automorphic_AutomorphicForm_archQuad_conj
 -- name    : GroundTheory.Automorphic.AutomorphicForm.archQuad_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:57.100876+00:00
 -- url     : https://prove2.me/theorems/0903e86b-428e-5991-8feb-8bc7a37e6fc3

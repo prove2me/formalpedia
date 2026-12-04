@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_40.Thm_GlobalTheory_LogGrowth_levi_const_fun
 -- name    : GlobalTheory.LogGrowth.levi_const_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:32.511549+00:00
 -- url     : https://prove2.me/theorems/3a401441-5ed5-5e45-822f-99eba2009864

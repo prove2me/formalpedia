@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_32.Thm_GlobalTheory_HkDict_dcOp_eq_label
 -- name    : GlobalTheory.HkDict.dcOp_eq_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:18.527424+00:00
 -- url     : https://prove2.me/theorems/4d3293c5-d18a-5125-a4c9-565a681ad533

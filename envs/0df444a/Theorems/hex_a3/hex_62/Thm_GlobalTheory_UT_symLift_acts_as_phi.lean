@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_62.Thm_GlobalTheory_UT_symLift_acts_as_phi
 -- name    : GlobalTheory.UT.symLift_acts_as_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:02.177208+00:00
 -- url     : https://prove2.me/theorems/a3625911-346d-56d3-b59f-92027d0b40b5

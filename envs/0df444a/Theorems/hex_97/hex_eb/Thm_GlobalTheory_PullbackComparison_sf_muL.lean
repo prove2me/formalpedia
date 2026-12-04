@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_eb.Thm_GlobalTheory_PullbackComparison_sf_muL
 -- name    : GlobalTheory.PullbackComparison.sf_muL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:45.110108+00:00
 -- url     : https://prove2.me/theorems/97ebcc9f-19be-533a-881c-b0d576ad796a

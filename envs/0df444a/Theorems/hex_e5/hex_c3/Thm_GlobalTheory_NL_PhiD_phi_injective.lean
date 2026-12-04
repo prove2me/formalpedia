@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c3.Thm_GlobalTheory_NL_PhiD_phi_injective
 -- name    : GlobalTheory.NL.PhiD.phi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:07.22653+00:00
 -- url     : https://prove2.me/theorems/e5c398b1-21a0-5368-94b2-a817a932d2c0

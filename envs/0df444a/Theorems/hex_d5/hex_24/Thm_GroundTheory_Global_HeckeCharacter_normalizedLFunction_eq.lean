@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_GroundTheory_Global_HeckeCharacter_normalizedLFunction_eq
 -- name    : GroundTheory.Global.HeckeCharacter.normalizedLFunction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:29.587876+00:00
 -- url     : https://prove2.me/theorems/d5249eec-474d-5914-90e3-1591231381bd

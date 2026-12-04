@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_14.Thm_GlobalTheory_KTrivGlob_kTriv_of_forall_point
 -- name    : GlobalTheory.KTrivGlob.kTriv_of_forall_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:11:14.511269+00:00
 -- url     : https://prove2.me/theorems/b3143f40-cdd6-574e-b0a9-261551fc8abb

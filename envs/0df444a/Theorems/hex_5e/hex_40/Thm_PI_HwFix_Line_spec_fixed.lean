@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_40.Thm_PI_HwFix_Line_spec_fixed
 -- name    : PI.HwFix.Line.spec_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:55:59.118055+00:00
 -- url     : https://prove2.me/theorems/5e407743-19f3-4204-8b04-98c575548e28

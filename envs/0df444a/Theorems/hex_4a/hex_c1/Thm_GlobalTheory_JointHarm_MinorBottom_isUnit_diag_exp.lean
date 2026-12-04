@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c1.Thm_GlobalTheory_JointHarm_MinorBottom_isUnit_diag_exp
 -- name    : GlobalTheory.JointHarm.MinorBottom.isUnit_diag_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:52.775348+00:00
 -- url     : https://prove2.me/theorems/4ac1d4c2-9f35-5ec1-86ec-c0056bba7190

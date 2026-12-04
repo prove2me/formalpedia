@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_87.Thm_GlobalTheory_PDiv_exists_tangent_of_cobOne_eq_smul
 -- name    : GlobalTheory.PDiv.exists_tangent_of_cobOne_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:55.00374+00:00
 -- url     : https://prove2.me/theorems/2b87ec3e-e90a-514d-9902-8a96b5bb6dd1

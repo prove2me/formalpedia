@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_49.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemO_eO_mem
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemO.eO_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:37.435723+00:00
 -- url     : https://prove2.me/theorems/94492280-821c-5206-a78d-f9813ac27421

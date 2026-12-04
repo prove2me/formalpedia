@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_47.Thm_GlobalTheory_T_exists_semiAbelian_groupScheme_cubical_bundle_closure
 -- name    : GlobalTheory.T.exists_semiAbelian_groupScheme_cubical_bundle_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:42:24.760044+00:00
 -- url     : https://prove2.me/theorems/d447128d-06e6-50d3-b629-e2322e2d7309

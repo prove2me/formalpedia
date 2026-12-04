@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3f.Thm_GlobalTheory_HeckeBorelChange_secBC_self
 -- name    : GlobalTheory.HeckeBorelChange.secBC_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:32.100644+00:00
 -- url     : https://prove2.me/theorems/8f3faafd-70b0-5a61-b0a5-551ddf286242

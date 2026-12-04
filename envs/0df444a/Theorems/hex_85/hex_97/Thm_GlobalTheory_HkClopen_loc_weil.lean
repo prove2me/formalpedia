@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_97.Thm_GlobalTheory_HkClopen_loc_weil
 -- name    : GlobalTheory.HkClopen.loc_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:38:29.704108+00:00
 -- url     : https://prove2.me/theorems/8597b1c2-f158-504f-b709-760e836bac91

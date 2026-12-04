@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_87.Thm_GlobalTheory_IntegralPull_tie_pull
 -- name    : GlobalTheory.IntegralPull.tie_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:14.236579+00:00
 -- url     : https://prove2.me/theorems/0887fa3d-a081-562e-9372-525b676f68d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0e.Thm_GroundTheory_PAdicHodge_PhiModule_IsPure_isSemistable
 -- name    : GroundTheory.PAdicHodge.PhiModule.IsPure.isSemistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:42.864785+00:00
 -- url     : https://prove2.me/theorems/5f0eb9d9-56ae-5cd6-ad7a-75b0d9ba24ff

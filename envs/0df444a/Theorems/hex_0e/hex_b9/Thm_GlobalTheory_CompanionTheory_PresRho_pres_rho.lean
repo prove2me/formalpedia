@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b9.Thm_GlobalTheory_CompanionTheory_PresRho_pres_rho
 -- name    : GlobalTheory.CompanionTheory.PresRho.pres_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T18:28:50.008493+00:00
 -- url     : https://prove2.me/theorems/0eb952d3-23d2-5c4d-af9a-ca5e224a71f6

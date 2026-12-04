@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_87.Thm_GlobalTheory_PMon_Ram_wild_antitone_and_eventually_bot
 -- name    : GlobalTheory.PMon.Ram.wild_antitone_and_eventually_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:31.681663+00:00
 -- url     : https://prove2.me/theorems/9d87c5dc-c6d9-54c8-abcb-82d43af59078

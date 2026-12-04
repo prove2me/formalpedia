@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_76.Thm_GlobalTheory_BSP_TopBasis_smul_top_ideal
 -- name    : GlobalTheory.BSP.TopBasis.smul_top_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:14.348255+00:00
 -- url     : https://prove2.me/theorems/d1768178-c3cb-5702-b31c-be5f8601905a

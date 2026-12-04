@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_83.Thm_GlobalTheory_Grid_Node_princ_mono
 -- name    : GlobalTheory.Grid.Node.princ_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:09.470062+00:00
 -- url     : https://prove2.me/theorems/1d83860c-79b6-5240-b76a-8312a46f89b5

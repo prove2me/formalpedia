@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_06.Thm_GlobalTheory_TorsionBoundCompare_crys_iff
 -- name    : GlobalTheory.TorsionBoundCompare.crys_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:14:39.752516+00:00
 -- url     : https://prove2.me/theorems/1a06d6be-8f49-5fcd-af1d-60790299a37e

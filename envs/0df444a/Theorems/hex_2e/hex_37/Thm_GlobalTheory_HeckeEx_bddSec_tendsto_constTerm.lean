@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_37.Thm_GlobalTheory_HeckeEx_bddSec_tendsto_constTerm
 -- name    : GlobalTheory.HeckeEx.bddSec_tendsto_constTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:16:32.987474+00:00
 -- url     : https://prove2.me/theorems/2e373c0f-cc5b-5118-b894-03633d130e14

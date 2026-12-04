@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4f.Thm_GlobalTheory_ParHecke_CosetSubL_finrank_rowKer
 -- name    : GlobalTheory.ParHecke.CosetSubL.finrank_rowKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:31:40.408482+00:00
 -- url     : https://prove2.me/theorems/4d4fd2f3-b846-53e7-a351-0bc24b233e36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_81.Thm_GlobalTheory_IotaLocA_NgX_dec
 -- name    : GlobalTheory.IotaLocA.NgX_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:16.703306+00:00
 -- url     : https://prove2.me/theorems/8b819edf-619c-5e74-bbeb-cd1f1d8dba1c

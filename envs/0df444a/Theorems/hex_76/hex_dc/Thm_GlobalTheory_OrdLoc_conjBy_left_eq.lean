@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dc.Thm_GlobalTheory_OrdLoc_conjBy_left_eq
 -- name    : GlobalTheory.OrdLoc.conjBy_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:53:04.382088+00:00
 -- url     : https://prove2.me/theorems/76dc6ad7-20cf-543d-810d-1207c3067218

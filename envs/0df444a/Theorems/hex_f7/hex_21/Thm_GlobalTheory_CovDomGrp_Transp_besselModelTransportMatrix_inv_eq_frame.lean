@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_21.Thm_GlobalTheory_CovDomGrp_Transp_besselModelTransportMatrix_inv_eq_frame
 -- name    : GlobalTheory.CovDomGrp.Transp.besselModelTransportMatrix_inv_eq_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:39.432968+00:00
 -- url     : https://prove2.me/theorems/f7213f39-91cd-550f-bcf7-1d48d12069fe

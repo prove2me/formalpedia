@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_99.Thm_GlobalTheory_VB_IsVB_biprod
 -- name    : GlobalTheory.VB.IsVB.biprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:15.259912+00:00
 -- url     : https://prove2.me/theorems/4d99256b-d15a-5481-bea0-8286c98519d2

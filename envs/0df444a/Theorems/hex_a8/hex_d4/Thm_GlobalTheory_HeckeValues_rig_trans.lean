@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d4.Thm_GlobalTheory_HeckeValues_rig_trans
 -- name    : GlobalTheory.HeckeValues.rig_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:44.597254+00:00
 -- url     : https://prove2.me/theorems/a8d4cc76-1d2a-5fc8-8124-e782796dcfd6

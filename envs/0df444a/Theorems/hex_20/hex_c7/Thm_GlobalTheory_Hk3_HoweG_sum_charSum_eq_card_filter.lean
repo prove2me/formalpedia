@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_Hk3_HoweG_sum_charSum_eq_card_filter
 -- name    : GlobalTheory.Hk3.HoweG.sum_charSum_eq_card_filter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:50.904873+00:00
 -- url     : https://prove2.me/theorems/20c7c77c-2716-5804-a27a-e6ded253fb6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_HoweR_JointKer_exists_proj
 -- name    : GlobalTheory.HoweR.JointKer.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:59.931714+00:00
 -- url     : https://prove2.me/theorems/ab8e1074-e38a-57d2-99f9-205dc7945602

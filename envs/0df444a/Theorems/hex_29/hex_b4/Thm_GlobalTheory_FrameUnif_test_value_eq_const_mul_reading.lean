@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b4.Thm_GlobalTheory_FrameUnif_test_value_eq_const_mul_reading
 -- name    : GlobalTheory.FrameUnif.test_value_eq_const_mul_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:06:10.802418+00:00
 -- url     : https://prove2.me/theorems/29b4bac7-4e4a-5cd7-b92b-10d0b0cbc46d

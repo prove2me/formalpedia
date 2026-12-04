@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_GlobalTheory_PstLine_exists_wdFun_ne_zero
 -- name    : GlobalTheory.PstLine.exists_wdFun_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:32:29.951687+00:00
 -- url     : https://prove2.me/theorems/29e3db1b-4afd-526e-a063-83a5066f98b6

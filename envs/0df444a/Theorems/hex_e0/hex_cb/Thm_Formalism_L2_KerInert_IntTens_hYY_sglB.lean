@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cb.Thm_Formalism_L2_KerInert_IntTens_hYY_sglB
 -- name    : Formalism.L2.KerInert.IntTens.hYY_sglB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:36:57.806499+00:00
 -- url     : https://prove2.me/theorems/e0cb23e0-b929-5780-9155-2143ae19218b

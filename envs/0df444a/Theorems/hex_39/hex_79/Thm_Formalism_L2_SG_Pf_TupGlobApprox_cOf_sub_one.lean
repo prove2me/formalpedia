@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_79.Thm_Formalism_L2_SG_Pf_TupGlobApprox_cOf_sub_one
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.cOf_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:25:51.3104+00:00
 -- url     : https://prove2.me/theorems/39794cd3-8e60-560d-be21-a1cb8e6091b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0d.Thm_GlobalTheory_FrameEval_evR_frMap_of_isReduced
 -- name    : GlobalTheory.FrameEval.evR_frMap_of_isReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:24.810571+00:00
 -- url     : https://prove2.me/theorems/dc0dfb70-8042-54c5-bf29-a03a15316fd5

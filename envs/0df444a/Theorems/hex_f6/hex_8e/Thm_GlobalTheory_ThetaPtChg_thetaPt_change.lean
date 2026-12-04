@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8e.Thm_GlobalTheory_ThetaPtChg_thetaPt_change
 -- name    : GlobalTheory.ThetaPtChg.thetaPt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:42:20.491314+00:00
 -- url     : https://prove2.me/theorems/f68e145e-41d4-5a2e-a4af-d8915388d393

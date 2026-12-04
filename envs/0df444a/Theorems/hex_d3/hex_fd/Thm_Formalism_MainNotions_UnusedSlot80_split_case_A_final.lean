@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fd.Thm_Formalism_MainNotions_UnusedSlot80_split_case_A_final
 -- name    : Formalism.MainNotions.UnusedSlot80.split_case_A_final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:38:15.480953+00:00
 -- url     : https://prove2.me/theorems/d3fd0e9b-0b2b-5405-a7e2-c227b011ae18

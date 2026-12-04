@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_02.Thm_ReciprocityTheory_ChartRestriction_DS_G2_occB_pairing_ne
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.occB_pairing_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T16:54:15.249733+00:00
 -- url     : https://prove2.me/theorems/3b02d299-59bc-5d31-9672-afd2f50a21a6

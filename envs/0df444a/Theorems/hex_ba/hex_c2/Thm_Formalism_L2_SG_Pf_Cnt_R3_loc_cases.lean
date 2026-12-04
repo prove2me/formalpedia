@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c2.Thm_Formalism_L2_SG_Pf_Cnt_R3_loc_cases
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.loc_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:50:29.162387+00:00
 -- url     : https://prove2.me/theorems/bac24087-fd33-547e-98c7-e9c02c7e3f24

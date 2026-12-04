@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_61.Thm_LefebvreLemmas_nt_prime_dvd_sq_add_self_add_one
 -- name    : LefebvreLemmas.nt_prime_dvd_sq_add_self_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:49:02.208658+00:00
 -- url     : https://prove2.me/theorems/66618bad-9766-56fe-a199-828fa71e4edd

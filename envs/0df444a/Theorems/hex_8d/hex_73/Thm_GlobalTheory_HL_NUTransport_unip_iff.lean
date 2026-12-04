@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_73.Thm_GlobalTheory_HL_NUTransport_unip_iff
 -- name    : GlobalTheory.HL.NUTransport.unip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:17:01.767312+00:00
 -- url     : https://prove2.me/theorems/8d733c85-4cfe-590b-b15b-124cbe17f486

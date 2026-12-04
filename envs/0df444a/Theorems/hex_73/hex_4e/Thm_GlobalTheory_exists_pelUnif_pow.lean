@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4e.Thm_GlobalTheory_exists_pelUnif_pow
 -- name    : GlobalTheory.exists_pelUnif_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:35.497168+00:00
 -- url     : https://prove2.me/theorems/734ed892-b199-570a-a98d-28addb57a68c

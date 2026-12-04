@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_db.Thm_GlobalTheory_LowStable_fockAct2_mem_restrictTotalDegree
 -- name    : GlobalTheory.LowStable.fockAct2_mem_restrictTotalDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:26.738843+00:00
 -- url     : https://prove2.me/theorems/99db1c3a-3b97-590f-a2d4-c809be78f4b7

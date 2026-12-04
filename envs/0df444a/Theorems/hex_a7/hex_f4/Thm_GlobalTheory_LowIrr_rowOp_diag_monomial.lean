@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f4.Thm_GlobalTheory_LowIrr_rowOp_diag_monomial
 -- name    : GlobalTheory.LowIrr.rowOp_diag_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:41.204481+00:00
 -- url     : https://prove2.me/theorems/a7f45515-b047-52dd-9a19-2d8a1f81a2f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_78.Thm_GlobalTheory_HolRead_PrincLevelSub_prod_mem_of_mem_Pg
 -- name    : GlobalTheory.HolRead.PrincLevelSub.prod_mem_of_mem_Pg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:15.536915+00:00
 -- url     : https://prove2.me/theorems/da78e0c7-5570-5f35-8806-9d03ed05900a

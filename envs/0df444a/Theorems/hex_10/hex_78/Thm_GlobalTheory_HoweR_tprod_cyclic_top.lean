@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_78.Thm_GlobalTheory_HoweR_tprod_cyclic_top
 -- name    : GlobalTheory.HoweR.tprod_cyclic_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:02.728701+00:00
 -- url     : https://prove2.me/theorems/10787299-7ba2-598d-8967-1e40b0ea3b7d

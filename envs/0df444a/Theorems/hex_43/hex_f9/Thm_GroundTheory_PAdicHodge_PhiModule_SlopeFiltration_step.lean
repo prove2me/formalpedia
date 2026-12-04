@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f9.Thm_GroundTheory_PAdicHodge_PhiModule_SlopeFiltration_step
 -- name    : GroundTheory.PAdicHodge.PhiModule.SlopeFiltration.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:43.303144+00:00
 -- url     : https://prove2.me/theorems/43f9b519-9824-5d40-935f-867d3e42b37c

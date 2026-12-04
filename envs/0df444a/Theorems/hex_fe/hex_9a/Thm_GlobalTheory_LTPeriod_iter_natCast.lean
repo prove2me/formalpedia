@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_GlobalTheory_LTPeriod_iter_natCast
 -- name    : GlobalTheory.LTPeriod.iter_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:06.574856+00:00
 -- url     : https://prove2.me/theorems/fe9af94b-c17a-5520-8b34-6667ef35aa70

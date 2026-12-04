@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_80.Thm_PositivityTheory_Rg_Rs_C3_Fl_blk_lt_stdBlocks
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.blk_lt_stdBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:24.043552+00:00
 -- url     : https://prove2.me/theorems/9580562c-31f9-53b4-b231-bb2b3bee7183

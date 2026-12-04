@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0b.Thm_GlobalTheory_HodgeCrysSeq_hodgeExact_at
 -- name    : GlobalTheory.HodgeCrysSeq.hodgeExact_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:29:00.249886+00:00
 -- url     : https://prove2.me/theorems/0f0b7e69-8660-5256-bb95-beb2fc5304f5

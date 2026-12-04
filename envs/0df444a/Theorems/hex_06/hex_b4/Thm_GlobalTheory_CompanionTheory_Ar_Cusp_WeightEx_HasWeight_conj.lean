@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_WeightEx_HasWeight_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.HasWeight.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:21:39.588575+00:00
 -- url     : https://prove2.me/theorems/06b49542-d0fc-51a7-97a5-2c7b4a9d0ad4

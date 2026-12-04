@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntMul.Kappa.jain_round6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @SamenHossain
 -- created : 2026-10-11T00:35:18.699312+00:00
 -- url     : https://prove2.me/submissions/29dfae4d-dc24-4735-8a77-11216c75abbd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_47.hex_ff.Def_IntMul_MultitapeModel

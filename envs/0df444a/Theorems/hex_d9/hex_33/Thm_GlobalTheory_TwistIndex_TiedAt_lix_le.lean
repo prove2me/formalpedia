@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_33.Thm_GlobalTheory_TwistIndex_TiedAt_lix_le
 -- name    : GlobalTheory.TwistIndex.TiedAt.lix_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:47:34.300962+00:00
 -- url     : https://prove2.me/theorems/d933ca47-c2f1-5bf0-abf7-e6815bca2214

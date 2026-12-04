@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e5.Thm_Formalism_MainNotions_G_KAat_dualSet_mvL
 -- name    : Formalism.MainNotions.G.KAat.dualSet_mvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:31.55771+00:00
 -- url     : https://prove2.me/theorems/b6e546aa-2baa-50e6-a07f-68bb97271cc5

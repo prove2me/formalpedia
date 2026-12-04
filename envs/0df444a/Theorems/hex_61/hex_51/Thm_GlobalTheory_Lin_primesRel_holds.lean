@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_51.Thm_GlobalTheory_Lin_primesRel_holds
 -- name    : GlobalTheory.Lin.primesRel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:20:05.012585+00:00
 -- url     : https://prove2.me/theorems/6151b5bc-cef4-53e3-8a1a-29f1b9d75662

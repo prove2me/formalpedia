@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_22.Thm_GlobalTheory_CuspUnif_exists_unif_la1sq
 -- name    : GlobalTheory.CuspUnif.exists_unif_la1sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:32.640466+00:00
 -- url     : https://prove2.me/theorems/9822f338-d6e7-5f9d-a044-a18a73307af0

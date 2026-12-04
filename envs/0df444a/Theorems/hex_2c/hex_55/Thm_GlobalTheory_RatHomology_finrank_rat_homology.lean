@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_55.Thm_GlobalTheory_RatHomology_finrank_rat_homology
 -- name    : GlobalTheory.RatHomology.finrank_rat_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:27.952419+00:00
 -- url     : https://prove2.me/theorems/2c559143-0121-580c-9587-1c63f79329cb

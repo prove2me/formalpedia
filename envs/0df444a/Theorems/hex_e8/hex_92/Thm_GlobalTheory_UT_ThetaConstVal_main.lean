@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_UT_ThetaConstVal_main
 -- name    : GlobalTheory.UT.ThetaConstVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:54.335351+00:00
 -- url     : https://prove2.me/theorems/e8922488-8bb9-5e1e-8a6e-bf8d8bbd50eb

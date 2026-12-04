@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_17.Thm_GlobalTheory_GalTw_Rule_evR_galRul
 -- name    : GlobalTheory.GalTw.Rule.evR_galRul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:54:46.496427+00:00
 -- url     : https://prove2.me/theorems/dd17ee69-9b55-5ba5-a93b-5938afdae458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a3.Thm_P2M_PositivityTheory_SiegelWeilFormula_kunf_incM_mul__723c414932d5
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_kunf_incM_mul__723c414932d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:17.741591+00:00
 -- url     : https://prove2.me/theorems/94a309cd-e144-50ff-a5d0-3ff60312162f

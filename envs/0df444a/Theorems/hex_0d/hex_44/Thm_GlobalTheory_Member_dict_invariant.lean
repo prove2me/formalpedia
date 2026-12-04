@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_44.Thm_GlobalTheory_Member_dict_invariant
 -- name    : GlobalTheory.Member.dict_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:17:19.734353+00:00
 -- url     : https://prove2.me/theorems/0d442858-abdd-5324-a2ae-699f62813755

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1f.Thm_GlobalTheory_HatNF_RadBound_sum_val_nonneg
 -- name    : GlobalTheory.HatNF.RadBound.sum_val_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:39.568687+00:00
 -- url     : https://prove2.me/theorems/701fb6ab-00e2-5385-b740-bf3350e74c3c

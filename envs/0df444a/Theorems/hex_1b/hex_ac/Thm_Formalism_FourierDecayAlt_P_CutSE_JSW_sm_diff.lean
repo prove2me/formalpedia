@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ac.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_sm_diff
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.sm_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:21:12.53098+00:00
 -- url     : https://prove2.me/theorems/1baca4e4-ceae-5921-912f-491bd771e61a

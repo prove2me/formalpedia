@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fe.Thm_GlobalTheory_RatHomology_finrank_rat_tensor
 -- name    : GlobalTheory.RatHomology.finrank_rat_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:27.477482+00:00
 -- url     : https://prove2.me/theorems/69fed66a-933c-571c-8870-75d844e9a0d4

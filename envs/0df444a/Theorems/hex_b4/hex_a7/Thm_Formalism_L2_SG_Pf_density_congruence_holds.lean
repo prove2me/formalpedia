@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a7.Thm_Formalism_L2_SG_Pf_density_congruence_holds
 -- name    : Formalism.L2.SG.Pf.density_congruence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:51:00.043156+00:00
 -- url     : https://prove2.me/theorems/b4a7598f-3888-52b2-9035-3dbc20e96af2

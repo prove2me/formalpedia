@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c7.Thm_GlobalTheory_NL_WCont_tau_eq
 -- name    : GlobalTheory.NL.WCont.tau_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:29:25.320999+00:00
 -- url     : https://prove2.me/theorems/1cc7844e-fb5a-53b7-8995-302771a5be12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bc.Thm_GlobalTheory_PendOf_CenKey_phi_mem
 -- name    : GlobalTheory.PendOf.CenKey.phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:06.515605+00:00
 -- url     : https://prove2.me/theorems/7dbc02cf-1339-5016-99f0-8b14cb49ad86

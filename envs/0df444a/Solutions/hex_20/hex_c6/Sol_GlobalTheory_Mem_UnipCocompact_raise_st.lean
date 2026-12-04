@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.Mem.UnipCocompact.raise_st
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-04T07:52:22.794484+00:00
+-- url     : https://prove2.me/submissions/d0e2d70e-463f-443a-be7d-e5fdf450086b
+
+import Mathlib
+import Definitions.hex_38.hex_1d.Def_Formalism_LocalToGlobal_BesselHermitianTheta_AllTied
+import Definitions.hex_49.hex_83.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumVec
+import Definitions.hex_ba.hex_65.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_AdelicDataRowMeasureScaleTrivialTuple
+import Definitions.hex_e4.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_IsCuspFunIffConstTerm
+import Definitions.hex_68.hex_22.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.UnipCocompact
+variable {S : Type} [Ring S] {st : S →+ S}
+variable {ι : Type} [Fintype ι] (ε : ι → S) (w : ι → ℤ)
+variable {ε w}
+omit [Fintype ι]
+namespace GlobalTheory.Mem.UnipCocompact
+theorem _root_.solution (hm : ∀ x y, st (x * y) = st y * st x) (hi : ∀ x, st (st x) = x)
+    (hs : ∀ a, ∃ a', st (ε a) = ε a' ∧ w a' = - w a) (i : ℕ) {x : S} (hx : x ∈ raise ε w i) : st x ∈ raise ε w i :=
+  fun a b hab => by
+    obtain ⟨a', ha, wa⟩ := hs a
+    obtain ⟨b', hb, wb⟩ := hs b
+    have := congrArg st (hx b' a' (by omega))
+    rwa [hm, hm, ← ha, ← hb, hi, hi, map_zero, ← mul_assoc] at this
+end GlobalTheory.Mem.UnipCocompact

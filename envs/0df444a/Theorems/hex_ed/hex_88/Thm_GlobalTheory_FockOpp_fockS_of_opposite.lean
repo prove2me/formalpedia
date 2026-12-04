@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_88.Thm_GlobalTheory_FockOpp_fockS_of_opposite
 -- name    : GlobalTheory.FockOpp.fockS_of_opposite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:48:20.061478+00:00
 -- url     : https://prove2.me/theorems/ed88a538-ca8b-58f0-a259-b55197179eb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_41.Thm_Formalism_L2_SG_Pf_FibPart_eligAt_termOf
 -- name    : Formalism.L2.SG.Pf.FibPart.eligAt_termOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:56.030488+00:00
 -- url     : https://prove2.me/theorems/6041b3f5-34ec-59ab-92ad-a8ff8449204c

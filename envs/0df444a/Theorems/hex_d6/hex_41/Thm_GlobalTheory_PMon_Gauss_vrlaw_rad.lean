@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_41.Thm_GlobalTheory_PMon_Gauss_vrlaw_rad
 -- name    : GlobalTheory.PMon.Gauss.vrlaw_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:54.955481+00:00
 -- url     : https://prove2.me/theorems/d641a1f1-74b1-55ec-a08a-09d764d1242d

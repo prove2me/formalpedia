@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4a.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_ac
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:24.274293+00:00
 -- url     : https://prove2.me/theorems/994a7ed5-1b21-59d5-a600-42bf4124cb51

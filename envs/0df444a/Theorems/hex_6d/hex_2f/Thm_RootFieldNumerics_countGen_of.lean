@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_RootFieldNumerics_countGen_of
 -- name    : RootFieldNumerics.countGen_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:30:52.990367+00:00
 -- url     : https://prove2.me/theorems/6d2f0814-4819-5bc4-92b3-87ba17d81dc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_24.Thm_GlobalTheory_Cartier_toPic_surjective
 -- name    : GlobalTheory.Cartier.toPic_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:52.398417+00:00
 -- url     : https://prove2.me/theorems/0e241df2-fbf6-51c9-a60d-c29533db0ebd

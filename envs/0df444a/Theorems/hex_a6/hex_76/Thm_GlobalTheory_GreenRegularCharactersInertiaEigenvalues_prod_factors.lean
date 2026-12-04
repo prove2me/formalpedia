@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_76.Thm_GlobalTheory_GreenRegularCharactersInertiaEigenvalues_prod_factors
 -- name    : GlobalTheory.GreenRegularCharactersInertiaEigenvalues.prod_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:40.585858+00:00
 -- url     : https://prove2.me/theorems/a676f1c0-afee-540c-9b5f-78fe34419a8c

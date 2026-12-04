@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d6.Thm_GlobalTheory_T_inertHeckeOperator_indep_of_inertDatum
 -- name    : GlobalTheory.T.inertHeckeOperator_indep_of_inertDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:37.940521+00:00
 -- url     : https://prove2.me/theorems/52d62f89-886f-5582-88ed-a7b90a9e43f4

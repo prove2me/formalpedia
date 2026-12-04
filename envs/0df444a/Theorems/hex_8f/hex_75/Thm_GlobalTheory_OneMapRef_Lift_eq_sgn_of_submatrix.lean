@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_75.Thm_GlobalTheory_OneMapRef_Lift_eq_sgn_of_submatrix
 -- name    : GlobalTheory.OneMapRef.Lift.eq_sgn_of_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:20.706009+00:00
 -- url     : https://prove2.me/theorems/8f752222-db15-5ae1-9ec4-427ab94d8948

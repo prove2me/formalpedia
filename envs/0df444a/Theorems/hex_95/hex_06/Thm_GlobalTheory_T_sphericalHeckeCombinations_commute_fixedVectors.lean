@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_06.Thm_GlobalTheory_T_sphericalHeckeCombinations_commute_fixedVectors
 -- name    : GlobalTheory.T.sphericalHeckeCombinations_commute_fixedVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:27.555893+00:00
 -- url     : https://prove2.me/theorems/9506fabc-38a6-5ea9-99d4-6548545a7f45

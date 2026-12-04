@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d2.Thm_GlobalTheory_HWL_IoLayer_sepRA
 -- name    : GlobalTheory.HWL.IoLayer.sepRA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:32.863002+00:00
 -- url     : https://prove2.me/theorems/05d2261e-85f8-5e11-ab34-d75eb0a4ae48

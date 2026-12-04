@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f8.Thm_GlobalTheory_Cartier_isFreeGen_baseForm
 -- name    : GlobalTheory.Cartier.isFreeGen_baseForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:27:55.542489+00:00
 -- url     : https://prove2.me/theorems/56f8f012-b2b8-5fcb-9102-0508a2773dc9

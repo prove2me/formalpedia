@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_44.Thm_Formalism_L2_SG_Pf_LocalPositivity_localVolumeUnit_pos_and_ZZX_pos
 -- name    : Formalism.L2.SG.Pf.LocalPositivity.localVolumeUnit_pos_and_ZZX_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:02.293069+00:00
 -- url     : https://prove2.me/theorems/1c44b015-21c7-524a-ae6d-7a4d4c396611

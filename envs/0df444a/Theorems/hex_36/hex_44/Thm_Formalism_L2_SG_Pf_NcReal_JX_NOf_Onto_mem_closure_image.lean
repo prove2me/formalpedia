@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_44.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Onto_mem_closure_image
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Onto.mem_closure_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:08.065488+00:00
 -- url     : https://prove2.me/theorems/3644098f-110c-5d74-8f63-ec908ddcc2ca

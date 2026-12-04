@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6c.Thm_GroundTheory_Automorphic_AutomorphicForm_realCompM_mem_unitaryGroup
 -- name    : GroundTheory.Automorphic.AutomorphicForm.realCompM_mem_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:26.473159+00:00
 -- url     : https://prove2.me/theorems/516c9d05-8fec-5d62-b1f6-c5f0987c985b

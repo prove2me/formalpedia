@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1b.Thm_AvramDividend_Classical_avram_jump6_B_original_natural_ruinclock_strong_ito_component_witness
 -- name    : AvramDividend.Classical.avram_jump6_B_original_natural_ruinclock_strong_ito_component_witness
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T12:27:01.24455+00:00
 -- url     : https://prove2.me/theorems/cc1b0812-4088-40b0-8008-f7965ab8226f

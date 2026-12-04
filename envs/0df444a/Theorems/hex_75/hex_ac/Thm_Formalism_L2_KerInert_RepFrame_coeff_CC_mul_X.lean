@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ac.Thm_Formalism_L2_KerInert_RepFrame_coeff_CC_mul_X
 -- name    : Formalism.L2.KerInert.RepFrame.coeff_CC_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:32.557993+00:00
 -- url     : https://prove2.me/theorems/75ac93f6-d0af-5146-a488-616e07f7860c

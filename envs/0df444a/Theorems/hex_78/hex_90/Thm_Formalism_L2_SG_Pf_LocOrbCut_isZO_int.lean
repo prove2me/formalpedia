@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_90.Thm_Formalism_L2_SG_Pf_LocOrbCut_isZO_int
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.isZO_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:14.676119+00:00
 -- url     : https://prove2.me/theorems/78900f28-837c-5750-862b-895eb50d87c6

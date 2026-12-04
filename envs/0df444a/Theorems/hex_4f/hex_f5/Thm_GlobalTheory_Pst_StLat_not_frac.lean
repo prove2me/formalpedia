@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f5.Thm_GlobalTheory_Pst_StLat_not_frac
 -- name    : GlobalTheory.Pst.StLat.not_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:50:46.962018+00:00
 -- url     : https://prove2.me/theorems/4ff597eb-8084-57b1-8dd6-c74aa45715df

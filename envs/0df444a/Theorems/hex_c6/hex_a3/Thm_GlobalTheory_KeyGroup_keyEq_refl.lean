@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a3.Thm_GlobalTheory_KeyGroup_keyEq_refl
 -- name    : GlobalTheory.KeyGroup.keyEq_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:29:52.768261+00:00
 -- url     : https://prove2.me/theorems/c6a3f687-1521-5585-a426-1b7a46a2879d

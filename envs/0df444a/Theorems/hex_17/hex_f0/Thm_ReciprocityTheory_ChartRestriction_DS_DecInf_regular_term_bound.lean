@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f0.Thm_ReciprocityTheory_ChartRestriction_DS_DecInf_regular_term_bound
 -- name    : ReciprocityTheory.ChartRestriction.DS.DecInf.regular_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T17:11:17.601521+00:00
 -- url     : https://prove2.me/theorems/17f09def-1042-5ebe-b32b-f6c8bc0cec9d

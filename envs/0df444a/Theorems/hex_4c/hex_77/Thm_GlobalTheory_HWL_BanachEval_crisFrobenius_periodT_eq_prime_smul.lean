@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_77.Thm_GlobalTheory_HWL_BanachEval_crisFrobenius_periodT_eq_prime_smul
 -- name    : GlobalTheory.HWL.BanachEval.crisFrobenius_periodT_eq_prime_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:24.404711+00:00
 -- url     : https://prove2.me/theorems/4c77a8cc-615b-5b67-83c2-8ea6a9bc775b

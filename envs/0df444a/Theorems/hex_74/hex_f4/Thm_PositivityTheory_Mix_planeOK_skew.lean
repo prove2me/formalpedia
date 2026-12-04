@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f4.Thm_PositivityTheory_Mix_planeOK_skew
 -- name    : PositivityTheory.Mix.planeOK_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:47.858746+00:00
 -- url     : https://prove2.me/theorems/74f40563-e4da-5e52-b802-acc5b898b1d7

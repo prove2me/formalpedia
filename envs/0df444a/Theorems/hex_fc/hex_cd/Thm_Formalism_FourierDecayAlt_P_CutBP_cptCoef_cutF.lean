@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutBP_cptCoef_cutF
 -- name    : Formalism.FourierDecayAlt.P.CutBP.cptCoef_cutF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:18.48151+00:00
 -- url     : https://prove2.me/theorems/fccdd283-e207-522f-be85-f72ff210e567

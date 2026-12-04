@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ee.Thm_GlobalTheory_TypeSum_SmoothFrechet_hasDerivAt_act_zero
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.hasDerivAt_act_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:06.749996+00:00
 -- url     : https://prove2.me/theorems/88ee5934-0741-5c17-9315-cc7855cf9e97

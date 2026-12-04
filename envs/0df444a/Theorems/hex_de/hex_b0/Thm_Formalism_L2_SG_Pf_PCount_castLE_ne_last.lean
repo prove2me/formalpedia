@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b0.Thm_Formalism_L2_SG_Pf_PCount_castLE_ne_last
 -- name    : Formalism.L2.SG.Pf.PCount.castLE_ne_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:25:17.98666+00:00
 -- url     : https://prove2.me/theorems/deb05a93-09e5-59b5-8134-720135d31b2a

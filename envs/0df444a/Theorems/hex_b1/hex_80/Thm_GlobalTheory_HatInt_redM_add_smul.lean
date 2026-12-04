@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_80.Thm_GlobalTheory_HatInt_redM_add_smul
 -- name    : GlobalTheory.HatInt.redM_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:49:18.197744+00:00
 -- url     : https://prove2.me/theorems/b180c6a3-2090-5afc-87ac-902af8d27f0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f4.Thm_UpperTheory_V_Loc_isType_and_isLocallyCrystalline_rz
 -- name    : UpperTheory.V.Loc.isType_and_isLocallyCrystalline_rz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:53:40.16958+00:00
 -- url     : https://prove2.me/theorems/e9f44db1-46a0-50ef-bece-52afe1b57662

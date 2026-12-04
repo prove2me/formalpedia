@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2e.Thm_GlobalTheory_T_satakeParameter_ne_zero_of_sameTransform
 -- name    : GlobalTheory.T.satakeParameter_ne_zero_of_sameTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:06.232042+00:00
 -- url     : https://prove2.me/theorems/be2e4d7e-365e-554e-b261-0ac5da7a3427

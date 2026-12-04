@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_94.Thm_CollatzFrontier_syracuse_min_ge_seventy_thousand_one_of_55001
 -- name    : CollatzFrontier.syracuse_min_ge_seventy_thousand_one_of_55001
--- status  : Open
+-- status  : Proved
 -- author  : @opfromthestart
 -- created : 2026-12-03T16:22:55.746876+00:00
 -- url     : https://prove2.me/theorems/8894099b-beff-52e6-8fdb-ee27673f3147

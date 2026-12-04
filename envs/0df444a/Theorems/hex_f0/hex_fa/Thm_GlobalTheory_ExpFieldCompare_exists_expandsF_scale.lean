@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fa.Thm_GlobalTheory_ExpFieldCompare_exists_expandsF_scale
 -- name    : GlobalTheory.ExpFieldCompare.exists_expandsF_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:54:24.951353+00:00
 -- url     : https://prove2.me/theorems/f0faee86-7488-58df-89c1-ed2e742585a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_23.Thm_Formalism_L2_KerInert_RepFrame_coe_LB
 -- name    : Formalism.L2.KerInert.RepFrame.coe_LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:09.702722+00:00
 -- url     : https://prove2.me/theorems/0923fe02-52a7-5511-91e9-90bbefb33ae6

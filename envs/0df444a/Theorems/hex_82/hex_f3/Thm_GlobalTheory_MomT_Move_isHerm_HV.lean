@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f3.Thm_GlobalTheory_MomT_Move_isHerm_HV
 -- name    : GlobalTheory.MomT.Move.isHerm_HV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:58.521774+00:00
 -- url     : https://prove2.me/theorems/82f39453-d0da-5bde-a7ee-530510682326

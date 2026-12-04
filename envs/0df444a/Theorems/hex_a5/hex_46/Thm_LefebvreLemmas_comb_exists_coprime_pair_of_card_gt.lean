@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_46.Thm_LefebvreLemmas_comb_exists_coprime_pair_of_card_gt
 -- name    : LefebvreLemmas.comb_exists_coprime_pair_of_card_gt
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.461481+00:00
 -- url     : https://prove2.me/theorems/a546840d-b4c5-5257-9143-13bb6bf84823

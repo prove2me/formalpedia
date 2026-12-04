@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_95.Thm_GlobalTheory_IncrZero_exists_tring_inj
 -- name    : GlobalTheory.IncrZero.exists_tring_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:58:51.154533+00:00
 -- url     : https://prove2.me/theorems/ed95af87-3f9a-5412-8c10-736180730287

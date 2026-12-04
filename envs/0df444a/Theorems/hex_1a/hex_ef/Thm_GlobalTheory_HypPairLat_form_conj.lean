@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ef.Thm_GlobalTheory_HypPairLat_form_conj
 -- name    : GlobalTheory.HypPairLat.form_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:56:19.055758+00:00
 -- url     : https://prove2.me/theorems/1aef082d-bad5-582c-933c-8e5ef02e3bc8

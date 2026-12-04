@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_20.Thm_GlobalTheory_T_exists_point_representing_weight_mumfordQuotient
 -- name    : GlobalTheory.T.exists_point_representing_weight_mumfordQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:08.978293+00:00
 -- url     : https://prove2.me/theorems/36206245-4997-5a34-9200-330ea1936a5c

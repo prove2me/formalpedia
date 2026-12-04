@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_54.Thm_GlobalTheory_KeyTf_exists_polAV_finiteType_subring
 -- name    : GlobalTheory.KeyTf.exists_polAV_finiteType_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:13:31.053946+00:00
 -- url     : https://prove2.me/theorems/2c5495fb-c59d-514c-a03d-94acad912844

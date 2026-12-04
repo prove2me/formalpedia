@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2c.Thm_GlobalTheory_GeoActCompare_exists_groupEquiv
 -- name    : GlobalTheory.GeoActCompare.exists_groupEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:06:02.057195+00:00
 -- url     : https://prove2.me/theorems/612ce497-3583-5e85-abb1-b1e07bd31b6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_GlobalTheory_FlagChange_chg_sub_mem
 -- name    : GlobalTheory.FlagChange.chg_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:56:08.691117+00:00
 -- url     : https://prove2.me/theorems/ccd05d18-f449-5e35-9133-ff2fc5d75bb0

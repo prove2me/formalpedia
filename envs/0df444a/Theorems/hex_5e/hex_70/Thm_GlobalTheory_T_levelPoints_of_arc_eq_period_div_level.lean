@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_70.Thm_GlobalTheory_T_levelPoints_of_arc_eq_period_div_level
 -- name    : GlobalTheory.T.levelPoints_of_arc_eq_period_div_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:45:25.353809+00:00
 -- url     : https://prove2.me/theorems/5e707fb1-9978-524f-9049-874a54b649a1

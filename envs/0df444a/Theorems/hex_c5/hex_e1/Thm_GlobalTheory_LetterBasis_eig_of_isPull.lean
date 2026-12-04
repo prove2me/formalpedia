@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e1.Thm_GlobalTheory_LetterBasis_eig_of_isPull
 -- name    : GlobalTheory.LetterBasis.eig_of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:01.155384+00:00
 -- url     : https://prove2.me/theorems/c5e11592-6bb6-52bb-9add-0df7c12518ed

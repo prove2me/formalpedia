@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2c.Thm_QAlgorithms_Papers_Independent_Intake100_P11_teleportation_explicitParameters
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.teleportation_explicitParameters
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:54:45.34209+00:00
 -- url     : https://prove2.me/theorems/3b2c9b87-901a-453f-b5c9-f3394438d4bf

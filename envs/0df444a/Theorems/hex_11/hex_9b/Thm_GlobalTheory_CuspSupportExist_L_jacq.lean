@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9b.Thm_GlobalTheory_CuspSupportExist_L_jacq
 -- name    : GlobalTheory.CuspSupportExist.L_jacq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:44.890746+00:00
 -- url     : https://prove2.me/theorems/119b10c1-c450-58b7-8979-1a6233f28854

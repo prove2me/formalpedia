@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_47.Thm_GlobalTheory_Mem_Col2_ChartLevel_exists_lift
 -- name    : GlobalTheory.Mem.Col2.ChartLevel.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:21.725391+00:00
 -- url     : https://prove2.me/theorems/4f47a67b-f1b2-5e5e-a7b9-cc1e82cc2e25

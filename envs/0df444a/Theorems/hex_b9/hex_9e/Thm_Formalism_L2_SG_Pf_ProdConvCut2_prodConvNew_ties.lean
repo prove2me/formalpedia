@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_9e.Thm_Formalism_L2_SG_Pf_ProdConvCut2_prodConvNew_ties
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.prodConvNew_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:42:30.129026+00:00
 -- url     : https://prove2.me/theorems/b99e6f9b-dac4-5d82-b706-b4ed96e435da

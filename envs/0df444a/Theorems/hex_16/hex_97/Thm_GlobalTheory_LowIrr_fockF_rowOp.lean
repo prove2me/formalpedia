@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_97.Thm_GlobalTheory_LowIrr_fockF_rowOp
 -- name    : GlobalTheory.LowIrr.fockF_rowOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:30.268723+00:00
 -- url     : https://prove2.me/theorems/1697fd90-8a63-5b0c-a86a-937e52c74d8f

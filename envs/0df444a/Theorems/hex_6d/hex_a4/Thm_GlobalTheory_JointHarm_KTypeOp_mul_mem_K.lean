@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a4.Thm_GlobalTheory_JointHarm_KTypeOp_mul_mem_K
 -- name    : GlobalTheory.JointHarm.KTypeOp.mul_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:42.993206+00:00
 -- url     : https://prove2.me/theorems/6da4565f-b312-5c78-9354-2b7edb96b8f9

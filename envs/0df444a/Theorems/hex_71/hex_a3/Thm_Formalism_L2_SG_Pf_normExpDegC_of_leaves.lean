@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a3.Thm_Formalism_L2_SG_Pf_normExpDegC_of_leaves
 -- name    : Formalism.L2.SG.Pf.normExpDegC_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:38:35.441186+00:00
 -- url     : https://prove2.me/theorems/71a3d5df-d831-55ad-96cd-9adb7c9799c7

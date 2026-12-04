@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_GQ_blk_zero
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.GQ.blk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:50.563271+00:00
 -- url     : https://prove2.me/theorems/750a2fad-83b3-5b39-861a-63ce2f77fca0

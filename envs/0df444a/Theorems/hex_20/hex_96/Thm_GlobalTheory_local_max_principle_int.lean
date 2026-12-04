@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_96.Thm_GlobalTheory_local_max_principle_int
 -- name    : GlobalTheory.local_max_principle_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T23:09:19.167809+00:00
 -- url     : https://prove2.me/theorems/20963de0-2c08-40bc-95cb-636a12bbfcab

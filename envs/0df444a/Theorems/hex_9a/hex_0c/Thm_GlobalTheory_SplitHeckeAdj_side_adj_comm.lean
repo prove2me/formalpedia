@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0c.Thm_GlobalTheory_SplitHeckeAdj_side_adj_comm
 -- name    : GlobalTheory.SplitHeckeAdj.side_adj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:13.318263+00:00
 -- url     : https://prove2.me/theorems/9a0c2655-b1fd-59ec-b41d-08eac7a8cab3

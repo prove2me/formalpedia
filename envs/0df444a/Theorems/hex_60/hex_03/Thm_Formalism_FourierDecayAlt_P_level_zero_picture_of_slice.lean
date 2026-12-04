@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_03.Thm_Formalism_FourierDecayAlt_P_level_zero_picture_of_slice
 -- name    : Formalism.FourierDecayAlt.P.level_zero_picture_of_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:23:48.791028+00:00
 -- url     : https://prove2.me/theorems/60036831-5d30-59b3-a892-2fe1f368fd45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_09.Thm_GlobalTheory_PeriodTransport_vecT_smul
 -- name    : GlobalTheory.PeriodTransport.vecT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:27.474223+00:00
 -- url     : https://prove2.me/theorems/2f091e1a-a409-5381-944f-955801e61f07

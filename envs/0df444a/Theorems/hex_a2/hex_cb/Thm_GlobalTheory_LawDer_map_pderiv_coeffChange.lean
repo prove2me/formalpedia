@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cb.Thm_GlobalTheory_LawDer_map_pderiv_coeffChange
 -- name    : GlobalTheory.LawDer.map_pderiv_coeffChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:28.50096+00:00
 -- url     : https://prove2.me/theorems/a2cb3617-b734-5dc6-a7d2-9417db46ff6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0d.Thm_GlobalTheory_T_deRham_galoisSide_iff_deRham_at_localEmbedding
 -- name    : GlobalTheory.T.deRham_galoisSide_iff_deRham_at_localEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:15:39.188903+00:00
 -- url     : https://prove2.me/theorems/d80de26e-d1d1-5b4c-977d-6aa2dc7ad9ee

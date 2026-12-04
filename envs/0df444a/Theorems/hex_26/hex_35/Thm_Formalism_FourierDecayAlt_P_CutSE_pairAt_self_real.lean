@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_35.Thm_Formalism_FourierDecayAlt_P_CutSE_pairAt_self_real
 -- name    : Formalism.FourierDecayAlt.P.CutSE.pairAt_self_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:09:05.183482+00:00
 -- url     : https://prove2.me/theorems/2635a234-4391-592e-a7d6-de3a1ef892f1

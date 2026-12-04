@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2e.Thm_UpperTheory_V_Ws_X1_dualZero
 -- name    : UpperTheory.V.Ws.X1.dualZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:38.261792+00:00
 -- url     : https://prove2.me/theorems/fb2e3aec-3e64-5ef3-8977-872c4d781423

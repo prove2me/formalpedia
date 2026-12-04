@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_02.Thm_Formalism_L2_SG_Pf_ThSomePf_secondProj_det_corner
 -- name    : Formalism.L2.SG.Pf.ThSomePf.secondProj_det_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:15.592481+00:00
 -- url     : https://prove2.me/theorems/5a023142-10f2-5915-953f-4d4a894a6792

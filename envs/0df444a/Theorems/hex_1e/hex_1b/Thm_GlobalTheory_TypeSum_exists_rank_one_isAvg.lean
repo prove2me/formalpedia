@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1b.Thm_GlobalTheory_TypeSum_exists_rank_one_isAvg
 -- name    : GlobalTheory.TypeSum.exists_rank_one_isAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:51:16.210794+00:00
 -- url     : https://prove2.me/theorems/1e1b9f56-ab40-58c1-8323-dec6216c8b36

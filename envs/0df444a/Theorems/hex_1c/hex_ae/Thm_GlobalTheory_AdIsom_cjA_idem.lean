@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ae.Thm_GlobalTheory_AdIsom_cjA_idem
 -- name    : GlobalTheory.AdIsom.cjA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:08.970131+00:00
 -- url     : https://prove2.me/theorems/1caed079-3fbc-52e1-8981-5235b5a131d5

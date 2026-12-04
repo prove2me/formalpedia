@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4d.Thm_GlobalTheory_Pst_QuotLine_quotient_char_eig
 -- name    : GlobalTheory.Pst.QuotLine.quotient_char_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:03:09.004483+00:00
 -- url     : https://prove2.me/theorems/7e4d3aa0-6944-5bb9-a473-1551abd51ea8

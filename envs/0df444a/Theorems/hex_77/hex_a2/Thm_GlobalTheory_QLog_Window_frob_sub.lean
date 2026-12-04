@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a2.Thm_GlobalTheory_QLog_Window_frob_sub
 -- name    : GlobalTheory.QLog.Window.frob_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:05.059161+00:00
 -- url     : https://prove2.me/theorems/77a204a3-38c9-5317-84c6-3b570c850954

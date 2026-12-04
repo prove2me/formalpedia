@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bf.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_prod_mnorm_nonneg_a3fde2b92ae2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordExpand_prod_mnorm_nonneg_a3fde2b92ae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:02:38.948852+00:00
 -- url     : https://prove2.me/theorems/d5bf8fb3-25de-542b-8aef-ad7d2e158cfa

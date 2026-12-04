@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2b.Thm_GlobalTheory_Hk3_locVac_mem_span_vac
 -- name    : GlobalTheory.Hk3.locVac_mem_span_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:24:37.163478+00:00
 -- url     : https://prove2.me/theorems/9b2ba08f-8333-559f-8006-e6341e930949

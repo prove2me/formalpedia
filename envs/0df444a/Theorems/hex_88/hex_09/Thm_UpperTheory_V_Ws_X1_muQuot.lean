@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_09.Thm_UpperTheory_V_Ws_X1_muQuot
 -- name    : UpperTheory.V.Ws.X1.muQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:51.592489+00:00
 -- url     : https://prove2.me/theorems/88096c7f-fee0-5f12-9e5e-07388a62b266

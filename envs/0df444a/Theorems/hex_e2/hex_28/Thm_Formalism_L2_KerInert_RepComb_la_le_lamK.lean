@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_28.Thm_Formalism_L2_KerInert_RepComb_la_le_lamK
 -- name    : Formalism.L2.KerInert.RepComb.la_le_lamK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:05.970916+00:00
 -- url     : https://prove2.me/theorems/e22871bf-8885-535c-b21a-2b99717fcce4

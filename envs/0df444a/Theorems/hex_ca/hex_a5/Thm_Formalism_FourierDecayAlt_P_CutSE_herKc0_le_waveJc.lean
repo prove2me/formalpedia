@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a5.Thm_Formalism_FourierDecayAlt_P_CutSE_herKc0_le_waveJc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.herKc0_le_waveJc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:56:55.885618+00:00
 -- url     : https://prove2.me/theorems/caa51f72-e74f-5dde-a4e6-a821c4d38300

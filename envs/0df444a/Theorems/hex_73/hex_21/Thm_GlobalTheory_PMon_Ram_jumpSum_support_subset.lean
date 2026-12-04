@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_21.Thm_GlobalTheory_PMon_Ram_jumpSum_support_subset
 -- name    : GlobalTheory.PMon.Ram.jumpSum_support_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:23.962503+00:00
 -- url     : https://prove2.me/theorems/7321960e-0c5a-506a-b028-564fee4435fe

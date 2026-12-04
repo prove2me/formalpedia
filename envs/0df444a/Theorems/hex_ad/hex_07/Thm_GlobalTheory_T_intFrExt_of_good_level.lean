@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_07.Thm_GlobalTheory_T_intFrExt_of_good_level
 -- name    : GlobalTheory.T.intFrExt_of_good_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:42:25.703438+00:00
 -- url     : https://prove2.me/theorems/ad07bfe1-0db9-51e3-86c0-db74a0804e0b

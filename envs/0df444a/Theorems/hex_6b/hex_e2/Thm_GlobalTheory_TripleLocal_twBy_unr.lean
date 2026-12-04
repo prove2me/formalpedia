@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_TripleLocal_twBy_unr
 -- name    : GlobalTheory.TripleLocal.twBy_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:18:19.933602+00:00
 -- url     : https://prove2.me/theorems/6be2482d-aa9c-5e02-ae4a-b2f115c41662

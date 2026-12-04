@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0e.Thm_GlobalTheory_HeckePointLaw_existsUnique_tanMap
 -- name    : GlobalTheory.HeckePointLaw.existsUnique_tanMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:33.18866+00:00
 -- url     : https://prove2.me/theorems/c30eefa6-d489-5d29-8940-60d615d89c49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_83.Thm_GlobalTheory_LowerHeckeCount_mem_sup_iff_of_mem
 -- name    : GlobalTheory.LowerHeckeCount.mem_sup_iff_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:07:03.513995+00:00
 -- url     : https://prove2.me/theorems/d4834d86-43d4-57a6-9c0b-265dec99b7eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bb.Thm_GlobalTheory_KerOntoStd_glue_map
 -- name    : GlobalTheory.KerOntoStd.glue_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:20:45.230518+00:00
 -- url     : https://prove2.me/theorems/0ebb510e-b024-57cc-9e07-a7d4bd448ba4

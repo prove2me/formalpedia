@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_hodgeInnerProduct_act_adjoint
 -- name    : GlobalTheory.CompanionTheory.Ar.hodgeInnerProduct_act_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:52:04.579959+00:00
 -- url     : https://prove2.me/theorems/d8c9bd0f-d821-52e9-8a81-e7e4d6999516

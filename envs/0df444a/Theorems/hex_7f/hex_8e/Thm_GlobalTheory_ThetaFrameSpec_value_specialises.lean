@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8e.Thm_GlobalTheory_ThetaFrameSpec_value_specialises
 -- name    : GlobalTheory.ThetaFrameSpec.value_specialises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:32:26.335381+00:00
 -- url     : https://prove2.me/theorems/7f8e06a2-b10d-573f-86b4-2fdf4ef91692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_11.Thm_GlobalTheory_T_wildLowerRamificationGroup_antitone_eventually_bot
 -- name    : GlobalTheory.T.wildLowerRamificationGroup_antitone_eventually_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:50:23.254595+00:00
 -- url     : https://prove2.me/theorems/dd11d480-f1cd-567a-a693-775572ce2f61

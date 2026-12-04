@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_39.Thm_GlobalTheory_PreUnifLocal_exists_preU
 -- name    : GlobalTheory.PreUnifLocal.exists_preU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:26.256046+00:00
 -- url     : https://prove2.me/theorems/e439db9c-485c-5818-9dbc-ac1784fa2a96

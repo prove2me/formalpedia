@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a8.Thm_GlobalTheory_HeckeCharsOfSquare_resEta_of_att
 -- name    : GlobalTheory.HeckeCharsOfSquare.resEta_of_att
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:07.244546+00:00
 -- url     : https://prove2.me/theorems/91a814fb-da25-5ec3-bc7a-6b1813fc8ee1

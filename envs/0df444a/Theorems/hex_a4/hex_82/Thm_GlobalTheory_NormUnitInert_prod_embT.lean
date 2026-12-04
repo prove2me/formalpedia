@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_GlobalTheory_NormUnitInert_prod_embT
 -- name    : GlobalTheory.NormUnitInert.prod_embT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:43.315455+00:00
 -- url     : https://prove2.me/theorems/a4821bf0-32a3-5823-b6f3-81372f3b89cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_39.Thm_GlobalTheory_HolFrameLift_mem_dom_of_eq
 -- name    : GlobalTheory.HolFrameLift.mem_dom_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:39:17.769122+00:00
 -- url     : https://prove2.me/theorems/6d39c901-6299-586e-be77-025578287be5

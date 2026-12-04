@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_68.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_hT_sum
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.hT_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:18:42.755353+00:00
 -- url     : https://prove2.me/theorems/19682548-0bb2-576f-99af-465e8f6d443d

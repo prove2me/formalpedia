@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_21.Thm_GlobalTheory_KTrivPoints_finite_mul_kTriv
 -- name    : GlobalTheory.KTrivPoints.finite_mul_kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:11.234753+00:00
 -- url     : https://prove2.me/theorems/dd217cda-fcc6-5882-ac5f-297e9be9a06b

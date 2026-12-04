@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_FlagTan_KSIso_exists_universal
 -- name    : GlobalTheory.FlagTan.KSIso.exists_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:19:40.956148+00:00
 -- url     : https://prove2.me/theorems/25eb6f28-399c-545c-a377-15f7faffbe2c

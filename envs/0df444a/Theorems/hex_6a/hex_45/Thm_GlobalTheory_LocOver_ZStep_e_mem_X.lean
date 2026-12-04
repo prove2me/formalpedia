@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_45.Thm_GlobalTheory_LocOver_ZStep_e_mem_X
 -- name    : GlobalTheory.LocOver.ZStep.e_mem_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:54.304588+00:00
 -- url     : https://prove2.me/theorems/6a452b3b-6b97-5479-a9e7-5a061da2cc63

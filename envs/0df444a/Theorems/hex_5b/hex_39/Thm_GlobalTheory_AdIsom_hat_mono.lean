@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_39.Thm_GlobalTheory_AdIsom_hat_mono
 -- name    : GlobalTheory.AdIsom.hat_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:11.05769+00:00
 -- url     : https://prove2.me/theorems/5b39abbb-14ef-5eef-aa2a-0360284b3304

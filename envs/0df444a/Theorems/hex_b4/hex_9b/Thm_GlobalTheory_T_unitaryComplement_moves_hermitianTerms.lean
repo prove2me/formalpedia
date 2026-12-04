@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9b.Thm_GlobalTheory_T_unitaryComplement_moves_hermitianTerms
 -- name    : GlobalTheory.T.unitaryComplement_moves_hermitianTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:47:41.768666+00:00
 -- url     : https://prove2.me/theorems/b49b4ead-5e54-4066-af60-7f9520f8c9c8

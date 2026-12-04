@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_96.Thm_GlobalTheory_QLog_Window_constantCoeff_frob
 -- name    : GlobalTheory.QLog.Window.constantCoeff_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:05:23.65149+00:00
 -- url     : https://prove2.me/theorems/959691d3-baa0-5367-91b2-240202e7137b

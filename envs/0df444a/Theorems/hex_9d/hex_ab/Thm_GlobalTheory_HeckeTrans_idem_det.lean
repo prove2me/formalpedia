@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ab.Thm_GlobalTheory_HeckeTrans_idem_det
 -- name    : GlobalTheory.HeckeTrans.idem_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:22:34.360031+00:00
 -- url     : https://prove2.me/theorems/9dabb3e3-dd8f-57c4-9740-12f04e8acbcb

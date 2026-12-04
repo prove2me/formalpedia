@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3c.Thm_Formalism_L2_SG_Pf_CountAb_cellRel_iff
 -- name    : Formalism.L2.SG.Pf.CountAb.cellRel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:28:56.242188+00:00
 -- url     : https://prove2.me/theorems/2e3c72a4-d5bf-5a2a-9dc7-522a2ccb7aa5

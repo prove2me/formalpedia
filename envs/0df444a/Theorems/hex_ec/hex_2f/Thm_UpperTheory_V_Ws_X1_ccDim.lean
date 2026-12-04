@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2f.Thm_UpperTheory_V_Ws_X1_ccDim
 -- name    : UpperTheory.V.Ws.X1.ccDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:30.009964+00:00
 -- url     : https://prove2.me/theorems/ec2f2d0e-c1fb-5a84-b1a2-f30ea53c6599

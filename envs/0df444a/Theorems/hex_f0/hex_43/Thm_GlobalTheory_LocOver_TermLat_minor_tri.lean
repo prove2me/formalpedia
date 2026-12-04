@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_43.Thm_GlobalTheory_LocOver_TermLat_minor_tri
 -- name    : GlobalTheory.LocOver.TermLat.minor_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:36.833517+00:00
 -- url     : https://prove2.me/theorems/f0437e5a-b0f0-548b-9767-6cc6a8404415

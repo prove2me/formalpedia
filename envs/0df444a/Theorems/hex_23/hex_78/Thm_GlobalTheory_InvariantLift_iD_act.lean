@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_78.Thm_GlobalTheory_InvariantLift_iD_act
 -- name    : GlobalTheory.InvariantLift.iD_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:12.774722+00:00
 -- url     : https://prove2.me/theorems/23786cf9-6e51-5aa4-93f2-5acf75020209

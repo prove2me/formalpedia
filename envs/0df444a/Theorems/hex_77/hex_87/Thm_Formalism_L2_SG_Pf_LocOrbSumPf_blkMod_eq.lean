@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_87.Thm_Formalism_L2_SG_Pf_LocOrbSumPf_blkMod_eq
 -- name    : Formalism.L2.SG.Pf.LocOrbSumPf.blkMod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:41:59.37329+00:00
 -- url     : https://prove2.me/theorems/77873b9d-841d-5e71-9fd8-baf4e67643dd

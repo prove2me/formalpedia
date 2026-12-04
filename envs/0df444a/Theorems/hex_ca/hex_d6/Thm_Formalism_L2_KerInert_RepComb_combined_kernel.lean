@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d6.Thm_Formalism_L2_KerInert_RepComb_combined_kernel
 -- name    : Formalism.L2.KerInert.RepComb.combined_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:27.395129+00:00
 -- url     : https://prove2.me/theorems/cad688fe-41b6-5591-95ea-9fc4b84cfbf6

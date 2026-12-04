@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_85.Thm_GlobalTheory_HL_FrameMass_mass_trace
 -- name    : GlobalTheory.HL.FrameMass.mass_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:54:24.827285+00:00
 -- url     : https://prove2.me/theorems/5f85ee79-addb-5920-850c-9742a437fd5b

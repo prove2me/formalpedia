@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_65.Thm_GlobalTheory_exists_point_repWt
 -- name    : GlobalTheory.exists_point_repWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:43.362231+00:00
 -- url     : https://prove2.me/theorems/79659090-b3aa-55f0-b917-5336c284e0ca

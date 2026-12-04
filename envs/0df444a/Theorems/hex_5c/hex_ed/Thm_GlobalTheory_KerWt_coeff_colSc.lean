@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ed.Thm_GlobalTheory_KerWt_coeff_colSc
 -- name    : GlobalTheory.KerWt.coeff_colSc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:39.856795+00:00
 -- url     : https://prove2.me/theorems/5ced2168-1693-5bb2-8608-bb24c2333b67

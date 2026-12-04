@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cb.Thm_GlobalTheory_RowLatTransport_map_X
 -- name    : GlobalTheory.RowLatTransport.map_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:58.161513+00:00
 -- url     : https://prove2.me/theorems/c8cb071c-77e5-597f-94a2-67a67f59500b

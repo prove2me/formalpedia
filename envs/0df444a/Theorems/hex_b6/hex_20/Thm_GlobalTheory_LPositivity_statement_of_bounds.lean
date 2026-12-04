@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_20.Thm_GlobalTheory_LPositivity_statement_of_bounds
 -- name    : GlobalTheory.LPositivity.statement_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:05:36.522484+00:00
 -- url     : https://prove2.me/theorems/b62064a3-92ec-539e-991b-6f249d0670c6

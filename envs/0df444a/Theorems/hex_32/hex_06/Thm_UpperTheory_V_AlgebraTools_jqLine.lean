@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_06.Thm_UpperTheory_V_AlgebraTools_jqLine
 -- name    : UpperTheory.V.AlgebraTools.jqLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:54:30.738393+00:00
 -- url     : https://prove2.me/theorems/32068c00-c49b-52bc-befd-62b4e745c0b8

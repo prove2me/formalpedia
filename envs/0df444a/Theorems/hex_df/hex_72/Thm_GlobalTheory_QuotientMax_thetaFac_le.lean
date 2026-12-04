@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_72.Thm_GlobalTheory_QuotientMax_thetaFac_le
 -- name    : GlobalTheory.QuotientMax.thetaFac_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:21:22.646944+00:00
 -- url     : https://prove2.me/theorems/df726ab1-ed61-5519-b7a4-c0cb7cd7799a

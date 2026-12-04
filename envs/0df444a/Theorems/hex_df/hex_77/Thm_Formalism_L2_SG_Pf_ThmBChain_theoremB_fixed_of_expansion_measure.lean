@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_77.Thm_Formalism_L2_SG_Pf_ThmBChain_theoremB_fixed_of_expansion_measure
 -- name    : Formalism.L2.SG.Pf.ThmBChain.theoremB_fixed_of_expansion_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:02.175273+00:00
 -- url     : https://prove2.me/theorems/df779fa6-75b4-5737-8a01-5185f26a431d

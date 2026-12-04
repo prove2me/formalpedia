@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_90.Thm_GlobalTheory_HeightCounting_FormsSpan_opL_of
 -- name    : GlobalTheory.HeightCounting.FormsSpan.opL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:34.434841+00:00
 -- url     : https://prove2.me/theorems/ab9074ba-268a-5a32-87d4-d8a18a86e6e7

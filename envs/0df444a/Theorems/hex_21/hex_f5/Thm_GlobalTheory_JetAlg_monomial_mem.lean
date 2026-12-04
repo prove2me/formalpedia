@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f5.Thm_GlobalTheory_JetAlg_monomial_mem
 -- name    : GlobalTheory.JetAlg.monomial_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:39.475121+00:00
 -- url     : https://prove2.me/theorems/21f5482d-fa75-51fa-843d-6b81600b4b9b

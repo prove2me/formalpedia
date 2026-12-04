@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b9.Thm_LefebvreLemmas_ineq_shapiro_four
 -- name    : LefebvreLemmas.ineq_shapiro_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:13.497761+00:00
 -- url     : https://prove2.me/theorems/b0b97127-4773-50f0-973f-433a35df0570

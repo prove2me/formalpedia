@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cc.Thm_GlobalTheory_IntTerm_isFrame_isom
 -- name    : GlobalTheory.IntTerm.isFrame_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:57:41.313584+00:00
 -- url     : https://prove2.me/theorems/8cccc055-a87d-5e80-b55b-175ae81c9b43

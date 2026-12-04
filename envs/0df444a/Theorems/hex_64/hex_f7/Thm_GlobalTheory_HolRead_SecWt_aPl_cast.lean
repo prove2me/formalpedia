@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f7.Thm_GlobalTheory_HolRead_SecWt_aPl_cast
 -- name    : GlobalTheory.HolRead.SecWt.aPl_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:26.075718+00:00
 -- url     : https://prove2.me/theorems/64f74e73-d644-5519-b959-b00efaad9464

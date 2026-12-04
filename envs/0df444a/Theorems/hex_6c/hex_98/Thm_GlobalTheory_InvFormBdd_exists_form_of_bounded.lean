@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_98.Thm_GlobalTheory_InvFormBdd_exists_form_of_bounded
 -- name    : GlobalTheory.InvFormBdd.exists_form_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:49.87667+00:00
 -- url     : https://prove2.me/theorems/6c98ab71-ad3a-5b24-938d-55e773dc90a1

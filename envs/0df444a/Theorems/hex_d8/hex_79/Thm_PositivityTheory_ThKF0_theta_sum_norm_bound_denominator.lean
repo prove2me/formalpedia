@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_79.Thm_PositivityTheory_ThKF0_theta_sum_norm_bound_denominator
 -- name    : PositivityTheory.ThKF0.theta_sum_norm_bound_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:00.182866+00:00
 -- url     : https://prove2.me/theorems/d879273b-fd2a-5bbc-af11-27d8cbcd27c8

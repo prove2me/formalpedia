@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f6.Thm_CrystallineSemistableComparison_Pb_Mid_phiP_cris
 -- name    : CrystallineSemistableComparison.Pb.Mid.phiP_cris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:11:38.901844+00:00
 -- url     : https://prove2.me/theorems/97f6e259-36e6-575d-b287-d40850d893e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_01.Thm_GlobalTheory_T_cuspidal_rapidDecay_one_simpleRoot
 -- name    : GlobalTheory.T.cuspidal_rapidDecay_one_simpleRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:41:52.702808+00:00
 -- url     : https://prove2.me/theorems/8901d506-5f43-5ae3-90e0-9a945ae0cc8c

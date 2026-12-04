@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_26.Thm_GlobalTheory_FinTypesRows_exists_common3
 -- name    : GlobalTheory.FinTypesRows.exists_common3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:47:25.432677+00:00
 -- url     : https://prove2.me/theorems/2926038a-c52d-59e1-b219-2ff65b37e6e1

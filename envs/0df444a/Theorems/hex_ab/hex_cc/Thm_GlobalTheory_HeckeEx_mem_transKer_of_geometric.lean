@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cc.Thm_GlobalTheory_HeckeEx_mem_transKer_of_geometric
 -- name    : GlobalTheory.HeckeEx.mem_transKer_of_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:16:41.140697+00:00
 -- url     : https://prove2.me/theorems/abcc2537-e225-5cd1-87bc-5fccc50f559c

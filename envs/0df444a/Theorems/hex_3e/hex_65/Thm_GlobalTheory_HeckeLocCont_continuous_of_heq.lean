@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_65.Thm_GlobalTheory_HeckeLocCont_continuous_of_heq
 -- name    : GlobalTheory.HeckeLocCont.continuous_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:21.296306+00:00
 -- url     : https://prove2.me/theorems/3e65568b-7157-5102-846c-3b6ce2315609

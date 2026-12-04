@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_PositivityTheory_RgBcC_Cxd2_Alg_natW_add
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.natW_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:36:52.27316+00:00
 -- url     : https://prove2.me/theorems/d2b4087e-368f-5cc5-abb3-002f548cba63

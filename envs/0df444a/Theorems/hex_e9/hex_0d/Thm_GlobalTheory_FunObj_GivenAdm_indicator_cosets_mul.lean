@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0d.Thm_GlobalTheory_FunObj_GivenAdm_indicator_cosets_mul
 -- name    : GlobalTheory.FunObj.GivenAdm.indicator_cosets_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:26.252596+00:00
 -- url     : https://prove2.me/theorems/e90d2c2d-6b14-5901-a8f9-db94dd14cfe1

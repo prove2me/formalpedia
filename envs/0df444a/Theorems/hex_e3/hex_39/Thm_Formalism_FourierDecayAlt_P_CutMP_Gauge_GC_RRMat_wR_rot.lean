@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_39.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_RRMat_wR_rot
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.RRMat.wR_rot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:13.040963+00:00
 -- url     : https://prove2.me/theorems/e3394a40-b81b-5f19-b304-62891aea4b59

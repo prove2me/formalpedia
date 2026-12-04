@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c3.Thm_GlobalTheory_ZM_UnivProp_tMap_id_of_geomPt
 -- name    : GlobalTheory.ZM.UnivProp.tMap_id_of_geomPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:37:12.386917+00:00
 -- url     : https://prove2.me/theorems/4ac36ea3-9bf1-54e2-b695-6418610bb84f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_53.Thm_GlobalTheory_T_polarized_data_field_extension
 -- name    : GlobalTheory.T.polarized_data_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:11:33.660465+00:00
 -- url     : https://prove2.me/theorems/40532060-9106-5395-a91c-5c5fb025fa67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3b.Thm_GlobalTheory_HeckeValues_W_trans
 -- name    : GlobalTheory.HeckeValues.W_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:18.811254+00:00
 -- url     : https://prove2.me/theorems/8b3b3ce6-5654-539a-bd01-228ccc8207c3

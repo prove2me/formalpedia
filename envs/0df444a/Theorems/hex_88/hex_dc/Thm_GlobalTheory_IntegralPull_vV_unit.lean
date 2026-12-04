@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_dc.Thm_GlobalTheory_IntegralPull_vV_unit
 -- name    : GlobalTheory.IntegralPull.vV_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:19.470489+00:00
 -- url     : https://prove2.me/theorems/88dc6a72-f12f-51ec-9987-b515f6ec5a2a

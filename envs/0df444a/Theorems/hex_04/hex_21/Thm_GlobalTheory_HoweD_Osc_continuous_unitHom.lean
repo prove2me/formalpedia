@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_21.Thm_GlobalTheory_HoweD_Osc_continuous_unitHom
 -- name    : GlobalTheory.HoweD.Osc.continuous_unitHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:46.988558+00:00
 -- url     : https://prove2.me/theorems/0421104a-7629-5d69-951d-3aceb245f555

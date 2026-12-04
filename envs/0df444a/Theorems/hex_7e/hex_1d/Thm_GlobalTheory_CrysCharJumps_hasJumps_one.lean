@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1d.Thm_GlobalTheory_CrysCharJumps_hasJumps_one
 -- name    : GlobalTheory.CrysCharJumps.hasJumps_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:46.022585+00:00
 -- url     : https://prove2.me/theorems/7e1d8099-3f8c-5b0b-af32-760d79568cd8

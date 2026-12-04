@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_72.Thm_GlobalTheory_KS_Model_opT_single_mul
 -- name    : GlobalTheory.KS.Model.opT_single_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:53.671069+00:00
 -- url     : https://prove2.me/theorems/9a7296d3-f2cd-51dc-838b-ce32a37c70bc

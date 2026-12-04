@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8f.Thm_PositivityTheory_KReal_supp2
 -- name    : PositivityTheory.KReal.supp2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:39:19.201959+00:00
 -- url     : https://prove2.me/theorems/9d8f017b-090e-5aff-9dd3-a0ad03ee96d3

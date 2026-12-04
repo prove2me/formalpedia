@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_38.Thm_GlobalTheory_IndexCount_sclLat_anti
 -- name    : GlobalTheory.IndexCount.sclLat_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:55.393353+00:00
 -- url     : https://prove2.me/theorems/1a387022-94c8-51aa-a4e9-af326d0e5c2f

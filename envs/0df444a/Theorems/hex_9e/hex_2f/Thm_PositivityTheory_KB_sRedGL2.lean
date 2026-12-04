@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2f.Thm_PositivityTheory_KB_sRedGL2
 -- name    : PositivityTheory.KB.sRedGL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:26:49.630133+00:00
 -- url     : https://prove2.me/theorems/9e2f2ee8-11c4-58bd-b533-5de3d3c39c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_23.Thm_GlobalTheory_SchurEquiv_Scof_mul
 -- name    : GlobalTheory.SchurEquiv.Scof_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:36:14.275113+00:00
 -- url     : https://prove2.me/theorems/5623ce93-ec21-58ad-b12d-b5cbe76625a3

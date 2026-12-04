@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9c.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_herm_swap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.herm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:12:03.902024+00:00
 -- url     : https://prove2.me/theorems/7a9ca3d9-2cb2-53c6-93be-26c45b3372be

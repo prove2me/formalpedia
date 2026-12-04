@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9a.Thm_GlobalTheory_FlatLine_Definite_exists_isCoef
 -- name    : GlobalTheory.FlatLine.Definite.exists_isCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:12:39.314365+00:00
 -- url     : https://prove2.me/theorems/0f9a5b14-c1e1-56cf-9ae4-9c234ad3d2fc

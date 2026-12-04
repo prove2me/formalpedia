@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_28.Thm_LefebvreLemmas_alg_int_matrix_odd_det
 -- name    : LefebvreLemmas.alg_int_matrix_odd_det
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:27.712091+00:00
 -- url     : https://prove2.me/theorems/42286e4b-20a3-5e34-a456-ca7ae5b0d4df

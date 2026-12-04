@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_49.Thm_GlobalTheory_TripleGlue_DensePart_exists_map
 -- name    : GlobalTheory.TripleGlue.DensePart.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:53:55.021886+00:00
 -- url     : https://prove2.me/theorems/2e49edb1-e9e9-5885-9101-46a49c2b286c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_33.Thm_GlobalTheory_T_archimedeanSectionMatrix_invertible_level_reduction
 -- name    : GlobalTheory.T.archimedeanSectionMatrix_invertible_level_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:38:21.739808+00:00
 -- url     : https://prove2.me/theorems/f9336367-104d-5b57-a6f6-2420dce86ff1

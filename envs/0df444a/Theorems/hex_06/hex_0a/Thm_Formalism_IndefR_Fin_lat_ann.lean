@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0a.Thm_Formalism_IndefR_Fin_lat_ann
 -- name    : Formalism.IndefR.Fin.lat_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:47.025737+00:00
 -- url     : https://prove2.me/theorems/060a8ac1-8da2-588d-92d7-1f31c34b6229

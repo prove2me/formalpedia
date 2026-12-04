@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_68.Thm_GroundTheory_Global_hasSum_artinLocalLog
 -- name    : GroundTheory.Global.hasSum_artinLocalLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:45:47.719634+00:00
 -- url     : https://prove2.me/theorems/11682d1a-331d-5129-9199-ff5857981b5e

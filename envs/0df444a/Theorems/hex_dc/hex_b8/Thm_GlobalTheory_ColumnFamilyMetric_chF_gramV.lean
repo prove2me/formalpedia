@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b8.Thm_GlobalTheory_ColumnFamilyMetric_chF_gramV
 -- name    : GlobalTheory.ColumnFamilyMetric.chF_gramV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:16.183114+00:00
 -- url     : https://prove2.me/theorems/dcb89e6f-c808-5e7d-9bce-7869cedee3c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c3.Thm_GroundTheory_Global_HeckeCharacter_differentiableOn_continuedLFunction_of_forall
 -- name    : GroundTheory.Global.HeckeCharacter.differentiableOn_continuedLFunction_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:57:40.944518+00:00
 -- url     : https://prove2.me/theorems/1fc362f3-5dc8-52e4-8d8f-ba3f09c86375

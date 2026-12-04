@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_71.Thm_GlobalTheory_Mem_SymFrame_fmat_mulVec_mem_wLf
 -- name    : GlobalTheory.Mem.SymFrame.fmat_mulVec_mem_wLf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:47.367489+00:00
 -- url     : https://prove2.me/theorems/74718df3-bf8d-55a0-ab97-4a33244370e9

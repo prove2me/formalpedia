@@ -18681,9 +18681,9 @@
 {"parent": "P2M_GroundTheory_PAdicHodge_ACris_eval__iota_3d791609d947", "child": "GroundTheory_PAdicHodge_BdRLattice", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_PAdicHodge_ACris_eval__iota_3d791609d947", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_PAdicHodge_ACris_eval__iota_3d791609d947", "child": "GroundTheory_PowerSubgroups_CountableNeighbourhoods_PrecompleteOfSurjective", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_PAdicHodge_ACris_periodT_pow_mem__7bf41e21c087", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_PAdicHodge_AInf_norm_coeff_sub_le_iff__1c580b85cbe3", "child": "GroundTheory.PAdicHodge.AInf.mem_span_pow_iff_norm_le", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_PAdicHodge_AInf_norm_coeff_sub_le_iff__1c580b85cbe3", "child": "GroundTheory.PAdicHodge.WittVector.forall_sub_coeff_mem_iff", "via": ["solution"]}
 {"parent": "P2M_GroundTheory_PAdicHodge_AInf_norm_coeff_sub_le_iff__1c580b85cbe3", "child": "GroundTheory_PAdicHodge_AInfTopology", "via": ["solution", "statement"]}
@@ -47688,10 +47688,10 @@
 {"parent": "PI.OmFibreUniq.W.SdAbs.B_sum_left", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExChar", "via": ["solution", "statement"]}
 {"parent": "PI.OmFibreUniq.W.SdAbs.B_sum_left", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExCore", "via": ["solution", "statement"]}
 {"parent": "PI.OmFibreUniq.W.SdAbs.B_sum_left", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SmulMemHermR", "via": ["solution", "statement"]}
-{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExAbs", "via": ["statement"]}
-{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExChar", "via": ["statement"]}
-{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExCore", "via": ["statement"]}
-{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SmulMemHermR", "via": ["statement"]}
+{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExAbs", "via": ["solution", "statement"]}
+{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExChar", "via": ["solution", "statement"]}
+{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExCore", "via": ["solution", "statement"]}
+{"parent": "PI.OmFibreUniq.W.SdAbs.absSd_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SmulMemHermR", "via": ["solution", "statement"]}
 {"parent": "PI.OmFibreUniq.W.SdAbs.absolute_self_dual_measure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExAbs", "via": ["statement"]}
 {"parent": "PI.OmFibreUniq.W.SdAbs.absolute_self_dual_measure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExChar", "via": ["statement"]}
 {"parent": "PI.OmFibreUniq.W.SdAbs.absolute_self_dual_measure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExCore", "via": ["statement"]}
@@ -57370,14 +57370,14 @@
 {"parent": "PI.SelfDualBridge.W.dualAt_of_equiv", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SelfDualContinuity_ContinuousReTupSymm", "via": ["solution", "statement"]}
 {"parent": "PI.SelfDualBridge.W.dualAt_of_equiv", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdDual", "via": ["solution", "statement"]}
 {"parent": "PI.SelfDualBridge.W.dualAt_of_equiv", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensTop", "via": ["solution", "statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_SelfDualBridge", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_T2SpaceTensorProductFiniteExtension", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_AdditiveCharacterNontrivial", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_Development", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExAbs", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SelfDualContinuity_ContinuousReTupSymm", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdDual", "via": ["statement"]}
-{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensTop", "via": ["statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_SelfDualBridge", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_T2SpaceTensorProductFiniteExtension", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_AdditiveCharacterNontrivial", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_Development", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HaarFibreUniqueness_SdExAbs", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SelfDualContinuity_ContinuousReTupSymm", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdDual", "via": ["solution", "statement"]}
+{"parent": "PI.SelfDualBridge.W.dualAt_trP", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensTop", "via": ["solution", "statement"]}
 {"parent": "PI.SelfDualBridge.W.localTracePairing_add_left", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.SelfDualBridge.W.localTracePairing_add_left", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "PI.SelfDualBridge.W.localTracePairing_add_left", "child": "Formalism_PeriodIntegrals_SelfDualBridge", "via": ["solution", "statement"]}

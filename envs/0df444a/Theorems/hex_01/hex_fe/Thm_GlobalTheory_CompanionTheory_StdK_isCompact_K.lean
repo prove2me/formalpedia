@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_GlobalTheory_CompanionTheory_StdK_isCompact_K
 -- name    : GlobalTheory.CompanionTheory.StdK.isCompact_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:18:50.873199+00:00
 -- url     : https://prove2.me/theorems/01fea2ed-f8af-5617-bf2e-391cc09a3b60

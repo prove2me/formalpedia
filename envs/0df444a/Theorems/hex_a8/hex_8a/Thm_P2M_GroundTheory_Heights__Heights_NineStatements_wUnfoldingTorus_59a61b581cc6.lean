@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_NineStatements_wUnfoldingTorus_59a61b581cc6
 -- name    : P2M_GroundTheory_Heights__Heights_NineStatements_wUnfoldingTorus_59a61b581cc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:12:31.089235+00:00
 -- url     : https://prove2.me/theorems/a88ae602-6470-5ec5-b924-4293ffe31b0d

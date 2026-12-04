@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_da.hex_6c.Thm_GlobalTheory_BSP_DiscSmall_exists_E_eq
+-- name    : GlobalTheory.BSP.DiscSmall.exists_E_eq
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T10:06:26.314242+00:00
+-- url     : https://prove2.me/theorems/da6cd8ba-bd7e-54b8-aef3-ab24bc13689e
+-- title:
+--   Disc Small: exists E eq
+-- statement:
+--   The Disc Small construction uses the exists E eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/NormBaseRingToClosedDiscJPowSmall.lean#L33-L50
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/NormBaseRingToClosedDiscJPowSmall.lean#L33-L50
+
+import Definitions.hex_e2.hex_10.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom
+import Definitions.hex_5b.hex_ec.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29
+import Definitions.hex_68.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormBaseRingToClosedDiscJPowSmall
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations TensorProduct PowerSeries GlobalTheory.Prism GlobalTheory.BKReal GlobalTheory.Per GlobalTheory.BSP
+open scoped Formalism.Per NNReal
+noncomputable section
+open GlobalTheory GlobalTheory.BSP GlobalTheory.BSP.DiscSmall
+
+theorem GlobalTheory.BSP.DiscSmall.exists_E_eq {l : ℕ} [Fact l.Prime] {K : FinExt l} (bk : BK K) :
+    ∃ q : bk.S, bk.E = (X : bk.S) ^ bk.Ep.natDegree + (l : bk.S) * q := by sorry

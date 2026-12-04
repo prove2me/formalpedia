@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_69.Thm_AvramDividend_Classical_avram_p4_f4_original_components_given_terminal_l1
 -- name    : AvramDividend.Classical.avram_p4_f4_original_components_given_terminal_l1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:54:36.975196+00:00
 -- url     : https://prove2.me/theorems/f369a05b-db30-47d0-a7e2-239bda56f860

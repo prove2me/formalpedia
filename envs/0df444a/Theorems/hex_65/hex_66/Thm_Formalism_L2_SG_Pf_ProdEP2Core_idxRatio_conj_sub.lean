@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_66.Thm_Formalism_L2_SG_Pf_ProdEP2Core_idxRatio_conj_sub
 -- name    : Formalism.L2.SG.Pf.ProdEP2Core.idxRatio_conj_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:10.944649+00:00
 -- url     : https://prove2.me/theorems/6566ace8-a9c5-56de-a156-ca0a18f0a002

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a5.Thm_GlobalTheory_LamT_FieldPoly_evalFr_eq_prod_det_pow_mul
 -- name    : GlobalTheory.LamT.FieldPoly.evalFr_eq_prod_det_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:34.256481+00:00
 -- url     : https://prove2.me/theorems/82a5fcd4-4ec4-5872-8dbd-49fbff1e0b0b

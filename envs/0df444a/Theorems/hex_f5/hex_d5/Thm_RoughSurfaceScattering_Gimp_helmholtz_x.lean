@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d5.Thm_RoughSurfaceScattering_Gimp_helmholtz_x
 -- name    : RoughSurfaceScattering.Gimp_helmholtz_x
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T22:47:49.309017+00:00
 -- url     : https://prove2.me/theorems/f5d54f5e-635f-53da-a4ec-9f78b74bdd9c

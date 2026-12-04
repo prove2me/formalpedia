@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d8.Thm_GlobalTheory_T_exists_spread_theta_level_abelian_scheme_away
 -- name    : GlobalTheory.T.exists_spread_theta_level_abelian_scheme_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:34:27.315701+00:00
 -- url     : https://prove2.me/theorems/11d858c5-7588-531d-b9f7-24c1b9f99f7a

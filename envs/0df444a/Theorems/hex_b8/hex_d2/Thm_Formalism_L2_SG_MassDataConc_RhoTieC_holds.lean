@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d2.Thm_Formalism_L2_SG_MassDataConc_RhoTieC_holds
 -- name    : Formalism.L2.SG.MassDataConc.RhoTieC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:53:47.626186+00:00
 -- url     : https://prove2.me/theorems/b8d2194c-2276-5ea8-a5d2-2bd5d68e7a57

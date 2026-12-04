@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c9.Thm_GlobalTheory_TripleLocal_att_of_frobMatch
 -- name    : GlobalTheory.TripleLocal.att_of_frobMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:39:53.625483+00:00
 -- url     : https://prove2.me/theorems/bcc9bc1f-9a52-5413-ad48-e3d68a1802ed

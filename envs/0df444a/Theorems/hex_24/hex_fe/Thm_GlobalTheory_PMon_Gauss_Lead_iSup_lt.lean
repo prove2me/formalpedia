@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fe.Thm_GlobalTheory_PMon_Gauss_Lead_iSup_lt
 -- name    : GlobalTheory.PMon.Gauss.Lead.iSup_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:19:34.475617+00:00
 -- url     : https://prove2.me/theorems/24feabbb-69b4-5d99-b2b1-2bf0f84bb8e9

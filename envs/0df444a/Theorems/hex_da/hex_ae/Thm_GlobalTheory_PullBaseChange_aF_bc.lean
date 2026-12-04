@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_GlobalTheory_PullBaseChange_aF_bc
 -- name    : GlobalTheory.PullBaseChange.aF_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:02.374035+00:00
 -- url     : https://prove2.me/theorems/daae5432-95ea-5bf1-bc90-7f85a3b28a48

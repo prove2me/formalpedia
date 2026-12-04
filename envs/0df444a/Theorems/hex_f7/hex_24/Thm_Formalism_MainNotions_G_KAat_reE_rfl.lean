@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_24.Thm_Formalism_MainNotions_G_KAat_reE_rfl
 -- name    : Formalism.MainNotions.G.KAat.reE_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:54.775906+00:00
 -- url     : https://prove2.me/theorems/f7241abb-c216-55e5-bf65-59eb2f806688

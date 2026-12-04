@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_eb.Thm_GlobalTheory_Cartier_Presents_mem_of_mem_ratSet
 -- name    : GlobalTheory.Cartier.Presents.mem_of_mem_ratSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:35:05.480623+00:00
 -- url     : https://prove2.me/theorems/81ebb6fc-7517-56e8-80ec-3f1a50a1c500

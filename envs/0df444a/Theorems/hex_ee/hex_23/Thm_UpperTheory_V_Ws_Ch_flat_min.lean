@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_23.Thm_UpperTheory_V_Ws_Ch_flat_min
 -- name    : UpperTheory.V.Ws.Ch.flat_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:30:20.429477+00:00
 -- url     : https://prove2.me/theorems/ee23ade6-552b-5373-beab-dfe61338223f

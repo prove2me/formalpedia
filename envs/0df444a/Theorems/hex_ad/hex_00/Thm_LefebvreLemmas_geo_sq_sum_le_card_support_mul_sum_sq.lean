@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_00.Thm_LefebvreLemmas_geo_sq_sum_le_card_support_mul_sum_sq
 -- name    : LefebvreLemmas.geo_sq_sum_le_card_support_mul_sum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:33.855481+00:00
 -- url     : https://prove2.me/theorems/ad008e23-efed-536b-931a-af945af9a7ab

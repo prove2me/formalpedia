@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ba.Thm_GlobalTheory_CoverTrace_norm_dot_le
 -- name    : GlobalTheory.CoverTrace.norm_dot_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:16:49.768654+00:00
 -- url     : https://prove2.me/theorems/66baaa94-0171-523d-8f5d-361bdfe0cefb

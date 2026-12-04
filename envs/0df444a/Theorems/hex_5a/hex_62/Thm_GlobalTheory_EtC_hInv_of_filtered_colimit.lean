@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_62.Thm_GlobalTheory_EtC_hInv_of_filtered_colimit
 -- name    : GlobalTheory.EtC.hInv_of_filtered_colimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:44:34.041934+00:00
 -- url     : https://prove2.me/theorems/5a623301-3a59-51a4-a012-ce3063a196e2

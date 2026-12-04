@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_04.Thm_GlobalTheory_LamT_MetUniq_spMap_dualMap_id
 -- name    : GlobalTheory.LamT.MetUniq.spMap_dualMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:44:36.83079+00:00
 -- url     : https://prove2.me/theorems/f904f6cd-02f1-5ff2-90cf-dcbe899d5cab

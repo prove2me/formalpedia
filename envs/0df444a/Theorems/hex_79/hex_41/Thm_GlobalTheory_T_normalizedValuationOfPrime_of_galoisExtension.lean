@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_41.Thm_GlobalTheory_T_normalizedValuationOfPrime_of_galoisExtension
 -- name    : GlobalTheory.T.normalizedValuationOfPrime_of_galoisExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:05:30.979232+00:00
 -- url     : https://prove2.me/theorems/7941353d-762b-5708-ac42-8d12492877fb

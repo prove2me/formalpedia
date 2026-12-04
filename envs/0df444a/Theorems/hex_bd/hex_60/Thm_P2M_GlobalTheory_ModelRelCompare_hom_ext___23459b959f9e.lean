@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_60.Thm_P2M_GlobalTheory_ModelRelCompare_hom_ext___23459b959f9e
 -- name    : P2M_GlobalTheory_ModelRelCompare_hom_ext___23459b959f9e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:50:04.57148+00:00
 -- url     : https://prove2.me/theorems/bd60e1d8-d424-563d-a1d4-fc08ae6b2161

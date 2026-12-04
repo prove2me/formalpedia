@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_79.Thm_GlobalTheory_HolDict_Chart_main
 -- name    : GlobalTheory.HolDict.Chart.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:45:29.721952+00:00
 -- url     : https://prove2.me/theorems/56790b73-7a68-52b4-8c58-e7901c2a7d7c

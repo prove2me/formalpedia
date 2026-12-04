@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_75.Thm_GlobalTheory_ProjHol_eq_of_eventuallyEq
 -- name    : GlobalTheory.ProjHol.eq_of_eventuallyEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:11.53691+00:00
 -- url     : https://prove2.me/theorems/b6758886-21a0-5a67-8df0-b579339c7ae8

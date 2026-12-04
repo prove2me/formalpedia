@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_29.Thm_PositivityTheory_RgGu_NR_BoundB_val_le_one
 -- name    : PositivityTheory.RgGu.NR.BoundB.val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:10:25.737215+00:00
 -- url     : https://prove2.me/theorems/1729e4a6-016e-5963-a484-dc8c80faa0bb

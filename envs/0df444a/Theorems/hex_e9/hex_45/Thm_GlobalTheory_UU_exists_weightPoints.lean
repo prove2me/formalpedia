@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_45.Thm_GlobalTheory_UU_exists_weightPoints
 -- name    : GlobalTheory.UU.exists_weightPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:46.760451+00:00
 -- url     : https://prove2.me/theorems/e9454f7d-e8c4-57f8-a3ad-f7af9ba3197c

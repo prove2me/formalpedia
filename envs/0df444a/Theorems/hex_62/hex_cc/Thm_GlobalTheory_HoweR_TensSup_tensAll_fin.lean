@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cc.Thm_GlobalTheory_HoweR_TensSup_tensAll_fin
 -- name    : GlobalTheory.HoweR.TensSup.tensAll_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:01.179268+00:00
 -- url     : https://prove2.me/theorems/62ccfd8e-d067-5780-b3a0-a7559badf143

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e5.Thm_GlobalTheory_MumfordLocalComplex_exists_ideal_free_complex_at_origin
 -- name    : GlobalTheory.MumfordLocalComplex.exists_ideal_free_complex_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:40:15.073397+00:00
 -- url     : https://prove2.me/theorems/52e596a5-8ed7-50ed-9348-0f6fc9c32901

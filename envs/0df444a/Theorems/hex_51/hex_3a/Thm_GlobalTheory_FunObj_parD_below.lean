@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3a.Thm_GlobalTheory_FunObj_parD_below
 -- name    : GlobalTheory.FunObj.parD_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:08:46.613157+00:00
 -- url     : https://prove2.me/theorems/513acd39-6119-5116-b3e1-6d4735302726

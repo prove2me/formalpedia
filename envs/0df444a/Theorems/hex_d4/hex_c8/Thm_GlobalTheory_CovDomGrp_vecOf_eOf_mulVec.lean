@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c8.Thm_GlobalTheory_CovDomGrp_vecOf_eOf_mulVec
 -- name    : GlobalTheory.CovDomGrp.vecOf_eOf_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:24.213155+00:00
 -- url     : https://prove2.me/theorems/d4c83bfd-745f-50b1-80f8-fa7c9af6439e

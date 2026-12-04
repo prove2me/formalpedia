@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_FieldNumbers_HilbEventuallyPoly_d213a8f3a404
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Closed_FieldNumbers_HilbEventuallyPoly_d213a8f3a404
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:30:09.89156+00:00
 -- url     : https://prove2.me/theorems/c10de258-4b4c-52cd-987c-795ba722826e

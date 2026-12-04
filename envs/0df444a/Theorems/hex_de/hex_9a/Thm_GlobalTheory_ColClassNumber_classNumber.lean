@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9a.Thm_GlobalTheory_ColClassNumber_classNumber
 -- name    : GlobalTheory.ColClassNumber.classNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:12:01.518651+00:00
 -- url     : https://prove2.me/theorems/de9a687c-cf13-5c4a-a685-1e1d643e60a7

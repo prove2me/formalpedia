@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_02.Thm_LefebvreLemmas_geo_no_lattice_equilateral_triangle
 -- name    : LefebvreLemmas.geo_no_lattice_equilateral_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:14.200737+00:00
 -- url     : https://prove2.me/theorems/7d02c611-0573-56ef-bdef-3a7528973aee

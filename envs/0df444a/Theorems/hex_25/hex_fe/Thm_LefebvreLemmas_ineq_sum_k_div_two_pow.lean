@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fe.Thm_LefebvreLemmas_ineq_sum_k_div_two_pow
 -- name    : LefebvreLemmas.ineq_sum_k_div_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:21.008482+00:00
 -- url     : https://prove2.me/theorems/25fe94cf-17c4-55ba-a8da-206c0e179b29

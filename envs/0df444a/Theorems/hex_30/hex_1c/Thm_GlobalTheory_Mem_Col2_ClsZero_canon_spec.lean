@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1c.Thm_GlobalTheory_Mem_Col2_ClsZero_canon_spec
 -- name    : GlobalTheory.Mem.Col2.ClsZero.canon_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:07.070631+00:00
 -- url     : https://prove2.me/theorems/301c120e-b3f1-5414-a80c-fbb981fcdf70

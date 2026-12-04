@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_76.Thm_GlobalTheory_HubX_InvariantsNoJump_mem_Jset_of_isJumpV
 -- name    : GlobalTheory.HubX.InvariantsNoJump.mem_Jset_of_isJumpV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:35.138524+00:00
 -- url     : https://prove2.me/theorems/b8765e5c-bbab-5255-abea-ca37299f16c6

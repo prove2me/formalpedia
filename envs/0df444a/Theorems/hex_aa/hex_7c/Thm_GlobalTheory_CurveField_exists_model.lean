@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7c.Thm_GlobalTheory_CurveField_exists_model
 -- name    : GlobalTheory.CurveField.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:24:19.751254+00:00
 -- url     : https://prove2.me/theorems/aa7c0a9a-7258-5c83-8cc7-2c52e5a40416

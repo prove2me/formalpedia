@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7c.Thm_AvramDividend_Classical_postPaymentReserve_continuousQuadraticVariation_eq_driver
 -- name    : AvramDividend.Classical.postPaymentReserve_continuousQuadraticVariation_eq_driver
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T16:42:21.492114+00:00
 -- url     : https://prove2.me/theorems/527ca01c-050c-5c34-94b7-80686678ebd4

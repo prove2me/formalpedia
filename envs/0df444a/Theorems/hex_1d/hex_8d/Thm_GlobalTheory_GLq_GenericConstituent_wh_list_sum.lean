@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8d.Thm_GlobalTheory_GLq_GenericConstituent_wh_list_sum
 -- name    : GlobalTheory.GLq.GenericConstituent.wh_list_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:32:41.398747+00:00
 -- url     : https://prove2.me/theorems/1d8d272c-5561-5b8f-a88a-04a212118bb9

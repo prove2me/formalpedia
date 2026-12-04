@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_18.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WeightFlagWeyl_IsFrameExtremalUnit_extremal
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.WeightFlagWeyl.IsFrameExtremalUnit.extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:40.011736+00:00
 -- url     : https://prove2.me/theorems/f7182525-6d75-553c-8a97-5df5b075fd6f

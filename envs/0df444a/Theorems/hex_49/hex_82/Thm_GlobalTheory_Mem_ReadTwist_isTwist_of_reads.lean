@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_82.Thm_GlobalTheory_Mem_ReadTwist_isTwist_of_reads
 -- name    : GlobalTheory.Mem.ReadTwist.isTwist_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:28:07.249511+00:00
 -- url     : https://prove2.me/theorems/49829c1d-7005-5fb6-af7d-d2dc34160320

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e0.Thm_Formalism_L2_SG_Pf_FCount_fiberCount_of
 -- name    : Formalism.L2.SG.Pf.FCount.fiberCount_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:19:21.801192+00:00
 -- url     : https://prove2.me/theorems/f2e0b554-c16b-558e-931a-39866add6f77

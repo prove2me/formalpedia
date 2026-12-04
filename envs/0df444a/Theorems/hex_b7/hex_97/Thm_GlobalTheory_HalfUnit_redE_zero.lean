@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_97.Thm_GlobalTheory_HalfUnit_redE_zero
 -- name    : GlobalTheory.HalfUnit.redE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:10:02.922085+00:00
 -- url     : https://prove2.me/theorems/b797f0dc-3aa4-5647-b797-1ea1a6b8cdd5

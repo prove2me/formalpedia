@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_88.Thm_LefebvreLemmas_nt_seven_dvd_two_pow
 -- name    : LefebvreLemmas.nt_seven_dvd_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:49:04.482487+00:00
 -- url     : https://prove2.me/theorems/918802e6-7b6e-5f2f-b5d7-15d0366fe316

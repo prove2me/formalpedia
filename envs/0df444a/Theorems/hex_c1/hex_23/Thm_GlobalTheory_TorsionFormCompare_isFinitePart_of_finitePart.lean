@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_23.Thm_GlobalTheory_TorsionFormCompare_isFinitePart_of_finitePart
 -- name    : GlobalTheory.TorsionFormCompare.isFinitePart_of_finitePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:06:23.526923+00:00
 -- url     : https://prove2.me/theorems/c123865f-59c5-5f7b-9dfd-1e1061050b4c

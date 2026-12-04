@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_74.Thm_GlobalTheory_OneMapAll_isUnf_unfExt
 -- name    : GlobalTheory.OneMapAll.isUnf_unfExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:19:05.431191+00:00
 -- url     : https://prove2.me/theorems/6474d0b2-38a5-5237-9467-8ba4b392cb41

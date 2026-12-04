@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0d.Thm_GlobalTheory_Mem_Th_Realises_tieBm
 -- name    : GlobalTheory.Mem.Th.Realises.tieBm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:13.201498+00:00
 -- url     : https://prove2.me/theorems/cb0d3257-481c-5c38-a996-c130ab2a56fb

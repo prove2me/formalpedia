@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_29.Thm_GlobalTheory_RationalValues_placeEx_of_type_mem
 -- name    : GlobalTheory.RationalValues.placeEx_of_type_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:20.187472+00:00
 -- url     : https://prove2.me/theorems/52296f9e-2e96-5c3e-aa7d-be766a17b55c

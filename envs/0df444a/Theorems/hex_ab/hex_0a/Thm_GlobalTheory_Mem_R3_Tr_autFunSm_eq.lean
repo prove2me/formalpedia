@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0a.Thm_GlobalTheory_Mem_R3_Tr_autFunSm_eq
 -- name    : GlobalTheory.Mem.R3.Tr.autFunSm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:00.992916+00:00
 -- url     : https://prove2.me/theorems/ab0a90c0-4c20-50a0-a40a-3f823cab2557

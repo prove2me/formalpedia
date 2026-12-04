@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_05.Thm_GlobalTheory_IntShell_nabs_le_of_mem_cball
 -- name    : GlobalTheory.IntShell.nabs_le_of_mem_cball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:56.853174+00:00
 -- url     : https://prove2.me/theorems/f00508b3-47f7-52b9-9807-6384eed6a68a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_41.Thm_GlobalTheory_Cartier_Presents_ratioField_resPt
 -- name    : GlobalTheory.Cartier.Presents.ratioField_resPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:34:45.33362+00:00
 -- url     : https://prove2.me/theorems/6441b832-61ba-53a8-a460-c33ae2bf80a5

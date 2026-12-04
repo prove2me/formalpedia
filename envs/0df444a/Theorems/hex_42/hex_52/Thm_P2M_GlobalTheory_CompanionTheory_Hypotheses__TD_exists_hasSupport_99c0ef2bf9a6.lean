@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_52.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_hasSupport_99c0ef2bf9a6
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_hasSupport_99c0ef2bf9a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:58.272984+00:00
 -- url     : https://prove2.me/theorems/4252b5f1-530d-57ea-9788-057e4bacdc59

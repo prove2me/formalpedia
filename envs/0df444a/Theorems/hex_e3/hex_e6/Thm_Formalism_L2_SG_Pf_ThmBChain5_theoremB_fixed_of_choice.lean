@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e6.Thm_Formalism_L2_SG_Pf_ThmBChain5_theoremB_fixed_of_choice
 -- name    : Formalism.L2.SG.Pf.ThmBChain5.theoremB_fixed_of_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:50:18.489965+00:00
 -- url     : https://prove2.me/theorems/e3e65fe3-8a71-5751-ab09-5963950f68e1

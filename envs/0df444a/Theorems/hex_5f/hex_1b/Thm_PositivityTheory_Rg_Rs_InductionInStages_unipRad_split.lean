@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1b.Thm_PositivityTheory_Rg_Rs_InductionInStages_unipRad_split
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.unipRad_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:29.061634+00:00
 -- url     : https://prove2.me/theorems/5f1b2a9d-9677-5e99-a54d-c695964715b6

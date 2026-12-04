@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_T_exists_satakeParameter_inertDatum_of_dictionary_spherical
 -- name    : GlobalTheory.T.exists_satakeParameter_inertDatum_of_dictionary_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:45.323704+00:00
 -- url     : https://prove2.me/theorems/e777fa35-0893-5223-ace0-8c23aaa2643f

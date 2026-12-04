@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_25.Thm_AvramDividend_Classical_avram_p4_f4_original_positive_clock_zero_vanishing_stochastic_envelope
 -- name    : AvramDividend.Classical.avram_p4_f4_original_positive_clock_zero_vanishing_stochastic_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:37:00.956387+00:00
 -- url     : https://prove2.me/theorems/24250a38-4017-4d2c-b66e-799bd9933d71

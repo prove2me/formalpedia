@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_GlobalTheory_HolDict_PrincLev_mem_of_isLevelK
 -- name    : GlobalTheory.HolDict.PrincLev.mem_of_isLevelK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:10.507715+00:00
 -- url     : https://prove2.me/theorems/fd4ff270-a979-5c26-845f-517a90d7a595

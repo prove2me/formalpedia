@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b5.Thm_GlobalTheory_LocOver_UnipOnto_N_eq
 -- name    : GlobalTheory.LocOver.UnipOnto.N_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:27:34.259691+00:00
 -- url     : https://prove2.me/theorems/48b59c0b-3af1-5e54-a2f3-24eb69cb2f3d

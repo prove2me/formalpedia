@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_04.Thm_GlobalTheory_GeomConn_comp_eq_of_fnAlgClosed
 -- name    : GlobalTheory.GeomConn.comp_eq_of_fnAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:39:53.269619+00:00
 -- url     : https://prove2.me/theorems/8d045692-bb47-5654-9110-f233e69ce140

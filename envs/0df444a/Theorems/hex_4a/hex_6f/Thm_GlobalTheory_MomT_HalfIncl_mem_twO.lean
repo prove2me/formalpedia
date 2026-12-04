@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6f.Thm_GlobalTheory_MomT_HalfIncl_mem_twO
 -- name    : GlobalTheory.MomT.HalfIncl.mem_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:10.817676+00:00
 -- url     : https://prove2.me/theorems/4a6fd44b-eec1-58ed-b1fe-3b54048b260b

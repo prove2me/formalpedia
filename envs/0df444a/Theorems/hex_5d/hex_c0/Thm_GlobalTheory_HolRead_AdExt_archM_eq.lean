@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c0.Thm_GlobalTheory_HolRead_AdExt_archM_eq
 -- name    : GlobalTheory.HolRead.AdExt.archM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:39:06.050764+00:00
 -- url     : https://prove2.me/theorems/5dc0a59a-5b2f-589c-be1f-e728c5f15d61

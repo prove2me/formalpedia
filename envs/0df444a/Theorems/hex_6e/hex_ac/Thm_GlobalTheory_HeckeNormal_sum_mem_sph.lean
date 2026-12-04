@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ac.Thm_GlobalTheory_HeckeNormal_sum_mem_sph
 -- name    : GlobalTheory.HeckeNormal.sum_mem_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:12.408938+00:00
 -- url     : https://prove2.me/theorems/6eac9c76-bf47-5210-8145-d385d70fca70

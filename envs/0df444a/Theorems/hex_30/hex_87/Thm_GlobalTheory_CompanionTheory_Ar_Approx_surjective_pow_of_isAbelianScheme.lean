@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_Approx_surjective_pow_of_isAbelianScheme
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.surjective_pow_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:37:53.970565+00:00
 -- url     : https://prove2.me/theorems/30873433-a3f5-53f8-ba1c-a1b7612f43c7

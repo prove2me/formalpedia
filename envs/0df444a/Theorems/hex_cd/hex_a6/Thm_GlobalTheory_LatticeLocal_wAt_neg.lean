@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a6.Thm_GlobalTheory_LatticeLocal_wAt_neg
 -- name    : GlobalTheory.LatticeLocal.wAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:26.922665+00:00
 -- url     : https://prove2.me/theorems/cda6c3a9-a930-513f-b14f-ef2c9d3d13fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5e.Thm_GlobalTheory_BKReal_card_Fq
 -- name    : GlobalTheory.BKReal.card_Fq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:42.31856+00:00
 -- url     : https://prove2.me/theorems/375e78be-4f49-516d-8038-1ac73894a98c

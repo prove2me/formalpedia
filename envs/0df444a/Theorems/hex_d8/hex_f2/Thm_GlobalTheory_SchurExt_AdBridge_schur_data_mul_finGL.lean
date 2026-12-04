@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f2.Thm_GlobalTheory_SchurExt_AdBridge_schur_data_mul_finGL
 -- name    : GlobalTheory.SchurExt.AdBridge.schur_data_mul_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:30:53.499678+00:00
 -- url     : https://prove2.me/theorems/d8f2bda4-3e93-5c36-84ad-da3dc4b0a570

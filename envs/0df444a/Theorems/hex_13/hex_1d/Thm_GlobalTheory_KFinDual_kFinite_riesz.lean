@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1d.Thm_GlobalTheory_KFinDual_kFinite_riesz
 -- name    : GlobalTheory.KFinDual.kFinite_riesz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:43.95692+00:00
 -- url     : https://prove2.me/theorems/131d6557-fd3a-57a7-bbcc-a5e6653254ea

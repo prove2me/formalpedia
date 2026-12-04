@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4f.Thm_UpperTheory_V_Ws_spaceEx
 -- name    : UpperTheory.V.Ws.spaceEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:22:14.468786+00:00
 -- url     : https://prove2.me/theorems/574f1336-9c54-50ea-8d95-bd5c8f46e4d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_Formalism_FourierDecayAlt_P_CutSE_waveJc_wave
 -- name    : Formalism.FourierDecayAlt.P.CutSE.waveJc_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:36.82371+00:00
 -- url     : https://prove2.me/theorems/5e0987f3-6e37-5b07-97c3-b368c01958d6

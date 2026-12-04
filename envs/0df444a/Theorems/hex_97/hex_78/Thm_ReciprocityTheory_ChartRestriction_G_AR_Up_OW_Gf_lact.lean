@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_78.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_Gf_lact
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.Gf_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:59.810905+00:00
 -- url     : https://prove2.me/theorems/97789028-22f9-530f-acfc-4fa0fb87dd07

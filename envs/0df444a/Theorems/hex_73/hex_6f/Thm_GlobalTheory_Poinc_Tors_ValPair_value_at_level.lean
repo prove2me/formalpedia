@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6f.Thm_GlobalTheory_Poinc_Tors_ValPair_value_at_level
 -- name    : GlobalTheory.Poinc.Tors.ValPair.value_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:42.436+00:00
 -- url     : https://prove2.me/theorems/736fec8a-b0d2-56ac-8b3e-48bc6b274112

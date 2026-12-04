@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5a.Thm_GlobalTheory_NonDominant_evR_map
 -- name    : GlobalTheory.NonDominant.evR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:50:22.901145+00:00
 -- url     : https://prove2.me/theorems/975a7166-34c5-5c5b-909b-5787de800694

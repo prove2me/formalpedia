@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e7.Thm_UpperTheory_V_GC_H2_galois_quotient_surjective
 -- name    : UpperTheory.V.GC.H2_galois_quotient_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:54.48756+00:00
 -- url     : https://prove2.me/theorems/c7e76c4b-a3d7-592b-9248-e51f3a211601

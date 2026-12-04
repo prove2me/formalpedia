@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_32.Thm_GlobalTheory_JointHarm_MinorBottom_mulSingle_cases
 -- name    : GlobalTheory.JointHarm.MinorBottom.mulSingle_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:11.262056+00:00
 -- url     : https://prove2.me/theorems/383208eb-fce1-5320-9f96-4f7b6238d668

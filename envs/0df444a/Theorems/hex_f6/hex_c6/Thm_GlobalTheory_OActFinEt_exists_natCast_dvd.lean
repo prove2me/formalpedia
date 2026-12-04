@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c6.Thm_GlobalTheory_OActFinEt_exists_natCast_dvd
 -- name    : GlobalTheory.OActFinEt.exists_natCast_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:19:53.875017+00:00
 -- url     : https://prove2.me/theorems/f6c66682-048c-528f-ac13-d6a08e856374

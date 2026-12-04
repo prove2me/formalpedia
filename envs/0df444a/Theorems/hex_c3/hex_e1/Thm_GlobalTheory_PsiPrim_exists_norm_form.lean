@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e1.Thm_GlobalTheory_PsiPrim_exists_norm_form
 -- name    : GlobalTheory.PsiPrim.exists_norm_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:21.737698+00:00
 -- url     : https://prove2.me/theorems/c3e107e2-1508-5304-ad24-b303980632f9

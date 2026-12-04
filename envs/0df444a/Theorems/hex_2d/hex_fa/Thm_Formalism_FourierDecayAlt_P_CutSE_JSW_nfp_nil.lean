@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fa.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_nfp_nil
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.nfp_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:17.640705+00:00
 -- url     : https://prove2.me/theorems/2dfab2b9-fd4b-5a68-9a5f-92259594cf93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_63.Thm_GlobalTheory_FockBaseChange_pureTensorO_X_mul
 -- name    : GlobalTheory.FockBaseChange.pureTensorO_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:51:16.849308+00:00
 -- url     : https://prove2.me/theorems/2a634ad3-68bd-5809-bda2-91ddf4c978df

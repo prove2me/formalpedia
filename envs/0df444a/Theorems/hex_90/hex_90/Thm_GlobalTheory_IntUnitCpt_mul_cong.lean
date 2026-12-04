@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_90.Thm_GlobalTheory_IntUnitCpt_mul_cong
 -- name    : GlobalTheory.IntUnitCpt.mul_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:53.89748+00:00
 -- url     : https://prove2.me/theorems/90909fff-9870-52ba-862f-24cdae6f2456

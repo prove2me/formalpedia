@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0e.Thm_GlobalTheory_RgGu_Nup2_jac_deriv_rel
 -- name    : GlobalTheory.RgGu.Nup2.jac_deriv_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:01.800973+00:00
 -- url     : https://prove2.me/theorems/650e48d4-568d-59fa-92e8-75c12bac255c

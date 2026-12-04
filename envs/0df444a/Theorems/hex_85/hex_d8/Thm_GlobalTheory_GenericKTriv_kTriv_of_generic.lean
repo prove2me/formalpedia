@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d8.Thm_GlobalTheory_GenericKTriv_kTriv_of_generic
 -- name    : GlobalTheory.GenericKTriv.kTriv_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:45:16.528909+00:00
 -- url     : https://prove2.me/theorems/85d81524-6e65-58d0-b644-3b4250230ce7

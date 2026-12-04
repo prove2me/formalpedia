@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_41.Thm_GlobalTheory_PsiAbelian_psiUnitOn_abLocus
 -- name    : GlobalTheory.PsiAbelian.psiUnitOn_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:48:12.429227+00:00
 -- url     : https://prove2.me/theorems/5341afee-d504-50ab-be7c-b791c1cedfd4

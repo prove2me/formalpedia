@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a0.Thm_GlobalTheory_T_pseudo_coefficient_unitary_pq
 -- name    : GlobalTheory.T.pseudo_coefficient_unitary_pq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:50:32.180639+00:00
 -- url     : https://prove2.me/theorems/4ca05ad0-717a-50ff-a8bb-5d9fbb546095

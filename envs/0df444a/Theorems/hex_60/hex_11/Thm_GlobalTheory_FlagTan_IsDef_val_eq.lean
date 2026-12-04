@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_11.Thm_GlobalTheory_FlagTan_IsDef_val_eq
 -- name    : GlobalTheory.FlagTan.IsDef.val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:16:33.209165+00:00
 -- url     : https://prove2.me/theorems/60110ddd-ff2f-5686-bcf9-2c7063f2c7ac

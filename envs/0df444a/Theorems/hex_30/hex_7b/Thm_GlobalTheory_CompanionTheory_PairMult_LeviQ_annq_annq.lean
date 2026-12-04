@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7b.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_annq_annq
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.annq_annq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:14:57.236238+00:00
 -- url     : https://prove2.me/theorems/307b6ff1-6d80-5d11-b573-16faabd2aa15

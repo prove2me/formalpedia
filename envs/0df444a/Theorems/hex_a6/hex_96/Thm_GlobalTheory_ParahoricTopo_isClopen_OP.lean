@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_96.Thm_GlobalTheory_ParahoricTopo_isClopen_OP
 -- name    : GlobalTheory.ParahoricTopo.isClopen_OP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:24.019909+00:00
 -- url     : https://prove2.me/theorems/a6961c60-d0ee-5dc7-a91d-5badb3fc0e7a

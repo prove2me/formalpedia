@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_GlobalTheory_HaarWeight_endMin_sq
 -- name    : GlobalTheory.HaarWeight.endMin_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:14:18.266154+00:00
 -- url     : https://prove2.me/theorems/1b1d334b-5ec4-55ad-8ebc-8c9dabf5f5d7

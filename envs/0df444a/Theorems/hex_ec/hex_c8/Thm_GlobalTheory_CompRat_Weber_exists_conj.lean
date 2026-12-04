@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c8.Thm_GlobalTheory_CompRat_Weber_exists_conj
 -- name    : GlobalTheory.CompRat.Weber.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:39:14.40178+00:00
 -- url     : https://prove2.me/theorems/ecc85ed8-334a-5644-8ca7-16a670d14a5b

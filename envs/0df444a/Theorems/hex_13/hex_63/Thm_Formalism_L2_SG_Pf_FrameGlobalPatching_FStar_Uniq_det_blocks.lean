@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_63.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_det_blocks
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.det_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:58.851769+00:00
 -- url     : https://prove2.me/theorems/136396b9-61d3-523f-90d0-b5ca8237042b

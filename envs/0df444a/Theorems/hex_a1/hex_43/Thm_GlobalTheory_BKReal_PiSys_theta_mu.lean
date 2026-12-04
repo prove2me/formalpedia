@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_GlobalTheory_BKReal_PiSys_theta_mu
 -- name    : GlobalTheory.BKReal.PiSys.theta_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:34:38.703799+00:00
 -- url     : https://prove2.me/theorems/a1434396-d2d8-5767-ba14-5705f49a3a3e

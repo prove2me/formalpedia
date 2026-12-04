@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b3.Thm_GlobalTheory_CompanionTheory_GodementH_one_le_vecHt
 -- name    : GlobalTheory.CompanionTheory.GodementH.one_le_vecHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:18:19.661646+00:00
 -- url     : https://prove2.me/theorems/33b351df-6c95-51ab-9ae1-669f6d8ffb72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a1.Thm_Formalism_L2_SG_Pf_ThSomePf_blkMod_comps
 -- name    : Formalism.L2.SG.Pf.ThSomePf.blkMod_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:08:37.287037+00:00
 -- url     : https://prove2.me/theorems/f9a16f06-172e-5c8e-b9a7-506478dbfc3c

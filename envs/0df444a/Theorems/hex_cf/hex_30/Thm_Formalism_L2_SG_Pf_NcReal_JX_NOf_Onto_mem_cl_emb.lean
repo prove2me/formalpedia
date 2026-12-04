@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_30.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Onto_mem_cl_emb
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Onto.mem_cl_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:40.817584+00:00
 -- url     : https://prove2.me/theorems/cf308de7-b868-53e5-9811-2e150e326012

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ce.Thm_GlobalTheory_T_differentiableOn_readings_normalised_theta_points
 -- name    : GlobalTheory.T.differentiableOn_readings_normalised_theta_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:15:47.403032+00:00
 -- url     : https://prove2.me/theorems/9acec164-be08-5d1e-a242-8ea11ad87271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3d.Thm_GlobalTheory_Mem_ChiIdeal_finprod_val_congr
 -- name    : GlobalTheory.Mem.ChiIdeal.finprod_val_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:47.396503+00:00
 -- url     : https://prove2.me/theorems/673dbc1c-e42d-565c-8b1b-aeeff7b9524b

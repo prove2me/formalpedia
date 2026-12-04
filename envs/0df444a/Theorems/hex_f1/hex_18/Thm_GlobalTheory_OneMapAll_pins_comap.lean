@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_18.Thm_GlobalTheory_OneMapAll_pins_comap
 -- name    : GlobalTheory.OneMapAll.pins_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:06.273422+00:00
 -- url     : https://prove2.me/theorems/f118e55e-209b-54f2-b54d-b47aa7e8d119

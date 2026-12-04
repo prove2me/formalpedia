@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5c.Thm_GlobalTheory_TypeSum_SmoothFrechet_der_eq
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:08.091075+00:00
 -- url     : https://prove2.me/theorems/5a5c6973-bfed-5a4b-92e1-e84b58e0117c

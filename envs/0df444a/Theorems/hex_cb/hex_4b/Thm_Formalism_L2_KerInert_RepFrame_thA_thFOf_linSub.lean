@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4b.Thm_Formalism_L2_KerInert_RepFrame_thA_thFOf_linSub
 -- name    : Formalism.L2.KerInert.RepFrame.thA_thFOf_linSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:13.743305+00:00
 -- url     : https://prove2.me/theorems/cb4b14d9-6070-562d-8b80-0d622704831f

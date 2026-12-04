@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_37.Thm_GlobalTheory_NatFamily_exists_taylor_ne
 -- name    : GlobalTheory.NatFamily.exists_taylor_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:18:25.26767+00:00
 -- url     : https://prove2.me/theorems/a3371797-8df9-55de-ba6e-44585d8b9b8e

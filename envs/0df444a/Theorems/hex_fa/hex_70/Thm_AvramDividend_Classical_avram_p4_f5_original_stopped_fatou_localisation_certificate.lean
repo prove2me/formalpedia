@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_70.Thm_AvramDividend_Classical_avram_p4_f5_original_stopped_fatou_localisation_certificate
 -- name    : AvramDividend.Classical.avram_p4_f5_original_stopped_fatou_localisation_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:17:23.210707+00:00
 -- url     : https://prove2.me/theorems/fa7052b1-9977-4b99-84ad-b05b84092ef2

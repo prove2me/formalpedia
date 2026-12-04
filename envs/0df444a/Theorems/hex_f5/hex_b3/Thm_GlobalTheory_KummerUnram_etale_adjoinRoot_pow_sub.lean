@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b3.Thm_GlobalTheory_KummerUnram_etale_adjoinRoot_pow_sub
 -- name    : GlobalTheory.KummerUnram.etale_adjoinRoot_pow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:32:13.269413+00:00
 -- url     : https://prove2.me/theorems/f5b39060-ba21-5c42-856a-908c1fabaae6

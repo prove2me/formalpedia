@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4b.Thm_CrystallineSemistableComparison_SH_red_phi
 -- name    : CrystallineSemistableComparison.SH.red_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:40:24.731689+00:00
 -- url     : https://prove2.me/theorems/794b02d0-25c7-5bd2-8949-bd77c04a3515

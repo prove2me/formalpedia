@@ -16246,7 +16246,7 @@
 {"parent": "MartOT.Opt.theorem_1_7", "child": "MartOT.Opt.theorem_5_3", "via": ["solution"]}
 {"parent": "MartOT.Opt.theorem_1_7", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.theorem_1_9", "child": "MartOT_Var_Setting", "via": ["statement"]}
-{"parent": "MartOT.Opt.theorem_4_18", "child": "MartOT_Var_Setting", "via": ["statement"]}
+{"parent": "MartOT.Opt.theorem_4_18", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Opt.theorem_5_3", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Product.curtain_target_least", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}
 {"parent": "MartOT.Product.eq_16", "child": "MartOT_Var_Setting", "via": ["solution", "statement"]}

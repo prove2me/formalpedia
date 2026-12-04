@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4a.Thm_GlobalTheory_OrdLoc_icr_le_ker_of_conj
 -- name    : GlobalTheory.OrdLoc.icr_le_ker_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:13.126361+00:00
 -- url     : https://prove2.me/theorems/304a8bdb-b0e0-5b92-83a3-68fe942bc866

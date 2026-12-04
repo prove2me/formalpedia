@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f2.Thm_LefebvreLemmas_comb_exists_pair_sum_two_mul_add_one
 -- name    : LefebvreLemmas.comb_exists_pair_sum_two_mul_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:26.527481+00:00
 -- url     : https://prove2.me/theorems/44f221e0-ea5f-5d6b-a3f6-67f56b87dd7b

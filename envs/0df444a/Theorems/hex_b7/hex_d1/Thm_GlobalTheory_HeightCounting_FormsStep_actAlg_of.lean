@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d1.Thm_GlobalTheory_HeightCounting_FormsStep_actAlg_of
 -- name    : GlobalTheory.HeightCounting.FormsStep.actAlg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:45:48.795329+00:00
 -- url     : https://prove2.me/theorems/b7d12e5e-07a8-5583-a3bb-1eec57bbfd37

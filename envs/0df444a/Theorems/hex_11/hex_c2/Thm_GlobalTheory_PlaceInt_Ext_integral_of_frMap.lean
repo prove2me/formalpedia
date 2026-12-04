@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c2.Thm_GlobalTheory_PlaceInt_Ext_integral_of_frMap
 -- name    : GlobalTheory.PlaceInt.Ext.integral_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:48:40.274422+00:00
 -- url     : https://prove2.me/theorems/11c2ba32-a55e-547d-b35f-f5cf1e066a1e

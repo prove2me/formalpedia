@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_42.Thm_GlobalTheory_HeightCounting_TrueConjLabels_exists_transport_elt
 -- name    : GlobalTheory.HeightCounting.TrueConjLabels.exists_transport_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:02.421841+00:00
 -- url     : https://prove2.me/theorems/2c421df0-ac0d-5199-9b16-ee06a2284cee

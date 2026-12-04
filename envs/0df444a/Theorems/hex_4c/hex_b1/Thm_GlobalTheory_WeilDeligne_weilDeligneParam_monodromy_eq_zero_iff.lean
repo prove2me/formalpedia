@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b1.Thm_GlobalTheory_WeilDeligne_weilDeligneParam_monodromy_eq_zero_iff
 -- name    : GlobalTheory.WeilDeligne.weilDeligneParam_monodromy_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:35:09.027849+00:00
 -- url     : https://prove2.me/theorems/4cb1e436-bc65-5419-9d32-a19c6aac0592

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f9.Thm_GlobalTheory_OneFunctional_iso_irr_comp_conjU
 -- name    : GlobalTheory.OneFunctional.iso_irr_comp_conjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:04.19989+00:00
 -- url     : https://prove2.me/theorems/bef94f60-6e62-591a-b3be-eeaac04e8e5a

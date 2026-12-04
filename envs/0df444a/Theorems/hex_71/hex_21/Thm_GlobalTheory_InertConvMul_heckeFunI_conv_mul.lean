@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_21.Thm_GlobalTheory_InertConvMul_heckeFunI_conv_mul
 -- name    : GlobalTheory.InertConvMul.heckeFunI_conv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:01.822836+00:00
 -- url     : https://prove2.me/theorems/71218aee-a1d2-5e08-bf73-1da92a26e2aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_87.Thm_GlobalTheory_CovDomGrp_Transp_besselModelTransportMatrix_mul_right
 -- name    : GlobalTheory.CovDomGrp.Transp.besselModelTransportMatrix_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:13.339933+00:00
 -- url     : https://prove2.me/theorems/c387994a-5b6b-5e7f-b82a-54a7e81b3169

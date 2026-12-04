@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_GlobalTheory_TransferCompare_regular_iff_joint_valuation
 -- name    : GlobalTheory.TransferCompare.regular_iff_joint_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:48:12.073295+00:00
 -- url     : https://prove2.me/theorems/a11111bd-440e-5763-ad3c-6dd9b2ac40b8

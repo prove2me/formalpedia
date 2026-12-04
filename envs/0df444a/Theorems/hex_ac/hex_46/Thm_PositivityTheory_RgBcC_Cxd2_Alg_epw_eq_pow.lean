@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_46.Thm_PositivityTheory_RgBcC_Cxd2_Alg_epw_eq_pow
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.epw_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:19.295231+00:00
 -- url     : https://prove2.me/theorems/ac46f2a6-e0de-58da-9fd0-99be5e3a3558

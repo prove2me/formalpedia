@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_86.Thm_GlobalTheory_T_torsionPoint_endomorphism_image_eq_moved_gtPoint
 -- name    : GlobalTheory.T.torsionPoint_endomorphism_image_eq_moved_gtPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:37.466184+00:00
 -- url     : https://prove2.me/theorems/a686eeb0-aae6-52a0-a045-44250295f2c1

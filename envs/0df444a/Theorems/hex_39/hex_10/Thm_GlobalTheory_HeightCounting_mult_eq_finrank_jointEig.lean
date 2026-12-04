@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_10.Thm_GlobalTheory_HeightCounting_mult_eq_finrank_jointEig
 -- name    : GlobalTheory.HeightCounting.mult_eq_finrank_jointEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:38:05.817308+00:00
 -- url     : https://prove2.me/theorems/39100fef-f5ba-5cb9-8224-178e69231c5e

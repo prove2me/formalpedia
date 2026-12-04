@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_GlobalTheory_IntegralAtPlace_norm_le_one_of_isIntegral
 -- name    : GlobalTheory.IntegralAtPlace.norm_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:55.241579+00:00
 -- url     : https://prove2.me/theorems/c83554bd-6ce0-531c-9182-6d30bb07d71b

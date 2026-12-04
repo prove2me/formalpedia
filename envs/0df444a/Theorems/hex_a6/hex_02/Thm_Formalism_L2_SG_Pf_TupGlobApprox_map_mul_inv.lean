@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_02.Thm_Formalism_L2_SG_Pf_TupGlobApprox_map_mul_inv
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.map_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:53:12.787479+00:00
 -- url     : https://prove2.me/theorems/a602baa1-60e5-5c5a-9e07-4d8370015207

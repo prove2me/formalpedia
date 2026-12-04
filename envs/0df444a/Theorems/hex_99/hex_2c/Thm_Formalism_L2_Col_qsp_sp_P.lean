@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2c.Thm_Formalism_L2_Col_qsp_sp_P
 -- name    : Formalism.L2.Col.qsp_sp_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:30.174563+00:00
 -- url     : https://prove2.me/theorems/992c1233-5c9a-56c1-afdb-dc1e9120cd1d

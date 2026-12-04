@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_20.Thm_GlobalTheory_CompanionTheory_LocGrInd_beta_ys
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.beta_ys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:31:25.126551+00:00
 -- url     : https://prove2.me/theorems/0220f5b1-ed93-5f73-9d69-4b92b1b1f062

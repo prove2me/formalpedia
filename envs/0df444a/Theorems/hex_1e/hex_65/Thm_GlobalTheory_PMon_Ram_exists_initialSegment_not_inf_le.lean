@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_65.Thm_GlobalTheory_PMon_Ram_exists_initialSegment_not_inf_le
 -- name    : GlobalTheory.PMon.Ram.exists_initialSegment_not_inf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:25.405578+00:00
 -- url     : https://prove2.me/theorems/1e65277c-aafb-5da7-86bb-920f455a5fff

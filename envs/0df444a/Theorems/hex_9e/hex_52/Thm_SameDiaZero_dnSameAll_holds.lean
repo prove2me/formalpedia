@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_52.Thm_SameDiaZero_dnSameAll_holds
 -- name    : SameDiaZero.dnSameAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:30:27.796492+00:00
 -- url     : https://prove2.me/theorems/9e5222f8-e74a-5fac-99e8-27ffd097fa3c

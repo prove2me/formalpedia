@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_12.Thm_GlobalTheory_T_finiteDimensional_of_bounded_Korbit_dimension
 -- name    : GlobalTheory.T.finiteDimensional_of_bounded_Korbit_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:51:31.023106+00:00
 -- url     : https://prove2.me/theorems/40127113-5599-52b4-bd9f-58470f4042bb

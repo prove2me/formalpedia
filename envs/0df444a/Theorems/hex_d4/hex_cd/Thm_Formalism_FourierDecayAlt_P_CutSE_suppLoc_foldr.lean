@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLoc_foldr
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLoc_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:54:07.511673+00:00
 -- url     : https://prove2.me/theorems/d4cda8de-6633-5fdc-a4fb-cb14d8155afe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_23.Thm_GlobalTheory_T_tempered_K_finite_coefficients
 -- name    : GlobalTheory.T.tempered_K_finite_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:51:18.703977+00:00
 -- url     : https://prove2.me/theorems/5d23e94c-6b6a-5b9a-8740-11bacf69d8af

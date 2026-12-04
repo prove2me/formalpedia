@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_60.Thm_Formalism_L2_SG_Pf_ProdConvCut2_prodConvNew_onTied
 -- name    : Formalism.L2.SG.Pf.ProdConvCut2.prodConvNew_onTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:50:26.481477+00:00
 -- url     : https://prove2.me/theorems/ba6018ed-63ad-5071-82da-73e100840bc3

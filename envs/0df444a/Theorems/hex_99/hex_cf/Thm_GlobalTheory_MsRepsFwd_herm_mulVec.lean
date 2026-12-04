@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cf.Thm_GlobalTheory_MsRepsFwd_herm_mulVec
 -- name    : GlobalTheory.MsRepsFwd.herm_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:27.566138+00:00
 -- url     : https://prove2.me/theorems/99cfd2e7-fafb-5490-aa6c-0fb625225ec3

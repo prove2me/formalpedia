@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_51.Thm_GlobalTheory_KerTensor_le_degree
 -- name    : GlobalTheory.KerTensor.le_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:27:38.363577+00:00
 -- url     : https://prove2.me/theorems/15514ba6-535e-5bae-8733-9e8ba5ccc62f

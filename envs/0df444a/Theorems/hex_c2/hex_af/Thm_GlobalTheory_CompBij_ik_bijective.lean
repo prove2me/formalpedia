@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_af.Thm_GlobalTheory_CompBij_ik_bijective
 -- name    : GlobalTheory.CompBij.ik_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:55:26.911576+00:00
 -- url     : https://prove2.me/theorems/c2afb2a1-1487-55a1-8279-09c706abbf14

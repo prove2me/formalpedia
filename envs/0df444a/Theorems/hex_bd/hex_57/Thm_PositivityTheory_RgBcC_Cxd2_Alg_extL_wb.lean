@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_57.Thm_PositivityTheory_RgBcC_Cxd2_Alg_extL_wb
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.extL_wb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:17:08.682413+00:00
 -- url     : https://prove2.me/theorems/bd573611-c7ab-5c96-8e2a-459e8fde57c8

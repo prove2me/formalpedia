@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b3.Thm_RoughSurfaceScattering_helmholtz_zero_extension_analytic
 -- name    : RoughSurfaceScattering.helmholtz_zero_extension_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T02:24:40.94633+00:00
 -- url     : https://prove2.me/theorems/65b32a0c-8c5e-5093-a947-f545fe2e5e02

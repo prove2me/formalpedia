@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_af.Thm_GroundTheory_PAdicHodge_WittTilt_exists_iotaQ_ne_zero
 -- name    : GroundTheory.PAdicHodge.WittTilt.exists_iotaQ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:09:46.600347+00:00
 -- url     : https://prove2.me/theorems/6aaf51c2-d604-5eda-8802-1e28f9e40b04

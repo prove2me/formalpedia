@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_46.Thm_Formalism_L2_SG_Pf_Cnt_R3_prim0
 -- name    : Formalism.L2.SG.Pf.Cnt.R3.prim0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:46.831519+00:00
 -- url     : https://prove2.me/theorems/3e46df5d-d4fa-5610-a5b1-0e3cf65e2a00

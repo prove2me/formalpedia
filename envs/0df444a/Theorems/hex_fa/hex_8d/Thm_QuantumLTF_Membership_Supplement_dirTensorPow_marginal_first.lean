@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8d.Thm_QuantumLTF_Membership_Supplement_dirTensorPow_marginal_first
 -- name    : QuantumLTF.Membership.Supplement.dirTensorPow_marginal_first
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-03T23:53:26.949416+00:00
 -- url     : https://prove2.me/theorems/fa8d424b-4c59-5b07-8d64-777570a4c5b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_65.Thm_GlobalTheory_IntegralPull_integral_baseChange
 -- name    : GlobalTheory.IntegralPull.integral_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:25:33.007633+00:00
 -- url     : https://prove2.me/theorems/56652201-78ab-524a-a4aa-612dda637156

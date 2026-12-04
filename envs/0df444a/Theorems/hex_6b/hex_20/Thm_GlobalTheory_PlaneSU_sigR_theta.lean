@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_GlobalTheory_PlaneSU_sigR_theta
 -- name    : GlobalTheory.PlaneSU.sigR_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:30.380244+00:00
 -- url     : https://prove2.me/theorems/6b203cfe-d0eb-5ac8-aca4-14d8be0836ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_aa.Thm_LefebvreLemmas_alg_large_subgroup_eq_top
 -- name    : LefebvreLemmas.alg_large_subgroup_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.072506+00:00
 -- url     : https://prove2.me/theorems/9aaa14a3-7cd8-5991-88ce-a83c4c43cf93

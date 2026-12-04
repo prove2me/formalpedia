@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5b.Thm_GroundTheory_Global_Artin_artinLocalLog_indFun
 -- name    : GroundTheory.Global.Artin.artinLocalLog_indFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:46.669484+00:00
 -- url     : https://prove2.me/theorems/825b79b2-2449-5461-b51c-598a0a296802

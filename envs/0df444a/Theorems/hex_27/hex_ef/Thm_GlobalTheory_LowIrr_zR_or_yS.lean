@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ef.Thm_GlobalTheory_LowIrr_zR_or_yS
 -- name    : GlobalTheory.LowIrr.zR_or_yS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:00.324497+00:00
 -- url     : https://prove2.me/theorems/27ef91bc-06e8-51ee-92ba-b3bfd8be5950

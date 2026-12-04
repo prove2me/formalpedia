@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ea.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_horizontal_lift_of_len_three_of_up
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_horizontal_lift_of_len_three_of_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:38:15.249699+00:00
 -- url     : https://prove2.me/theorems/ecea1069-feda-59b7-9e61-05fd97e69732

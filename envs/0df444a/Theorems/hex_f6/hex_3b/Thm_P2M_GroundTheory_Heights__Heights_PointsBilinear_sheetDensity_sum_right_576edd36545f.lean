@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f
 -- name    : P2M_GroundTheory_Heights__Heights_PointsBilinear_sheetDensity_sum_right_576edd36545f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:15:35.668889+00:00
 -- url     : https://prove2.me/theorems/f63be69a-fdf3-4d5a-ac08-f0316fb6dc39

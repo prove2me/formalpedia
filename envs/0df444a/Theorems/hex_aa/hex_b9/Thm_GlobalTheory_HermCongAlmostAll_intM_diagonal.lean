@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b9.Thm_GlobalTheory_HermCongAlmostAll_intM_diagonal
 -- name    : GlobalTheory.HermCongAlmostAll.intM_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:39.234833+00:00
 -- url     : https://prove2.me/theorems/aab97faa-b734-5230-ae41-987159d8d89b

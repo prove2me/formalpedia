@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1e.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_residue_cardinality_base_field
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.residue_cardinality_base_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:15:21.689957+00:00
 -- url     : https://prove2.me/theorems/1b1ee762-6eb9-5484-b792-74952359008d

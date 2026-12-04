@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_85.Thm_GlobalTheory_HeightCounting_sub_mem_nonunits_vs
 -- name    : GlobalTheory.HeightCounting.sub_mem_nonunits_vs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:30.152819+00:00
 -- url     : https://prove2.me/theorems/0b857940-fb4f-595c-bf40-ebd5a8805d14

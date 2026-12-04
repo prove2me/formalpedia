@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_89.Thm_GlobalTheory_HolDict_Uniq_norm_loP_le
 -- name    : GlobalTheory.HolDict.Uniq.norm_loP_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:39.312123+00:00
 -- url     : https://prove2.me/theorems/f8891cd9-27af-598c-b3ef-3c2b0ab47eba

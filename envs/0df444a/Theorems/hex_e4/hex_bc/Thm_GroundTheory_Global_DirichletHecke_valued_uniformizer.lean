@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bc.Thm_GroundTheory_Global_DirichletHecke_valued_uniformizer
 -- name    : GroundTheory.Global.DirichletHecke.valued_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:52.959282+00:00
 -- url     : https://prove2.me/theorems/e4bc562e-cec4-5529-8877-fa66d76a4750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_12.Thm_GlobalTheory_PMon_Gauss_log_interp
 -- name    : GlobalTheory.PMon.Gauss.log_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:31.4606+00:00
 -- url     : https://prove2.me/theorems/a512a27d-19c7-59a0-8b0c-d1edc588b351

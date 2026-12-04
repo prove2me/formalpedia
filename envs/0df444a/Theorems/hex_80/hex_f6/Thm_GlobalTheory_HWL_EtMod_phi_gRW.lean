@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f6.Thm_GlobalTheory_HWL_EtMod_phi_gRW
 -- name    : GlobalTheory.HWL.EtMod.phi_gRW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:50:59.442183+00:00
 -- url     : https://prove2.me/theorems/80f6880a-986b-5aa5-9c28-d7cf909b16b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_35.Thm_GlobalTheory_GLq_DetRoot_ip_ne_zero_of_common
 -- name    : GlobalTheory.GLq.DetRoot.ip_ne_zero_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:22.085156+00:00
 -- url     : https://prove2.me/theorems/b735189e-7398-5592-9c42-285a1f736407

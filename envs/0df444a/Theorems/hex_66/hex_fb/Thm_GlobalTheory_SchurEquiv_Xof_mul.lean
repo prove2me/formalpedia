@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_GlobalTheory_SchurEquiv_Xof_mul
 -- name    : GlobalTheory.SchurEquiv.Xof_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:36:15.491253+00:00
 -- url     : https://prove2.me/theorems/66fbf54f-7c42-5ef0-8805-7e43c90d5a34

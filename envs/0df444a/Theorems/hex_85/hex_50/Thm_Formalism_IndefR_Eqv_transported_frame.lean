@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_50.Thm_Formalism_IndefR_Eqv_transported_frame
 -- name    : Formalism.IndefR.Eqv.transported_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:10.786146+00:00
 -- url     : https://prove2.me/theorems/8550ce8a-38e9-5800-90c7-3df7036b2e45

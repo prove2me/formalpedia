@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_41.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_hasSupport_of_isSubquotient_prodIrr_625c59fb7fea
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_hasSupport_of_isSubquotient_prodIrr_625c59fb7fea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:56.361481+00:00
 -- url     : https://prove2.me/theorems/c04185ee-89e0-579e-9442-ca6e9939008d

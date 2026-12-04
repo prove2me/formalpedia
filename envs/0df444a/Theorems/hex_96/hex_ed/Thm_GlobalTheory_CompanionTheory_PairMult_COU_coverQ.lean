@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ed.Thm_GlobalTheory_CompanionTheory_PairMult_COU_coverQ
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.coverQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:02:31.675864+00:00
 -- url     : https://prove2.me/theorems/96ed8c48-1499-5cb6-b676-8bce2a37f5d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1c.Thm_UpperTheory_V_X_galTail
 -- name    : UpperTheory.V.X.galTail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:17.258206+00:00
 -- url     : https://prove2.me/theorems/a61cd6df-e69d-552d-a826-62f39173114f

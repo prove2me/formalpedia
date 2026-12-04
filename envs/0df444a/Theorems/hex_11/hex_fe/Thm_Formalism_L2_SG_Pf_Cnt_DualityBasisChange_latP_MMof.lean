@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fe.Thm_Formalism_L2_SG_Pf_Cnt_DualityBasisChange_latP_MMof
 -- name    : Formalism.L2.SG.Pf.Cnt.DualityBasisChange.latP_MMof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:00:08.424232+00:00
 -- url     : https://prove2.me/theorems/11fed082-620a-5cb6-807e-4d4f9b7f6c1a

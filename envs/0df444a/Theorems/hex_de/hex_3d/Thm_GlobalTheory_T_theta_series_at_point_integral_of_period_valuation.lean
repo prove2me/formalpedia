@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3d.Thm_GlobalTheory_T_theta_series_at_point_integral_of_period_valuation
 -- name    : GlobalTheory.T.theta_series_at_point_integral_of_period_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:32:42.395678+00:00
 -- url     : https://prove2.me/theorems/de3d1f5d-dabe-5383-913f-459679656aa6

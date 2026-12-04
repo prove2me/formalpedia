@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a9.Thm_GlobalTheory_KFinSmoothModel_conj_mem_lieSet
 -- name    : GlobalTheory.KFinSmoothModel.conj_mem_lieSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:54.757053+00:00
 -- url     : https://prove2.me/theorems/49a9b6b6-95c5-5487-8433-3dbf1e2153c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0e.Thm_GlobalTheory_DefiniteBCFrozen_baseChangeDefinite_of_cmDatum_recLaws
 -- name    : GlobalTheory.DefiniteBCFrozen.baseChangeDefinite_of_cmDatum_recLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:42:23.316152+00:00
 -- url     : https://prove2.me/theorems/b60e937d-5543-5def-8043-5047676007b0

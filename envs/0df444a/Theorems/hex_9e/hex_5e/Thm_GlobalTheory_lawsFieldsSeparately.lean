@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5e.Thm_GlobalTheory_lawsFieldsSeparately
 -- name    : GlobalTheory.lawsFieldsSeparately
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:20:25.083436+00:00
 -- url     : https://prove2.me/theorems/9e5edd82-3511-555a-9881-70fdda1363fb

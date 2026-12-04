@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d5.Thm_GlobalTheory_Member_Inhab_exists_ctx_ok
 -- name    : GlobalTheory.Member.Inhab.exists_ctx_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:35:05.593676+00:00
 -- url     : https://prove2.me/theorems/a4d523a4-0743-5051-8085-85eb7b637756

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_20.Thm_GlobalTheory_ZH_UFib_nonempty_fibOf
 -- name    : GlobalTheory.ZH.UFib.nonempty_fibOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:43:51.132325+00:00
 -- url     : https://prove2.me/theorems/0420bfe3-3cf3-5408-b418-2b34f1e60411

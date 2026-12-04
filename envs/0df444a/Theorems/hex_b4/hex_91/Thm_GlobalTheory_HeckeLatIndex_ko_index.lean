@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_91.Thm_GlobalTheory_HeckeLatIndex_ko_index
 -- name    : GlobalTheory.HeckeLatIndex.ko_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:00.038965+00:00
 -- url     : https://prove2.me/theorems/b49117be-e2be-5adb-a941-4bd53806dad2

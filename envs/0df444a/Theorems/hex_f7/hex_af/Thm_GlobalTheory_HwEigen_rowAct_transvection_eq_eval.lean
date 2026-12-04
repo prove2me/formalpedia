@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_af.Thm_GlobalTheory_HwEigen_rowAct_transvection_eq_eval
 -- name    : GlobalTheory.HwEigen.rowAct_transvection_eq_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:15.107316+00:00
 -- url     : https://prove2.me/theorems/f7af1b33-d36d-5112-9b23-066069070a80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8b.Thm_GlobalTheory_PendOf_PrTypeProof_main
 -- name    : GlobalTheory.PendOf.PrTypeProof.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:53:01.028871+00:00
 -- url     : https://prove2.me/theorems/098b0966-44f2-5818-bc73-bcaa91dd7011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7d.Thm_Formalism_L2_SG_Pf_LMK_krOf_join
 -- name    : Formalism.L2.SG.Pf.LMK.krOf_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:28.660844+00:00
 -- url     : https://prove2.me/theorems/147d0ce0-81bf-5ad3-8214-ae04dfd6e7fd

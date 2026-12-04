@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c6.Thm_GlobalTheory_PlaceGen_emb_proj_mem_levelOff
 -- name    : GlobalTheory.PlaceGen.emb_proj_mem_levelOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:33.860732+00:00
 -- url     : https://prove2.me/theorems/4ec6041b-3392-54f7-8046-57cf1ba12ae2

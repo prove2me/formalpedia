@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7c.Thm_GlobalTheory_HatNF_RadBound_nv_mulOp
 -- name    : GlobalTheory.HatNF.RadBound.nv_mulOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:02.02369+00:00
 -- url     : https://prove2.me/theorems/1e7c6373-4dcd-5c57-a346-3b11c5e81222

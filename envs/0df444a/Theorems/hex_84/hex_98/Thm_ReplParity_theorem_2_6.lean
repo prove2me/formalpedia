@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_98.Thm_ReplParity_theorem_2_6
 -- name    : ReplParity.theorem_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T11:40:19.84851+00:00
 -- url     : https://prove2.me/theorems/84985f43-c2c2-4d0a-9451-b4c665d3e35d

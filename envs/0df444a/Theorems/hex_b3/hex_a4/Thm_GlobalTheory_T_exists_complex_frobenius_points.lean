@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a4.Thm_GlobalTheory_T_exists_complex_frobenius_points
 -- name    : GlobalTheory.T.exists_complex_frobenius_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:56.050917+00:00
 -- url     : https://prove2.me/theorems/b3a42590-afdf-5603-908e-45d630d75966

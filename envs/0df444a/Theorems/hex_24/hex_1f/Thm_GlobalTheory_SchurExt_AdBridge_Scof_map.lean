@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1f.Thm_GlobalTheory_SchurExt_AdBridge_Scof_map
 -- name    : GlobalTheory.SchurExt.AdBridge.Scof_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:30:50.287484+00:00
 -- url     : https://prove2.me/theorems/241fe8ec-fc15-52fe-a00a-513f26e8f892

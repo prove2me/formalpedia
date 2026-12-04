@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_T_keyDatumConnectedFamily_of_polarizedArithmeticFamily
 -- name    : GlobalTheory.T.keyDatumConnectedFamily_of_polarizedArithmeticFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:34:55.157757+00:00
 -- url     : https://prove2.me/theorems/9d956f15-04ec-532b-9cc1-94c67654a444

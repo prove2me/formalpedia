@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_39.Thm_LefebvreLemmas_ineq_log_one_add_le_cubic
 -- name    : LefebvreLemmas.ineq_log_one_add_le_cubic
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:01.382963+00:00
 -- url     : https://prove2.me/theorems/4e39bcb1-53fc-59c0-ac5e-c08dbe31ae48

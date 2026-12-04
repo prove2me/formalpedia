@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_da.Thm_AvramDividend_Classical_avram_ga_a570_positive_UBV_true_bounded_ruin_clock_Ito_witness
 -- name    : AvramDividend.Classical.avram_ga_a570_positive_UBV_true_bounded_ruin_clock_Ito_witness
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-15T10:19:54.108221+00:00
 -- url     : https://prove2.me/theorems/bbdaad0d-07c3-4069-8525-f8d7c70bc03f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_53.Thm_GlobalTheory_RationalPoints_Hf_nsmul
 -- name    : GlobalTheory.RationalPoints.Hf_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:05:55.718682+00:00
 -- url     : https://prove2.me/theorems/6c53c523-b7fb-5d67-9cf0-a3d96df7be0c

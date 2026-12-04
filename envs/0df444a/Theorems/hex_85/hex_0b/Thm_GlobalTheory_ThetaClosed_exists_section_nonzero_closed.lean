@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0b.Thm_GlobalTheory_ThetaClosed_exists_section_nonzero_closed
 -- name    : GlobalTheory.ThetaClosed.exists_section_nonzero_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:33.240865+00:00
 -- url     : https://prove2.me/theorems/850b700a-215a-5551-85e6-9dc2a8bb84c3

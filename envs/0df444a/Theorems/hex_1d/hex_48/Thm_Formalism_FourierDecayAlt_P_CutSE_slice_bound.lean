@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_Formalism_FourierDecayAlt_P_CutSE_slice_bound
 -- name    : Formalism.FourierDecayAlt.P.CutSE.slice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:43:00.988641+00:00
 -- url     : https://prove2.me/theorems/1d484c03-c7c2-5350-b28f-3dc46f29e00a

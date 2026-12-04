@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_36.Thm_GlobalTheory_HatNF_MirrorLift_mulE_prod_apply
 -- name    : GlobalTheory.HatNF.MirrorLift.mulE_prod_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:12:36.00259+00:00
 -- url     : https://prove2.me/theorems/1c36cd73-05f3-5819-a598-b9cce6b12b76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_15.Thm_Formalism_L2_SG_Pf_LMK_krOf_head
 -- name    : Formalism.L2.SG.Pf.LMK.krOf_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:27:47.575178+00:00
 -- url     : https://prove2.me/theorems/471536e0-b559-5d15-861b-72a16bc94e34

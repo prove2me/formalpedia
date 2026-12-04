@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8e.Thm_GlobalTheory_Hk3_Smith_clear
 -- name    : GlobalTheory.Hk3.Smith.clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:05.612466+00:00
 -- url     : https://prove2.me/theorems/778eddf4-7e4d-5d2e-9512-04384668f891

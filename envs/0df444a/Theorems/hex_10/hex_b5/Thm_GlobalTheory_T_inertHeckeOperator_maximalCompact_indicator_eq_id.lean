@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b5.Thm_GlobalTheory_T_inertHeckeOperator_maximalCompact_indicator_eq_id
 -- name    : GlobalTheory.T.inertHeckeOperator_maximalCompact_indicator_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:47.951517+00:00
 -- url     : https://prove2.me/theorems/10b5da66-3ffa-5e44-9ec8-9a7c0b7a4b80

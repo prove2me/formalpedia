@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6b.Thm_GlobalTheory_HolRead_AdExt_exists_torus
 -- name    : GlobalTheory.HolRead.AdExt.exists_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:18.540243+00:00
 -- url     : https://prove2.me/theorems/136b973c-2c2a-5472-a919-e6374fb9a2e3

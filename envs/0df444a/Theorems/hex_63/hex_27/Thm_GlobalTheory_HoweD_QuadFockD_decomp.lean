@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_27.Thm_GlobalTheory_HoweD_QuadFockD_decomp
 -- name    : GlobalTheory.HoweD.QuadFockD.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:22:41.664671+00:00
 -- url     : https://prove2.me/theorems/632739ad-5086-5221-894c-ca0125c99ced

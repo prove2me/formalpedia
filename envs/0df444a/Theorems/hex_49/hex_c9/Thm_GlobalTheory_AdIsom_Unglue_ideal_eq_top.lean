@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c9.Thm_GlobalTheory_AdIsom_Unglue_ideal_eq_top
 -- name    : GlobalTheory.AdIsom.Unglue.ideal_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:26:38.005818+00:00
 -- url     : https://prove2.me/theorems/49c9114d-942b-5857-824a-6742cbedbcc8

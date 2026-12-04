@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b7.Thm_GlobalTheory_IoExtend_eq_sum_cf
 -- name    : GlobalTheory.IoExtend.eq_sum_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:09.576237+00:00
 -- url     : https://prove2.me/theorems/6cb74f23-70f3-59b8-9158-03d3fdf9e8b9

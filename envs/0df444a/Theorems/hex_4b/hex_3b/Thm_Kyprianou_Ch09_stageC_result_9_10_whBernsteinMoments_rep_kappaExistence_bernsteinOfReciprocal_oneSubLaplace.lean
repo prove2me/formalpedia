@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3b.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_kappaExistence_bernsteinOfReciprocal_oneSubLaplace
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_kappaExistence_bernsteinOfReciprocal_oneSubLaplace
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-04T07:45:02.950844+00:00
 -- url     : https://prove2.me/theorems/4b3bcc4a-75cd-595f-bbcc-380df25b7ee4

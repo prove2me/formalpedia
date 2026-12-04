@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_GlobalTheory_PMon_StPairing_tensorPairing_one
 -- name    : GlobalTheory.PMon.StPairing.tensorPairing_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:28.494482+00:00
 -- url     : https://prove2.me/theorems/39ea2663-2b60-5cac-832d-e225d9146c35

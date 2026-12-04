@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ea.Thm_GlobalTheory_Dict_ReadAll_isSB_phiF
 -- name    : GlobalTheory.Dict.ReadAll.isSB_phiF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:34:57.19399+00:00
 -- url     : https://prove2.me/theorems/91ead822-0d87-5206-bdd5-b3fa00c4cad4

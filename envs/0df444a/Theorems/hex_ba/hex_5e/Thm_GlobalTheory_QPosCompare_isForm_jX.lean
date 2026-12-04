@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5e.Thm_GlobalTheory_QPosCompare_isForm_jX
 -- name    : GlobalTheory.QPosCompare.isForm_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:47.0249+00:00
 -- url     : https://prove2.me/theorems/ba5eba28-8e9d-5a05-a735-bec3d9fef56a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_00.Thm_GlobalTheory_Pst_UnitLetter_toAlg_comm
 -- name    : GlobalTheory.Pst.UnitLetter.toAlg_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:24.303583+00:00
 -- url     : https://prove2.me/theorems/1c0077ee-f745-55db-97be-84be26c722da

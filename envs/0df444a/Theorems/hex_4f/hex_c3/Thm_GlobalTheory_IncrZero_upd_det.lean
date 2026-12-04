@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c3.Thm_GlobalTheory_IncrZero_upd_det
 -- name    : GlobalTheory.IncrZero.upd_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:15.935488+00:00
 -- url     : https://prove2.me/theorems/4fc36519-3991-5db3-9d85-4087aa531d30

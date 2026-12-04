@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_02.Thm_GlobalTheory_HolDict_HolTo_dets_ne
 -- name    : GlobalTheory.HolDict.HolTo.dets_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:56:59.140908+00:00
 -- url     : https://prove2.me/theorems/7f023bdc-29dd-523e-a217-e6c58afa1829

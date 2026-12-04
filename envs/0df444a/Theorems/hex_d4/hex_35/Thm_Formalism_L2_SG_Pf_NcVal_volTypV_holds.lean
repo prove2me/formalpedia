@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_35.Thm_Formalism_L2_SG_Pf_NcVal_volTypV_holds
 -- name    : Formalism.L2.SG.Pf.NcVal.volTypV_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:28:19.088816+00:00
 -- url     : https://prove2.me/theorems/d435af93-2f3a-59eb-866d-caa645cc52c1

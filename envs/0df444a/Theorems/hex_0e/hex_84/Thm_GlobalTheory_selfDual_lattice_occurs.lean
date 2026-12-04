@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_84.Thm_GlobalTheory_selfDual_lattice_occurs
 -- name    : GlobalTheory.selfDual_lattice_occurs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:57:57.745266+00:00
 -- url     : https://prove2.me/theorems/0e847688-2a32-5aa4-836c-0959c9dbcc36

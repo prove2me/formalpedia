@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1a.Thm_GlobalTheory_HeckePointLawRing_existsUnique_tanMap
 -- name    : GlobalTheory.HeckePointLawRing.existsUnique_tanMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:01.848921+00:00
 -- url     : https://prove2.me/theorems/f91a6b7a-091c-5e71-905e-e2c8ecdc324b

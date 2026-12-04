@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2c.Thm_GlobalTheory_PullBaseChange_zF_bc
 -- name    : GlobalTheory.PullBaseChange.zF_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:58:03.848695+00:00
 -- url     : https://prove2.me/theorems/c62cefa1-2c73-57ea-a788-ceb430b83e08

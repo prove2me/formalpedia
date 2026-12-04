@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_35.Thm_LefebvreLemmas_graph_edges_add_edges_compl
 -- name    : LefebvreLemmas.graph_edges_add_edges_compl
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:47.159965+00:00
 -- url     : https://prove2.me/theorems/0f35106c-b042-58b4-aefb-8fa2b72c6f66

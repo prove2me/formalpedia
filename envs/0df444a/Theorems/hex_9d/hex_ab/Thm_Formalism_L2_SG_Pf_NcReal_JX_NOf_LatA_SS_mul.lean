@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ab.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_SS_mul
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.SS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:59.250177+00:00
 -- url     : https://prove2.me/theorems/9dab8bdb-8f94-56f2-ab6f-8ef99e803dde

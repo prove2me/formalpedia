@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ab.Thm_GlobalTheory_BSP_BK_X_pow_natDegree_mem
 -- name    : GlobalTheory.BSP.BK.X_pow_natDegree_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:10.784572+00:00
 -- url     : https://prove2.me/theorems/7cab8f77-a141-5d1d-b5a0-e0ee4ce96b89

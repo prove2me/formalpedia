@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_99.Thm_Formalism_L2_GenusGluing_Gen_shiftDiag_of
 -- name    : Formalism.L2.GenusGluing.Gen.shiftDiag_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:33.306483+00:00
 -- url     : https://prove2.me/theorems/4e99bef5-a276-510d-af26-9726347ca255

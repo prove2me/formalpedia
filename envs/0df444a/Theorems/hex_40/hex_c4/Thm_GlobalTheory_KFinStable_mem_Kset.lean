@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c4.Thm_GlobalTheory_KFinStable_mem_Kset
 -- name    : GlobalTheory.KFinStable.mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:09.70094+00:00
 -- url     : https://prove2.me/theorems/40c44c4b-a230-5334-80dc-a4e3afb09736

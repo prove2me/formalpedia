@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d2.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemC_equiv_eC
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemC.equiv_eC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:40:23.074592+00:00
 -- url     : https://prove2.me/theorems/a8d2897a-c16d-56f3-b378-e9e063ff6300

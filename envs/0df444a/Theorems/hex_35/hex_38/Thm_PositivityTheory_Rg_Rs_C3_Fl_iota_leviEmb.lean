@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_38.Thm_PositivityTheory_Rg_Rs_C3_Fl_iota_leviEmb
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.iota_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:36.45266+00:00
 -- url     : https://prove2.me/theorems/353839a1-97de-5d8d-b81f-521d30a5de3c

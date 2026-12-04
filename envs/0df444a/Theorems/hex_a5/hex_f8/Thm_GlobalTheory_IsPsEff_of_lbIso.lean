@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f8.Thm_GlobalTheory_IsPsEff_of_lbIso
 -- name    : GlobalTheory.IsPsEff.of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:15:48.122827+00:00
 -- url     : https://prove2.me/theorems/a5f8356f-cf69-52c2-8fbb-c7a7cbd2e50f

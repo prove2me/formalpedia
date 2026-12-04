@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_01.Thm_GlobalTheory_GaussPairing_fderiv_gaussMoment_apply
 -- name    : GlobalTheory.GaussPairing.fderiv_gaussMoment_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:34.625509+00:00
 -- url     : https://prove2.me/theorems/6c019e16-7865-5742-aafe-51e461fe1096

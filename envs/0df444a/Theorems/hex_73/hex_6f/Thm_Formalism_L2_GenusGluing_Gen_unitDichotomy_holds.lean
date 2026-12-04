@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6f.Thm_Formalism_L2_GenusGluing_Gen_unitDichotomy_holds
 -- name    : Formalism.L2.GenusGluing.Gen.unitDichotomy_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:33.282213+00:00
 -- url     : https://prove2.me/theorems/736f3fe7-15f7-5b42-8c4a-2c93e13fc0a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_GlobalTheory_HeckeEx_exists_gen_isoLB
 -- name    : GlobalTheory.HeckeEx.exists_gen_isoLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:17:29.948344+00:00
 -- url     : https://prove2.me/theorems/6c059d93-0ed9-5d58-a2d4-348a1c605aab

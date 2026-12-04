@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a9.Thm_UpperTheory_V_Ws_Lat_shape
 -- name    : UpperTheory.V.Ws.Lat.shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:17.845484+00:00
 -- url     : https://prove2.me/theorems/c3a9ce3c-c394-5a54-b8c9-fe57e0ab16e3

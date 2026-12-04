@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0b.Thm_GlobalTheory_TypeInertia_root_mem_ySet
 -- name    : GlobalTheory.TypeInertia.root_mem_ySet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:11:06.143576+00:00
 -- url     : https://prove2.me/theorems/f20b1ea7-8cbd-55a2-bf40-4f94a28745d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b7.Thm_GlobalTheory_ProperFinite_finite_coh_of_forall_modification
 -- name    : GlobalTheory.ProperFinite.finite_coh_of_forall_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:39.34274+00:00
 -- url     : https://prove2.me/theorems/84b7a090-b8e0-5522-afba-20db9a464b53

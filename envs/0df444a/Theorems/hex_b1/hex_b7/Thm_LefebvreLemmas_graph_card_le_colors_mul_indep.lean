@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b7.Thm_LefebvreLemmas_graph_card_le_colors_mul_indep
 -- name    : LefebvreLemmas.graph_card_le_colors_mul_indep
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:28:46.680015+00:00
 -- url     : https://prove2.me/theorems/b1b7453f-b27a-5d7d-9caa-136f18ac8018

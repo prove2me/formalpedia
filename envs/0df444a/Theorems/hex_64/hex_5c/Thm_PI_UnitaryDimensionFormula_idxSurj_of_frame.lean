@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5c.Thm_PI_UnitaryDimensionFormula_idxSurj_of_frame
 -- name    : PI.UnitaryDimensionFormula.idxSurj_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:01:59.302165+00:00
 -- url     : https://prove2.me/theorems/645c8b08-b52e-5ecf-ab5a-21ab14a6946a

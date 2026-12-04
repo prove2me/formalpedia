@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c4.Thm_GlobalTheory_ThetaCrit_subsingleton_characters
 -- name    : GlobalTheory.ThetaCrit.subsingleton_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:53.044242+00:00
 -- url     : https://prove2.me/theorems/47c4ffec-7f88-529f-adf2-795a4fbf9300

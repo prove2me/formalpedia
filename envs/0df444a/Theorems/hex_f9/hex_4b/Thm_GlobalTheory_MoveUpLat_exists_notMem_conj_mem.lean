@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4b.Thm_GlobalTheory_MoveUpLat_exists_notMem_conj_mem
 -- name    : GlobalTheory.MoveUpLat.exists_notMem_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:11:45.704627+00:00
 -- url     : https://prove2.me/theorems/f94bebcc-20e5-52f7-bd99-c175ba058361

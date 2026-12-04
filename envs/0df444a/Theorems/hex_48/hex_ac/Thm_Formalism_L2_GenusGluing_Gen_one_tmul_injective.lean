@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ac.Thm_Formalism_L2_GenusGluing_Gen_one_tmul_injective
 -- name    : Formalism.L2.GenusGluing.Gen.one_tmul_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:52.574552+00:00
 -- url     : https://prove2.me/theorems/48ac72e8-6125-54f5-8e63-ccd686e1adfd

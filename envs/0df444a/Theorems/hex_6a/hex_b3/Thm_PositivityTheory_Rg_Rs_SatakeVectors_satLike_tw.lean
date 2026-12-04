@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b3.Thm_PositivityTheory_Rg_Rs_SatakeVectors_satLike_tw
 -- name    : PositivityTheory.Rg.Rs.SatakeVectors.satLike_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:03:09.741546+00:00
 -- url     : https://prove2.me/theorems/6ab34314-2a9b-5a20-a4c9-7bd60502d1b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_40.Thm_PositivityTheory_Rg_Rs_C3_Fl_infGL_leviEmb
 -- name    : PositivityTheory.Rg.Rs.C3.Fl.infGL_leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:01.778765+00:00
 -- url     : https://prove2.me/theorems/4f40d467-50e5-50d8-9644-c3896a889f24

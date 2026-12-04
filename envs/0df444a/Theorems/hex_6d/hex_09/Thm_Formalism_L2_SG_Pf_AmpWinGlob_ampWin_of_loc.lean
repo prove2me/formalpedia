@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_09.Thm_Formalism_L2_SG_Pf_AmpWinGlob_ampWin_of_loc
 -- name    : Formalism.L2.SG.Pf.AmpWinGlob.ampWin_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:32:08.848591+00:00
 -- url     : https://prove2.me/theorems/6d093190-ac7b-597e-9d1b-07e0c9932929

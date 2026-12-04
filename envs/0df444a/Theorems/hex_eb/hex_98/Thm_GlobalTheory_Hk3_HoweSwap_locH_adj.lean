@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_98.Thm_GlobalTheory_Hk3_HoweSwap_locH_adj
 -- name    : GlobalTheory.Hk3.HoweSwap.locH_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:52:20.593327+00:00
 -- url     : https://prove2.me/theorems/eb9842a3-1e24-5ea4-b75b-29173e8dc101

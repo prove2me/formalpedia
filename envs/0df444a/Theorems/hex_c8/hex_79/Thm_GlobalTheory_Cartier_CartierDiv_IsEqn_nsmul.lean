@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_79.Thm_GlobalTheory_Cartier_CartierDiv_IsEqn_nsmul
 -- name    : GlobalTheory.Cartier.CartierDiv.IsEqn.nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:27:56.857759+00:00
 -- url     : https://prove2.me/theorems/c8791334-a322-5324-9849-60ca68a84415

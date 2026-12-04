@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_85.Thm_GlobalTheory_TypeSum_rank_one_mem_of_closed
 -- name    : GlobalTheory.TypeSum.rank_one_mem_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:37.024901+00:00
 -- url     : https://prove2.me/theorems/fc8556cb-944a-5669-9eb8-bc61e5c964fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_53.Thm_GlobalTheory_HatNF_SpanMul_one_letter_mul
 -- name    : GlobalTheory.HatNF.SpanMul.one_letter_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:06.679616+00:00
 -- url     : https://prove2.me/theorems/3c53e435-8e17-5667-b414-4fd45073c555

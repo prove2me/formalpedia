@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7d.Thm_GlobalTheory_exists_gen_theta_of_isProjBy
 -- name    : GlobalTheory.exists_gen_theta_of_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:18.469738+00:00
 -- url     : https://prove2.me/theorems/8a7d71fa-1f2c-5ca3-9458-6b812254a834

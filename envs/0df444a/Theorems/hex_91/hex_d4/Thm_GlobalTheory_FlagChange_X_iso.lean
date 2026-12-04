@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d4.Thm_GlobalTheory_FlagChange_X_iso
 -- name    : GlobalTheory.FlagChange.X_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:24:52.729497+00:00
 -- url     : https://prove2.me/theorems/91d4d4c3-1e72-5efe-9fa7-f305d7148ac7

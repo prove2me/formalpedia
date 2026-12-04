@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bc.Thm_Formalism_L2_SG_Pf_StabIntLat_Psi_one
 -- name    : Formalism.L2.SG.Pf.StabIntLat.Psi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:27.371924+00:00
 -- url     : https://prove2.me/theorems/1abce83f-5ed0-5ca0-8392-dbacbaa6abe8

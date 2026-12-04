@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bf.Thm_GlobalTheory_KerWt_bor_id
 -- name    : GlobalTheory.KerWt.bor_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:32.467166+00:00
 -- url     : https://prove2.me/theorems/52bfada9-571a-5023-9797-4121dec24450

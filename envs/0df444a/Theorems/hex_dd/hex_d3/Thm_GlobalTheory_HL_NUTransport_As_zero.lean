@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d3.Thm_GlobalTheory_HL_NUTransport_As_zero
 -- name    : GlobalTheory.HL.NUTransport.As_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:14:42.876482+00:00
 -- url     : https://prove2.me/theorems/ddd334ec-3849-5d5f-8378-a66b02aa0f8a

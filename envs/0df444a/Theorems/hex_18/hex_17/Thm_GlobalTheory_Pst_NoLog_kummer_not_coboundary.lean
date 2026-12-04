@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_17.Thm_GlobalTheory_Pst_NoLog_kummer_not_coboundary
 -- name    : GlobalTheory.Pst.NoLog.kummer_not_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:01:07.029744+00:00
 -- url     : https://prove2.me/theorems/18175618-9793-5a1c-8efd-bd82324ffc79

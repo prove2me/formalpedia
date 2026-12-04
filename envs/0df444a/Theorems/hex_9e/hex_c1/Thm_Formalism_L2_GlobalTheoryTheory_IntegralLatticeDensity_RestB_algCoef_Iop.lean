@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c1.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestB_algCoef_Iop
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestB.algCoef_Iop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:50:51.27332+00:00
 -- url     : https://prove2.me/theorems/9ec188f2-83db-5211-89d1-a17a98c6400d

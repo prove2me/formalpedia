@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_12.Thm_GlobalTheory_JSW_shintani_formula
 -- name    : GlobalTheory.JSW.shintani_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:33:19.637972+00:00
 -- url     : https://prove2.me/theorems/d512ea22-c179-599f-8744-3ec6bcafb2fa

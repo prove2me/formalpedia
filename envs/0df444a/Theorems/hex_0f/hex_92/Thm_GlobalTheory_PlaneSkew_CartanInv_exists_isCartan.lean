@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_92.Thm_GlobalTheory_PlaneSkew_CartanInv_exists_isCartan
 -- name    : GlobalTheory.PlaneSkew.CartanInv.exists_isCartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:44:08.200919+00:00
 -- url     : https://prove2.me/theorems/0f92746c-2e90-5794-9273-809dc04ee86f

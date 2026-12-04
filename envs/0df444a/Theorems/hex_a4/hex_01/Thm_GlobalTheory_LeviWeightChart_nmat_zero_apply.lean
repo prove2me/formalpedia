@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_01.Thm_GlobalTheory_LeviWeightChart_nmat_zero_apply
 -- name    : GlobalTheory.LeviWeightChart.nmat_zero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:05.963775+00:00
 -- url     : https://prove2.me/theorems/a40197d5-6784-5a46-b201-e06a1af0cb9f

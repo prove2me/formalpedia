@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f1.Thm_GlobalTheory_StepTwo_StartInd_start_of_resBound
 -- name    : GlobalTheory.StepTwo.StartInd.start_of_resBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:45:17.845062+00:00
 -- url     : https://prove2.me/theorems/e9f14c4b-76ee-5e13-983c-acc2ec511c21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_46.Thm_GlobalTheory_FrobDescent_descent_of_tie
 -- name    : GlobalTheory.FrobDescent.descent_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:53:07.998293+00:00
 -- url     : https://prove2.me/theorems/1246b1b1-974f-5508-8bd0-645b18a0126d

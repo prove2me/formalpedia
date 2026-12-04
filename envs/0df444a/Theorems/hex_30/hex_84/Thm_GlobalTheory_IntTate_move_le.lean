@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_84.Thm_GlobalTheory_IntTate_move_le
 -- name    : GlobalTheory.IntTate.move_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:37:58.169474+00:00
 -- url     : https://prove2.me/theorems/30846a87-6531-5f2f-a6de-3bf827ff7404

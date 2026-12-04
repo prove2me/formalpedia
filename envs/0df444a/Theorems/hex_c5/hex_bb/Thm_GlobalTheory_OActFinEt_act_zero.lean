@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bb.Thm_GlobalTheory_OActFinEt_act_zero
 -- name    : GlobalTheory.OActFinEt.act_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:04.595771+00:00
 -- url     : https://prove2.me/theorems/c5bb6dd8-7ee8-5b16-95c7-4b1f8b8a0d51

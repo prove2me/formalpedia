@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c4.Thm_GlobalTheory_LFun_IsParamVecOff_unique
 -- name    : GlobalTheory.LFun.IsParamVecOff.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:59:56.321436+00:00
 -- url     : https://prove2.me/theorems/7bc4a43a-5bda-516e-a531-16c01e430b31

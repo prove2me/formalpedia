@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_GlobalTheory_JSW_MirCinf_smoothMatInf_keeps_modGrowth
 -- name    : GlobalTheory.JSW.MirCinf.smoothMatInf_keeps_modGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:11:12.39005+00:00
 -- url     : https://prove2.me/theorems/e6fb92ec-c25c-5e81-8a19-873ab62aa981

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_73.Thm_GroundTheory_Automorphic_GodementJacquet_zetaIntegral_sphericalCoeff
 -- name    : GroundTheory.Automorphic.GodementJacquet.zetaIntegral_sphericalCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:11.436766+00:00
 -- url     : https://prove2.me/theorems/4b73bcdf-6b25-53e5-9771-040f47881723

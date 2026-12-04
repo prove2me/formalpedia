@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d6.Thm_GlobalTheory_KTrivJacobson_kTriv_of_quotient
 -- name    : GlobalTheory.KTrivJacobson.kTriv_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:59:23.90734+00:00
 -- url     : https://prove2.me/theorems/d8d6198c-57d5-5998-bd54-5adc4f197c2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0e.Thm_GlobalTheory_IncrZero_isReduced_laurent
 -- name    : GlobalTheory.IncrZero.isReduced_laurent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:59:10.57292+00:00
 -- url     : https://prove2.me/theorems/b00ef470-5455-595c-bc74-57ea70f082b4

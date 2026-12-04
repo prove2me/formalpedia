@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6a.Thm_GlobalTheory_GlobalApprox_osmul_mem
 -- name    : GlobalTheory.GlobalApprox.osmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:27.653284+00:00
 -- url     : https://prove2.me/theorems/d56af4e8-874d-5d38-aeb3-64a4da5f2a88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_47.Thm_GlobalTheory_UT_PsiPull_psi_pull
 -- name    : GlobalTheory.UT.PsiPull.psi_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T08:28:07.607477+00:00
 -- url     : https://prove2.me/theorems/d8470358-c233-5bcd-9efe-851b974a374a

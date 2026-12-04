@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d4.Thm_GlobalTheory_AlgClosedDescent_exists_spread_specialise
 -- name    : GlobalTheory.AlgClosedDescent.exists_spread_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:36:08.27663+00:00
 -- url     : https://prove2.me/theorems/c1d4be7e-c1b0-5c42-8bf5-70d10ba1f5f0

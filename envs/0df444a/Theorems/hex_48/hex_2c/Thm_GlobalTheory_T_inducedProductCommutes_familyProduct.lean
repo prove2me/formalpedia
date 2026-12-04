@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2c.Thm_GlobalTheory_T_inducedProductCommutes_familyProduct
 -- name    : GlobalTheory.T.inducedProductCommutes_familyProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:32.684603+00:00
 -- url     : https://prove2.me/theorems/482c2cda-0228-54a1-9014-0b118a01d676

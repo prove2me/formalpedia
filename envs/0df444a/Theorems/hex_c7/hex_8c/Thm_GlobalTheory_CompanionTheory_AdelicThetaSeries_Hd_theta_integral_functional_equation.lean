@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8c.Thm_GlobalTheory_CompanionTheory_AdelicThetaSeries_Hd_theta_integral_functional_equation
 -- name    : GlobalTheory.CompanionTheory.AdelicThetaSeries.Hd.theta_integral_functional_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:10.514179+00:00
 -- url     : https://prove2.me/theorems/c78cb46d-684a-534a-8dd7-627fecd111bb

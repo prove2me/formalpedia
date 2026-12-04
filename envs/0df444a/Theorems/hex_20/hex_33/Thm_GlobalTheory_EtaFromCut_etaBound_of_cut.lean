@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_33.Thm_GlobalTheory_EtaFromCut_etaBound_of_cut
 -- name    : GlobalTheory.EtaFromCut.etaBound_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:42:49.08995+00:00
 -- url     : https://prove2.me/theorems/20334ee7-c76f-5883-b2d0-7c5ac47e2ddb

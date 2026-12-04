@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_90.Thm_PositivityTheory_ThKF0_Grow_htBd
 -- name    : PositivityTheory.ThKF0.Grow.htBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:41:31.046878+00:00
 -- url     : https://prove2.me/theorems/8d906d1a-5ef7-5828-b512-4771889959ee

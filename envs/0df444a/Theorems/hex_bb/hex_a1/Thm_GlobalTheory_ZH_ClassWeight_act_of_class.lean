@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a1.Thm_GlobalTheory_ZH_ClassWeight_act_of_class
 -- name    : GlobalTheory.ZH.ClassWeight.act_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:12.377178+00:00
 -- url     : https://prove2.me/theorems/bba1d8a2-2a9c-5b79-b2c0-f7f2a8087502

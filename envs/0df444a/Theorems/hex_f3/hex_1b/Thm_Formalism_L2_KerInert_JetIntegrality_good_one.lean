@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1b.Thm_Formalism_L2_KerInert_JetIntegrality_good_one
 -- name    : Formalism.L2.KerInert.JetIntegrality.good_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:18:59.813529+00:00
 -- url     : https://prove2.me/theorems/f31b32ba-ee0b-5fbf-8214-8fa9dc0048f6

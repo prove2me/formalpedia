@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b5.Thm_P2M_GlobalTheory_CompanionTheory_AdjQuot_HasNGQuot_of_ind__left_d90c0534eb4c
 -- name    : P2M_GlobalTheory_CompanionTheory_AdjQuot_HasNGQuot_of_ind__left_d90c0534eb4c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:42:46.3815+00:00
 -- url     : https://prove2.me/theorems/b3b52237-f3eb-59ef-8232-5cd3c6ecdbb4

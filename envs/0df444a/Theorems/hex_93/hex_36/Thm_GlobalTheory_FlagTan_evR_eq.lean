@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_36.Thm_GlobalTheory_FlagTan_evR_eq
 -- name    : GlobalTheory.FlagTan.evR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:43:47.394713+00:00
 -- url     : https://prove2.me/theorems/93362401-ccf1-5732-95f1-12ed45a268b2

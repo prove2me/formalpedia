@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_30.Thm_GlobalTheory_ThetaAffineGlue_exists_glue
 -- name    : GlobalTheory.ThetaAffineGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:05:36.296823+00:00
 -- url     : https://prove2.me/theorems/6a304096-ce02-557a-8a9e-5cbc1f0dccac

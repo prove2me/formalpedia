@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a5.Thm_GlobalTheory_TransPullCompare_typings_equiv
 -- name    : GlobalTheory.TransPullCompare.typings_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:40.479107+00:00
 -- url     : https://prove2.me/theorems/2ba5c93d-3976-552e-8ba7-a1370a6ac147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_32.Thm_GlobalTheory_KFixIrr_EvenStepTens_minusPart_mem
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.minusPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:53.434426+00:00
 -- url     : https://prove2.me/theorems/6532be3b-ce86-573f-9828-b88a3fdc5859

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GlobalTheory_NLink_RowCDSize_etaP_nonneg
 -- name    : GlobalTheory.NLink.RowCDSize.etaP_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:25.372156+00:00
 -- url     : https://prove2.me/theorems/9793cd88-294a-5819-8988-4f17b01e8e3f

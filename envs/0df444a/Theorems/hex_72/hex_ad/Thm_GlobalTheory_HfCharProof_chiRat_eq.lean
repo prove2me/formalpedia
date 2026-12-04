@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ad.Thm_GlobalTheory_HfCharProof_chiRat_eq
 -- name    : GlobalTheory.HfCharProof.chiRat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:18.033678+00:00
 -- url     : https://prove2.me/theorems/72ad6665-fab1-56d6-b3ef-27984bbbb493

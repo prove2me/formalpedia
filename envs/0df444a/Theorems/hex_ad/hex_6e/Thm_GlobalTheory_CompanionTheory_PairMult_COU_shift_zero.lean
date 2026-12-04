@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6e.Thm_GlobalTheory_CompanionTheory_PairMult_COU_shift_zero
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.shift_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:00:25.339756+00:00
 -- url     : https://prove2.me/theorems/ad6e76f4-b728-5b63-8ee8-c0fd8253d1a9

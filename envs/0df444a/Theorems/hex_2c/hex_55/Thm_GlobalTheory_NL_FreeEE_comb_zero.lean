@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_55.Thm_GlobalTheory_NL_FreeEE_comb_zero
 -- name    : GlobalTheory.NL.FreeEE.comb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:33:59.949226+00:00
 -- url     : https://prove2.me/theorems/2c55085c-ecaf-589f-86e1-34421e6a7404

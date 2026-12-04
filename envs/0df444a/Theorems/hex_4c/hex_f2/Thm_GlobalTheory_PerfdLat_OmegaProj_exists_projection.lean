@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f2.Thm_GlobalTheory_PerfdLat_OmegaProj_exists_projection
 -- name    : GlobalTheory.PerfdLat.OmegaProj.exists_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:48:17.619238+00:00
 -- url     : https://prove2.me/theorems/4cf2c22b-f3b9-5d95-9cb6-1b2554aa6e12

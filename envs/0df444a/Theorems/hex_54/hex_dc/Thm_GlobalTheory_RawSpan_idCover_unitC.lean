@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_dc.Thm_GlobalTheory_RawSpan_idCover_unitC
 -- name    : GlobalTheory.RawSpan.idCover_unitC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:03:37.794738+00:00
 -- url     : https://prove2.me/theorems/54dc2584-004d-523e-bce8-3eeb92487949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_01.Thm_GlobalTheory_T_orderedCech_cochainsOne_coboundary_comm
 -- name    : GlobalTheory.T.orderedCech_cochainsOne_coboundary_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:30.221842+00:00
 -- url     : https://prove2.me/theorems/630113b8-1aca-59f8-8d0f-562d68b101bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_76.Thm_GlobalTheory_IncrZero_isReduced_tring
 -- name    : GlobalTheory.IncrZero.isReduced_tring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:58.29148+00:00
 -- url     : https://prove2.me/theorems/f0767cfe-0832-534e-87ac-00fe7c926d8c

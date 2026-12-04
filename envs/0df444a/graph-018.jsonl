@@ -33647,13 +33647,13 @@
 {"parent": "IntMul.Kappa.campaign_bound_inv_two_pow_182", "child": "NLogN.KFTop.kappa_bound", "via": ["solution"]}
 {"parent": "IntMul.Kappa.colkitt_2pow30", "child": "IntMul.Kappa.jain_round6", "via": ["solution"]}
 {"parent": "IntMul.Kappa.colkitt_2pow30", "child": "IntMul_MultitapeModel", "via": ["statement"]}
-{"parent": "IntMul.Kappa.community_frontier7000_bound", "child": "IntMul_MultitapeModel", "via": ["statement"]}
+{"parent": "IntMul.Kappa.community_frontier7000_bound", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.community_pr62", "child": "IntMul.Kappa.jain_round7", "via": ["solution"]}
 {"parent": "IntMul.Kappa.community_pr62", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.conditional_kappa_003287014_pr6453", "child": "IntMul.Kappa.kappaBound_of_polylog_slack", "via": ["solution"]}
 {"parent": "IntMul.Kappa.conditional_kappa_003287014_pr6453", "child": "IntMul.Kappa.pr6453_machine", "via": ["solution"]}
 {"parent": "IntMul.Kappa.conditional_kappa_003287014_pr6453", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
-{"parent": "IntMul.Kappa.conditional_kappa_00363797977_pr7113", "child": "IntMul_MultitapeModel", "via": ["statement"]}
+{"parent": "IntMul.Kappa.conditional_kappa_00363797977_pr7113", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.halted_multitape_step_fixed", "child": "IntMul_MultitapeModel", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.histMoment_one", "child": "IntMul_KappaFramework", "via": ["solution", "statement"]}
 {"parent": "IntMul.Kappa.hist_moment_le_linear", "child": "IntMul_KappaFramework", "via": ["solution", "statement"]}
@@ -56119,8 +56119,8 @@
 {"parent": "KelsoCrawford.Process.lemma3_individually_rational", "child": "KelsoCrawford_Process_Process", "via": ["solution", "statement"]}
 {"parent": "KelsoCrawford.Process.lemma4_discrete_core", "child": "KelsoCrawford_Process_Model", "via": ["statement"]}
 {"parent": "KelsoCrawford.Process.lemma4_discrete_core", "child": "KelsoCrawford_Process_Process", "via": ["statement"]}
-{"parent": "KelsoCrawford.Process.process_well_defined", "child": "KelsoCrawford_Process_Model", "via": ["statement"]}
-{"parent": "KelsoCrawford.Process.process_well_defined", "child": "KelsoCrawford_Process_Process", "via": ["statement"]}
+{"parent": "KelsoCrawford.Process.process_well_defined", "child": "KelsoCrawford_Process_Model", "via": ["solution", "statement"]}
+{"parent": "KelsoCrawford.Process.process_well_defined", "child": "KelsoCrawford_Process_Process", "via": ["solution", "statement"]}
 {"parent": "KelsoCrawford.Process.salary_adjustment_converges_to_discrete_core", "child": "KelsoCrawford_Process_Model", "via": ["solution", "statement"]}
 {"parent": "KelsoCrawford.Process.salary_adjustment_converges_to_discrete_core", "child": "KelsoCrawford_Process_Process", "via": ["solution", "statement"]}
 {"parent": "KelsoCrawford.Returns.dr_iff_gs", "child": "KelsoCrawford_Process_Model", "via": ["solution", "statement"]}

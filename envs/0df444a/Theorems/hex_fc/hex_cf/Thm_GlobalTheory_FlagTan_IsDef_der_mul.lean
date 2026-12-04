@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cf.Thm_GlobalTheory_FlagTan_IsDef_der_mul
 -- name    : GlobalTheory.FlagTan.IsDef.der_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:04.535666+00:00
 -- url     : https://prove2.me/theorems/fccfd3fb-7a03-55cd-8db0-4008f778cca4

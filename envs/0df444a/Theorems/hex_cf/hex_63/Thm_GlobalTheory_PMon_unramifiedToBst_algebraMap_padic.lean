@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_63.Thm_GlobalTheory_PMon_unramifiedToBst_algebraMap_padic
 -- name    : GlobalTheory.PMon.unramifiedToBst_algebraMap_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:24:12.121509+00:00
 -- url     : https://prove2.me/theorems/cf6396fb-b296-576c-84ba-62a318972907

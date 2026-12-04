@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a5.Thm_GlobalTheory_JointHarm_vhol_aniso
 -- name    : GlobalTheory.JointHarm.vhol_aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:41.0037+00:00
 -- url     : https://prove2.me/theorems/4ba503ce-2999-5379-a3a4-84dc02ec83ea

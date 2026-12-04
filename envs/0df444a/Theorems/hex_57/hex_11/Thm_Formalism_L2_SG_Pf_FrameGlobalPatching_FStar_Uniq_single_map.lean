@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_11.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_single_map
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.single_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:13.938664+00:00
 -- url     : https://prove2.me/theorems/57115431-0e6a-5d97-871a-95a7abd7dfb1

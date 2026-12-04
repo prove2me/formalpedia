@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_04.Thm_GlobalTheory_GalTw_Test_allTest
 -- name    : GlobalTheory.GalTw.Test.allTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:12:12.818115+00:00
 -- url     : https://prove2.me/theorems/4e0430b4-7184-55cf-ad39-8c7c77d87e75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d7.Thm_GlobalTheory_NormUnitInert_lamC_of_mem
 -- name    : GlobalTheory.NormUnitInert.lamC_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:22:31.569639+00:00
 -- url     : https://prove2.me/theorems/0bd7fd33-bc33-58bd-80ec-717c993332c9

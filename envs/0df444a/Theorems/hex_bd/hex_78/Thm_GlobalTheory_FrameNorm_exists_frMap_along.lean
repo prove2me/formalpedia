@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_78.Thm_GlobalTheory_FrameNorm_exists_frMap_along
 -- name    : GlobalTheory.FrameNorm.exists_frMap_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:27:04.891167+00:00
 -- url     : https://prove2.me/theorems/bd785bc7-bc36-5fe6-b669-24dab499df77

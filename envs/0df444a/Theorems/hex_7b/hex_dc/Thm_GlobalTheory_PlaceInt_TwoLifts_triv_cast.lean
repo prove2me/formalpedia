@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_dc.Thm_GlobalTheory_PlaceInt_TwoLifts_triv_cast
 -- name    : GlobalTheory.PlaceInt.TwoLifts.triv_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:53:18.013674+00:00
 -- url     : https://prove2.me/theorems/7bdca975-71a4-5ca1-9517-20727e046e2f

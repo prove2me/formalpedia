@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_16.Thm_Formalism_L2_SG_Pf_Cnt_lattice_groupoid_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.lattice_groupoid_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:22:29.732421+00:00
 -- url     : https://prove2.me/theorems/8e16a80d-4dfa-5af9-994e-41a4ef045797

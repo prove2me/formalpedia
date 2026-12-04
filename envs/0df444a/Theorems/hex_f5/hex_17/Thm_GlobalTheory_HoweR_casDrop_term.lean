@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_17.Thm_GlobalTheory_HoweR_casDrop_term
 -- name    : GlobalTheory.HoweR.casDrop_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:07.054412+00:00
 -- url     : https://prove2.me/theorems/f517b14d-df48-5c81-a334-43f94696af66

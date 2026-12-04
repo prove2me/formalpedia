@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_76.Thm_GlobalTheory_Mem_Col2_Crd_Ortho_gram
 -- name    : GlobalTheory.Mem.Col2.Crd.Ortho.gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:16:50.209685+00:00
 -- url     : https://prove2.me/theorems/cf76062c-19b2-51ed-9723-f1040edcaed2

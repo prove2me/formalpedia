@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8a.Thm_GlobalTheory_Published_DeRhamPotSemistable_isPstAt
 -- name    : GlobalTheory.Published.DeRhamPotSemistable.isPstAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:50:36.976488+00:00
 -- url     : https://prove2.me/theorems/448a6508-9cae-509c-a850-434bae735d76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_38.Thm_GlobalTheory_HeightCounting_isAlgebraic_residueField
 -- name    : GlobalTheory.HeightCounting.isAlgebraic_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:05.298301+00:00
 -- url     : https://prove2.me/theorems/183881eb-cd39-568c-9a75-ef4c3f9a1466

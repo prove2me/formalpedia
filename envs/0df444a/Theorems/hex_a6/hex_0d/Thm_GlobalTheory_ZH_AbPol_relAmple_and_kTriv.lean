@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0d.Thm_GlobalTheory_ZH_AbPol_relAmple_and_kTriv
 -- name    : GlobalTheory.ZH.AbPol.relAmple_and_kTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:53:38.301723+00:00
 -- url     : https://prove2.me/theorems/a60daca1-8e58-526b-8afb-f48639ae4638

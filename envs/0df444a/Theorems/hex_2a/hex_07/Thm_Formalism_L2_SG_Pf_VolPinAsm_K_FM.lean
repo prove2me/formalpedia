@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_07.Thm_Formalism_L2_SG_Pf_VolPinAsm_K_FM
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.K_FM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:28.013496+00:00
 -- url     : https://prove2.me/theorems/2a073541-744e-5375-96e0-898a78d18496

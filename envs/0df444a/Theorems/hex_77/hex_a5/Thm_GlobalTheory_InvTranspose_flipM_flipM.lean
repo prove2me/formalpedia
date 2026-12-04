@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a5.Thm_GlobalTheory_InvTranspose_flipM_flipM
 -- name    : GlobalTheory.InvTranspose.flipM_flipM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:36.997906+00:00
 -- url     : https://prove2.me/theorems/77a5cd4d-dafe-51a9-8186-70c72ad5f004

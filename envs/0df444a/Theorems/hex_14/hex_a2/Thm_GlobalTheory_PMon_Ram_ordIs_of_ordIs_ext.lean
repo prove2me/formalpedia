@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a2.Thm_GlobalTheory_PMon_Ram_ordIs_of_ordIs_ext
 -- name    : GlobalTheory.PMon.Ram.ordIs_of_ordIs_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:36.86748+00:00
 -- url     : https://prove2.me/theorems/14a2d06d-1660-5b9f-a5cd-1c74d1061a75

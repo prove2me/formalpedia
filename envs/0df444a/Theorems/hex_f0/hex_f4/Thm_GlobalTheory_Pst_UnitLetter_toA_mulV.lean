@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f4.Thm_GlobalTheory_Pst_UnitLetter_toA_mulV
 -- name    : GlobalTheory.Pst.UnitLetter.toA_mulV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:48:24.038664+00:00
 -- url     : https://prove2.me/theorems/f0f4314a-8624-5556-a2d5-ba2da915933e

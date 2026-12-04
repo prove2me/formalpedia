@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d0.Thm_IntMul_Kappa_community_frontier7000_bound
 -- name    : IntMul.Kappa.community_frontier7000_bound
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-11-10T20:57:21.011225+00:00
 -- url     : https://prove2.me/theorems/cbd02ff2-74b8-4a54-b61b-e919a7a35de6

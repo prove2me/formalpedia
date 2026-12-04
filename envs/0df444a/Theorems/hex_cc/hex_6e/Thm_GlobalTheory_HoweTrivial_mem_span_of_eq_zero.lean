@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6e.Thm_GlobalTheory_HoweTrivial_mem_span_of_eq_zero
 -- name    : GlobalTheory.HoweTrivial.mem_span_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:01.957202+00:00
 -- url     : https://prove2.me/theorems/cc6e66bf-f8e4-533b-a319-ed9dad235204

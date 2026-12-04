@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_01.Thm_GlobalTheory_GO_card_stab_dvd_autU
 -- name    : GlobalTheory.GO.card_stab_dvd_autU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:54:24.538008+00:00
 -- url     : https://prove2.me/theorems/0701e72b-2e48-5f30-89d8-69d3fd64d303

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_eb.Thm_GlobalTheory_HWL_Rational_padic_closed
 -- name    : GlobalTheory.HWL.Rational.padic_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:59.598605+00:00
 -- url     : https://prove2.me/theorems/46eb449d-b1f3-5c61-9e97-b03377fb6fa8

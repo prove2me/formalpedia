@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0b.Thm_GroundTheory_Global_HeckeCharacter_continuedLFunction_functional_equation
 -- name    : GroundTheory.Global.HeckeCharacter.continuedLFunction_functional_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:59:24.960971+00:00
 -- url     : https://prove2.me/theorems/160b0fde-efd7-5e8a-9985-158ae833d2e2

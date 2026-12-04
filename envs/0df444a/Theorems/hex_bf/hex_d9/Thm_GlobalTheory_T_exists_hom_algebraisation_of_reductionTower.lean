@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d9.Thm_GlobalTheory_T_exists_hom_algebraisation_of_reductionTower
 -- name    : GlobalTheory.T.exists_hom_algebraisation_of_reductionTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:38.722925+00:00
 -- url     : https://prove2.me/theorems/bfd9b8f1-f0c1-5e92-9c50-25f6b0455302

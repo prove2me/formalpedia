@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_61.Thm_GlobalTheory_T_heckeIsogeny_lifts_to_lattice_map_scaling_forms
 -- name    : GlobalTheory.T.heckeIsogeny_lifts_to_lattice_map_scaling_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:19.209831+00:00
 -- url     : https://prove2.me/theorems/38616dce-e6ae-5158-8dfd-c52df1257d61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_13.Thm_Formalism_FourierDecayAlt_P_pb_chartSmooth
 -- name    : Formalism.FourierDecayAlt.P.pb_chartSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:27:04.022782+00:00
 -- url     : https://prove2.me/theorems/b113a4af-5d8f-550d-8401-7863f5eee138

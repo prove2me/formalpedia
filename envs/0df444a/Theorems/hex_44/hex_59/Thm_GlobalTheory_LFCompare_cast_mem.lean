@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_59.Thm_GlobalTheory_LFCompare_cast_mem
 -- name    : GlobalTheory.LFCompare.cast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:32:23.006851+00:00
 -- url     : https://prove2.me/theorems/4459ffb3-9f80-55d4-98de-86f1c4f69a63

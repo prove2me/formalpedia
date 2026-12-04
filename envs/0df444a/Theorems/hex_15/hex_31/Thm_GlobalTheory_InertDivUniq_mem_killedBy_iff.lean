@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_31.Thm_GlobalTheory_InertDivUniq_mem_killedBy_iff
 -- name    : GlobalTheory.InertDivUniq.mem_killedBy_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:34.994459+00:00
 -- url     : https://prove2.me/theorems/1531fd48-87af-545b-a3e5-c708299193f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_56.Thm_GlobalTheory_ZM_EmbField_exists_emb_field
 -- name    : GlobalTheory.ZM.EmbField.exists_emb_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:53:24.326797+00:00
 -- url     : https://prove2.me/theorems/3c562148-8bc4-5c7e-b019-799f0c79ffd7

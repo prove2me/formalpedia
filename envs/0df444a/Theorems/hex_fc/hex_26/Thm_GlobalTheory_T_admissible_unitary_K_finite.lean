@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_GlobalTheory_T_admissible_unitary_K_finite
 -- name    : GlobalTheory.T.admissible_unitary_K_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:08:26.850687+00:00
 -- url     : https://prove2.me/theorems/fc2683aa-6bdf-55fc-91ec-369d7ee39641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a6.Thm_LefebvreLemmas_ineq_integral_x_mul_sin
 -- name    : LefebvreLemmas.ineq_integral_x_mul_sin
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:34:15.619514+00:00
 -- url     : https://prove2.me/theorems/5ca65fdc-c666-59e1-8f63-7e09a3f601d7

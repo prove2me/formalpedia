@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_12.Thm_QAlgorithms_Papers_Independent_Intake100_P11_beamSplitter_threeConnectionMatrices
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.beamSplitter_threeConnectionMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:55:53.020678+00:00
 -- url     : https://prove2.me/theorems/e4127b6c-9b51-479d-882c-f05c7118ff39

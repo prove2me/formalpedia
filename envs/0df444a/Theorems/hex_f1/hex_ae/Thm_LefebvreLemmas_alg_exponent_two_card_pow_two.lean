@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ae.Thm_LefebvreLemmas_alg_exponent_two_card_pow_two
 -- name    : LefebvreLemmas.alg_exponent_two_card_pow_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:05.754345+00:00
 -- url     : https://prove2.me/theorems/f1ae0fa3-4d3b-5cd4-97ca-00522883f6fc

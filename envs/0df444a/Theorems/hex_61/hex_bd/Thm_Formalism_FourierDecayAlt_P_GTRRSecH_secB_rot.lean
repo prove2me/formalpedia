@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bd.Thm_Formalism_FourierDecayAlt_P_GTRRSecH_secB_rot
 -- name    : Formalism.FourierDecayAlt.P.GTRRSecH.secB_rot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:25.073341+00:00
 -- url     : https://prove2.me/theorems/61bd91a2-2cfd-5769-97f8-047e53e3df8f

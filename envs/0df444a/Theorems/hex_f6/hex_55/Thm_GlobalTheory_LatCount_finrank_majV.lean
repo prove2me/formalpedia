@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_55.Thm_GlobalTheory_LatCount_finrank_majV
 -- name    : GlobalTheory.LatCount.finrank_majV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:25.049783+00:00
 -- url     : https://prove2.me/theorems/f6557611-e8b5-550c-a5b8-bbd770db7897

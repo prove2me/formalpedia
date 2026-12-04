@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7f.Thm_GlobalTheory_MemLoc_RingsModel_isField_of_isStd
 -- name    : GlobalTheory.MemLoc.RingsModel.isField_of_isStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:33.652874+00:00
 -- url     : https://prove2.me/theorems/f37ffeb0-1a51-55d9-b9a1-730acde9c40e

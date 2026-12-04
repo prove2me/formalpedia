@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b8.Thm_LefebvreLemmas_graph_nordhaus_gaddum_product
 -- name    : LefebvreLemmas.graph_nordhaus_gaddum_product
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:42.961457+00:00
 -- url     : https://prove2.me/theorems/bdb81249-c116-5c51-ae20-c34361897161

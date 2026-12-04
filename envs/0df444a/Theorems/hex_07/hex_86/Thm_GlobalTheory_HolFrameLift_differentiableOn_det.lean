@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_86.Thm_GlobalTheory_HolFrameLift_differentiableOn_det
 -- name    : GlobalTheory.HolFrameLift.differentiableOn_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:30.889114+00:00
 -- url     : https://prove2.me/theorems/07860523-6dc9-5124-afcb-5c6a3945e95a

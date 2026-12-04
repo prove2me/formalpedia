@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9f.Thm_GlobalTheory_Mem_Pre_pde_split
 -- name    : GlobalTheory.Mem.Pre.pde_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:57.740864+00:00
 -- url     : https://prove2.me/theorems/909f67e2-4625-564e-98cf-aa00141e42fa

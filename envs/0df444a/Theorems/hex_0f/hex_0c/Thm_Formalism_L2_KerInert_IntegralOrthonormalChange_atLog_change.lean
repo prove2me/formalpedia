@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0c.Thm_Formalism_L2_KerInert_IntegralOrthonormalChange_atLog_change
 -- name    : Formalism.L2.KerInert.IntegralOrthonormalChange.atLog_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:55.446482+00:00
 -- url     : https://prove2.me/theorems/0f0cdc60-298f-5099-b977-5be681b7f984

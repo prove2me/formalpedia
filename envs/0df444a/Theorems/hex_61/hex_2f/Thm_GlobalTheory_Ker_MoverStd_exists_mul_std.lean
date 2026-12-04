@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2f.Thm_GlobalTheory_Ker_MoverStd_exists_mul_std
 -- name    : GlobalTheory.Ker.MoverStd.exists_mul_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:55.532941+00:00
 -- url     : https://prove2.me/theorems/612f111e-de46-56fa-b454-cadfb5f034df

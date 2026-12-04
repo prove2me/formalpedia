@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e4.Thm_GlobalTheory_FrameEquiv_evR_eq_of_reads_smul
 -- name    : GlobalTheory.FrameEquiv.evR_eq_of_reads_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:54:43.787577+00:00
 -- url     : https://prove2.me/theorems/c8e4e487-ea5b-5bbf-8b88-09948bb821fe

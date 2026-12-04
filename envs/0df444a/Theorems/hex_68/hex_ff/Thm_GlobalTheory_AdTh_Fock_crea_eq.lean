@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ff.Thm_GlobalTheory_AdTh_Fock_crea_eq
 -- name    : GlobalTheory.AdTh.Fock.crea_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:52:50.110679+00:00
 -- url     : https://prove2.me/theorems/68ff2c61-85e2-598b-9771-41c5c6ae0333

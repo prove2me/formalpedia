@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_05.Thm_GlobalTheory_exists_join_of_models
 -- name    : GlobalTheory.exists_join_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:39:28.058167+00:00
 -- url     : https://prove2.me/theorems/0105c66b-8009-5f8c-9d1a-3ca8b2b1ca79

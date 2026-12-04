@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_90.Thm_GlobalTheory_ThetaTransport_mulT_props
 -- name    : GlobalTheory.ThetaTransport.mulT_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:39.328309+00:00
 -- url     : https://prove2.me/theorems/9390c1f9-f4b1-5ba8-96c3-d12e8935f186

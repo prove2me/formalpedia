@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dc.Thm_LefebvreLemmas_alg_two_by_two_nilpotent_sq_zero
 -- name    : LefebvreLemmas.alg_two_by_two_nilpotent_sq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.590111+00:00
 -- url     : https://prove2.me/theorems/d0dc335a-8b8f-549b-bc15-2d7e9adca15e

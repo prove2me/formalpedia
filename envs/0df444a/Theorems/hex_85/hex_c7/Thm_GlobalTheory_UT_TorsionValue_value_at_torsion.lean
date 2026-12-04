@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c7.Thm_GlobalTheory_UT_TorsionValue_value_at_torsion
 -- name    : GlobalTheory.UT.TorsionValue.value_at_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:56:31.196453+00:00
 -- url     : https://prove2.me/theorems/85c73747-7192-5b67-83c5-933d2da49de0

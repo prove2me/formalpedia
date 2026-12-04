@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_27.Thm_GlobalTheory_Cartier_formOf_eq_ratio_smul
 -- name    : GlobalTheory.Cartier.formOf_eq_ratio_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:27:54.73927+00:00
 -- url     : https://prove2.me/theorems/bb27959f-56b8-55a6-a112-c12ef5e29af2

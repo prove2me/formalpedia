@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_81.Thm_GlobalTheory_LTPeriod_phiA_alg
 -- name    : GlobalTheory.LTPeriod.phiA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:44.654037+00:00
 -- url     : https://prove2.me/theorems/478153bc-5969-5aa9-9de9-82708e716af1

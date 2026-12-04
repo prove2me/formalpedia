@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f4.Thm_GlobalTheory_BrCompare_at_of_rank_one
 -- name    : GlobalTheory.BrCompare.at_of_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:37:22.094861+00:00
 -- url     : https://prove2.me/theorems/c2f446ce-15bd-52e7-bbc9-73b5372ef52c

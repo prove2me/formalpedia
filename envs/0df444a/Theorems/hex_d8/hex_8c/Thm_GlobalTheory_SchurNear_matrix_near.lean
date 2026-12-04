@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_GlobalTheory_SchurNear_matrix_near
 -- name    : GlobalTheory.SchurNear.matrix_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:31:45.026823+00:00
 -- url     : https://prove2.me/theorems/d88cf869-ab19-5f5c-815a-ae862eaca1d6

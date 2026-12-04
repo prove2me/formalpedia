@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_88.Thm_GlobalTheory_LFun_IsSysParam_unique
 -- name    : GlobalTheory.LFun.IsSysParam.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:00:00.506665+00:00
 -- url     : https://prove2.me/theorems/fd88ba91-b6f7-56e9-8b37-7b0b266e0d5d

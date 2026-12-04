@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5a.Thm_GlobalTheory_T_twistedLabels_all_levels_of_four_le
 -- name    : GlobalTheory.T.twistedLabels_all_levels_of_four_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:09.457301+00:00
 -- url     : https://prove2.me/theorems/f65a64c5-49c1-5fc7-a608-1ff27b7a1fad

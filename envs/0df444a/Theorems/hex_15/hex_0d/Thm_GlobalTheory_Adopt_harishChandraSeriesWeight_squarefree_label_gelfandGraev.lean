@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0d.Thm_GlobalTheory_Adopt_harishChandraSeriesWeight_squarefree_label_gelfandGraev
 -- name    : GlobalTheory.Adopt.harishChandraSeriesWeight_squarefree_label_gelfandGraev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T08:25:06.685415+00:00
 -- url     : https://prove2.me/theorems/150d54db-74bf-5ff8-ab14-c1bb2327a0a4

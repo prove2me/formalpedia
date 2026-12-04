@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f0.Thm_GlobalTheory_Pst_IsModel_local_iff
 -- name    : GlobalTheory.Pst.IsModel.local_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:13:36.681261+00:00
 -- url     : https://prove2.me/theorems/4bf0469d-083a-536a-ace0-cc826d079cf6

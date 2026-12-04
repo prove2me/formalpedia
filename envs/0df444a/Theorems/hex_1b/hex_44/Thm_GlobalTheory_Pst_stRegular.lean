@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_GlobalTheory_Pst_stRegular
 -- name    : GlobalTheory.Pst.stRegular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:50:46.997478+00:00
 -- url     : https://prove2.me/theorems/1b44d7ad-20af-5f6d-a1f7-4a2e17bf63d4

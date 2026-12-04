@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9a.Thm_QAlgorithms_Papers_Independent_Intake100_P11_fourElementarySteps_necessaryAndSufficient
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.fourElementarySteps_necessaryAndSufficient
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:52:08.983192+00:00
 -- url     : https://prove2.me/theorems/679ae4f1-7d2e-4d14-8599-9ef9dc7e41e2

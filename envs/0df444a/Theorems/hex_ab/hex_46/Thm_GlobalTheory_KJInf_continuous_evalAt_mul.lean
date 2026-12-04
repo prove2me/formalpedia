@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_GlobalTheory_KJInf_continuous_evalAt_mul
 -- name    : GlobalTheory.KJInf.continuous_evalAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:50.006496+00:00
 -- url     : https://prove2.me/theorems/ab466800-0ec0-5672-b26f-01ec6ac44fa0

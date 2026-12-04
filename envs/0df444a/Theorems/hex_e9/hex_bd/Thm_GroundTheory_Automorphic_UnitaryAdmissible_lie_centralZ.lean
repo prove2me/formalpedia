@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_e9.hex_bd.Thm_GroundTheory_Automorphic_UnitaryAdmissible_lie_centralZ
+-- name    : GroundTheory.Automorphic.UnitaryAdmissible.lie_centralZ
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-04T09:29:57.718044+00:00
+-- url     : https://prove2.me/theorems/e9bdabce-e267-50f5-855a-8835dcc894c3
+-- title:
+--   Unitary Admissible: lie central Z
+-- statement:
+--   The Unitary Admissible construction uses the lie central Z property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/UnitaryAdmissible/CuspCentral.lean#L77-L80
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/UnitaryAdmissible/CuspCentral.lean#L77-L80
+
+import Mathlib
+import Definitions.hex_70.hex_2a.Def_GroundTheory_AutomorphicForms_CuspidalDiscreteness_SummandsAreCuspForms
+import Definitions.hex_2e.hex_b6.Def_GroundTheory_AutomorphicForms_DixmierMalliavinBasic
+import Definitions.hex_7b.hex_9a.Def_GroundTheory_AutomorphicForms_UnitaryAdmissible_CuspCentral
+import Theorems.hex_79.hex_9c.Thm_GroundTheory_Automorphic_AutomorphicForm_isExpLieAlgebra
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GroundTheory GroundTheory.Automorphic
+open GroundTheory.Automorphic.UnitaryAdmissible
+open NumberField NumberField.InfinitePlace AutomorphicForm CuspidalSpectrum Reduction
+open scoped NumberField.AdeleRing
+attribute [local instance 100] LieRing.ofAssociativeRing
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ}
+
+theorem GroundTheory.Automorphic.UnitaryAdmissible.lie_centralZ (X : (isExpLieAlgebra K n).lieSubalgebra) : ⁅centralZ K n, X⁆ = 0 := by sorry

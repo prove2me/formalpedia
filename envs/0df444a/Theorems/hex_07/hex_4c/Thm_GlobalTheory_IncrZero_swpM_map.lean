@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4c.Thm_GlobalTheory_IncrZero_swpM_map
 -- name    : GlobalTheory.IncrZero.swpM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:12:00.169479+00:00
 -- url     : https://prove2.me/theorems/074cb6e4-8c51-5456-bbb0-3318205d2c53

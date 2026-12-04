@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ff.Thm_GlobalTheory_HatNF_CellRules_rdV_left
 -- name    : GlobalTheory.HatNF.CellRules.rdV_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:58.023005+00:00
 -- url     : https://prove2.me/theorems/5fff8795-a107-5e32-9cc3-008e637663fe

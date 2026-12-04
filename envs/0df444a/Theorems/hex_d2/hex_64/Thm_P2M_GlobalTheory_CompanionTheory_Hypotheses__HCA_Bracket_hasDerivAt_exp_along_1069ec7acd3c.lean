@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_64.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_hasDerivAt_exp_along_1069ec7acd3c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_hasDerivAt_exp_along_1069ec7acd3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:28.172039+00:00
 -- url     : https://prove2.me/theorems/d264a9a0-dbd1-599d-b83b-5e3d40505ef6

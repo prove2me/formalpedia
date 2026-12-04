@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_10.Thm_GlobalTheory_Hk3_comb_transfer
 -- name    : GlobalTheory.Hk3.comb_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:11.525584+00:00
 -- url     : https://prove2.me/theorems/ab103c1c-014c-5dd9-88fb-33e1dc2f28a9

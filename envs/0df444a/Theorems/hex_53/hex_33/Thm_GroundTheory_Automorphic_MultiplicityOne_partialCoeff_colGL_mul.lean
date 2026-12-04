@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_33.Thm_GroundTheory_Automorphic_MultiplicityOne_partialCoeff_colGL_mul
 -- name    : GroundTheory.Automorphic.MultiplicityOne.partialCoeff_colGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:09.871666+00:00
 -- url     : https://prove2.me/theorems/5333389f-cbaf-52ab-89d5-05695cc08977

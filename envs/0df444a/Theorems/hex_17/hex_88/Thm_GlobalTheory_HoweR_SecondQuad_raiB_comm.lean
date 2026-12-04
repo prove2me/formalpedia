@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_88.Thm_GlobalTheory_HoweR_SecondQuad_raiB_comm
 -- name    : GlobalTheory.HoweR.SecondQuad.raiB_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:26.466051+00:00
 -- url     : https://prove2.me/theorems/1788ee9e-ce09-50dd-9c01-e1524b1a650d

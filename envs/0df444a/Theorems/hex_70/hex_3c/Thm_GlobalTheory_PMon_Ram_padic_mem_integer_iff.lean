@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3c.Thm_GlobalTheory_PMon_Ram_padic_mem_integer_iff
 -- name    : GlobalTheory.PMon.Ram.padic_mem_integer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:41.915695+00:00
 -- url     : https://prove2.me/theorems/703c148a-66b7-581b-ad40-ac29bd5590bf

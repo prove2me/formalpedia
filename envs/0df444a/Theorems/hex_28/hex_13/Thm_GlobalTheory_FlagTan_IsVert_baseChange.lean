@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_13.Thm_GlobalTheory_FlagTan_IsVert_baseChange
 -- name    : GlobalTheory.FlagTan.IsVert.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:38.326509+00:00
 -- url     : https://prove2.me/theorems/28131ebb-f3d5-5b4c-abb2-99d69f7ec79c

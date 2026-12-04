@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_GlobalTheory_T_monodromy_trivial_everywhere
 -- name    : GlobalTheory.T.monodromy_trivial_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:39:49.036223+00:00
 -- url     : https://prove2.me/theorems/535e294a-7e3c-5937-bd55-c4956198aa1a

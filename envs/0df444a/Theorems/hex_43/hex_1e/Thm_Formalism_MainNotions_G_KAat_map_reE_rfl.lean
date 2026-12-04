@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1e.Thm_Formalism_MainNotions_G_KAat_map_reE_rfl
 -- name    : Formalism.MainNotions.G.KAat.map_reE_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:39:34.057881+00:00
 -- url     : https://prove2.me/theorems/431e42e2-e56c-54d0-8e8e-e8a2a2f41ab1

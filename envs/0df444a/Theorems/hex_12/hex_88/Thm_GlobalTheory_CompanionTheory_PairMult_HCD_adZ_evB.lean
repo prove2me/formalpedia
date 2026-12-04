@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_88.Thm_GlobalTheory_CompanionTheory_PairMult_HCD_adZ_evB
 -- name    : GlobalTheory.CompanionTheory.PairMult.HCD.adZ_evB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:04:41.286168+00:00
 -- url     : https://prove2.me/theorems/1288f790-ab84-5644-b533-8d5e8c4d6b6b

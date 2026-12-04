@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2d.Thm_GlobalTheory_ThetaCrit_exists_pol_model
 -- name    : GlobalTheory.ThetaCrit.exists_pol_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:28:37.76763+00:00
 -- url     : https://prove2.me/theorems/f32db710-f1f9-58ed-ba51-e95a8efe2b39

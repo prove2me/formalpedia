@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_64.Thm_GlobalTheory_LamT_nonempty_fibKey
 -- name    : GlobalTheory.LamT.nonempty_fibKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:40:26.03799+00:00
 -- url     : https://prove2.me/theorems/b764f189-e914-5671-bf83-6c25d8bb6393

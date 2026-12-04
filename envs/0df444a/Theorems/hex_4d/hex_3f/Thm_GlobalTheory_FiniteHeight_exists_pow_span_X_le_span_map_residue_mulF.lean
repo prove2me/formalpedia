@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3f.Thm_GlobalTheory_FiniteHeight_exists_pow_span_X_le_span_map_residue_mulF
 -- name    : GlobalTheory.FiniteHeight.exists_pow_span_X_le_span_map_residue_mulF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:42.219628+00:00
 -- url     : https://prove2.me/theorems/4d3fbd6d-db7c-59e6-9b27-0535e71b03aa

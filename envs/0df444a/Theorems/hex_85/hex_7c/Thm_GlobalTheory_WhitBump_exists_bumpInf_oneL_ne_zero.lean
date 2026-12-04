@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7c.Thm_GlobalTheory_WhitBump_exists_bumpInf_oneL_ne_zero
 -- name    : GlobalTheory.WhitBump.exists_bumpInf_oneL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:54:13.808075+00:00
 -- url     : https://prove2.me/theorems/857c63e0-e977-5947-a257-cd8bb38aac49

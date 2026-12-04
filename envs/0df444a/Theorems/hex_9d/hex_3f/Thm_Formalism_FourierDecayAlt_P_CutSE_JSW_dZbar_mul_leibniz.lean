@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3f.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_dZbar_mul_leibniz
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.dZbar_mul_leibniz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:17.640684+00:00
 -- url     : https://prove2.me/theorems/9d3fba22-b4d3-524b-ba93-02f21a08f19d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_28.Thm_Formalism_L2_Col_stdDelH_good
 -- name    : Formalism.L2.Col.stdDelH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:15:22.830139+00:00
 -- url     : https://prove2.me/theorems/c6282dba-97d1-57ac-867d-8249d0ae9c8f

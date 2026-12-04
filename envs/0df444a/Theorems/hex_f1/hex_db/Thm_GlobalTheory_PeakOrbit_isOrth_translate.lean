@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_db.Thm_GlobalTheory_PeakOrbit_isOrth_translate
 -- name    : GlobalTheory.PeakOrbit.isOrth_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:05.686231+00:00
 -- url     : https://prove2.me/theorems/f1db944c-4035-5c32-a881-e563649a0993

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ea.Thm_Formalism_L2_KerInert_RepFrame_odd_finRotate
 -- name    : Formalism.L2.KerInert.RepFrame.odd_finRotate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:21.787894+00:00
 -- url     : https://prove2.me/theorems/2bea8683-23f3-5a81-9a19-79dd06f6c03e

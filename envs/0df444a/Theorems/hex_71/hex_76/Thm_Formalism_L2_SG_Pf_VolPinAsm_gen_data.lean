@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_76.Thm_Formalism_L2_SG_Pf_VolPinAsm_gen_data
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.gen_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:17.89548+00:00
 -- url     : https://prove2.me/theorems/71766cbf-0430-5731-ba7d-00890d858a2e

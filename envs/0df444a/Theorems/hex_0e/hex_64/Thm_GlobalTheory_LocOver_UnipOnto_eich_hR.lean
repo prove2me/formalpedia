@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_64.Thm_GlobalTheory_LocOver_UnipOnto_eich_hR
 -- name    : GlobalTheory.LocOver.UnipOnto.eich_hR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:36.377482+00:00
 -- url     : https://prove2.me/theorems/0e642475-c158-544a-8a30-201a13f70098

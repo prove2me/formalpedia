@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_65.Thm_GlobalTheory_familyUnif_of_laws
 -- name    : GlobalTheory.familyUnif_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:03:48.759116+00:00
 -- url     : https://prove2.me/theorems/6c652e33-ffc1-5e9c-90a1-149cde154a03

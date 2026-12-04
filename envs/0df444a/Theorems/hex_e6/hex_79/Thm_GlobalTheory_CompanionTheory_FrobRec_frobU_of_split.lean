@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_79.Thm_GlobalTheory_CompanionTheory_FrobRec_frobU_of_split
 -- name    : GlobalTheory.CompanionTheory.FrobRec.frobU_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:12:13.150017+00:00
 -- url     : https://prove2.me/theorems/e6793ba7-69a0-570f-88c0-cc19849922f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8d.Thm_GlobalTheory_LevelPrimePoint_exists_sec_cast
 -- name    : GlobalTheory.LevelPrimePoint.exists_sec_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:34.479333+00:00
 -- url     : https://prove2.me/theorems/e88da8d5-7833-58a8-a7f1-45700817a8ba

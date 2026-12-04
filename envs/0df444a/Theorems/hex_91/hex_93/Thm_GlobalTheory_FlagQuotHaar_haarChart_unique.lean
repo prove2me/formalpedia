@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_93.Thm_GlobalTheory_FlagQuotHaar_haarChart_unique
 -- name    : GlobalTheory.FlagQuotHaar.haarChart_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:19.155706+00:00
 -- url     : https://prove2.me/theorems/9193058c-bfbc-55cd-b674-1852bda0328b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0f.Thm_GlobalTheory_Mem_exists_finset_capitulation
 -- name    : GlobalTheory.Mem.exists_finset_capitulation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:34:58.058335+00:00
 -- url     : https://prove2.me/theorems/1b0ff312-2fcc-5bcc-b5a9-7d88fc6f021e

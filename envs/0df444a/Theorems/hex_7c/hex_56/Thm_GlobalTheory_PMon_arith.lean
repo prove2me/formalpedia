@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_56.Thm_GlobalTheory_PMon_arith
 -- name    : GlobalTheory.PMon.arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:49:46.019936+00:00
 -- url     : https://prove2.me/theorems/7c563e8c-3dc9-58e6-bf81-8af33831271c

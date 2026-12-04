@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_96.Thm_GlobalTheory_AbLaw_principalPolarisation_unique_section
 -- name    : GlobalTheory.AbLaw.principalPolarisation_unique_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:15:47.036968+00:00
 -- url     : https://prove2.me/theorems/f39625f7-0437-5c3f-945d-80dee3200541

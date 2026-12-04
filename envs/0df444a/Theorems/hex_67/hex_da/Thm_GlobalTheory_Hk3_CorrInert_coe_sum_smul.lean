@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_da.Thm_GlobalTheory_Hk3_CorrInert_coe_sum_smul
 -- name    : GlobalTheory.Hk3.CorrInert.coe_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:50.956893+00:00
 -- url     : https://prove2.me/theorems/67dacac9-519c-5885-971d-5f8a8defd361

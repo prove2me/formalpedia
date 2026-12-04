@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_60.Thm_GlobalTheory_Exist_intFrExt_of_good
 -- name    : GlobalTheory.Exist.intFrExt_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:14:25.133157+00:00
 -- url     : https://prove2.me/theorems/3c60946b-d37a-5fa1-bb18-944899ce0c47

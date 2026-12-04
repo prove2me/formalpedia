@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_19.Thm_GlobalTheory_LBAlgLocal_exists_lineBundle_of_thickenings
 -- name    : GlobalTheory.LBAlgLocal.exists_lineBundle_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:19:53.021151+00:00
 -- url     : https://prove2.me/theorems/fb1936b2-d512-54ff-9137-9ecfbc1cfd0b

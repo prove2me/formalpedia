@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1f.Thm_GlobalTheory_ThetaTransport_surj_gx
 -- name    : GlobalTheory.ThetaTransport.surj_gx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:53:18.691392+00:00
 -- url     : https://prove2.me/theorems/581fa13b-0e03-5245-97de-787a00f66b28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_81.Thm_P2M_Formalism_L2_SG_Pf_TupGlobApprox_cQ_cQ__a558a1885781
 -- name    : P2M_Formalism_L2_SG_Pf_TupGlobApprox_cQ_cQ__a558a1885781
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:52:01.057509+00:00
 -- url     : https://prove2.me/theorems/c5811bec-8b39-5e79-8da3-e12c5fa6b815

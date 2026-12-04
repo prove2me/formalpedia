@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bb.Thm_GlobalTheory_CompanionTheory_ChartLocBc_mem_some
 -- name    : GlobalTheory.CompanionTheory.ChartLocBc.mem_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:40:41.885878+00:00
 -- url     : https://prove2.me/theorems/ccbb5cfc-17e1-594b-9586-a7c957d909bf

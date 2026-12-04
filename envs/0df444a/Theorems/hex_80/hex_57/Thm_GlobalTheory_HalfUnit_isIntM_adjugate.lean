@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_GlobalTheory_HalfUnit_isIntM_adjugate
 -- name    : GlobalTheory.HalfUnit.isIntM_adjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:10:04.632894+00:00
 -- url     : https://prove2.me/theorems/8057f071-4bce-5621-a23b-60b9876296e2

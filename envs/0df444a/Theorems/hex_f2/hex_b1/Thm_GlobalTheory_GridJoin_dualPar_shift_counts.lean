@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b1.Thm_GlobalTheory_GridJoin_dualPar_shift_counts
 -- name    : GlobalTheory.GridJoin.dualPar_shift_counts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:25:24.014221+00:00
 -- url     : https://prove2.me/theorems/f2b1b4ec-64c8-5730-94d8-0aae97eb97ce

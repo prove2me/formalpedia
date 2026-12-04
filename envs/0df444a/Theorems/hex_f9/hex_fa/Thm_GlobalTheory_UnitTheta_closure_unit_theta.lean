@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fa.Thm_GlobalTheory_UnitTheta_closure_unit_theta
 -- name    : GlobalTheory.UnitTheta.closure_unit_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:34.842917+00:00
 -- url     : https://prove2.me/theorems/f9fa47ae-6b70-57b2-810f-c6ccb0e54efd

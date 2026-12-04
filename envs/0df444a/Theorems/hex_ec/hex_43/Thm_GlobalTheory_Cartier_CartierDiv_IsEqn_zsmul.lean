@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_43.Thm_GlobalTheory_Cartier_CartierDiv_IsEqn_zsmul
 -- name    : GlobalTheory.Cartier.CartierDiv.IsEqn.zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:28:00.660964+00:00
 -- url     : https://prove2.me/theorems/ec431330-a4de-586d-b9b8-0a39572995f4

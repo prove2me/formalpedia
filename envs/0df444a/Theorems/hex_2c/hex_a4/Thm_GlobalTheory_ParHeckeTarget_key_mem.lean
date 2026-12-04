@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a4.Thm_GlobalTheory_ParHeckeTarget_key_mem
 -- name    : GlobalTheory.ParHeckeTarget.key_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:01.248387+00:00
 -- url     : https://prove2.me/theorems/2ca4c9a0-df30-5b40-ab3f-fbe08564df1c

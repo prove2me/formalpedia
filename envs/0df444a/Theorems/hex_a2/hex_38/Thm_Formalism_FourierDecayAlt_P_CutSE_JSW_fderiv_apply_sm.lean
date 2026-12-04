@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_38.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_fderiv_apply_sm
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.fderiv_apply_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:06.643481+00:00
 -- url     : https://prove2.me/theorems/a238dc34-cf40-5307-b4b7-605cebcfe10d

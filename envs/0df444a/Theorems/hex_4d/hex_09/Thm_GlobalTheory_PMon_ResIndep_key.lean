@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_GlobalTheory_PMon_ResIndep_key
 -- name    : GlobalTheory.PMon.ResIndep.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:36.547495+00:00
 -- url     : https://prove2.me/theorems/4d09d65b-4269-5825-bf00-16611ca6122f

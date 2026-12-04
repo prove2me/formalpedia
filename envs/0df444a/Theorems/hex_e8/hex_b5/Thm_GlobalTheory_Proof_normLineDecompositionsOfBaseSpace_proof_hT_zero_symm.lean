@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b5.Thm_GlobalTheory_Proof_normLineDecompositionsOfBaseSpace_proof_hT_zero_symm
 -- name    : GlobalTheory.Proof.normLineDecompositionsOfBaseSpace_proof.hT_zero_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:40:37.066673+00:00
 -- url     : https://prove2.me/theorems/e8b5b635-3002-5160-8712-0ef1e93bf478

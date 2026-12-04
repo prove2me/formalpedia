@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_28.Thm_LefebvreLemmas_comb_exists_subset_sum_dvd
 -- name    : LefebvreLemmas.comb_exists_subset_sum_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:24.508652+00:00
 -- url     : https://prove2.me/theorems/2728cd10-11d2-5893-879a-219304a87e81

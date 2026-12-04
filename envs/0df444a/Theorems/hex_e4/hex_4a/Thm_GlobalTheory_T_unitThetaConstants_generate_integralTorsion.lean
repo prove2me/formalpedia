@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4a.Thm_GlobalTheory_T_unitThetaConstants_generate_integralTorsion
 -- name    : GlobalTheory.T.unitThetaConstants_generate_integralTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:43:56.719518+00:00
 -- url     : https://prove2.me/theorems/e44a1a4a-2cd0-5bb5-a422-89fc5d66f486

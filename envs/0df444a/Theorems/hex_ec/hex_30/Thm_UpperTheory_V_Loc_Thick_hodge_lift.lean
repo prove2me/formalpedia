@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_30.Thm_UpperTheory_V_Loc_Thick_hodge_lift
 -- name    : UpperTheory.V.Loc.Thick.hodge_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:45:56.597497+00:00
 -- url     : https://prove2.me/theorems/ec302fdd-5897-5fa3-a869-d8bcb034f08c

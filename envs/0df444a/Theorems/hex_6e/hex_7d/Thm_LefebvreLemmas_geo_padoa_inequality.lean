@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7d.Thm_LefebvreLemmas_geo_padoa_inequality
 -- name    : LefebvreLemmas.geo_padoa_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:36:15.108781+00:00
 -- url     : https://prove2.me/theorems/6e7d09c6-d031-524e-900e-94ed1925d971

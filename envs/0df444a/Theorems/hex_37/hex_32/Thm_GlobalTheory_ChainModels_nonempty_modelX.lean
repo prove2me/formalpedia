@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_32.Thm_GlobalTheory_ChainModels_nonempty_modelX
 -- name    : GlobalTheory.ChainModels.nonempty_modelX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:15:45.14592+00:00
 -- url     : https://prove2.me/theorems/373230a6-b44a-50ee-a329-fc6f99b2ee75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_38.Thm_GlobalTheory_NL_WCont_isUnit_QQ
 -- name    : GlobalTheory.NL.WCont.isUnit_QQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:41:52.947904+00:00
 -- url     : https://prove2.me/theorems/7d3837b3-5720-5697-bc0f-6efcefc60bb2

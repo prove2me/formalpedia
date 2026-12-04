@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_80.Thm_GlobalTheory_FinAdIdent_Link_opAt_imp
 -- name    : GlobalTheory.FinAdIdent.Link.opAt_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:51:13.915579+00:00
 -- url     : https://prove2.me/theorems/6c8059b5-9c34-588e-810e-bb8d11f7ea75

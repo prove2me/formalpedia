@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_90.Thm_GlobalTheory_T_open_evaluation_induced
 -- name    : GlobalTheory.T.open_evaluation_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:23:20.819722+00:00
 -- url     : https://prove2.me/theorems/83901660-f1b2-5833-af81-8244e30c3c98

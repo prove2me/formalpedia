@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_61.Thm_GlobalTheory_PMon_FrameChange_phi_iter_act
 -- name    : GlobalTheory.PMon.FrameChange.phi_iter_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:21:41.588845+00:00
 -- url     : https://prove2.me/theorems/6b611bb5-341f-5703-9eef-f7136bdf1212

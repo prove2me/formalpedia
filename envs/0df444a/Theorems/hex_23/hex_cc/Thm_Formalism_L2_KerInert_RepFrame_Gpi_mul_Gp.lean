@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cc.Thm_Formalism_L2_KerInert_RepFrame_Gpi_mul_Gp
 -- name    : Formalism.L2.KerInert.RepFrame.Gpi_mul_Gp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:09:52.902314+00:00
 -- url     : https://prove2.me/theorems/23cc3ff7-1df3-5463-8132-b7c7f0233dcb

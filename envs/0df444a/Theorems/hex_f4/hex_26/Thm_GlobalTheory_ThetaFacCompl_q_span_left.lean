@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_26.Thm_GlobalTheory_ThetaFacCompl_q_span_left
 -- name    : GlobalTheory.ThetaFacCompl.q_span_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:11:17.680246+00:00
 -- url     : https://prove2.me/theorems/f42624b7-09ca-54a6-9810-2bd2f76b6058

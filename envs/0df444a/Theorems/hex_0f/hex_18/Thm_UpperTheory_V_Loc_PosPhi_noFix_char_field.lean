@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_18.Thm_UpperTheory_V_Loc_PosPhi_noFix_char_field
 -- name    : UpperTheory.V.Loc.PosPhi.noFix_char_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:43:21.019029+00:00
 -- url     : https://prove2.me/theorems/0f18e5ca-a6ad-5ec6-9f05-5741c3639e28

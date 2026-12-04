@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_21.Thm_GlobalTheory_GoodFamilyOfChars_asAlg_mem
 -- name    : GlobalTheory.GoodFamilyOfChars.asAlg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:39.223756+00:00
 -- url     : https://prove2.me/theorems/47218af8-32d5-575e-97fd-d9d6db2e9bd7

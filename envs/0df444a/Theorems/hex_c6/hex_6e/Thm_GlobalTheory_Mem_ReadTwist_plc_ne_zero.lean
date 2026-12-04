@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6e.Thm_GlobalTheory_Mem_ReadTwist_plc_ne_zero
 -- name    : GlobalTheory.Mem.ReadTwist.plc_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:31.417484+00:00
 -- url     : https://prove2.me/theorems/c66e1550-51d7-5d4f-bd81-1ef79ebc982c

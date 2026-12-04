@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c0.Thm_GlobalTheory_HermAdelicNorm_exists_sq_sub
 -- name    : GlobalTheory.HermAdelicNorm.exists_sq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:37:02.663633+00:00
 -- url     : https://prove2.me/theorems/0bc0d157-7cb1-5637-9135-ab059aff54f0

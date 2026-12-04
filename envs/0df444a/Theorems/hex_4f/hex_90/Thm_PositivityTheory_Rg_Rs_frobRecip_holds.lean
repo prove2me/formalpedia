@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_PositivityTheory_Rg_Rs_frobRecip_holds
 -- name    : PositivityTheory.Rg.Rs.frobRecip_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:10:56.859786+00:00
 -- url     : https://prove2.me/theorems/4f90e2a7-1e4f-5cae-8ca2-4928c69d6c73

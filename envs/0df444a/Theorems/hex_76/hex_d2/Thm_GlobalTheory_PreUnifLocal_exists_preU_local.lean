@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d2.Thm_GlobalTheory_PreUnifLocal_exists_preU_local
 -- name    : GlobalTheory.PreUnifLocal.exists_preU_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:35:48.99754+00:00
 -- url     : https://prove2.me/theorems/76d2511b-d3f3-5fce-ad77-d3918b31b20f

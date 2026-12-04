@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_51.Thm_GlobalTheory_LastPeriod_re_inv_mul
 -- name    : GlobalTheory.LastPeriod.re_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:58.95963+00:00
 -- url     : https://prove2.me/theorems/93515936-e595-57df-9b91-0d335087e9ac

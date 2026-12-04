@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_70.Thm_GlobalTheory_ThetaTorus_propA_holds
 -- name    : GlobalTheory.ThetaTorus.propA_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:52.091238+00:00
 -- url     : https://prove2.me/theorems/9270fc0c-d5f0-563e-a944-7306facc8fd2

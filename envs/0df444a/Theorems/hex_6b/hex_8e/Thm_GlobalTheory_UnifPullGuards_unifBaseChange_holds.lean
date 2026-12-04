@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8e.Thm_GlobalTheory_UnifPullGuards_unifBaseChange_holds
 -- name    : GlobalTheory.UnifPullGuards.unifBaseChange_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:10.993505+00:00
 -- url     : https://prove2.me/theorems/6b8e87f9-7ad9-57e1-9999-75b6d33d0942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_55.Thm_QAlgorithms_Papers_Independent_Intake100_P11_fixedPhaseTeleportation_twoSteps
 -- name    : QAlgorithms.Papers.Independent.Intake100.P11.fixedPhaseTeleportation_twoSteps
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:54:23.545987+00:00
 -- url     : https://prove2.me/theorems/d455b1fc-9a51-4b00-8e59-66452f2e0a1d

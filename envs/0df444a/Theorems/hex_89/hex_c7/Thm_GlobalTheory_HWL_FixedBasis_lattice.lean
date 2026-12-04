@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c7.Thm_GlobalTheory_HWL_FixedBasis_lattice
 -- name    : GlobalTheory.HWL.FixedBasis.lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:51.504034+00:00
 -- url     : https://prove2.me/theorems/89c7e695-3cbe-5d98-92ca-aa4d98a0fe70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_50.Thm_PositivityTheory_Rg_Rs_LsTop_hst_rev
 -- name    : PositivityTheory.Rg.Rs.LsTop.hst_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:05:59.142476+00:00
 -- url     : https://prove2.me/theorems/b250f876-8813-57e3-910a-698dfd075103

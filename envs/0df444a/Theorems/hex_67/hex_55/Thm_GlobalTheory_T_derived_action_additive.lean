@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_55.Thm_GlobalTheory_T_derived_action_additive
 -- name    : GlobalTheory.T.derived_action_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:32:33.51818+00:00
 -- url     : https://prove2.me/theorems/6755f542-352a-5c28-82d8-caea6028d95d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_48.Thm_GlobalTheory_CompanionTheory_LeviIwa_iwaOn_leviOne
 -- name    : GlobalTheory.CompanionTheory.LeviIwa.iwaOn_leviOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:00.235496+00:00
 -- url     : https://prove2.me/theorems/9648bbaf-c4f6-518b-95af-bd6745641de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_67.Thm_GlobalTheory_Mem_SJ_cxFacts_of_prims
 -- name    : GlobalTheory.Mem.SJ.cxFacts_of_prims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:07.883801+00:00
 -- url     : https://prove2.me/theorems/6467cffb-e2ad-59ac-ada6-af6e898128d8

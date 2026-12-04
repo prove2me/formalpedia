@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_29.Thm_GlobalTheory_PsCo_PcEF_UF_MatrixRepresentation_exists_mat
 -- name    : GlobalTheory.PsCo.PcEF.UF.MatrixRepresentation.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:00:04.908844+00:00
 -- url     : https://prove2.me/theorems/ed29265d-c689-50ce-b54d-a1a0e61e13e3

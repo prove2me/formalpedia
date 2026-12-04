@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cd.Thm_GlobalTheory_CompanionTheory_LocGrInd_cut_rep
 -- name    : GlobalTheory.CompanionTheory.LocGrInd.cut_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:32:02.040779+00:00
 -- url     : https://prove2.me/theorems/23cd989a-ab16-5508-90fb-39000e15f36a

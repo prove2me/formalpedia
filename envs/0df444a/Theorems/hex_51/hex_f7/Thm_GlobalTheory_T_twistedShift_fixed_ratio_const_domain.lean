@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f7.Thm_GlobalTheory_T_twistedShift_fixed_ratio_const_domain
 -- name    : GlobalTheory.T.twistedShift_fixed_ratio_const_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:40:30.493528+00:00
 -- url     : https://prove2.me/theorems/51f70bf9-8882-5eda-abec-13983cfa870b

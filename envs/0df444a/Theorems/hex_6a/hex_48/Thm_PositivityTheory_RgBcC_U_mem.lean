@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_48.Thm_PositivityTheory_RgBcC_U_mem
 -- name    : PositivityTheory.RgBcC.U_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:23:00.722077+00:00
 -- url     : https://prove2.me/theorems/6a48d9ee-19a1-5ac6-80b4-e849bf53dffa

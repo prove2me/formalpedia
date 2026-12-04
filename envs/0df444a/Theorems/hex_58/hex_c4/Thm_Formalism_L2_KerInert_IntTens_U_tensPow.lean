@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c4.Thm_Formalism_L2_KerInert_IntTens_U_tensPow
 -- name    : Formalism.L2.KerInert.IntTens.U_tensPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:36:57.675485+00:00
 -- url     : https://prove2.me/theorems/58c48d17-0ab0-5e55-aa5a-ed2e7e9eab27

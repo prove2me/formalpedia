@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0f.Thm_GlobalTheory_TopOfFamily_exists_iso
 -- name    : GlobalTheory.TopOfFamily.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:13:35.810731+00:00
 -- url     : https://prove2.me/theorems/e00f1965-675a-5225-a11f-112c27a46301

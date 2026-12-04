@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_db.Thm_LL_EMHalf1201_EM_main_beats_level_four
 -- name    : LL_EMHalf1201.EM_main_beats_level_four
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:38:24.88016+00:00
 -- url     : https://prove2.me/theorems/61dbf38d-3559-551c-b38e-222fb1fa1310

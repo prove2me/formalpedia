@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_51.Thm_GlobalTheory_TwU_KapLawLt_stab
 -- name    : GlobalTheory.TwU.KapLawLt.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:32.818486+00:00
 -- url     : https://prove2.me/theorems/4d51848e-d92a-519d-9e93-f5b79430455a

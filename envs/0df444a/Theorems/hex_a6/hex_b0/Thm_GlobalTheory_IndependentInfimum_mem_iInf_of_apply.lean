@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b0.Thm_GlobalTheory_IndependentInfimum_mem_iInf_of_apply
 -- name    : GlobalTheory.IndependentInfimum.mem_iInf_of_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:06.192048+00:00
 -- url     : https://prove2.me/theorems/a6b0d2fb-2abc-5025-a92c-1f44ba2ed4c9

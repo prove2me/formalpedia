@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_68.Thm_LefebvreLemmas_ineq_le_central_binom_div_four_pow
 -- name    : LefebvreLemmas.ineq_le_central_binom_div_four_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.607389+00:00
 -- url     : https://prove2.me/theorems/bc68e896-509d-5d36-8894-451d2ad03508

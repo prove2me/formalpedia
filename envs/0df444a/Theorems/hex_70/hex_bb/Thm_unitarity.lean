@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bb.Thm_unitarity
 -- name    : unitarity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:11.168186+00:00
 -- url     : https://prove2.me/theorems/70bb2490-433d-51c0-a23b-5daf6b8f9433

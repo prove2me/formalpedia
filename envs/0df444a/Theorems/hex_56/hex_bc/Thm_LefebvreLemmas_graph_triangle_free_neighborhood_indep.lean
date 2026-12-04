@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bc.Thm_LefebvreLemmas_graph_triangle_free_neighborhood_indep
 -- name    : LefebvreLemmas.graph_triangle_free_neighborhood_indep
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:45.209726+00:00
 -- url     : https://prove2.me/theorems/56bce0fd-9eb7-53bc-a8c0-972f406a2e02

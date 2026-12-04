@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c0.Thm_LateralTheory_E_LeafProjModelPfImm_leafQProjImm
 -- name    : LateralTheory.E.LeafProjModelPfImm.leafQProjImm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:02:32.914526+00:00
 -- url     : https://prove2.me/theorems/46c08839-fcb7-53ca-9785-9d300064b65f

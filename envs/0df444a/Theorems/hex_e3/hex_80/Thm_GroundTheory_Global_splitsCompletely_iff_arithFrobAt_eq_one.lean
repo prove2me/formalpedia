@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_80.Thm_GroundTheory_Global_splitsCompletely_iff_arithFrobAt_eq_one
 -- name    : GroundTheory.Global.splitsCompletely_iff_arithFrobAt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:54.534946+00:00
 -- url     : https://prove2.me/theorems/e3803528-30d1-56b0-ac29-85ebb65270b1

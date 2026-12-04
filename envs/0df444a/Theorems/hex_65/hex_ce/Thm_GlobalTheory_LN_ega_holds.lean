@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_GlobalTheory_LN_ega_holds
 -- name    : GlobalTheory.LN.ega_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:39:34.841812+00:00
 -- url     : https://prove2.me/theorems/65ced9c1-e88f-586f-9d83-5361a59c4e4c

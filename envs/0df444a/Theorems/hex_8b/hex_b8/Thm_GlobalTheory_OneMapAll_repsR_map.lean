@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b8.Thm_GlobalTheory_OneMapAll_repsR_map
 -- name    : GlobalTheory.OneMapAll.repsR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:45.630434+00:00
 -- url     : https://prove2.me/theorems/8bb80049-6def-589d-8edd-c1fd941e5b82

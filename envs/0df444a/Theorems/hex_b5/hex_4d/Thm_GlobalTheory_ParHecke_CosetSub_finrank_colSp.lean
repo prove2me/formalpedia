@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4d.Thm_GlobalTheory_ParHecke_CosetSub_finrank_colSp
 -- name    : GlobalTheory.ParHecke.CosetSub.finrank_colSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:19.055478+00:00
 -- url     : https://prove2.me/theorems/b54d3fef-ff9f-50bd-b539-486bfe246554

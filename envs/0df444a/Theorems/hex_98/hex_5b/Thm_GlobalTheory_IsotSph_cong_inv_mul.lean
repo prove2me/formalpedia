@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5b.Thm_GlobalTheory_IsotSph_cong_inv_mul
 -- name    : GlobalTheory.IsotSph.cong_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:15.498486+00:00
 -- url     : https://prove2.me/theorems/985b100e-4db6-5651-aa87-8d5a2d729ace

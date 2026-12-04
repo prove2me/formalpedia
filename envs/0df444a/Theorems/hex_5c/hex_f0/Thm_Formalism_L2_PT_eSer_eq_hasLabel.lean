@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f0.Thm_Formalism_L2_PT_eSer_eq_hasLabel
 -- name    : Formalism.L2.PT.eSer_eq_hasLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:11.961691+00:00
 -- url     : https://prove2.me/theorems/5cf0c9e5-9d97-5f40-b585-f080c7d3926e

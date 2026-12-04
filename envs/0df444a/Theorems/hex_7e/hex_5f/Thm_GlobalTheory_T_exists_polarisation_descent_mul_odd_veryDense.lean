@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5f.Thm_GlobalTheory_T_exists_polarisation_descent_mul_odd_veryDense
 -- name    : GlobalTheory.T.exists_polarisation_descent_mul_odd_veryDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:42.36979+00:00
 -- url     : https://prove2.me/theorems/7e5f27fe-5643-5a97-be7a-3f7dcf92af3e

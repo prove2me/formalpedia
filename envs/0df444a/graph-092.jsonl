@@ -133,7 +133,7 @@
 {"parent": "RPLib_FX_EtArithA_007", "child": "RPLib_FX_EtArithA_003", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4271", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Redheffer.redheffer_2", "child": "RiemannRedheffer", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s83", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s83", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_s62", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_s96", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mem_mixedSpiderExceptionalOrders_iff", "child": "GreedyUniformity_MixedSpiderRelevant", "via": ["solution", "statement"]}
@@ -338,7 +338,7 @@
 {"parent": "BOLDSelect.Balance.balanceTerm_uniform_continuity", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.balanceTerm_uniform_continuity", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.balanceTerm_uniform_continuity", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s92", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s92", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_s63", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "KKPSpectral.BN.lambda1_nonneg", "child": "KKPSpectral_BN_Definition", "via": ["solution", "statement"]}
 {"parent": "KKPSpectral.BN.lambda1_nonneg", "child": "KKPSpectral_BN_Basic_Spectrum", "via": ["solution", "statement"]}
@@ -602,7 +602,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_s88", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.EdgeUV.kappa_z_orig", "child": "ThreeFlowLib_ThreeFlowTight", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.EdgeUV.kappa_z_orig", "child": "ThreeFlowLib_ThreeFlowMove", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s68", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s68", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "APSCounting893.Main.field_image_hypersurface_relation", "child": "APSCounting893_Main_FieldLineGeometry", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0360", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_s59", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -26981,11 +26981,11 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.Fr.mem_crdLat", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PFrSep", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k1440", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k0882", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_StatementsUnbranched", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearNoetherNormalization", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_BasicOpenSteps", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_StatementsBasicOpen", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PIrreducibleBasicOpenConnected", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_StatementsUnbranched", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearNoetherNormalization", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_BasicOpenSteps", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_StatementsBasicOpen", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_IrreducibleBasicOpenConnected_fin_893e9a60a477", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_IrreducibleConnected_PIrreducibleBasicOpenConnected", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.Univ.MemBall.qf_one_sub", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BigZe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.Univ.MemBall.qf_one_sub", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BallDomainIffPosDef", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k2951", "child": "GoldbachSieve", "via": ["statement"]}
@@ -55224,7 +55224,6 @@
 {"parent": "KKPSpectral.BN.eigenvectorBasis_dotProduct", "child": "KKPSpectral_BN_Basic_Spectrum", "via": ["solution", "statement"]}
 {"parent": "KKPSpectral.BN.eigenvectorBasis_dotProduct", "child": "KKPSpectral_BN_Spectral_Variational", "via": ["solution", "statement"]}
 {"parent": "KKPSpectral.BN.eigenvectorBasis_dotProduct", "child": "KKPSpectral_BN_Basic_Inner", "via": ["solution", "statement"]}
-{"parent": "OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane", "child": "OAIQ556S000", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k1017", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3752", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3342", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -60083,7 +60082,6 @@
 {"parent": "Besicovitch_Example_Zero", "child": "Besicovitch_Example_Density", "via": ["statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave30_chunk210", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave30_chunk210", "child": "syracuseSevenMod32New30Step14Wave30Chunk210Classes", "via": ["solution", "statement"]}
-{"parent": "OAIQ556S000", "child": "FiniteFourierExponent", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1418", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave60_chunk481", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave60_chunk481", "child": "syracuseSevenMod32New32Step18Wave60Chunk481Classes", "via": ["solution", "statement"]}
@@ -88357,20 +88355,20 @@
 {"parent": "StudentTeacher976.Adaptivity.constant_answer_games_can_have_advice_hard_honest_refutation", "child": "StudentTeacher976_Adaptivity_AdviceSelectors", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.constant_answer_games_can_have_advice_hard_honest_refutation", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3292", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ColEmpty", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_CharStatementHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_HfNormLeTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaN", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchy", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_DimStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PaThDiffLe", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExtAllInputs", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PerFactor", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_GreedySplittingPrincipalTorusExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ContDiffOfDifferentiableFd", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_GCauchyHolds", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ColEmpty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_CharStatementHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_HfNormLeTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaN", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_DimStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PaThDiffLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExtAllInputs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PerFactor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_GreedySplittingPrincipalTorusExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ContDiffOfDifferentiableFd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaTorus.propA_holds", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_GCauchyHolds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1940", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.TLC.om_cell", "child": "Formalism_HermitianCurvature_StatementTL", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.TLC.om_cell", "child": "Formalism.FourierDecayAlt.P.HermitianFormFactor.Frame.herm", "via": ["solution", "statement"]}
@@ -96891,22 +96889,22 @@
 {"parent": "LownerHeinzCore.Spectral.power_Icc_zero_one_operatorMonotoneOn_Ici", "child": "Quantum_TraceInequality_LownerHeinz_Log", "via": ["solution", "statement"]}
 {"parent": "LownerHeinzCore.Spectral.power_Icc_zero_one_operatorMonotoneOn_Ici", "child": "LownerHeinzCore.power_Icc_zero_one_operatorMonotoneOn_Ici", "via": ["solution", "statement"]}
 {"parent": "LownerHeinzCore.Spectral.power_Icc_zero_one_operatorMonotoneOn_Ici", "child": "Quantum_TraceInequality_LownerHeinz_Spectral", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_VolumeNonsimpleFibresEqZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSheetSimpleNull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SetFibreFiniteOfGoodProj", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AemeasurableCxPosDensity", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FibreDensityIndependentProjectionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegralDensityIndependentProjection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_VolumeNonsimpleFibresEqZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSheetSimpleNull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SetFibreFiniteOfGoodProj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AemeasurableCxPosDensity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FibreDensityIndependentProjectionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegralDensityIndependentProjection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosIndep.cx_posPart_indep", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2324", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k0863", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.Dual.disjoint_interior_dualEdges", "child": "SquareMaximality_Dual_Components", "via": ["solution", "statement"]}

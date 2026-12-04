@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a5.Thm_GlobalTheory_HeckeStdBase_isRoot_of_eig
 -- name    : GlobalTheory.HeckeStdBase.isRoot_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:23:28.617784+00:00
 -- url     : https://prove2.me/theorems/80a5da3f-1651-50d5-9167-e378c45dd8ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_78.Thm_GlobalTheory_HeckeExtend_exists_cong_sub
 -- name    : GlobalTheory.HeckeExtend.exists_cong_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:10.01633+00:00
 -- url     : https://prove2.me/theorems/95786723-9a67-5118-b309-4edd2400dabe

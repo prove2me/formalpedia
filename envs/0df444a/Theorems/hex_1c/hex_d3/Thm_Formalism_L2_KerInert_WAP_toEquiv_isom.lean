@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d3.Thm_Formalism_L2_KerInert_WAP_toEquiv_isom
 -- name    : Formalism.L2.KerInert.WAP.toEquiv_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:55:39.678512+00:00
 -- url     : https://prove2.me/theorems/1cd3fa86-6088-579d-9d58-ec5e264e9bd7

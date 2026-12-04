@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_af.Thm_GlobalTheory_PsCo_PcEF_WeylCompactTorusIdentity_neg_one_pow_mul_self
 -- name    : GlobalTheory.PsCo.PcEF.WeylCompactTorusIdentity.neg_one_pow_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:52:56.726565+00:00
 -- url     : https://prove2.me/theorems/10aff021-cb3b-5b5b-a5f4-6b5d2539d245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_26.Thm_TemporalVoter_lemma_2_1
 -- name    : TemporalVoter.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:10:09.152387+00:00
 -- url     : https://prove2.me/theorems/39263fc4-78fe-444c-bfb3-4f0c82e10fcb

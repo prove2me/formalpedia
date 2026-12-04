@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_43.Thm_LefebvreLemmas_alg_normal_inf_commutator_bot_central
 -- name    : LefebvreLemmas.alg_normal_inf_commutator_bot_central
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:27.906066+00:00
 -- url     : https://prove2.me/theorems/ae43512a-a8fc-5b90-9f84-2de407f9bdd7

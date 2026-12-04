@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_91.Thm_GlobalTheory_KerJ_RatPts_isFin_finPart
 -- name    : GlobalTheory.KerJ.RatPts.isFin_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:41.544479+00:00
 -- url     : https://prove2.me/theorems/5591f849-f280-5e32-8ffa-55e34fcd94da

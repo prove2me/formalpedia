@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_eb.Thm_P2M_LateralTheory_E_LeafProjModelPfImm_isIso___of_eq_top_51e329368013
 -- name    : P2M_LateralTheory_E_LeafProjModelPfImm_isIso___of_eq_top_51e329368013
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:02:33.54587+00:00
 -- url     : https://prove2.me/theorems/dcebc123-8731-5997-a631-093d7a3bc8bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bd.Thm_GlobalTheory_CompRed_isoTyp_eq
 -- name    : GlobalTheory.CompRed.isoTyp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:51:36.046507+00:00
 -- url     : https://prove2.me/theorems/24bd8a90-89a4-54cc-b05f-3e80d80bbe6e

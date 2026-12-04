@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_28.hex_db.Thm_P2M_Formalism_BasicNotions_Examples__NZ_sharp_RRset_f973c4fc3f68
+-- name    : P2M_Formalism_BasicNotions_Examples__NZ_sharp_RRset_f973c4fc3f68
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-04T08:07:17.22648+00:00
+-- url     : https://prove2.me/theorems/28dbc54e-7381-5bca-823f-98bc36522159
+-- title:
+--   P2 M Formalism Basic Notions Examples  NZ sharp RRset f973c4fc3f68: P2 M Formalism Basic Notions Examples  NZ sharp RRset f973c4fc3f68
+-- statement:
+--   The P2 M Formalism Basic Notions Examples  NZ sharp RRset f973c4fc3f68 construction uses the P2 M Formalism Basic Notions Examples  NZ sharp RRset f973c4fc3f68 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalRingCardinality/SpanPowerMembership/NZRowF.lean#L88-L90
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalRingCardinality/SpanPowerMembership/NZRowF.lean#L88-L90
+
+import Definitions.hex_a7.hex_dc.Def_Formalism_LocalRingCardinality_DataTies
+import Definitions.hex_de.hex_f4.Def_Formalism_LocalRingCardinality_SpanPowerMembership_NZRowE
+import Definitions.hex_cc.hex_29.Def_Formalism_LocalRingCardinality_SpanPowerMembership_NZRowF
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Examples₂ Formalism.BasicNotions.Examples₂.NZ
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.BasicNotions.Examples₂
+variable (D : D7)
+
+theorem P2M_Formalism_BasicNotions_Examples__NZ_sharp_RRset_f973c4fc3f68 (μ) : (RowSide.sharp D).RRset μ = D.what₂.RRset μ := by sorry
+
+alias «Formalism».«BasicNotions».«Examples₂».«NZ».«sharp_RRset» := P2M_Formalism_BasicNotions_Examples__NZ_sharp_RRset_f973c4fc3f68

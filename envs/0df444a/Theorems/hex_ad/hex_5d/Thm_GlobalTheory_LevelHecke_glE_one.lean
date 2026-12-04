@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5d.Thm_GlobalTheory_LevelHecke_glE_one
 -- name    : GlobalTheory.LevelHecke.glE_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:59.677431+00:00
 -- url     : https://prove2.me/theorems/ad5d4995-54ab-5c66-b128-78a915a4699e

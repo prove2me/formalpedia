@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b8.Thm_GlobalTheory_ParHecke_CosetSub_KO_of_int
 -- name    : GlobalTheory.ParHecke.CosetSub.KO_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:39.24392+00:00
 -- url     : https://prove2.me/theorems/3eb8bee0-4ee6-5d62-ad50-a26f726572d8

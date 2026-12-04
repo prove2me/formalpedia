@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_dc.Thm_GlobalTheory_Ex_CoordSeries_coord_eq_series
 -- name    : GlobalTheory.Ex.CoordSeries.coord_eq_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:46.740844+00:00
 -- url     : https://prove2.me/theorems/a6dcfd83-73d9-538b-92cd-6538726ccb87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b3.Thm_GlobalTheory_PSer_Laws_untilt_zero
 -- name    : GlobalTheory.PSer.Laws.untilt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:27:37.296194+00:00
 -- url     : https://prove2.me/theorems/f5b3861a-6847-535d-8c9b-1fbe1ed0f974

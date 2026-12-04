@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_eb.Thm_GlobalTheory_IntegralPull_tcoord_comp
 -- name    : GlobalTheory.IntegralPull.tcoord_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:11.186811+00:00
 -- url     : https://prove2.me/theorems/f4ebeb63-fe84-5be3-9270-cf7db4882960

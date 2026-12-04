@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_75.Thm_GlobalTheory_T_isotypicPart_spanned_by_splitPlace_localComponent
 -- name    : GlobalTheory.T.isotypicPart_spanned_by_splitPlace_localComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:21:13.661582+00:00
 -- url     : https://prove2.me/theorems/02758f38-d0a0-5935-8979-23ad2a7c68a9

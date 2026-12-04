@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d1.Thm_GlobalTheory_NewPrime_step
 -- name    : GlobalTheory.NewPrime.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:22:31.896377+00:00
 -- url     : https://prove2.me/theorems/cdd1a26b-c36e-56ac-b6b6-5ca8cbdbbe14

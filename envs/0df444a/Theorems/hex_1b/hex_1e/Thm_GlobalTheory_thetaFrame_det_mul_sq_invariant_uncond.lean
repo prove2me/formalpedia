@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1e.Thm_GlobalTheory_thetaFrame_det_mul_sq_invariant_uncond
 -- name    : GlobalTheory.thetaFrame_det_mul_sq_invariant_uncond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:13.720514+00:00
 -- url     : https://prove2.me/theorems/1b1eee67-277b-504f-82c5-8b1aa2d5b66b

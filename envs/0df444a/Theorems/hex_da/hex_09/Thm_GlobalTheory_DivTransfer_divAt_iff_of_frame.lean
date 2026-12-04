@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_09.Thm_GlobalTheory_DivTransfer_divAt_iff_of_frame
 -- name    : GlobalTheory.DivTransfer.divAt_iff_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:37:11.555804+00:00
 -- url     : https://prove2.me/theorems/da093115-c7a2-5a72-9839-3c5b6a60132f

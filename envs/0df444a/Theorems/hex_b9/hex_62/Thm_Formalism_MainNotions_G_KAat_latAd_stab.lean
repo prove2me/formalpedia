@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_62.Thm_Formalism_MainNotions_G_KAat_latAd_stab
 -- name    : Formalism.MainNotions.G.KAat.latAd_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:46:09.250351+00:00
 -- url     : https://prove2.me/theorems/b96251ab-12b2-5244-9ee5-db56ee19d2d3

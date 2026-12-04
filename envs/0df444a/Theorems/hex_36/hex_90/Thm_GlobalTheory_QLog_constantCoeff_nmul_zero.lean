@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_90.Thm_GlobalTheory_QLog_constantCoeff_nmul_zero
 -- name    : GlobalTheory.QLog.constantCoeff_nmul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:10:52.747638+00:00
 -- url     : https://prove2.me/theorems/36901f3c-1086-5449-b0ff-1342c33619c7

@@ -30886,7 +30886,7 @@
 {"parent": "ReplParity.proposition_3_5", "child": "ReplParity_confidenceWrapper", "via": ["statement"]}
 {"parent": "ReplParity.proposition_3_5", "child": "ReplParity_massOutside", "via": ["statement"]}
 {"parent": "ReplParity.proposition_3_5", "child": "ReplParity_prIID", "via": ["statement"]}
-{"parent": "ReplParity.theorem_2_6", "child": "ReplParity_mult", "via": ["statement"]}
+{"parent": "ReplParity.theorem_2_6", "child": "ReplParity_mult", "via": ["solution", "statement"]}
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_IsRealizablyPAC", "via": ["statement"]}
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_IsReplicable", "via": ["statement"]}
 {"parent": "ReplParity.theorem_3_6", "child": "ReplParity_parity", "via": ["statement"]}

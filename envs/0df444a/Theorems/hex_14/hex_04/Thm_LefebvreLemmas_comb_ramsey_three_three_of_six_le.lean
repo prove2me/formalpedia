@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_04.Thm_LefebvreLemmas_comb_ramsey_three_three_of_six_le
 -- name    : LefebvreLemmas.comb_ramsey_three_three_of_six_le
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:04.057502+00:00
 -- url     : https://prove2.me/theorems/1404c923-df0d-5b0e-a174-c2830b8033d5

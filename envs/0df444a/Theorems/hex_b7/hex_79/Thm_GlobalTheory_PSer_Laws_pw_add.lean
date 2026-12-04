@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_79.Thm_GlobalTheory_PSer_Laws_pw_add
 -- name    : GlobalTheory.PSer.Laws.pw_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:26:40.882081+00:00
 -- url     : https://prove2.me/theorems/b7795f20-d8b6-5e7c-8405-9de92abc3987

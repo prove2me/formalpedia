@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e3.Thm_GlobalTheory_isAmpleLB_of_subsingleton_coh_one
 -- name    : GlobalTheory.isAmpleLB_of_subsingleton_coh_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:46:55.918591+00:00
 -- url     : https://prove2.me/theorems/27e3b9b7-a601-5dc6-ab78-a9cf6dea22c7

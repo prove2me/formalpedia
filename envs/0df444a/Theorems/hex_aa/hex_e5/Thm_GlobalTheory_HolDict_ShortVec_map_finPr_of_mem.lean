@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e5.Thm_GlobalTheory_HolDict_ShortVec_map_finPr_of_mem
 -- name    : GlobalTheory.HolDict.ShortVec.map_finPr_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:30:51.343515+00:00
 -- url     : https://prove2.me/theorems/aae51352-7c63-590d-9df9-f9ab1ed5b72c

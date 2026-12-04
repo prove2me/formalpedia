@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_51.Thm_GlobalTheory_Mem_Th_Realises_allTied
 -- name    : GlobalTheory.Mem.Th.Realises.allTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:18.564602+00:00
 -- url     : https://prove2.me/theorems/7d51c7d3-423b-58b5-94b7-3e8731182af0

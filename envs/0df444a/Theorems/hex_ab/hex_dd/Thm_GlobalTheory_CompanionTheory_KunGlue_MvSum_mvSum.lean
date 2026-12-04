@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_dd.Thm_GlobalTheory_CompanionTheory_KunGlue_MvSum_mvSum
 -- name    : GlobalTheory.CompanionTheory.KunGlue.MvSum.mvSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:41:28.196915+00:00
 -- url     : https://prove2.me/theorems/abddebff-2bc8-5c8a-9699-824fd4c10079

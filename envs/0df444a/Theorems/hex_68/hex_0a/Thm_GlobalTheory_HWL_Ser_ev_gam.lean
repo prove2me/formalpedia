@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0a.Thm_GlobalTheory_HWL_Ser_ev_gam
 -- name    : GlobalTheory.HWL.Ser.ev_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:49:23.667368+00:00
 -- url     : https://prove2.me/theorems/680a6d34-e758-5ec0-8bff-8645855d8d78

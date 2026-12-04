@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8a.Thm_GlobalTheory_LFun_EigLoc_heckeVec_eq_smul_of_isParamVec
 -- name    : GlobalTheory.LFun.EigLoc.heckeVec_eq_smul_of_isParamVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:35.473629+00:00
 -- url     : https://prove2.me/theorems/3a8aeb33-6da4-50b5-bace-f649734a78e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4b.Thm_GlobalTheory_CoverTrace_norm_zC_le_of_dvd
 -- name    : GlobalTheory.CoverTrace.norm_zC_le_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:26.360477+00:00
 -- url     : https://prove2.me/theorems/b74b364f-2cd4-5802-9ae9-a50a4da36586

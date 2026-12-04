@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a7.Thm_GlobalTheory_FlatLine_Definite_frMap_of_comp
 -- name    : GlobalTheory.FlatLine.Definite.frMap_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:10:51.262286+00:00
 -- url     : https://prove2.me/theorems/a0a7275c-7480-572a-86cf-02aaaa4e0275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_16.Thm_GlobalTheory_PositionRel_mem_filt_zero
 -- name    : GlobalTheory.PositionRel.mem_filt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:39:09.702757+00:00
 -- url     : https://prove2.me/theorems/8f16d4ab-cda6-57ef-a45d-53baaa3d8c04

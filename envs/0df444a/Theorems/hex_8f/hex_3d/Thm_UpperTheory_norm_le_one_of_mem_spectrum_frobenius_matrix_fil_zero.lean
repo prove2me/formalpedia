@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3d.Thm_UpperTheory_norm_le_one_of_mem_spectrum_frobenius_matrix_fil_zero
 -- name    : UpperTheory.norm_le_one_of_mem_spectrum_frobenius_matrix_fil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:40:10.118995+00:00
 -- url     : https://prove2.me/theorems/8f3d1eaa-2f68-5176-812b-b0f151820ae6

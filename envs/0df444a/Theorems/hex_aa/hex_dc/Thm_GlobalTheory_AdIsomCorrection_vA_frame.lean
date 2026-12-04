@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dc.Thm_GlobalTheory_AdIsomCorrection_vA_frame
 -- name    : GlobalTheory.AdIsomCorrection.vA_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:51:22.038485+00:00
 -- url     : https://prove2.me/theorems/aadc77e5-9b75-504c-b26f-bf8ccf8153bb

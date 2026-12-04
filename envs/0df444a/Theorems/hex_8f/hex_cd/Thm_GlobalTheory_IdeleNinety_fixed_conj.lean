@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cd.Thm_GlobalTheory_IdeleNinety_fixed_conj
 -- name    : GlobalTheory.IdeleNinety.fixed_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:16.917146+00:00
 -- url     : https://prove2.me/theorems/8fcda9fe-2cff-5145-8469-992a04f5e447

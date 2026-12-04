@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9b.Thm_LefebvreLemmas_ineq_sub_sq_div_two_le_log_one_add
 -- name    : LefebvreLemmas.ineq_sub_sq_div_two_le_log_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:00.089487+00:00
 -- url     : https://prove2.me/theorems/0f9b7767-4a96-5cb4-9a2a-45b0eef33d2f

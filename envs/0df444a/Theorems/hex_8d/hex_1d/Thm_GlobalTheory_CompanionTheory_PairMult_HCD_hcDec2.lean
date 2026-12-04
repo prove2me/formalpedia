@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1d.Thm_GlobalTheory_CompanionTheory_PairMult_HCD_hcDec2
 -- name    : GlobalTheory.CompanionTheory.PairMult.HCD.hcDec2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:05:25.408792+00:00
 -- url     : https://prove2.me/theorems/8d1d69fd-28d6-5e29-b3a1-2d4343ff178b

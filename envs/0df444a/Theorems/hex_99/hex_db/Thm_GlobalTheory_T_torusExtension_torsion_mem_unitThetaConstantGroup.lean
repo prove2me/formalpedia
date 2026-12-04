@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_db.Thm_GlobalTheory_T_torusExtension_torsion_mem_unitThetaConstantGroup
 -- name    : GlobalTheory.T.torusExtension_torsion_mem_unitThetaConstantGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:47.777567+00:00
 -- url     : https://prove2.me/theorems/99db2a05-bf16-50a2-8b28-b5181843aec1

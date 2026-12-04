@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9e.Thm_GlobalTheory_TwistBridgeDR_isdRAt_twist_iff
 -- name    : GlobalTheory.TwistBridgeDR.isdRAt_twist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:40:10.470393+00:00
 -- url     : https://prove2.me/theorems/8a9ea88a-b4f0-5374-9e03-55ae752ca69e

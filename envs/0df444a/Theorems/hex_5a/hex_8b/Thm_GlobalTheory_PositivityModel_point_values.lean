@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8b.Thm_GlobalTheory_PositivityModel_point_values
 -- name    : GlobalTheory.PositivityModel.point_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:13.37949+00:00
 -- url     : https://prove2.me/theorems/5a8b32ae-97e0-5bc5-96fe-4bb79b7b8028

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6f.Thm_Formalism_MainNotions_CrystallineLiftingInputs_truncatedSeriesData_span_frame
 -- name    : Formalism.MainNotions.CrystallineLiftingInputs.truncatedSeriesData.span_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:12:38.485192+00:00
 -- url     : https://prove2.me/theorems/4a6fe851-12ec-515d-b7bd-2e28eab6ff8b

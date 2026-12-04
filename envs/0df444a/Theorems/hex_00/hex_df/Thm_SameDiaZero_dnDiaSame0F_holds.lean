@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_df.Thm_SameDiaZero_dnDiaSame0F_holds
 -- name    : SameDiaZero.dnDiaSame0F_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:17:16.725936+00:00
 -- url     : https://prove2.me/theorems/00df7b11-fbca-5d71-b7f5-2ab5259b30e1

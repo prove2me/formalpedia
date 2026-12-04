@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f0.Thm_LefebvreLemmas_ineq_card_sq_le_sum_mul_sum_inv
 -- name    : LefebvreLemmas.ineq_card_sq_le_sum_mul_sum_inv
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.553578+00:00
 -- url     : https://prove2.me/theorems/faf0aa94-ebdb-5a40-8005-6819ebab9f9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_11.Thm_Formalism_L2_SG_Pf_AmpWinGlob_K0_mem_covWin_of_locFactor_wuBessel
 -- name    : Formalism.L2.SG.Pf.AmpWinGlob.K0_mem_covWin_of_locFactor_wuBessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:42:00.656837+00:00
 -- url     : https://prove2.me/theorems/8411ffdb-53bd-5547-8840-703ed1c7b3f4

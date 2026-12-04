@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b4.Thm_GlobalTheory_PsCo_Pcd_muK_univ
 -- name    : GlobalTheory.PsCo.Pcd.muK_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:18.449515+00:00
 -- url     : https://prove2.me/theorems/83b4c1c7-f5d9-5f1d-ba07-f79da55f7908

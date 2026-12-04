@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_93.Thm_GlobalTheory_BSP_bezout_Ep_derivative
 -- name    : GlobalTheory.BSP.bezout_Ep_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:01.142437+00:00
 -- url     : https://prove2.me/theorems/4a93840d-85e4-56fc-b722-60b2924d15ea

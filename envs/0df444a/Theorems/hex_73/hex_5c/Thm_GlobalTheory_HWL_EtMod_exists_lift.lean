@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5c.Thm_GlobalTheory_HWL_EtMod_exists_lift
 -- name    : GlobalTheory.HWL.EtMod.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:40.783497+00:00
 -- url     : https://prove2.me/theorems/735c0388-c4db-5703-a031-3e4211eded3a

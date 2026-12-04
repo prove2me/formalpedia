@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2c.Thm_GlobalTheory_InvTranspose_theta_upper
 -- name    : GlobalTheory.InvTranspose.theta_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:16.717111+00:00
 -- url     : https://prove2.me/theorems/fc2c69f5-5eb0-5db4-934b-44106e87b9ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_83.Thm_GlobalTheory_StabFlatLocal_flat_of_isFinite
 -- name    : GlobalTheory.StabFlatLocal.flat_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:00:47.985589+00:00
 -- url     : https://prove2.me/theorems/6383e0f2-b1b7-5da1-b421-8481546c588e

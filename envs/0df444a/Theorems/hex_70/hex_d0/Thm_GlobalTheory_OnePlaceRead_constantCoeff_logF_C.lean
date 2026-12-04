@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d0.Thm_GlobalTheory_OnePlaceRead_constantCoeff_logF_C
 -- name    : GlobalTheory.OnePlaceRead.constantCoeff_logF_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:35.910506+00:00
 -- url     : https://prove2.me/theorems/70d02d3a-eceb-5e59-984b-294836d83b51

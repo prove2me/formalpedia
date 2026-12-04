@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3e.Thm_GlobalTheory_HL_term_lat_isLattice
 -- name    : GlobalTheory.HL.term_lat_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:23.083017+00:00
 -- url     : https://prove2.me/theorems/a53eecea-f149-56f9-b08e-d6f4fc70d755

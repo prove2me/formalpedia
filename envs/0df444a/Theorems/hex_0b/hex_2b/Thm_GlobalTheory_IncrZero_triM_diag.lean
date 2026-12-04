@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2b.Thm_GlobalTheory_IncrZero_triM_diag
 -- name    : GlobalTheory.IncrZero.triM_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:12:01.044402+00:00
 -- url     : https://prove2.me/theorems/0b2b091e-0fd6-55e4-ba99-40d00d5996ff

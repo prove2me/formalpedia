@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_84.Thm_GlobalTheory_Hk3_one_add_maximal_inv_int
 -- name    : GlobalTheory.Hk3.one_add_maximal_inv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:43.058618+00:00
 -- url     : https://prove2.me/theorems/7984e4a7-1e5b-5351-91f3-08707cbd8c2a

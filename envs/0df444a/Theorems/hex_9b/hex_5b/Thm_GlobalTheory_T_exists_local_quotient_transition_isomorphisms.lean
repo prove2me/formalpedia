@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5b.Thm_GlobalTheory_T_exists_local_quotient_transition_isomorphisms
 -- name    : GlobalTheory.T.exists_local_quotient_transition_isomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:38:25.926495+00:00
 -- url     : https://prove2.me/theorems/9b5b9e91-4c71-5406-a4fd-a47dc11158e8

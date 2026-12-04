@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_PositivityModel_isNef_iff_line
 -- name    : GlobalTheory.PositivityModel.isNef_iff_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:28.585635+00:00
 -- url     : https://prove2.me/theorems/e962fd0b-c702-5266-a72c-0e5f43edcbf7

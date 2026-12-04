@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_40.Thm_GlobalTheory_KapRed_iotaX_symm_eq
 -- name    : GlobalTheory.KapRed.iotaX_symm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:30.157854+00:00
 -- url     : https://prove2.me/theorems/05403fd2-4895-5f3d-b0ae-29b555358ee4

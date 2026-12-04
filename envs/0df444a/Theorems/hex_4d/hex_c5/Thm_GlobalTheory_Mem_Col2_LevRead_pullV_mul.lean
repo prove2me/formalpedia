@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_GlobalTheory_Mem_Col2_LevRead_pullV_mul
 -- name    : GlobalTheory.Mem.Col2.LevRead.pullV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:20.144489+00:00
 -- url     : https://prove2.me/theorems/4dc59a9e-f01a-5d8d-990c-8b85a4e6ee12

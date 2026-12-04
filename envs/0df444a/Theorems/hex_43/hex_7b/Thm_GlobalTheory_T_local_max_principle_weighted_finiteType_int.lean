@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7b.Thm_GlobalTheory_T_local_max_principle_weighted_finiteType_int
 -- name    : GlobalTheory.T.local_max_principle_weighted_finiteType_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:36:03.663478+00:00
 -- url     : https://prove2.me/theorems/437be061-abf0-4dc4-b572-a43fc0a882a9

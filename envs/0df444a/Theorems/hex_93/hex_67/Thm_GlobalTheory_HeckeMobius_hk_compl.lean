@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_67.Thm_GlobalTheory_HeckeMobius_hk_compl
 -- name    : GlobalTheory.HeckeMobius.hk_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:24:07.965111+00:00
 -- url     : https://prove2.me/theorems/9367cf64-d46e-59e4-9f6d-6a19638cfede

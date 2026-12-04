@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0e.Thm_GlobalTheory_OneCover_xi_pow_eq_one
 -- name    : GlobalTheory.OneCover.xi_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:34.385806+00:00
 -- url     : https://prove2.me/theorems/d00ec8f0-b7ad-5124-a7da-d87eb806e9bc

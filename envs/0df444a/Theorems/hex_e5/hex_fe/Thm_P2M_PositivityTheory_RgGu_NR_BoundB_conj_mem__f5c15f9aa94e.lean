@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fe.Thm_P2M_PositivityTheory_RgGu_NR_BoundB_conj_mem__f5c15f9aa94e
 -- name    : P2M_PositivityTheory_RgGu_NR_BoundB_conj_mem__f5c15f9aa94e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:03:11.168006+00:00
 -- url     : https://prove2.me/theorems/e5fed439-80a7-5668-90bc-5a1d7e139c2d

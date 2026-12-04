@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1e.Thm_GlobalTheory_SplitMultiplicative_not_isProper_torus
 -- name    : GlobalTheory.SplitMultiplicative.not_isProper_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:17.839905+00:00
 -- url     : https://prove2.me/theorems/cc1e404d-30ef-537f-bee8-a4dccfb1a33d

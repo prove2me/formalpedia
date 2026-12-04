@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6a.Thm_GlobalTheory_SplitHeckeComm_tr_doubleCoset
 -- name    : GlobalTheory.SplitHeckeComm.tr_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:37:24.105483+00:00
 -- url     : https://prove2.me/theorems/706aa177-362f-591b-9f6d-555872d2958b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_tangent_of_isGrpPullback
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.tangent_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:37.893493+00:00
 -- url     : https://prove2.me/theorems/e2e4dd53-8785-563e-bab2-25c4856b1d3e

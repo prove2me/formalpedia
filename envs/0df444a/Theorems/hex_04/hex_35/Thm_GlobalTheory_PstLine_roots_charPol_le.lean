@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_35.Thm_GlobalTheory_PstLine_roots_charPol_le
 -- name    : GlobalTheory.PstLine.roots_charPol_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:32:52.804025+00:00
 -- url     : https://prove2.me/theorems/04352d6f-a68f-5590-9507-083100444146

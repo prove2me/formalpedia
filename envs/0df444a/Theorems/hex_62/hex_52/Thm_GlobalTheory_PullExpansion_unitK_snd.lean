@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_52.Thm_GlobalTheory_PullExpansion_unitK_snd
 -- name    : GlobalTheory.PullExpansion.unitK_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:10.335485+00:00
 -- url     : https://prove2.me/theorems/62529725-fef5-5e34-8065-d72525ce88fb

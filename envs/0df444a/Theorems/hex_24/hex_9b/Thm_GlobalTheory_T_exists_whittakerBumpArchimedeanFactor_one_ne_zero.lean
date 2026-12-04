@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9b.Thm_GlobalTheory_T_exists_whittakerBumpArchimedeanFactor_one_ne_zero
 -- name    : GlobalTheory.T.exists_whittakerBumpArchimedeanFactor_one_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:00:36.139494+00:00
 -- url     : https://prove2.me/theorems/249b205e-50a0-5a66-8982-5656fe30fb14

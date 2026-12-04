@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1a.Thm_GlobalTheory_VB_isVB_structureModule
 -- name    : GlobalTheory.VB.isVB_structureModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:53:07.15707+00:00
 -- url     : https://prove2.me/theorems/a11a3536-3d83-54d9-b961-72b7894a5d93

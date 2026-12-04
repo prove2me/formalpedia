@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_GlobalTheory_Pst_SumParam_wdPst_eq_of_map
 -- name    : GlobalTheory.Pst.SumParam.wdPst_eq_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:33:18.722618+00:00
 -- url     : https://prove2.me/theorems/bf546b67-1e8f-5d37-b32b-9743759b2b45

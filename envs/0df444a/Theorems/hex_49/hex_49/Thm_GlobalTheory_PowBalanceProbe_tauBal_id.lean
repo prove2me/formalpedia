@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_49.Thm_GlobalTheory_PowBalanceProbe_tauBal_id
 -- name    : GlobalTheory.PowBalanceProbe.tauBal_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:34.814632+00:00
 -- url     : https://prove2.me/theorems/494955c0-6ee7-56ed-9309-092542818be1

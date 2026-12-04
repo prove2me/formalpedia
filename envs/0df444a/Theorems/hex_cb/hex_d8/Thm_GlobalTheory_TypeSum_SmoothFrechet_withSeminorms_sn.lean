@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d8.Thm_GlobalTheory_TypeSum_SmoothFrechet_withSeminorms_sn
 -- name    : GlobalTheory.TypeSum.SmoothFrechet.withSeminorms_sn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:47:56.595713+00:00
 -- url     : https://prove2.me/theorems/cbd82be5-0fb3-53fa-bc0d-14f91da39b70

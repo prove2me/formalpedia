@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_89.Thm_GlobalTheory_CM_exists_normalised_polarisation
 -- name    : GlobalTheory.CM.exists_normalised_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:00:04.263339+00:00
 -- url     : https://prove2.me/theorems/cd89f3a8-6260-586a-a302-6f5033e81da1

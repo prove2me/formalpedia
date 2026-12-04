@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_55.Thm_GlobalTheory_FunObj_funDet_invTr
 -- name    : GlobalTheory.FunObj.funDet_invTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:46:42.377722+00:00
 -- url     : https://prove2.me/theorems/48553ae3-9648-5de7-bf7b-09c17cfe95a0

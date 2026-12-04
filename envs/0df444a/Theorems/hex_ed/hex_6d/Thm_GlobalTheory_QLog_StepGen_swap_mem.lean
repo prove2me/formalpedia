@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6d.Thm_GlobalTheory_QLog_StepGen_swap_mem
 -- name    : GlobalTheory.QLog.StepGen.swap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:04:52.537642+00:00
 -- url     : https://prove2.me/theorems/ed6db2fc-1aa6-5b52-8d2c-0d8343a8d236

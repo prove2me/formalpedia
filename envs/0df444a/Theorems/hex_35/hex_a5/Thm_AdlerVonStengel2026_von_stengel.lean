@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a5.Thm_AdlerVonStengel2026_von_stengel
 -- name    : AdlerVonStengel2026.von_stengel
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:39:26.43567+00:00
 -- url     : https://prove2.me/theorems/35a5f673-d45c-5b43-8519-161d7ba5a848

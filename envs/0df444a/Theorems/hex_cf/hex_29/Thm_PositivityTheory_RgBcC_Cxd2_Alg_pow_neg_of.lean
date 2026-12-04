@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_29.Thm_PositivityTheory_RgBcC_Cxd2_Alg_pow_neg_of
 -- name    : PositivityTheory.RgBcC.Cxd2.Alg.pow_neg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:31.995917+00:00
 -- url     : https://prove2.me/theorems/cf2975bd-de86-58b1-af42-b87657eb136d

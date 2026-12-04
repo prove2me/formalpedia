@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fa.Thm_GlobalTheory_OneMapAll_phiHat_covBC
 -- name    : GlobalTheory.OneMapAll.phiHat_covBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:02.561124+00:00
 -- url     : https://prove2.me/theorems/e5faee73-5733-53da-a40b-b1adc21a1a87

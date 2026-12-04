@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_34.Thm_GlobalTheory_FlagMove_orth_iff
 -- name    : GlobalTheory.FlagMove.orth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:13:33.761754+00:00
 -- url     : https://prove2.me/theorems/29346ace-0c40-516c-a162-5c88d78e00f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_af.Thm_P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_proof_72bf9630a28e
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_VarIntGraphCompact_proof_72bf9630a28e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:48.53461+00:00
 -- url     : https://prove2.me/theorems/4baf95ab-0fa2-5fad-bf1a-ca48090aca3d

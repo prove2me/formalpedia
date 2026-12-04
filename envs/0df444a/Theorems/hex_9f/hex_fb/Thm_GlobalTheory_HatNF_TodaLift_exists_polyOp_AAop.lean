@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fb.Thm_GlobalTheory_HatNF_TodaLift_exists_polyOp_AAop
 -- name    : GlobalTheory.HatNF.TodaLift.exists_polyOp_AAop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:36.918449+00:00
 -- url     : https://prove2.me/theorems/9ffb0688-cdb4-50d5-a821-1be65164c44c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f1.Thm_GlobalTheory_HolDict_TorusLaw_cd_neg
 -- name    : GlobalTheory.HolDict.TorusLaw.cd_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:02.281578+00:00
 -- url     : https://prove2.me/theorems/e6f12f2a-b233-55fc-ab24-df9724c996e6

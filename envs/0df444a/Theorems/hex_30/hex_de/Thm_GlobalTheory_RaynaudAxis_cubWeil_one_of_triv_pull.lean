@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_de.Thm_GlobalTheory_RaynaudAxis_cubWeil_one_of_triv_pull
 -- name    : GlobalTheory.RaynaudAxis.cubWeil_one_of_triv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:49.343247+00:00
 -- url     : https://prove2.me/theorems/30dee141-7b96-5fb4-b477-b7779c2ee504

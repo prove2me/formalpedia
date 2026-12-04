@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_38.Thm_GlobalTheory_PsiInProd_map_ideal_prod
 -- name    : GlobalTheory.PsiInProd.map_ideal_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:45:08.57216+00:00
 -- url     : https://prove2.me/theorems/0c385a03-e9cc-5f3a-815f-5112e16bf9ed

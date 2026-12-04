@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_47.Thm_Formalism_FourierDecayAlt_P_CutSE_hsVecR_Ismul
 -- name    : Formalism.FourierDecayAlt.P.CutSE.hsVecR_Ismul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:37.710771+00:00
 -- url     : https://prove2.me/theorems/9647ca11-724d-5a62-8e16-e483df364710

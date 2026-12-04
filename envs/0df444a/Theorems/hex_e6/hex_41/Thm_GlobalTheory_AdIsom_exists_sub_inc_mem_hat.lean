@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_41.Thm_GlobalTheory_AdIsom_exists_sub_inc_mem_hat
 -- name    : GlobalTheory.AdIsom.exists_sub_inc_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:21.225719+00:00
 -- url     : https://prove2.me/theorems/e6413910-9312-5fec-b5cf-d65d6d9fa52e

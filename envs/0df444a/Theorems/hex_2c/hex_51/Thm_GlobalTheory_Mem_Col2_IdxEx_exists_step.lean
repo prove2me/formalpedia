@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_51.Thm_GlobalTheory_Mem_Col2_IdxEx_exists_step
 -- name    : GlobalTheory.Mem.Col2.IdxEx.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:57:03.167482+00:00
 -- url     : https://prove2.me/theorems/2c51d9b0-859e-5a4b-9776-6870c4edb13f

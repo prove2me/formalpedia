@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ac.Thm_GlobalTheory_PMon_Ram_card_add_two_mul_card_inf_le_of_not_le
 -- name    : GlobalTheory.PMon.Ram.card_add_two_mul_card_inf_le_of_not_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:46.286479+00:00
 -- url     : https://prove2.me/theorems/c6ac0b07-711c-5a4c-a46f-2981ee740ea4

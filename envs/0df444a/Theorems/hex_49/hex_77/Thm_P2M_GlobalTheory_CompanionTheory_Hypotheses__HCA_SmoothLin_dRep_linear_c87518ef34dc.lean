@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_77.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_SmoothLin_dRep_linear_c87518ef34dc
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_SmoothLin_dRep_linear_c87518ef34dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:58:50.955696+00:00
 -- url     : https://prove2.me/theorems/49773308-7d11-5294-ab1c-80c01c84233f

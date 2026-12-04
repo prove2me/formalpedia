@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1d.Thm_GlobalTheory_PMon_Ram_int_dvd_of_eq_pow_mul
 -- name    : GlobalTheory.PMon.Ram.int_dvd_of_eq_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:47:25.177507+00:00
 -- url     : https://prove2.me/theorems/5c1df865-09a1-570f-9e27-a30a3c880572

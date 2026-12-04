@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b2.Thm_GlobalTheory_AmpUniq_exists_hom_of_ampFrames
 -- name    : GlobalTheory.AmpUniq.exists_hom_of_ampFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:21:24.285737+00:00
 -- url     : https://prove2.me/theorems/e8b2fc4d-22aa-528f-b79f-074545007ad8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_13.Thm_GlobalTheory_VB_IsVB_restrict
 -- name    : GlobalTheory.VB.IsVB.restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:06.031494+00:00
 -- url     : https://prove2.me/theorems/ba130cb2-4f36-5300-887b-1b521f30d7f3

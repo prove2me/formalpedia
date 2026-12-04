@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5e.Thm_GlobalTheory_FunObj_HatFrame_frGrp_le_genGrp
 -- name    : GlobalTheory.FunObj.HatFrame.frGrp_le_genGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:35.047776+00:00
 -- url     : https://prove2.me/theorems/f15ea2fb-4526-508b-9e2b-76340bea47fb

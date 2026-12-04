@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_96.Thm_GlobalTheory_HolDict_FrameDom_det_diag_sv_ne
 -- name    : GlobalTheory.HolDict.FrameDom.det_diag_sv_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:47.358059+00:00
 -- url     : https://prove2.me/theorems/40964782-3e30-5253-9905-96b72df4e029

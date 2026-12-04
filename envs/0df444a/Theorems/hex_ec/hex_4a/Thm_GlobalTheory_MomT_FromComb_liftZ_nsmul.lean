@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4a.Thm_GlobalTheory_MomT_FromComb_liftZ_nsmul
 -- name    : GlobalTheory.MomT.FromComb.liftZ_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:40.987892+00:00
 -- url     : https://prove2.me/theorems/ec4a5467-48b0-53e0-9150-0ab050f10aee

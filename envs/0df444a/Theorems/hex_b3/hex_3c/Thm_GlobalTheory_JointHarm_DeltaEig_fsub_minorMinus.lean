@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3c.Thm_GlobalTheory_JointHarm_DeltaEig_fsub_minorMinus
 -- name    : GlobalTheory.JointHarm.DeltaEig.fsub_minorMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:51.165677+00:00
 -- url     : https://prove2.me/theorems/b33c4145-27e6-5734-bfae-76d09e9d9d94

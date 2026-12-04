@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6b.Thm_GlobalTheory_HWL_Coord_exists_teich
 -- name    : GlobalTheory.HWL.Coord.exists_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:10:25.240244+00:00
 -- url     : https://prove2.me/theorems/db6bab4e-9339-5fa8-a4e4-3f671dfaece1

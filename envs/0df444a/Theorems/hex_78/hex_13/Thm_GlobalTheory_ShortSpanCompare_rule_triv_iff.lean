@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_13.Thm_GlobalTheory_ShortSpanCompare_rule_triv_iff
 -- name    : GlobalTheory.ShortSpanCompare.rule_triv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:44:26.868517+00:00
 -- url     : https://prove2.me/theorems/78135f32-a1f0-5535-bd3c-50f2636ae1bf

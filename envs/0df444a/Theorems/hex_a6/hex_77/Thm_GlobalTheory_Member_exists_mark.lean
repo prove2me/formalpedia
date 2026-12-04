@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_Member_exists_mark
 -- name    : GlobalTheory.Member.exists_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:31.385881+00:00
 -- url     : https://prove2.me/theorems/a6779d7f-66e2-51a0-8688-911664e47f48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_05.Thm_GlobalTheory_AdIsom_conjPrime_notMem
 -- name    : GlobalTheory.AdIsom.conjPrime_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:40.368593+00:00
 -- url     : https://prove2.me/theorems/3505a589-47ab-5b41-8bf7-322240088578

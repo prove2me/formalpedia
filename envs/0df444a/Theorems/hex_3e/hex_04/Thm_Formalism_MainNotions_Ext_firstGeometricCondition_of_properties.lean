@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_04.Thm_Formalism_MainNotions_Ext_firstGeometricCondition_of_properties
 -- name    : Formalism.MainNotions.Ext.firstGeometricCondition_of_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:41:40.714483+00:00
 -- url     : https://prove2.me/theorems/3e04fb54-2978-5fbe-9c3b-d4269c6ce11d

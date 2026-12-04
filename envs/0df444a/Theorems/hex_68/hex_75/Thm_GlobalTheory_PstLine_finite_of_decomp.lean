@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_75.Thm_GlobalTheory_PstLine_finite_of_decomp
 -- name    : GlobalTheory.PstLine.finite_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T05:32:27.187979+00:00
 -- url     : https://prove2.me/theorems/687565fb-9fb4-5e54-bc9b-fcf596ca90ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d5.Thm_GlobalTheory_PMon_Ram_natCast_mem_maximalIdeal_pow_of_ordIs
 -- name    : GlobalTheory.PMon.Ram.natCast_mem_maximalIdeal_pow_of_ordIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:26.205988+00:00
 -- url     : https://prove2.me/theorems/1dd5dee9-b951-5e67-ab9c-e5fbbeb2507e

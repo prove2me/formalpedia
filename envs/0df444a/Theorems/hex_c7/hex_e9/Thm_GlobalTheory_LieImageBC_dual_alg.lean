@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e9.Thm_GlobalTheory_LieImageBC_dual_alg
 -- name    : GlobalTheory.LieImageBC.dual_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:59.091538+00:00
 -- url     : https://prove2.me/theorems/c7e98289-16b5-5cbf-aea8-f5dc408c0fb1

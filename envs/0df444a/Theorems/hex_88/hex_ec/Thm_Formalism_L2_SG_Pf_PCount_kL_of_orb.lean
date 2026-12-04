@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ec.Thm_Formalism_L2_SG_Pf_PCount_kL_of_orb
 -- name    : Formalism.L2.SG.Pf.PCount.kL_of_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:30:25.504703+00:00
 -- url     : https://prove2.me/theorems/88ecae75-54d3-5078-841b-ab735a8035a5

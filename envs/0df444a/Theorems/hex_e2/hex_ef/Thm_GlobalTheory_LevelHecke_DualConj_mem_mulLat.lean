@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ef.Thm_GlobalTheory_LevelHecke_DualConj_mem_mulLat
 -- name    : GlobalTheory.LevelHecke.DualConj.mem_mulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:32:45.953022+00:00
 -- url     : https://prove2.me/theorems/e2ef2728-f975-5957-97a9-8b2bd4cb7b48

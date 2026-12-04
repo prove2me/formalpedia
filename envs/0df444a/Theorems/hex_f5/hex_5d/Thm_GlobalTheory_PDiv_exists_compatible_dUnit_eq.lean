@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5d.Thm_GlobalTheory_PDiv_exists_compatible_dUnit_eq
 -- name    : GlobalTheory.PDiv.exists_compatible_dUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:57.906695+00:00
 -- url     : https://prove2.me/theorems/f55dbb64-d66f-598a-b907-8a987f5cf3e6

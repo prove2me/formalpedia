@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d9.Thm_GlobalTheory_GridJoin_exists_perm_onb
 -- name    : GlobalTheory.GridJoin.exists_perm_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:24:40.47541+00:00
 -- url     : https://prove2.me/theorems/ebd93835-0275-5a69-b71f-bb0f138dc360

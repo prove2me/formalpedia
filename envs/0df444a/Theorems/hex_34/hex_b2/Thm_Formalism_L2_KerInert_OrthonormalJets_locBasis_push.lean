@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b2.Thm_Formalism_L2_KerInert_OrthonormalJets_locBasis_push
 -- name    : Formalism.L2.KerInert.OrthonormalJets.locBasis_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:18:45.556294+00:00
 -- url     : https://prove2.me/theorems/34b2c90b-9328-5095-aea5-93431d68491e

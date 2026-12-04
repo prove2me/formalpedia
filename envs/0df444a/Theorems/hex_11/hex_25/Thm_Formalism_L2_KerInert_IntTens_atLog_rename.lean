@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_25.Thm_Formalism_L2_KerInert_IntTens_atLog_rename
 -- name    : Formalism.L2.KerInert.IntTens.atLog_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:38:33.318433+00:00
 -- url     : https://prove2.me/theorems/11251532-8903-53fc-94da-733fbaa1dd3e

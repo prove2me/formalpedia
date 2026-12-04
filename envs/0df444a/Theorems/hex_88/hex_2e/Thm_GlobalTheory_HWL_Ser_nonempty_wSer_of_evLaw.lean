@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2e.Thm_GlobalTheory_HWL_Ser_nonempty_wSer_of_evLaw
 -- name    : GlobalTheory.HWL.Ser.nonempty_wSer_of_evLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:09:19.739358+00:00
 -- url     : https://prove2.me/theorems/882e9525-7a7a-5fe7-8b7c-1f17f8fa37e5

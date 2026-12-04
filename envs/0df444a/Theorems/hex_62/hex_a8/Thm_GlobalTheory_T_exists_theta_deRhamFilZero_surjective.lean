@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a8.Thm_GlobalTheory_T_exists_theta_deRhamFilZero_surjective
 -- name    : GlobalTheory.T.exists_theta_deRhamFilZero_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:46:19.891265+00:00
 -- url     : https://prove2.me/theorems/62a8be6d-436d-5798-a904-e01491c25d6c

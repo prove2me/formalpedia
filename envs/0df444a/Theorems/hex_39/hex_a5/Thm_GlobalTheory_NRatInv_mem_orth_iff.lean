@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a5.Thm_GlobalTheory_NRatInv_mem_orth_iff
 -- name    : GlobalTheory.NRatInv.mem_orth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:12.887978+00:00
 -- url     : https://prove2.me/theorems/39a58af3-cb1b-5db3-9737-cc49fd9e0090

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_GlobalTheory_Proof_WeightSequenceEntries_opNormSqLe_iff
 -- name    : GlobalTheory.Proof.WeightSequenceEntries.opNormSqLe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:22.936482+00:00
 -- url     : https://prove2.me/theorems/1acc8be9-16c2-5a62-b80d-ec1f780a0c79

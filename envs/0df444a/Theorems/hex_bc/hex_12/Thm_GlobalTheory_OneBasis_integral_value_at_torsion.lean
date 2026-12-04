@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_12.Thm_GlobalTheory_OneBasis_integral_value_at_torsion
 -- name    : GlobalTheory.OneBasis.integral_value_at_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:28:47.040094+00:00
 -- url     : https://prove2.me/theorems/bc121593-b42f-5296-ab1e-7f46c30695d4

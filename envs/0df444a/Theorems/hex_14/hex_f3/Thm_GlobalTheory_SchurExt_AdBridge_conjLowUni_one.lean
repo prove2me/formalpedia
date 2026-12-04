@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f3.Thm_GlobalTheory_SchurExt_AdBridge_conjLowUni_one
 -- name    : GlobalTheory.SchurExt.AdBridge.conjLowUni_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:31:07.584112+00:00
 -- url     : https://prove2.me/theorems/14f3aaa8-f149-5a0b-a901-abc3c61c0c28

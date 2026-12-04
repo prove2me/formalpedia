@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b2.Thm_GlobalTheory_PMon_exists_ratForm
 -- name    : GlobalTheory.PMon.exists_ratForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:27:46.750055+00:00
 -- url     : https://prove2.me/theorems/9eb20b85-7d6b-52da-9631-7928ee121542

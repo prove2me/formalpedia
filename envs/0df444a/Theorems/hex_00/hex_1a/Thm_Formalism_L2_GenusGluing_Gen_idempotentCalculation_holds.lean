@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1a.Thm_Formalism_L2_GenusGluing_Gen_idempotentCalculation_holds
 -- name    : Formalism.L2.GenusGluing.Gen.idempotentCalculation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:13:29.664627+00:00
 -- url     : https://prove2.me/theorems/001a8609-2b56-54d3-aa69-5c79f68e743e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1f.Thm_GlobalTheory_CobRel_coeff_prod_addLeft
 -- name    : GlobalTheory.CobRel.coeff_prod_addLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:25.071427+00:00
 -- url     : https://prove2.me/theorems/141f3e71-a68d-5643-8b2f-d5fb2159a498

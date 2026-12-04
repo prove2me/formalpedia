@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0f.Thm_Formalism_L2_AtG_EntryG_isEntryG_zero
 -- name    : Formalism.L2.AtG.EntryG.isEntryG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:50.670941+00:00
 -- url     : https://prove2.me/theorems/f80feb7c-7271-5e6f-99b6-ad824a8bcf43

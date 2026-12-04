@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_Sl_ext_baseChange
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.ext_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:19:49.941229+00:00
 -- url     : https://prove2.me/theorems/c09ebf67-b00a-5004-99f4-73e92c5af434

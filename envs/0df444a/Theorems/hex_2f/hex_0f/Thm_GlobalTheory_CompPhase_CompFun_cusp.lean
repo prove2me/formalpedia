@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_0f.Thm_GlobalTheory_CompPhase_CompFun_cusp
 -- name    : GlobalTheory.CompPhase.CompFun.cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:41.714773+00:00
 -- url     : https://prove2.me/theorems/2f0fe88d-fa7f-51fd-be62-f58321520c01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f7.Thm_UpperTheory_V_Z_Tf_Orb_placeUnit_holds
 -- name    : UpperTheory.V.Z.Tf.Orb.placeUnit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:41:54.151669+00:00
 -- url     : https://prove2.me/theorems/93f777a4-2d3d-553a-a4a7-a9bd52abe8f2

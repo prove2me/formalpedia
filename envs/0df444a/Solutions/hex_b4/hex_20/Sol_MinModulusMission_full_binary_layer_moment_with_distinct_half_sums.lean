@@ -1,0 +1,190 @@
+-- Prove2me | solution 1 for MinModulusMission.full_binary_layer_moment_with_distinct_half_sums
+-- status  : ACCEPTED   (prove)
+-- author  : @jarfo
+-- created : 2026-10-21T13:17:21.007017+00:00
+-- url     : https://prove2.me/submissions/47fa6277-7a31-44cf-abce-c9407d88eab3
+
+import Definitions.hex_27.hex_06.Def_MinModulusBinaryLayerData
+set_option autoImplicit false
+set_option maxHeartbeats 0
+open Finset
+open scoped Classical Pointwise
+
+namespace BinaryLayerExport
+variable {ι G : Type*} [DecidableEq ι] [AddCommGroup G] [DecidableEq G]
+theorem mem_cover (g : ι → G) (A : Finset ι) (d : ℕ) (x : G) :
+    x ∈ cover g A d ↔ ∃ s : Multiset ι,
+      s.card = d ∧ (∀ i ∈ s, i ∈ A) ∧ (s.map g).sum = x := by
+  constructor
+  · rintro hx
+    obtain ⟨s, _, rfl⟩ := mem_image.mp hx
+    refine ⟨s.val.map Subtype.val, ?_, ?_, ?_⟩
+    · simpa using s.property
+    · intro i hi
+      obtain ⟨j, _, rfl⟩ := Multiset.mem_map.mp hi
+      exact j.property
+    · simp [Multiset.map_map, Function.comp_def]
+  · rintro ⟨s, hs, hA, rfl⟩
+    let t : Multiset A := s.attach.map (fun i => ⟨i.val, hA i.val i.property⟩)
+    have ht : t.card = d := by simpa [t] using hs
+    apply mem_image.mpr
+    refine ⟨⟨t, ht⟩, mem_univ _, ?_⟩
+    simp [t, Multiset.map_map, Function.comp_def]
+
+variable {n : ℕ}
+
+theorem cover_eq_union (g : Fin n → G) (d : ℕ) :
+    cover g univ (d+2) = squarefree g (d+2) ∪ repeated g univ d := by
+  ext x
+  rw [mem_union, mem_cover]
+  constructor
+  · rintro ⟨s, hs, _, rfl⟩
+    by_cases hn : s.Nodup
+    · left
+      exact mem_image.mpr ⟨⟨s, hn⟩, mem_powersetCard.mpr ⟨subset_univ _, hs⟩, rfl⟩
+    · right
+      rw [Multiset.nodup_iff_ne_cons_cons] at hn
+      push Not at hn
+      obtain ⟨i, t, rfl⟩ := hn
+      apply mem_add.mpr
+      refine ⟨(t.map g).sum, ?_, 2 • g i, mem_image.mpr ⟨i, mem_univ _, rfl⟩, ?_⟩
+      · apply (mem_cover g univ d _).mpr
+        refine ⟨t, ?_, fun _ _ => mem_univ _, rfl⟩
+        simpa [Nat.add_comm, Nat.add_left_comm, Nat.add_assoc] using hs
+      · simp only [Multiset.map_cons, Multiset.sum_cons, two_nsmul]
+        abel
+  · rintro (hx | hx)
+    · obtain ⟨S, hS, rfl⟩ := mem_image.mp hx
+      exact ⟨S.val, (mem_powersetCard.mp hS).2, fun _ _ => mem_univ _, rfl⟩
+    · obtain ⟨u, hu, y, hy, rfl⟩ := mem_add.mp hx
+      obtain ⟨t, ht, _, rfl⟩ := (mem_cover g univ d u).mp hu
+      obtain ⟨i, _, rfl⟩ := mem_image.mp hy
+      refine ⟨i ::ₘ i ::ₘ t, by simp [ht], fun _ _ => mem_univ _, ?_⟩
+      simp only [Multiset.map_cons, Multiset.sum_cons, two_nsmul]
+      abel
+
+theorem two_choose (n : ℕ) : 2*n.choose 2+n=n*n := by
+  induction n with
+  | zero => simp
+  | succ n ih => rw [Nat.choose_succ_succ,Nat.choose_one_right]; nlinarith
+
+theorem pointwise (r M : ℕ) : 2 * M * r ≤ M * (M + 1) + r * (r - 1) := by
+  rcases Nat.eq_zero_or_pos r with h | h
+  · subst h; simp
+  · obtain ⟨k, rfl⟩ : ∃ k, r = k + 1 := ⟨r - 1, by omega⟩
+    rw [Nat.add_sub_cancel]
+    rcases le_or_gt M k with hMk | hMk
+    · obtain ⟨d, rfl⟩ : ∃ d, k = M + d := ⟨k - M, by omega⟩
+      nlinarith
+    · obtain ⟨d, rfl⟩ : ∃ d, M = k + 1 + d := ⟨M - (k + 1), by omega⟩
+      nlinarith
+
+theorem fiber_tangent (k t : ℕ) : t*k ≤ (t+1).choose 2+k.choose 2 := by
+  have h := pointwise k t
+  have hk := two_choose k
+  have ht := two_choose (t+1)
+  rw [Nat.mul_sub_one] at h
+  rw [← hk, Nat.add_sub_cancel] at h
+  nlinarith
+
+theorem cover_succ (g : Fin n → G) (j : ℕ) :
+    cover g univ (j+1) = cover g univ j + univ.image g := by
+  ext x
+  rw [mem_cover, mem_add]
+  constructor
+  · rintro ⟨s, hs, _, rfl⟩
+    have hn : s ≠ 0 := by intro h; simp [h] at hs
+    obtain ⟨i, hi⟩ := Multiset.exists_mem_of_ne_zero hn
+    obtain ⟨t, rfl⟩ := Multiset.exists_cons_of_mem hi
+    refine ⟨(t.map g).sum, (mem_cover g univ j _).mpr
+      ⟨t, by simpa using hs, fun _ _ => mem_univ _, rfl⟩,
+      g i, mem_image.mpr ⟨i, mem_univ _, rfl⟩, ?_⟩
+    simp [add_comm]
+  · rintro ⟨u, hu, v, hv, rfl⟩
+    obtain ⟨t, ht, _, rfl⟩ := (mem_cover g univ j u).mp hu
+    obtain ⟨i, _, rfl⟩ := mem_image.mp hv
+    refine ⟨i ::ₘ t, by simp [ht], fun _ _ => mem_univ _, ?_⟩
+    simp [add_comm]
+
+theorem twice_add (X Y : Finset G) : twice (X+Y) = twice X + twice Y := by
+  ext x
+  simp only [twice, mem_image, mem_add]
+  constructor
+  · rintro ⟨z, ⟨a, ha, b, hb, rfl⟩, rfl⟩
+    exact ⟨2 • a, ⟨a, ha, rfl⟩, 2 • b, ⟨b, hb, rfl⟩, (nsmul_add ..).symm⟩
+  · rintro ⟨u, ⟨a, ha, rfl⟩, v, ⟨b, hb, rfl⟩, rfl⟩
+    exact ⟨a+b, ⟨a, ha, b, hb, rfl⟩, nsmul_add ..⟩
+
+
+theorem layer_decompose (g : Fin n → G) (m j : ℕ) :
+    layer g (m+2) j =
+      (squarefree g (m+2) + twice (cover g univ j)) ∪ layer g m (j+1) := by
+  have hi : twice (univ.image g) = univ.image (fun i => 2 • g i) := by
+    simp [twice, image_image, Function.comp_def]
+  rw [layer, cover_eq_union, union_add]
+  congr 1
+  rw [layer, cover_succ, twice_add, hi, repeated]
+  ac_rfl
+
+theorem sources_image (g : Fin n → G) (m j : ℕ) :
+    (sources g m j).image (value g) = squarefree g (m+2) + twice (cover g univ j) := by
+  ext x
+  simp only [sources, value, squarefree, twice, mem_image, mem_product, mem_add]
+  constructor
+  · rintro ⟨⟨y, S⟩, ⟨hy, hS⟩, rfl⟩
+    exact ⟨∑ i ∈ S, g i, ⟨S, hS, rfl⟩, 2 • y, ⟨y, hy, rfl⟩, add_comm ..⟩
+  · rintro ⟨u, ⟨S, hS, rfl⟩, v, ⟨y, hy, rfl⟩, rfl⟩
+    exact ⟨(y, S), ⟨hy, hS⟩, add_comm ..⟩
+
+theorem live_image (g : Fin n → G) (m j : ℕ) :
+    (live g m j).image (value g) = top g m j := by
+  ext x
+  simp only [live, mem_image, mem_filter, top, mem_sdiff]
+  constructor
+  · rintro ⟨r, ⟨hr, hn⟩, rfl⟩
+    refine ⟨?_, hn⟩
+    rw [layer_decompose]
+    exact mem_union_left _ (sources_image g m j ▸ mem_image.mpr ⟨r, hr, rfl⟩)
+  · rintro ⟨hx, hn⟩
+    rw [layer_decompose, mem_union] at hx
+    have hx' := hx.resolve_right hn
+    rw [← sources_image] at hx'
+    obtain ⟨r, hr, rfl⟩ := mem_image.mp hx'
+    exact ⟨r, ⟨hr, hn⟩, rfl⟩
+
+theorem second_moment (g : Fin n → G) (m j t : ℕ) :
+    t * ((cover g univ j).card * n.choose (m+2)) ≤
+      (t+1).choose 2 * (top g m j).card + collisions g m j +
+        t * (landed g m j).card := by
+  have hsrc : (sources g m j).card = (cover g univ j).card * n.choose (m+2) := by
+    simp [sources]
+  have hsplit : (landed g m j).card + (live g m j).card = (sources g m j).card :=
+    card_filter_add_card_filter_not (s := sources g m j)
+      (fun r => value g r ∈ layer g m (j+1))
+  have hmap : ∀ r ∈ live g m j, value g r ∈ top g m j := by
+    intro r hr
+    rw [← live_image]
+    exact mem_image.mpr ⟨r, hr, rfl⟩
+  have hsum := card_eq_sum_card_fiberwise (f := value g)
+    (s := live g m j) (t := top g m j) hmap
+  change (live g m j).card = ∑ x ∈ top g m j, (fiber g m j x).card at hsum
+  have hbound := sum_le_sum (s := top g m j)
+    (fun x _ => fiber_tangent (fiber g m j x).card t)
+  simp only [← mul_sum, sum_add_distrib, sum_const, smul_eq_mul] at hbound
+  rw [← hsum] at hbound
+  change t * (live g m j).card ≤
+    (top g m j).card * (t+1).choose 2 + collisions g m j at hbound
+  rw [hsrc] at hsplit
+  nlinarith only [hbound, hsplit]
+
+end BinaryLayerExport
+
+theorem solution
+    {n : ℕ} {G : Type*} [AddCommGroup G] [DecidableEq G]
+    (g : Fin n → G) (m j t : ℕ) :
+    t * ((BinaryLayerExport.cover g Finset.univ j).card * n.choose (m+2)) ≤
+      (t+1).choose 2 * (BinaryLayerExport.top g m j).card +
+        BinaryLayerExport.collisions g m j + t * (BinaryLayerExport.landed g m j).card := by
+  exact BinaryLayerExport.second_moment g m j t
+
+#print axioms solution

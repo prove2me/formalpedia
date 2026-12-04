@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6f.Thm_LefebvreLemmas_comb_tournament_exists_king
 -- name    : LefebvreLemmas.comb_tournament_exists_king
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:26.75848+00:00
 -- url     : https://prove2.me/theorems/4b6f39b1-acb3-5aca-83ac-2b0a80a7dbdb

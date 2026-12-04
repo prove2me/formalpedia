@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_GlobalTheory_CompanionTheory_BZPhiPG_MemC_smInt_scale
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.MemC.smInt_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:43:33.082075+00:00
 -- url     : https://prove2.me/theorems/a7973a24-ef4c-5599-80ba-fdaec3f07997

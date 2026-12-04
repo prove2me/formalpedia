@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_86.Thm_GlobalTheory_InertNbr_IdemOf_resS_eq_zero
 -- name    : GlobalTheory.InertNbr.IdemOf.resS_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:14.450553+00:00
 -- url     : https://prove2.me/theorems/7c8607bf-c1be-5c83-8bb3-49e35b9e6a0f

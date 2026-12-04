@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8c.Thm_GlobalTheory_IdemInt_nonneg_of_idem
 -- name    : GlobalTheory.IdemInt.nonneg_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:58.754737+00:00
 -- url     : https://prove2.me/theorems/ef8c940b-294e-5041-ac83-c7c540ebfc97

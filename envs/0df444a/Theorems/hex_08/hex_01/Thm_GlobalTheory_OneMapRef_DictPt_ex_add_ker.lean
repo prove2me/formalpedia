@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_01.Thm_GlobalTheory_OneMapRef_DictPt_ex_add_ker
 -- name    : GlobalTheory.OneMapRef.DictPt.ex_add_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:03.873225+00:00
 -- url     : https://prove2.me/theorems/08014ac6-2c72-55c8-8506-b31e9aa1e94d

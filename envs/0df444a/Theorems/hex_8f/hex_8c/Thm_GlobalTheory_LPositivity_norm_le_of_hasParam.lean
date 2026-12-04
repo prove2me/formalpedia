@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8c.Thm_GlobalTheory_LPositivity_norm_le_of_hasParam
 -- name    : GlobalTheory.LPositivity.norm_le_of_hasParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:51.60154+00:00
 -- url     : https://prove2.me/theorems/8f8c31b5-d484-56e1-af3f-1f14838cbb4f

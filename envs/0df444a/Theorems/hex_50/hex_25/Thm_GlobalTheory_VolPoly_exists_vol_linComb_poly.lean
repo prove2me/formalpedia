@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_25.Thm_GlobalTheory_VolPoly_exists_vol_linComb_poly
 -- name    : GlobalTheory.VolPoly.exists_vol_linComb_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:51:03.669052+00:00
 -- url     : https://prove2.me/theorems/50253a9e-d10c-52d0-9523-8413654a8b8a

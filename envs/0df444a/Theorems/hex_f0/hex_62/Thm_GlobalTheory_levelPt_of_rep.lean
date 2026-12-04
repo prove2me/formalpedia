@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_62.Thm_GlobalTheory_levelPt_of_rep
 -- name    : GlobalTheory.levelPt_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:53:57.383257+00:00
 -- url     : https://prove2.me/theorems/f062339a-44e2-565e-8bc8-9b59b6c14df3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_87.Thm_GlobalTheory_FamGlue_exists_glued
 -- name    : GlobalTheory.FamGlue.exists_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:22:55.900978+00:00
 -- url     : https://prove2.me/theorems/bb87d0ca-4bad-5ff3-82ae-5817a125c217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ee.Thm_GlobalTheory_PrincipalSections_finrank_secOnR_le_one
 -- name    : GlobalTheory.PrincipalSections.finrank_secOnR_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:48:50.188577+00:00
 -- url     : https://prove2.me/theorems/97eeb92a-6ab8-519d-9258-937143ad3067

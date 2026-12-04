@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f4.Thm_ChachaPolyBoringssl_nonVacuous
 -- name    : ChachaPolyBoringssl.nonVacuous
--- status  : Open
+-- status  : Disproved
 -- author  : @dbenbenn
 -- created : 2026-12-04T02:34:01.520337+00:00
 -- url     : https://prove2.me/theorems/b8f44b90-d6c2-51c2-bdb8-85f227b7b503

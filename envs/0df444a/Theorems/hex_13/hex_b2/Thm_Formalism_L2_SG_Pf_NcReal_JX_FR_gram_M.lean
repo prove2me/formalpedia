@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b2.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_gram_M
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.FR.gram_M
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:07.657867+00:00
 -- url     : https://prove2.me/theorems/13b21d19-2e2a-5961-ba90-2193b1de0d91

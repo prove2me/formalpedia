@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1d.Thm_DiscreteGroups_sglob_DzRed_superDiag_map
 -- name    : DiscreteGroups.sglob.DzRed.superDiag_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:17.81537+00:00
 -- url     : https://prove2.me/theorems/f41d8521-65fd-5e4d-9a31-b462e99e6fa5

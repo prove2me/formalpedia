@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f1.Thm_GlobalTheory_QuotGlue_of_local
 -- name    : GlobalTheory.QuotGlue.of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:33:49.516651+00:00
 -- url     : https://prove2.me/theorems/49f120ab-cb03-5909-b885-3ece769ea8b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_db.Thm_GlobalTheory_T_evaluation_laws_generic_frames_atlas_hold
 -- name    : GlobalTheory.T.evaluation_laws_generic_frames_atlas_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:07:18.807548+00:00
 -- url     : https://prove2.me/theorems/f7db8129-e4d4-559f-bbdb-97e1a2c9181c

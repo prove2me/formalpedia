@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e3.Thm_GlobalTheory_HatNF_MirrorLift_cramer_poly
 -- name    : GlobalTheory.HatNF.MirrorLift.cramer_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:12:05.172667+00:00
 -- url     : https://prove2.me/theorems/79e3b72f-3b28-5fbc-9456-cdefac2ecf9c

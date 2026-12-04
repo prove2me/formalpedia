@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e4.Thm_GlobalTheory_HkPts_eq_comp_section
 -- name    : GlobalTheory.HkPts.eq_comp_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:25:44.932081+00:00
 -- url     : https://prove2.me/theorems/e7e4b4f1-9df3-5296-ac82-808154f85d56

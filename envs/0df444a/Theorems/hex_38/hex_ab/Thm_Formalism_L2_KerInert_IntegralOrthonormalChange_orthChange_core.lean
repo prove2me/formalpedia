@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ab.Thm_Formalism_L2_KerInert_IntegralOrthonormalChange_orthChange_core
 -- name    : Formalism.L2.KerInert.IntegralOrthonormalChange.orthChange_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:44:55.833177+00:00
 -- url     : https://prove2.me/theorems/38ab16c7-7061-5d91-8722-979a0848edb0

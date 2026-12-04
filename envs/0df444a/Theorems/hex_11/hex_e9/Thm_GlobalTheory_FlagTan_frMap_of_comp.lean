@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e9.Thm_GlobalTheory_FlagTan_frMap_of_comp
 -- name    : GlobalTheory.FlagTan.frMap_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:44:02.369156+00:00
 -- url     : https://prove2.me/theorems/11e93da2-44ed-5395-a2ac-a14c769439f4

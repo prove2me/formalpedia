@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_52.Thm_GlobalTheory_LowTypeRestriction_determinedByLowTypes
 -- name    : GlobalTheory.LowTypeRestriction.determinedByLowTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:59.448892+00:00
 -- url     : https://prove2.me/theorems/1652d30d-605f-52c7-8ea6-29fe77d396de

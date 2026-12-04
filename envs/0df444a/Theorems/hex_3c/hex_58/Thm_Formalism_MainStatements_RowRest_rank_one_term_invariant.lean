@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_58.Thm_Formalism_MainStatements_RowRest_rank_one_term_invariant
 -- name    : Formalism.MainStatements.RowRest.rank_one_term_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:47:48.17375+00:00
 -- url     : https://prove2.me/theorems/3c585806-e3b7-5df1-99a1-d52889e190ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0e.Thm_GlobalTheory_IndFunctional_apply_one_eq_zero
 -- name    : GlobalTheory.IndFunctional.apply_one_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:20.650662+00:00
 -- url     : https://prove2.me/theorems/580eab5d-74c6-5814-b0e3-6d4e1ed513e3

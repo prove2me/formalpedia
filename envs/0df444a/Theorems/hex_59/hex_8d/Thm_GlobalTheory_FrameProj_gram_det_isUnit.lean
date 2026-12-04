@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_GlobalTheory_FrameProj_gram_det_isUnit
 -- name    : GlobalTheory.FrameProj.gram_det_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:54.257266+00:00
 -- url     : https://prove2.me/theorems/598d6053-571c-53de-9ad5-9e709df771dd

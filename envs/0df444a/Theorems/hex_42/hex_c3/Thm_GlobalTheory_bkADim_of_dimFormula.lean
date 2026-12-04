@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c3.Thm_GlobalTheory_bkADim_of_dimFormula
 -- name    : GlobalTheory.bkADim_of_dimFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:10.784103+00:00
 -- url     : https://prove2.me/theorems/42c38031-fbe3-5cb4-938d-93531fb10861

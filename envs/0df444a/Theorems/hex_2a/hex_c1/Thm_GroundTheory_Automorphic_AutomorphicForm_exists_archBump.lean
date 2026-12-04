@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c1.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_archBump
 -- name    : GroundTheory.Automorphic.AutomorphicForm.exists_archBump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:19.118294+00:00
 -- url     : https://prove2.me/theorems/2ac1b684-4590-533b-bf38-49085daeef52

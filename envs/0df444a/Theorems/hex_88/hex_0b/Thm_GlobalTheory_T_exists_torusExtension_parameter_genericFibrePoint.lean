@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0b.Thm_GlobalTheory_T_exists_torusExtension_parameter_genericFibrePoint
 -- name    : GlobalTheory.T.exists_torusExtension_parameter_genericFibrePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:30:55.91115+00:00
 -- url     : https://prove2.me/theorems/880b18f8-171d-5237-af36-04b4ddc5d110

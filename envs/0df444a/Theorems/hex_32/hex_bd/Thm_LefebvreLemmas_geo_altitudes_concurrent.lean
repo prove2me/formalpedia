@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bd.Thm_LefebvreLemmas_geo_altitudes_concurrent
 -- name    : LefebvreLemmas.geo_altitudes_concurrent
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:58.253545+00:00
 -- url     : https://prove2.me/theorems/32bdd9a7-884f-56f5-a600-38c9a54786e2

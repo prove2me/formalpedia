@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_70.Thm_GlobalTheory_FinAdIdent_Link_det
 -- name    : GlobalTheory.FinAdIdent.Link.det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:51:14.544574+00:00
 -- url     : https://prove2.me/theorems/cc700ffa-237c-5726-adf2-43b6ba931367

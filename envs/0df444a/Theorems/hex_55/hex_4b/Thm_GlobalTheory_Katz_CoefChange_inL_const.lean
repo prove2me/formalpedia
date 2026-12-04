@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4b.Thm_GlobalTheory_Katz_CoefChange_inL_const
 -- name    : GlobalTheory.Katz.CoefChange.inL_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:32:11.433603+00:00
 -- url     : https://prove2.me/theorems/554bdc15-dce2-5365-88d6-85c8089ebfee

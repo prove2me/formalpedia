@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_55.Thm_GlobalTheory_InertHeckeLift_csum_adj
 -- name    : GlobalTheory.InertHeckeLift.csum_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:59.554872+00:00
 -- url     : https://prove2.me/theorems/f155e8c0-8890-5b66-9a55-26b2fbc2d011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_66.Thm_GlobalTheory_FieldBCModel_isBC_rulBC
 -- name    : GlobalTheory.FieldBCModel.isBC_rulBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:40:46.086017+00:00
 -- url     : https://prove2.me/theorems/866669d6-030c-5ce5-96f6-8a094e914ae3

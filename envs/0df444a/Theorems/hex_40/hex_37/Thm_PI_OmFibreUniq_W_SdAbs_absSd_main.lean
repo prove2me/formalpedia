@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_37.Thm_PI_OmFibreUniq_W_SdAbs_absSd_main
 -- name    : PI.OmFibreUniq.W.SdAbs.absSd_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:36:35.137658+00:00
 -- url     : https://prove2.me/theorems/4037eab5-a1d4-4bd2-9ca4-37b442652467

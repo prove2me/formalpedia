@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d1.Thm_GlobalTheory_T_potSemistableParameter_blockSum_eq_directSum
 -- name    : GlobalTheory.T.potSemistableParameter_blockSum_eq_directSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:43:55.197491+00:00
 -- url     : https://prove2.me/theorems/92d173a8-d062-53e0-a78d-6c4f35e75bd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a8.Thm_GlobalTheory_Hk3_HoweDuality_exists_pow_smul_int
 -- name    : GlobalTheory.Hk3.HoweDuality.exists_pow_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:34.632+00:00
 -- url     : https://prove2.me/theorems/36a8ecb0-f787-5d6e-91e9-e62931b74ab0

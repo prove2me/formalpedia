@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0b.Thm_GlobalTheory_MultiplierNorm_weilIs_of_quadLattice
 -- name    : GlobalTheory.MultiplierNorm.weilIs_of_quadLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:17:54.669319+00:00
 -- url     : https://prove2.me/theorems/f40b90c1-14b9-55de-b4cc-1843f9227183

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1a.Thm_Formalism_L2_SG_Pf_ScalKindPf_zeta_core
 -- name    : Formalism.L2.SG.Pf.ScalKindPf.zeta_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:22:05.452574+00:00
 -- url     : https://prove2.me/theorems/941a0415-8e1f-532b-bdba-d05b45ef54fb

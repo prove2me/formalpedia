@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0c.Thm_GlobalTheory_HWL_Rational_exists_succ
 -- name    : GlobalTheory.HWL.Rational.exists_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:12:29.162187+00:00
 -- url     : https://prove2.me/theorems/490c92ee-12b3-5b73-bac2-ab280807e772

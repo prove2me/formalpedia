@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_51.Thm_GlobalTheory_SatExist_exists_satAt
 -- name    : GlobalTheory.SatExist.exists_satAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:36:12.783884+00:00
 -- url     : https://prove2.me/theorems/025103b8-05c8-584a-81b0-7fa6b0b2743b

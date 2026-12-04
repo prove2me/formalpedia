@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_df.Thm_GlobalTheory_RowLaw_good_pairing_mem_max
 -- name    : GlobalTheory.RowLaw.good_pairing_mem_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T06:05:17.972914+00:00
 -- url     : https://prove2.me/theorems/87dffcdf-84c4-4748-b24b-0d27e3fea2c5

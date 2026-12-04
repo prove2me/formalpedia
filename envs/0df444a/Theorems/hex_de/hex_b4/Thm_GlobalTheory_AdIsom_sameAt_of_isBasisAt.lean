@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b4.Thm_GlobalTheory_AdIsom_sameAt_of_isBasisAt
 -- name    : GlobalTheory.AdIsom.sameAt_of_isBasisAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:01:25.981046+00:00
 -- url     : https://prove2.me/theorems/deb4cd8d-6831-529c-bd11-07f0a5132af0

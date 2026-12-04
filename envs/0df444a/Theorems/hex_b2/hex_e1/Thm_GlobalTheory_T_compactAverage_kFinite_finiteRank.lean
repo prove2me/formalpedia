@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e1.Thm_GlobalTheory_T_compactAverage_kFinite_finiteRank
 -- name    : GlobalTheory.T.compactAverage_kFinite_finiteRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:42:51.1971+00:00
 -- url     : https://prove2.me/theorems/b2e128c1-62f6-5eae-a40c-ca703c769f22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_GlobalTheory_BSP_span_eq_ker_theta_of_distinguished
 -- name    : GlobalTheory.BSP.span_eq_ker_theta_of_distinguished
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:50.338873+00:00
 -- url     : https://prove2.me/theorems/81bc2a18-050f-5dc1-a995-e981c80192f1

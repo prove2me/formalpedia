@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_be.Thm_GlobalTheory_ThickenSaturated_core
 -- name    : GlobalTheory.ThickenSaturated.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:26.858481+00:00
 -- url     : https://prove2.me/theorems/b0be08c2-32ac-56e4-a086-8e1cbd90d7a9

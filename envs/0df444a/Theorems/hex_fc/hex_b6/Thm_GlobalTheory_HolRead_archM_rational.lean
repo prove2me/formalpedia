@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b6.Thm_GlobalTheory_HolRead_archM_rational
 -- name    : GlobalTheory.HolRead.archM_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:35.542889+00:00
 -- url     : https://prove2.me/theorems/fcb648f5-0ad7-5d07-af49-fb31fbe43f9a

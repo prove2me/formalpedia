@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_52.Thm_GlobalTheory_T_trace_unitriangularColumnVanishingIdempotent_eq_sum_derivatives
 -- name    : GlobalTheory.T.trace_unitriangularColumnVanishingIdempotent_eq_sum_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:21:44.271165+00:00
 -- url     : https://prove2.me/theorems/24525856-1948-577f-a80a-ca032d0af094

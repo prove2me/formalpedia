@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bf.Thm_GlobalTheory_RootEx_ConjVol_integral_conj_colE
 -- name    : GlobalTheory.RootEx.ConjVol.integral_conj_colE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T19:23:42.83885+00:00
 -- url     : https://prove2.me/theorems/97bfde7f-94f1-46f9-886b-e88e3b090633

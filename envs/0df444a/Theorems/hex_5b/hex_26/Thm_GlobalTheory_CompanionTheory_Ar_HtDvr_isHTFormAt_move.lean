@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_HtDvr_isHTFormAt_move
 -- name    : GlobalTheory.CompanionTheory.Ar.HtDvr.isHTFormAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:18:57.37103+00:00
 -- url     : https://prove2.me/theorems/5b26073e-a573-5fbe-9696-1fee9f541f2f

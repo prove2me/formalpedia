@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_86.Thm_GlobalTheory_PHomCalc_RightAffine_anti_of_concave
 -- name    : GlobalTheory.PHomCalc.RightAffine.anti_of_concave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:18:53.812669+00:00
 -- url     : https://prove2.me/theorems/6486f1b4-3ef2-5f81-a6c2-23dfdce7e56b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_84.Thm_GroundTheory_PAdicHodge_ACris_phi_periodT
 -- name    : GroundTheory.PAdicHodge.ACris.phi_periodT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:20:48.716431+00:00
 -- url     : https://prove2.me/theorems/16847aa3-26c9-4bd4-8598-1617810e91ca

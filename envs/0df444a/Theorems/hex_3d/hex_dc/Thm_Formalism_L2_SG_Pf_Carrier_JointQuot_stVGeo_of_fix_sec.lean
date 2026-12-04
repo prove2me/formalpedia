@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_dc.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_stVGeo_of_fix_sec
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.stVGeo_of_fix_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:39:18.434535+00:00
 -- url     : https://prove2.me/theorems/3ddc7a99-c9eb-548d-8f22-b0691f0b4c05

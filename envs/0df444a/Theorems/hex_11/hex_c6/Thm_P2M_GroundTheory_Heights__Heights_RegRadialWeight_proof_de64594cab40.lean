@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40
 -- name    : P2M_GroundTheory_Heights__Heights_RegRadialWeight_proof_de64594cab40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:48:29.698726+00:00
 -- url     : https://prove2.me/theorems/11c62b38-30a4-57e8-bb0e-ad11d49385a8

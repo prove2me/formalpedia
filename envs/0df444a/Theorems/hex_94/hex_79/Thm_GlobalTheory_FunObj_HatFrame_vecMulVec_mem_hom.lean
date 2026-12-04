@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_GlobalTheory_FunObj_HatFrame_vecMulVec_mem_hom
 -- name    : GlobalTheory.FunObj.HatFrame.vecMulVec_mem_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:42.817704+00:00
 -- url     : https://prove2.me/theorems/9479bb1a-04b2-43bd-95ed-6f9bc0da1fc1

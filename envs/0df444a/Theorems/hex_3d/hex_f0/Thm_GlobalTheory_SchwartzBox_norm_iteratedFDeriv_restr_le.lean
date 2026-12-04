@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f0.Thm_GlobalTheory_SchwartzBox_norm_iteratedFDeriv_restr_le
 -- name    : GlobalTheory.SchwartzBox.norm_iteratedFDeriv_restr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:15:51.287154+00:00
 -- url     : https://prove2.me/theorems/3df0a089-5933-5610-80b6-2607eb089100

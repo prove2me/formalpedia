@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_18.Thm_GlobalTheory_T_siegelFamily_nearbyPeriods_same_component
 -- name    : GlobalTheory.T.siegelFamily_nearbyPeriods_same_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:15.994033+00:00
 -- url     : https://prove2.me/theorems/d318be46-c088-51a7-af0c-54abe94c4562

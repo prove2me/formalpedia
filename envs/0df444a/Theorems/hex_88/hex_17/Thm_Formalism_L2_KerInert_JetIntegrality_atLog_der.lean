@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_17.Thm_Formalism_L2_KerInert_JetIntegrality_atLog_der
 -- name    : Formalism.L2.KerInert.JetIntegrality.atLog_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:45.408907+00:00
 -- url     : https://prove2.me/theorems/8817923d-d2cb-5517-8607-1ca0dda099ee

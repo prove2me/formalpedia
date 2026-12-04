@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fb.Thm_GlobalTheory_GoodProjLift_exists_factor_hmod
 -- name    : GlobalTheory.GoodProjLift.exists_factor_hmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:55.808094+00:00
 -- url     : https://prove2.me/theorems/ccfbbfa6-e383-5891-93d8-5e752be31565

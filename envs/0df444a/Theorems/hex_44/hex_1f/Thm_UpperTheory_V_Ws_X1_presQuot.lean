@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1f.Thm_UpperTheory_V_Ws_X1_presQuot
 -- name    : UpperTheory.V.Ws.X1.presQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:24.452329+00:00
 -- url     : https://prove2.me/theorems/441f40ba-0412-528d-9486-83a7aed944dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e2.Thm_GlobalTheory_LowerHeckeCount_smul_mem_preLat_inv
 -- name    : GlobalTheory.LowerHeckeCount.smul_mem_preLat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:05.958019+00:00
 -- url     : https://prove2.me/theorems/0ce257bb-865d-5185-8760-938b94a70a9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_71.Thm_GlobalTheory_Pst_LogExist_exists_isLogP
 -- name    : GlobalTheory.Pst.LogExist.exists_isLogP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:35:00.393178+00:00
 -- url     : https://prove2.me/theorems/2971f06b-ab60-5413-9ab7-ff14b94351b1

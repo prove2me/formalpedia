@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4a.Thm_GlobalTheory_HoweR_qop_quadratic_on_eigenvector
 -- name    : GlobalTheory.HoweR.qop_quadratic_on_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:48.022486+00:00
 -- url     : https://prove2.me/theorems/5d4ab889-f8c8-57c3-959e-a0495adcacc0

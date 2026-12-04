@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e1.Thm_GlobalTheory_ArcCompare_holArc_agrees
 -- name    : GlobalTheory.ArcCompare.holArc_agrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:05:00.831428+00:00
 -- url     : https://prove2.me/theorems/5ce11ced-7f7c-5e10-b045-4c2f6b36fc80

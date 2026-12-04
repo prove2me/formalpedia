@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7d.Thm_SheetDecomposition_One_const_of_hol
 -- name    : SheetDecomposition.One.const_of_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:58:31.20325+00:00
 -- url     : https://prove2.me/theorems/387d50f1-5a53-5a4b-9b7c-4090a4cd474c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5b.Thm_GlobalTheory_TraceLattice_PinnedAt_tiedAt
 -- name    : GlobalTheory.TraceLattice.PinnedAt.tiedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:36:34.623871+00:00
 -- url     : https://prove2.me/theorems/035b9ea4-8b9c-5b16-96f5-6eadb64b9c36

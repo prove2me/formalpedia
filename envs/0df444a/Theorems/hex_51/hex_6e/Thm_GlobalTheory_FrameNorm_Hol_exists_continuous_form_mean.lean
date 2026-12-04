@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6e.Thm_GlobalTheory_FrameNorm_Hol_exists_continuous_form_mean
 -- name    : GlobalTheory.FrameNorm.Hol.exists_continuous_form_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:44:51.937484+00:00
 -- url     : https://prove2.me/theorems/516e39d7-0454-5d56-b01e-cf7b7cf35f1d

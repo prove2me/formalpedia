@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a2.Thm_GlobalTheory_PsCo_Pc3_ReproPf_gram_injective
 -- name    : GlobalTheory.PsCo.Pc3.ReproPf.gram_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:52.28131+00:00
 -- url     : https://prove2.me/theorems/9ca224ad-905c-58f0-a58b-cc31ef0f5c39

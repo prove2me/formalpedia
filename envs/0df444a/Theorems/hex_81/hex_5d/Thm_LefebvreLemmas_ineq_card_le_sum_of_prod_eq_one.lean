@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5d.Thm_LefebvreLemmas_ineq_card_le_sum_of_prod_eq_one
 -- name    : LefebvreLemmas.ineq_card_le_sum_of_prod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:51.787764+00:00
 -- url     : https://prove2.me/theorems/815d99cf-b687-5b92-aede-cace48fcb4b1

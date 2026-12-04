@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c1.Thm_GlobalTheory_VB_IsVB_pullback
 -- name    : GlobalTheory.VB.IsVB.pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:22.063576+00:00
 -- url     : https://prove2.me/theorems/69c11345-83aa-5c4f-8926-4f2ee33a972d

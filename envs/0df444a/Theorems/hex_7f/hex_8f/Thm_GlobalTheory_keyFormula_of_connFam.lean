@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8f.Thm_GlobalTheory_keyFormula_of_connFam
 -- name    : GlobalTheory.keyFormula_of_connFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:44:00.00084+00:00
 -- url     : https://prove2.me/theorems/7f8f163d-b5ea-5020-bb9b-4deae24f5a51

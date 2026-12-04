@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_26.Thm_LefebvreLemmas_comb_card_powersetCard_filter_mem
 -- name    : LefebvreLemmas.comb_card_powersetCard_filter_mem
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:02.923094+00:00
 -- url     : https://prove2.me/theorems/04261bed-6913-5032-bfca-a5444a35d5ce

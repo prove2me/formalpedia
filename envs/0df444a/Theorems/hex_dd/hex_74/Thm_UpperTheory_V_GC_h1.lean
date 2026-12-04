@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_74.Thm_UpperTheory_V_GC_h1
 -- name    : UpperTheory.V.GC.h1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:44.058995+00:00
 -- url     : https://prove2.me/theorems/dd743044-947d-5b11-a816-baf399d5b982

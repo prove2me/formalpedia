@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c5.Thm_GlobalTheory_OneMapAll_geo_of_isBC
 -- name    : GlobalTheory.OneMapAll.geo_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:43.807428+00:00
 -- url     : https://prove2.me/theorems/24c53a3d-eac0-5539-9341-7111481f102e

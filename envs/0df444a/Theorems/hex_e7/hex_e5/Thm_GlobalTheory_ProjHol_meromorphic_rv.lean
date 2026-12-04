@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e5.Thm_GlobalTheory_ProjHol_meromorphic_rv
 -- name    : GlobalTheory.ProjHol.meromorphic_rv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:38:48.749351+00:00
 -- url     : https://prove2.me/theorems/e7e5ec42-72ad-53ef-9f7b-a1e6b5c12d7f

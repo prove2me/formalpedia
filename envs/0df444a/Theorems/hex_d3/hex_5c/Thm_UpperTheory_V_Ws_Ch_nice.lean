@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5c.Thm_UpperTheory_V_Ws_Ch_nice
 -- name    : UpperTheory.V.Ws.Ch.nice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:15.184657+00:00
 -- url     : https://prove2.me/theorems/d35c21c3-c8a7-56ed-b3ca-8374b1a6a412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9b.Thm_LefebvreLemmas_comb_two_mul_sum_choose_lt_add_central
 -- name    : LefebvreLemmas.comb_two_mul_sum_choose_lt_add_central
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:32:02.976554+00:00
 -- url     : https://prove2.me/theorems/c39ba4ea-1de8-5859-8ead-74418999a57c

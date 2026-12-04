@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_61.Thm_GlobalTheory_OneFunctional_finrank_invFun_branch
 -- name    : GlobalTheory.OneFunctional.finrank_invFun_branch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:23.573161+00:00
 -- url     : https://prove2.me/theorems/756121ea-f1d2-5131-96af-90618ad47992

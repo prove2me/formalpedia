@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_55.Thm_GlobalTheory_T_hermitianDatum_eq_of_same_lattice
 -- name    : GlobalTheory.T.hermitianDatum_eq_of_same_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:04:20.141225+00:00
 -- url     : https://prove2.me/theorems/d355cc24-c72a-514d-b7b5-27df75f69bf8

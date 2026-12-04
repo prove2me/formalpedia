@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a1.Thm_UpperTheory_V_Loc_prC
 -- name    : UpperTheory.V.Loc.prC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:34:24.09142+00:00
 -- url     : https://prove2.me/theorems/fda1a01c-a1fe-5bcd-998b-baedd132f3fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_GlobalTheory_OneFunctional_iso_dual_dual
 -- name    : GlobalTheory.OneFunctional.iso_dual_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:12:07.018227+00:00
 -- url     : https://prove2.me/theorems/efb42e04-42c4-5378-a2ac-126d7f30cf1c

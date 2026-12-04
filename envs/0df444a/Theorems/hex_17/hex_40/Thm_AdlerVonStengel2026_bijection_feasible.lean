@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_40.Thm_AdlerVonStengel2026_bijection_feasible
 -- name    : AdlerVonStengel2026.bijection_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:39:51.124127+00:00
 -- url     : https://prove2.me/theorems/17405bdd-16cc-5e38-939c-ae01db764975

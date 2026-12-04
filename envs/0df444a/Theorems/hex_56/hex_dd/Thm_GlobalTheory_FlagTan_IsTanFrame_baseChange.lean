@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_dd.Thm_GlobalTheory_FlagTan_IsTanFrame_baseChange
 -- name    : GlobalTheory.FlagTan.IsTanFrame.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:24.583915+00:00
 -- url     : https://prove2.me/theorems/56dd4201-463a-5399-83d4-4274579a6bae

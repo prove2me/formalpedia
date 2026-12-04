@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5c.Thm_UpperTheory_V_TR_Cen_commute_Zalg_act
 -- name    : UpperTheory.V.TR.Cen.commute_Zalg_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:19:02.91679+00:00
 -- url     : https://prove2.me/theorems/485cc8b3-c447-5954-932b-2df55ee69dea

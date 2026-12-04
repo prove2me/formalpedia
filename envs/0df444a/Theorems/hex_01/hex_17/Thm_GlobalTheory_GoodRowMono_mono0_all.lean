@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_17.Thm_GlobalTheory_GoodRowMono_mono0_all
 -- name    : GlobalTheory.GoodRowMono.mono0_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:07.234954+00:00
 -- url     : https://prove2.me/theorems/01173fec-5617-5a39-ad19-7f72542674c6

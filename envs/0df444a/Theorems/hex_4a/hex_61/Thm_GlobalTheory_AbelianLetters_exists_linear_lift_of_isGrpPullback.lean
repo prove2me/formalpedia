@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_61.Thm_GlobalTheory_AbelianLetters_exists_linear_lift_of_isGrpPullback
 -- name    : GlobalTheory.AbelianLetters.exists_linear_lift_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:29:39.583989+00:00
 -- url     : https://prove2.me/theorems/4a617a2d-525e-51b4-97de-000bdfe25ab2

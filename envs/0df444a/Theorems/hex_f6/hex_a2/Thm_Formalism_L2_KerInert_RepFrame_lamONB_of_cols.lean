@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a2.Thm_Formalism_L2_KerInert_RepFrame_lamONB_of_cols
 -- name    : Formalism.L2.KerInert.RepFrame.lamONB_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:29.989487+00:00
 -- url     : https://prove2.me/theorems/f6a28c54-b249-57c4-95ed-9bb3f989be4f

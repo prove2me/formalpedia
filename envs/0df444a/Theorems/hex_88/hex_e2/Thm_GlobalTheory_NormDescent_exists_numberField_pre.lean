@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e2.Thm_GlobalTheory_NormDescent_exists_numberField_pre
 -- name    : GlobalTheory.NormDescent.exists_numberField_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:04.187625+00:00
 -- url     : https://prove2.me/theorems/88e28441-bd4d-5be5-94c3-3aabda811836

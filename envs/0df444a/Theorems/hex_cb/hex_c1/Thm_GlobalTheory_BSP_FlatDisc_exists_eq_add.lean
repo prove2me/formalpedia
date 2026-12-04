@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c1.Thm_GlobalTheory_BSP_FlatDisc_exists_eq_add
 -- name    : GlobalTheory.BSP.FlatDisc.exists_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:09.528489+00:00
 -- url     : https://prove2.me/theorems/cbc1ea40-e8d2-5923-a055-c6ff369bd0f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_97.Thm_Formalism_L2_SG_Pf_theoremB_generic_final
 -- name    : Formalism.L2.SG.Pf.theoremB_generic_final
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:35:35.995657+00:00
 -- url     : https://prove2.me/theorems/b197f997-617c-51e0-8a7a-77365046d17d

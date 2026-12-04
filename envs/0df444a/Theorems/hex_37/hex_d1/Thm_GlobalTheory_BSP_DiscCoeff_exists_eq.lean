@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d1.Thm_GlobalTheory_BSP_DiscCoeff_exists_eq
 -- name    : GlobalTheory.BSP.DiscCoeff.exists_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:04.605916+00:00
 -- url     : https://prove2.me/theorems/37d1c406-82d4-5dd2-965e-14701f4459e3

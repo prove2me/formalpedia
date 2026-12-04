@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6e.Thm_GlobalTheory_ZH_TestVal_hyps
 -- name    : GlobalTheory.ZH.TestVal.hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:19:56.954265+00:00
 -- url     : https://prove2.me/theorems/736eefd2-ce4e-554a-9990-3e13c9db6ea6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_aa.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_q_pow_inImg
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.q_pow_inImg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:17:24.936821+00:00
 -- url     : https://prove2.me/theorems/abaa2d5c-0a0c-43db-b9b1-57180abe7848

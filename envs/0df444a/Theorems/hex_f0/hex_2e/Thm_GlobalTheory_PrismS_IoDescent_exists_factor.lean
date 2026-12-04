@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2e.Thm_GlobalTheory_PrismS_IoDescent_exists_factor
 -- name    : GlobalTheory.PrismS.IoDescent.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:55:30.822569+00:00
 -- url     : https://prove2.me/theorems/f02e6bc1-e560-5e61-a33d-b6d425d596be

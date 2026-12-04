@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_OntoChain_onOf_leaves
 -- name    : GlobalTheory.OntoChain.onOf_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:05:32.683916+00:00
 -- url     : https://prove2.me/theorems/52739a96-44e1-5870-9777-c8f44580b96c

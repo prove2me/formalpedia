@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_00.Thm_GlobalTheory_Hk3_HoweG_dualA_conj_mulVec
 -- name    : GlobalTheory.Hk3.HoweG.dualA_conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:12.038343+00:00
 -- url     : https://prove2.me/theorems/4a0098bb-7923-51b5-8803-34c912347555

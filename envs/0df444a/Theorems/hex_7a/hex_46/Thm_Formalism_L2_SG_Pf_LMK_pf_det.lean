@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_46.Thm_Formalism_L2_SG_Pf_LMK_pf_det
 -- name    : Formalism.L2.SG.Pf.LMK.pf_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:29:01.960101+00:00
 -- url     : https://prove2.me/theorems/7a461e44-44cb-5630-9c09-a649c220cc06

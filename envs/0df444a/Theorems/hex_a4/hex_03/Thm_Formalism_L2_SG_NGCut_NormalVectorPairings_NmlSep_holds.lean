@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_03.Thm_Formalism_L2_SG_NGCut_NormalVectorPairings_NmlSep_holds
 -- name    : Formalism.L2.SG.NGCut.NormalVectorPairings.NmlSep_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:36:50.563675+00:00
 -- url     : https://prove2.me/theorems/a4035e52-1a41-51d4-a144-19f0d3a69da2

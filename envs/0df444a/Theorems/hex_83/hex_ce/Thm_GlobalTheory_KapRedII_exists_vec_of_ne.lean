@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ce.Thm_GlobalTheory_KapRedII_exists_vec_of_ne
 -- name    : GlobalTheory.KapRedII.exists_vec_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:22.115589+00:00
 -- url     : https://prove2.me/theorems/83ce82f5-24f8-5ded-8370-20430d1de518

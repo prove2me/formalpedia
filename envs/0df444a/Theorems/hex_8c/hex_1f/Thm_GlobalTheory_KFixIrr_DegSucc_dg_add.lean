@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1f.Thm_GlobalTheory_KFixIrr_DegSucc_dg_add
 -- name    : GlobalTheory.KFixIrr.DegSucc.dg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:39.934944+00:00
 -- url     : https://prove2.me/theorems/8c1f966d-7e20-4143-9eb8-c755e2afb3b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a9.Thm_GlobalTheory_GKLie_gAct_conj_glRel
 -- name    : GlobalTheory.GKLie.gAct_conj_glRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:05:44.118638+00:00
 -- url     : https://prove2.me/theorems/c8a931b8-4e06-524f-ad85-89f76c80d88e

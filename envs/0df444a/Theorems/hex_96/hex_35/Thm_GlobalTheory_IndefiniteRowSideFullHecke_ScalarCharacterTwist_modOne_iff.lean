@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_35.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScalarCharacterTwist_modOne_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScalarCharacterTwist.modOne_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:59.475623+00:00
 -- url     : https://prove2.me/theorems/96351845-96cb-5642-93f4-2ca7efa90dfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_HeckeScalarSph_tN_scalar
 -- name    : GlobalTheory.HeckeScalarSph.tN_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:53:19.206182+00:00
 -- url     : https://prove2.me/theorems/2fea959a-ac90-52c1-a17f-6f33aa8320ea

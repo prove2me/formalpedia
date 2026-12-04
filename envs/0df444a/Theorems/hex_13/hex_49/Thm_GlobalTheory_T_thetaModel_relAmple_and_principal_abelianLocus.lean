@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_49.Thm_GlobalTheory_T_thetaModel_relAmple_and_principal_abelianLocus
 -- name    : GlobalTheory.T.thetaModel_relAmple_and_principal_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:30:58.515831+00:00
 -- url     : https://prove2.me/theorems/13499cfb-1808-50a5-bb78-3b076832d1e6

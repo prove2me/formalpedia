@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d9.Thm_GlobalTheory_T_mvE_empty_of_mvE_nonempty
 -- name    : GlobalTheory.T.mvE_empty_of_mvE_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:29:57.766686+00:00
 -- url     : https://prove2.me/theorems/40d93fdc-2a38-5b1c-a613-61d19b5b0d0e

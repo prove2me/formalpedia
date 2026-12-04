@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_89.Thm_GlobalTheory_PSer_Laws_gam_nonneg
 -- name    : GlobalTheory.PSer.Laws.gam_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:39.858583+00:00
 -- url     : https://prove2.me/theorems/9189e183-d0a9-53bd-8f79-376caa6cc4c2

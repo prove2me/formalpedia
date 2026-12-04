@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_40.Thm_Formalism_L2_KerInert_RepFrame_mAt_mul_right
 -- name    : Formalism.L2.KerInert.RepFrame.mAt_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:03:04.045843+00:00
 -- url     : https://prove2.me/theorems/0f40caa3-62a3-503e-a628-9aee9a3172d8

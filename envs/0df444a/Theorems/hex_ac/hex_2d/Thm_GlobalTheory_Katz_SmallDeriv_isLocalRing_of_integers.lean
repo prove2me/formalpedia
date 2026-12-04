@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2d.Thm_GlobalTheory_Katz_SmallDeriv_isLocalRing_of_integers
 -- name    : GlobalTheory.Katz.SmallDeriv.isLocalRing_of_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:05.078582+00:00
 -- url     : https://prove2.me/theorems/ac2db999-9112-5522-a7d7-c3a8f789fe9b

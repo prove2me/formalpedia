@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f5.Thm_GlobalTheory_LamT_LocGen_isLieComb_cast
 -- name    : GlobalTheory.LamT.LocGen.isLieComb_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:06.720662+00:00
 -- url     : https://prove2.me/theorems/79f51813-2965-5a9d-95c1-c627df4f4a51

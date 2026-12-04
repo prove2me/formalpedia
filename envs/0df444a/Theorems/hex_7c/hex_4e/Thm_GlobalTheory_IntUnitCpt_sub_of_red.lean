@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_GlobalTheory_IntUnitCpt_sub_of_red
 -- name    : GlobalTheory.IntUnitCpt.sub_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:56.123246+00:00
 -- url     : https://prove2.me/theorems/7c4e6c3f-afc8-5623-8211-81c694cbf5ea

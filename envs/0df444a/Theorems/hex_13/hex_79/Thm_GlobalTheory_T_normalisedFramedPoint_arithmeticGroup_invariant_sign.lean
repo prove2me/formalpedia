@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_79.Thm_GlobalTheory_T_normalisedFramedPoint_arithmeticGroup_invariant_sign
 -- name    : GlobalTheory.T.normalisedFramedPoint_arithmeticGroup_invariant_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:02:16.225487+00:00
 -- url     : https://prove2.me/theorems/1379ec28-bb85-5560-ab7d-5ff62f9d32d8

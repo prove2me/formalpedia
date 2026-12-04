@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_dd.Thm_ChachaPolyBoringssl_internalOkAll_thread_local_init
 -- name    : ChachaPolyBoringssl.internalOkAll_thread_local_init
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T02:13:00.581206+00:00
 -- url     : https://prove2.me/theorems/4adde12b-b82d-5d4b-9d9c-ee88a0d6ed0f

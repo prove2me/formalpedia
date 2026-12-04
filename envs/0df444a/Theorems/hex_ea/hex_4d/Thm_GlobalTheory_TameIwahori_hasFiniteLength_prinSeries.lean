@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4d.Thm_GlobalTheory_TameIwahori_hasFiniteLength_prinSeries
 -- name    : GlobalTheory.TameIwahori.hasFiniteLength_prinSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:43:03.507989+00:00
 -- url     : https://prove2.me/theorems/ea4d919a-d151-5592-8a17-e79c2d97d0ea

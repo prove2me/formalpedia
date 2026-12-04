@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_54.Thm_GlobalTheory_HWL_MatDecompl_isUnit_one_add_RW
 -- name    : GlobalTheory.HWL.MatDecompl.isUnit_one_add_RW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:09:24.354681+00:00
 -- url     : https://prove2.me/theorems/6054a549-484b-5202-8ae9-75bfcf733532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9d.Thm_GlobalTheory_IndChain_SuppStep_isUnram_of_supp
 -- name    : GlobalTheory.IndChain.SuppStep.isUnram_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:25.130057+00:00
 -- url     : https://prove2.me/theorems/5a9d3bbe-99d3-5cb6-ad3f-0871f3586c15

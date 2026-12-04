@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_23.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_hasFDerivAt_exponential_character
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.hasFDerivAt_exponential_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:26.74288+00:00
 -- url     : https://prove2.me/theorems/61238a55-cfc8-5648-949a-aee2fcd75054

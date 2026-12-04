@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_05.Thm_GlobalTheory_IntegralPull_exists_index
 -- name    : GlobalTheory.IntegralPull.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:06.51348+00:00
 -- url     : https://prove2.me/theorems/bc05a809-2a17-596e-987a-417a1e5906f9

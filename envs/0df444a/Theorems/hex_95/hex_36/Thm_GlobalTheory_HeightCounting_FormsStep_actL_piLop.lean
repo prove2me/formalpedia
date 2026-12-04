@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_36.Thm_GlobalTheory_HeightCounting_FormsStep_actL_piLop
 -- name    : GlobalTheory.HeightCounting.FormsStep.actL_piLop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:45:56.507326+00:00
 -- url     : https://prove2.me/theorems/953627e2-44be-5193-8644-dd43fd2505e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_39.Thm_GlobalTheory_Mem_Col2_PerConj_petersson_apply
 -- name    : GlobalTheory.Mem.Col2.PerConj.petersson_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:18:49.301663+00:00
 -- url     : https://prove2.me/theorems/9a39950c-7cdf-5929-bbf1-600bba5fd430

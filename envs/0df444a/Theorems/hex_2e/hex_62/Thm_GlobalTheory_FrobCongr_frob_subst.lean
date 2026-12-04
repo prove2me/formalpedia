@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_62.Thm_GlobalTheory_FrobCongr_frob_subst
 -- name    : GlobalTheory.FrobCongr.frob_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:00.663018+00:00
 -- url     : https://prove2.me/theorems/2e625a04-232e-5c81-abda-672709d1db28

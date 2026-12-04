@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_16.Thm_GlobalTheory_IdeleNinety_fixed_baseChange
 -- name    : GlobalTheory.IdeleNinety.fixed_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:11.637589+00:00
 -- url     : https://prove2.me/theorems/f9167ab3-dca7-53a7-bbce-41f1715aeb99

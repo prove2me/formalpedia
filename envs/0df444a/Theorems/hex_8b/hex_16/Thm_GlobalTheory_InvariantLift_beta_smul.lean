@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_16.Thm_GlobalTheory_InvariantLift_beta_smul
 -- name    : GlobalTheory.InvariantLift.beta_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:51.384424+00:00
 -- url     : https://prove2.me/theorems/8b169646-69df-5331-b605-e71bca641222

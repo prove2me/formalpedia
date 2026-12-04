@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bf.Thm_GlobalTheory_PMon_ResR_resGL_mul_inv_map
 -- name    : GlobalTheory.PMon.ResR.resGL_mul_inv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:24:41.5146+00:00
 -- url     : https://prove2.me/theorems/77bfb090-5fcb-5ed9-81d1-1d29965b4daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_89.Thm_GlobalTheory_FrameProj_baseChangeAt_proj
 -- name    : GlobalTheory.FrameProj.baseChangeAt_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:40.753254+00:00
 -- url     : https://prove2.me/theorems/3b893357-1766-56c0-8483-5f5929bbfb5c

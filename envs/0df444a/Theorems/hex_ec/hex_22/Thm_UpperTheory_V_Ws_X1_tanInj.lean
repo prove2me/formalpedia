@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_22.Thm_UpperTheory_V_Ws_X1_tanInj
 -- name    : UpperTheory.V.Ws.X1.tanInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:29:44.263483+00:00
 -- url     : https://prove2.me/theorems/ec224af4-63e1-570d-b0b0-5f8f1e5c89bc

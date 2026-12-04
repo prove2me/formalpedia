@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b9.Thm_GlobalTheory_NL_SatPhiSpan_basisDD_apply
 -- name    : GlobalTheory.NL.SatPhiSpan.basisDD_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:20:53.576118+00:00
 -- url     : https://prove2.me/theorems/b7b90ad6-c74b-5b4e-a899-58b8154d5650

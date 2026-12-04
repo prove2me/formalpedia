@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a8.Thm_GlobalTheory_T_exists_section_values_formalThetaSum
 -- name    : GlobalTheory.T.exists_section_values_formalThetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:39:21.488157+00:00
 -- url     : https://prove2.me/theorems/b4a83d52-d2c0-593c-8877-482553b7028b

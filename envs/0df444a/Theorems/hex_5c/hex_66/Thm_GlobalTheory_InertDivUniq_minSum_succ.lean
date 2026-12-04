@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_66.Thm_GlobalTheory_InertDivUniq_minSum_succ
 -- name    : GlobalTheory.InertDivUniq.minSum_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:29.511653+00:00
 -- url     : https://prove2.me/theorems/5c66f4e9-ec19-50d5-9635-a38a505be625

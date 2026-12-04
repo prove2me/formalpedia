@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d4.Thm_GlobalTheory_OneMapRef_Lift_sign_calc
 -- name    : GlobalTheory.OneMapRef.Lift.sign_calc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:04.165561+00:00
 -- url     : https://prove2.me/theorems/87d4f345-35eb-5f8c-8a1e-9fa46a1d8201

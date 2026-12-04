@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a2.Thm_LefebvreLemmas_ineq_one_add_inv_pow_bounds
 -- name    : LefebvreLemmas.ineq_one_add_inv_pow_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:35:02.889069+00:00
 -- url     : https://prove2.me/theorems/f1a29338-1632-5f61-9d92-03a5d84ce0d6

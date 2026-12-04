@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_19.Thm_GlobalTheory_ArcUnique_eq_of_hasArcData
 -- name    : GlobalTheory.ArcUnique.eq_of_hasArcData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:03:11.35724+00:00
 -- url     : https://prove2.me/theorems/0719e117-f188-567e-a3d3-6e91d6c8701b

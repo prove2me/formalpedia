@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_79.Thm_GlobalTheory_InertInvar_loc_mem_KU
 -- name    : GlobalTheory.InertInvar.loc_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:38.963583+00:00
 -- url     : https://prove2.me/theorems/8379deaf-a9da-59c4-a1ba-2242dd41e618

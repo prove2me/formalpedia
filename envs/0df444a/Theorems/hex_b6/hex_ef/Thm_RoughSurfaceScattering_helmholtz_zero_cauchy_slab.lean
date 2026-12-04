@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ef.Thm_RoughSurfaceScattering_helmholtz_zero_cauchy_slab
 -- name    : RoughSurfaceScattering.helmholtz_zero_cauchy_slab
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:58:04.961718+00:00
 -- url     : https://prove2.me/theorems/b6efd8ef-e144-5af2-9805-c7445d18d00f

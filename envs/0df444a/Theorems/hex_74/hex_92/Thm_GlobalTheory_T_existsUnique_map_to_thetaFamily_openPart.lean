@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_92.Thm_GlobalTheory_T_existsUnique_map_to_thetaFamily_openPart
 -- name    : GlobalTheory.T.existsUnique_map_to_thetaFamily_openPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:20:10.786152+00:00
 -- url     : https://prove2.me/theorems/74920d5b-86f4-5cc1-917b-2f6c50d164bc

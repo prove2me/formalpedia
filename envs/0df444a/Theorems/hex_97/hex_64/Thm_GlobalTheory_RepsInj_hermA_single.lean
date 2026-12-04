@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_64.Thm_GlobalTheory_RepsInj_hermA_single
 -- name    : GlobalTheory.RepsInj.hermA_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:35.893662+00:00
 -- url     : https://prove2.me/theorems/9764c160-f3a1-547e-9bcc-dbd011d39214

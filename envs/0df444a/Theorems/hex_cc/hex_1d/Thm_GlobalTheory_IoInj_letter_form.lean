@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1d.Thm_GlobalTheory_IoInj_letter_form
 -- name    : GlobalTheory.IoInj.letter_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:26.701986+00:00
 -- url     : https://prove2.me/theorems/cc1d0168-ce52-55bb-801e-3c589411679f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9b.Thm_GlobalTheory_PMon_ResIndep_resS_smul
 -- name    : GlobalTheory.PMon.ResIndep.resS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:48:23.563577+00:00
 -- url     : https://prove2.me/theorems/b79bbf7d-21e1-5cd1-8da6-cdb70bdba9ed

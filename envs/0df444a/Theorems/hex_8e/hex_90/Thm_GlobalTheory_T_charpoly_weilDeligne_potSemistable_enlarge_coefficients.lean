@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_90.Thm_GlobalTheory_T_charpoly_weilDeligne_potSemistable_enlarge_coefficients
 -- name    : GlobalTheory.T.charpoly_weilDeligne_potSemistable_enlarge_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:10.938707+00:00
 -- url     : https://prove2.me/theorems/8e90f34f-000d-55f2-9f6b-673d81614f5d

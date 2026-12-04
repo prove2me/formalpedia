@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_77.Thm_GlobalTheory_LatSplit_genSet_props
 -- name    : GlobalTheory.LatSplit.genSet_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:35.502168+00:00
 -- url     : https://prove2.me/theorems/ac77d112-f4ab-5acc-93b0-88eba320b52c

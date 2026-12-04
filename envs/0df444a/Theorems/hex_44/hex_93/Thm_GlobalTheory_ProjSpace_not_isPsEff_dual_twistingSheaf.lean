@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_93.Thm_GlobalTheory_ProjSpace_not_isPsEff_dual_twistingSheaf
 -- name    : GlobalTheory.ProjSpace.not_isPsEff_dual_twistingSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:22.451728+00:00
 -- url     : https://prove2.me/theorems/44934b0b-f312-5fe3-8404-00df2e5b142a

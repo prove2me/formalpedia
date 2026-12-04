@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e9.Thm_GlobalTheory_QuotGlue_finite_flat_surjective
 -- name    : GlobalTheory.QuotGlue.finite_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:33:39.526771+00:00
 -- url     : https://prove2.me/theorems/60e9db74-d6cb-5ecb-8740-054612af4b30

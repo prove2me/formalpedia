@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_P2M_GlobalTheory_CompanionTheory_BZDerivJac_isSubquotient_twist__96ba644d0380
 -- name    : P2M_GlobalTheory_CompanionTheory_BZDerivJac_isSubquotient_twist__96ba644d0380
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:10.305608+00:00
 -- url     : https://prove2.me/theorems/967a7b06-c158-5ba0-86b8-190f828831dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_88.Thm_GlobalTheory_PowUnif_maps_box_val
 -- name    : GlobalTheory.PowUnif.maps_box_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:10.262802+00:00
 -- url     : https://prove2.me/theorems/fd881b5c-3d03-59ae-9328-83b32910a533

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_62.Thm_GlobalTheory_CompanionTheory_CrisDP_wn_isDPMorphism
 -- name    : GlobalTheory.CompanionTheory.CrisDP.wn_isDPMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:01.53971+00:00
 -- url     : https://prove2.me/theorems/e5624492-06ad-52e9-8ebb-f995b1bdddef

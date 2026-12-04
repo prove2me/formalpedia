@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ce.Thm_GlobalTheory_CoreTrace_pow_eq_one_of_coprime
 -- name    : GlobalTheory.CoreTrace.pow_eq_one_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:32:21.487656+00:00
 -- url     : https://prove2.me/theorems/4fce5eb5-af52-5853-b351-b498d257d57e

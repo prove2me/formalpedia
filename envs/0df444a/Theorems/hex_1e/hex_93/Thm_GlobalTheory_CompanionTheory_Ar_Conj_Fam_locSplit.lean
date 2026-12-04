@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_Conj_Fam_locSplit
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.Fam.locSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:48:25.279943+00:00
 -- url     : https://prove2.me/theorems/1e93c4b7-b651-5661-8271-3b31875ba2fb

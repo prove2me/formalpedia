@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a2.Thm_GlobalTheory_MoverGlue_map_smul_ringHom
 -- name    : GlobalTheory.MoverGlue.map_smul_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:22.655842+00:00
 -- url     : https://prove2.me/theorems/74a211ad-d6d3-5ded-ada1-e2b12bc9acf0

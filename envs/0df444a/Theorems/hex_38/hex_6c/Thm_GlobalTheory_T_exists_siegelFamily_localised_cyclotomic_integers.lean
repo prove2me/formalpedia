@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6c.Thm_GlobalTheory_T_exists_siegelFamily_localised_cyclotomic_integers
 -- name    : GlobalTheory.T.exists_siegelFamily_localised_cyclotomic_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:15.998293+00:00
 -- url     : https://prove2.me/theorems/386ca4ed-c833-5866-8394-4c7ec0abce68

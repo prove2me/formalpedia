@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_95.Thm_LefebvreLemmas_nt_pow_four_add_four_pow_not_prime
 -- name    : LefebvreLemmas.nt_pow_four_add_four_pow_not_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T06:48:51.667252+00:00
 -- url     : https://prove2.me/theorems/929552c5-b5c1-5079-8cac-949c7230fe70

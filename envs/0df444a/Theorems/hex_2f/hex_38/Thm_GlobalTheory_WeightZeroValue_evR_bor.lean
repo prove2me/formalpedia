@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_38.Thm_GlobalTheory_WeightZeroValue_evR_bor
 -- name    : GlobalTheory.WeightZeroValue.evR_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:55:52.079067+00:00
 -- url     : https://prove2.me/theorems/2f3821e5-175e-5b78-85f8-d94c7bcbc28a

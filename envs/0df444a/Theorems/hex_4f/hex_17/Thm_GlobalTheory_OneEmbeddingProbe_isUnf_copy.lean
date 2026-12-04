@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_17.Thm_GlobalTheory_OneEmbeddingProbe_isUnf_copy
 -- name    : GlobalTheory.OneEmbeddingProbe.isUnf_copy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:21:37.602822+00:00
 -- url     : https://prove2.me/theorems/4f173947-2964-5d72-9636-acf69765aa64

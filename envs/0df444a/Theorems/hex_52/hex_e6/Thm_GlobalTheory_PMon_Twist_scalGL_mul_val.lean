@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e6.Thm_GlobalTheory_PMon_Twist_scalGL_mul_val
 -- name    : GlobalTheory.PMon.Twist.scalGL_mul_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:53:34.073905+00:00
 -- url     : https://prove2.me/theorems/52e642d7-1750-5d06-8746-450b2d366ae3

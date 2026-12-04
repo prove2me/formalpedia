@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_97.Thm_GlobalTheory_SplitHecke_nKer_eq_sum
 -- name    : GlobalTheory.SplitHecke.nKer_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:49:29.464645+00:00
 -- url     : https://prove2.me/theorems/ed971bb5-e8c2-50eb-9fa5-969eb6aa8084

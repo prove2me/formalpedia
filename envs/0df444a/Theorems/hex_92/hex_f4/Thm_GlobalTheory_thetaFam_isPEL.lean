@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f4.Thm_GlobalTheory_thetaFam_isPEL
 -- name    : GlobalTheory.thetaFam_isPEL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:02.002872+00:00
 -- url     : https://prove2.me/theorems/92f41381-1158-5ece-9339-a738411db79a

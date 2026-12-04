@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_83.Thm_GlobalTheory_LinUnit_nabs_inv
 -- name    : GlobalTheory.LinUnit.nabs_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:34.943849+00:00
 -- url     : https://prove2.me/theorems/6083fc53-d924-53e9-9613-ebc15591441a

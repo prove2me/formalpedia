@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_Formalism_L2_SG_Pf_LMK_isPull_pullS
 -- name    : Formalism.L2.SG.Pf.LMK.isPull_pullS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:28:29.110484+00:00
 -- url     : https://prove2.me/theorems/bd16812e-5fc2-5081-87dc-044e388f6346

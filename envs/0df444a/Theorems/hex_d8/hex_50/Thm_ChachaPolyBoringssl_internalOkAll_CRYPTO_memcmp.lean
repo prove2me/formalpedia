@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_50.Thm_ChachaPolyBoringssl_internalOkAll_CRYPTO_memcmp
 -- name    : ChachaPolyBoringssl.internalOkAll_CRYPTO_memcmp
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-04T01:51:06.224493+00:00
 -- url     : https://prove2.me/theorems/d8506619-f0e3-5971-ac41-cf1801311b45

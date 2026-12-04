@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d8.Thm_LefebvreLemmas_alg_prime_three_mod_four_dvd_sum_sq
 -- name    : LefebvreLemmas.alg_prime_three_mod_four_dvd_sum_sq
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-04T07:33:28.784656+00:00
 -- url     : https://prove2.me/theorems/c2d85159-fac5-5ea5-a27e-8f71c474ddd5

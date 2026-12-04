@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_GlobalTheory_HL_GCoordEx_split_fin
 -- name    : GlobalTheory.HL.GCoordEx.split_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:09:34.975074+00:00
 -- url     : https://prove2.me/theorems/0605ab3b-33da-5f57-a1f5-253662890721

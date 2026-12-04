@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e6.Thm_GlobalTheory_CompanionTheory_BZPhiPG_Onto_exists_local
 -- name    : GlobalTheory.CompanionTheory.BZPhiPG.Onto.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:40:54.826864+00:00
 -- url     : https://prove2.me/theorems/4be61925-f58e-525a-8738-ae89a7f35a6c

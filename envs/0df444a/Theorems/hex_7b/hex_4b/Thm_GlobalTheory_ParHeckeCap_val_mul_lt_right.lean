@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4b.Thm_GlobalTheory_ParHeckeCap_val_mul_lt_right
 -- name    : GlobalTheory.ParHeckeCap.val_mul_lt_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:42:15.759483+00:00
 -- url     : https://prove2.me/theorems/7b4b0bb6-78c2-5765-9922-83056b8e7d13

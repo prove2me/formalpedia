@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_35.Thm_GlobalTheory_UT_PrimPull_prim_of_coefPull
 -- name    : GlobalTheory.UT.PrimPull.prim_of_coefPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:21.648155+00:00
 -- url     : https://prove2.me/theorems/6a353d14-b126-5c91-841b-0e28f5c26e6d

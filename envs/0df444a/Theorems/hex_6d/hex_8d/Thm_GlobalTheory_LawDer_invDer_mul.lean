@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8d.Thm_GlobalTheory_LawDer_invDer_mul
 -- name    : GlobalTheory.LawDer.invDer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:03:58.458086+00:00
 -- url     : https://prove2.me/theorems/6d8d97fc-2ef8-5b4d-99f5-c60ad2f6b6fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_UpperTheory_V_Ws_Lat_noNeg
 -- name    : UpperTheory.V.Ws.Lat.noNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:28:19.08068+00:00
 -- url     : https://prove2.me/theorems/89dc649a-b5bc-5483-8b1b-f8dbf2e383ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f4.Thm_GlobalTheory_UPel_exists_datum_good_obj
 -- name    : GlobalTheory.UPel.exists_datum_good_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T19:48:58.642999+00:00
 -- url     : https://prove2.me/theorems/35f42685-457a-57ff-9474-94c16ad5d1f9

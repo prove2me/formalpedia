@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_59.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatB_inv_up
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatB.inv_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:14.682973+00:00
 -- url     : https://prove2.me/theorems/a0591ef9-1d73-5f60-a28e-cc3a16daac35

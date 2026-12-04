@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_47.Thm_Formalism_L2_SG_Pf_Carrier_JointQuot_ooQuot_chart
 -- name    : Formalism.L2.SG.Pf.Carrier.JointQuot.ooQuot_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:29:45.92648+00:00
 -- url     : https://prove2.me/theorems/60470e25-0908-5e80-a63c-b617382bf075

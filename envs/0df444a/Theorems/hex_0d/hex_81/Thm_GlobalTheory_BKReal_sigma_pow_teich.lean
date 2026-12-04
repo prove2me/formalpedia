@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_GlobalTheory_BKReal_sigma_pow_teich
 -- name    : GlobalTheory.BKReal.sigma_pow_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:35:08.298204+00:00
 -- url     : https://prove2.me/theorems/0d81d1f5-75a5-5e32-8587-0a92c724be8b

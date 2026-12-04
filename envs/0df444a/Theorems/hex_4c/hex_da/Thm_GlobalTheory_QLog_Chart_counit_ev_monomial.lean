@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_GlobalTheory_QLog_Chart_counit_ev_monomial
 -- name    : GlobalTheory.QLog.Chart.counit_ev_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:12.66102+00:00
 -- url     : https://prove2.me/theorems/4cdae927-5b20-5603-92b1-45fefdcbfb57

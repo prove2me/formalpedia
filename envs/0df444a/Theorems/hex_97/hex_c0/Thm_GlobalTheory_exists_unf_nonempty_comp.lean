@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c0.Thm_GlobalTheory_exists_unf_nonempty_comp
 -- name    : GlobalTheory.exists_unf_nonempty_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:39:08.395821+00:00
 -- url     : https://prove2.me/theorems/97c02bc2-73b9-5044-8bde-77dcc2c803fb

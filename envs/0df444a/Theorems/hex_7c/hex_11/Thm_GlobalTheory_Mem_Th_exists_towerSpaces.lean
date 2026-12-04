@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_11.Thm_GlobalTheory_Mem_Th_exists_towerSpaces
 -- name    : GlobalTheory.Mem.Th.exists_towerSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:36:20.248596+00:00
 -- url     : https://prove2.me/theorems/7c110a31-2fd8-594f-a4a9-2db100def5e1

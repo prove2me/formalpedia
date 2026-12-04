@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_26.Thm_GlobalTheory_CompanionTheory_UGeo_comm_of_mem
 -- name    : GlobalTheory.CompanionTheory.UGeo.comm_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:45.621071+00:00
 -- url     : https://prove2.me/theorems/c1264407-e338-573d-bdce-312c3d70123b

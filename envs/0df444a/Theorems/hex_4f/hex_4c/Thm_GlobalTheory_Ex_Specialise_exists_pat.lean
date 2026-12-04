@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4c.Thm_GlobalTheory_Ex_Specialise_exists_pat
 -- name    : GlobalTheory.Ex.Specialise.exists_pat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:04:38.470257+00:00
 -- url     : https://prove2.me/theorems/4f4c85f8-7460-56ec-afc6-06391279ad3e

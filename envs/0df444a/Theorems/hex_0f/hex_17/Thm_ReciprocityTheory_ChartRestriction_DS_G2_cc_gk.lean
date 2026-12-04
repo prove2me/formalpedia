@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_17.Thm_ReciprocityTheory_ChartRestriction_DS_G2_cc_gk
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.cc_gk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T17:18:17.848202+00:00
 -- url     : https://prove2.me/theorems/0f174833-1ce4-5fe9-b212-419d2e34e401

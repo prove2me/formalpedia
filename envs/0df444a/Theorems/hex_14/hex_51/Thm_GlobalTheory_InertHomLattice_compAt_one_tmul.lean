@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_51.Thm_GlobalTheory_InertHomLattice_compAt_one_tmul
 -- name    : GlobalTheory.InertHomLattice.compAt_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:04.733555+00:00
 -- url     : https://prove2.me/theorems/145105ef-cc02-57b5-b7e7-3fe2d0b10933

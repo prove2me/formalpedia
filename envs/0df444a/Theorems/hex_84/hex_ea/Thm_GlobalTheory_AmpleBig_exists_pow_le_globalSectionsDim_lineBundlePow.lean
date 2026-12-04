@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ea.Thm_GlobalTheory_AmpleBig_exists_pow_le_globalSectionsDim_lineBundlePow
 -- name    : GlobalTheory.AmpleBig.exists_pow_le_globalSectionsDim_lineBundlePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:02:59.615588+00:00
 -- url     : https://prove2.me/theorems/84ea0239-9122-5c9a-8d89-c088a05ffc94

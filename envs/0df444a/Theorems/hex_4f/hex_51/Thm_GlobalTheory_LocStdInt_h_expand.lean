@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_51.Thm_GlobalTheory_LocStdInt_h_expand
 -- name    : GlobalTheory.LocStdInt.h_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:27.595482+00:00
 -- url     : https://prove2.me/theorems/4f517129-415a-586a-9746-c7fc71b2180d

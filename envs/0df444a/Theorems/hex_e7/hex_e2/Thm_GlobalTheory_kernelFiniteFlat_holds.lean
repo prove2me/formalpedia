@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e2.Thm_GlobalTheory_kernelFiniteFlat_holds
 -- name    : GlobalTheory.kernelFiniteFlat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:44:48.740659+00:00
 -- url     : https://prove2.me/theorems/e7e293f8-f2b5-5a25-b1a5-04eaa5f84c42

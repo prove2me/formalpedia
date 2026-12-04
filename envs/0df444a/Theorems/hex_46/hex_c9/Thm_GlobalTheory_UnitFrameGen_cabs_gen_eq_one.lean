@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c9.Thm_GlobalTheory_UnitFrameGen_cabs_gen_eq_one
 -- name    : GlobalTheory.UnitFrameGen.cabs_gen_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:44:18.641394+00:00
 -- url     : https://prove2.me/theorems/46c920d4-02da-5ca0-b006-4afe1cb1b9dc

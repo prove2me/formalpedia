@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_07.Thm_GlobalTheory_HeightCounting_indep
 -- name    : GlobalTheory.HeightCounting.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:10.743863+00:00
 -- url     : https://prove2.me/theorems/ef07f312-e8f4-5116-b865-3c428dcafa7f

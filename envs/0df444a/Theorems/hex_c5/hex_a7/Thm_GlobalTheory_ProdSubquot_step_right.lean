@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a7.Thm_GlobalTheory_ProdSubquot_step_right
 -- name    : GlobalTheory.ProdSubquot.step_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:32:44.456939+00:00
 -- url     : https://prove2.me/theorems/c5a722d2-19b7-53df-a72a-b6620f3ed396

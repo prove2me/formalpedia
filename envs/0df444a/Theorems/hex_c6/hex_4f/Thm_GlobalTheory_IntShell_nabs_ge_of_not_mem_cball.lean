@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4f.Thm_GlobalTheory_IntShell_nabs_ge_of_not_mem_cball
 -- name    : GlobalTheory.IntShell.nabs_ge_of_not_mem_cball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:42.498+00:00
 -- url     : https://prove2.me/theorems/c64f249a-3a9b-5c13-9ee7-4d8cb153f537

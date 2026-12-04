@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4c.Thm_PositivityTheory_RgGu_NR_BoundB_zval
 -- name    : PositivityTheory.RgGu.NR.BoundB.zval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:29.416607+00:00
 -- url     : https://prove2.me/theorems/9a4cbc0e-b839-597d-9451-4dde3d20d6d4
