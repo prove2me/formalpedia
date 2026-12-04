@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8c.Thm_GlobalTheory_T_class_level_formula
 -- name    : GlobalTheory.T.class_level_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:22.172946+00:00
 -- url     : https://prove2.me/theorems/5d8ce1a1-5657-534e-888b-33ff6a5bc5cf

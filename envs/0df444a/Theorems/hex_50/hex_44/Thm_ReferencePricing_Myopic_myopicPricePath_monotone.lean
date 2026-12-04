@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_44.Thm_ReferencePricing_Myopic_myopicPricePath_monotone
 -- name    : ReferencePricing.Myopic.myopicPricePath_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T09:37:31.768658+00:00
 -- url     : https://prove2.me/theorems/50444edc-39ba-491c-922a-20f675e41931

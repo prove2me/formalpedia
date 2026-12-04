@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6e.Thm_PositivityTheory_RgUd_Form_U_Lift2_Ct_congr
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.Ct_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:08:41.351332+00:00
 -- url     : https://prove2.me/theorems/6c6eb8c7-6489-5120-a51e-6e86abcea5ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_40.Thm_GlobalTheory_T_hermLineBundlePair_sections_mul_mem_norm_mul
 -- name    : GlobalTheory.T.hermLineBundlePair_sections_mul_mem_norm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:18:44.139179+00:00
 -- url     : https://prove2.me/theorems/8c407f1c-6f29-5fb4-af45-4163caf2f957

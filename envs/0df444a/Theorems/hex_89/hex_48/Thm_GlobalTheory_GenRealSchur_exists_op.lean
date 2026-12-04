@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_48.Thm_GlobalTheory_GenRealSchur_exists_op
 -- name    : GlobalTheory.GenRealSchur.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:47:26.044367+00:00
 -- url     : https://prove2.me/theorems/89484994-cbca-51b9-9c40-98a53a54569f

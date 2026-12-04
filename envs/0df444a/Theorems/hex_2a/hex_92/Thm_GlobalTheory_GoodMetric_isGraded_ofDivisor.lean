@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_92.Thm_GlobalTheory_GoodMetric_isGraded_ofDivisor
 -- name    : GlobalTheory.GoodMetric.isGraded_ofDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:35:35.563387+00:00
 -- url     : https://prove2.me/theorems/2a92f9be-b29d-5116-80e6-b9fb2a7460a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_50.Thm_GlobalTheory_IndChain_SuppStep_law
 -- name    : GlobalTheory.IndChain.SuppStep.law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:37:32.53032+00:00
 -- url     : https://prove2.me/theorems/f950aab2-09bf-5d20-8a19-5f0f96da0ad2

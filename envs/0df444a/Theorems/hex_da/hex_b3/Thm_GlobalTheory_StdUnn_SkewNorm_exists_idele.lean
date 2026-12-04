@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b3.Thm_GlobalTheory_StdUnn_SkewNorm_exists_idele
 -- name    : GlobalTheory.StdUnn.SkewNorm.exists_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:10:20.920277+00:00
 -- url     : https://prove2.me/theorems/dab3d0ff-bd74-5627-88e4-c5e71ad43317

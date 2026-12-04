@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3a.Thm_YoungConventions_Perturbed_theorem_4
 -- name    : YoungConventions.Perturbed.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T16:02:06.826813+00:00
 -- url     : https://prove2.me/theorems/993a0033-a88e-416f-9472-e059c9cbb3fe

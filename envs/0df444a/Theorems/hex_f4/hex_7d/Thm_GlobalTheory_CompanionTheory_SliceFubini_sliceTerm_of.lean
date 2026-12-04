@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7d.Thm_GlobalTheory_CompanionTheory_SliceFubini_sliceTerm_of
 -- name    : GlobalTheory.CompanionTheory.SliceFubini.sliceTerm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:53:32.288664+00:00
 -- url     : https://prove2.me/theorems/f47da38f-6336-52f7-bf77-4efb89f5ac24

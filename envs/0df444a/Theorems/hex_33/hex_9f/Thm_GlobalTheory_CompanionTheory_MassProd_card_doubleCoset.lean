@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9f.Thm_GlobalTheory_CompanionTheory_MassProd_card_doubleCoset
 -- name    : GlobalTheory.CompanionTheory.MassProd.card_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:21.732644+00:00
 -- url     : https://prove2.me/theorems/339f7205-ed91-550a-9397-db1f44b472b7

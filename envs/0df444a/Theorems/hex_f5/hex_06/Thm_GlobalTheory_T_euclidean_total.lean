@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_06.Thm_GlobalTheory_T_euclidean_total
 -- name    : GlobalTheory.T.euclidean_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:52:04.735398+00:00
 -- url     : https://prove2.me/theorems/f506c0d3-c404-587b-b828-150d32f15aa3

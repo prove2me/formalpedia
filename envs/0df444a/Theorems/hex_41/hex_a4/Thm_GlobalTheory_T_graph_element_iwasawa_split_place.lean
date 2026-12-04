@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a4.Thm_GlobalTheory_T_graph_element_iwasawa_split_place
 -- name    : GlobalTheory.T.graph_element_iwasawa_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:32:57.877742+00:00
 -- url     : https://prove2.me/theorems/41a47662-4700-5b37-8267-fb5220bf7f3b

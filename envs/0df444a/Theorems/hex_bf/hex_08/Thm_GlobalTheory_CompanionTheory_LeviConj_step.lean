@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_08.Thm_GlobalTheory_CompanionTheory_LeviConj_step
 -- name    : GlobalTheory.CompanionTheory.LeviConj.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:28:11.403487+00:00
 -- url     : https://prove2.me/theorems/bf08b940-adc4-51aa-9260-15830aa1b0d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b1.Thm_GlobalTheory_T_hasDerivAt_right_translate_toL2
 -- name    : GlobalTheory.T.hasDerivAt_right_translate_toL2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:18:29.180486+00:00
 -- url     : https://prove2.me/theorems/e9b1af29-d144-5dde-95e9-80b2235db3de

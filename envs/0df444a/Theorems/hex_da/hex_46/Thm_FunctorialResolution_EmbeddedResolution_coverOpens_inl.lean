@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_46.Thm_FunctorialResolution_EmbeddedResolution_coverOpens_inl
 -- name    : FunctorialResolution.EmbeddedResolution.coverOpens_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:50.313907+00:00
 -- url     : https://prove2.me/theorems/da46301c-d2d4-5847-ad10-bf94d0189c80

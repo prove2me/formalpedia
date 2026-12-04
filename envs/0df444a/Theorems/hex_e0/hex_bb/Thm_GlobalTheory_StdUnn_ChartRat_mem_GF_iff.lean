@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bb.Thm_GlobalTheory_StdUnn_ChartRat_mem_GF_iff
 -- name    : GlobalTheory.StdUnn.ChartRat.mem_GF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:17:38.747764+00:00
 -- url     : https://prove2.me/theorems/e0bb22a2-c556-51fd-8bce-d7ac3cc7cf50

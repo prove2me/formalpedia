@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_62.Thm_GlobalTheory_RunJoin_InhAll_ka_size_le
 -- name    : GlobalTheory.RunJoin.InhAll.ka_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:28:10.860663+00:00
 -- url     : https://prove2.me/theorems/f662da64-00e4-5bd9-95e3-b05c232a77a6

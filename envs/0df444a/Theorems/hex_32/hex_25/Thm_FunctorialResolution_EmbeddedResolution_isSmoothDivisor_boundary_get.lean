@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_25.Thm_FunctorialResolution_EmbeddedResolution_isSmoothDivisor_boundary_get
 -- name    : FunctorialResolution.EmbeddedResolution.isSmoothDivisor_boundary_get
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:02.086233+00:00
 -- url     : https://prove2.me/theorems/32258f40-894c-571c-9c77-8aa9ac8746fb

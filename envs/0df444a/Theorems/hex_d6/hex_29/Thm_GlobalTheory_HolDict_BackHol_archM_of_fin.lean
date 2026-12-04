@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_29.Thm_GlobalTheory_HolDict_BackHol_archM_of_fin
 -- name    : GlobalTheory.HolDict.BackHol.archM_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:37:12.946733+00:00
 -- url     : https://prove2.me/theorems/d6293a70-e655-59e5-b83e-a414145a946c

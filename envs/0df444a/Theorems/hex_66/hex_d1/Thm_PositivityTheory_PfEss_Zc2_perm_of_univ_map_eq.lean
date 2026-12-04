@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d1.Thm_PositivityTheory_PfEss_Zc2_perm_of_univ_map_eq
 -- name    : PositivityTheory.PfEss.Zc2.perm_of_univ_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:10.880558+00:00
 -- url     : https://prove2.me/theorems/66d1cea4-52f0-5e06-8e0c-d1676e432ed5

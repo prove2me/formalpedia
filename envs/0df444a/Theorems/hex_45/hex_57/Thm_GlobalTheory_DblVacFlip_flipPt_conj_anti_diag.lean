@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_57.Thm_GlobalTheory_DblVacFlip_flipPt_conj_anti_diag
 -- name    : GlobalTheory.DblVacFlip.flipPt_conj_anti_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:43:38.69959+00:00
 -- url     : https://prove2.me/theorems/4557cd19-6033-5e2b-9531-1ee2a4524c2e

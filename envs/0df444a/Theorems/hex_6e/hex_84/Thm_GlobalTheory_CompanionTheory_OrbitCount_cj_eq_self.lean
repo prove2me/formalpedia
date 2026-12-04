@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_84.Thm_GlobalTheory_CompanionTheory_OrbitCount_cj_eq_self
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.cj_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:28.041496+00:00
 -- url     : https://prove2.me/theorems/6e84148e-6588-59b6-bac6-867fc39bb46a

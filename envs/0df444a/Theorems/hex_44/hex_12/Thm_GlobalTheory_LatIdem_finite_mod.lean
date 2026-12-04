@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_12.Thm_GlobalTheory_LatIdem_finite_mod
 -- name    : GlobalTheory.LatIdem.finite_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:50:07.692065+00:00
 -- url     : https://prove2.me/theorems/4412875e-f356-53dd-bdd3-c428d8e0a9c5

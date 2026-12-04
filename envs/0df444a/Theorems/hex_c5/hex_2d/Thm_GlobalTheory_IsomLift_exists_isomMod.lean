@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2d.Thm_GlobalTheory_IsomLift_exists_isomMod
 -- name    : GlobalTheory.IsomLift.exists_isomMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:04.90161+00:00
 -- url     : https://prove2.me/theorems/c52d3662-2f12-5c2d-91ac-5076db73e29f

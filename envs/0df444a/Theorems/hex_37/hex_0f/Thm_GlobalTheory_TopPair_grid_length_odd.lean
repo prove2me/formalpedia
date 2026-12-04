@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0f.Thm_GlobalTheory_TopPair_grid_length_odd
 -- name    : GlobalTheory.TopPair.grid_length_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:03.390454+00:00
 -- url     : https://prove2.me/theorems/370ff30c-e871-5625-beb1-9ac3ab2a602d

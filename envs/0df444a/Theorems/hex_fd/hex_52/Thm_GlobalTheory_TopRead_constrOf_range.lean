@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_52.Thm_GlobalTheory_TopRead_constrOf_range
 -- name    : GlobalTheory.TopRead.constrOf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:31.10981+00:00
 -- url     : https://prove2.me/theorems/fd527271-3c1a-5b31-802e-dd16cc80997e

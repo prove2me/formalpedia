@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_34.Thm_GlobalTheory_Mem_GroupLoc_Dual_modW_range
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.modW_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:28:03.624003+00:00
 -- url     : https://prove2.me/theorems/9e348607-d29a-5c54-b0da-8781c3dc667a

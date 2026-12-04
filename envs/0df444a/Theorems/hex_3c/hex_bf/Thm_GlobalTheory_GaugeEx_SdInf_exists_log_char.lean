@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_bf.Thm_GlobalTheory_GaugeEx_SdInf_exists_log_char
 -- name    : GlobalTheory.GaugeEx.SdInf.exists_log_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:31:23.227525+00:00
 -- url     : https://prove2.me/theorems/3cbfed20-3809-5587-8f85-2b2b34eca3ea

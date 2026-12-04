@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_da.Thm_GlobalTheory_HoweD_stab_comap_of_thetaSubInf
 -- name    : GlobalTheory.HoweD.stab_comap_of_thetaSubInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:09.520672+00:00
 -- url     : https://prove2.me/theorems/f9da6509-9191-5a68-9693-6230fb975e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4c.Thm_GlobalTheory_Mem_Col2_TC_GLev0_loc_int
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.loc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:35.588262+00:00
 -- url     : https://prove2.me/theorems/144c8208-bb2e-5bae-b6bb-d59f88a2d912

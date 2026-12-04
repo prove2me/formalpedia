@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d6.Thm_GlobalTheory_FockDensity_sum_atPl
 -- name    : GlobalTheory.FockDensity.sum_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:46.659279+00:00
 -- url     : https://prove2.me/theorems/98d6cb80-b808-5a32-90e9-23d47340e835

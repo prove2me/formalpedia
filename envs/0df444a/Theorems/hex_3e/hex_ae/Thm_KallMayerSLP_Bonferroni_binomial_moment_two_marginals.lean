@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ae.Thm_KallMayerSLP_Bonferroni_binomial_moment_two_marginals
 -- name    : KallMayerSLP.Bonferroni.binomial_moment_two_marginals
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:14:36.88146+00:00
 -- url     : https://prove2.me/theorems/3eaea97c-f0ba-4034-83c4-1dd3aaf084a5

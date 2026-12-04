@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e8.Thm_GlobalTheory_IntertwiningDense_isKFinIn_one
 -- name    : GlobalTheory.IntertwiningDense.isKFinIn_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:41:37.183487+00:00
 -- url     : https://prove2.me/theorems/21e8f17d-c72f-56e4-82b8-2bdedacc002c

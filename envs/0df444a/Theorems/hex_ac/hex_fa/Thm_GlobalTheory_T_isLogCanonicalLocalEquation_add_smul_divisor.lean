@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fa.Thm_GlobalTheory_T_isLogCanonicalLocalEquation_add_smul_divisor
 -- name    : GlobalTheory.T.isLogCanonicalLocalEquation_add_smul_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:48.32404+00:00
 -- url     : https://prove2.me/theorems/acfac829-7363-553e-81be-5ba347455bab

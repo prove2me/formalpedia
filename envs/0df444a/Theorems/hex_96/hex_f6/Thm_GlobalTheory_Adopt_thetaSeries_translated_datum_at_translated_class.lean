@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f6.Thm_GlobalTheory_Adopt_thetaSeries_translated_datum_at_translated_class
 -- name    : GlobalTheory.Adopt.thetaSeries_translated_datum_at_translated_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:33:05.38553+00:00
 -- url     : https://prove2.me/theorems/96f686a9-7f2d-51b8-a632-ea32e63ae516

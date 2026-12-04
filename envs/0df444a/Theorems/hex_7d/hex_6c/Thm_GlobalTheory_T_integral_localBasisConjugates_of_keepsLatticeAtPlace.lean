@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6c.Thm_GlobalTheory_T_integral_localBasisConjugates_of_keepsLatticeAtPlace
 -- name    : GlobalTheory.T.integral_localBasisConjugates_of_keepsLatticeAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:17.153197+00:00
 -- url     : https://prove2.me/theorems/7d6c894c-7631-595f-8be4-f7de41622187

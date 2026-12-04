@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f5.Thm_GlobalTheory_HolDictModel_ne_zero_of_mem_frameDomain
 -- name    : GlobalTheory.HolDictModel.ne_zero_of_mem_frameDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:06.254821+00:00
 -- url     : https://prove2.me/theorems/29f5d7b8-1489-5922-8c5d-617e994386e6

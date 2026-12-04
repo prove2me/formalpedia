@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_3e.Thm_GlobalTheory_T_exists_ampleSection_nonvanishing_at_not_specializing
 -- name    : GlobalTheory.T.exists_ampleSection_nonvanishing_at_not_specializing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:42.988487+00:00
 -- url     : https://prove2.me/theorems/a83ee1ea-8d75-54ff-8286-26f18e32d746

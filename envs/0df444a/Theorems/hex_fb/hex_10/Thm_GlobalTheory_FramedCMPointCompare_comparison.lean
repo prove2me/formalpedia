@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_10.Thm_GlobalTheory_FramedCMPointCompare_comparison
 -- name    : GlobalTheory.FramedCMPointCompare.comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:17:30.112919+00:00
 -- url     : https://prove2.me/theorems/fb10f8a9-c0ba-5a5c-b6f0-f8d3709a0e55

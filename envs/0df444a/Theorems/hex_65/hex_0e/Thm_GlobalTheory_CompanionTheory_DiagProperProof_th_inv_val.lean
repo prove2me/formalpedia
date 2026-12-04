@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0e.Thm_GlobalTheory_CompanionTheory_DiagProperProof_th_inv_val
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.th_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:35:54.087653+00:00
 -- url     : https://prove2.me/theorems/650e3114-22b7-5a74-a197-0348ec21ad7c

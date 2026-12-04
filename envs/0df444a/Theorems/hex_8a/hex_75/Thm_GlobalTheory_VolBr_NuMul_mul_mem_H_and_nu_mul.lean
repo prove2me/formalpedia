@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_GlobalTheory_VolBr_NuMul_mul_mem_H_and_nu_mul
 -- name    : GlobalTheory.VolBr.NuMul.mul_mem_H_and_nu_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:41:39.426082+00:00
 -- url     : https://prove2.me/theorems/8a75aa17-1751-55b7-b255-1f8c0d5e87f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_11.Thm_GlobalTheory_HTLat_Point_toG_act
 -- name    : GlobalTheory.HTLat.Point.toG_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:01.103959+00:00
 -- url     : https://prove2.me/theorems/2211c85a-fa51-5899-9a90-1f6847d0e42e

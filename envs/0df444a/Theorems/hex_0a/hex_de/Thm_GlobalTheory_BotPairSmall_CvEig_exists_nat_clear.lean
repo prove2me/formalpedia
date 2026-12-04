@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_de.Thm_GlobalTheory_BotPairSmall_CvEig_exists_nat_clear
 -- name    : GlobalTheory.BotPairSmall.CvEig.exists_nat_clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:53.82193+00:00
 -- url     : https://prove2.me/theorems/0adecd12-ec69-524d-b5b2-98a68425e5e7

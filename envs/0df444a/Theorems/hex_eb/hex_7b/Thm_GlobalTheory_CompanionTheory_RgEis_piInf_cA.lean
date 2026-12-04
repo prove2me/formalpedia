@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7b.Thm_GlobalTheory_CompanionTheory_RgEis_piInf_cA
 -- name    : GlobalTheory.CompanionTheory.RgEis.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:56.10464+00:00
 -- url     : https://prove2.me/theorems/eb7b0f6b-d815-5e3a-9a7c-05ebe41269de

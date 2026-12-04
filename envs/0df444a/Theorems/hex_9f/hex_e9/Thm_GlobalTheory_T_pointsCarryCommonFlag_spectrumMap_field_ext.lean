@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e9.Thm_GlobalTheory_T_pointsCarryCommonFlag_spectrumMap_field_ext
 -- name    : GlobalTheory.T.pointsCarryCommonFlag_spectrumMap_field_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:14:18.999751+00:00
 -- url     : https://prove2.me/theorems/9fe975fc-ef2e-55af-a839-6bdf816a9c98

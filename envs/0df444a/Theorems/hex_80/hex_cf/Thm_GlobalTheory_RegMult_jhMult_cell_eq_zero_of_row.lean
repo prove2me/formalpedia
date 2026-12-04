@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cf.Thm_GlobalTheory_RegMult_jhMult_cell_eq_zero_of_row
 -- name    : GlobalTheory.RegMult.jhMult_cell_eq_zero_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:51.69821+00:00
 -- url     : https://prove2.me/theorems/80cf5e9c-e239-5efe-a46a-a7fec9568ebe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f6.Thm_GlobalTheory_TwOrbCent_sf_mulVec
 -- name    : GlobalTheory.TwOrbCent.sf_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:12.586488+00:00
 -- url     : https://prove2.me/theorems/84f69772-f0e4-522d-a4e4-0cde74c775db

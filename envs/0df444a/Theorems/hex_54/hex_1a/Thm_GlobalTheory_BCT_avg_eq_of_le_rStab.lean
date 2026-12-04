@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1a.Thm_GlobalTheory_BCT_avg_eq_of_le_rStab
 -- name    : GlobalTheory.BCT.avg_eq_of_le_rStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:41.755974+00:00
 -- url     : https://prove2.me/theorems/541a33bf-a09d-5a46-bba7-75aa7a5824c9

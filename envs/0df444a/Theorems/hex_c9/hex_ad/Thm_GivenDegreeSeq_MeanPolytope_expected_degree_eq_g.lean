@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ad.Thm_GivenDegreeSeq_MeanPolytope_expected_degree_eq_g
 -- name    : GivenDegreeSeq.MeanPolytope.expected_degree_eq_g
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:36.664083+00:00
 -- url     : https://prove2.me/theorems/c9ad4387-2e48-421c-abd4-dae887158f78

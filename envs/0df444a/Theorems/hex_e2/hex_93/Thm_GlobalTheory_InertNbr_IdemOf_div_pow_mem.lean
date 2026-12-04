@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_93.Thm_GlobalTheory_InertNbr_IdemOf_div_pow_mem
 -- name    : GlobalTheory.InertNbr.IdemOf.div_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:36:54.73548+00:00
 -- url     : https://prove2.me/theorems/e293fc08-de71-5628-aea7-979029e57396

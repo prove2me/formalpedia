@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ac.Thm_GlobalTheory_LevCong_fadd
 -- name    : GlobalTheory.LevCong.fadd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:22:37.76839+00:00
 -- url     : https://prove2.me/theorems/e4ac07a9-a72f-58b4-bb67-f82fd6be2d93

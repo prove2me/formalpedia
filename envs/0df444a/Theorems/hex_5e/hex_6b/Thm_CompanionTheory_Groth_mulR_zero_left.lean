@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6b.Thm_CompanionTheory_Groth_mulR_zero_left
 -- name    : CompanionTheory.Groth.mulR_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:52:41.36648+00:00
 -- url     : https://prove2.me/theorems/5e6b9b1e-1308-544c-bde9-afdb49599d67

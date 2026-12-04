@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8f.Thm_GlobalTheory_StdUnn_Conj_mul_eq_conj_mul_of_invertible_cancel
 -- name    : GlobalTheory.StdUnn.Conj.mul_eq_conj_mul_of_invertible_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:19:02.388767+00:00
 -- url     : https://prove2.me/theorems/c88fdcc8-7a0d-5153-a9f6-44923882895f

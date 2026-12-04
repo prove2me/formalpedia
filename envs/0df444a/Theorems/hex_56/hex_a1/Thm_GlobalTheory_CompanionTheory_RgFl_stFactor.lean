@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a1.Thm_GlobalTheory_CompanionTheory_RgFl_stFactor
 -- name    : GlobalTheory.CompanionTheory.RgFl.stFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:56:32.424756+00:00
 -- url     : https://prove2.me/theorems/56a1841e-314d-5b4a-9f22-f81e77b41b11

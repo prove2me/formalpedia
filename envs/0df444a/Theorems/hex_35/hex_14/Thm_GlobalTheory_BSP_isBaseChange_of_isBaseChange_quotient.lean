@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_14.Thm_GlobalTheory_BSP_isBaseChange_of_isBaseChange_quotient
 -- name    : GlobalTheory.BSP.isBaseChange_of_isBaseChange_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:00.838498+00:00
 -- url     : https://prove2.me/theorems/3514938d-35cf-5600-ac33-db1a7fd419c8

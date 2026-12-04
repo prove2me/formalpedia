@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_32.Thm_GlobalTheory_CompanionTheory_SquareIntegrableSegments_exists_class
 -- name    : GlobalTheory.CompanionTheory.SquareIntegrableSegments.exists_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:12:47.707727+00:00
 -- url     : https://prove2.me/theorems/a7327259-4395-5e3b-ac7a-f83bef142821

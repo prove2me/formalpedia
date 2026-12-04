@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_GlobalTheory_SWQ_FinAnnih_Bd_single
 -- name    : GlobalTheory.SWQ.FinAnnih.Bd_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:58.493366+00:00
 -- url     : https://prove2.me/theorems/2a795c11-7da6-5602-9ef3-0c92789dbeac

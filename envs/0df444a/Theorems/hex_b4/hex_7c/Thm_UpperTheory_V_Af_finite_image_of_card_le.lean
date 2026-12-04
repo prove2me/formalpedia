@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7c.Thm_UpperTheory_V_Af_finite_image_of_card_le
 -- name    : UpperTheory.V.Af.finite_image_of_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:20.754248+00:00
 -- url     : https://prove2.me/theorems/b47c5231-623a-54ac-a731-4699e74ebe37

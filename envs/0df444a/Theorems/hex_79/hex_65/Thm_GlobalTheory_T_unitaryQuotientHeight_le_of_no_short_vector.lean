@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_65.Thm_GlobalTheory_T_unitaryQuotientHeight_le_of_no_short_vector
 -- name    : GlobalTheory.T.unitaryQuotientHeight_le_of_no_short_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:31.81924+00:00
 -- url     : https://prove2.me/theorems/7965243e-7bc7-5d10-94a9-e32d299c4d5d

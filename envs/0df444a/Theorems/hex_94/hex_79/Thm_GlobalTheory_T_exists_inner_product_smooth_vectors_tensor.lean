@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_GlobalTheory_T_exists_inner_product_smooth_vectors_tensor
 -- name    : GlobalTheory.T.exists_inner_product_smooth_vectors_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:15:49.701058+00:00
 -- url     : https://prove2.me/theorems/9479eb4a-a432-525f-a40c-9f513d2c96c3

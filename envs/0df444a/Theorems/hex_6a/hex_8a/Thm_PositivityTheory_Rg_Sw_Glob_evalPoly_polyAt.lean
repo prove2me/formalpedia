@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8a.Thm_PositivityTheory_Rg_Sw_Glob_evalPoly_polyAt
 -- name    : PositivityTheory.Rg.Sw.Glob.evalPoly_polyAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:23.552957+00:00
 -- url     : https://prove2.me/theorems/6a8a3bc2-ef88-58a0-a461-b87dd4bfeb4b

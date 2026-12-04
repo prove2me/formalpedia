@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1b.Thm_GlobalTheory_StdUnn_bc_idemGlue_of_zero
 -- name    : GlobalTheory.StdUnn.bc_idemGlue_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:21:02.447732+00:00
 -- url     : https://prove2.me/theorems/541b7d9c-a21b-5bf3-8ad1-4cfe0dd9edb0

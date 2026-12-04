@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_97.Thm_GlobalTheory_GenTorsMap_exists_genericMap
 -- name    : GlobalTheory.GenTorsMap.exists_genericMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:44:14.918895+00:00
 -- url     : https://prove2.me/theorems/fe978fb8-74bd-57b9-9891-ab22e5e8f64e

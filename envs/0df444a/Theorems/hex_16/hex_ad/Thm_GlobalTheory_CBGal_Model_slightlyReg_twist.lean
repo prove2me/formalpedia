@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_CBGal_Model_slightlyReg_twist
 -- name    : GlobalTheory.CBGal.Model.slightlyReg_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:00.637133+00:00
 -- url     : https://prove2.me/theorems/16add8d3-c60f-5cc8-9c71-55f88414057e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f8.Thm_GlobalTheory_LamLoc_ChartCover_cls_loc
 -- name    : GlobalTheory.LamLoc.ChartCover.cls_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:49.427284+00:00
 -- url     : https://prove2.me/theorems/94f83e62-a58c-5a9c-923b-1092043eca05

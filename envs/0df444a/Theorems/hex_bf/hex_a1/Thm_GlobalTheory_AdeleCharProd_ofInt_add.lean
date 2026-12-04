@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a1.Thm_GlobalTheory_AdeleCharProd_ofInt_add
 -- name    : GlobalTheory.AdeleCharProd.ofInt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:18.487101+00:00
 -- url     : https://prove2.me/theorems/bfa14bd6-9a14-53f5-87ea-56fd9e24a62f

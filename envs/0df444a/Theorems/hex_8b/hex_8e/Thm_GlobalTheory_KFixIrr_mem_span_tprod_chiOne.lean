@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8e.Thm_GlobalTheory_KFixIrr_mem_span_tprod_chiOne
 -- name    : GlobalTheory.KFixIrr.mem_span_tprod_chiOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:23:23.093758+00:00
 -- url     : https://prove2.me/theorems/8b8ec366-b04a-53eb-9e49-332bb8b2627b

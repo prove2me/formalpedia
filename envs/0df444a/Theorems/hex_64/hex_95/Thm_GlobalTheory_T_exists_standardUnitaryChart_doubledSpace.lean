@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_95.Thm_GlobalTheory_T_exists_standardUnitaryChart_doubledSpace
 -- name    : GlobalTheory.T.exists_standardUnitaryChart_doubledSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:07.796325+00:00
 -- url     : https://prove2.me/theorems/64950bd6-e883-5140-a598-f379263a8052

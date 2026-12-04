@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f3.Thm_GlobalTheory_StdUnn_chart_exists
 -- name    : GlobalTheory.StdUnn.chart_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:29.406904+00:00
 -- url     : https://prove2.me/theorems/d8f3dae0-2dbf-50a9-9f8d-7097dc4c8a7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_70.Thm_GlobalTheory_T_rank_schwartz_bruhat_le_aleph0
 -- name    : GlobalTheory.T.rank_schwartz_bruhat_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:50:50.129066+00:00
 -- url     : https://prove2.me/theorems/9870ca1d-ec9b-5a93-94f1-3ee7451c9458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9f.Thm_CompanionTheory_Groth_class_product_irreducibles
 -- name    : CompanionTheory.Groth.class_product_irreducibles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:53:20.03862+00:00
 -- url     : https://prove2.me/theorems/5b9fc631-9812-53c4-b4bd-d518844e923f

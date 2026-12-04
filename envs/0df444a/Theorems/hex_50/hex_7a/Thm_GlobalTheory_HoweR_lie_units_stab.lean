@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7a.Thm_GlobalTheory_HoweR_lie_units_stab
 -- name    : GlobalTheory.HoweR.lie_units_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:53:55.216713+00:00
 -- url     : https://prove2.me/theorems/507a5cae-ae64-5b14-8914-712cf57d2e09

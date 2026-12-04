@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_30.Thm_GlobalTheory_KerWt_colOne_eq
 -- name    : GlobalTheory.KerWt.colOne_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:43.650482+00:00
 -- url     : https://prove2.me/theorems/e93032bd-0ee8-5f39-b38a-70f702dedb23

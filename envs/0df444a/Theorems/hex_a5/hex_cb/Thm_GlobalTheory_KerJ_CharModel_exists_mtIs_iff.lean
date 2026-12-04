@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cb.Thm_GlobalTheory_KerJ_CharModel_exists_mtIs_iff
 -- name    : GlobalTheory.KerJ.CharModel.exists_mtIs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:39:44.611508+00:00
 -- url     : https://prove2.me/theorems/a5cb33be-39c4-5bb9-8199-13090eb4e384

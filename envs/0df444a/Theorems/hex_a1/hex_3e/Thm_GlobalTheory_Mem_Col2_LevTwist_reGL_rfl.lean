@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3e.Thm_GlobalTheory_Mem_Col2_LevTwist_reGL_rfl
 -- name    : GlobalTheory.Mem.Col2.LevTwist.reGL_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:48.880967+00:00
 -- url     : https://prove2.me/theorems/a13e00c7-61d5-5a60-9417-53b859205cdd

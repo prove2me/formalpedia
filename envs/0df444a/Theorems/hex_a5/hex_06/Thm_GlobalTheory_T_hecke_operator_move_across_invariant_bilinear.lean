@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_06.Thm_GlobalTheory_T_hecke_operator_move_across_invariant_bilinear
 -- name    : GlobalTheory.T.hecke_operator_move_across_invariant_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:47:35.509514+00:00
 -- url     : https://prove2.me/theorems/a506bf9b-2fea-51df-be83-ee427a3f51af

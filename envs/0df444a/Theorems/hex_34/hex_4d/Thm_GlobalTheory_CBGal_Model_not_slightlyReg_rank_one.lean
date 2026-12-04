@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4d.Thm_GlobalTheory_CBGal_Model_not_slightlyReg_rank_one
 -- name    : GlobalTheory.CBGal.Model.not_slightlyReg_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:32.018662+00:00
 -- url     : https://prove2.me/theorems/344dee5c-f0f4-5b27-9065-48be4474c604

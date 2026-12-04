@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_65.Thm_GlobalTheory_TwOrbUnimod_mem_GLint_iff_dual
 -- name    : GlobalTheory.TwOrbUnimod.mem_GLint_iff_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:06.002509+00:00
 -- url     : https://prove2.me/theorems/5565bd21-da12-5b92-ada6-09b627982b78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_87.Thm_PositivityTheory_RgGu_NR_DerFin_dMap_mk
 -- name    : PositivityTheory.RgGu.NR.DerFin.dMap_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:07:32.066541+00:00
 -- url     : https://prove2.me/theorems/78872561-1da8-5dc9-8b0f-4e425fc55503

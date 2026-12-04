@@ -62472,18 +62472,18 @@
 {"parent": "Formalism.MainNotions.Gaps.EtaleWeightGaps.rhoW_apply", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AlgebraMapOlInjective", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.EtaleWeightGaps.rhoW_apply", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_RestrictionEqZeroIffMemVanishingFiltration", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WvAlg", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_FriedrichsKernels_Friedrichs", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_finite_separable_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RadRev.mem_unipRad_entries", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOfValILeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RadRev.mem_unipRad_entries", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SumRepSubgroupEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RadRev.mem_unipRad_entries", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_StandardMaximalParabolic", "via": ["solution", "statement"]}

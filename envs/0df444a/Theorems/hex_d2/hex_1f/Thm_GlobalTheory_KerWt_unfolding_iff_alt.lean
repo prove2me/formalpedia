@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1f.Thm_GlobalTheory_KerWt_unfolding_iff_alt
 -- name    : GlobalTheory.KerWt.unfolding_iff_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:38:57.933697+00:00
 -- url     : https://prove2.me/theorems/d21f91df-40a6-46dd-9847-1a6def25b71f

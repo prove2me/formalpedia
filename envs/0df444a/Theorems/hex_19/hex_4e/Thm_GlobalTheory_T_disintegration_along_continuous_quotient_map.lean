@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4e.Thm_GlobalTheory_T_disintegration_along_continuous_quotient_map
 -- name    : GlobalTheory.T.disintegration_along_continuous_quotient_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:23:20.741332+00:00
 -- url     : https://prove2.me/theorems/194ef0c0-8665-5fd6-9212-924465aa7124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1e.Thm_GlobalTheory_FixLevOpen_tendsto_mat
 -- name    : GlobalTheory.FixLevOpen.tendsto_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:04.231355+00:00
 -- url     : https://prove2.me/theorems/a31ecf65-944b-5bd2-92b4-960449ef6693

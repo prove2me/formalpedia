@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4e.Thm_GlobalTheory_T_order_det_one_add_of_integral_inverse_unitary
 -- name    : GlobalTheory.T.order_det_one_add_of_integral_inverse_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:47:10.178669+00:00
 -- url     : https://prove2.me/theorems/524e512c-d830-59a2-8b4c-3304c28224f4

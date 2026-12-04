@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cf.Thm_GlobalTheory_CompanionTheory_CFin_torus_diag_witt
 -- name    : GlobalTheory.CompanionTheory.CFin.torus_diag_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:38.972012+00:00
 -- url     : https://prove2.me/theorems/12cf78ae-cf9b-550e-9ac0-e8d94e90fca1

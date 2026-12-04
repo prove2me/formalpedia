@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_86.Thm_GlobalTheory_T_dvd_coeff_of_ker_sum_of_dvd_coeff_ker
 -- name    : GlobalTheory.T.dvd_coeff_of_ker_sum_of_dvd_coeff_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:24:37.436283+00:00
 -- url     : https://prove2.me/theorems/b386c54f-c2b1-5d01-9164-3ee9013fbf1a

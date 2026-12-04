@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_blk_bl
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.blk_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:02.618978+00:00
 -- url     : https://prove2.me/theorems/d394e0d5-b0cd-5cf4-b8a1-a4bfd7fa74c9

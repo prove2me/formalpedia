@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_TF_thtA_smooth
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.TF.thtA_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:07:32.600814+00:00
 -- url     : https://prove2.me/theorems/6693ce2b-67d1-5163-8888-f51b5736308d

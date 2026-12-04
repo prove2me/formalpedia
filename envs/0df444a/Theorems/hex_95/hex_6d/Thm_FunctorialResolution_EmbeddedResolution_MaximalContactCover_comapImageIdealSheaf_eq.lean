@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6d.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_comapImageIdealSheaf_eq
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.comapImageIdealSheaf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:16:21.23048+00:00
 -- url     : https://prove2.me/theorems/956d2bca-1a30-5595-8bdc-c31abba19113

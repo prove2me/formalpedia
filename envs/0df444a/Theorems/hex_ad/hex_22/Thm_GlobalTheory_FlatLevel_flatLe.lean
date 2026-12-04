@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_FlatLevel_flatLe
 -- name    : GlobalTheory.FlatLevel.flatLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:51:15.214346+00:00
 -- url     : https://prove2.me/theorems/ad22f834-194d-587d-bdf9-c7bd19df375e

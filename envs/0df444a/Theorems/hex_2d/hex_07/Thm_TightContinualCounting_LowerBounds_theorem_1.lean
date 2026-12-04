@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_07.Thm_TightContinualCounting_LowerBounds_theorem_1
 -- name    : TightContinualCounting.LowerBounds.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:04:39.403069+00:00
 -- url     : https://prove2.me/theorems/2d07e75a-f789-4edd-b997-71387d4609af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c3.Thm_GlobalTheory_EvenTheta_int_E_sq
 -- name    : GlobalTheory.EvenTheta.int_E_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:53:32.46296+00:00
 -- url     : https://prove2.me/theorems/44c3ddad-ed73-5833-982f-8a0d7cd034ad

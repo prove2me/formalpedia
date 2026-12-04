@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_39.Thm_GlobalTheory_PairStep_isLogEqn_changeForm_add
 -- name    : GlobalTheory.PairStep.isLogEqn_changeForm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:19:41.449748+00:00
 -- url     : https://prove2.me/theorems/f339c141-64ae-5a94-be44-12d84278d26f

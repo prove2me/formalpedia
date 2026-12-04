@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b5.Thm_GlobalTheory_IndexCount_card_index_le
 -- name    : GlobalTheory.IndexCount.card_index_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:47.527751+00:00
 -- url     : https://prove2.me/theorems/85b5d889-1133-5159-819e-5b73c19b7e1c

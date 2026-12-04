@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_af.Thm_GlobalTheory_LBReductions_lbIso_of_reductions
 -- name    : GlobalTheory.LBReductions.lbIso_of_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:41.833333+00:00
 -- url     : https://prove2.me/theorems/b9afe6b7-9a1f-5fd3-9044-9ff025ba074e

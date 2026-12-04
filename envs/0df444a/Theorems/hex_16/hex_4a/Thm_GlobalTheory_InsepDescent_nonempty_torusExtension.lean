@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4a.Thm_GlobalTheory_InsepDescent_nonempty_torusExtension
 -- name    : GlobalTheory.InsepDescent.nonempty_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T08:37:37.895313+00:00
 -- url     : https://prove2.me/theorems/164a4943-ac66-41d7-a64b-7d20c7170d70

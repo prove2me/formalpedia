@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_KerFinEntire_differentiable_thC
 -- name    : GlobalTheory.KerFinEntire.differentiable_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:14.61129+00:00
 -- url     : https://prove2.me/theorems/9d34602d-430b-5a3c-8ab8-73858ea1f762

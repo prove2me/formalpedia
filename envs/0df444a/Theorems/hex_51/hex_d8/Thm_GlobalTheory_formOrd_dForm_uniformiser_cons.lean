@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d8.Thm_GlobalTheory_formOrd_dForm_uniformiser_cons
 -- name    : GlobalTheory.formOrd_dForm_uniformiser_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:53:19.061507+00:00
 -- url     : https://prove2.me/theorems/51d893ca-59de-51bf-8f54-f5a97564e5dd

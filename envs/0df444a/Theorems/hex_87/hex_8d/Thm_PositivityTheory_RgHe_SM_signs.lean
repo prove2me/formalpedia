@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8d.Thm_PositivityTheory_RgHe_SM_signs
 -- name    : PositivityTheory.RgHe.SM.signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:27:50.015275+00:00
 -- url     : https://prove2.me/theorems/878d5d35-98bc-52fa-8aff-a11df0d15c19

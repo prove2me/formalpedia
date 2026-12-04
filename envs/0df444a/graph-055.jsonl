@@ -5171,17 +5171,17 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.partial_sum_of_root", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_QuotientHighestWeightTensorStandard", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.partial_sum_of_root", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_KTypeLemma_CoordinateEqPartialSumDifference", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.LemK.partial_sum_of_root", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_KhwWeightEqOfIrr", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeSelfDualSemicharacterIndex", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsEventuallyCongr", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicCompletionFractionalIdealDivisibleEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsIsometryModPrimePow", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelStructureProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["statement"]}
-{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryEqRealMulFiniteSplit", "via": ["statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsAdelicMatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualLatticesAtLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeSelfDualSemicharacterIndex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsEventuallyCongr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicCompletionFractionalIdealDivisibleEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsIsometryModPrimePow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_LevelStructureProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Ker.OntoLat.exists_trivAt_mov", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryEqRealMulFiniteSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatVac.one_eq_sum_singleV_add_two_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_OneEqSumPlaceIdempotentsOverTwoAddTwoMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatVac.one_eq_sum_singleV_add_two_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_FinTensMemLatO", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentableOver", "child": "GlobalTheory.ProjPoint.hom_ext", "via": ["statement"]}

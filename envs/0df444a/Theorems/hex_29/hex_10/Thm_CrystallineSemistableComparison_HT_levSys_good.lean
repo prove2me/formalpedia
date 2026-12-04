@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_10.Thm_CrystallineSemistableComparison_HT_levSys_good
 -- name    : CrystallineSemistableComparison.HT.levSys_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:59:42.695156+00:00
 -- url     : https://prove2.me/theorems/29106024-8d74-5b96-9f95-6a42df74e5cb

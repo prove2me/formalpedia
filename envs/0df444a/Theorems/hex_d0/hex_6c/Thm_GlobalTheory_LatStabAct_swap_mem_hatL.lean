@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6c.Thm_GlobalTheory_LatStabAct_swap_mem_hatL
 -- name    : GlobalTheory.LatStabAct.swap_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:30.062711+00:00
 -- url     : https://prove2.me/theorems/d06caabd-650d-5fd7-ba30-d7933a5f6200

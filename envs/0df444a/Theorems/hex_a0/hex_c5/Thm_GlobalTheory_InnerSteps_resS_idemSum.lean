@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c5.Thm_GlobalTheory_InnerSteps_resS_idemSum
 -- name    : GlobalTheory.InnerSteps.resS_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:25:35.961015+00:00
 -- url     : https://prove2.me/theorems/a0c52257-e304-5566-9a55-da3bd1f7dd84

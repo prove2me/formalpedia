@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f8.Thm_GlobalTheory_HeckeTraceIndep_hfun_eq_zero
 -- name    : GlobalTheory.HeckeTraceIndep.hfun_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:34:32.742915+00:00
 -- url     : https://prove2.me/theorems/d8f8ccb9-38dc-59d7-bf0f-ff1b12e150bb

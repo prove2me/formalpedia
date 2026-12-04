@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_cb.Thm_GlobalTheory_HolDict_IntoSec_orth_det
 -- name    : GlobalTheory.HolDict.IntoSec.orth_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:48.998908+00:00
 -- url     : https://prove2.me/theorems/d2cbfd33-7054-50d6-ab48-8497cfc8e3ec

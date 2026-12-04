@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e1.Thm_GlobalTheory_JetScale_scaleVar_monomial
 -- name    : GlobalTheory.JetScale.scaleVar_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:58:32.245311+00:00
 -- url     : https://prove2.me/theorems/85e12d54-4aba-5be7-b11c-39e494e71bac

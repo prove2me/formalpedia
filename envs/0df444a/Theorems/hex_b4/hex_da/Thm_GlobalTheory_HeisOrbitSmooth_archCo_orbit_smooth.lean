@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_da.Thm_GlobalTheory_HeisOrbitSmooth_archCo_orbit_smooth
 -- name    : GlobalTheory.HeisOrbitSmooth.archCo_orbit_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:00:29.539387+00:00
 -- url     : https://prove2.me/theorems/b4daf426-d71b-5de3-b836-3d82a9cb6c0a

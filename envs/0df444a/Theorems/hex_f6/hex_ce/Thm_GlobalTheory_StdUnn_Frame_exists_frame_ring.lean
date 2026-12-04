@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ce.Thm_GlobalTheory_StdUnn_Frame_exists_frame_ring
 -- name    : GlobalTheory.StdUnn.Frame.exists_frame_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:07:56.210291+00:00
 -- url     : https://prove2.me/theorems/f6ceecd2-5870-58eb-a0ef-c597528de97d

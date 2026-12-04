@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_48.Thm_period_ring_base_exists_coe_eq_untilt_pFlat
 -- name    : period_ring_base.exists_coe_eq_untilt_pFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:41.590714+00:00
 -- url     : https://prove2.me/theorems/c6482b8b-5249-5b61-9f92-42f5c739c12f

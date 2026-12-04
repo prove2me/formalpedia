@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b6.Thm_GlobalTheory_Mem_TorsionRam_double_not_mem
 -- name    : GlobalTheory.Mem.TorsionRam.double_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:41:55.529034+00:00
 -- url     : https://prove2.me/theorems/87b6f6e9-0c36-5ea6-bdaf-e00f218569af

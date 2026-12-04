@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f2.Thm_GlobalTheory_ChainTwNorm_normX
 -- name    : GlobalTheory.ChainTwNorm.normX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:01.204578+00:00
 -- url     : https://prove2.me/theorems/a7f2fd77-7be8-5b93-b599-5a9cd3650b27

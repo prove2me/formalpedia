@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d5.Thm_UpperTheory_traces_from_eigenvalues_rank2
 -- name    : UpperTheory.traces_from_eigenvalues_rank2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:19.713401+00:00
 -- url     : https://prove2.me/theorems/8ed59be1-bcdf-5de4-bf06-e9b09c9b43de

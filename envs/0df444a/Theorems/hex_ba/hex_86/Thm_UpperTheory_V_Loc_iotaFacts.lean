@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_86.Thm_UpperTheory_V_Loc_iotaFacts
 -- name    : UpperTheory.V.Loc.iotaFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:46.921486+00:00
 -- url     : https://prove2.me/theorems/ba86ef88-eeba-56af-9a3a-4452aab75f08

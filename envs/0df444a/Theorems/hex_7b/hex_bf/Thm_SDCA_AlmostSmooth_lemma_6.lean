@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bf.Thm_SDCA_AlmostSmooth_lemma_6
 -- name    : SDCA.AlmostSmooth.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T19:06:29.460974+00:00
 -- url     : https://prove2.me/theorems/7bbf117c-078d-4a30-a2d0-afd2b07e8e1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ca.Thm_GlobalTheory_FockDensity_adjoint
 -- name    : GlobalTheory.FockDensity.adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:37.468316+00:00
 -- url     : https://prove2.me/theorems/44ca7a16-72d4-5b1e-8fff-ce880ddad3db

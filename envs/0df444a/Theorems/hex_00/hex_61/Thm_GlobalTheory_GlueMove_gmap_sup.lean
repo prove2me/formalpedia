@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_61.Thm_GlobalTheory_GlueMove_gmap_sup
 -- name    : GlobalTheory.GlueMove.gmap_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:14.854715+00:00
 -- url     : https://prove2.me/theorems/0061a51b-f8a0-5b56-9265-4f9d715224d3

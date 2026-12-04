@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5a.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_shift
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:14:23.886195+00:00
 -- url     : https://prove2.me/theorems/d55a479f-42b7-5746-b0de-6df397e7a423

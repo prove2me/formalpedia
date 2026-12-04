@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0d.Thm_GlobalTheory_InertLift_compAt_glue_ne
 -- name    : GlobalTheory.InertLift.compAt_glue_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:19.879593+00:00
 -- url     : https://prove2.me/theorems/9a0db27e-3d74-5864-bad6-1a3d4a7bdccc

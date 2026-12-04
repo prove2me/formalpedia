@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_35.Thm_GlobalTheory_CompanionTheory_WordCount_T_last
 -- name    : GlobalTheory.CompanionTheory.WordCount.T_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:34.213275+00:00
 -- url     : https://prove2.me/theorems/a4356e43-022c-5a9f-8c26-3db42ffdc5de

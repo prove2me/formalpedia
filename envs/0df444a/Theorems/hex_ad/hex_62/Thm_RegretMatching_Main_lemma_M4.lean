@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_62.Thm_RegretMatching_Main_lemma_M4
 -- name    : RegretMatching.Main.lemma_M4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:27.608385+00:00
 -- url     : https://prove2.me/theorems/ad6253bc-685d-407b-9620-cb8c4841fb0a

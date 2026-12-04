@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c1.Thm_GlobalTheory_HeightDefinite_Generic_supC_le_iSup_generic
 -- name    : GlobalTheory.HeightDefinite.Generic.supC_le_iSup_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:53.514567+00:00
 -- url     : https://prove2.me/theorems/2dc1a5da-6d84-5883-bed3-653e5d239316

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_54.Thm_GlobalTheory_RawLift_Eu_bop_mul_zop_hasSum
 -- name    : GlobalTheory.RawLift.Eu.bop_mul_zop_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:30.357278+00:00
 -- url     : https://prove2.me/theorems/5954c9fa-f9f6-58bb-b2d6-20aad553d466

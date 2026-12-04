@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7b.Thm_GlobalTheory_StdUnn_RealComp_real_components
 -- name    : GlobalTheory.StdUnn.RealComp.real_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:08:53.425488+00:00
 -- url     : https://prove2.me/theorems/2d7b5bff-c2b7-5b18-9d1b-dc7501f2589f

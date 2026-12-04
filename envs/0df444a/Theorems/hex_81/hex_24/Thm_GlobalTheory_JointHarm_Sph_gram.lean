@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_24.Thm_GlobalTheory_JointHarm_Sph_gram
 -- name    : GlobalTheory.JointHarm.Sph.gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:48:08.623387+00:00
 -- url     : https://prove2.me/theorems/8124ec3c-ab14-57c3-9a6c-bec10894559a

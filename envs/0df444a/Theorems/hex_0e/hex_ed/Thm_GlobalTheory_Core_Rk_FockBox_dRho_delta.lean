@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_GlobalTheory_Core_Rk_FockBox_dRho_delta
 -- name    : GlobalTheory.Core.Rk.FockBox.dRho_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:34:55.297647+00:00
 -- url     : https://prove2.me/theorems/0eed483e-6ec5-5fc5-8d4a-8c0e6df8dc74

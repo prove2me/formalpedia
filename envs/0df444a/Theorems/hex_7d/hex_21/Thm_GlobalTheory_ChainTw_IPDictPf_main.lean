@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_21.Thm_GlobalTheory_ChainTw_IPDictPf_main
 -- name    : GlobalTheory.ChainTw.IPDictPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:33.449161+00:00
 -- url     : https://prove2.me/theorems/7d21cc7e-a7ee-5454-a76f-b89e85424b2f

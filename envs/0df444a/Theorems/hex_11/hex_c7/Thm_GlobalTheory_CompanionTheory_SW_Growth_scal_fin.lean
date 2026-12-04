@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_CompanionTheory_SW_Growth_scal_fin
 -- name    : GlobalTheory.CompanionTheory.SW.Growth.scal_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:45:52.075126+00:00
 -- url     : https://prove2.me/theorems/11c7a489-a7dd-5bf3-830c-2d6ab2f6eb14

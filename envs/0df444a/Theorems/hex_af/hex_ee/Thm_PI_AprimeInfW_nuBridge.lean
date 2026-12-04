@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ee.Thm_PI_AprimeInfW_nuBridge
 -- name    : PI.AprimeInfW.nuBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:55:59.752294+00:00
 -- url     : https://prove2.me/theorems/afee3c66-fe53-5dc7-b967-f9345382f857

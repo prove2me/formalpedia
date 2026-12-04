@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c0.Thm_GlobalTheory_CompanionTheory_KFin_mem_stabLat
 -- name    : GlobalTheory.CompanionTheory.KFin.mem_stabLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:36:36.299797+00:00
 -- url     : https://prove2.me/theorems/97c0b902-0788-5929-b8b7-f82cc5551a58

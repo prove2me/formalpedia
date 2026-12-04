@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f5.Thm_GlobalTheory_T_hermLineBundleGeometricDegree_nonneg_of_semiPos
 -- name    : GlobalTheory.T.hermLineBundleGeometricDegree_nonneg_of_semiPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:58.423494+00:00
 -- url     : https://prove2.me/theorems/27f5bf8b-670d-5abd-98c8-164ec799d058

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4b.Thm_GlobalTheory_T_weilDatum_unique_on_thetaFunctions
 -- name    : GlobalTheory.T.weilDatum_unique_on_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:45:17.897512+00:00
 -- url     : https://prove2.me/theorems/2b4baed8-3b0b-5fc0-be52-f3d3979edd9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fd.Thm_GlobalTheory_Mem_PreXModel_embLL_tauLL
 -- name    : GlobalTheory.Mem.PreXModel.embLL_tauLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:08.580109+00:00
 -- url     : https://prove2.me/theorems/6bfd0f48-ab0d-52ee-b490-b81a25868a8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e9.Thm_GlobalTheory_IntLetterCoord_main
 -- name    : GlobalTheory.IntLetterCoord.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:58.455229+00:00
 -- url     : https://prove2.me/theorems/a9e928e3-c61a-5740-a158-b6035f6d76fe

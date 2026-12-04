@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2b.Thm_P2M_GlobalTheory_WeylFour_LocInv_continuous_psiAt__fe399ad37e8a
 -- name    : P2M_GlobalTheory_WeylFour_LocInv_continuous_psiAt__fe399ad37e8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:07.651626+00:00
 -- url     : https://prove2.me/theorems/ad2b1586-8fd6-58c7-a1c8-189410cb29c7

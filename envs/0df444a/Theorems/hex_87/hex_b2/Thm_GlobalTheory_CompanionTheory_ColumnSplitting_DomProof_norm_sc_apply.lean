@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b2.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_norm_sc_apply
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.norm_sc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:46:00.612586+00:00
 -- url     : https://prove2.me/theorems/87b20011-e603-523a-bc27-58252bbf5040

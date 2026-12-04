@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c1.Thm_GlobalTheory_Core_Deg_ndRow_mono
 -- name    : GlobalTheory.Core.Deg.ndRow_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:26.330913+00:00
 -- url     : https://prove2.me/theorems/38c1bb86-fa53-583b-8234-39f39f075e09

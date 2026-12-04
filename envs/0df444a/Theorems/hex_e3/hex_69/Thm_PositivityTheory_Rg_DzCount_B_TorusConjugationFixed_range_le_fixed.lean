@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_69.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_range_le_fixed
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.range_le_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:06.74879+00:00
 -- url     : https://prove2.me/theorems/e369f57d-23e1-5578-8150-3adadb3b529e

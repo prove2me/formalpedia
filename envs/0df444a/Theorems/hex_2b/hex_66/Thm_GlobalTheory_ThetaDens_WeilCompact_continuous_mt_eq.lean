@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_66.Thm_GlobalTheory_ThetaDens_WeilCompact_continuous_mt_eq
 -- name    : GlobalTheory.ThetaDens.WeilCompact.continuous_mt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:13:55.589686+00:00
 -- url     : https://prove2.me/theorems/2b6650a2-8bb1-5476-9f3a-6cc035a50b6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_72.Thm_PositivityTheory_SiegelWeilFormula_Avac_IdI_mul
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.IdI.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:25:32.861941+00:00
 -- url     : https://prove2.me/theorems/6672f87c-3f92-5f55-a5f2-78efea580a8e

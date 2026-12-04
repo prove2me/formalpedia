@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_7b.hex_2b.Thm_PositivityTheory_Rg_BcB_E1_posIdele_val
+-- name    : PositivityTheory.Rg.BcB.E1.posIdele_val
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T20:16:24.000017+00:00
+-- url     : https://prove2.me/theorems/7b2b0cd6-74c1-5bca-aadd-51ff5d8cb7a8
+-- title:
+--   E1: pos Idele val
+-- statement:
+--   The E1 construction uses the pos Idele val property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ThetaCellCovers/ContinuousPA.lean#L109-L111
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/ThetaCellCovers/ContinuousPA.lean#L109-L111
+
+import Definitions.hex_c9.hex_e0.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_AdmissibleLeHolds
+import Definitions.hex_e3.hex_83.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele
+import Definitions.hex_ca.hex_f1.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_ContinuousPA
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC PositivityTheory.Rg.Rs GlobalTheory.CuspRep.CuspidalL2GL PositivityTheory.Rg.BcB.D1
+open GroundTheory.Automorphic.Reduction
+open scoped ENNReal Pointwise
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E1
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E]
+
+theorem PositivityTheory.Rg.BcB.E1.posIdele_val (t : ℝ) : ((posIdele (K := E) (Real.exp t) (Real.exp_pos t) : (Ad E)ˣ) : Ad E) = pA E (Real.exp t) := by sorry

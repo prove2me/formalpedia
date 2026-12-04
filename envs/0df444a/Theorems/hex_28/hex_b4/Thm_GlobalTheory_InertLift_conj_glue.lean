@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b4.Thm_GlobalTheory_InertLift_conj_glue
 -- name    : GlobalTheory.InertLift.conj_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:23.257988+00:00
 -- url     : https://prove2.me/theorems/28b4f577-5fe4-5a04-a524-cd633ded7834

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_50.Thm_GlobalTheory_CompanionTheory_DiagProperProof_continuous_th
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.continuous_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:35:02.976479+00:00
 -- url     : https://prove2.me/theorems/7b5005e3-0544-51b1-a231-1f982711a58c

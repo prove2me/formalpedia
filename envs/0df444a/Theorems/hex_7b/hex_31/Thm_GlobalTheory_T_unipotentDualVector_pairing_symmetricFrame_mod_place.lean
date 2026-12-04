@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_31.Thm_GlobalTheory_T_unipotentDualVector_pairing_symmetricFrame_mod_place
 -- name    : GlobalTheory.T.unipotentDualVector_pairing_symmetricFrame_mod_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:31.33315+00:00
 -- url     : https://prove2.me/theorems/7b31fa04-76d7-52be-bf61-23463845bd54

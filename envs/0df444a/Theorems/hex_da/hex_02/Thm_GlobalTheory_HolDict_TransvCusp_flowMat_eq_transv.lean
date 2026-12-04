@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_02.Thm_GlobalTheory_HolDict_TransvCusp_flowMat_eq_transv
 -- name    : GlobalTheory.HolDict.TransvCusp.flowMat_eq_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:23:59.787826+00:00
 -- url     : https://prove2.me/theorems/da022839-becd-5950-8a4d-32f5853702d2

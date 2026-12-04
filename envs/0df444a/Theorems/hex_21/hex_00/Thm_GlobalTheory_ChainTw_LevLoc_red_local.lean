@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_00.Thm_GlobalTheory_ChainTw_LevLoc_red_local
 -- name    : GlobalTheory.ChainTw.LevLoc.red_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:14:58.704178+00:00
 -- url     : https://prove2.me/theorems/21000cd0-b16f-5d74-bd79-9b1138d0be85

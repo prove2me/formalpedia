@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0b.Thm_GlobalTheory_T_gelfand_pair_spherical_vector_unique
 -- name    : GlobalTheory.T.gelfand_pair_spherical_vector_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:50:46.564746+00:00
 -- url     : https://prove2.me/theorems/710bd1bf-fe32-55f7-baf0-9c8b78012e19

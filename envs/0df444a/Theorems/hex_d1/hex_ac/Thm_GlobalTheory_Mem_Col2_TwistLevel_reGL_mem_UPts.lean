@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_GlobalTheory_Mem_Col2_TwistLevel_reGL_mem_UPts
 -- name    : GlobalTheory.Mem.Col2.TwistLevel.reGL_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:47:11.620874+00:00
 -- url     : https://prove2.me/theorems/d1ac17df-a796-51c7-af7e-d444808d1854

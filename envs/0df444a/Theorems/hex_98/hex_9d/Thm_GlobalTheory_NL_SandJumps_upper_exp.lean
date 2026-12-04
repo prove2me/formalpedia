@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9d.Thm_GlobalTheory_NL_SandJumps_upper_exp
 -- name    : GlobalTheory.NL.SandJumps.upper_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:23:19.286295+00:00
 -- url     : https://prove2.me/theorems/989d2202-645e-55cf-99b9-090c0ef517e9

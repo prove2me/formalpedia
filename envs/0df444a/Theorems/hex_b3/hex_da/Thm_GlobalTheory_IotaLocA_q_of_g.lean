@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_da.Thm_GlobalTheory_IotaLocA_q_of_g
 -- name    : GlobalTheory.IotaLocA.q_of_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:00.87149+00:00
 -- url     : https://prove2.me/theorems/b3dab654-d4a7-5b59-b178-f93fb7d0677a

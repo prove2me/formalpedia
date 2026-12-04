@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_82.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LatticePartsOverBalls_keepsSup_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.LatticePartsOverBalls.keepsSup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:51.641078+00:00
 -- url     : https://prove2.me/theorems/e4822918-6834-5902-bc00-69dfce96a159

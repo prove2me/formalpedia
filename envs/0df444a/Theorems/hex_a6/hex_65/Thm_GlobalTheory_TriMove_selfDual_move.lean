@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_65.Thm_GlobalTheory_TriMove_selfDual_move
 -- name    : GlobalTheory.TriMove.selfDual_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:57:00.501339+00:00
 -- url     : https://prove2.me/theorems/a665e0c7-0ce9-5955-b3df-25f6c8907790

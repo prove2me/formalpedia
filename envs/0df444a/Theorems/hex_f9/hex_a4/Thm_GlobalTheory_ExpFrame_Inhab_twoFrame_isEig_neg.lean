@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a4.Thm_GlobalTheory_ExpFrame_Inhab_twoFrame_isEig_neg
 -- name    : GlobalTheory.ExpFrame.Inhab.twoFrame_isEig_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:37.450365+00:00
 -- url     : https://prove2.me/theorems/f9a4547a-752e-531d-b283-c178589b196f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9b.Thm_P2M_period_ring_base_base__C_one_9de1c0032bc3
 -- name    : P2M_period_ring_base_base__C_one_9de1c0032bc3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:47.911195+00:00
 -- url     : https://prove2.me/theorems/5c9bbcef-18de-5f05-91cb-bb2a389e964a

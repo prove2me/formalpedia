@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_GroundTheory_PAdicHodge_WABridge_coe_iterate_powRadius
 -- name    : GroundTheory.PAdicHodge.WABridge.coe_iterate_powRadius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:02:42.976919+00:00
 -- url     : https://prove2.me/theorems/959b57f8-307c-5270-a3cf-b35b22b7e860

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e1.Thm_GlobalTheory_PlaneComplementSig_sig
 -- name    : GlobalTheory.PlaneComplementSig.sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:05.820509+00:00
 -- url     : https://prove2.me/theorems/47e1a8a4-f586-5dd7-933a-3a43db0dd4d2

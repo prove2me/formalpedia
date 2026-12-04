@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d6.Thm_GlobalTheory_JointHarm_Sph_coeff_eq
 -- name    : GlobalTheory.JointHarm.Sph.coeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:47:01.426728+00:00
 -- url     : https://prove2.me/theorems/81d6621c-26ba-5f1f-8212-1e42f39978df

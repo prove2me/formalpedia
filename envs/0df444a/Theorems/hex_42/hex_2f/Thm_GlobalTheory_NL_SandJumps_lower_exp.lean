@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2f.Thm_GlobalTheory_NL_SandJumps_lower_exp
 -- name    : GlobalTheory.NL.SandJumps.lower_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:24:14.703736+00:00
 -- url     : https://prove2.me/theorems/422f65ff-07e4-5941-b46e-f83eb836c8d8

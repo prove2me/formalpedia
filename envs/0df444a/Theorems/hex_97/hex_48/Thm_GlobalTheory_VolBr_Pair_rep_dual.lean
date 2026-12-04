@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_48.Thm_GlobalTheory_VolBr_Pair_rep_dual
 -- name    : GlobalTheory.VolBr.Pair.rep_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:42:04.176483+00:00
 -- url     : https://prove2.me/theorems/9748abde-2c81-566e-8083-432c216fe791

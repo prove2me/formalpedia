@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5e.Thm_GlobalTheory_T_exists_borel_spherical_same_double_coset_sums_zonal
 -- name    : GlobalTheory.T.exists_borel_spherical_same_double_coset_sums_zonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:30:43.004618+00:00
 -- url     : https://prove2.me/theorems/1f5e7c86-2583-53e0-b4be-6a064ea04eb8

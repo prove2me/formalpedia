@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_GlobalTheory_JSW_MirCinf_exists_kerOpInf_rowFreq_colGL
 -- name    : GlobalTheory.JSW.MirCinf.exists_kerOpInf_rowFreq_colGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:36:16.107198+00:00
 -- url     : https://prove2.me/theorems/f9669805-e000-5dc0-b45a-6ac6495f171f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_PositivityTheory_RgHe_LowestKTypeUnitIntegral_models_holds
 -- name    : PositivityTheory.RgHe.LowestKTypeUnitIntegral.models_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:08.776909+00:00
 -- url     : https://prove2.me/theorems/a73b6b80-0c79-50ff-9afe-e8135e3e0d15

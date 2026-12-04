@@ -65173,7 +65173,7 @@
 {"parent": "FiniteEnergyPlane.exists_dlambdaDensity_ne_zero_of_isOpen", "child": "JHolomorphic.eq_zero_of_norm_dbar_le_of_eqOn_zero", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_eigenEq_solution", "child": "CauchyRiemannIndex.fundamentalSolution_existsUnique", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_eigenEq_solution", "child": "FiniteEnergyPlane_Winding", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic_round", "child": "FiniteEnergyPlane_DiskFoliation", "via": ["statement"]}
 {"parent": "FiniteEnergyPlane.exists_embedded_fastPlane_of_spanningDisk", "child": "FiniteEnergyPlane.energy_le_diskArea", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_embedded_fastPlane_of_spanningDisk", "child": "FiniteEnergyPlane.exists_embeddedHoloDisk_near_elliptic", "via": ["solution"]}
@@ -65305,7 +65305,7 @@
 {"parent": "FiniteEnergyPlane.exists_forall_norm_lt_of_eq_shiftA_self", "child": "FiniteEnergyPlane.isPrime_of_isFastPlane_of_isNondegenerateEnd", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_forall_norm_lt_of_eq_shiftA_self", "child": "FiniteEnergyPlane.rescale_isFiniteEnergyCurve", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_forall_norm_lt_of_eq_shiftA_self", "child": "FiniteEnergyPlane_Fredholm", "via": ["solution", "statement"]}
-{"parent": "FiniteEnergyPlane.exists_gradNorm_le_near_boundary", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_gradNorm_le_near_boundary", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_gradNorm_le_of_dlambdaEnergy_le", "child": "FiniteEnergyPlane.exists_bubble", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_gradNorm_le_of_dlambdaEnergy_le", "child": "FiniteEnergyPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_halfCyl_solution_of_complexGraph", "child": "FiniteEnergyPlane.GraphEnd.halfCyl_equation_of_graph", "via": ["solution"]}
@@ -81161,7 +81161,7 @@
 {"parent": "FixedPriceTrade.Supplement.theorem_E", "child": "FixedPriceTrade_Supplement_J2", "via": ["statement"]}
 {"parent": "FixedPriceTrade.Supplement.theorem_E", "child": "FixedPriceTrade_Supplement_R2", "via": ["statement"]}
 {"parent": "FixedPriceTrade.eq_48_49_root", "child": "FixedPriceTrade_SCurve", "via": ["statement"]}
-{"parent": "FixedPriceTrade.eq_5_closed_form", "child": "FixedPriceTrade_SCurve", "via": ["statement"]}
+{"parent": "FixedPriceTrade.eq_5_closed_form", "child": "FixedPriceTrade_SCurve", "via": ["solution", "statement"]}
 {"parent": "FixedPriceTrade.eq_7_8_scalar_curve", "child": "FixedPriceTrade_SCurve", "via": ["statement"]}
 {"parent": "FixedPriceTrade.gamma_max_exists", "child": "FixedPriceTrade_welfareRatio", "via": ["statement"]}
 {"parent": "FixedPriceTrade.lemma_5_1", "child": "FixedPriceTrade_energy", "via": ["statement"]}

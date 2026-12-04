@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_06.Thm_GlobalTheory_TwLatInj_invT_injective
 -- name    : GlobalTheory.TwLatInj.invT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:55.482161+00:00
 -- url     : https://prove2.me/theorems/5806b85d-da9c-58a7-b85e-51220a255e50

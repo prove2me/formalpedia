@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_45.Thm_P2M_GlobalTheory_CompanionTheory_FamClP_mem_rStab__d57973e15c97
 -- name    : P2M_GlobalTheory_CompanionTheory_FamClP_mem_rStab__d57973e15c97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:23.194653+00:00
 -- url     : https://prove2.me/theorems/56458ba9-ed73-5e14-9d2e-393df9afe54b

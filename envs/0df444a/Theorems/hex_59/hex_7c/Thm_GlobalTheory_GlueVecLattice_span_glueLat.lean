@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7c.Thm_GlobalTheory_GlueVecLattice_span_glueLat
 -- name    : GlobalTheory.GlueVecLattice.span_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:55.081998+00:00
 -- url     : https://prove2.me/theorems/597cb9ec-c930-5f65-861a-1ace776b6c14

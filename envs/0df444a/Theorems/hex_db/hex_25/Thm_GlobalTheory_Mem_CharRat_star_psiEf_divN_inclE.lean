@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_25.Thm_GlobalTheory_Mem_CharRat_star_psiEf_divN_inclE
 -- name    : GlobalTheory.Mem.CharRat.star_psiEf_divN_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:49.657113+00:00
 -- url     : https://prove2.me/theorems/db252e3f-4182-51d3-b39a-aff7f845ac57

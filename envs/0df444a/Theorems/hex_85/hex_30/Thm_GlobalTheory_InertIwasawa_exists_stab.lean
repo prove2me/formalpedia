@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_30.Thm_GlobalTheory_InertIwasawa_exists_stab
 -- name    : GlobalTheory.InertIwasawa.exists_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:35.990682+00:00
 -- url     : https://prove2.me/theorems/85308865-6c9b-583f-9dad-d4ff60584454

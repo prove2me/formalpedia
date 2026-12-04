@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6a.Thm_PositivityTheory_RgGu_NR_SomeRed_intw_symm
 -- name    : PositivityTheory.RgGu.NR.SomeRed.intw_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:52:11.370389+00:00
 -- url     : https://prove2.me/theorems/846aca4e-1686-521b-a332-672c61521317

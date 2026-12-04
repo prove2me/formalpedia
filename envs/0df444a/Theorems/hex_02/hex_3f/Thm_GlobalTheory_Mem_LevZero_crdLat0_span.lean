@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3f.Thm_GlobalTheory_Mem_LevZero_crdLat0_span
 -- name    : GlobalTheory.Mem.LevZero.crdLat0_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:41:40.672015+00:00
 -- url     : https://prove2.me/theorems/023f53b2-c2ef-52e2-853f-2755513d6cbe

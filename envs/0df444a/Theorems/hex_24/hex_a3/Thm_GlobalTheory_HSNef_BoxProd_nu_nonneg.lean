@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a3.Thm_GlobalTheory_HSNef_BoxProd_nu_nonneg
 -- name    : GlobalTheory.HSNef.BoxProd.nu_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:22:57.398166+00:00
 -- url     : https://prove2.me/theorems/24a33fa4-8424-5208-bc16-65658ba038aa

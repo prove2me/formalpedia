@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b2.Thm_GlobalTheory_T_cartierDivOfGlobalSection_pow_numEquiv_multiple
 -- name    : GlobalTheory.T.cartierDivOfGlobalSection_pow_numEquiv_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:50.75152+00:00
 -- url     : https://prove2.me/theorems/68b2ffb4-eecd-558f-b235-ac40ecfdf047

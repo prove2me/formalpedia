@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_02.Thm_GlobalTheory_ArchRec_HighTie_cjc_exp
 -- name    : GlobalTheory.ArchRec.HighTie.cjc_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:09.223602+00:00
 -- url     : https://prove2.me/theorems/b80245fa-ad4b-5985-b393-742043a9c9ea

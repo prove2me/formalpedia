@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3a.Thm_GlobalTheory_KerWt_map_jetMap
 -- name    : GlobalTheory.KerWt.map_jetMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:49.927466+00:00
 -- url     : https://prove2.me/theorems/c83a1a34-982c-5f2d-9d3c-7988826c9cc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c0.Thm_GlobalTheory_KeyRel_nrat_inv_orth
 -- name    : GlobalTheory.KeyRel.nrat_inv_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:34:04.589592+00:00
 -- url     : https://prove2.me/theorems/bfc0ecf1-effa-55ad-8719-7f264f9ad7d9

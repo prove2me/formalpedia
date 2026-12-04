@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_14.Thm_GlobalTheory_T_cmQuadraticCharacter_eq_prod_realSigns
 -- name    : GlobalTheory.T.cmQuadraticCharacter_eq_prod_realSigns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:02:38.616486+00:00
 -- url     : https://prove2.me/theorems/bb14075c-7067-5ea4-9a8f-7a4d98195dc6

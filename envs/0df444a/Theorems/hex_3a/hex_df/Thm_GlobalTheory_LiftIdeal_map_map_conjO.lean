@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_df.Thm_GlobalTheory_LiftIdeal_map_map_conjO
 -- name    : GlobalTheory.LiftIdeal.map_map_conjO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:24:59.711955+00:00
 -- url     : https://prove2.me/theorems/3adf3631-aac5-5e85-b81d-0f459ac8104d

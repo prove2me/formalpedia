@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7a.Thm_GlobalTheory_WachFrame_coord_fixed
 -- name    : GlobalTheory.WachFrame.coord_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:48.801099+00:00
 -- url     : https://prove2.me/theorems/dd7aef53-30d2-50a5-bc1c-6ef8de17da25

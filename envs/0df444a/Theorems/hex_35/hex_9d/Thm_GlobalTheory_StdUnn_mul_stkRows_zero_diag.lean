@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9d.Thm_GlobalTheory_StdUnn_mul_stkRows_zero_diag
 -- name    : GlobalTheory.StdUnn.mul_stkRows_zero_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:11.459228+00:00
 -- url     : https://prove2.me/theorems/359d9ed7-36a7-50e0-b1d5-29d52e2fbf73

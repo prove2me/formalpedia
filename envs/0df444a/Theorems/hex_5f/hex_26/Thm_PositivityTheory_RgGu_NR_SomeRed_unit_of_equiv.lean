@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_26.Thm_PositivityTheory_RgGu_NR_SomeRed_unit_of_equiv
 -- name    : PositivityTheory.RgGu.NR.SomeRed.unit_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:07:34.685171+00:00
 -- url     : https://prove2.me/theorems/5f26520b-45b2-54d4-8c3a-ce0a6ca0f74a

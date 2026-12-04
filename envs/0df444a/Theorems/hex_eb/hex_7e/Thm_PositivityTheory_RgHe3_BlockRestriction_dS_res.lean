@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7e.Thm_PositivityTheory_RgHe3_BlockRestriction_dS_res
 -- name    : PositivityTheory.RgHe3.BlockRestriction.dS_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:03:57.345497+00:00
 -- url     : https://prove2.me/theorems/eb7e14cb-71eb-5344-bf54-2330fdd15eaf

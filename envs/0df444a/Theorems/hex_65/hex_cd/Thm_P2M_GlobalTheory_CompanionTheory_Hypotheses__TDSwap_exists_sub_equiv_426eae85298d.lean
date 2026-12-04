@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_sub_equiv_426eae85298d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_sub_equiv_426eae85298d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:39.042806+00:00
 -- url     : https://prove2.me/theorems/65cdb739-9ffb-5f5c-bd08-aeb0de07b433

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_17.Thm_GlobalTheory_ThetaSchurBdd_psi_ne_zero
 -- name    : GlobalTheory.ThetaSchurBdd.psi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:14.327148+00:00
 -- url     : https://prove2.me/theorems/3b17179e-00f5-5c03-a8e1-bd59a30fce14

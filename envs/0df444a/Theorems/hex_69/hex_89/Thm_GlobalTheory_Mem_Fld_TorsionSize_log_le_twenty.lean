@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_89.Thm_GlobalTheory_Mem_Fld_TorsionSize_log_le_twenty
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.log_le_twenty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:20.933325+00:00
 -- url     : https://prove2.me/theorems/69894309-9757-5d42-ba3c-ef6414b5cde7

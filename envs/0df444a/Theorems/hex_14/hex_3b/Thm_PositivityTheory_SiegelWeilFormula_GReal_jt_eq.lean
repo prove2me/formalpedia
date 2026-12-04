@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3b.Thm_PositivityTheory_SiegelWeilFormula_GReal_jt_eq
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.jt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:52.836843+00:00
 -- url     : https://prove2.me/theorems/143b441f-cb90-5fef-85ab-dab6276bb80c

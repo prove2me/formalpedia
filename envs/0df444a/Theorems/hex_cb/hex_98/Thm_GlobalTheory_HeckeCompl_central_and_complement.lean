@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_98.Thm_GlobalTheory_HeckeCompl_central_and_complement
 -- name    : GlobalTheory.HeckeCompl.central_and_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:12:59.94137+00:00
 -- url     : https://prove2.me/theorems/cb98fc28-647c-53e8-96e6-f9035b4997b6

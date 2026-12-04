@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_66.Thm_GlobalTheory_PairStep_qNum_zero_zero
 -- name    : GlobalTheory.PairStep.qNum_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:13.75338+00:00
 -- url     : https://prove2.me/theorems/7566c834-d736-5a28-8e04-2e47c4f6212f

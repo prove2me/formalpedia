@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_80.Thm_GlobalTheory_CutProdLev_cutGL_mem_St_of_mem_prodLev
 -- name    : GlobalTheory.CutProdLev.cutGL_mem_St_of_mem_prodLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:48:10.481675+00:00
 -- url     : https://prove2.me/theorems/e88059e3-fb60-5b06-b437-393416245f92

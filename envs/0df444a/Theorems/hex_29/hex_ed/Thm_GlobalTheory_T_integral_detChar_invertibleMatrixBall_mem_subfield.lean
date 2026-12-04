@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ed.Thm_GlobalTheory_T_integral_detChar_invertibleMatrixBall_mem_subfield
 -- name    : GlobalTheory.T.integral_detChar_invertibleMatrixBall_mem_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:57:14.383857+00:00
 -- url     : https://prove2.me/theorems/29ed8647-798f-51c1-b539-3e52d80af965

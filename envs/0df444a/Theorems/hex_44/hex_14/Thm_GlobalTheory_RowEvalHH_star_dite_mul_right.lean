@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_14.Thm_GlobalTheory_RowEvalHH_star_dite_mul_right
 -- name    : GlobalTheory.RowEvalHH.star_dite_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:26.172092+00:00
 -- url     : https://prove2.me/theorems/44141117-ec3d-5590-8dc8-dbddb9e1aa1a

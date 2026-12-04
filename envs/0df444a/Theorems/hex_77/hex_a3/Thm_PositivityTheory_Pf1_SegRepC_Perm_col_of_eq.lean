@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a3.Thm_PositivityTheory_Pf1_SegRepC_Perm_col_of_eq
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.col_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:20.210393+00:00
 -- url     : https://prove2.me/theorems/77a357e1-d7aa-51fd-952a-e17bdcfe8229

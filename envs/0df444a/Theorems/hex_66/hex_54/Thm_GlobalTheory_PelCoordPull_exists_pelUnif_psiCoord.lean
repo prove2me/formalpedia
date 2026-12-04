@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_54.Thm_GlobalTheory_PelCoordPull_exists_pelUnif_psiCoord
 -- name    : GlobalTheory.PelCoordPull.exists_pelUnif_psiCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:06.518152+00:00
 -- url     : https://prove2.me/theorems/6654a0be-6103-5ebb-adc1-8855db6d0d7d

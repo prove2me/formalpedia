@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f1.Thm_PositivityTheory_Pf1_SegRepC_Perm_row_of_eq
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.row_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:48.954937+00:00
 -- url     : https://prove2.me/theorems/4cf15f51-dd0d-506e-9b02-cf43c77ef2fc

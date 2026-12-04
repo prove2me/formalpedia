@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ec.Thm_FunctorialResolution_EmbeddedResolution_coverHypersurfaceIdeal_inl
 -- name    : FunctorialResolution.EmbeddedResolution.coverHypersurfaceIdeal_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:47.297586+00:00
 -- url     : https://prove2.me/theorems/1aec4a77-d4fd-5ddc-8d1c-27305bf1e595

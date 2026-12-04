@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b7.Thm_GlobalTheory_GoodProjLevel_postOn_gaL_mem_goodPart
 -- name    : GlobalTheory.GoodProjLevel.postOn_gaL_mem_goodPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:36.923227+00:00
 -- url     : https://prove2.me/theorems/28b77887-e9c9-5813-870c-08b9ac18402a

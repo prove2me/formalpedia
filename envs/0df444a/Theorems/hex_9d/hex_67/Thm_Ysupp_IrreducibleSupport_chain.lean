@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_67.Thm_Ysupp_IrreducibleSupport_chain
 -- name    : Ysupp.IrreducibleSupport.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:58.459195+00:00
 -- url     : https://prove2.me/theorems/9d67ca74-d590-531f-8eb7-a71e0b817d26

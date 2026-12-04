@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0a.Thm_GlobalTheory_ShortMove_map_pushLet
 -- name    : GlobalTheory.ShortMove.map_pushLet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:23:09.209162+00:00
 -- url     : https://prove2.me/theorems/c30a7ffb-4ab4-577a-9543-acbb13197d7a

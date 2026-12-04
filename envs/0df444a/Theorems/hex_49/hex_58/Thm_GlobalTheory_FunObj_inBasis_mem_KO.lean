@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_58.Thm_GlobalTheory_FunObj_inBasis_mem_KO
 -- name    : GlobalTheory.FunObj.inBasis_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:35:06.210079+00:00
 -- url     : https://prove2.me/theorems/49588761-5433-5cd5-9ece-1a28ff7d7b95

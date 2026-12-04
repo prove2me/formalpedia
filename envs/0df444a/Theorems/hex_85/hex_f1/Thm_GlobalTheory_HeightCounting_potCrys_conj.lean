@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f1.Thm_GlobalTheory_HeightCounting_potCrys_conj
 -- name    : GlobalTheory.HeightCounting.potCrys_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:23.551543+00:00
 -- url     : https://prove2.me/theorems/85f174f1-cf0c-5812-b2a2-0ad0f0980438

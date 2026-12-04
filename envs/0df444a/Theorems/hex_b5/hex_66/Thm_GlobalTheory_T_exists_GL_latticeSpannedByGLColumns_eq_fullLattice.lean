@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_66.Thm_GlobalTheory_T_exists_GL_latticeSpannedByGLColumns_eq_fullLattice
 -- name    : GlobalTheory.T.exists_GL_latticeSpannedByGLColumns_eq_fullLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:58.641485+00:00
 -- url     : https://prove2.me/theorems/b5662905-0d01-50ff-aa82-063af1add020

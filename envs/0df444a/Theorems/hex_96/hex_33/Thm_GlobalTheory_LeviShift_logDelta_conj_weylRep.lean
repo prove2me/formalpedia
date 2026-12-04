@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_33.Thm_GlobalTheory_LeviShift_logDelta_conj_weylRep
 -- name    : GlobalTheory.LeviShift.logDelta_conj_weylRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:48:38.531994+00:00
 -- url     : https://prove2.me/theorems/96338bf8-3208-5e05-ab6c-84c539d1dc9e

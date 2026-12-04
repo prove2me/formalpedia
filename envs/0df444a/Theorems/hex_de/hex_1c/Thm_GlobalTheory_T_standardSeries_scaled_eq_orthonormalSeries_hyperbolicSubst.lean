@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1c.Thm_GlobalTheory_T_standardSeries_scaled_eq_orthonormalSeries_hyperbolicSubst
 -- name    : GlobalTheory.T.standardSeries_scaled_eq_orthonormalSeries_hyperbolicSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:00:52.462273+00:00
 -- url     : https://prove2.me/theorems/de1c1c99-ab21-50d8-9910-858d2d4cbcf6

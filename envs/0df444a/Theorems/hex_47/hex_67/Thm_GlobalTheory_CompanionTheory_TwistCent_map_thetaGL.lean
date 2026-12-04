@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_67.Thm_GlobalTheory_CompanionTheory_TwistCent_map_thetaGL
 -- name    : GlobalTheory.CompanionTheory.TwistCent.map_thetaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:13.514876+00:00
 -- url     : https://prove2.me/theorems/4767d8cd-6fee-5d15-9bc8-ef9204bb9446

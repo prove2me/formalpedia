@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9b.Thm_GlobalTheory_ArchRec_HighTie_phi_torus
 -- name    : GlobalTheory.ArchRec.HighTie.phi_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:00.615296+00:00
 -- url     : https://prove2.me/theorems/d29bf7d9-aaa3-5c08-af5c-c5dde18ae7dd

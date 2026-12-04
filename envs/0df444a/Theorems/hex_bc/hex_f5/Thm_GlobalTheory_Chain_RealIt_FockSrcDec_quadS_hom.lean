@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f5.Thm_GlobalTheory_Chain_RealIt_FockSrcDec_quadS_hom
 -- name    : GlobalTheory.Chain.RealIt.FockSrcDec.quadS_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:38.598757+00:00
 -- url     : https://prove2.me/theorems/bcf59a44-e876-590f-a74e-51c1cbfd713e

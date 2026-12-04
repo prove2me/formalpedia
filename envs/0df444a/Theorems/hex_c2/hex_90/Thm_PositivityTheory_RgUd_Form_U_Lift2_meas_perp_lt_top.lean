@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_90.Thm_PositivityTheory_RgUd_Form_U_Lift2_meas_perp_lt_top
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.meas_perp_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:47:03.056288+00:00
 -- url     : https://prove2.me/theorems/c290bd16-a028-5f17-ad0e-ba8bde8f95ab

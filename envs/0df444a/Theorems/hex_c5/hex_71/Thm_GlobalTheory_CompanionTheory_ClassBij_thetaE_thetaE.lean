@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_71.Thm_GlobalTheory_CompanionTheory_ClassBij_thetaE_thetaE
 -- name    : GlobalTheory.CompanionTheory.ClassBij.thetaE_thetaE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:55.654798+00:00
 -- url     : https://prove2.me/theorems/c571c38a-2d23-5e56-bf3e-9d886803a85d

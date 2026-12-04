@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_93.Thm_GlobalTheory_PowGerm_powPEL_of_laws
 -- name    : GlobalTheory.PowGerm.powPEL_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:03.213437+00:00
 -- url     : https://prove2.me/theorems/3a934bb2-4216-5608-b3fd-dbb4d9532b87

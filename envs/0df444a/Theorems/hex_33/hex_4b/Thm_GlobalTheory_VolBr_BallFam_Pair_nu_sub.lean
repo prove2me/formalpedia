@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4b.Thm_GlobalTheory_VolBr_BallFam_Pair_nu_sub
 -- name    : GlobalTheory.VolBr.BallFam.Pair.nu_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:06:06.029533+00:00
 -- url     : https://prove2.me/theorems/334bff87-dc25-5637-80c1-afadc2e164a3

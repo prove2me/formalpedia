@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_GlobalTheory_BotPairSmall_CvFix_om_cvec_of_congOne
 -- name    : GlobalTheory.BotPairSmall.CvFix.om_cvec_of_congOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:07:29.008769+00:00
 -- url     : https://prove2.me/theorems/3165050b-0d8f-5596-9d58-ade5b2c5bceb

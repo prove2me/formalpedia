@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3c.Thm_GlobalTheory_HSNef_ChangePair_loc_eq
 -- name    : GlobalTheory.HSNef.ChangePair.loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:54.212495+00:00
 -- url     : https://prove2.me/theorems/1f3c2415-2d2e-5b26-99a1-33a0aa1e3c1a

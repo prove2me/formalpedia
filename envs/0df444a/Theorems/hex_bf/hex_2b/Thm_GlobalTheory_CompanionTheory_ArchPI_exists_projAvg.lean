@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2b.Thm_GlobalTheory_CompanionTheory_ArchPI_exists_projAvg
 -- name    : GlobalTheory.CompanionTheory.ArchPI.exists_projAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:21:12.746034+00:00
 -- url     : https://prove2.me/theorems/bf2b45b7-d9ba-5c37-a336-84fea9e7fd94

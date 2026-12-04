@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9b.Thm_GlobalTheory_T_unitary_at_splitPlace_localBases
 -- name    : GlobalTheory.T.unitary_at_splitPlace_localBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:03:43.341337+00:00
 -- url     : https://prove2.me/theorems/259b3537-9f64-59e5-990d-a01223bf9de9

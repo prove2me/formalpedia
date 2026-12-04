@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9b.Thm_PI_AprimeInfW_MuB_betaI_bridge
 -- name    : PI.AprimeInfW.MuB.betaI_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:47:34.469823+00:00
 -- url     : https://prove2.me/theorems/829b634a-89ce-5f3d-86ec-5ff610fe7058

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_98.Thm_GlobalTheory_FrameIdem_cut_mem_St_red
 -- name    : GlobalTheory.FrameIdem.cut_mem_St_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:44.973297+00:00
 -- url     : https://prove2.me/theorems/ef98c99e-6444-5b0f-a67f-4efddd0c07eb

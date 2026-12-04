@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e2.Thm_GlobalTheory_RowIndex_mem_mod_iff
 -- name    : GlobalTheory.RowIndex.mem_mod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:33.137879+00:00
 -- url     : https://prove2.me/theorems/3fe24b70-a262-5753-ad62-45ddb5dc8527

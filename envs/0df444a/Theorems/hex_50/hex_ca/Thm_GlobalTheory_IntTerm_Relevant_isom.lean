@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ca.Thm_GlobalTheory_IntTerm_Relevant_isom
 -- name    : GlobalTheory.IntTerm.Relevant.isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:05.371856+00:00
 -- url     : https://prove2.me/theorems/50cac891-8ea8-5c69-8b97-2e049cf11e28

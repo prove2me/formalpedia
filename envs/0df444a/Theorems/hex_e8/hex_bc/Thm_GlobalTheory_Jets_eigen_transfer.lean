@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bc.Thm_GlobalTheory_Jets_eigen_transfer
 -- name    : GlobalTheory.Jets.eigen_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:48.361148+00:00
 -- url     : https://prove2.me/theorems/e8bc06ea-32cb-53b5-bdc3-c14df29405d4

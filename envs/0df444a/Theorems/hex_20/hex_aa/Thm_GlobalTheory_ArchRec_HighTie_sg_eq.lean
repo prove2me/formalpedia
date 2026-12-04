@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_aa.Thm_GlobalTheory_ArchRec_HighTie_sg_eq
 -- name    : GlobalTheory.ArchRec.HighTie.sg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:12.057931+00:00
 -- url     : https://prove2.me/theorems/20aa1b20-62b3-538d-83ec-0408e1a1f50c

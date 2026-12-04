@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_GlobalTheory_JetScale_jetLin_scaleCoord
 -- name    : GlobalTheory.JetScale.jetLin_scaleCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:14.655572+00:00
 -- url     : https://prove2.me/theorems/78562a7d-5787-5c22-96bb-cfaa5d37000d

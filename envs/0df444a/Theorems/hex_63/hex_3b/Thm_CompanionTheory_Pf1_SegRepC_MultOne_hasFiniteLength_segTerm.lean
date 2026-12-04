@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3b.Thm_CompanionTheory_Pf1_SegRepC_MultOne_hasFiniteLength_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.hasFiniteLength_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:48.944141+00:00
 -- url     : https://prove2.me/theorems/633b8b25-526c-5050-9da2-2adecff41930

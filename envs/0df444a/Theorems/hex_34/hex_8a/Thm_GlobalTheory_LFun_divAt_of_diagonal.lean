@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8a.Thm_GlobalTheory_LFun_divAt_of_diagonal
 -- name    : GlobalTheory.LFun.divAt_of_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:21:58.350287+00:00
 -- url     : https://prove2.me/theorems/348acfd8-f0a2-5307-88a5-3cc37170f37f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ee.Thm_GlobalTheory_Mem_SpectralModel_colsPos_tcols
 -- name    : GlobalTheory.Mem.SpectralModel.colsPos_tcols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:09.750148+00:00
 -- url     : https://prove2.me/theorems/f7ee2008-fdbe-521b-b051-588b91c1b313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e2.Thm_GlobalTheory_T_le_arithVolume_of_frequently_smallSections_lower
 -- name    : GlobalTheory.T.le_arithVolume_of_frequently_smallSections_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:57.375238+00:00
 -- url     : https://prove2.me/theorems/2fe2cf34-999e-563f-b89e-4b6b433a656c

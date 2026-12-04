@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f4.Thm_GlobalTheory_CompanionTheory_OrbExist_orbEx
 -- name    : GlobalTheory.CompanionTheory.OrbExist.orbEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:02.240173+00:00
 -- url     : https://prove2.me/theorems/0cf4972f-3675-5c9c-8ca5-eaa745c73367

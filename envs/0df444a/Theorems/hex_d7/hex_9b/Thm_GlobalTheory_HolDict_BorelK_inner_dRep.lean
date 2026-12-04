@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9b.Thm_GlobalTheory_HolDict_BorelK_inner_dRep
 -- name    : GlobalTheory.HolDict.BorelK.inner_dRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:41.65558+00:00
 -- url     : https://prove2.me/theorems/d79b162c-ff7f-5944-ad4b-47199a80ccae

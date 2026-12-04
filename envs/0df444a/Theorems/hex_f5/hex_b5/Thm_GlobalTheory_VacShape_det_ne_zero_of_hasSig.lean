@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b5.Thm_GlobalTheory_VacShape_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.VacShape.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:25:39.687046+00:00
 -- url     : https://prove2.me/theorems/f5b5cd5e-590a-5812-8aa1-000c9feab2a5

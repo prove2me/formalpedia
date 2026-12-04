@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_63.Thm_GlobalTheory_DblVacUnip_exists_unip
 -- name    : GlobalTheory.DblVacUnip.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:16:26.650201+00:00
 -- url     : https://prove2.me/theorems/05633304-553a-5ed5-8e06-f79185a48427

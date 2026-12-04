@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_06.Thm_GlobalTheory_T_integral_right_inverse_exists
 -- name    : GlobalTheory.T.integral_right_inverse_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:41.699462+00:00
 -- url     : https://prove2.me/theorems/d006dd2e-138f-55a0-9159-82a4d81283c5

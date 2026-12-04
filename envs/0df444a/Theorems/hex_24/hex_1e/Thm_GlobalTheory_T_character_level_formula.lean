@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1e.Thm_GlobalTheory_T_character_level_formula
 -- name    : GlobalTheory.T.character_level_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:08:19.546105+00:00
 -- url     : https://prove2.me/theorems/241ee5a3-ae3c-5f8f-9962-9fd5e25deb68

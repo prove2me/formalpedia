@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_43.Thm_GlobalTheory_T_subsingleton_lineBundleCohomology_projBaseChange_iff
 -- name    : GlobalTheory.T.subsingleton_lineBundleCohomology_projBaseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:21.329654+00:00
 -- url     : https://prove2.me/theorems/84436015-1a68-57db-91ac-96fb13d7ff1a

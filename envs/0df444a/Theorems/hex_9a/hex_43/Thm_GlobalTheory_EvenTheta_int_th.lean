@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_43.Thm_GlobalTheory_EvenTheta_int_th
 -- name    : GlobalTheory.EvenTheta.int_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:55:13.678909+00:00
 -- url     : https://prove2.me/theorems/9a43224d-89ce-5af4-bf18-86e6ee9cb480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c1.Thm_GlobalTheory_JetAlg_jetLin_mem
 -- name    : GlobalTheory.JetAlg.jetLin_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:10.102282+00:00
 -- url     : https://prove2.me/theorems/02c16dd9-ad62-588e-a522-cdd85a497157

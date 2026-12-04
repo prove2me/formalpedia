@@ -14455,18 +14455,18 @@
 {"parent": "P2M_Formalism_L2_SG_NormCut_crd_sub__a6f2d7922552", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_AdmNPf", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_SG_NormCut_crd_sub__a6f2d7922552", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_HermitianModuleBetaCongruence", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1353", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralFamilyOfStrictMin", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsDivOfExpandsAt", "via": ["statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TWMain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralFamilyOfStrictMin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBCPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsDivOfExpandsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralSection.main", "child": "GlobalTheory.ThickDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DvrLem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_QuadraticAlgebraValuation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntegralSection.main", "child": "GlobalTheory.IntegralExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsIntOfVgeZero", "via": ["statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntegralSection.main", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsIntOfVgeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleDescent.proper_relAmple_kTriv_of_fieldExtension", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleDescent.proper_relAmple_kTriv_of_fieldExtension", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleDescent.proper_relAmple_kTriv_of_fieldExtension", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifPowOf3", "via": ["solution", "statement"]}

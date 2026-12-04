@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d4.Thm_GlobalTheory_CompanionTheory_GunrNuBound_nu_lower
 -- name    : GlobalTheory.CompanionTheory.GunrNuBound.nu_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:52.363059+00:00
 -- url     : https://prove2.me/theorems/efd415c9-12cc-567a-af44-106b9b766cf0

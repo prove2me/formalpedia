@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_13.Thm_GlobalTheory_Core_Rk_SphSec_gen_exists
 -- name    : GlobalTheory.Core.Rk.SphSec.gen_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:37:09.352105+00:00
 -- url     : https://prove2.me/theorems/781328d5-4481-5ff5-8476-c89668a9e298

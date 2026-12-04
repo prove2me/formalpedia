@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1e.Thm_GlobalTheory_CompanionTheory_CFin_exists_nat_mul_isIntegral_of_isCompact
 -- name    : GlobalTheory.CompanionTheory.CFin.exists_nat_mul_isIntegral_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:40.073105+00:00
 -- url     : https://prove2.me/theorems/651e525d-140f-5cb6-ab5e-e3d9da666237

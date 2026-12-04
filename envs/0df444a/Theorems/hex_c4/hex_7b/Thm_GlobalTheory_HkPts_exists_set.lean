@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7b.Thm_GlobalTheory_HkPts_exists_set
 -- name    : GlobalTheory.HkPts.exists_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:25:47.792759+00:00
 -- url     : https://prove2.me/theorems/c47b2366-d245-5a1f-a787-ca819467316a

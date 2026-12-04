@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ee.Thm_GlobalTheory_LiftInt_intCast_eq_one
 -- name    : GlobalTheory.LiftInt.intCast_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:29.31456+00:00
 -- url     : https://prove2.me/theorems/87ee24f8-a119-5273-b47e-294bb63531b4

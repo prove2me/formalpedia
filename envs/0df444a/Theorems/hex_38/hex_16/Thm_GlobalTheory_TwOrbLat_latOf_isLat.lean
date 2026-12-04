@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_TwOrbLat_latOf_isLat
 -- name    : GlobalTheory.TwOrbLat.latOf_isLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:26:09.689565+00:00
 -- url     : https://prove2.me/theorems/3816ae43-d4c2-51ad-a27e-407636c29cf9

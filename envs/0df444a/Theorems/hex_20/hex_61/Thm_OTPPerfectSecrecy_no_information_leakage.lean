@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_61.Thm_OTPPerfectSecrecy_no_information_leakage
 -- name    : OTPPerfectSecrecy.no_information_leakage
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:43:17.249597+00:00
 -- url     : https://prove2.me/theorems/20617156-982f-5977-a769-dafc635425e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e7.Thm_GlobalTheory_WeylFour_IndOSelf_coe_psiC
 -- name    : GlobalTheory.WeylFour.IndOSelf.coe_psiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:40.619295+00:00
 -- url     : https://prove2.me/theorems/7ce7ad75-10a8-5d01-9870-04feb9dff6a9

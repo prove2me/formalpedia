@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_71.Thm_GlobalTheory_IntTerm_Relevant_mul
 -- name    : GlobalTheory.IntTerm.Relevant.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:22:03.824223+00:00
 -- url     : https://prove2.me/theorems/64719202-cc46-5246-96fa-8c89ebd22b74

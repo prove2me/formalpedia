@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8d.Thm_Formalism_L2_SG_Pf_AllRowsPCount_res_Ep_idem
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.res_Ep_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:12.891752+00:00
 -- url     : https://prove2.me/theorems/658dfa65-3dc8-5b5b-a26d-970ac3bfa76f

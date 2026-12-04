@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2d.Thm_GlobalTheory_ChainOnto_kGL_commensurated_cosetSym
 -- name    : GlobalTheory.ChainOnto.kGL_commensurated_cosetSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:07:55.991959+00:00
 -- url     : https://prove2.me/theorems/d32d82af-63c9-50f5-9bf7-b238dc1a60e7

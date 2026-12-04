@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c2.Thm_GlobalTheory_LevGChar_gU_one
 -- name    : GlobalTheory.LevGChar.gU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:07.44109+00:00
 -- url     : https://prove2.me/theorems/05c2f5bd-4b6a-5cd7-b925-d1f75ef81093

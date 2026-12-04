@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_af.Thm_GlobalTheory_InfDiagExt_ideleMap_infDiag
 -- name    : GlobalTheory.InfDiagExt.ideleMap_infDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:18.425015+00:00
 -- url     : https://prove2.me/theorems/86afef08-f495-5872-b979-c3b40bbc0813

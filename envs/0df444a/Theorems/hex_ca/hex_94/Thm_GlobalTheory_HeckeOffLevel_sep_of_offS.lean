@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_94.Thm_GlobalTheory_HeckeOffLevel_sep_of_offS
 -- name    : GlobalTheory.HeckeOffLevel.sep_of_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:26.68232+00:00
 -- url     : https://prove2.me/theorems/ca94b6ff-4dfb-5cd1-a0fd-8b156ffcce6f

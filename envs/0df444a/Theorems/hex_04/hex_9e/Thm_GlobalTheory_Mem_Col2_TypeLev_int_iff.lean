@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9e.Thm_GlobalTheory_Mem_Col2_TypeLev_int_iff
 -- name    : GlobalTheory.Mem.Col2.TypeLev.int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:57.912371+00:00
 -- url     : https://prove2.me/theorems/049e9675-14ec-57f7-b32c-4e062ce894bb

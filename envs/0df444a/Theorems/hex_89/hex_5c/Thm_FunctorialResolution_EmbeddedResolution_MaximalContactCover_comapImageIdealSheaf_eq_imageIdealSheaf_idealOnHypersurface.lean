@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_comapImageIdealSheaf_eq_imageIdealSheaf_idealOnHypersurface
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.comapImageIdealSheaf_eq_imageIdealSheaf_idealOnHypersurface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:47.74828+00:00
 -- url     : https://prove2.me/theorems/895cc34d-0156-523c-8c08-5b34c0c38685

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4e.Thm_GlobalTheory_LeviCut_nablaBdd_rowDeg_bounds
 -- name    : GlobalTheory.LeviCut.nablaBdd_rowDeg_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:39.697756+00:00
 -- url     : https://prove2.me/theorems/2b4e8e30-d5db-5ca4-bd61-bb7ee8fb1256

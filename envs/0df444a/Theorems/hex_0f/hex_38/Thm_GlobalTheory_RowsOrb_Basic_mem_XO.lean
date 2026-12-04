@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_38.Thm_GlobalTheory_RowsOrb_Basic_mem_XO
 -- name    : GlobalTheory.RowsOrb.Basic.mem_XO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:25.508694+00:00
 -- url     : https://prove2.me/theorems/0f387a86-361b-5732-a3aa-2379b2187109

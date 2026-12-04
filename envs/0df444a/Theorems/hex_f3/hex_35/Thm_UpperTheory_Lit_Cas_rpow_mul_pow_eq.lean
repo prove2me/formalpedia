@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_35.Thm_UpperTheory_Lit_Cas_rpow_mul_pow_eq
 -- name    : UpperTheory.Lit.Cas.rpow_mul_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:58.388612+00:00
 -- url     : https://prove2.me/theorems/f3358741-0cbe-5e4f-ab0c-4f77f05d41c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_38.Thm_StengelZeroSum_skew_symmetric_value_zero
 -- name    : StengelZeroSum.skew_symmetric_value_zero
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:03:08.111246+00:00
 -- url     : https://prove2.me/theorems/dd38f022-e83d-4e97-84d6-30b9a9ee00f0

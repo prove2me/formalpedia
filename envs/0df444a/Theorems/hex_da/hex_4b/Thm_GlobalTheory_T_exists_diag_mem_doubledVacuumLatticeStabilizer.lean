@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4b.Thm_GlobalTheory_T_exists_diag_mem_doubledVacuumLatticeStabilizer
 -- name    : GlobalTheory.T.exists_diag_mem_doubledVacuumLatticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:14.302977+00:00
 -- url     : https://prove2.me/theorems/da4b1bcb-a4d6-5903-88c4-6d5a0501313f

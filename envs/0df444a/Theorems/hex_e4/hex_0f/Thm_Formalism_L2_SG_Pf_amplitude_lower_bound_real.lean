@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0f.Thm_Formalism_L2_SG_Pf_amplitude_lower_bound_real
 -- name    : Formalism.L2.SG.Pf.amplitude_lower_bound_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:20.440189+00:00
 -- url     : https://prove2.me/theorems/e40f67fb-2b7e-53df-90d9-cb42f8e62f56

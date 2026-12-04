@@ -1,0 +1,54 @@
+-- Prove2me | solution 1 for PositivityTheory.jumpWindows.finite_infinite_product_eq_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T20:21:26.906299+00:00
+-- url     : https://prove2.me/submissions/dcbc6010-7c33-418d-9ed0-250bc64b32b8
+
+import Definitions.hex_67.hex_f9.Def_Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_WhittakerVanishingImpliesZero
+import Definitions.hex_da.hex_84.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsProdInfMulFinPart
+import Definitions.hex_cc.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel
+import Definitions.hex_0b.hex_92.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalIdeleSndSelf
+import Definitions.hex_1f.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousInfIdele
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_31.hex_2c.Def_GroundTheory_GlobalFields_Adele_WeakApproxUnits
+import Definitions.hex_93.hex_b6.Def_Development_WeilBound_CoreStatements_PublishedTheorems_SmoothVectorEstimates_FiniteInfinitePlaceProduct
+import Theorems.hex_fc.hex_73.Thm_PositivityTheory_jumpWindows_FiniteInfinitePlaceProduct_eq_one
+import Theorems.hex_cf.hex_a4.Thm_Formalism_BasicNotions_Loc_GoodCoef_mono
+import Theorems.hex_53.hex_7c.Thm_Formalism_L2_Col_MapsI_mono
+import Theorems.hex_fb.hex_30.Thm_Formalism_L2_Col_Occurs_eq_one
+import Theorems.hex_eb.hex_d9.Thm_Formalism_MainNotions_FamP_Large_mono
+import Theorems.hex_d9.hex_97.Thm_Formalism_MainNotions_FormalGroupSystem_Pend_LowAt_mono
+import Theorems.hex_b7.hex_80.Thm_Formalism_MainNotions_GL3Theta_TwistedThetaTheorem_mono
+import Theorems.hex_a7.hex_c5.Thm_Formalism_MainNotions_WeightAlgebra_DomAt_mono
+import Theorems.hex_f9.hex_da.Thm_Formalism_MainNotions_WeightFamilies_PointsLemma_mono
+import Theorems.hex_31.hex_bc.Thm_Formalism_MainNotions_WeightFamilies_QBoundFamilyGivenPolynomials_mono
+import Theorems.hex_9c.hex_35.Thm_GlobalTheory_LFun_val_inv
+import Theorems.hex_58.hex_cd.Thm_GlobalTheory_LFun_val_mul
+import Theorems.hex_1d.hex_20.Thm_GlobalTheory_QNorm_admitted_mono
+import Theorems.hex_0a.hex_0a.Thm_GlobalTheory_SplitWeil_HasConductor_eq_one
+import Theorems.hex_b2.hex_6e.Thm_GroundTheory_Automorphic_Spherical_Bdd_mono
+import Theorems.hex_27.hex_8f.Thm_ReciprocityTheory_L2DbarEstimates_Ck_mono
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.LFun.val_inv
+attribute [local simp] GlobalTheory.LFun.val_mul
+
+
+
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter BoundedContinuousFunction
+open GlobalTheory.CuspGeneric GlobalTheory.CuspRep GlobalTheory.CuspRep.CuspidalL2GL GlobalTheory.AutomorphicL2Unitary GlobalTheory.UnitaryBC GlobalTheory.DiscSpec GlobalTheory.LFun Formalism.UG Formalism.L2.Host
+open PositivityTheory PositivityTheory.jumpWindows
+namespace PositivityTheory.jumpWindows
+theorem _root_.solution : HeckeCharacterRigidity := by
+  intro E _ _ _ ω ω' h
+  have h1 := FiniteInfinitePlaceProduct.eq_one (ω * ω'⁻¹) (h.mono fun w hw => by
+    rw [HChar.val_mul, HChar.val_inv, hw, mul_inv_cancel])
+  exact mul_inv_eq_one.1 h1
+end PositivityTheory.jumpWindows

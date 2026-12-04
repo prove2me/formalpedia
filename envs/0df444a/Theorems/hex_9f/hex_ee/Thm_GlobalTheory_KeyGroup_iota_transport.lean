@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ee.Thm_GlobalTheory_KeyGroup_iota_transport
 -- name    : GlobalTheory.KeyGroup.iota_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:29:58.957485+00:00
 -- url     : https://prove2.me/theorems/9fee277c-1ca3-5231-945c-aaffd10a9760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_41.Thm_GlobalTheory_T_integral_GL_commensurated_doubleCosetCardInvSymm
 -- name    : GlobalTheory.T.integral_GL_commensurated_doubleCosetCardInvSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:42:12.980969+00:00
 -- url     : https://prove2.me/theorems/09419e8b-361c-5df5-ae3d-5b2e1924f81a

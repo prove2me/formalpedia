@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f3.Thm_GlobalTheory_GenSecInt_exists_extension
 -- name    : GlobalTheory.GenSecInt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:56:44.685772+00:00
 -- url     : https://prove2.me/theorems/32f3ca83-17be-5dae-8dbd-4617b3364806

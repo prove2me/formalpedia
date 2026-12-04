@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a2.Thm_GlobalTheory_T_tensorLattice_localDarbouxCoords_bounded
 -- name    : GlobalTheory.T.tensorLattice_localDarbouxCoords_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:11.953713+00:00
 -- url     : https://prove2.me/theorems/7ea22ebe-d688-5ea5-95c1-defbea84c028

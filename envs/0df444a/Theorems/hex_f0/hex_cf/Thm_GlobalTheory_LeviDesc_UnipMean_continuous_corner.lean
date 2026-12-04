@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cf.Thm_GlobalTheory_LeviDesc_UnipMean_continuous_corner
 -- name    : GlobalTheory.LeviDesc.UnipMean.continuous_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:58.466797+00:00
 -- url     : https://prove2.me/theorems/f0cf4274-1420-593f-87d2-29fdbb2eb08d

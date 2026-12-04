@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e5.Thm_BrandLicensing_Intensive_eq_4_6_pricing_stage
 -- name    : BrandLicensing.Intensive.eq_4_6_pricing_stage
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:00.727297+00:00
 -- url     : https://prove2.me/theorems/87e5392b-9581-405f-81c1-37cc2a2038f3

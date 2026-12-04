@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ce.Thm_GlobalTheory_CompanionTheory_OrbInv_twConj_ratCent
 -- name    : GlobalTheory.CompanionTheory.OrbInv.twConj_ratCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:39:04.146481+00:00
 -- url     : https://prove2.me/theorems/07ce8f04-e9ae-52fc-ac2b-0a5d02e566fc

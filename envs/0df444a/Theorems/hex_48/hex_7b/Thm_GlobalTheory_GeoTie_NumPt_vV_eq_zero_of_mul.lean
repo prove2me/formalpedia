@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7b.Thm_GlobalTheory_GeoTie_NumPt_vV_eq_zero_of_mul
 -- name    : GlobalTheory.GeoTie.NumPt.vV_eq_zero_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:37.655476+00:00
 -- url     : https://prove2.me/theorems/487b9f79-74e1-594c-9a19-793d55e6141e

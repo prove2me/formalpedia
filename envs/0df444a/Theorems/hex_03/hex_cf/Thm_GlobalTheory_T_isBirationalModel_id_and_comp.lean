@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_cf.Thm_GlobalTheory_T_isBirationalModel_id_and_comp
 -- name    : GlobalTheory.T.isBirationalModel_id_and_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:15.878158+00:00
 -- url     : https://prove2.me/theorems/03cfbc93-b4d6-5099-ab64-19973bc82733

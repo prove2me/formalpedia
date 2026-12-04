@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ef.Thm_GlobalTheory_CompanionTheory_UnitaryWord_isHecke_zero
 -- name    : GlobalTheory.CompanionTheory.UnitaryWord.isHecke_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:15.219892+00:00
 -- url     : https://prove2.me/theorems/83ef4a98-e606-5dd9-a64a-c189519cfd0c

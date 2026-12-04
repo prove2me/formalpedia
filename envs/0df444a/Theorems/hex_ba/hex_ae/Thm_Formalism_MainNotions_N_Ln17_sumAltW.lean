@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ae.Thm_Formalism_MainNotions_N_Ln17_sumAltW
 -- name    : Formalism.MainNotions.N.Ln17.sumAltW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:26:05.079904+00:00
 -- url     : https://prove2.me/theorems/baae39fa-c72b-5447-9588-c2093805a574

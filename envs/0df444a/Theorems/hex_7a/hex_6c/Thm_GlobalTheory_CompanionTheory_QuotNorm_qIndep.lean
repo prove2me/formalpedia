@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6c.Thm_GlobalTheory_CompanionTheory_QuotNorm_qIndep
 -- name    : GlobalTheory.CompanionTheory.QuotNorm.qIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:38:51.050603+00:00
 -- url     : https://prove2.me/theorems/7a6cd279-7810-5445-8458-69ba6d76a27d

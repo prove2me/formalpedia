@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5a.Thm_PositivityTheory_RgUd_Form_U_Lift2_lat_sup
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.lat_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:54:15.143116+00:00
 -- url     : https://prove2.me/theorems/5e5a1cc0-62d7-53f6-9a52-9efa69b686c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_52.Thm_GlobalTheory_ChainTw_StepScal_top_key
 -- name    : GlobalTheory.ChainTw.StepScal.top_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:45.654485+00:00
 -- url     : https://prove2.me/theorems/3652cc7d-f7c7-5b1a-a453-871f7a60c130

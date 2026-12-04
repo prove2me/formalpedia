@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a7.Thm_GlobalTheory_Mem_Col2_DilPt_last_sub_lt
 -- name    : GlobalTheory.Mem.Col2.DilPt.last_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:59.239057+00:00
 -- url     : https://prove2.me/theorems/f9a777f9-d572-5d34-9cc2-06b17a5e0e4f

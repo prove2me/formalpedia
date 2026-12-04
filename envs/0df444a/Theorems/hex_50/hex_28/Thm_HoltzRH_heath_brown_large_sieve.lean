@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_HoltzRH_heath_brown_large_sieve
 -- name    : HoltzRH.heath_brown_large_sieve
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T14:10:28.583723+00:00
 -- url     : https://prove2.me/theorems/50284ca1-974a-5bfe-8d65-bf02da6fd2a2

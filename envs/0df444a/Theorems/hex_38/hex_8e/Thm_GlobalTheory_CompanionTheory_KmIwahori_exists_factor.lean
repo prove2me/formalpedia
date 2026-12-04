@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_8e.Thm_GlobalTheory_CompanionTheory_KmIwahori_exists_factor
 -- name    : GlobalTheory.CompanionTheory.KmIwahori.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:30.422152+00:00
 -- url     : https://prove2.me/theorems/388ef7d6-fa53-5128-b76f-4461efa9c227

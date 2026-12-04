@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f1.Thm_GlobalTheory_T_wittFrame_torus_eq_levi_element
 -- name    : GlobalTheory.T.wittFrame_torus_eq_levi_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:14:42.648293+00:00
 -- url     : https://prove2.me/theorems/6ef1a577-6c5f-507d-a780-3b816d363417

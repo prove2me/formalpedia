@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0c.Thm_GlobalTheory_OnePlaceFock_fock_at_one_place
 -- name    : GlobalTheory.OnePlaceFock.fock_at_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:06:59.646164+00:00
 -- url     : https://prove2.me/theorems/620c0676-27b9-59fa-b6a2-e2280e7d0d45

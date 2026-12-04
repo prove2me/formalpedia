@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_24.Thm_CompanionTheory_Pf1_SegRepC_Twist_exists_ne_zero_irr
 -- name    : CompanionTheory.Pf1.SegRepC.Twist.exists_ne_zero_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:15.627658+00:00
 -- url     : https://prove2.me/theorems/12246e96-4c47-5977-a1a5-7a6f5888a503

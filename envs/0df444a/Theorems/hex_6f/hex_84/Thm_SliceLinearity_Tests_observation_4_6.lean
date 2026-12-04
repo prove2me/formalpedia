@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_84.Thm_SliceLinearity_Tests_observation_4_6
 -- name    : SliceLinearity.Tests.observation_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:37:57.779102+00:00
 -- url     : https://prove2.me/theorems/6f84557c-4a12-4c1b-8053-227c20f41f73

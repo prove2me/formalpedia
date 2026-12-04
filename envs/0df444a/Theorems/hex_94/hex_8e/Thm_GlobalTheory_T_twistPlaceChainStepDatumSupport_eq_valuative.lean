@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_T_twistPlaceChainStepDatumSupport_eq_valuative
 -- name    : GlobalTheory.T.twistPlaceChainStepDatumSupport_eq_valuative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:05.23422+00:00
 -- url     : https://prove2.me/theorems/948eea1a-ed06-5bb6-b564-4864cfd9236a

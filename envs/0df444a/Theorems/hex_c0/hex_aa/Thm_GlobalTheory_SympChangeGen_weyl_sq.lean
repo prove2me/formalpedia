@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_aa.Thm_GlobalTheory_SympChangeGen_weyl_sq
 -- name    : GlobalTheory.SympChangeGen.weyl_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:37.758932+00:00
 -- url     : https://prove2.me/theorems/c0aa2369-49d3-594e-878a-d9838a7f86bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e5.Thm_GlobalTheory_NormalCore_UnipMove_ebox_zero_add_small
 -- name    : GlobalTheory.NormalCore.UnipMove.ebox_zero_add_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:56:16.988428+00:00
 -- url     : https://prove2.me/theorems/89e5c02c-2d83-59a3-a06e-b27b217cd393

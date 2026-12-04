@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_01.Thm_GlobalTheory_AfTensNbhd_isClopen_intTens
 -- name    : GlobalTheory.AfTensNbhd.isClopen_intTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:05:32.554482+00:00
 -- url     : https://prove2.me/theorems/ce0191ac-efe2-5650-be19-330c130a4f32

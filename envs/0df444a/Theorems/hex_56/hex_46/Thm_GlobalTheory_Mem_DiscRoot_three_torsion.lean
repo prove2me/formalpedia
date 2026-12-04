@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_46.Thm_GlobalTheory_Mem_DiscRoot_three_torsion
 -- name    : GlobalTheory.Mem.DiscRoot.three_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:10.070316+00:00
 -- url     : https://prove2.me/theorems/5646dbbb-f579-5e2c-b872-6dd69688080d

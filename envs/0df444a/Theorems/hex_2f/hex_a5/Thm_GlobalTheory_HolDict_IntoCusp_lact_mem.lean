@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a5.Thm_GlobalTheory_HolDict_IntoCusp_lact_mem
 -- name    : GlobalTheory.HolDict.IntoCusp.lact_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:11.297566+00:00
 -- url     : https://prove2.me/theorems/2fa59d49-6a7f-5fc1-9499-d4e6873869f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_CompanionTheory_RgGu_NR_SomeRed_smooth_of_equiv
 -- name    : CompanionTheory.RgGu.NR.SomeRed.smooth_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:46:15.782418+00:00
 -- url     : https://prove2.me/theorems/28be570a-3877-5883-8337-5c9ee53573b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ce.Thm_GlobalTheory_PhiTie_unif_clauses
 -- name    : GlobalTheory.PhiTie.unif_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:22.441075+00:00
 -- url     : https://prove2.me/theorems/23ce2650-7aed-5e01-9a85-d9ce2c47677f

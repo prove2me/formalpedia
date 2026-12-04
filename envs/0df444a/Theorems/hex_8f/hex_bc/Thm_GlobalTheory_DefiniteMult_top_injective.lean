@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bc.Thm_GlobalTheory_DefiniteMult_top_injective
 -- name    : GlobalTheory.DefiniteMult.top_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:37:17.725593+00:00
 -- url     : https://prove2.me/theorems/8fbcf645-42bf-5492-8765-1556aa4c4df0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8b.Thm_GlobalTheory_AdeleCharProd_isOpen_intV
 -- name    : GlobalTheory.AdeleCharProd.isOpen_intV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:09.165589+00:00
 -- url     : https://prove2.me/theorems/ce8b0e0f-4a11-52ce-b531-88bcbe889bfe

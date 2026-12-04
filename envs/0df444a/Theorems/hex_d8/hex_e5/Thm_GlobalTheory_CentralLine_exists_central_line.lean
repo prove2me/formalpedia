@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e5.Thm_GlobalTheory_CentralLine_exists_central_line
 -- name    : GlobalTheory.CentralLine.exists_central_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:23:24.083842+00:00
 -- url     : https://prove2.me/theorems/d8e5c15c-9696-5a84-9f86-23f26c8e9dd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b0.Thm_GlobalTheory_LevelUnique_exists_cong
 -- name    : GlobalTheory.LevelUnique.exists_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:57:21.53758+00:00
 -- url     : https://prove2.me/theorems/e4b08339-955e-58a9-9864-e28b20425b49

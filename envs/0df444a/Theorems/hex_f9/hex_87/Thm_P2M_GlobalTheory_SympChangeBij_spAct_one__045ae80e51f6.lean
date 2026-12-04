@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_87.Thm_P2M_GlobalTheory_SympChangeBij_spAct_one__045ae80e51f6
 -- name    : P2M_GlobalTheory_SympChangeBij_spAct_one__045ae80e51f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:08:20.533618+00:00
 -- url     : https://prove2.me/theorems/f987f806-1283-5fe5-9d66-7bbd74785351

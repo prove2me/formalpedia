@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7b.Thm_GlobalTheory_LeviCut_hw_first
 -- name    : GlobalTheory.LeviCut.hw_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:36:17.063649+00:00
 -- url     : https://prove2.me/theorems/d17ba947-27a5-52f7-a655-5020ca310029

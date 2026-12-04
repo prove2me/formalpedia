@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ec.Thm_GlobalTheory_GluedCmp_cmp_conj
 -- name    : GlobalTheory.GluedCmp.cmp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:44.118676+00:00
 -- url     : https://prove2.me/theorems/d3ecfbef-2268-5e40-8e39-19d30732f3b0

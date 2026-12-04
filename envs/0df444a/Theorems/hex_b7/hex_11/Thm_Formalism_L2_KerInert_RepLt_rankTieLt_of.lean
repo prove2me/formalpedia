@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_11.Thm_Formalism_L2_KerInert_RepLt_rankTieLt_of
 -- name    : Formalism.L2.KerInert.RepLt.rankTieLt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:51:46.46609+00:00
 -- url     : https://prove2.me/theorems/b7110061-bdf2-5075-8f7b-f30dca273bd0

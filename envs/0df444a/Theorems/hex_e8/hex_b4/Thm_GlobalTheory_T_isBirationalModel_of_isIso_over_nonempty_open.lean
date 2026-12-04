@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b4.Thm_GlobalTheory_T_isBirationalModel_of_isIso_over_nonempty_open
 -- name    : GlobalTheory.T.isBirationalModel_of_isIso_over_nonempty_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:40.894093+00:00
 -- url     : https://prove2.me/theorems/e8b48b48-de19-5540-a8d8-00a45704212b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b4.Thm_PI_AprimeInfW_MuB_det_fK
 -- name    : PI.AprimeInfW.MuB.det_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:56:56.507299+00:00
 -- url     : https://prove2.me/theorems/0ab42d0c-d735-569f-9ee9-0604e375a40e

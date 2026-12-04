@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b8.Thm_CompanionTheory_Groth_class_eq_zero_of_trivial_space
 -- name    : CompanionTheory.Groth.class_eq_zero_of_trivial_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:44:31.345335+00:00
 -- url     : https://prove2.me/theorems/28b8c0e4-8b8f-59e2-8f39-ef5ad4cc204e

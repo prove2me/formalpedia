@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5e.Thm_GlobalTheory_LevCong_toAf_mem_hatV
 -- name    : GlobalTheory.LevCong.toAf_mem_hatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:11.704991+00:00
 -- url     : https://prove2.me/theorems/d75e2fce-bc88-5e25-adb7-360239221c48

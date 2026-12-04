@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_CompanionTheory_Groth_class_irreducible_basis
 -- name    : CompanionTheory.Groth.class_irreducible_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:51:44.282167+00:00
 -- url     : https://prove2.me/theorems/c3fc7bdd-8e4d-5c90-9109-7de94891dd0c

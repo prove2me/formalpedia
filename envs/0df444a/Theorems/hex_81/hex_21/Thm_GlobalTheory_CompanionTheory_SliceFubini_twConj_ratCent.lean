@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_21.Thm_GlobalTheory_CompanionTheory_SliceFubini_twConj_ratCent
 -- name    : GlobalTheory.CompanionTheory.SliceFubini.twConj_ratCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:36.589371+00:00
 -- url     : https://prove2.me/theorems/8121beb6-34c6-5951-9596-0aa06a6521af

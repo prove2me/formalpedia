@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b7.Thm_GlobalTheory_InertBigCell_diagCols_split
 -- name    : GlobalTheory.InertBigCell.diagCols_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:51.763117+00:00
 -- url     : https://prove2.me/theorems/3fb7f7ce-d279-59d8-9b60-2a7517c4f528

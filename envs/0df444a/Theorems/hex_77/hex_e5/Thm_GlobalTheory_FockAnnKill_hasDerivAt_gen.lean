@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e5.Thm_GlobalTheory_FockAnnKill_hasDerivAt_gen
 -- name    : GlobalTheory.FockAnnKill.hasDerivAt_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:10:40.569157+00:00
 -- url     : https://prove2.me/theorems/77e56e40-1005-504f-8ed9-f3999cd05e7c

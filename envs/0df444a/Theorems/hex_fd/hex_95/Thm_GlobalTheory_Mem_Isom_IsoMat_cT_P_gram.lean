@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_95.Thm_GlobalTheory_Mem_Isom_IsoMat_cT_P_gram
 -- name    : GlobalTheory.Mem.Isom.IsoMat.cT_P_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:17.47349+00:00
 -- url     : https://prove2.me/theorems/fd952e56-834e-582a-9712-0ac81c629927

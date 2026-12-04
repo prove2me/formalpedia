@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8b.Thm_GlobalTheory_StdUnn_compFin_cA_scal
 -- name    : GlobalTheory.StdUnn.compFin_cA_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:57.696193+00:00
 -- url     : https://prove2.me/theorems/738b92e4-33a5-5d42-82e3-53003e52f5ea

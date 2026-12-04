@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_62.Thm_GlobalTheory_HubX_InvariantsNoJump_two_add_sum_jumps_le_intervalExponent
 -- name    : GlobalTheory.HubX.InvariantsNoJump.two_add_sum_jumps_le_intervalExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:45.752486+00:00
 -- url     : https://prove2.me/theorems/1562f65f-974c-57f2-829d-6f4dade43fe9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_ThA_BpDict_conjF_one
 -- name    : GlobalTheory.ThA.BpDict.conjF_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:49.255359+00:00
 -- url     : https://prove2.me/theorems/1ef2f4ab-d9a9-5b0d-afac-1696d46fb741

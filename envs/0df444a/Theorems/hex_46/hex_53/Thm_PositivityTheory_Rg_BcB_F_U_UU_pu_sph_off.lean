@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_53.Thm_PositivityTheory_Rg_BcB_F_U_UU_pu_sph_off
 -- name    : PositivityTheory.Rg.BcB.F.U.UU.pu_sph_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:23:22.469346+00:00
 -- url     : https://prove2.me/theorems/46537bfb-f29f-50f7-99a7-20cbb8d8da7b

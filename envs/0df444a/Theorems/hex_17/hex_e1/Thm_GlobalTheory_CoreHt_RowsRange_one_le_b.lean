@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e1.Thm_GlobalTheory_CoreHt_RowsRange_one_le_b
 -- name    : GlobalTheory.CoreHt.RowsRange.one_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:03.447379+00:00
 -- url     : https://prove2.me/theorems/17e1f247-d972-5119-9f6a-61aa2643a0e7

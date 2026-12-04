@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d3.Thm_GlobalTheory_T_polynomial_fock_space_stable_mul_trace_pairing
 -- name    : GlobalTheory.T.polynomial_fock_space_stable_mul_trace_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:16:22.130543+00:00
 -- url     : https://prove2.me/theorems/7bd3b730-47a9-5845-8ef2-24becf0ebeb0

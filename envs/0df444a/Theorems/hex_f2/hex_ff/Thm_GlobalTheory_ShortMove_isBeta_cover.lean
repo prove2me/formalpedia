@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ff.Thm_GlobalTheory_ShortMove_isBeta_cover
 -- name    : GlobalTheory.ShortMove.isBeta_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:14.714557+00:00
 -- url     : https://prove2.me/theorems/f2ff83da-912b-59f2-bc35-07b901104852

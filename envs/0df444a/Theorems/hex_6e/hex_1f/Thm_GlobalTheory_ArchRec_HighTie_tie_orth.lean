@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1f.Thm_GlobalTheory_ArchRec_HighTie_tie_orth
 -- name    : GlobalTheory.ArchRec.HighTie.tie_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:54.639408+00:00
 -- url     : https://prove2.me/theorems/6e1f49a0-a5ea-5743-863b-92f86e573d78

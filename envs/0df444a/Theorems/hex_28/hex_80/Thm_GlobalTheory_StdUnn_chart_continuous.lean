@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_80.Thm_GlobalTheory_StdUnn_chart_continuous
 -- name    : GlobalTheory.StdUnn.chart_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:43:00.410691+00:00
 -- url     : https://prove2.me/theorems/2880937f-c166-5377-b4ce-c5c7b4450376

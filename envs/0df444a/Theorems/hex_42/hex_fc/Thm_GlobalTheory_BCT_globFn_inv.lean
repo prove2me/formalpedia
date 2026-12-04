@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fc.Thm_GlobalTheory_BCT_globFn_inv
 -- name    : GlobalTheory.BCT.globFn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:34:12.53155+00:00
 -- url     : https://prove2.me/theorems/42fcbb4f-3570-572e-9cfc-76b7b91a9a7b

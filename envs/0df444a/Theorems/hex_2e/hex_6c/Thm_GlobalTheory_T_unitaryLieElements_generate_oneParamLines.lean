@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6c.Thm_GlobalTheory_T_unitaryLieElements_generate_oneParamLines
 -- name    : GlobalTheory.T.unitaryLieElements_generate_oneParamLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:07:00.388+00:00
 -- url     : https://prove2.me/theorems/2e6c05d3-f64a-5101-9af8-835eac6705eb

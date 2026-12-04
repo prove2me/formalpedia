@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_42.Thm_GlobalTheory_CompanionTheory_TwistCent_ratF_injective
 -- name    : GlobalTheory.CompanionTheory.TwistCent.ratF_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:32:58.532529+00:00
 -- url     : https://prove2.me/theorems/00426432-6d13-5083-a774-60068a2bb794

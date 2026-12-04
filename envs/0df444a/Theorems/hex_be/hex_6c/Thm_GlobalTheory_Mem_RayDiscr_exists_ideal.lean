@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6c.Thm_GlobalTheory_Mem_RayDiscr_exists_ideal
 -- name    : GlobalTheory.Mem.RayDiscr.exists_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:52.268037+00:00
 -- url     : https://prove2.me/theorems/be6c9f2a-c65d-563d-87d6-7cbba8ac93ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_98.Thm_GlobalTheory_CompanionTheory_OrbitCount_exists_rep
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:12.789368+00:00
 -- url     : https://prove2.me/theorems/3f98c886-0a8d-52d1-acea-5ba4b29f59a1

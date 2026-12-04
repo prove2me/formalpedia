@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0d.Thm_GlobalTheory_CompanionTheory_QConjug_qConjOf_holds
 -- name    : GlobalTheory.CompanionTheory.QConjug.qConjOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:38:03.634849+00:00
 -- url     : https://prove2.me/theorems/bf0d0c7b-284c-5612-8585-3b33d1f5a9d2

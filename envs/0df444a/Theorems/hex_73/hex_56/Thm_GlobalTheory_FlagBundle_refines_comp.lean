@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_56.Thm_GlobalTheory_FlagBundle_refines_comp
 -- name    : GlobalTheory.FlagBundle.refines_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:47.07877+00:00
 -- url     : https://prove2.me/theorems/73564461-249b-5073-a642-55ea0f3c0fe6

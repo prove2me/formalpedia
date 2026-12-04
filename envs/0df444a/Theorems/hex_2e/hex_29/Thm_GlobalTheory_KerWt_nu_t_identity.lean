@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_29.Thm_GlobalTheory_KerWt_nu_t_identity
 -- name    : GlobalTheory.KerWt.nu_t_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:04:05.202154+00:00
 -- url     : https://prove2.me/theorems/2e295a94-6ac0-531f-9504-741ae02fa636

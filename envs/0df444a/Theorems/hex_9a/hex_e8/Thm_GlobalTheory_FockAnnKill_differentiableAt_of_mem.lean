@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_FockAnnKill_differentiableAt_of_mem
 -- name    : GlobalTheory.FockAnnKill.differentiableAt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:10:51.728002+00:00
 -- url     : https://prove2.me/theorems/9ae8c039-4a00-5314-800c-68d5ba4d6748

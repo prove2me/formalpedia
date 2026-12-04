@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f3.Thm_GlobalTheory_MinkowskiTate_lev_sub
 -- name    : GlobalTheory.MinkowskiTate.lev_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:23.815534+00:00
 -- url     : https://prove2.me/theorems/eef3a471-9c4a-59ec-bbe9-68044584f6a5

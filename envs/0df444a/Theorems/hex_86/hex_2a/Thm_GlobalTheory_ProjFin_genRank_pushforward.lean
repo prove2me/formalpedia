@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2a.Thm_GlobalTheory_ProjFin_genRank_pushforward
 -- name    : GlobalTheory.ProjFin.genRank_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:11.848428+00:00
 -- url     : https://prove2.me/theorems/862a04ba-fcf5-5c06-aef5-91ace88d07c4

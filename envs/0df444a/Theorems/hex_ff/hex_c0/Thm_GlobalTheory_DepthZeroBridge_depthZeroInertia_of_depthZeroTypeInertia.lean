@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c0.Thm_GlobalTheory_DepthZeroBridge_depthZeroInertia_of_depthZeroTypeInertia
 -- name    : GlobalTheory.DepthZeroBridge.depthZeroInertia_of_depthZeroTypeInertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:59:37.537294+00:00
 -- url     : https://prove2.me/theorems/ffc0c210-2588-5987-a795-09f559e91190

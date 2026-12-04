@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_65.Thm_GlobalTheory_Mem_R3_Model_goodSet_of_idem
 -- name    : GlobalTheory.Mem.R3.Model.goodSet_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:20.901386+00:00
 -- url     : https://prove2.me/theorems/36655d51-a5b7-59b9-94fa-ecec8b57029d

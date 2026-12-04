@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_87.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_torusElt_const
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.torusElt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:06.741763+00:00
 -- url     : https://prove2.me/theorems/d587c49b-7bec-5c91-9b0c-90594d4bb84c

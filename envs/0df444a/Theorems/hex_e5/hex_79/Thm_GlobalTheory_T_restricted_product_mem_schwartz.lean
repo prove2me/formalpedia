@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_79.Thm_GlobalTheory_T_restricted_product_mem_schwartz
 -- name    : GlobalTheory.T.restricted_product_mem_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:56:04.905236+00:00
 -- url     : https://prove2.me/theorems/e5791b5c-11ea-5bde-91c1-01d11df84be8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8a.Thm_GlobalTheory_T_exists_kernelOperator_rowFrequency_columnTranslate
 -- name    : GlobalTheory.T.exists_kernelOperator_rowFrequency_columnTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:20.725494+00:00
 -- url     : https://prove2.me/theorems/e58a2b6a-bd90-5c5e-8852-e785dce4d569

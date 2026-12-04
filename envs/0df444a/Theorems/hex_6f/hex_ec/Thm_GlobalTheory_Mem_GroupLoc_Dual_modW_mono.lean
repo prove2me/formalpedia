@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ec.Thm_GlobalTheory_Mem_GroupLoc_Dual_modW_mono
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.modW_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:15.153815+00:00
 -- url     : https://prove2.me/theorems/6fecebe9-6cb7-5934-8282-e9853eaf5ceb

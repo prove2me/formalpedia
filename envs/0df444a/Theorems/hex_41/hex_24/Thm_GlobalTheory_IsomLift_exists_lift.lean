@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_24.Thm_GlobalTheory_IsomLift_exists_lift
 -- name    : GlobalTheory.IsomLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:24:26.099154+00:00
 -- url     : https://prove2.me/theorems/4124c3f0-bbda-5e9d-b86c-5c17d5f58cd3

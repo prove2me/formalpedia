@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_GlobalTheory_Mem_SymChar_mem_wInt_of_mem_idS
 -- name    : GlobalTheory.Mem.SymChar.mem_wInt_of_mem_idS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:47.340004+00:00
 -- url     : https://prove2.me/theorems/e8e17481-9cda-51bd-bbb4-3b5edb88850e

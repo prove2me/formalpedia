@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ad.Thm_GlobalTheory_StdUnn_chart_levi
 -- name    : GlobalTheory.StdUnn.chart_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:08:38.09169+00:00
 -- url     : https://prove2.me/theorems/1aada3dc-edc5-5448-8948-90961823f4a3

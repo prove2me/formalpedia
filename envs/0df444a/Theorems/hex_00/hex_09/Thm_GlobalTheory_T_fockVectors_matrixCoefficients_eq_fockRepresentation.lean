@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_09.Thm_GlobalTheory_T_fockVectors_matrixCoefficients_eq_fockRepresentation
 -- name    : GlobalTheory.T.fockVectors_matrixCoefficients_eq_fockRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:56.773552+00:00
 -- url     : https://prove2.me/theorems/00094e0e-f178-57c9-91e8-0aafd79d9eea

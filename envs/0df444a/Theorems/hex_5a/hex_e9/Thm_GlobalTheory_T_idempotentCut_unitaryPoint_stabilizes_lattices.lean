@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_GlobalTheory_T_idempotentCut_unitaryPoint_stabilizes_lattices
 -- name    : GlobalTheory.T.idempotentCut_unitaryPoint_stabilizes_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:37.683597+00:00
 -- url     : https://prove2.me/theorems/5ae9a40e-996f-571e-9144-7030584c91eb

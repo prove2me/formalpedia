@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a0.Thm_GlobalTheory_SignProj_mem_unipRad
 -- name    : GlobalTheory.SignProj.mem_unipRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:03.577563+00:00
 -- url     : https://prove2.me/theorems/a3a057b7-1bd3-510a-8658-9999e6d33c47

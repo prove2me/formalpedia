@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_87.Thm_GlobalTheory_InertVacIso_symp_eq_zero_of_lagAt
 -- name    : GlobalTheory.InertVacIso.symp_eq_zero_of_lagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:47:38.470915+00:00
 -- url     : https://prove2.me/theorems/a5873db6-a496-546e-98a0-a072d9c22023

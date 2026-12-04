@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_09.Thm_GlobalTheory_T_hasPAdicPowerSeriesValue_sub_mem_pd_ideal
 -- name    : GlobalTheory.T.hasPAdicPowerSeriesValue_sub_mem_pd_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:30.552405+00:00
 -- url     : https://prove2.me/theorems/0d092baa-0efa-5191-9ab3-30ee11818a37

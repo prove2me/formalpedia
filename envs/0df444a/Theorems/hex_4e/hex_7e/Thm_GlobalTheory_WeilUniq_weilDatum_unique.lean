@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_GlobalTheory_WeilUniq_weilDatum_unique
 -- name    : GlobalTheory.WeilUniq.weilDatum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:29:12.852616+00:00
 -- url     : https://prove2.me/theorems/4e7ef786-7767-58d6-ae96-06feb3f0fc41

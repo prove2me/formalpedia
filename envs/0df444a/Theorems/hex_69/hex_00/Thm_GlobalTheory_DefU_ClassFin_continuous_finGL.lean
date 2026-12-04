@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_00.Thm_GlobalTheory_DefU_ClassFin_continuous_finGL
 -- name    : GlobalTheory.DefU.ClassFin.continuous_finGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:56.399652+00:00
 -- url     : https://prove2.me/theorems/6900c0de-31cb-55fb-9202-deb6b8baaf7d

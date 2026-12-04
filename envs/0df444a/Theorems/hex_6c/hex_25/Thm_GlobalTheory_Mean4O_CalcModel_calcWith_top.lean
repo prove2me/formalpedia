@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_25.Thm_GlobalTheory_Mean4O_CalcModel_calcWith_top
 -- name    : GlobalTheory.Mean4O.CalcModel.calcWith_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:48.370793+00:00
 -- url     : https://prove2.me/theorems/6c25ff5f-fc82-534f-a481-cdfb2f8e253d

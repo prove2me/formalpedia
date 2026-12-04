@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d8.Thm_period_ring_base_base_th_mul
 -- name    : period_ring_base.base_th_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:47.091254+00:00
 -- url     : https://prove2.me/theorems/c5d8cee1-c130-5ad6-a5f0-350d828fdd2b

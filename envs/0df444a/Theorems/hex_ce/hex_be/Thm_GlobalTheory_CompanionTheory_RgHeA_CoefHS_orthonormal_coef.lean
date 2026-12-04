@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_be.Thm_GlobalTheory_CompanionTheory_RgHeA_CoefHS_orthonormal_coef
 -- name    : GlobalTheory.CompanionTheory.RgHeA.CoefHS.orthonormal_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:19:34.521493+00:00
 -- url     : https://prove2.me/theorems/cebe39be-25c0-5ba9-9d21-fdca7c91621e

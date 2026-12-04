@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_30.Thm_GlobalTheory_ThetaDens_wordAct_heisDer_sub
 -- name    : GlobalTheory.ThetaDens.wordAct_heisDer_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:34.691735+00:00
 -- url     : https://prove2.me/theorems/21305f6f-eefa-550e-bf0d-a31787d75a77

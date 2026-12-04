@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_29.Thm_GlobalTheory_GeoTie_NumPt_vV_one
 -- name    : GlobalTheory.GeoTie.NumPt.vV_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:36.265854+00:00
 -- url     : https://prove2.me/theorems/7229e6e2-0177-5e2b-b620-1df0a4a5a810

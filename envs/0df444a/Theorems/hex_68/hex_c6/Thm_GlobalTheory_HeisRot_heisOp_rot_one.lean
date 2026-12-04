@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c6.Thm_GlobalTheory_HeisRot_heisOp_rot_one
 -- name    : GlobalTheory.HeisRot.heisOp_rot_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:14:04.138666+00:00
 -- url     : https://prove2.me/theorems/68c6b898-9d96-5fb5-8422-014c6efa6dc9

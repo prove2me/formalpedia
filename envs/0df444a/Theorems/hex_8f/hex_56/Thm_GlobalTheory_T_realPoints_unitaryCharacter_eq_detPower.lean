@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_56.Thm_GlobalTheory_T_realPoints_unitaryCharacter_eq_detPower
 -- name    : GlobalTheory.T.realPoints_unitaryCharacter_eq_detPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:55:15.050599+00:00
 -- url     : https://prove2.me/theorems/8f56b626-ff25-5a38-ab40-d18b0e93ecbe

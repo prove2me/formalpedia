@@ -67868,7 +67868,7 @@
 {"parent": "DeletionCodeRates.Levenshtein.lemma_11", "child": "DeletionCodeRates_Levenshtein_Witness", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_12", "child": "DeletionCodeRates_Levenshtein_GenFun", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.lemma_8", "child": "DeletionCodeRates_Levenshtein_Sampling", "via": ["statement"]}
-{"parent": "DeletionCodeRates.Levenshtein.rho_optimization", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "DeletionCodeRates.Levenshtein.rho_optimization", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.theorem_1", "child": "DeletionCodeRates_Levenshtein_Codes", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.theorem_1", "child": "DeletionCodeRates_Levenshtein_RateFunctions", "via": ["statement"]}
 {"parent": "DeletionCodeRates.Levenshtein.theorem_13", "child": "DeletionCodeRates_Levenshtein_GenFun", "via": ["statement"]}

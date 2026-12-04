@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_KerStd_hyp_of_stdBases
 -- name    : GlobalTheory.KerStd.hyp_of_stdBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:48:34.655868+00:00
 -- url     : https://prove2.me/theorems/5d5bf380-7209-5df7-90cd-9c73ee3b1edf

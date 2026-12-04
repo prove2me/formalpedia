@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_08.Thm_GlobalTheory_InertLocField_field_data
 -- name    : GlobalTheory.InertLocField.field_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:09:24.452044+00:00
 -- url     : https://prove2.me/theorems/94084e7a-7d13-5062-9a60-c831c82301dd

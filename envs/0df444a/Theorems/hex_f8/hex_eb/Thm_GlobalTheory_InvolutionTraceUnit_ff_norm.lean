@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_eb.Thm_GlobalTheory_InvolutionTraceUnit_ff_norm
 -- name    : GlobalTheory.InvolutionTraceUnit.ff_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:43.135357+00:00
 -- url     : https://prove2.me/theorems/f8eb0b57-e572-5d87-94ab-714c1b7e8e99

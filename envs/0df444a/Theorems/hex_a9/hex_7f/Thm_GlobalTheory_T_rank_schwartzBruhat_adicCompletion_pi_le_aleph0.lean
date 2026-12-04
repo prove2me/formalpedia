@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7f.Thm_GlobalTheory_T_rank_schwartzBruhat_adicCompletion_pi_le_aleph0
 -- name    : GlobalTheory.T.rank_schwartzBruhat_adicCompletion_pi_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:22.142475+00:00
 -- url     : https://prove2.me/theorems/a97f2752-a891-5735-9174-cffbe701a57b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_DefiniteForms_finite_translates
 -- name    : GlobalTheory.DefiniteForms.finite_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:19.256584+00:00
 -- url     : https://prove2.me/theorems/c92d3250-a96a-5e7d-a184-aeb4419c1d7d

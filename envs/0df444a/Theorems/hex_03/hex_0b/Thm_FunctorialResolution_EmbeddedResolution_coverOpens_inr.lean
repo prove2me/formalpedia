@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0b.Thm_FunctorialResolution_EmbeddedResolution_coverOpens_inr
 -- name    : FunctorialResolution.EmbeddedResolution.coverOpens_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:50.197059+00:00
 -- url     : https://prove2.me/theorems/030bebfa-ef92-5154-84b1-f07c74b5d0ad

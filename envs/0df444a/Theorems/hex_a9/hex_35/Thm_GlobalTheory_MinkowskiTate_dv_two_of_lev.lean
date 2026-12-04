@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_35.Thm_GlobalTheory_MinkowskiTate_dv_two_of_lev
 -- name    : GlobalTheory.MinkowskiTate.dv_two_of_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:06.984893+00:00
 -- url     : https://prove2.me/theorems/a935111e-5869-520b-bd57-57994d78c4b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_db.Thm_GlobalTheory_HTLat_TatePerfect_eq_zero_of_weilT
 -- name    : GlobalTheory.HTLat.TatePerfect.eq_zero_of_weilT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:23.561519+00:00
 -- url     : https://prove2.me/theorems/7edb7b5f-542a-5b14-ac22-c3c1848104fb

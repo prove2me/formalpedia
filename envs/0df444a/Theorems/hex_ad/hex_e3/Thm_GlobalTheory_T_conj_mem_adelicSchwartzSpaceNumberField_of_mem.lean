@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e3.Thm_GlobalTheory_T_conj_mem_adelicSchwartzSpaceNumberField_of_mem
 -- name    : GlobalTheory.T.conj_mem_adelicSchwartzSpaceNumberField_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:20:07.702893+00:00
 -- url     : https://prove2.me/theorems/ade33bec-1f52-5826-accc-6729eccb630d

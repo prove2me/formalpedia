@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6b.Thm_GlobalTheory_JacBlockTwo_jacquet_ne_zero_of_isBlockVec_two
 -- name    : GlobalTheory.JacBlockTwo.jacquet_ne_zero_of_isBlockVec_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:41:48.34548+00:00
 -- url     : https://prove2.me/theorems/c66b2f9d-96bf-571e-80df-cc5bc6839dbb

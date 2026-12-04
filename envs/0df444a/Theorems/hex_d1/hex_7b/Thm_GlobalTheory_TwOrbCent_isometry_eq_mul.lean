@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7b.Thm_GlobalTheory_TwOrbCent_isometry_eq_mul
 -- name    : GlobalTheory.TwOrbCent.isometry_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:48.382345+00:00
 -- url     : https://prove2.me/theorems/d17bad8c-da1a-5a1e-9974-3b38a9391ec4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2d.Thm_PositivityTheory_SiegelWeilFormula_Avac_IdI_eq_one
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.IdI.eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:05.855625+00:00
 -- url     : https://prove2.me/theorems/c22d1c1d-eddc-5a93-a1c9-13d804e744b7

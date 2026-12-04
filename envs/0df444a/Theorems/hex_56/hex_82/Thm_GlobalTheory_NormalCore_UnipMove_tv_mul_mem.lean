@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_82.Thm_GlobalTheory_NormalCore_UnipMove_tv_mul_mem
 -- name    : GlobalTheory.NormalCore.UnipMove.tv_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:56:54.550107+00:00
 -- url     : https://prove2.me/theorems/56825e79-a165-5853-af74-f6878c490fac

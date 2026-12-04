@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_Mem_LevZero_stab_class_lattice
 -- name    : GlobalTheory.Mem.LevZero.stab_class_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:43.457564+00:00
 -- url     : https://prove2.me/theorems/285eb2a3-44b0-5075-88f6-c3538e98b1f6

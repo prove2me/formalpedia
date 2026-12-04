@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c7.Thm_PositivityTheory_Rg_Sw_Glob_Vac_one_sub_pos
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.one_sub_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:36.992685+00:00
 -- url     : https://prove2.me/theorems/b5c7a1f8-de1a-5be6-9629-2894a8fa4b7f

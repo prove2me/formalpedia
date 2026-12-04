@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1d.Thm_GlobalTheory_FieldTransport_transportFun_left
 -- name    : GlobalTheory.FieldTransport.transportFun_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:36.659407+00:00
 -- url     : https://prove2.me/theorems/c21d4a95-b809-5dc1-ad13-c88ab8eedf7d

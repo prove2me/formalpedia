@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_47.Thm_GlobalTheory_CompanionTheory_RgHeA_lower_bound_of_cyclic_coef
 -- name    : GlobalTheory.CompanionTheory.RgHeA.lower_bound_of_cyclic_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:55.791095+00:00
 -- url     : https://prove2.me/theorems/90479bea-b596-5719-9216-11e0b92fb9e1

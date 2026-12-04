@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f6.Thm_GlobalTheory_GlueMove_gmap_injective
 -- name    : GlobalTheory.GlueMove.gmap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:38:51.772482+00:00
 -- url     : https://prove2.me/theorems/45f67da9-2476-548f-8710-57e5527fc0ba

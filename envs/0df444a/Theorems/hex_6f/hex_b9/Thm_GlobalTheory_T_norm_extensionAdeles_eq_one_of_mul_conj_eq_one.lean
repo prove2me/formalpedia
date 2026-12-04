@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b9.Thm_GlobalTheory_T_norm_extensionAdeles_eq_one_of_mul_conj_eq_one
 -- name    : GlobalTheory.T.norm_extensionAdeles_eq_one_of_mul_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:42:47.481548+00:00
 -- url     : https://prove2.me/theorems/6fb99451-eec4-5fcf-bfd5-1ecbf0abd250

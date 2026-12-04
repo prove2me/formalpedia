@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f7.Thm_GlobalTheory_Eis_Model_exists_haar_zetaValueAt
 -- name    : GlobalTheory.Eis.Model.exists_haar_zetaValueAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:18:52.330073+00:00
 -- url     : https://prove2.me/theorems/eef73bc0-8e97-563b-a7ff-15e5c1f0ca4c

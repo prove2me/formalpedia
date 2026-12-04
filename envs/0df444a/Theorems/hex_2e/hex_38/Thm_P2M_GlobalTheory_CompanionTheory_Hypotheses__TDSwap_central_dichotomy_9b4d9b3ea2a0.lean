@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_38.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_central_dichotomy_9b4d9b3ea2a0
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_central_dichotomy_9b4d9b3ea2a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:16:09.63264+00:00
 -- url     : https://prove2.me/theorems/2e381e74-c77b-54e0-a0fd-8304c8a382dc

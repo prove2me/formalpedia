@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0f.Thm_GlobalTheory_FlagZ_Count_card_cellVar
 -- name    : GlobalTheory.FlagZ.Count.card_cellVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:09:29.152487+00:00
 -- url     : https://prove2.me/theorems/a10f751f-ddee-5add-9a2e-07e4a54c0e4a

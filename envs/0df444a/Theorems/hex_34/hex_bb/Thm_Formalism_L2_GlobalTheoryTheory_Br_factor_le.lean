@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_bb.Thm_Formalism_L2_GlobalTheoryTheory_Br_factor_le
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.factor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:08:23.254541+00:00
 -- url     : https://prove2.me/theorems/34bbcb57-f06c-5485-8470-f7bb90e888ed

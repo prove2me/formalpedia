@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_64.Thm_GlobalTheory_InvTransposeTwist_absPow_det_invTranspose
 -- name    : GlobalTheory.InvTransposeTwist.absPow_det_invTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:11.198437+00:00
 -- url     : https://prove2.me/theorems/2964cc30-8626-5669-9a2c-2c0e91265922

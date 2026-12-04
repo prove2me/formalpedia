@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ab.Thm_GlobalTheory_ArcId_ajAt_eq_fj
 -- name    : GlobalTheory.ArcId.ajAt_eq_fj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:22.567579+00:00
 -- url     : https://prove2.me/theorems/2faba1be-6f14-5334-b5be-aefd91ffc429

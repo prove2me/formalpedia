@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_97.Thm_FunctorialResolution_EmbeddedResolution_exists_affineOpen_comap_logDerivIdealSheafIterate_eq
 -- name    : FunctorialResolution.EmbeddedResolution.exists_affineOpen_comap_logDerivIdealSheafIterate_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:11.681219+00:00
 -- url     : https://prove2.me/theorems/8e97de59-3207-55d5-b9e0-c4954fce0a29

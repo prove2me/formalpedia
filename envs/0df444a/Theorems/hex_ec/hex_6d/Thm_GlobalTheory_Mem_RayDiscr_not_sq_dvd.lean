@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6d.Thm_GlobalTheory_Mem_RayDiscr_not_sq_dvd
 -- name    : GlobalTheory.Mem.RayDiscr.not_sq_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:55.961391+00:00
 -- url     : https://prove2.me/theorems/ec6d4648-0536-59ee-bfe6-9d8a399443ac

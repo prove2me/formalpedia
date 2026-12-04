@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_da.Thm_GlobalTheory_Mem_SpectralModel_exists_atP
 -- name    : GlobalTheory.Mem.SpectralModel.exists_atP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:15.293475+00:00
 -- url     : https://prove2.me/theorems/50daa762-31ed-5168-abc4-78c3516b9f3a

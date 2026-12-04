@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_56.Thm_Formalism_MainNotions_N_Ln17_sum_alt
 -- name    : Formalism.MainNotions.N.Ln17.sum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:25:52.181742+00:00
 -- url     : https://prove2.me/theorems/9e5688af-8752-5dce-9158-39e687ce0c00

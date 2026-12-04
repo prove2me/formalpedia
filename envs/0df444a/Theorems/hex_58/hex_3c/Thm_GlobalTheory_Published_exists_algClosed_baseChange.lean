@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3c.Thm_GlobalTheory_Published_exists_algClosed_baseChange
 -- name    : GlobalTheory.Published.exists_algClosed_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:13:09.28979+00:00
 -- url     : https://prove2.me/theorems/583cf18f-4697-5fcb-ab62-38259b39afa1

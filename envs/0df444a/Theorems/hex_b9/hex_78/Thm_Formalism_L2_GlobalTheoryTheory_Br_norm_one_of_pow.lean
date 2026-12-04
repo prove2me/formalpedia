@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_78.Thm_Formalism_L2_GlobalTheoryTheory_Br_norm_one_of_pow
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.norm_one_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:01.378698+00:00
 -- url     : https://prove2.me/theorems/b97891ee-7411-5e7a-809e-0d3609c3529f

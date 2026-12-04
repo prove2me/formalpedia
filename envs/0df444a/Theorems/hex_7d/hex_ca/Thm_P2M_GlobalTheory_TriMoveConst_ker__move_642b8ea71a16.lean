@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ca.Thm_P2M_GlobalTheory_TriMoveConst_ker__move_642b8ea71a16
 -- name    : P2M_GlobalTheory_TriMoveConst_ker__move_642b8ea71a16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:45.345556+00:00
 -- url     : https://prove2.me/theorems/7dca1885-6550-56d4-80d7-aa828895d2ba

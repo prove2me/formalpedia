@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_10.Thm_GlobalTheory_PairStep_isEffQDiv_add_of_isQCart
 -- name    : GlobalTheory.PairStep.isEffQDiv_add_of_isQCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:41:29.938102+00:00
 -- url     : https://prove2.me/theorems/3310caf8-6196-5926-9dc2-c10936ff5d5c

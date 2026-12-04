@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c7.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_centerOffDetached_eq_comap
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.centerOffDetached_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:53:01.589682+00:00
 -- url     : https://prove2.me/theorems/78c7b53a-c924-5618-94da-7c68654de63c

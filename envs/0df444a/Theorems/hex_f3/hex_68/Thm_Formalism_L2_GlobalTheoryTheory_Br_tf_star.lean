@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_star
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:00.703478+00:00
 -- url     : https://prove2.me/theorems/f368868d-c1f0-517b-98cc-4870bd056970

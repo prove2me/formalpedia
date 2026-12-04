@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b0.Thm_GlobalTheory_BotPairSmall_blockJ_le
 -- name    : GlobalTheory.BotPairSmall.blockJ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:38:05.503297+00:00
 -- url     : https://prove2.me/theorems/acb04049-c47d-5e9b-b2bb-24258d4fcc3b

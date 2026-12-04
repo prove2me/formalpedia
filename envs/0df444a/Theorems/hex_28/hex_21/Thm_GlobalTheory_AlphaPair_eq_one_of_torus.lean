@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_21.Thm_GlobalTheory_AlphaPair_eq_one_of_torus
 -- name    : GlobalTheory.AlphaPair.eq_one_of_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:15.68432+00:00
 -- url     : https://prove2.me/theorems/2821c945-196f-52c9-8e4e-d7062d050618

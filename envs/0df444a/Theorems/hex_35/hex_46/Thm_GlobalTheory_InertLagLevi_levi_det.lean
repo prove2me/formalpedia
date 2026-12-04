@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_46.Thm_GlobalTheory_InertLagLevi_levi_det
 -- name    : GlobalTheory.InertLagLevi.levi_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:18:21.465248+00:00
 -- url     : https://prove2.me/theorems/3546119c-80e0-5b27-ab1d-f6ee27357a96

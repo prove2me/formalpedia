@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_92.Thm_GlobalTheory_CompanionTheory_GoodHerm_pair_testMat
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.pair_testMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:11:55.126536+00:00
 -- url     : https://prove2.me/theorems/aa9296ca-f057-5770-b0db-d024cb22c1c1

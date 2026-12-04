@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_57.Thm_OTPPerfectSecrecy_ciphertext_pmf_uniform
 -- name    : OTPPerfectSecrecy.ciphertext_pmf_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:42:38.962784+00:00
 -- url     : https://prove2.me/theorems/c9572ee3-3097-5a8d-b35f-fd4ea9edc25e

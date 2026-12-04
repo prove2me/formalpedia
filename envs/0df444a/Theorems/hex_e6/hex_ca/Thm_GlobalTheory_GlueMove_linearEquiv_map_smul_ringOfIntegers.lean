@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ca.Thm_GlobalTheory_GlueMove_linearEquiv_map_smul_ringOfIntegers
 -- name    : GlobalTheory.GlueMove.linearEquiv_map_smul_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:02.453955+00:00
 -- url     : https://prove2.me/theorems/e6ca789d-95c0-5c5d-8b6d-01cff61ef81e

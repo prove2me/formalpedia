@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_52.Thm_GlobalTheory_T_height_add_mul_geometricDegree_nonneg_of_smallSection
 -- name    : GlobalTheory.T.height_add_mul_geometricDegree_nonneg_of_smallSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:04.144727+00:00
 -- url     : https://prove2.me/theorems/a252ec8a-0ec5-5186-98d1-a2b4f3a7df9b

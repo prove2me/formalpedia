@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_13.Thm_GlobalTheory_T_measurableSet_twistPlaceChainStepDatumMatrixSupport
 -- name    : GlobalTheory.T.measurableSet_twistPlaceChainStepDatumMatrixSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:14.961235+00:00
 -- url     : https://prove2.me/theorems/d313638c-7c6c-56fa-97e0-c848171765fc

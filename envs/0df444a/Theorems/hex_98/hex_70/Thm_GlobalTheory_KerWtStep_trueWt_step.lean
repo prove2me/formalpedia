@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_70.Thm_GlobalTheory_KerWtStep_trueWt_step
 -- name    : GlobalTheory.KerWtStep.trueWt_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:01:27.933835+00:00
 -- url     : https://prove2.me/theorems/9870e4a3-2919-5835-9328-f70f149574b7

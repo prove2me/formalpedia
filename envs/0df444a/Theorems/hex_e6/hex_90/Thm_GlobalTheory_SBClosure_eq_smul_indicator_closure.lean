@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_90.Thm_GlobalTheory_SBClosure_eq_smul_indicator_closure
 -- name    : GlobalTheory.SBClosure.eq_smul_indicator_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:25.133072+00:00
 -- url     : https://prove2.me/theorems/e69062a3-28ab-53c5-a18f-1a258e08b933

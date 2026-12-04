@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a9.Thm_GlobalTheory_RunIn_semilinear_eq_zero_of_span_smul
 -- name    : GlobalTheory.RunIn.semilinear_eq_zero_of_span_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:47.592371+00:00
 -- url     : https://prove2.me/theorems/e8a9c537-e7f3-57c3-9bd3-a8303f7676df

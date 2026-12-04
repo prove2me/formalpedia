@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_40.Thm_GlobalTheory_FlagMod_FlagCover_evR_toRule_of_isReduced
 -- name    : GlobalTheory.FlagMod.FlagCover.evR_toRule_of_isReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:27:06.535606+00:00
 -- url     : https://prove2.me/theorems/cb4040fb-7b76-5758-8ba1-9d247aa52dd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0c.Thm_GlobalTheory_Mem_RayMono_le_of_isRayFieldIn_of_dvd
 -- name    : GlobalTheory.Mem.RayMono.le_of_isRayFieldIn_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:40.448818+00:00
 -- url     : https://prove2.me/theorems/460c81c9-010b-51bc-aa75-618f0e9903c5

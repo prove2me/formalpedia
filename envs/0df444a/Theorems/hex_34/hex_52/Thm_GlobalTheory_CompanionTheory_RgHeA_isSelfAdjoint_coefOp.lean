@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_52.Thm_GlobalTheory_CompanionTheory_RgHeA_isSelfAdjoint_coefOp
 -- name    : GlobalTheory.CompanionTheory.RgHeA.isSelfAdjoint_coefOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:53.630969+00:00
 -- url     : https://prove2.me/theorems/3452567c-b832-5e20-8007-14dfc992695a

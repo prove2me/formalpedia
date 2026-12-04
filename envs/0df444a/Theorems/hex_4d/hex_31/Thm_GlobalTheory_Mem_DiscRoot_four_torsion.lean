@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_GlobalTheory_Mem_DiscRoot_four_torsion
 -- name    : GlobalTheory.Mem.DiscRoot.four_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:07.574372+00:00
 -- url     : https://prove2.me/theorems/4d314acf-bfc6-559a-8e3e-d035e8b9d7f6

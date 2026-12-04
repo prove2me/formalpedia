@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_42.Thm_GlobalTheory_LieImageBC_epi_dualMap
 -- name    : GlobalTheory.LieImageBC.epi_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:55.347244+00:00
 -- url     : https://prove2.me/theorems/3d420ea1-34d9-5c8e-bce4-c646ec89dd07

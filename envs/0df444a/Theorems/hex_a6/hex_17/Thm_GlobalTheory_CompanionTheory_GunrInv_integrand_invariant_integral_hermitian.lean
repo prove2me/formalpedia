@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_17.Thm_GlobalTheory_CompanionTheory_GunrInv_integrand_invariant_integral_hermitian
 -- name    : GlobalTheory.CompanionTheory.GunrInv.integrand_invariant_integral_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:12:32.689307+00:00
 -- url     : https://prove2.me/theorems/a61756bb-5b71-56f6-8c6c-866d7c93bd25

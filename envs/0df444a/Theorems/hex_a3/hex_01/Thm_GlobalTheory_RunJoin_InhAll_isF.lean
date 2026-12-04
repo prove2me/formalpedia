@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_01.Thm_GlobalTheory_RunJoin_InhAll_isF
 -- name    : GlobalTheory.RunJoin.InhAll.isF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:31.348527+00:00
 -- url     : https://prove2.me/theorems/a3010ee5-d890-5de4-9ae3-2fc667604d9d

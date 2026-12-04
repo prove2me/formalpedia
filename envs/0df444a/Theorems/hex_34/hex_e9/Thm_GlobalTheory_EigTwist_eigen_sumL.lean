@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e9.Thm_GlobalTheory_EigTwist_eigen_sumL
 -- name    : GlobalTheory.EigTwist.eigen_sumL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:44.966483+00:00
 -- url     : https://prove2.me/theorems/34e9aa05-91d8-55b3-aa49-6aa9085d00aa

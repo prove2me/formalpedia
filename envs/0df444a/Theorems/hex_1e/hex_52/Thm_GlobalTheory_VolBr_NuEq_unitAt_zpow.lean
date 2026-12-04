@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_52.Thm_GlobalTheory_VolBr_NuEq_unitAt_zpow
 -- name    : GlobalTheory.VolBr.NuEq.unitAt_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:43:40.675007+00:00
 -- url     : https://prove2.me/theorems/1e5275f4-6873-5141-8e2c-aace3d3df061

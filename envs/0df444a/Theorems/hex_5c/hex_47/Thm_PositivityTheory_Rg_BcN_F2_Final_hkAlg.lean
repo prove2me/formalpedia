@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_47.Thm_PositivityTheory_Rg_BcN_F2_Final_hkAlg
 -- name    : PositivityTheory.Rg.BcN.F2.Final.hkAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:54.010064+00:00
 -- url     : https://prove2.me/theorems/5c47e2f6-0a82-5a74-be2a-081576a7105b

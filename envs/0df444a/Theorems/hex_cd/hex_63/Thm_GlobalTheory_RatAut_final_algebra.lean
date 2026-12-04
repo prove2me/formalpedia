@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_63.Thm_GlobalTheory_RatAut_final_algebra
 -- name    : GlobalTheory.RatAut.final_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:09.188766+00:00
 -- url     : https://prove2.me/theorems/cd635f69-a016-58ba-add9-ee9885ac7670

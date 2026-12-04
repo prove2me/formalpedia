@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f9.Thm_ErdosHajnal_substitution
 -- name    : ErdosHajnal.substitution
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-12-04T17:21:36.574193+00:00
 -- url     : https://prove2.me/theorems/0cf94f9c-d9b8-5a10-8725-26d3672e1988

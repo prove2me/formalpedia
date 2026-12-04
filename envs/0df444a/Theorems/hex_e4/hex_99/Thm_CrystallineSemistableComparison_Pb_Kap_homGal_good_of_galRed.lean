@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_99.Thm_CrystallineSemistableComparison_Pb_Kap_homGal_good_of_galRed
 -- name    : CrystallineSemistableComparison.Pb.Kap.homGal_good_of_galRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:20:41.746123+00:00
 -- url     : https://prove2.me/theorems/e4993763-b5e5-5a92-864b-268b648ceebb

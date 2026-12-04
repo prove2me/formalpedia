@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_GlobalTheory_LatConjSplit_splitAt_of_isLatticeConj
 -- name    : GlobalTheory.LatConjSplit.splitAt_of_isLatticeConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:44.954359+00:00
 -- url     : https://prove2.me/theorems/745af68c-2e52-5646-a71e-b997285eddb1

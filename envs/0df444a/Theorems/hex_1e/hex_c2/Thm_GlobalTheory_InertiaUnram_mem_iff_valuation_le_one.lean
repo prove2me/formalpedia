@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c2.Thm_GlobalTheory_InertiaUnram_mem_iff_valuation_le_one
 -- name    : GlobalTheory.InertiaUnram.mem_iff_valuation_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:37:56.967488+00:00
 -- url     : https://prove2.me/theorems/1ec2f496-aefe-5fac-ac92-a9953f29c6c7

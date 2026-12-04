@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_31.Thm_GlobalTheory_NuRegular_exists_extension
 -- name    : GlobalTheory.NuRegular.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:32.846574+00:00
 -- url     : https://prove2.me/theorems/4531ed54-9050-57e7-9f6b-79a790e8c25a

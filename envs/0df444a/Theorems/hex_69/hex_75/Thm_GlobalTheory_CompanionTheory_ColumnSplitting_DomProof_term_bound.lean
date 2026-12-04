@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_75.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_term_bound
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:43:26.692029+00:00
 -- url     : https://prove2.me/theorems/697583cf-cfe7-58f6-811c-b7b46733a4ba

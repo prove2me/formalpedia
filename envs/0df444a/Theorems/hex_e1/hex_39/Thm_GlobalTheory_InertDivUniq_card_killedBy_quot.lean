@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_39.Thm_GlobalTheory_InertDivUniq_card_killedBy_quot
 -- name    : GlobalTheory.InertDivUniq.card_killedBy_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:24:33.392114+00:00
 -- url     : https://prove2.me/theorems/e1392ab2-8c69-59b7-b460-a58a34cc4720

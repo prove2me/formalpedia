@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_05.Thm_GlobalTheory_T_heisenbergArchimedeanDiffOperator_hasDerivAt_family
 -- name    : GlobalTheory.T.heisenbergArchimedeanDiffOperator_hasDerivAt_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:41:51.043477+00:00
 -- url     : https://prove2.me/theorems/4e05b728-6218-501d-9a3d-329ff2de8505

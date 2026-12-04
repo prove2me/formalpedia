@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_32.Thm_GlobalTheory_KerJ_CharModel_mtType_muTil
 -- name    : GlobalTheory.KerJ.CharModel.mtType_muTil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:16:32.450019+00:00
 -- url     : https://prove2.me/theorems/2632c789-56c4-508d-bb14-7c106ff24f24

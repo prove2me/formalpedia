@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_72.Thm_GlobalTheory_InertiaPairs_inertia_pairs
 -- name    : GlobalTheory.InertiaPairs.inertia_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:54:25.890067+00:00
 -- url     : https://prove2.me/theorems/1d727684-0a18-522f-891a-075506335c77

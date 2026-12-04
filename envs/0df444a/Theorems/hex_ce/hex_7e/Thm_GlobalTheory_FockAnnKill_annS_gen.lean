@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7e.Thm_GlobalTheory_FockAnnKill_annS_gen
 -- name    : GlobalTheory.FockAnnKill.annS_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:10:40.07909+00:00
 -- url     : https://prove2.me/theorems/ce7e1e8e-3445-52b6-bda1-4373b9422026

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5d.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_term_zero
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:34.457421+00:00
 -- url     : https://prove2.me/theorems/c35d6e28-255a-5828-b35a-32a1682e3375

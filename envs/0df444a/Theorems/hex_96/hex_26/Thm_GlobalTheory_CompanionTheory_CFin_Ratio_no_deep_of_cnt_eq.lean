@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_26.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_no_deep_of_cnt_eq
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.no_deep_of_cnt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:13.917992+00:00
 -- url     : https://prove2.me/theorems/962680e7-d30d-58f0-8ba4-7fc30127b7fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_GlobalTheory_CompanionTheory_SquareIntegrableSegments_deg_eq_of_isLSeg
 -- name    : GlobalTheory.CompanionTheory.SquareIntegrableSegments.deg_eq_of_isLSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:13:27.431817+00:00
 -- url     : https://prove2.me/theorems/9c629568-b228-59e9-93ad-3704fd7678f7

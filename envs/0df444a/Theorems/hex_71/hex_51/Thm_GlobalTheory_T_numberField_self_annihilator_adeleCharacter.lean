@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_51.Thm_GlobalTheory_T_numberField_self_annihilator_adeleCharacter
 -- name    : GlobalTheory.T.numberField_self_annihilator_adeleCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:07.139032+00:00
 -- url     : https://prove2.me/theorems/71519ea0-4832-5008-85f3-1e1d7a1a5988

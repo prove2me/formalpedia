@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9f.Thm_GlobalTheory_UnitLemma_ShiftRes_resultant_shiftPoly_alg
 -- name    : GlobalTheory.UnitLemma.ShiftRes.resultant_shiftPoly_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:28:42.935229+00:00
 -- url     : https://prove2.me/theorems/809ffefc-5951-5f89-b4cb-879cf0998a9a

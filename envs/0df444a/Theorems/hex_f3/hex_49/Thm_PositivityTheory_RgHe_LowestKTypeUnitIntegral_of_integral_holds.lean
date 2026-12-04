@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_PositivityTheory_RgHe_LowestKTypeUnitIntegral_of_integral_holds
 -- name    : PositivityTheory.RgHe.LowestKTypeUnitIntegral.of_integral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:13:32.857325+00:00
 -- url     : https://prove2.me/theorems/f34956f0-35a6-5c4e-b445-d5d114966919

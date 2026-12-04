@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_86.Thm_WasteNotWant_benchmark_optimal
 -- name    : WasteNotWant.benchmark_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:43:41.700316+00:00
 -- url     : https://prove2.me/theorems/8d863c59-90b0-4960-93ff-cfeca4f24301

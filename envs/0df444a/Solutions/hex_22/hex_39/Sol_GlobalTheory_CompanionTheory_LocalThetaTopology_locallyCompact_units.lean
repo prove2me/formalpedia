@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.LocalThetaTopology.locallyCompact_units
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-04T20:13:02.146015+00:00
+-- url     : https://prove2.me/submissions/afd203a5-5895-439d-8a26-caf3b1af3499
+
+import Mathlib
+import Definitions.hex_93.hex_87.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfInputs
+import Definitions.hex_f1.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup
+import Definitions.hex_fa.hex_5a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SecondCountableUnits
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Matrix
+open GlobalTheory.CuspRep GlobalTheory.BCT PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.G8
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.LocalThetaTopology
+namespace GlobalTheory.CompanionTheory.LocalThetaTopology
+theorem _root_.solution {M : Type} [Ring M] [TopologicalSpace M] [IsTopologicalRing M] [T2Space M]
+    [LocallyCompactSpace M] : LocallyCompactSpace Mˣ :=
+  Units.isClosedEmbedding_embedProduct.locallyCompactSpace
+end GlobalTheory.CompanionTheory.LocalThetaTopology

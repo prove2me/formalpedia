@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_03.Thm_GlobalTheory_T_archimedeanTracePairingBilinear_nondegenerate
 -- name    : GlobalTheory.T.archimedeanTracePairingBilinear_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:38:53.816341+00:00
 -- url     : https://prove2.me/theorems/eb03a3a7-1efc-5d26-a58b-01b197b22828

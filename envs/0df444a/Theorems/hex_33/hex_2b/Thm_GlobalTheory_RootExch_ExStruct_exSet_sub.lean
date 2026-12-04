@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2b.Thm_GlobalTheory_RootExch_ExStruct_exSet_sub
 -- name    : GlobalTheory.RootExch.ExStruct.exSet_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:07:12.25306+00:00
 -- url     : https://prove2.me/theorems/332b2ef3-99f4-5b7c-9b71-15578e43b707

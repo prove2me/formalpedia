@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6c.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_rowsSum_of_formula_volume
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.rowsSum_of_formula_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:22.721043+00:00
 -- url     : https://prove2.me/theorems/6c6c9684-d00a-5060-90f6-0e9eab1d6000

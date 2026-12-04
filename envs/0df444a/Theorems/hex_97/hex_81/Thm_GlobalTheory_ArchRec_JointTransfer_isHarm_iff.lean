@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_81.Thm_GlobalTheory_ArchRec_JointTransfer_isHarm_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.isHarm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:24.413179+00:00
 -- url     : https://prove2.me/theorems/97813f5d-5831-5d43-9fb4-5918508ef9d8

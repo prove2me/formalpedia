@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5f.Thm_Formalism_L2_KerInert_Rep_representativeCondition_of_curve_orthAll
 -- name    : Formalism.L2.KerInert.Rep.representativeCondition_of_curve_orthAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:53:53.087202+00:00
 -- url     : https://prove2.me/theorems/565fbcbc-d0b1-59d0-8b5e-6793d6068b15

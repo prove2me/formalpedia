@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bc.Thm_GlobalTheory_EvenTheta_transl_bdd
 -- name    : GlobalTheory.EvenTheta.transl_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:54:24.240292+00:00
 -- url     : https://prove2.me/theorems/d1bc9637-c323-5107-9440-2aa299c22cf0

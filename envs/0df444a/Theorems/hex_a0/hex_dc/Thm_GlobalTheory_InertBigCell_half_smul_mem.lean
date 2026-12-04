@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_dc.Thm_GlobalTheory_InertBigCell_half_smul_mem
 -- name    : GlobalTheory.InertBigCell.half_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:50:07.218135+00:00
 -- url     : https://prove2.me/theorems/a0dc92e6-6838-537b-b89f-c53fc37aad5a

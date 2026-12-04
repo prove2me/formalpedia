@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4e.Thm_PositivityTheory_Rg_BcB_G8_Fin_DoubleCosetCounting_avg_comp_mul_left
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.DoubleCosetCounting.avg_comp_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:08:40.781634+00:00
 -- url     : https://prove2.me/theorems/3e4e2d6d-9f3e-5f64-b19e-8e03c47a9390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_35.Thm_GlobalTheory_T_chart_gram_first_entry
 -- name    : GlobalTheory.T.chart_gram_first_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:48:01.322057+00:00
 -- url     : https://prove2.me/theorems/be35175b-780c-50aa-abf0-fdf8b2e56fb9

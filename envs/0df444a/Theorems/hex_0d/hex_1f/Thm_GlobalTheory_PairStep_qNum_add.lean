@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1f.Thm_GlobalTheory_PairStep_qNum_add
 -- name    : GlobalTheory.PairStep.qNum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:44:44.487588+00:00
 -- url     : https://prove2.me/theorems/0d1f2b54-95fd-5646-9b02-c94a915f595a

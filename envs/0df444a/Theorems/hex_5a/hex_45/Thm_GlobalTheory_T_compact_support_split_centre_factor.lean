@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_GlobalTheory_T_compact_support_split_centre_factor
 -- name    : GlobalTheory.T.compact_support_split_centre_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:03.265992+00:00
 -- url     : https://prove2.me/theorems/5a45985f-5e9d-5893-8640-15525db1d3e9

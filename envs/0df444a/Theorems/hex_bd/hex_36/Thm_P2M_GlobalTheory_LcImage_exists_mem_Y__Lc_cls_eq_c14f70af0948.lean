@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_36.Thm_P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948
 -- name    : P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:13:01.188406+00:00
 -- url     : https://prove2.me/theorems/bd363d5b-7dd0-5b3a-9308-12e37796a756

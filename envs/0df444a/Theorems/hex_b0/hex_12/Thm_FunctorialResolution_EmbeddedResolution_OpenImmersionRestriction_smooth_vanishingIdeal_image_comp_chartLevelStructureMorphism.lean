@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_12.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_smooth_vanishingIdeal_image_comp_chartLevelStructureMorphism
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.smooth_vanishingIdeal_image_comp_chartLevelStructureMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:15:18.29976+00:00
 -- url     : https://prove2.me/theorems/b012e9fa-1b5d-55b8-a1c5-56d5b2c74177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8c.Thm_GlobalTheory_HolDictModel_holForm_const
 -- name    : GlobalTheory.HolDictModel.holForm_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:04.663954+00:00
 -- url     : https://prove2.me/theorems/b38c0f5d-95ee-5e93-8b8f-5064b7a33a8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d6.Thm_GlobalTheory_Mem_PreXModel_exists_primes
 -- name    : GlobalTheory.Mem.PreXModel.exists_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:01.145562+00:00
 -- url     : https://prove2.me/theorems/e7d61a1f-caad-527e-8835-0466db293974

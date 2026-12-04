@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1a.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_idealOnHypersurface_eq_imageIdealSheaf
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.idealOnHypersurface_eq_imageIdealSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:50.306277+00:00
 -- url     : https://prove2.me/theorems/8a1aba02-6c70-56f3-9dbe-69c91857ea84

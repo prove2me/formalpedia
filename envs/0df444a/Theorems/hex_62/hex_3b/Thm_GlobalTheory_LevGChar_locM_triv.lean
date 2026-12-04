@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3b.Thm_GlobalTheory_LevGChar_locM_triv
 -- name    : GlobalTheory.LevGChar.locM_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:36:32.595961+00:00
 -- url     : https://prove2.me/theorems/623b46a5-93a5-5652-bb9e-9122d6b4279b

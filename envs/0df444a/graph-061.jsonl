@@ -78654,15 +78654,15 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Kleiman_MixedTwistShift_proof_7a67f30f39d2", "child": "P2M_GroundTheory_Heights__Heights_Kleiman_TwistFinite_proof_527af9a8cf9b", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Kleiman_MixedTwistShift_proof_7a67f30f39d2", "child": "P2M_GroundTheory_Heights__Heights_NumbersDVR_AssociatedMultiHomogPrime_proof_749a219c930b", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Kleiman_MixedTwistShift_proof_7a67f30f39d2", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumAdd_proof_059e7dc472f4", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LocalRankOneDensityUniformizerPowerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensityAlmostAllStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductMultipliable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LocalRankOneDensityUniformizerPowerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensityAlmostAllStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductMultipliable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.growth_main", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagMod.Frames.LL_single_none", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueSubMemInitSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagMod.Frames.LL_single_none", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagMod.Frames.LL_single_none", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
@@ -86030,9 +86030,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_RankMulFinrank", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TensPtsSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_RankMulFinrank", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_TwoWeightEqOneAddRoot", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_RankMulFinrank", "child": "Development_AbelianVarietyTheory_Statements_FundamentalDomains_ExistsIsAddFundamentalDomain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OmegaFrobenius.isOmegaLeb_frobenius", "child": "Formalism_PeriodIntegrals_QuotInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OmegaFrobenius.isOmegaLeb_frobenius", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UpqLocallyCompactGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OmegaFrobenius.isOmegaLeb_frobenius", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OmegaDensityUpqUniqueAndSmul", "via": ["solution", "statement"]}

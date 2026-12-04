@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9c.Thm_P2M_FunctorialResolution_EmbeddedResolution_ChartPushforward_detachedSchemeIso_hom_comp_detached__dce209c2f4f5
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_ChartPushforward_detachedSchemeIso_hom_comp_detached__dce209c2f4f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:20.965902+00:00
 -- url     : https://prove2.me/theorems/f99c342b-09e6-56b0-9588-c1f12180d507

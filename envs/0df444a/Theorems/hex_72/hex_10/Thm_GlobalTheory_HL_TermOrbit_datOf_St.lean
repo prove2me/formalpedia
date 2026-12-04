@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_10.Thm_GlobalTheory_HL_TermOrbit_datOf_St
 -- name    : GlobalTheory.HL.TermOrbit.datOf_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:37.40498+00:00
 -- url     : https://prove2.me/theorems/72100b23-7c65-54ff-88d0-16a42f0e18db

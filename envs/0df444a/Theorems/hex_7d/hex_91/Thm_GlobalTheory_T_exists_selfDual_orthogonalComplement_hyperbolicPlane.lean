@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_91.Thm_GlobalTheory_T_exists_selfDual_orthogonalComplement_hyperbolicPlane
 -- name    : GlobalTheory.T.exists_selfDual_orthogonalComplement_hyperbolicPlane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:14.115874+00:00
 -- url     : https://prove2.me/theorems/7d91c29c-d51c-5444-a6a4-571d1dd35e6b

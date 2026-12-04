@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_78.Thm_GlobalTheory_T_coset_measure_formula
 -- name    : GlobalTheory.T.coset_measure_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:51.761573+00:00
 -- url     : https://prove2.me/theorems/2078477f-36aa-5e87-a93c-1e8fa8a55792

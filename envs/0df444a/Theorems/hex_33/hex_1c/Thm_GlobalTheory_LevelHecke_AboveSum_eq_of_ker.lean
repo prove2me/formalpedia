@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1c.Thm_GlobalTheory_LevelHecke_AboveSum_eq_of_ker
 -- name    : GlobalTheory.LevelHecke.AboveSum.eq_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:43.715649+00:00
 -- url     : https://prove2.me/theorems/331c9fea-d9e8-5d31-b01d-1596aaffb19d

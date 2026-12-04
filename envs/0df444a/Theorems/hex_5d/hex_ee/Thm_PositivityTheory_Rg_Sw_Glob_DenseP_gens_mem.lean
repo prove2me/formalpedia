@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ee.Thm_PositivityTheory_Rg_Sw_Glob_DenseP_gens_mem
 -- name    : PositivityTheory.Rg.Sw.Glob.DenseP.gens_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:30:29.862597+00:00
 -- url     : https://prove2.me/theorems/5dee0324-d7f9-51c5-978c-ff2150d64122

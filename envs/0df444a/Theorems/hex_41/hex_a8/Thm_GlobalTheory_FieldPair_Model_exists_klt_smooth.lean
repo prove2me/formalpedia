@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a8.Thm_GlobalTheory_FieldPair_Model_exists_klt_smooth
 -- name    : GlobalTheory.FieldPair.Model.exists_klt_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:54.022482+00:00
 -- url     : https://prove2.me/theorems/41a87ff6-7321-50a5-9825-55a52cac1317

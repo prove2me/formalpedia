@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a0.Thm_GlobalTheory_ArchLineSum_infPart_realAd
 -- name    : GlobalTheory.ArchLineSum.infPart_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:09.120328+00:00
 -- url     : https://prove2.me/theorems/3ea07f11-ae85-5595-9805-d1b24a6a939e

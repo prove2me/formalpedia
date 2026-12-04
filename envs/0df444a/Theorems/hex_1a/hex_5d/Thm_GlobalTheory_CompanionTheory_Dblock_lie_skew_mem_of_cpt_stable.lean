@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5d.Thm_GlobalTheory_CompanionTheory_Dblock_lie_skew_mem_of_cpt_stable
 -- name    : GlobalTheory.CompanionTheory.Dblock.lie_skew_mem_of_cpt_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:17:32.307123+00:00
 -- url     : https://prove2.me/theorems/1a5db4e2-f352-5941-9759-bcec1542400e

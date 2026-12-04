@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c5.Thm_GlobalTheory_FockPos_fock_monomial_zero_of_on
 -- name    : GlobalTheory.FockPos.fock_monomial_zero_of_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:23:10.025133+00:00
 -- url     : https://prove2.me/theorems/01c54ce1-56f0-5313-af45-981c8a9950db

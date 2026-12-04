@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_79.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_exists_isUnit_det
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.exists_isUnit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:27:47.795183+00:00
 -- url     : https://prove2.me/theorems/237906f8-f2f2-5dd4-83ce-49f88ddfbf8b

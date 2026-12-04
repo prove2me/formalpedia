@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e8.Thm_GlobalTheory_ArchLineAct_rho_tens
 -- name    : GlobalTheory.ArchLineAct.rho_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:43.229601+00:00
 -- url     : https://prove2.me/theorems/a6e8b727-34d2-50d2-aff7-a2fced890d56

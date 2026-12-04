@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_03.Thm_GlobalTheory_HasValCong_hasVal_sub_mem
 -- name    : GlobalTheory.HasValCong.hasVal_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:29.919207+00:00
 -- url     : https://prove2.me/theorems/3e032244-7c68-5f6b-9fe0-316b5bd99844

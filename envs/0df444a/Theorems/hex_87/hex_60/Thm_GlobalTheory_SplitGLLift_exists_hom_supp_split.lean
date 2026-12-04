@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_60.Thm_GlobalTheory_SplitGLLift_exists_hom_supp_split
 -- name    : GlobalTheory.SplitGLLift.exists_hom_supp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:05:14.836145+00:00
 -- url     : https://prove2.me/theorems/87602dd4-1d8c-5ae6-90b7-e6e4db9a8541

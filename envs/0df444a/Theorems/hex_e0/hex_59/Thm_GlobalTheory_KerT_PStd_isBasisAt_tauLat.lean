@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_59.Thm_GlobalTheory_KerT_PStd_isBasisAt_tauLat
 -- name    : GlobalTheory.KerT.PStd.isBasisAt_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:57.682253+00:00
 -- url     : https://prove2.me/theorems/e0599bb4-3ed7-566d-888e-6944b8075830

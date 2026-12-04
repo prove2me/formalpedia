@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_96.Thm_CompanionTheory_Rg_FlSep_isSep_of_posDef
 -- name    : CompanionTheory.Rg.FlSep.isSep_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:15:15.126809+00:00
 -- url     : https://prove2.me/theorems/c596082c-639c-5907-9ec3-f1e12f72dbc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_53.Thm_GlobalTheory_IsoMean_coef_integral_eq
 -- name    : GlobalTheory.IsoMean.coef_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:53.819378+00:00
 -- url     : https://prove2.me/theorems/7e532426-9a3d-53f6-a091-85f7ff2af2fd

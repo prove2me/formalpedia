@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7f.Thm_GlobalTheory_RowSupport_exp_I_pow_injective
 -- name    : GlobalTheory.RowSupport.exp_I_pow_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:29.120264+00:00
 -- url     : https://prove2.me/theorems/4f7f96a5-a316-57a1-8332-057108e72541

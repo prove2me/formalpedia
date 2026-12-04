@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5d.Thm_GlobalTheory_GaussSchwartz_exists_schwartz_gauss
 -- name    : GlobalTheory.GaussSchwartz.exists_schwartz_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:07:21.399907+00:00
 -- url     : https://prove2.me/theorems/fb5da814-2ae7-529f-99df-f6115da6abd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9c.Thm_GlobalTheory_T_integral_group_of_unit_minor_stable
 -- name    : GlobalTheory.T.integral_group_of_unit_minor_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:51:29.173551+00:00
 -- url     : https://prove2.me/theorems/139cf3d1-718a-5df5-a8ab-9d38179c21a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c1.Thm_GlobalTheory_HSNef_BoxProd_one_mem_Bl
 -- name    : GlobalTheory.HSNef.BoxProd.one_mem_Bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:22:22.955784+00:00
 -- url     : https://prove2.me/theorems/92c1c0a4-b6a2-58d2-8aae-37b61a77b30e

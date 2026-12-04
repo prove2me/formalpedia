@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_GlobalTheory_DGamOnRecord_card_dvd_of_minkMult
 -- name    : GlobalTheory.DGamOnRecord.card_dvd_of_minkMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:36:48.989217+00:00
 -- url     : https://prove2.me/theorems/383f2a91-cbed-560b-a106-36060cf59dac

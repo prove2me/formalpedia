@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f2.Thm_GlobalTheory_GluedCmp_glue_fwd
 -- name    : GlobalTheory.GluedCmp.glue_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:10.399634+00:00
 -- url     : https://prove2.me/theorems/7bf29430-eb99-50b7-bdb3-2894f1194432

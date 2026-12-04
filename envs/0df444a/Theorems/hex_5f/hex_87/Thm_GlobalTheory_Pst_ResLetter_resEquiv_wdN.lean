@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_87.Thm_GlobalTheory_Pst_ResLetter_resEquiv_wdN
 -- name    : GlobalTheory.Pst.ResLetter.resEquiv_wdN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:58.929423+00:00
 -- url     : https://prove2.me/theorems/5f87437e-6244-5601-ae7f-255848e84d01

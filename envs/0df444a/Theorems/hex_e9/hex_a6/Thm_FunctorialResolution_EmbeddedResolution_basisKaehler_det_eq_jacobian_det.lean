@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a6.Thm_FunctorialResolution_EmbeddedResolution_basisKaehler_det_eq_jacobian_det
 -- name    : FunctorialResolution.EmbeddedResolution.basisKaehler_det_eq_jacobian_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:14:42.383745+00:00
 -- url     : https://prove2.me/theorems/e9a6c94c-9c07-5401-b40c-09a59bb62682

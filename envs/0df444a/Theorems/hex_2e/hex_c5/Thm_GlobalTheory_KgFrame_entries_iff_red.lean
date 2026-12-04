@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c5.Thm_GlobalTheory_KgFrame_entries_iff_red
 -- name    : GlobalTheory.KgFrame.entries_iff_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:29:37.94557+00:00
 -- url     : https://prove2.me/theorems/2ec54aad-a1e8-516b-a4b7-a3d365df75e6

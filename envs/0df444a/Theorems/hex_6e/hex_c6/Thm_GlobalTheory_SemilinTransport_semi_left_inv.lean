@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c6.Thm_GlobalTheory_SemilinTransport_semi_left_inv
 -- name    : GlobalTheory.SemilinTransport.semi_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:23.790542+00:00
 -- url     : https://prove2.me/theorems/6ec6c7a6-4dd0-5e18-8858-6fcffb9d691d

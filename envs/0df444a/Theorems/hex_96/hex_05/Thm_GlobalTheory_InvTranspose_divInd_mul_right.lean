@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_05.Thm_GlobalTheory_InvTranspose_divInd_mul_right
 -- name    : GlobalTheory.InvTranspose.divInd_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:07.27315+00:00
 -- url     : https://prove2.me/theorems/960550e2-6be7-575a-9d1a-c98cf17e4ab4

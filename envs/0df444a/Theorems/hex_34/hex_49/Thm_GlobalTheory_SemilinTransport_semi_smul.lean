@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_49.Thm_GlobalTheory_SemilinTransport_semi_smul
 -- name    : GlobalTheory.SemilinTransport.semi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:05.038357+00:00
 -- url     : https://prove2.me/theorems/344962d0-eef6-55c2-ae84-4ac06fdf1016

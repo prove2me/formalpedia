@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_36.Thm_GlobalTheory_IntegralPullback_mem_KO_of_map
 -- name    : GlobalTheory.IntegralPullback.mem_KO_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:14.809253+00:00
 -- url     : https://prove2.me/theorems/1036d855-0e94-50ad-a1e5-559bda1ad47f

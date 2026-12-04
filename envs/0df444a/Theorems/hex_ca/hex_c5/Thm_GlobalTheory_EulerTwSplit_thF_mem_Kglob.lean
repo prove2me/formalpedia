@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c5.Thm_GlobalTheory_EulerTwSplit_thF_mem_Kglob
 -- name    : GlobalTheory.EulerTwSplit.thF_mem_Kglob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:06:30.953477+00:00
 -- url     : https://prove2.me/theorems/cac54710-f28e-5e02-b7ab-325722ed6db0

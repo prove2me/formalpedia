@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3b.Thm_GlobalTheory_ThetaDens_WeilCompact_mt_one_eq
 -- name    : GlobalTheory.ThetaDens.WeilCompact.mt_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:16.190121+00:00
 -- url     : https://prove2.me/theorems/573be99d-0f2f-5df9-8dbe-73fd2c3972e4

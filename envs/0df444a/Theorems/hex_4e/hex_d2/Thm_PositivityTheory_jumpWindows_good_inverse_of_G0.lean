@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d2.Thm_PositivityTheory_jumpWindows_good_inverse_of_G0
 -- name    : PositivityTheory.jumpWindows.good_inverse_of_G0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:59.133745+00:00
 -- url     : https://prove2.me/theorems/4ed2fa67-8b7b-589c-9058-4ded36a30755

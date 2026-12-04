@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b0.Thm_GlobalTheory_HolDict_BackHol_continuous_place
 -- name    : GlobalTheory.HolDict.BackHol.continuous_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:36:35.700025+00:00
 -- url     : https://prove2.me/theorems/4cb0c327-b930-5ea8-b678-e2e5201519f8

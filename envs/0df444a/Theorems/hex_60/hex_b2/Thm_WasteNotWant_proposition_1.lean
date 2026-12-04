@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b2.Thm_WasteNotWant_proposition_1
 -- name    : WasteNotWant.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:43:46.81978+00:00
 -- url     : https://prove2.me/theorems/60b2057b-b2d6-4c08-9b75-74650d43ed61

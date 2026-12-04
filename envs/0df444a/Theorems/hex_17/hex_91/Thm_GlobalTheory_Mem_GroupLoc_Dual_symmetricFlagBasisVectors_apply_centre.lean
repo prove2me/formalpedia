@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_91.Thm_GlobalTheory_Mem_GroupLoc_Dual_symmetricFlagBasisVectors_apply_centre
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.symmetricFlagBasisVectors_apply_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:27:56.999934+00:00
 -- url     : https://prove2.me/theorems/1791a941-4a75-5bd3-9153-9dbfc954a0b9

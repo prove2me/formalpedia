@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_06.Thm_GlobalTheory_CompanionTheory_CFin_BdU_gram_apply
 -- name    : GlobalTheory.CompanionTheory.CFin.BdU.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:20:59.985237+00:00
 -- url     : https://prove2.me/theorems/fb061fac-422b-511d-af1f-3ccb14e8354f

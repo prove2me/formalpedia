@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_29.Thm_GlobalTheory_CompanionTheory_CellFew_fewC
 -- name    : GlobalTheory.CompanionTheory.CellFew.fewC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:01:40.248547+00:00
 -- url     : https://prove2.me/theorems/f12933e2-a526-525e-8a5f-f162f485f478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ff.Thm_GlobalTheory_InertFrameLoc_uPt_mem_latO
 -- name    : GlobalTheory.InertFrameLoc.uPt_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:56:07.396162+00:00
 -- url     : https://prove2.me/theorems/c9ff052d-525f-54be-b9db-b4dc858fbff5

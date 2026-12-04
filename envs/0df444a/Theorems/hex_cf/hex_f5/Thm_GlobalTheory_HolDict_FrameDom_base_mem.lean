@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f5.Thm_GlobalTheory_HolDict_FrameDom_base_mem
 -- name    : GlobalTheory.HolDict.FrameDom.base_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:25:37.548563+00:00
 -- url     : https://prove2.me/theorems/cff57bec-3c2d-5b2b-9cae-e416132069bd

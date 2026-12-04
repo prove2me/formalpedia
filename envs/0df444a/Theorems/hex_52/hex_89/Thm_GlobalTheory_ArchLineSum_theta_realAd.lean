@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_89.Thm_GlobalTheory_ArchLineSum_theta_realAd
 -- name    : GlobalTheory.ArchLineSum.theta_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:45:13.765683+00:00
 -- url     : https://prove2.me/theorems/5289bcc4-9b3f-5b60-a250-e746ece68521

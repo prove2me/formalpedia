@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_07.Thm_GlobalTheory_T_covolume_one_column_join_product
 -- name    : GlobalTheory.T.covolume_one_column_join_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:59:18.338066+00:00
 -- url     : https://prove2.me/theorems/ab0709bc-3ef3-56fc-ba81-180241cd1422

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_62.Thm_GlobalTheory_CompanionTheory_SquareIntegrableSegments_sum_deg_of_listing
 -- name    : GlobalTheory.CompanionTheory.SquareIntegrableSegments.sum_deg_of_listing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:13:08.426827+00:00
 -- url     : https://prove2.me/theorems/c862fc7f-05e5-5c81-a24a-291ac3665ea5

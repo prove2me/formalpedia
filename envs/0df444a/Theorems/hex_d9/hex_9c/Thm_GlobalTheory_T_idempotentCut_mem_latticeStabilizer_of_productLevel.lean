@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9c.Thm_GlobalTheory_T_idempotentCut_mem_latticeStabilizer_of_productLevel
 -- name    : GlobalTheory.T.idempotentCut_mem_latticeStabilizer_of_productLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:04:52.485782+00:00
 -- url     : https://prove2.me/theorems/d99c5ff0-2898-5eb8-8721-93e0761c6ad9

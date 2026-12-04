@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_GlobalTheory_T_lineBundleIntersectionNumber_ample_cons_nef_nonneg
 -- name    : GlobalTheory.T.lineBundleIntersectionNumber_ample_cons_nef_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:14:38.5501+00:00
 -- url     : https://prove2.me/theorems/09ce5050-14ca-5a81-b13f-2679e16e5a1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_87.Thm_GlobalTheory_IndFunctional_functional
 -- name    : GlobalTheory.IndFunctional.functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:23.220872+00:00
 -- url     : https://prove2.me/theorems/0587ffe6-6754-5ae6-a765-95e0c707401b

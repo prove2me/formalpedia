@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_91.Thm_GlobalTheory_NL_CokerKill_kills_of_cyclotomic
 -- name    : GlobalTheory.NL.CokerKill.kills_of_cyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:23:43.716588+00:00
 -- url     : https://prove2.me/theorems/4391cd21-1ab9-564b-bedb-aaf6792fc6de

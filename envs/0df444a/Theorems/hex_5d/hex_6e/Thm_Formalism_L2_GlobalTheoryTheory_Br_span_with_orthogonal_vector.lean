@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6e.Thm_Formalism_L2_GlobalTheoryTheory_Br_span_with_orthogonal_vector
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.span_with_orthogonal_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:57:26.275882+00:00
 -- url     : https://prove2.me/theorems/5d6e02e4-457b-56ca-889f-32e99c51aacf

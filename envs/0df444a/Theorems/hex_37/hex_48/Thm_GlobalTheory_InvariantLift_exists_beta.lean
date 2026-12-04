@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_48.Thm_GlobalTheory_InvariantLift_exists_beta
 -- name    : GlobalTheory.InvariantLift.exists_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:53:56.493632+00:00
 -- url     : https://prove2.me/theorems/37480899-c4cd-53fd-a3eb-2fc25b2adb54

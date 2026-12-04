@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ff.Thm_GlobalTheory_fixed_eq_span_of_gelfandPair
 -- name    : GlobalTheory.fixed_eq_span_of_gelfandPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:16:14.554457+00:00
 -- url     : https://prove2.me/theorems/d9ff9554-0de7-57fc-81e7-943cf3e66bed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_11.Thm_GlobalTheory_IotaReal_ofHAFin_eq_one
 -- name    : GlobalTheory.IotaReal.ofHAFin_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:55.940259+00:00
 -- url     : https://prove2.me/theorems/9711eb80-b728-5068-a2fe-c6d59a393d46

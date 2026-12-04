@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_30.Thm_GlobalTheory_ArchRec_HighTie_phi_mem_Kset
 -- name    : GlobalTheory.ArchRec.HighTie.phi_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:17.686479+00:00
 -- url     : https://prove2.me/theorems/0630e9e1-9720-53b7-b272-8b0c3abd1b31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4b.Thm_GlobalTheory_KerDia_RhoDia_rho_dia
 -- name    : GlobalTheory.KerDia.RhoDia.rho_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:01:36.833008+00:00
 -- url     : https://prove2.me/theorems/0e4bb2c9-4599-522a-977b-fe2b0dbe0a63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_99.Thm_GlobalTheory_T_blochKatoCharactersTypePrime_proof
 -- name    : GlobalTheory.T.blochKatoCharactersTypePrime_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:17.196183+00:00
 -- url     : https://prove2.me/theorems/ea99b64c-af6b-59af-b7c4-9161f9a36866

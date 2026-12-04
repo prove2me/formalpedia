@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7f.Thm_GlobalTheory_ThA_BpDict_ptG_swap
 -- name    : GlobalTheory.ThA.BpDict.ptG_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:49.294581+00:00
 -- url     : https://prove2.me/theorems/387fc5d4-8e35-50aa-84bb-b2fcbc7a743a

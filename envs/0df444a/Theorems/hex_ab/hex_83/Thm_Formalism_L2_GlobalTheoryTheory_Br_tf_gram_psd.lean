@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_83.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_gram_psd
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_gram_psd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:59.814487+00:00
 -- url     : https://prove2.me/theorems/ab83e6fa-0e43-5ddf-bf83-47c0593befed

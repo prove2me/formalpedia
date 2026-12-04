@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_83.Thm_GlobalTheory_DarbouxSymp_symplO_darboux
 -- name    : GlobalTheory.DarbouxSymp.symplO_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:16:34.732804+00:00
 -- url     : https://prove2.me/theorems/108358e2-56b0-5625-83f7-996147376610

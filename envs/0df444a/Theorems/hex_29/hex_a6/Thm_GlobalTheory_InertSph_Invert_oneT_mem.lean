@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a6.Thm_GlobalTheory_InertSph_Invert_oneT_mem
 -- name    : GlobalTheory.InertSph.Invert.oneT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:48.823639+00:00
 -- url     : https://prove2.me/theorems/29a6827a-0601-56e2-8916-23592fecff2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_08.Thm_GlobalTheory_AdeleCharProd_psiLoc_int
 -- name    : GlobalTheory.AdeleCharProd.psiLoc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:22:18.730865+00:00
 -- url     : https://prove2.me/theorems/3d08714a-01cb-5aee-a547-27b1e40d68f8

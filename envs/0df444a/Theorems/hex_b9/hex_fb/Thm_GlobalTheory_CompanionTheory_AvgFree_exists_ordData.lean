@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fb.Thm_GlobalTheory_CompanionTheory_AvgFree_exists_ordData
 -- name    : GlobalTheory.CompanionTheory.AvgFree.exists_ordData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:00:25.083924+00:00
 -- url     : https://prove2.me/theorems/b9fb6c64-7498-5f54-bd17-6df0e566173f

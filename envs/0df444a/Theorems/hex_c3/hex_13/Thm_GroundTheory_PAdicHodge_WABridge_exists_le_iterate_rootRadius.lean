@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_13.Thm_GroundTheory_PAdicHodge_WABridge_exists_le_iterate_rootRadius
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_le_iterate_rootRadius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:09.013245+00:00
 -- url     : https://prove2.me/theorems/c313cd55-a81c-5e70-8f3e-9212ca70ef5e

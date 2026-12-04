@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_73.Thm_GlobalTheory_T_weilQDivisorAvoidsPoint_cartier_iff_notMem_supp
 -- name    : GlobalTheory.T.weilQDivisorAvoidsPoint_cartier_iff_notMem_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:19:23.772119+00:00
 -- url     : https://prove2.me/theorems/5c73169b-7ad7-5f26-9bb5-27d43b8f2ab1

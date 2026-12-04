@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_46.Thm_GlobalTheory_InertDetChr_valued_det_eq_one
 -- name    : GlobalTheory.InertDetChr.valued_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:47:42.731613+00:00
 -- url     : https://prove2.me/theorems/4d466805-3974-5775-87c0-84419717353b

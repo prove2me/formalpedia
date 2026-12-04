@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_32.Thm_GlobalTheory_T_exists_section_ampleTwist_nonvanishing_finiteSet
 -- name    : GlobalTheory.T.exists_section_ampleTwist_nonvanishing_finiteSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:02.520638+00:00
 -- url     : https://prove2.me/theorems/6a32a244-71ba-5014-9ea9-62f86ffad57d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_GlobalTheory_LeviOp_schr_levi
 -- name    : GlobalTheory.LeviOp.schr_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:54.076907+00:00
 -- url     : https://prove2.me/theorems/b72c269c-5faa-578d-803d-d50e12e0e67c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_34.Thm_GlobalTheory_SelfDualFirstProj_exists_nat_mem
 -- name    : GlobalTheory.SelfDualFirstProj.exists_nat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:49.396386+00:00
 -- url     : https://prove2.me/theorems/3634ac0a-380a-51ba-8cd7-8e4b175803b6

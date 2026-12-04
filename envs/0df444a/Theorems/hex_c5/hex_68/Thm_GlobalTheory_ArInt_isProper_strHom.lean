@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_68.Thm_GlobalTheory_ArInt_isProper_strHom
 -- name    : GlobalTheory.ArInt.isProper_strHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:41.516298+00:00
 -- url     : https://prove2.me/theorems/c568255b-7b29-55fe-90e8-0f9d8231ed12

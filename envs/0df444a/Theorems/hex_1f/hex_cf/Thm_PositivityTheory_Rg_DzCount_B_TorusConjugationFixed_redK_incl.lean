@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cf.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_redK_incl
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.redK_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:35.403551+00:00
 -- url     : https://prove2.me/theorems/1fcfdee3-645e-57b7-bad5-9cb1915f4518

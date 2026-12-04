@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_ShortMove_entries_of_congAt
 -- name    : GlobalTheory.ShortMove.entries_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:52.734117+00:00
 -- url     : https://prove2.me/theorems/78885e10-585b-5a6f-8b14-449e3fc317f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_00.Thm_P2M_GlobalTheory_VolBr_Pair_ratVal_pow__d8d4772939be
 -- name    : P2M_GlobalTheory_VolBr_Pair_ratVal_pow__d8d4772939be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:09.801332+00:00
 -- url     : https://prove2.me/theorems/8a001955-5ab3-5994-8e0c-e92a6ab24157

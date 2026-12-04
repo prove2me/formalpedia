@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d3.Thm_GlobalTheory_Published_ArDegreeModel_chernDegree_point
 -- name    : GlobalTheory.Published.ArDegreeModel.chernDegree_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:33.117019+00:00
 -- url     : https://prove2.me/theorems/71d3fbcf-622c-5b6d-8a0d-18fba8f59946

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_14.Thm_GlobalTheory_T_cuspidal_restrict_mem_cuspidal_l2
 -- name    : GlobalTheory.T.cuspidal_restrict_mem_cuspidal_l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:28.678528+00:00
 -- url     : https://prove2.me/theorems/f81478ba-eade-50b9-8782-c447685da77c

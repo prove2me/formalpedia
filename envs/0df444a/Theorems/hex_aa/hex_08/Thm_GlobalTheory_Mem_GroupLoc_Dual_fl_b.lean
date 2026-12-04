@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_08.Thm_GlobalTheory_Mem_GroupLoc_Dual_fl_b
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.fl_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:25:54.469912+00:00
 -- url     : https://prove2.me/theorems/aa08791d-35a0-5f97-b939-ed95d1f302a2

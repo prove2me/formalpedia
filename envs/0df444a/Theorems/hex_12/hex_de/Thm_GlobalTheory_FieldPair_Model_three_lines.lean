@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_de.Thm_GlobalTheory_FieldPair_Model_three_lines
 -- name    : GlobalTheory.FieldPair.Model.three_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:59.22462+00:00
 -- url     : https://prove2.me/theorems/12def7aa-bf15-579e-91c3-92fae7970cbd

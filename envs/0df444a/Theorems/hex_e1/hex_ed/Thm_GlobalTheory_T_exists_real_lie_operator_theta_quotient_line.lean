@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ed.Thm_GlobalTheory_T_exists_real_lie_operator_theta_quotient_line
 -- name    : GlobalTheory.T.exists_real_lie_operator_theta_quotient_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:16:35.11913+00:00
 -- url     : https://prove2.me/theorems/e1edb237-6230-5132-bebf-e9611f0c942e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bb.Thm_OnlineConvexOpt_Approachability_lemma_13_5
 -- name    : OnlineConvexOpt.Approachability.lemma_13_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:42:19.441564+00:00
 -- url     : https://prove2.me/theorems/edbb48d3-665d-43b9-ac36-8bfc7e19cc7d

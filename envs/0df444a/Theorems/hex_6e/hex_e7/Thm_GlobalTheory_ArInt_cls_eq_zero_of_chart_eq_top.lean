@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e7.Thm_GlobalTheory_ArInt_cls_eq_zero_of_chart_eq_top
 -- name    : GlobalTheory.ArInt.cls_eq_zero_of_chart_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:19:38.338276+00:00
 -- url     : https://prove2.me/theorems/6ee7d785-e282-5032-ac28-af966185b2b8

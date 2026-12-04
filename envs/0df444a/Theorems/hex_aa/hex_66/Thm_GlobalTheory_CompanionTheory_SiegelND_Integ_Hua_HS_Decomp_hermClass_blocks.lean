@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_Decomp_hermClass_blocks
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.Decomp.hermClass_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:53:23.183385+00:00
 -- url     : https://prove2.me/theorems/aa66d7e1-476a-5533-ba81-7dddd3fbd556

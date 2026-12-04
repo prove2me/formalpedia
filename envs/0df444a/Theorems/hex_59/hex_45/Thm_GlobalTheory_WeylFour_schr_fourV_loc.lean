@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_45.Thm_GlobalTheory_WeylFour_schr_fourV_loc
 -- name    : GlobalTheory.WeylFour.schr_fourV_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:14.597482+00:00
 -- url     : https://prove2.me/theorems/5945dc75-86d0-5a97-bbb9-e658d1a384af

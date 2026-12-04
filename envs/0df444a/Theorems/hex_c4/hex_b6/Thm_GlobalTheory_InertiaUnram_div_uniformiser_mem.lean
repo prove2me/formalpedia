@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b6.Thm_GlobalTheory_InertiaUnram_div_uniformiser_mem
 -- name    : GlobalTheory.InertiaUnram.div_uniformiser_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:35.112646+00:00
 -- url     : https://prove2.me/theorems/c4b67f22-0cb1-5acf-9653-5bda161f36a8

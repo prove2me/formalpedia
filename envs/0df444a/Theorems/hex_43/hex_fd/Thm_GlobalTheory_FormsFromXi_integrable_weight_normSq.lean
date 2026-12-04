@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fd.Thm_GlobalTheory_FormsFromXi_integrable_weight_normSq
 -- name    : GlobalTheory.FormsFromXi.integrable_weight_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:06.496399+00:00
 -- url     : https://prove2.me/theorems/43fdedb0-2ae0-5297-b8db-d41e4b269270

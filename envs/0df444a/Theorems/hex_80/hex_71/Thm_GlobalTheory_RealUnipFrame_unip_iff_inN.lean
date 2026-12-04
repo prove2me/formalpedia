@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_71.Thm_GlobalTheory_RealUnipFrame_unip_iff_inN
 -- name    : GlobalTheory.RealUnipFrame.unip_iff_inN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:12.303775+00:00
 -- url     : https://prove2.me/theorems/8071945c-c96b-5c1d-b9f2-3cf833a04172

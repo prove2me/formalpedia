@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3c.Thm_CompanionTheory_Groth_GrothendieckCommutativity_class_congr_equiv
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.class_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:48.096915+00:00
 -- url     : https://prove2.me/theorems/fc3cc85e-4375-588f-b090-5716a5692c99

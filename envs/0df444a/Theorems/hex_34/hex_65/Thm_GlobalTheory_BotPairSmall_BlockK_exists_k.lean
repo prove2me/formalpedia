@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_65.Thm_GlobalTheory_BotPairSmall_BlockK_exists_k
 -- name    : GlobalTheory.BotPairSmall.BlockK.exists_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:04:12.791073+00:00
 -- url     : https://prove2.me/theorems/34657fb2-da58-58a2-8d79-0be3e712d79d

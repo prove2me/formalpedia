@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b1.Thm_GlobalTheory_UnfoldLoss_PhaseQuad_quad_phase
 -- name    : GlobalTheory.UnfoldLoss.PhaseQuad.quad_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:33:38.164854+00:00
 -- url     : https://prove2.me/theorems/afb1dcff-1007-50fd-abd5-2586c1579413

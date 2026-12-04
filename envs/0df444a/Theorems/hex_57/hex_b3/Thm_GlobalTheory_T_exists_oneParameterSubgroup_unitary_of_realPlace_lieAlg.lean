@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b3.Thm_GlobalTheory_T_exists_oneParameterSubgroup_unitary_of_realPlace_lieAlg
 -- name    : GlobalTheory.T.exists_oneParameterSubgroup_unitary_of_realPlace_lieAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:57:32.799853+00:00
 -- url     : https://prove2.me/theorems/57b3d086-7de7-5dc3-8078-166151391dac

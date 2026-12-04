@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_00.Thm_GlobalTheory_Mem_LevZero_reGL_rfl_hom
 -- name    : GlobalTheory.Mem.LevZero.reGL_rfl_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:47.396475+00:00
 -- url     : https://prove2.me/theorems/58008ba3-d85c-53d6-a6ce-52984637a841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_af.Thm_GlobalTheory_KatzCongr_subst_sub_in
 -- name    : GlobalTheory.KatzCongr.subst_sub_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:02:10.221767+00:00
 -- url     : https://prove2.me/theorems/cdafea95-6f6e-5548-a50e-66c846120e99

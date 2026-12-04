@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fd.Thm_GlobalTheory_Ker_OntoLat_exists_trivAt_mov
 -- name    : GlobalTheory.Ker.OntoLat.exists_trivAt_mov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:43:11.190291+00:00
 -- url     : https://prove2.me/theorems/23fd995f-2482-57c0-b18a-a4db6b1b8128

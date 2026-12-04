@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8f.Thm_GlobalTheory_CompanionTheory_CFin_stabUpTo_archMat_of_mem_minParOne
 -- name    : GlobalTheory.CompanionTheory.CFin.stabUpTo_archMat_of_mem_minParOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:23:50.868873+00:00
 -- url     : https://prove2.me/theorems/888f2ece-bf32-5bc9-a5c1-8444ffdf40a4

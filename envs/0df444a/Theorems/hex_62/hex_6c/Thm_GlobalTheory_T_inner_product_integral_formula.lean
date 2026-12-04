@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6c.Thm_GlobalTheory_T_inner_product_integral_formula
 -- name    : GlobalTheory.T.inner_product_integral_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:20.00636+00:00
 -- url     : https://prove2.me/theorems/626c203c-f710-5a09-89bd-be131392cef9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2c.Thm_GlobalTheory_RestrSchA_pureA_extend
 -- name    : GlobalTheory.RestrSchA.pureA_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:24:36.205147+00:00
 -- url     : https://prove2.me/theorems/242cc19e-8e11-5d07-be9d-29fa7da20e28

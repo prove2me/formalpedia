@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_20.Thm_GlobalTheory_T_complexCoords_principalLevel_range_eq_top
 -- name    : GlobalTheory.T.complexCoords_principalLevel_range_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:56.982974+00:00
 -- url     : https://prove2.me/theorems/862096d8-1b9b-5cd9-8a79-1b6005180820

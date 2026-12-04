@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_44.Thm_GlobalTheory_T_hermitian_total_mass_le_generic_mass
 -- name    : GlobalTheory.T.hermitian_total_mass_le_generic_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:38:02.809587+00:00
 -- url     : https://prove2.me/theorems/31447b88-a2f0-59da-97d4-069d5f30159b

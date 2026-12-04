@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2e.Thm_GlobalTheory_CompanionTheory_CompIsoProof_continuous_parts
 -- name    : GlobalTheory.CompanionTheory.CompIsoProof.continuous_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:37:22.185994+00:00
 -- url     : https://prove2.me/theorems/7f2e53cf-0b4d-5732-9b65-33136ba274bb

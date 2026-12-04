@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_76.Thm_GlobalTheory_InertLoc_symplOH_kap
 -- name    : GlobalTheory.InertLoc.symplOH_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:22:01.318974+00:00
 -- url     : https://prove2.me/theorems/0076bd60-98e8-5f19-82de-150336439e6d

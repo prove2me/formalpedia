@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9c.Thm_GlobalTheory_NoPiTorsion_act_natCast
 -- name    : GlobalTheory.NoPiTorsion.act_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:52.774484+00:00
 -- url     : https://prove2.me/theorems/1b9c13d1-cc7a-5074-8834-f017647bf298

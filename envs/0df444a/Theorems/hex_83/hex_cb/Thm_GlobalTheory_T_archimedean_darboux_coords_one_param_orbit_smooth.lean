@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cb.Thm_GlobalTheory_T_archimedean_darboux_coords_one_param_orbit_smooth
 -- name    : GlobalTheory.T.archimedean_darboux_coords_one_param_orbit_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:29.337387+00:00
 -- url     : https://prove2.me/theorems/83cb4227-6b80-594c-9fd1-6cef48e42593

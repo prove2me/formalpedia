@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_67.Thm_FunctorialResolution_EmbeddedResolution_mem_of_restrictIdeal_eq_coordIdeal_of_le
 -- name    : FunctorialResolution.EmbeddedResolution.mem_of_restrictIdeal_eq_coordIdeal_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:42:58.120108+00:00
 -- url     : https://prove2.me/theorems/c7678a3a-a447-58f2-992b-feaf8ec89ee9

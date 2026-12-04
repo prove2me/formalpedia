@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bb.Thm_GlobalTheory_CompanionTheory_WordCount_shuffleCount_eq_T_reverse
 -- name    : GlobalTheory.CompanionTheory.WordCount.shuffleCount_eq_T_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:55:33.730901+00:00
 -- url     : https://prove2.me/theorems/8abbfccc-360a-5c39-986c-d83ee1f1b9db

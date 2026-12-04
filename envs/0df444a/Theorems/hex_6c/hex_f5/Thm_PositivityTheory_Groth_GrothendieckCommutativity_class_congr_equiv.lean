@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f5.Thm_PositivityTheory_Groth_GrothendieckCommutativity_class_congr_equiv
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.class_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:11:38.347345+00:00
 -- url     : https://prove2.me/theorems/6cf53753-8dc5-57be-91f0-33e2abccce83

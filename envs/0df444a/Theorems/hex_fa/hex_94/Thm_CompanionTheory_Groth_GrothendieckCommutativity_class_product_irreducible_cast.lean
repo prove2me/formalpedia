@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_94.Thm_CompanionTheory_Groth_GrothendieckCommutativity_class_product_irreducible_cast
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.class_product_irreducible_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:00.31917+00:00
 -- url     : https://prove2.me/theorems/fa9461df-7992-5e16-ba52-48c5bfee287d

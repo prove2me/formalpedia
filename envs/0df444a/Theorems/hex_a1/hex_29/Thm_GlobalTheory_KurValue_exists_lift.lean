@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_29.Thm_GlobalTheory_KurValue_exists_lift
 -- name    : GlobalTheory.KurValue.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:17.093413+00:00
 -- url     : https://prove2.me/theorems/a129e1fb-1144-56c7-bf3d-381058295ec4

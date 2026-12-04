@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_29.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScalarCharacterTwist_hasVal_vp_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScalarCharacterTwist.hasVal_vp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:13.365974+00:00
 -- url     : https://prove2.me/theorems/2b29e81e-8909-5aa3-8aee-beac1819c189

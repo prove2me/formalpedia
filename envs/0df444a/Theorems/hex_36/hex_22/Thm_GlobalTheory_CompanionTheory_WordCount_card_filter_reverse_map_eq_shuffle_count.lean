@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_22.Thm_GlobalTheory_CompanionTheory_WordCount_card_filter_reverse_map_eq_shuffle_count
 -- name    : GlobalTheory.CompanionTheory.WordCount.card_filter_reverse_map_eq_shuffle_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:03.488007+00:00
 -- url     : https://prove2.me/theorems/36223a45-c3ad-5adc-acd1-904b1a368056

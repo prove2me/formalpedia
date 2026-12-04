@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4a.Thm_GlobalTheory_GaugeEx_SdInf_existsUnique_selfDual_inf
 -- name    : GlobalTheory.GaugeEx.SdInf.existsUnique_selfDual_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:08.542018+00:00
 -- url     : https://prove2.me/theorems/c04a22e0-63ac-5155-ae2c-d7394848f9f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6d.Thm_period_ring_base_BaseB_tQ_alg
 -- name    : period_ring_base.BaseB.tQ_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:21:51.75528+00:00
 -- url     : https://prove2.me/theorems/026dd580-8676-55cf-8a30-69c633ef3851

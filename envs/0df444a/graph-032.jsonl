@@ -66819,7 +66819,7 @@
 {"parent": "OCEClocks.DisplayAds.lemma_32", "child": "OCEClocks_DisplayAds_Kernels", "via": ["statement"]}
 {"parent": "OCEClocks.DisplayAds.lemma_6", "child": "OCEClocks_DisplayAds_OCEC", "via": ["statement"]}
 {"parent": "OCEClocks.DisplayAds.lemma_6", "child": "SteinitzExchange_Duality_SetFunction", "via": ["statement"]}
-{"parent": "OCEClocks.DisplayAds.lemma_7", "child": "OCEClocks_DisplayAds_PoissonProcess", "via": ["statement"]}
+{"parent": "OCEClocks.DisplayAds.lemma_7", "child": "OCEClocks_DisplayAds_PoissonProcess", "via": ["solution", "statement"]}
 {"parent": "OCEClocks.DisplayAds.lemma_8", "child": "OCEClocks_DisplayAds_NegAssoc", "via": ["statement"]}
 {"parent": "OCEClocks.DisplayAds.lemma_8", "child": "OCEClocks_DisplayAds_PoissonProcess", "via": ["statement"]}
 {"parent": "OCEClocks.DisplayAds.lemma_9", "child": "OCEClocks_DisplayAds_FirstAgeGenerator", "via": ["statement"]}
@@ -76552,7 +76552,7 @@
 {"parent": "OnlineConvexOpt.Approachability.exercise_13_4", "child": "OnlineConvexOpt_Approachability_IsApproachabilityAlg", "via": ["statement"]}
 {"parent": "OnlineConvexOpt.Approachability.exercise_13_4", "child": "OnlineConvexOpt_Approachability_IsBiaffineOn", "via": ["statement"]}
 {"parent": "OnlineConvexOpt.Approachability.exercise_13_4", "child": "OnlineConvexOpt_Approachability_avgPayoff", "via": ["statement"]}
-{"parent": "OnlineConvexOpt.Approachability.lemma_13_5", "child": "OnlineConvexOpt_Approachability_supportFun", "via": ["statement"]}
+{"parent": "OnlineConvexOpt.Approachability.lemma_13_5", "child": "OnlineConvexOpt_Approachability_supportFun", "via": ["solution", "statement"]}
 {"parent": "OnlineConvexOpt.Approachability.lemma_13_6", "child": "OnlineConvexOpt_Approachability_IsBiaffineOn", "via": ["statement"]}
 {"parent": "OnlineConvexOpt.Approachability.lemma_13_6", "child": "OnlineConvexOpt_Approachability_supportFun", "via": ["statement"]}
 {"parent": "OnlineConvexOpt.Approachability.theorem_13_4", "child": "OnlineConvexOpt_Approachability_IsApproachable", "via": ["solution", "statement"]}

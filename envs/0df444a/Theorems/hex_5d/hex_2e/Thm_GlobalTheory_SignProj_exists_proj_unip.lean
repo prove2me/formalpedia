@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2e.Thm_GlobalTheory_SignProj_exists_proj_unip
 -- name    : GlobalTheory.SignProj.exists_proj_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:27.142229+00:00
 -- url     : https://prove2.me/theorems/5d2ee897-b4aa-5200-9db5-2bcead2941cb

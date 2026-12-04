@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9f.Thm_GlobalTheory_InertCellLocal_int_conj_of_keeps
 -- name    : GlobalTheory.InertCellLocal.int_conj_of_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:00.84364+00:00
 -- url     : https://prove2.me/theorems/2e9f306d-d326-53e9-b25a-1c43aa3877fc

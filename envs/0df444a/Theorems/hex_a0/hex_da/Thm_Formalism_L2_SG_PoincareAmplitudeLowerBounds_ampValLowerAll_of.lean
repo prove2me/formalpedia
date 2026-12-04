@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_da.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_ampValLowerAll_of
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.ampValLowerAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:54:53.463117+00:00
 -- url     : https://prove2.me/theorems/a0da93ee-68c8-57df-952f-1570704958b8

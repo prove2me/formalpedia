@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0b.Thm_GlobalTheory_CompanionTheory_WordCount_T_block
 -- name    : GlobalTheory.CompanionTheory.WordCount.T_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:00.317339+00:00
 -- url     : https://prove2.me/theorems/4f0bec39-101b-596c-b19f-b841db421564

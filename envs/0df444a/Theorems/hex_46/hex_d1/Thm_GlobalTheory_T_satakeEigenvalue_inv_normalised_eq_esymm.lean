@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d1.Thm_GlobalTheory_T_satakeEigenvalue_inv_normalised_eq_esymm
 -- name    : GlobalTheory.T.satakeEigenvalue_inv_normalised_eq_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:23.391602+00:00
 -- url     : https://prove2.me/theorems/46d15494-09f8-5126-bc55-9e1f7a1f6819

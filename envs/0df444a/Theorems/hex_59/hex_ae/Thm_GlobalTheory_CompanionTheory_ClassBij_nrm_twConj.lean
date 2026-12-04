@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ae.Thm_GlobalTheory_CompanionTheory_ClassBij_nrm_twConj
 -- name    : GlobalTheory.CompanionTheory.ClassBij.nrm_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:48.239481+00:00
 -- url     : https://prove2.me/theorems/59ae069f-20d5-5e06-8d43-639d4d3698a4

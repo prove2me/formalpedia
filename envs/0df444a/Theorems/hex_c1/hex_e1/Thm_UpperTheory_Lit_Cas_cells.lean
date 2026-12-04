@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e1.Thm_UpperTheory_Lit_Cas_cells
 -- name    : UpperTheory.Lit.Cas.cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:35.471487+00:00
 -- url     : https://prove2.me/theorems/c1e129df-ab59-5cce-8e1f-18221de50341

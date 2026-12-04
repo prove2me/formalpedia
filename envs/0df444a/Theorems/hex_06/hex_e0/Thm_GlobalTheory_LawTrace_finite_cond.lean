@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e0.Thm_GlobalTheory_LawTrace_finite_cond
 -- name    : GlobalTheory.LawTrace.finite_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:05.97734+00:00
 -- url     : https://prove2.me/theorems/06e04b85-ccb5-5c06-a554-75549cab9d91

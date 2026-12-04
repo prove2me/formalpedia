@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_89.Thm_GlobalTheory_InertLatIndex_finMat_sub_one_eq
 -- name    : GlobalTheory.InertLatIndex.finMat_sub_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:54.854462+00:00
 -- url     : https://prove2.me/theorems/6c893f0c-5413-5e13-a1f6-ba4ef1d1a5a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8f.Thm_GlobalTheory_LiftDictionary_op_zero
 -- name    : GlobalTheory.LiftDictionary.op_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:08.124661+00:00
 -- url     : https://prove2.me/theorems/3f8f089f-be64-5046-85dc-155ce59956a8

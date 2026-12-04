@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_GenMass_Norms_prod_natPow
 -- name    : GlobalTheory.GenMass.Norms.prod_natPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:38:14.630911+00:00
 -- url     : https://prove2.me/theorems/37d62935-f5f2-5c40-94a0-89e4845d81d0

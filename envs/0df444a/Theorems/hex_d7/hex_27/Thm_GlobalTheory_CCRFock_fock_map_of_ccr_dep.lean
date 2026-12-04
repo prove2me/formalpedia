@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_GlobalTheory_CCRFock_fock_map_of_ccr_dep
 -- name    : GlobalTheory.CCRFock.fock_map_of_ccr_dep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:56:09.51448+00:00
 -- url     : https://prove2.me/theorems/d727c06c-c10e-54f3-94e5-9e4c7123945c

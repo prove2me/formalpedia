@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_19.Thm_GlobalTheory_FunObj_PairIndep_rowMap_eq
 -- name    : GlobalTheory.FunObj.PairIndep.rowMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:57:02.043471+00:00
 -- url     : https://prove2.me/theorems/2f19e931-f552-56d1-8238-afc1258010f7

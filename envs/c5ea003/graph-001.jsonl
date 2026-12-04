@@ -20879,3 +20879,5 @@
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsUniformParkedCollectorCenterBudget", "via": ["solution"]}
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsPlacedArrayCharge", "via": ["solution"]}
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsWideCapBudget", "via": ["solution"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_DeterministicCatalogue", "via": ["statement"]}

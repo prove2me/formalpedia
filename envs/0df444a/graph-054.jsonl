@@ -23832,12 +23832,12 @@
 {"parent": "Formalism.MainNotions.G.Joints.StandardMonomialSpace.li_key", "child": "Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeMapFractionField", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.Joints.StandardMonomialSpace.li_key", "child": "Formalism_SharpRestriction_GrowthBounds_SourceCleaning", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.Joints.StandardMonomialSpace.li_key", "child": "Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeRename", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTotalMassLeGenericMassStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTotalMassLeGenericMass", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTotalMassLeGenericMassStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GgNone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_total_mass_le_generic_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTotalMassLeGenericMass", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.ModelSelection.srm_inverse_square_penalty_one_plus_eps_bound", "child": "FoundationsML_ModelSelection_EmpiricalError", "via": ["solution", "statement"]}
 {"parent": "FoundationsML.ModelSelection.srm_inverse_square_penalty_one_plus_eps_bound", "child": "FoundationsML_ModelSelection_GeneralizationError", "via": ["solution", "statement"]}
 {"parent": "MuonLastIterate110.Stochastic.pathwise_energy", "child": "MuonLastIterate110_Stochastic_Muon", "via": ["solution", "statement"]}
@@ -43065,14 +43065,14 @@
 {"parent": "GlobalTheory.RedFun.realD", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankAndKernelOfLetterImageTensorStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RedFun.realD", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_T2SpaceLocalLatticeRepresentationSpace", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_IndefiniteReal_RealSeparation_NormalFrame0", "child": "Formalism_LocalToGlobal_IndefiniteReal_RealSeparation_NormFr", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LocalRankOneDensityUniformizerPowerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensityAlmostAllStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductMultipliable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_LocalRankOneDensityUniformizerPowerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HermitianOneByOneIsScalarStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensityAlmostAllStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteProductMultipliable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_LocalMassSeries_HermitianRankOneLocalVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Growth.scal_fin", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SaGen.NotCompact.continuous_cd", "child": "GlobalTheory.CompanionTheory.SaGen.LiftPlane.qr_mulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SaGen.NotCompact.continuous_cd", "child": "GlobalTheory.CompanionTheory.SaGen.LiftPlane.sigR_incl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SaGen.NotCompact.continuous_cd", "child": "GlobalTheory.CompanionTheory.SaGen.LiftPlane.hform_incV", "via": ["solution", "statement"]}

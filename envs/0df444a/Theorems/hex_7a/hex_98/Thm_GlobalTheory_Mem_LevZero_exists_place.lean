@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_Mem_LevZero_exists_place
 -- name    : GlobalTheory.Mem.LevZero.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:42:12.25243+00:00
 -- url     : https://prove2.me/theorems/7a98469e-4ed7-50d3-828a-dbc3617a5b9f

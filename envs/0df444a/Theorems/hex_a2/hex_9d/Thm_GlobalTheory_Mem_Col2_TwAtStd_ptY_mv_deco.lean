@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9d.Thm_GlobalTheory_Mem_Col2_TwAtStd_ptY_mv_deco
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.ptY_mv_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:11.461913+00:00
 -- url     : https://prove2.me/theorems/a29da3af-c8e8-51f1-862f-ff9c10ebb019

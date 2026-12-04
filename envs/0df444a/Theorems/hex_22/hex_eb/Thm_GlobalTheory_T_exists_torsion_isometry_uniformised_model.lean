@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_eb.Thm_GlobalTheory_T_exists_torsion_isometry_uniformised_model
 -- name    : GlobalTheory.T.exists_torsion_isometry_uniformised_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:17.379841+00:00
 -- url     : https://prove2.me/theorems/22ebe047-752a-5bec-b134-c5461456498f

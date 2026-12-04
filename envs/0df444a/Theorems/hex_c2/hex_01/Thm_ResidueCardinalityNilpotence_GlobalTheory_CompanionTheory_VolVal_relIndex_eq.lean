@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_01.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_relIndex_eq
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.relIndex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:54:17.485609+00:00
 -- url     : https://prove2.me/theorems/c2014169-7cb7-5fed-a45f-7b73dad17e4f

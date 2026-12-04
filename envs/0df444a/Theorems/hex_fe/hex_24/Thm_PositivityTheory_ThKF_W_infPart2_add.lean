@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_24.Thm_PositivityTheory_ThKF_W_infPart2_add
 -- name    : PositivityTheory.ThKF.W.infPart2_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:34.559717+00:00
 -- url     : https://prove2.me/theorems/fe246772-2fb0-5b5a-b6e6-94daf72d11b4

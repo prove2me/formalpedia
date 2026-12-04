@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_80.Thm_GlobalTheory_HTLat_TatePerfect_lev_congr
 -- name    : GlobalTheory.HTLat.TatePerfect.lev_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:48.421573+00:00
 -- url     : https://prove2.me/theorems/58802902-a46a-5f19-8def-c5e0189a528c

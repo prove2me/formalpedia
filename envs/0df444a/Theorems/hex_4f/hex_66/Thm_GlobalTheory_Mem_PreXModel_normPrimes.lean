@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_66.Thm_GlobalTheory_Mem_PreXModel_normPrimes
 -- name    : GlobalTheory.Mem.PreXModel.normPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:57.768223+00:00
 -- url     : https://prove2.me/theorems/4f66db80-3f75-57ca-9d2d-0004be4495ac

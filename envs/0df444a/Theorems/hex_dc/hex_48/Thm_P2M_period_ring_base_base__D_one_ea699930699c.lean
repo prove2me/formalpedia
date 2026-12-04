@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_P2M_period_ring_base_base__D_one_ea699930699c
 -- name    : P2M_period_ring_base_base__D_one_ea699930699c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:23:06.977048+00:00
 -- url     : https://prove2.me/theorems/dc48d925-1fee-5f68-a556-b74a12826cab

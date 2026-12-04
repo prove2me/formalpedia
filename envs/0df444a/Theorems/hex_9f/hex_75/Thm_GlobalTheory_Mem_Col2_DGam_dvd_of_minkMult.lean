@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_75.Thm_GlobalTheory_Mem_Col2_DGam_dvd_of_minkMult
 -- name    : GlobalTheory.Mem.Col2.DGam_dvd_of_minkMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:33:50.171671+00:00
 -- url     : https://prove2.me/theorems/9f75d986-4802-54c7-b1a6-325311ac8c7b

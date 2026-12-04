@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f0.Thm_GlobalTheory_IsomLift_lift_unitary
 -- name    : GlobalTheory.IsomLift.lift_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:05.720498+00:00
 -- url     : https://prove2.me/theorems/3ff07367-8308-58f9-900b-457c3a2fc33c

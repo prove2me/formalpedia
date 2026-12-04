@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_34.Thm_GlobalTheory_T_isSubquotient_jacquetModule_singleBlock_self
 -- name    : GlobalTheory.T.isSubquotient_jacquetModule_singleBlock_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:07:39.935236+00:00
 -- url     : https://prove2.me/theorems/ef345df7-da3b-5575-ab80-b18b2c449bac

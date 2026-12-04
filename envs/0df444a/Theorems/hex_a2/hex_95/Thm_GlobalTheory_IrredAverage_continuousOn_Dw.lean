@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_95.Thm_GlobalTheory_IrredAverage_continuousOn_Dw
 -- name    : GlobalTheory.IrredAverage.continuousOn_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:42:03.07377+00:00
 -- url     : https://prove2.me/theorems/a2952599-ba9b-54f9-913e-ca8835d7067a

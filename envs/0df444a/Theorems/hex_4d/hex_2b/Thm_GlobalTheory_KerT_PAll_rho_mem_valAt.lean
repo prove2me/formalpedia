@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2b.Thm_GlobalTheory_KerT_PAll_rho_mem_valAt
 -- name    : GlobalTheory.KerT.PAll.rho_mem_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:35.424351+00:00
 -- url     : https://prove2.me/theorems/4d2b6bb5-96c0-5d9d-969c-4554f4f8a663

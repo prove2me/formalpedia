@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3f.Thm_GlobalTheory_CompanionTheory_QSplitPf_measurable_rr
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.measurable_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:38:24.318545+00:00
 -- url     : https://prove2.me/theorems/b53f255c-a647-5dc3-8421-be69004bc1a2

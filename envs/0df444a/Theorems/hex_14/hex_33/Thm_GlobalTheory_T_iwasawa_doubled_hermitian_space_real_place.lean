@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_33.Thm_GlobalTheory_T_iwasawa_doubled_hermitian_space_real_place
 -- name    : GlobalTheory.T.iwasawa_doubled_hermitian_space_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:03:27.547556+00:00
 -- url     : https://prove2.me/theorems/14335587-f6a8-564d-a071-a025232fa650

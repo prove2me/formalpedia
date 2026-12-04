@@ -67394,7 +67394,7 @@
 {"parent": "GivenDegreeSeq.MLE.x0_sub_x1_at_beta", "child": "GivenDegreeSeq_MLE_Basic", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.beta_model_prob", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}

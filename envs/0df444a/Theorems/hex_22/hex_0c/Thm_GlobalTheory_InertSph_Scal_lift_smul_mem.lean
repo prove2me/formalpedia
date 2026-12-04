@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0c.Thm_GlobalTheory_InertSph_Scal_lift_smul_mem
 -- name    : GlobalTheory.InertSph.Scal.lift_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:25:46.325873+00:00
 -- url     : https://prove2.me/theorems/220c5697-582b-58be-b98d-3b9198942c20

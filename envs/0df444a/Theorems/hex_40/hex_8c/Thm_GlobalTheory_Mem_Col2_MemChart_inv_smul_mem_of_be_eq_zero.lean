@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8c.Thm_GlobalTheory_Mem_Col2_MemChart_inv_smul_mem_of_be_eq_zero
 -- name    : GlobalTheory.Mem.Col2.MemChart.inv_smul_mem_of_be_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:33.947234+00:00
 -- url     : https://prove2.me/theorems/408c4d6e-15e7-5590-97d6-3c7c8954ab69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_30.Thm_GlobalTheory_IsogenyBitriv_triv_of_triv_pull_isogeny
 -- name    : GlobalTheory.IsogenyBitriv.triv_of_triv_pull_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:14.594544+00:00
 -- url     : https://prove2.me/theorems/3a30d757-7649-52c5-b33d-f21f000ab11f

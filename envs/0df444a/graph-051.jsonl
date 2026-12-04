@@ -40426,10 +40426,10 @@
 {"parent": "WardropTraffic.Signal.partials_at_corner", "child": "WardropTraffic_Signal_Setting", "via": ["solution", "statement"]}
 {"parent": "WardropTraffic.Signal.root_on_edge", "child": "WardropTraffic_Signal_Setting", "via": ["solution", "statement"]}
 {"parent": "WardropTraffic_MinTime_Setting", "child": "WardropTraffic_EqualTimes_Setting", "via": ["statement"]}
-{"parent": "WarrantyMatch.conditional_bound", "child": "WarrantyMatch_Model", "via": ["statement"]}
+{"parent": "WarrantyMatch.conditional_bound", "child": "WarrantyMatch_Model", "via": ["solution", "statement"]}
 {"parent": "WarrantyMatch.eq_EC_3", "child": "WarrantyMatch_Model", "via": ["solution", "statement"]}
-{"parent": "WarrantyMatch.moment_identity", "child": "WarrantyMatch_Model", "via": ["statement"]}
-{"parent": "WarrantyMatch.proposition_1", "child": "WarrantyMatch_Model", "via": ["statement"]}
+{"parent": "WarrantyMatch.moment_identity", "child": "WarrantyMatch_Model", "via": ["solution", "statement"]}
+{"parent": "WarrantyMatch.proposition_1", "child": "WarrantyMatch_Model", "via": ["solution", "statement"]}
 {"parent": "WarshallBool.Closure.chainRel_iff_powerSum", "child": "WarshallBool_Closure_Setting", "via": ["solution", "statement"]}
 {"parent": "WarshallBool.Closure.warshall_eq_powerSum", "child": "FloydAlgorithms_ShortestPath_Algorithm96", "via": ["solution", "statement"]}
 {"parent": "WarshallBool.Closure.warshall_eq_powerSum", "child": "WarshallBool_Closure_Setting", "via": ["solution", "statement"]}
@@ -40990,10 +40990,10 @@
 {"parent": "WassersteinLinOpt_Ball_optimalValue", "child": "WassersteinLinOpt_Ball_quasiIntegral", "via": ["statement"]}
 {"parent": "WassersteinLinOpt_Ball_optimalValue", "child": "WassersteinLinOpt_Ball_wassersteinBall", "via": ["statement"]}
 {"parent": "WassersteinLinOpt_Ball_wassersteinBall", "child": "WassersteinLinOpt_Ball_wassersteinDist", "via": ["statement"]}
-{"parent": "WasteNotWant.benchmark_optimal", "child": "WasteNotWant_Model", "via": ["statement"]}
-{"parent": "WasteNotWant.lemma_1", "child": "WasteNotWant_Model", "via": ["statement"]}
-{"parent": "WasteNotWant.proposition_1", "child": "WasteNotWant_Model", "via": ["statement"]}
-{"parent": "WasteNotWant.proposition_2", "child": "WasteNotWant_Model", "via": ["statement"]}
+{"parent": "WasteNotWant.benchmark_optimal", "child": "WasteNotWant_Model", "via": ["solution", "statement"]}
+{"parent": "WasteNotWant.lemma_1", "child": "WasteNotWant_Model", "via": ["solution", "statement"]}
+{"parent": "WasteNotWant.proposition_1", "child": "WasteNotWant_Model", "via": ["solution", "statement"]}
+{"parent": "WasteNotWant.proposition_2", "child": "WasteNotWant_Model", "via": ["solution", "statement"]}
 {"parent": "WasteNotWant.stage2_rule_optimal", "child": "WasteNotWant_Model", "via": ["solution", "statement"]}
 {"parent": "WasteNotWant_Model", "child": "WasteNotWant_IsMarketLaw", "via": ["statement"]}
 {"parent": "WatrousTQI.channel_extreme_kraus_criterion", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}

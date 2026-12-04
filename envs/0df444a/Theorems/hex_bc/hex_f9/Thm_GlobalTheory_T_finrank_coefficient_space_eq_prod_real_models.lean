@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f9.Thm_GlobalTheory_T_finrank_coefficient_space_eq_prod_real_models
 -- name    : GlobalTheory.T.finrank_coefficient_space_eq_prod_real_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:53:46.511899+00:00
 -- url     : https://prove2.me/theorems/bcf90a78-f8b5-51f1-8145-a3b62d2047bf

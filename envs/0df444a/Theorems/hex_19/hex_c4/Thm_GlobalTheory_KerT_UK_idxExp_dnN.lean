@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c4.Thm_GlobalTheory_KerT_UK_idxExp_dnN
 -- name    : GlobalTheory.KerT.UK.idxExp_dnN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:48.925535+00:00
 -- url     : https://prove2.me/theorems/19c4a767-2fe4-5516-acbd-d76161430869

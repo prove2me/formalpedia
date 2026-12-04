@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_09.Thm_GlobalTheory_ShortMove_quot_smul
 -- name    : GlobalTheory.ShortMove.quot_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:23:08.698308+00:00
 -- url     : https://prove2.me/theorems/a509d33b-9c9b-532e-b263-d3658a678b09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f8.Thm_GlobalTheory_CompanionTheory_AdelicBump_exists_bump
 -- name    : GlobalTheory.CompanionTheory.AdelicBump.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:43.487328+00:00
 -- url     : https://prove2.me/theorems/50f846d4-8734-59d1-8388-6e6d901a1744

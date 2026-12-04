@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c8.Thm_GlobalTheory_IndChain_SuppStep_supp_of_mapsToProd
 -- name    : GlobalTheory.IndChain.SuppStep.supp_of_mapsToProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:38:05.821105+00:00
 -- url     : https://prove2.me/theorems/b0c87df2-d3de-552a-88b1-ffc74608cb55

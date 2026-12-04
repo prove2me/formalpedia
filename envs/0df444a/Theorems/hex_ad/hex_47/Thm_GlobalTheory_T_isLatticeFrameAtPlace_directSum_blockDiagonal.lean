@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_47.Thm_GlobalTheory_T_isLatticeFrameAtPlace_directSum_blockDiagonal
 -- name    : GlobalTheory.T.isLatticeFrameAtPlace_directSum_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:21:49.014152+00:00
 -- url     : https://prove2.me/theorems/ad476413-7728-5282-ba10-68921171e50b

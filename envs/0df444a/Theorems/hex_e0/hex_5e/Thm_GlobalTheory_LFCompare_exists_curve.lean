@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5e.Thm_GlobalTheory_LFCompare_exists_curve
 -- name    : GlobalTheory.LFCompare.exists_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:39.908189+00:00
 -- url     : https://prove2.me/theorems/e05e97b3-0e3b-576e-8d2e-864586f14362

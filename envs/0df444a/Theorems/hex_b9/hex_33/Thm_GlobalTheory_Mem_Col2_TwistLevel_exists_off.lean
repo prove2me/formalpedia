@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_33.Thm_GlobalTheory_Mem_Col2_TwistLevel_exists_off
 -- name    : GlobalTheory.Mem.Col2.TwistLevel.exists_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:37.591631+00:00
 -- url     : https://prove2.me/theorems/b9338a58-5c7f-5ebe-bd33-56286753df1e

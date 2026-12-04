@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_12.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_SumD_fibres
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.SumD.fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:37.665784+00:00
 -- url     : https://prove2.me/theorems/9512db41-fe46-590c-a285-5dcdac9b3283

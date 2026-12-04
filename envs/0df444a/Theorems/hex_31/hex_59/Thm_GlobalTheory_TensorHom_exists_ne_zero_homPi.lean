@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_59.Thm_GlobalTheory_TensorHom_exists_ne_zero_homPi
 -- name    : GlobalTheory.TensorHom.exists_ne_zero_homPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:50.625528+00:00
 -- url     : https://prove2.me/theorems/3159a19f-c35d-58ac-afdd-10f2304a3e93

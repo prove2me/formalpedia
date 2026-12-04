@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_71.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_mem_detachedLocus_of_mem_support_ambientCenter
 -- name    : FunctorialResolution.EmbeddedResolution.OpenImmersionRestriction.mem_detachedLocus_of_mem_support_ambientCenter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:15:17.142429+00:00
 -- url     : https://prove2.me/theorems/8371f895-614f-577b-9387-a50bc22b0d15

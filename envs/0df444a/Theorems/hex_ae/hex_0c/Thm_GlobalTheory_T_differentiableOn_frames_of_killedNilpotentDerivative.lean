@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0c.Thm_GlobalTheory_T_differentiableOn_frames_of_killedNilpotentDerivative
 -- name    : GlobalTheory.T.differentiableOn_frames_of_killedNilpotentDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:26.457023+00:00
 -- url     : https://prove2.me/theorems/ae0c897b-35eb-5623-bdd1-d1ed21e638ee

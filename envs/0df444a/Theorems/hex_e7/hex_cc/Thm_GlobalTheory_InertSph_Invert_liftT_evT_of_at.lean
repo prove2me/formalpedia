@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cc.Thm_GlobalTheory_InertSph_Invert_liftT_evT_of_at
 -- name    : GlobalTheory.InertSph.Invert.liftT_evT_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:46:17.481281+00:00
 -- url     : https://prove2.me/theorems/e7cc109e-5aea-5035-a841-95c8ea3c5c18

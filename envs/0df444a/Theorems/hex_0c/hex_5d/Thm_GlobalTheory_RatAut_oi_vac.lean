@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5d.Thm_GlobalTheory_RatAut_oi_vac
 -- name    : GlobalTheory.RatAut.oi_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:04.258196+00:00
 -- url     : https://prove2.me/theorems/0c5dd0c5-1f2b-520e-a1ce-5e7619dc1f87

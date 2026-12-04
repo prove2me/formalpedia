@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4b.Thm_GlobalTheory_PureLift_exists_pureLift
 -- name    : GlobalTheory.PureLift.exists_pureLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:19:06.846486+00:00
 -- url     : https://prove2.me/theorems/934b61d0-a853-5ad6-a18a-40dd19630536

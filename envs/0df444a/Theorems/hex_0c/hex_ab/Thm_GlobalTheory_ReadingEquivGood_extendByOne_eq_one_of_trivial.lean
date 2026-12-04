@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_GlobalTheory_ReadingEquivGood_extendByOne_eq_one_of_trivial
 -- name    : GlobalTheory.ReadingEquivGood.extendByOne_eq_one_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:10.844195+00:00
 -- url     : https://prove2.me/theorems/0cabb349-6e7c-5f2e-9dd4-eb3583b3e6e9

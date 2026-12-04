@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b5.Thm_GlobalTheory_Mem_Col2_ResF_conj_conj_host
 -- name    : GlobalTheory.Mem.Col2.ResF.conj_conj_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:54.478652+00:00
 -- url     : https://prove2.me/theorems/66b57500-e39c-52b0-a2cf-bdaa7a63d0ce

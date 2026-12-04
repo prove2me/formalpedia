@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bd.Thm_GlobalTheory_FlatForm_gaussGL_mul_inv
 -- name    : GlobalTheory.FlatForm.gaussGL_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:45:53.149431+00:00
 -- url     : https://prove2.me/theorems/45bd987a-30d9-5feb-b082-d3c1bed5ecc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_00.Thm_GlobalTheory_RowOnto_adjA_finW_row
 -- name    : GlobalTheory.RowOnto.adjA_finW_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:05.187862+00:00
 -- url     : https://prove2.me/theorems/f7000a34-3cdb-510a-aff6-34813b0959b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_89.Thm_GlobalTheory_CompanionTheory_OrbitCount_abstract_sum
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.abstract_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:27.466031+00:00
 -- url     : https://prove2.me/theorems/9989fbe6-44e3-52d7-b042-e01a267fb7ae

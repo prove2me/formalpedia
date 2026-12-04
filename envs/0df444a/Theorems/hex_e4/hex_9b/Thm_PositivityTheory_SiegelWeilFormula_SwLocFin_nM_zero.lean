@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9b.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_nM_zero
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.nM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:26:55.650168+00:00
 -- url     : https://prove2.me/theorems/e49be96a-c6a0-54b1-94f3-19a69c168a92

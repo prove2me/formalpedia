@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_09.Thm_PositivityTheory_RgUd_Form_U_Lift2_Df_ker
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.Df_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:08:50.096771+00:00
 -- url     : https://prove2.me/theorems/e809ddab-95a4-5a64-8ae3-40a9709e2e19

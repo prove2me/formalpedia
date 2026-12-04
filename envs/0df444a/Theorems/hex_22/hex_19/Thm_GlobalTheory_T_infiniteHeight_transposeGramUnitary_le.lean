@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_19.Thm_GlobalTheory_T_infiniteHeight_transposeGramUnitary_le
 -- name    : GlobalTheory.T.infiniteHeight_transposeGramUnitary_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:09:23.776185+00:00
 -- url     : https://prove2.me/theorems/22192ba6-1a99-5c22-bc32-aab984af8377

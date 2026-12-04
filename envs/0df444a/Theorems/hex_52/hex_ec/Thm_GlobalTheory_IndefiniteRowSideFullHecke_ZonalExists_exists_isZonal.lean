@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ec.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZonalExists_exists_isZonal
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ZonalExists.exists_isZonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:56.131593+00:00
 -- url     : https://prove2.me/theorems/52ec51df-07cf-5f6f-b3f0-eddabdb6768d

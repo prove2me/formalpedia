@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_PositivityTheory_Groth_GrothendieckCommutativity_prodIrr_congr
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.prodIrr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:16.51709+00:00
 -- url     : https://prove2.me/theorems/19cc14a7-26e3-527e-a515-24c197b001fb

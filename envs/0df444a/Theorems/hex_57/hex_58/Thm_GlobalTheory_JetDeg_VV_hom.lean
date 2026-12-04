@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_58.Thm_GlobalTheory_JetDeg_VV_hom
 -- name    : GlobalTheory.JetDeg.VV_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:55:55.424187+00:00
 -- url     : https://prove2.me/theorems/5758748b-911d-589b-8c17-5e31980f16b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_49.Thm_GlobalTheory_OnePlaceCong_chi_eq_one_of_cong
 -- name    : GlobalTheory.OnePlaceCong.chi_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:18:30.330063+00:00
 -- url     : https://prove2.me/theorems/86497484-d6ba-5511-8573-ff07a6e16e08

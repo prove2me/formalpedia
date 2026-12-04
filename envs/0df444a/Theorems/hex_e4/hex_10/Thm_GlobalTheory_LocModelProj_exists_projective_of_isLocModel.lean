@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_10.Thm_GlobalTheory_LocModelProj_exists_projective_of_isLocModel
 -- name    : GlobalTheory.LocModelProj.exists_projective_of_isLocModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:18:54.568602+00:00
 -- url     : https://prove2.me/theorems/e4103659-17a8-5807-ae63-9f42d5f133b8

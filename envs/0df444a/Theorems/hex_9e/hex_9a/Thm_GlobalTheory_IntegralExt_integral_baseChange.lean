@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9a.Thm_GlobalTheory_IntegralExt_integral_baseChange
 -- name    : GlobalTheory.IntegralExt.integral_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:14.076484+00:00
 -- url     : https://prove2.me/theorems/9e9a4bf0-2c0c-5d2b-8472-bc12aba8e36a

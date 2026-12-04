@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e6.Thm_GlobalTheory_CompanionTheory_CFin_matrices_bounded_denominator_finite
 -- name    : GlobalTheory.CompanionTheory.CFin.matrices_bounded_denominator_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:30.773472+00:00
 -- url     : https://prove2.me/theorems/e8e66623-a8ae-52a9-937b-33e1cb15576c

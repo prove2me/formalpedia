@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4b.Thm_GlobalTheory_T_triv_of_axes_triv_pullback_etale_isogeny
 -- name    : GlobalTheory.T.triv_of_axes_triv_pullback_etale_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:09:06.225881+00:00
 -- url     : https://prove2.me/theorems/924b84fa-15ec-5668-bfbe-808b09ce2be3

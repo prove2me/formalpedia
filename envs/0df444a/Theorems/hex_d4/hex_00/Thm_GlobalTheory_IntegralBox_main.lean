@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_00.Thm_GlobalTheory_IntegralBox_main
 -- name    : GlobalTheory.IntegralBox.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:43:03.923637+00:00
 -- url     : https://prove2.me/theorems/d4007ff2-8849-5650-a448-673c7c6abf94

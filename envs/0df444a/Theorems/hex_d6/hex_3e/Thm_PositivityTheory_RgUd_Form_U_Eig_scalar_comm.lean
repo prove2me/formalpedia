@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3e.Thm_PositivityTheory_RgUd_Form_U_Eig_scalar_comm
 -- name    : PositivityTheory.RgUd.Form.U.Eig.scalar_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:17.698485+00:00
 -- url     : https://prove2.me/theorems/d63e31d8-262c-51f8-b7ca-f3a18a1c2917

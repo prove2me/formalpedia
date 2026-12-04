@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b6.Thm_GlobalTheory_InertNbr_eq_of_posPart_eq
 -- name    : GlobalTheory.InertNbr.eq_of_posPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:09.146625+00:00
 -- url     : https://prove2.me/theorems/5bb67afa-c779-53bc-ab36-c62a5c7e5a4e

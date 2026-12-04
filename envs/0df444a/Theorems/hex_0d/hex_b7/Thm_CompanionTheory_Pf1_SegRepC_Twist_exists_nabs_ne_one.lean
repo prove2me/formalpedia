@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b7.Thm_CompanionTheory_Pf1_SegRepC_Twist_exists_nabs_ne_one
 -- name    : CompanionTheory.Pf1.SegRepC.Twist.exists_nabs_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:14.547587+00:00
 -- url     : https://prove2.me/theorems/0db77848-4090-5913-a171-24edf7f52dd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_51.Thm_GlobalTheory_LiftTestCompare_toCx3_liftTestB
 -- name    : GlobalTheory.LiftTestCompare.toCx3_liftTestB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:35:00.597973+00:00
 -- url     : https://prove2.me/theorems/ca51b1fb-62c0-55d1-8d39-3acec2132ccd

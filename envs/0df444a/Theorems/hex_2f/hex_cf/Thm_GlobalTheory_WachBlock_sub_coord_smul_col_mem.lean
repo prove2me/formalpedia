@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cf.Thm_GlobalTheory_WachBlock_sub_coord_smul_col_mem
 -- name    : GlobalTheory.WachBlock.sub_coord_smul_col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:07:41.594554+00:00
 -- url     : https://prove2.me/theorems/2fcfa7ec-fe1c-5755-ade2-7c1d72bcd92b

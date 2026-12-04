@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_P2M_GlobalTheory_CompanionTheory_CFin_Tri_cT_mul__0996af119392
 -- name    : P2M_GlobalTheory_CompanionTheory_CFin_Tri_cT_mul__0996af119392
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:33.618735+00:00
 -- url     : https://prove2.me/theorems/540e3ce5-7727-5a33-a261-f6f60dec4c47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_75.Thm_GlobalTheory_ChainTw_IPDictPf_ipDict
 -- name    : GlobalTheory.ChainTw.IPDictPf.ipDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:27.49204+00:00
 -- url     : https://prove2.me/theorems/e875c66a-eab3-56e0-84c0-0ebf68d78b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_18.Thm_GlobalTheory_GeoTie_ReadExist_exists_isReading
 -- name    : GlobalTheory.GeoTie.ReadExist.exists_isReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:14:14.957409+00:00
 -- url     : https://prove2.me/theorems/4018bace-6c11-5e2b-b042-9621182136f2

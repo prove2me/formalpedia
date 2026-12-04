@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1a.Thm_PositivityTheory_Groth_class_eq_zero_of_trivial_space
 -- name    : PositivityTheory.Groth.class_eq_zero_of_trivial_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:40:21.613849+00:00
 -- url     : https://prove2.me/theorems/c41a2a67-515d-5862-ba72-276429bcdc0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_44.Thm_GlobalTheory_CompanionTheory_MassProd_compactPowers_prod
 -- name    : GlobalTheory.CompanionTheory.MassProd.compactPowers_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:18.150718+00:00
 -- url     : https://prove2.me/theorems/b444d302-c439-5c29-bac7-d83260f75e0e

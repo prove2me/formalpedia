@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4d.Thm_GlobalTheory_HeckeOffLevel_levChi_mul
 -- name    : GlobalTheory.HeckeOffLevel.levChi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:38:10.169244+00:00
 -- url     : https://prove2.me/theorems/ca4dc438-1da2-5a8c-ac77-7048c385dffb

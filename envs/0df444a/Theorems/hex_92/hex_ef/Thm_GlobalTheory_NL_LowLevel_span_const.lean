@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ef.Thm_GlobalTheory_NL_LowLevel_span_const
 -- name    : GlobalTheory.NL.LowLevel.span_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:52:52.260368+00:00
 -- url     : https://prove2.me/theorems/92efedd5-88fa-5890-81ae-d0ae0e406204

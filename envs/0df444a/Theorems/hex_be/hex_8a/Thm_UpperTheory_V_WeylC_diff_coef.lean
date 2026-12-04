@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8a.Thm_UpperTheory_V_WeylC_diff_coef
 -- name    : UpperTheory.V.WeylC.diff_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:04.50748+00:00
 -- url     : https://prove2.me/theorems/be8a9986-e313-5dd6-a8a6-623d722b9128

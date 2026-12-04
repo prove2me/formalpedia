@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_54.Thm_GlobalTheory_T_exists_unipotent_doubledStabilizer_adds_diagonalBlock
 -- name    : GlobalTheory.T.exists_unipotent_doubledStabilizer_adds_diagonalBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:28:08.207546+00:00
 -- url     : https://prove2.me/theorems/a654daf0-89b5-51f7-8098-8703568e1633

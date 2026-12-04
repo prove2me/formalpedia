@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_GlobalTheory_SBClosure_nonarch_pi
 -- name    : GlobalTheory.SBClosure.nonarch_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:58.146656+00:00
 -- url     : https://prove2.me/theorems/2a4331f6-b6e6-57bb-bf24-3efbab0c1115

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_31.Thm_GlobalTheory_LatVac_DualLoc_psi_form
 -- name    : GlobalTheory.LatVac.DualLoc.psi_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:40:48.941598+00:00
 -- url     : https://prove2.me/theorems/bf311bd4-5ac7-50b4-bc75-ec94e43cce10

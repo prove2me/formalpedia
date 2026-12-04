@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_21.Thm_GlobalTheory_FunObj_SqNum_meanVal_vw_ge_of_intAt
 -- name    : GlobalTheory.FunObj.SqNum.meanVal_vw_ge_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:58:14.546156+00:00
 -- url     : https://prove2.me/theorems/db214491-db2b-58df-8d54-a3ac3befa9d3

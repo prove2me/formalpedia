@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_14.Thm_GlobalTheory_IsoTypScalar_main
 -- name    : GlobalTheory.IsoTypScalar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:10.231277+00:00
 -- url     : https://prove2.me/theorems/e7143983-73b9-545e-bc39-a74dd4e2e6ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b2.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_eventually_le_of_growth_bc855e0c98e3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_eventually_le_of_growth_bc855e0c98e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:06:25.275178+00:00
 -- url     : https://prove2.me/theorems/23b2236f-7a86-580c-9365-4f42afe19f2c

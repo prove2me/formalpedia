@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_eb.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_chartS_lintegral
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.chartS_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:52:48.750316+00:00
 -- url     : https://prove2.me/theorems/7ceb457b-4ffa-5811-84f2-190b4bf45666

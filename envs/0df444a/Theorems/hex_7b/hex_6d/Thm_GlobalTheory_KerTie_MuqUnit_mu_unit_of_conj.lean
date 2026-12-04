@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_KerTie_MuqUnit_mu_unit_of_conj
 -- name    : GlobalTheory.KerTie.MuqUnit.mu_unit_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:33:53.762431+00:00
 -- url     : https://prove2.me/theorems/7b6dad90-5a4a-54e7-aba0-c9ad72fcb588

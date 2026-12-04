@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_19.Thm_GlobalTheory_GaugeEx_SelfDualAE_trace_dual_mul
 -- name    : GlobalTheory.GaugeEx.SelfDualAE.trace_dual_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:57:21.793163+00:00
 -- url     : https://prove2.me/theorems/6d1978d1-777f-58a7-9f08-6a6c26b806c9

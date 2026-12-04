@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f0.Thm_PositivityTheory_Rg_BcB_G8_Fin_unitae_cpt_snd
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.unitae_cpt_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:08:37.048727+00:00
 -- url     : https://prove2.me/theorems/a2f0c349-493b-5800-a15e-a3a868bfacbc

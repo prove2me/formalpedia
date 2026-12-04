@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_24.Thm_PositivityTheory_Pf1_SegRepC_Perm_eq_of_eq_d
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.eq_of_eq_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:59.073304+00:00
 -- url     : https://prove2.me/theorems/cb246ed6-651c-555f-acca-9d815afff90a

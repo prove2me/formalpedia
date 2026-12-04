@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_04.Thm_CompanionTheory_Groth_GrothendieckCommutativity_class_eq_of_jordan_holder_mult
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.class_eq_of_jordan_holder_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:14.279097+00:00
 -- url     : https://prove2.me/theorems/2604c378-3374-5fc2-aa72-1ac3269355ad

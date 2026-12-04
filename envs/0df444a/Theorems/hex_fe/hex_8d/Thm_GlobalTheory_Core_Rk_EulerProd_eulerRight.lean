@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8d.Thm_GlobalTheory_Core_Rk_EulerProd_eulerRight
 -- name    : GlobalTheory.Core.Rk.EulerProd.eulerRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:18.830857+00:00
 -- url     : https://prove2.me/theorems/fe8d310b-4e3f-59a4-b5e6-30c8f25c9f97

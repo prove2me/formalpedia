@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c6.Thm_GlobalTheory_SWQ_FinAnnih_continuous_pairA
 -- name    : GlobalTheory.SWQ.FinAnnih.continuous_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:42:49.12891+00:00
 -- url     : https://prove2.me/theorems/74c6f854-3cdf-51a2-8949-e5b66d0cfcdf

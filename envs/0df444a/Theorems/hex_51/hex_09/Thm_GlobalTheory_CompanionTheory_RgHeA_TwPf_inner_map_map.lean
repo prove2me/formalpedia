@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_09.Thm_GlobalTheory_CompanionTheory_RgHeA_TwPf_inner_map_map
 -- name    : GlobalTheory.CompanionTheory.RgHeA.TwPf.inner_map_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:44.074671+00:00
 -- url     : https://prove2.me/theorems/510921d1-106f-500b-ae09-141e94586d37

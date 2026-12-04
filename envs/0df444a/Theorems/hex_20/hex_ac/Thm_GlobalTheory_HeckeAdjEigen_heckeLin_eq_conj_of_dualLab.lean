@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ac.Thm_GlobalTheory_HeckeAdjEigen_heckeLin_eq_conj_of_dualLab
 -- name    : GlobalTheory.HeckeAdjEigen.heckeLin_eq_conj_of_dualLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:48:36.874763+00:00
 -- url     : https://prove2.me/theorems/20acb461-ce7d-5fe8-9c2d-592ac9460de4

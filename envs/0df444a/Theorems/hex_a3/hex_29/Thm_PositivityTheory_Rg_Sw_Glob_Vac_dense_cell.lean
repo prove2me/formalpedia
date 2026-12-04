@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_29.Thm_PositivityTheory_Rg_Sw_Glob_Vac_dense_cell
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.dense_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:10:35.383823+00:00
 -- url     : https://prove2.me/theorems/a3299a42-6a74-518c-b8b9-466417a10293

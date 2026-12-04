@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_66.Thm_QuantumXoP_Security_theorem_3_1
 -- name    : QuantumXoP.Security.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:05:47.919453+00:00
 -- url     : https://prove2.me/theorems/cf66a00f-9a68-4bd3-93ef-ea2dc4924bf1

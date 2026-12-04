@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_01.Thm_GlobalTheory_CompanionTheory_UnrCM_finrank_maximalRealSubfield_of_subsingleton
 -- name    : GlobalTheory.CompanionTheory.UnrCM.finrank_maximalRealSubfield_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:36.059489+00:00
 -- url     : https://prove2.me/theorems/36010fd2-a841-5785-b698-a020176ed850

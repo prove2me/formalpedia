@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d6.Thm_GlobalTheory_RowsOrb_Uniq_decomp_pair
 -- name    : GlobalTheory.RowsOrb.Uniq.decomp_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:11.718707+00:00
 -- url     : https://prove2.me/theorems/9ed6aaea-f345-5387-b671-76a69be60489

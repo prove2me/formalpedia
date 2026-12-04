@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e3.Thm_CompanionTheory_Groth_GrothendieckCommutativity_occursTimes_comp
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.occursTimes_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:10.791805+00:00
 -- url     : https://prove2.me/theorems/9ee34f0c-83a1-50ec-9a60-783621964f4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7e.Thm_GlobalTheory_T_represents_hermitianLineBundle_dual
 -- name    : GlobalTheory.T.represents_hermitianLineBundle_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:14:06.144479+00:00
 -- url     : https://prove2.me/theorems/e27edbab-2315-5550-9639-7949fdd1b952

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c4.Thm_GlobalTheory_KapRed_redFn_conj
 -- name    : GlobalTheory.KapRed.redFn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:54.011497+00:00
 -- url     : https://prove2.me/theorems/62c4b211-d792-58b6-8473-b957a1452a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_30.Thm_GlobalTheory_Mem_LevZero_not_both_mem
 -- name    : GlobalTheory.Mem.LevZero.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:42.119369+00:00
 -- url     : https://prove2.me/theorems/07303baa-4731-56b6-8c0c-98fc038b0047

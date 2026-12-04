@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2e.Thm_GlobalTheory_Mem_LevZero_exists_reindex
 -- name    : GlobalTheory.Mem.LevZero.exists_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:36.458982+00:00
 -- url     : https://prove2.me/theorems/062eeed6-653d-523d-bf04-19701eea66f9

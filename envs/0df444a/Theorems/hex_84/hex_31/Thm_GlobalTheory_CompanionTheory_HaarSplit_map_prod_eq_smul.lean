@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_31.Thm_GlobalTheory_CompanionTheory_HaarSplit_map_prod_eq_smul
 -- name    : GlobalTheory.CompanionTheory.HaarSplit.map_prod_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:17:38.294574+00:00
 -- url     : https://prove2.me/theorems/843161d1-f87f-5b1a-9898-ee7ff5001433

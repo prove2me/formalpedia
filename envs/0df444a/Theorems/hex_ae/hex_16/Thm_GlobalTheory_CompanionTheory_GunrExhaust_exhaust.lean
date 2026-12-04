@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_16.Thm_GlobalTheory_CompanionTheory_GunrExhaust_exhaust
 -- name    : GlobalTheory.CompanionTheory.GunrExhaust.exhaust
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:11:05.822642+00:00
 -- url     : https://prove2.me/theorems/ae161ae7-4839-5be6-ad55-91b4ba29cec9

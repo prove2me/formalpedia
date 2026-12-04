@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8d.Thm_P2M_PositivityTheory_Pf1_SegRepC_SegTwo_isSmooth_segTerm__e3d58506f743
 -- name    : P2M_PositivityTheory_Pf1_SegRepC_SegTwo_isSmooth_segTerm__e3d58506f743
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:10:07.230533+00:00
 -- url     : https://prove2.me/theorems/7b8dba7f-f273-5b73-96db-4bddcfd3b4c5

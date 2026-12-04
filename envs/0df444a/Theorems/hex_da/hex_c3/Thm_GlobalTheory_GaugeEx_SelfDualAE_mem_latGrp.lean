@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_GlobalTheory_GaugeEx_SelfDualAE_mem_latGrp
 -- name    : GlobalTheory.GaugeEx.SelfDualAE.mem_latGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:34.657698+00:00
 -- url     : https://prove2.me/theorems/dac336e9-7c30-5807-9d97-559e18d76d99

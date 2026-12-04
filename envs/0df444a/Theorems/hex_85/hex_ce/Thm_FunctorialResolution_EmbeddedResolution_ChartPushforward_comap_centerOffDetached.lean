@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ce.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_comap_centerOffDetached
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.comap_centerOffDetached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:23.251463+00:00
 -- url     : https://prove2.me/theorems/85ced385-b0fd-5b79-a341-60f444d0302d

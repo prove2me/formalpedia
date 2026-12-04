@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f1.Thm_PositivityTheory_ThKF_W_archimedeanUnitIdempotent_smul_mixedSpaceVecPairAsAdeles
 -- name    : PositivityTheory.ThKF.W.archimedeanUnitIdempotent_smul_mixedSpaceVecPairAsAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:34.298355+00:00
 -- url     : https://prove2.me/theorems/c8f11e32-58c4-5a46-9870-a3af27b7e4fe

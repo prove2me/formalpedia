@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7e.Thm_GlobalTheory_JetBase_degAt_eq
 -- name    : GlobalTheory.JetBase.degAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:39.33034+00:00
 -- url     : https://prove2.me/theorems/b97e6b6f-1a95-55e3-b0a3-6bed5bd5d6d9

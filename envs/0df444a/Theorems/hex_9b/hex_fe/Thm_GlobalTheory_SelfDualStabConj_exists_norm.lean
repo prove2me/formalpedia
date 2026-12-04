@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fe.Thm_GlobalTheory_SelfDualStabConj_exists_norm
 -- name    : GlobalTheory.SelfDualStabConj.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:40.225363+00:00
 -- url     : https://prove2.me/theorems/9bfecc3c-546e-5085-b893-cf220cb13f69

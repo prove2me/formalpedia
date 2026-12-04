@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7e.Thm_Formalism_L2_KerInert_four_products_from_one
 -- name    : Formalism.L2.KerInert.four_products_from_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:16:10.072698+00:00
 -- url     : https://prove2.me/theorems/e57ee698-ee67-5cbe-a94d-88993ecb715e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b1.Thm_GlobalTheory_Mem_LastGrp_mem_symmetricFlagLattice_iff_of_no_extra
 -- name    : GlobalTheory.Mem.LastGrp.mem_symmetricFlagLattice_iff_of_no_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:41:31.54366+00:00
 -- url     : https://prove2.me/theorems/d0b11538-f699-561a-a5bd-748e9525e418

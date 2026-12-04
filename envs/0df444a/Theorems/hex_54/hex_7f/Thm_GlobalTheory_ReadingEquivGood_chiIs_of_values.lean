@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7f.Thm_GlobalTheory_ReadingEquivGood_chiIs_of_values
 -- name    : GlobalTheory.ReadingEquivGood.chiIs_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:49.843079+00:00
 -- url     : https://prove2.me/theorems/547fab4b-93b6-5933-91ed-e6824ad38a8d

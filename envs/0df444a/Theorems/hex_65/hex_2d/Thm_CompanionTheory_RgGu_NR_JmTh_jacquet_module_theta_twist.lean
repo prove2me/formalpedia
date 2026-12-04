@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_CompanionTheory_RgGu_NR_JmTh_jacquet_module_theta_twist
 -- name    : CompanionTheory.RgGu.NR.JmTh.jacquet_module_theta_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:52:58.027844+00:00
 -- url     : https://prove2.me/theorems/652d8ab2-d966-5859-b0bd-7c58da4a8ea0

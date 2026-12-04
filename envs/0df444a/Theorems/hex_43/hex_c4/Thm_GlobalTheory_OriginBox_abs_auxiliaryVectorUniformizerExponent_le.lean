@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c4.Thm_GlobalTheory_OriginBox_abs_auxiliaryVectorUniformizerExponent_le
 -- name    : GlobalTheory.OriginBox.abs_auxiliaryVectorUniformizerExponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:24:20.357364+00:00
 -- url     : https://prove2.me/theorems/43c4fd05-e2a8-546d-9d83-2feda1fcb79f

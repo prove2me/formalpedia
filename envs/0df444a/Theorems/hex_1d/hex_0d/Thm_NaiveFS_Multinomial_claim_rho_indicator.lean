@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0d.Thm_NaiveFS_Multinomial_claim_rho_indicator
 -- name    : NaiveFS.Multinomial.claim_rho_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:15:06.692261+00:00
 -- url     : https://prove2.me/theorems/1d0dff44-4789-4430-b1ee-3cdf71d0eb89

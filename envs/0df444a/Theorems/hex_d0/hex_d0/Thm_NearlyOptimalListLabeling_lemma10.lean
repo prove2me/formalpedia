@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d0.Thm_NearlyOptimalListLabeling_lemma10
 -- name    : NearlyOptimalListLabeling.lemma10
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T21:50:42.037102+00:00
 -- url     : https://prove2.me/theorems/d0d024f3-8bfa-5499-83a8-72af10937769

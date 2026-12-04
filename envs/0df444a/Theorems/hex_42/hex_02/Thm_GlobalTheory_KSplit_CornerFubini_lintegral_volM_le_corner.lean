@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_02.Thm_GlobalTheory_KSplit_CornerFubini_lintegral_volM_le_corner
 -- name    : GlobalTheory.KSplit.CornerFubini.lintegral_volM_le_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:15.660123+00:00
 -- url     : https://prove2.me/theorems/4202608a-2a9b-5d83-a788-4ffc62b2a9d1

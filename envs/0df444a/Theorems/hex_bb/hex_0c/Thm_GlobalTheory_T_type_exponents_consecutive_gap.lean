@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0c.Thm_GlobalTheory_T_type_exponents_consecutive_gap
 -- name    : GlobalTheory.T.type_exponents_consecutive_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:54.661926+00:00
 -- url     : https://prove2.me/theorems/bb0c6cf0-e00d-5b1f-a0f5-1db9907bba74

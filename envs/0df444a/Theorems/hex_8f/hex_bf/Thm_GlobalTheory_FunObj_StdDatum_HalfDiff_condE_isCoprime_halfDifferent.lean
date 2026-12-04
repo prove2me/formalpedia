@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bf.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_condE_isCoprime_halfDifferent
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.condE_isCoprime_halfDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:13.807571+00:00
 -- url     : https://prove2.me/theorems/8fbf5ca7-2437-5176-bc23-4201dddce1a3

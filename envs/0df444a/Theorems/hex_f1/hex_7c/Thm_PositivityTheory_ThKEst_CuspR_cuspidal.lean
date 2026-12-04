@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7c.Thm_PositivityTheory_ThKEst_CuspR_cuspidal
 -- name    : PositivityTheory.ThKEst.CuspR.cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:06:15.08379+00:00
 -- url     : https://prove2.me/theorems/f17c3ace-492c-5430-8fb3-2440c86fcb9b

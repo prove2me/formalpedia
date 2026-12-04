@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_74.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_summable_weighted
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.summable_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:43.707017+00:00
 -- url     : https://prove2.me/theorems/ec7476fa-5958-5962-a274-31e120271f51

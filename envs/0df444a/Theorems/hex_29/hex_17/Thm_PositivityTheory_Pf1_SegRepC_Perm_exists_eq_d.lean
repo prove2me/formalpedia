@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_17.Thm_PositivityTheory_Pf1_SegRepC_Perm_exists_eq_d
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.exists_eq_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:25.239327+00:00
 -- url     : https://prove2.me/theorems/2917018c-a6de-528e-b10e-7b50c5ca8d0b

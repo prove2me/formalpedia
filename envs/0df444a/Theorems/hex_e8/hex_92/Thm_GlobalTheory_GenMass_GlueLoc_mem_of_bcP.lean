@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_GenMass_GlueLoc_mem_of_bcP
 -- name    : GlobalTheory.GenMass.GlueLoc.mem_of_bcP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:33:46.068486+00:00
 -- url     : https://prove2.me/theorems/e8922678-db3c-5f38-ba6a-95fecc4b9bb0

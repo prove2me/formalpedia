@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_ShortMove_level_smul
 -- name    : GlobalTheory.ShortMove.level_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:25:51.824036+00:00
 -- url     : https://prove2.me/theorems/67cca9a4-1049-5948-a6c2-1ef5a4fe66b2

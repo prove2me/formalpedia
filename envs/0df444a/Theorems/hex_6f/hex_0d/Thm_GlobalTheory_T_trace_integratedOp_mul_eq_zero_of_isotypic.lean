@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0d.Thm_GlobalTheory_T_trace_integratedOp_mul_eq_zero_of_isotypic
 -- name    : GlobalTheory.T.trace_integratedOp_mul_eq_zero_of_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:00.08784+00:00
 -- url     : https://prove2.me/theorems/6f0df9ac-802c-5fa9-980b-402ba6fdd009

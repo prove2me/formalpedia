@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_19.Thm_GlobalTheory_T_finite_volume_block_one_extension
 -- name    : GlobalTheory.T.finite_volume_block_one_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:07:44.496451+00:00
 -- url     : https://prove2.me/theorems/af199ada-8206-53fa-a0e2-2f179933c3d3

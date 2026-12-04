@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_04.Thm_GlobalTheory_IntTerm_isFrame_mul
 -- name    : GlobalTheory.IntTerm.isFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:03:27.712418+00:00
 -- url     : https://prove2.me/theorems/ae046334-db3b-5da4-ad49-6bfda72ed697

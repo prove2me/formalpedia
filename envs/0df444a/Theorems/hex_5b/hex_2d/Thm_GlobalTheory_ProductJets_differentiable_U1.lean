@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2d.Thm_GlobalTheory_ProductJets_differentiable_U1
 -- name    : GlobalTheory.ProductJets.differentiable_U1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:22.661548+00:00
 -- url     : https://prove2.me/theorems/5b2d8396-cb1d-5f96-9ef7-f3838e1d2d7a

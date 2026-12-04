@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HoltzRH.choice_of_d
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marwahaha
 -- created : 2026-12-04T19:20:18.656018+00:00
 -- url     : https://prove2.me/submissions/18c50abc-6c08-4dc4-af55-373aff650282
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_bb.hex_cc.Def_HoltzRH
 import Theorems.hex_52.hex_cc.Thm_HoltzRH_twisted_L_approx

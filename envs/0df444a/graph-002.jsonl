@@ -63852,7 +63852,7 @@
 {"parent": "BrandLicensing.Intensive.eq_12_licensee_effort", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_13_royalty", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
 {"parent": "BrandLicensing.Intensive.eq_15_B1_B2_licensing_spe", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
-{"parent": "BrandLicensing.Intensive.eq_4_6_pricing_stage", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
+{"parent": "BrandLicensing.Intensive.eq_4_6_pricing_stage", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_A1_A2_inHouse_eq", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_A3_inHouse_profit", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_B3_licensing_profit", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}

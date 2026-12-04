@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ab.Thm_UpperTheory_V_WeylC_fac_apply
 -- name    : UpperTheory.V.WeylC.fac_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:49.185485+00:00
 -- url     : https://prove2.me/theorems/e8abe813-3256-57a0-92b9-5488a584545c

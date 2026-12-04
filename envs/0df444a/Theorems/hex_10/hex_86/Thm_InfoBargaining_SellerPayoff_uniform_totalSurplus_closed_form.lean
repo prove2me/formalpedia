@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_86.Thm_InfoBargaining_SellerPayoff_uniform_totalSurplus_closed_form
 -- name    : InfoBargaining.SellerPayoff.uniform_totalSurplus_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:17:58.152979+00:00
 -- url     : https://prove2.me/theorems/10863483-6851-4ca1-bd66-4af8919911ab

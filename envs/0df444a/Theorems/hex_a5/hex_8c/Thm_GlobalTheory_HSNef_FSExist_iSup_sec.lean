@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8c.Thm_GlobalTheory_HSNef_FSExist_iSup_sec
 -- name    : GlobalTheory.HSNef.FSExist.iSup_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:54:05.160958+00:00
 -- url     : https://prove2.me/theorems/a58cd05a-00ea-5a9a-b4f4-280d835e3669

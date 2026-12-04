@@ -21728,7 +21728,7 @@
 {"parent": "LevelTowerAlt.family_rank", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_EmbEquivSymmApply", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.PostcompositionHomotopy.post_nsmul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GalMapMul", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.PostcompositionHomotopy.post_nsmul", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_BocksteinSheafHomotopy_BocksteinLemmas", "via": ["solution", "statement"]}
-{"parent": "ErdosHajnal.atMostFive", "child": "TenChallenges_ErdosHajnal", "via": ["statement"]}
+{"parent": "ErdosHajnal.atMostFive", "child": "TenChallenges_ErdosHajnal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CocyclePow.coeff_one_subst", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FormalGroupCocycleLthPowerCoboundaryModMaximal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CocyclePow.coeff_one_subst", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CocyclePow.coeff_one_subst", "child": "Formalism.L2.FormalSeriesBounds.Van.subst", "via": ["solution", "statement"]}
@@ -79378,14 +79378,14 @@
 {"parent": "GroundTheory.Global.infiniteLocalSymbol_of_not_isReal", "child": "GroundTheory_GlobalFields_NormResidueSymbol_Infinite", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.infiniteLocalSymbol_of_not_isReal", "child": "GroundTheory_GlobalFields_IdeleGroups_LocalNormGroups", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Global.infiniteLocalSymbol_of_not_isReal", "child": "GroundTheory_GlobalFields_NormResidueSymbol_RangeFiniteLocalNormLeKerLocalSymbol", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLe", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDataMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDataMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesDefectOrderShareLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefectShare.mass_defect_order_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgHeFrame.cc_ne_zero", "child": "Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_EmbeddedFrames_PfD", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgHeFrame.cc_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PartialFractionSquareIdentityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgHeFrame.cc_ne_zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsUnitaryInterlacingRealization", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0c.Thm_GlobalTheory_T_abs_factorial_mul_eulerChar_twist_pow_sub_le
 -- name    : GlobalTheory.T.abs_factorial_mul_eulerChar_twist_pow_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:19.311184+00:00
 -- url     : https://prove2.me/theorems/660ca762-23cd-5ae1-a218-cff53ac2c856

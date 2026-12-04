@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_67.Thm_GlobalTheory_CompanionTheory_LocalThetaTranslation_thetaE_scalar
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTranslation.thetaE_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:59.578156+00:00
 -- url     : https://prove2.me/theorems/0567ad2d-b00a-5a06-8477-104441e9e977

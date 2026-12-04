@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_85.Thm_GlobalTheory_LeafCompare_block
 -- name    : GlobalTheory.LeafCompare.block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:32.549524+00:00
 -- url     : https://prove2.me/theorems/75856e9e-ecca-507d-acbc-357726975809

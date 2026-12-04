@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_GlobalTheory_GenDegAlg_isAlgebraic_appLE
 -- name    : GlobalTheory.GenDegAlg.isAlgebraic_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:17:10.371821+00:00
 -- url     : https://prove2.me/theorems/dd307e87-7179-5a0b-92fe-4be972187a22

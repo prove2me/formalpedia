@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a9.Thm_GlobalTheory_T_exists_unitary_hom_frame_conjugation_at_place
 -- name    : GlobalTheory.T.exists_unitary_hom_frame_conjugation_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:31:15.729968+00:00
 -- url     : https://prove2.me/theorems/1ba96e01-5dcb-5400-853d-1dc80c7d0141

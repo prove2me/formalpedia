@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_69.Thm_GlobalTheory_T_exists_central_circle_oneParameter_unitary_realPlace
 -- name    : GlobalTheory.T.exists_central_circle_oneParameter_unitary_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:57:37.027327+00:00
 -- url     : https://prove2.me/theorems/45693c21-dfe4-5aaf-83ae-d4c4a9ad1307

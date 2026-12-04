@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_PositivityTheory_Rg_BcB_G8_translad_central
 -- name    : PositivityTheory.Rg.BcB.G8.translad_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:10.366691+00:00
 -- url     : https://prove2.me/theorems/86893cb7-417f-5197-b16e-81b4394a97b2

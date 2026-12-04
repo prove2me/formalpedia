@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2a.Thm_P2M_GlobalTheory_QCartCone_mult_nsmul__15324f569764
 -- name    : P2M_GlobalTheory_QCartCone_mult_nsmul__15324f569764
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:01.173966+00:00
 -- url     : https://prove2.me/theorems/ca2a7f9e-94bf-5178-9866-2ed56a1f09ee

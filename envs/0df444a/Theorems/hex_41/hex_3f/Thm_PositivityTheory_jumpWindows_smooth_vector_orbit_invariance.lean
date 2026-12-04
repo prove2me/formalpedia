@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3f.Thm_PositivityTheory_jumpWindows_smooth_vector_orbit_invariance
 -- name    : PositivityTheory.jumpWindows.smooth_vector_orbit_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:38.257668+00:00
 -- url     : https://prove2.me/theorems/413fa81d-9685-5c28-812e-11301493cea1

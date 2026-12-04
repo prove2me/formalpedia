@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7a.Thm_FunctorialResolution_EmbeddedResolution_affineDetachedSingularPreimageEqBoundary_of_centersLieOverSing
 -- name    : FunctorialResolution.EmbeddedResolution.affineDetachedSingularPreimageEqBoundary_of_centersLieOverSing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:21:05.145107+00:00
 -- url     : https://prove2.me/theorems/9b7a5dff-9f20-549d-a59f-87a1136dfaa1

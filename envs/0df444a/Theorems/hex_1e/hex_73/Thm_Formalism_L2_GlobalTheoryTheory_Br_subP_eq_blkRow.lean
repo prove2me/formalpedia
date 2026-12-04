@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_73.Thm_Formalism_L2_GlobalTheoryTheory_Br_subP_eq_blkRow
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.subP_eq_blkRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:00.68369+00:00
 -- url     : https://prove2.me/theorems/1e731072-ae31-5aff-a7e5-ecab47aba68a

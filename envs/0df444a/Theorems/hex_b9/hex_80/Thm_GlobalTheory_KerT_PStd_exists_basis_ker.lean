@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_80.Thm_GlobalTheory_KerT_PStd_exists_basis_ker
 -- name    : GlobalTheory.KerT.PStd.exists_basis_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:24.443564+00:00
 -- url     : https://prove2.me/theorems/b98077ff-a107-5f2a-a207-787a92412b00

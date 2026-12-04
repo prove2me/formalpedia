@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e0.Thm_GlobalTheory_CompanionTheory_IrrSub_exists_irrRep_injective
 -- name    : GlobalTheory.CompanionTheory.IrrSub.exists_irrRep_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:33:07.143736+00:00
 -- url     : https://prove2.me/theorems/a2e0cbe9-a82b-53e8-b76a-58d780df7cf0

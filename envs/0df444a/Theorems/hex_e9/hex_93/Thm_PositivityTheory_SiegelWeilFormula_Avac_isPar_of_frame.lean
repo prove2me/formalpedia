@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_93.Thm_PositivityTheory_SiegelWeilFormula_Avac_isPar_of_frame
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.isPar_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:42.240078+00:00
 -- url     : https://prove2.me/theorems/e993cca7-0ad9-584d-ab2d-f6601c392466

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_83.Thm_GlobalTheory_JetPoint_jetMap_ptTable
 -- name    : GlobalTheory.JetPoint.jetMap_ptTable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:38:14.792423+00:00
 -- url     : https://prove2.me/theorems/8883e6c9-188d-57c6-beec-a16b174c0003

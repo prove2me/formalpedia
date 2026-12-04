@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d8.Thm_GlobalTheory_CompanionTheory_JSInfStep_chiInf_nondeg
 -- name    : GlobalTheory.CompanionTheory.JSInfStep.chiInf_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:56.570703+00:00
 -- url     : https://prove2.me/theorems/c1d82499-8e23-526a-9b61-f9feb4c86922

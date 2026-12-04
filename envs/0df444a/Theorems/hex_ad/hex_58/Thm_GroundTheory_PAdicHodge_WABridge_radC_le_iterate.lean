@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_58.Thm_GroundTheory_PAdicHodge_WABridge_radC_le_iterate
 -- name    : GroundTheory.PAdicHodge.WABridge.radC_le_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:15:22.862682+00:00
 -- url     : https://prove2.me/theorems/ad586c10-5e4a-5661-9560-565548012a80

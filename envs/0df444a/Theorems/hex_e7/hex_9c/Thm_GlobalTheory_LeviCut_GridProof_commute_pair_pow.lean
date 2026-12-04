@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_GlobalTheory_LeviCut_GridProof_commute_pair_pow
 -- name    : GlobalTheory.LeviCut.GridProof.commute_pair_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:22.088483+00:00
 -- url     : https://prove2.me/theorems/e79cc853-2fae-5971-a7e7-4ff93f944bcc

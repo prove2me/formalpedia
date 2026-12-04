@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3e.Thm_GlobalTheory_LeviDesc_UnipMean_isUnit_blkMat
 -- name    : GlobalTheory.LeviDesc.UnipMean.isUnit_blkMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:41.698489+00:00
 -- url     : https://prove2.me/theorems/de3e437d-393f-5223-a91e-f7722309bb5e

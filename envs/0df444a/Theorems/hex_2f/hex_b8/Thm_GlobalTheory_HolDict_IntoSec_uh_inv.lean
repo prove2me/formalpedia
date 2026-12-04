@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b8.Thm_GlobalTheory_HolDict_IntoSec_uh_inv
 -- name    : GlobalTheory.HolDict.IntoSec.uh_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:57.612769+00:00
 -- url     : https://prove2.me/theorems/2fb807c1-b046-5eef-a5c2-b7009e7163b4

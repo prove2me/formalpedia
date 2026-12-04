@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d7.Thm_GlobalTheory_HeisDense_approx_abstract
 -- name    : GlobalTheory.HeisDense.approx_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:25:07.406816+00:00
 -- url     : https://prove2.me/theorems/bfd7dcea-060f-5734-8b70-6f025541d792

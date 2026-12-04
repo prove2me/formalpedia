@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0e.Thm_GlobalTheory_T_thetaTriple_polynomialFock_stable_mul_trace_linear
 -- name    : GlobalTheory.T.thetaTriple_polynomialFock_stable_mul_trace_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:57:30.924977+00:00
 -- url     : https://prove2.me/theorems/920ef25f-a0ae-5288-a04d-d97d6e75743d

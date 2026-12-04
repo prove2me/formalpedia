@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f3.Thm_PrivacyQueue_Control_cs_closed_form
 -- name    : PrivacyQueue.Control.cs_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:22:02.513181+00:00
 -- url     : https://prove2.me/theorems/9ff3227c-00ba-490b-aa2b-799e84798ef8

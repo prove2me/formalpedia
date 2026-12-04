@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_GlobalTheory_ArInt_one_le_dim
 -- name    : GlobalTheory.ArInt.one_le_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:20:28.591278+00:00
 -- url     : https://prove2.me/theorems/42b4c0ce-5242-5f36-a1c4-845515cd1a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_70.Thm_CompanionTheory_Groth_class_additive_exact
 -- name    : CompanionTheory.Groth.class_additive_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:45:11.256256+00:00
 -- url     : https://prove2.me/theorems/d870cbbd-76bf-5684-a909-9e23ef73b791

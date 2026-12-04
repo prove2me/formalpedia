@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0b.Thm_GlobalTheory_IsotSph_finite_quot
 -- name    : GlobalTheory.IsotSph.finite_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:44.654093+00:00
 -- url     : https://prove2.me/theorems/320b1f77-aaa1-5f5b-bf2f-47036dd00fe7

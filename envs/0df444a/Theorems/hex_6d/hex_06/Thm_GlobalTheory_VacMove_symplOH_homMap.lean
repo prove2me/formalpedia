@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_06.Thm_GlobalTheory_VacMove_symplOH_homMap
 -- name    : GlobalTheory.VacMove.symplOH_homMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:55:11.881016+00:00
 -- url     : https://prove2.me/theorems/6d065ce2-7325-54d8-8969-5e6d9feb5268

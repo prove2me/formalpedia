@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7f.Thm_GlobalTheory_VacIndic_acts_indicator
 -- name    : GlobalTheory.VacIndic.acts_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:08:10.878493+00:00
 -- url     : https://prove2.me/theorems/c67ffe18-afc7-5a4b-a32d-8a2bdd0e050c

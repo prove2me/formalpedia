@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_06.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isEmpty_of_comm_inactiveTotalToBase_of_not_mem_range
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isEmpty_of_comm_inactiveTotalToBase_of_not_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:34.495906+00:00
 -- url     : https://prove2.me/theorems/de061206-d8cc-5508-af34-9bfe2a6b91e5

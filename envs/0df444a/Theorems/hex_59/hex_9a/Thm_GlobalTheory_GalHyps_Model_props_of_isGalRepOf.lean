@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9a.Thm_GlobalTheory_GalHyps_Model_props_of_isGalRepOf
 -- name    : GlobalTheory.GalHyps.Model.props_of_isGalRepOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:27.779512+00:00
 -- url     : https://prove2.me/theorems/599aa585-d7c5-52aa-8852-86fdebc506f4

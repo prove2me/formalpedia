@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6f.Thm_GlobalTheory_PairLift_FromSigned_card_signed_c
 -- name    : GlobalTheory.PairLift.FromSigned.card_signed_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:48.562488+00:00
 -- url     : https://prove2.me/theorems/786f73f3-c291-5174-92fd-a26b22735ce8

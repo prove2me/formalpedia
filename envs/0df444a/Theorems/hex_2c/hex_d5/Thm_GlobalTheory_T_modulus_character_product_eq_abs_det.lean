@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_GlobalTheory_T_modulus_character_product_eq_abs_det
 -- name    : GlobalTheory.T.modulus_character_product_eq_abs_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:16:52.893331+00:00
 -- url     : https://prove2.me/theorems/2cd50cae-8bc1-59e6-b4b0-f4c8bdce1640

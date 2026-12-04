@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f0.Thm_GlobalTheory_IsoMean_emb_zero
 -- name    : GlobalTheory.IsoMean.emb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:55.588278+00:00
 -- url     : https://prove2.me/theorems/c7f0c67d-a275-56b0-93be-21b0d862c8ad

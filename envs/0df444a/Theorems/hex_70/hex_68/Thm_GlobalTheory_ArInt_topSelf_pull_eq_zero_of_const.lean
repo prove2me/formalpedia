@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_68.Thm_GlobalTheory_ArInt_topSelf_pull_eq_zero_of_const
 -- name    : GlobalTheory.ArInt.topSelf_pull_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:20:19.302201+00:00
 -- url     : https://prove2.me/theorems/7068b70a-0a2d-551f-a8d1-395ef1e66a7d

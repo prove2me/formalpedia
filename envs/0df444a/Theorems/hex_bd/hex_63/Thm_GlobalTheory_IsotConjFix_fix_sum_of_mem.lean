@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_63.Thm_GlobalTheory_IsotConjFix_fix_sum_of_mem
 -- name    : GlobalTheory.IsotConjFix.fix_sum_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:51.672546+00:00
 -- url     : https://prove2.me/theorems/bd63be74-17cc-59b2-a508-b30304d32178

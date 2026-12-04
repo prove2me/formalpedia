@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_de.Thm_PositivityTheory_SiegelWeilFormula_RD_locOp_lin
 -- name    : PositivityTheory.SiegelWeilFormula.RD.locOp_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:46:32.897599+00:00
 -- url     : https://prove2.me/theorems/99deb890-f4da-5ff5-996c-83bab8ee3794

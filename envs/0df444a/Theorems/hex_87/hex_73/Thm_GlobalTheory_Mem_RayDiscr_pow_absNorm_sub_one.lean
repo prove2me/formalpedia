@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_73.Thm_GlobalTheory_Mem_RayDiscr_pow_absNorm_sub_one
 -- name    : GlobalTheory.Mem.RayDiscr.pow_absNorm_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:42.646124+00:00
 -- url     : https://prove2.me/theorems/877386bb-5b0d-5117-b250-0b2c09b2d17e

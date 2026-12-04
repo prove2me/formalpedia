@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8c.Thm_GlobalTheory_KJInf_Vn_unit_irreducible
 -- name    : GlobalTheory.KJInf.Vn_unit_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:41.090311+00:00
 -- url     : https://prove2.me/theorems/448c796d-c75c-544b-9307-4f6f1c5b6773

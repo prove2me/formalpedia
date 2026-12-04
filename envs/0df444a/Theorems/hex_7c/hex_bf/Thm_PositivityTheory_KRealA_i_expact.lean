@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_PositivityTheory_KRealA_i_expact
 -- name    : PositivityTheory.KRealA.i_expact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:38:08.350416+00:00
 -- url     : https://prove2.me/theorems/7cbfd70b-ca2d-50fd-ae08-5a08d6cc1545

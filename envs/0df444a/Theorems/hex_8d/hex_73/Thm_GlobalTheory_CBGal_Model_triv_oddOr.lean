@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_73.Thm_GlobalTheory_CBGal_Model_triv_oddOr
 -- name    : GlobalTheory.CBGal.Model.triv_oddOr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:34.803105+00:00
 -- url     : https://prove2.me/theorems/8d73852f-4a4d-5ea6-94c0-9dc20721696c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_51.Thm_GroundTheory_PAdicHodge_WABridge_extFrob_rep
 -- name    : GroundTheory.PAdicHodge.WABridge.extFrob_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:17.181366+00:00
 -- url     : https://prove2.me/theorems/b7513eaf-1304-5dd7-8982-e8d41cb78ed1

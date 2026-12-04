@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_76.Thm_GlobalTheory_CompanionTheory_GunrNuBound_nuBound
 -- name    : GlobalTheory.CompanionTheory.GunrNuBound.nuBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:48.644654+00:00
 -- url     : https://prove2.me/theorems/1476acad-67f8-5e2f-8064-636e974eb287

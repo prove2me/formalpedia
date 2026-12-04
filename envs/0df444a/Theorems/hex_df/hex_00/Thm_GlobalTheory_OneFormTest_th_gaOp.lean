@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_00.Thm_GlobalTheory_OneFormTest_th_gaOp
 -- name    : GlobalTheory.OneFormTest.th_gaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:19.23092+00:00
 -- url     : https://prove2.me/theorems/df00f84c-3261-5d72-bead-8da2b4df0627

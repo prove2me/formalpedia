@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6c.Thm_GlobalTheory_Chain_RealIt_FockSrcDec_deg_pderiv
 -- name    : GlobalTheory.Chain.RealIt.FockSrcDec.deg_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:05.422582+00:00
 -- url     : https://prove2.me/theorems/926cae32-2578-5480-a2e5-8739b8436cea

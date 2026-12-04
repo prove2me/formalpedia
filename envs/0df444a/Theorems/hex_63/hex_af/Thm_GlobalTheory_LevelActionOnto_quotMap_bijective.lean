@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_af.Thm_GlobalTheory_LevelActionOnto_quotMap_bijective
 -- name    : GlobalTheory.LevelActionOnto.quotMap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:25:05.756143+00:00
 -- url     : https://prove2.me/theorems/63af7fdd-2b9b-5733-861d-57acbaa12e3b

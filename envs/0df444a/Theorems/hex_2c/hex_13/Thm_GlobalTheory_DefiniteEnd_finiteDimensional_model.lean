@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_13.Thm_GlobalTheory_DefiniteEnd_finiteDimensional_model
 -- name    : GlobalTheory.DefiniteEnd.finiteDimensional_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:02.646699+00:00
 -- url     : https://prove2.me/theorems/2c13313d-1d27-5b6d-bcff-45143689fccc

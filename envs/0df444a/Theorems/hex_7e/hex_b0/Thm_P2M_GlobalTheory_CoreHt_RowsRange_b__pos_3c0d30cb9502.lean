@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b0.Thm_P2M_GlobalTheory_CoreHt_RowsRange_b__pos_3c0d30cb9502
 -- name    : P2M_GlobalTheory_CoreHt_RowsRange_b__pos_3c0d30cb9502
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:52:25.591808+00:00
 -- url     : https://prove2.me/theorems/7eb00558-2421-5798-b65b-bd03f869589a

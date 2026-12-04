@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a9.Thm_CompanionTheory_Pf1_SegRepC_MultOne_entry_le
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:57.748196+00:00
 -- url     : https://prove2.me/theorems/caa9ebbe-ea3a-5090-8f9c-3521b2f2cab2

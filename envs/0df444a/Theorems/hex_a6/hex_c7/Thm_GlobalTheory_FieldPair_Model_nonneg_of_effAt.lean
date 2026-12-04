@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c7.Thm_GlobalTheory_FieldPair_Model_nonneg_of_effAt
 -- name    : GlobalTheory.FieldPair.Model.nonneg_of_effAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:48:03.10118+00:00
 -- url     : https://prove2.me/theorems/a6c7b5a0-3542-5799-8b3b-c8a03bb5c0d9

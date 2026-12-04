@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_49.Thm_GlobalTheory_T_schwartz_bruhat_box_decomposition
 -- name    : GlobalTheory.T.schwartz_bruhat_box_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:44:10.397956+00:00
 -- url     : https://prove2.me/theorems/70491c5f-ea79-506b-814b-8cfdbf28a346

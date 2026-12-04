@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2a.Thm_GlobalTheory_InertSph_Invert_mulVec_liftT
 -- name    : GlobalTheory.InertSph.Invert.mulVec_liftT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:43:44.962851+00:00
 -- url     : https://prove2.me/theorems/a82acbeb-3180-54b4-bd6e-eb05e9f05e53

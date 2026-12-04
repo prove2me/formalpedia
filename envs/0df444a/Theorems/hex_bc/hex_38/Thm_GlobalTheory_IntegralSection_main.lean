@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_38.Thm_GlobalTheory_IntegralSection_main
 -- name    : GlobalTheory.IntegralSection.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:50.103704+00:00
 -- url     : https://prove2.me/theorems/bc386b46-c1e4-5a81-ac2a-191c8a4c60c6

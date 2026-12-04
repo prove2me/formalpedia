@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1e.Thm_GlobalTheory_HeckeLevelFree_mem_and_chi
 -- name    : GlobalTheory.HeckeLevelFree.mem_and_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:13.548547+00:00
 -- url     : https://prove2.me/theorems/481edf2c-b343-533e-acdc-d745f12bbcc6

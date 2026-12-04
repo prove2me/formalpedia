@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_73.Thm_GlobalTheory_CharSplit_ne_one_unif_or_unit
 -- name    : GlobalTheory.CharSplit.ne_one_unif_or_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:58:00.590538+00:00
 -- url     : https://prove2.me/theorems/2673b660-a656-5076-87db-f09dee6878ab

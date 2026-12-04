@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_56.Thm_GlobalTheory_Mem_Fld_TorsionSize_exists_algHom_ray
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.exists_algHom_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:59.074288+00:00
 -- url     : https://prove2.me/theorems/32562646-624e-5048-afe5-9fb6b5592dbb

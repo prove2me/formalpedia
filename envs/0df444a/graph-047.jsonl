@@ -12937,29 +12937,29 @@
 {"parent": "ShapleySnowSG_Kernel_StochasticGame", "child": "ShapleySnowSG_Kernel_MatrixGame", "via": ["statement"]}
 {"parent": "SharedControl.approval_prob_eq_one_iff", "child": "SharedControl_Model", "via": ["solution", "statement"]}
 {"parent": "SharedControl.approval_prob_eq_one_iff", "child": "SharedControl_Standing", "via": ["solution", "statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_Feasible", "via": ["statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_Model", "via": ["statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_Ps", "via": ["statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_Standing", "via": ["statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_rbar", "via": ["statement"]}
-{"parent": "SharedControl.proposition_1", "child": "SharedControl_ts", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_Feasible", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_Model", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_Ps", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_S", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_Standing", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_Utilde", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_rbar", "via": ["statement"]}
-{"parent": "SharedControl.proposition_8", "child": "SharedControl_ts", "via": ["statement"]}
-{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Feasible", "via": ["statement"]}
-{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Model", "via": ["statement"]}
-{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Standing", "via": ["statement"]}
-{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_ts", "via": ["statement"]}
-{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Feasible", "via": ["statement"]}
-{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Model", "via": ["statement"]}
-{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Standing", "via": ["statement"]}
-{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_rbar", "via": ["statement"]}
-{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_ts", "via": ["statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_Feasible", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_Model", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_Ps", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_Standing", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_rbar", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_1", "child": "SharedControl_ts", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_Feasible", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_Model", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_Ps", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_S", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_Standing", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_Utilde", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_rbar", "via": ["solution", "statement"]}
+{"parent": "SharedControl.proposition_8", "child": "SharedControl_ts", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Feasible", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Model", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_Standing", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_isLeast", "child": "SharedControl_ts", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Feasible", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Model", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_Standing", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_rbar", "via": ["solution", "statement"]}
+{"parent": "SharedControl.ts_le_iff", "child": "SharedControl_ts", "via": ["solution", "statement"]}
 {"parent": "SharedControl_Feasible", "child": "SharedControl_Model", "via": ["statement"]}
 {"parent": "SharedControl_Ps", "child": "SharedControl_Feasible", "via": ["statement"]}
 {"parent": "SharedControl_Ps", "child": "SharedControl_Model", "via": ["statement"]}
@@ -15839,15 +15839,15 @@
 {"parent": "Sieve_SelbergBounds_defs", "child": "Sieve_Selberg_defs", "via": ["statement"]}
 {"parent": "Sieve_Selberg_defs", "child": "Sieve_AuxResults_defs", "via": ["statement"]}
 {"parent": "Sieve_Selberg_defs", "child": "Sieve_Basic_defs", "via": ["statement"]}
-{"parent": "SigRoute.Supplement.theorem_10", "child": "SigRoute_IsRoutedRun", "via": ["statement"]}
-{"parent": "SigRoute.Supplement.theorem_10", "child": "SigRoute_Supplement_ArmComplete", "via": ["statement"]}
+{"parent": "SigRoute.Supplement.theorem_10", "child": "SigRoute_IsRoutedRun", "via": ["solution", "statement"]}
+{"parent": "SigRoute.Supplement.theorem_10", "child": "SigRoute_Supplement_ArmComplete", "via": ["solution", "statement"]}
 {"parent": "SigRoute.lemma_11_forgery", "child": "SigRoute_ArmSound", "via": ["solution", "statement"]}
 {"parent": "SigRoute.lemma_11_forgery", "child": "SigRoute_IsRoutedRun", "via": ["solution", "statement"]}
 {"parent": "SigRoute.lemma_11_forgery", "child": "SigRoute_SignalSystem", "via": ["solution", "statement"]}
 {"parent": "SigRoute.lemma_11_gating", "child": "SigRoute_SignalSystem", "via": ["solution", "statement"]}
-{"parent": "SigRoute.lemma_13", "child": "SigRoute_ArmSound", "via": ["statement"]}
-{"parent": "SigRoute.lemma_13", "child": "SigRoute_IsProfile", "via": ["statement"]}
-{"parent": "SigRoute.lemma_13", "child": "SigRoute_Qgamma", "via": ["statement"]}
+{"parent": "SigRoute.lemma_13", "child": "SigRoute_ArmSound", "via": ["solution", "statement"]}
+{"parent": "SigRoute.lemma_13", "child": "SigRoute_IsProfile", "via": ["solution", "statement"]}
+{"parent": "SigRoute.lemma_13", "child": "SigRoute_Qgamma", "via": ["solution", "statement"]}
 {"parent": "SigRoute.theorem_14", "child": "SigRoute_ArmSound", "via": ["statement"]}
 {"parent": "SigRoute.theorem_14", "child": "SigRoute_IsProfile", "via": ["statement"]}
 {"parent": "SigRoute.theorem_14", "child": "SigRoute_Qgamma", "via": ["statement"]}
@@ -22219,7 +22219,7 @@
 {"parent": "SkutellaCQP.NoRel.corollary_2_3", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.NoRel.cqp_psd", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.NoRel.lemma_2_2", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
-{"parent": "SkutellaCQP.NoRel.lemma_2_4", "child": "SkutellaCQP_NoRel_Setting", "via": ["statement"]}
+{"parent": "SkutellaCQP.NoRel.lemma_2_4", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.NoRel.lemma_2_8", "child": "SkutellaCQP.NoRel.zqp_eq_zcqp_add", "via": ["solution"]}
 {"parent": "SkutellaCQP.NoRel.lemma_2_8", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
 {"parent": "SkutellaCQP.NoRel.theorem_2_1", "child": "SkutellaCQP_NoRel_Setting", "via": ["solution", "statement"]}
@@ -22281,7 +22281,7 @@
 {"parent": "SliceLinearity.Tests.lemma_6_13", "child": "SliceLinearity_Tests_Transfer", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.lemma_6_14", "child": "SliceLinearity_Tests_ActiveSet", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.lemma_6_9", "child": "SliceLinearity_Tests_BiasedAnalysis", "via": ["statement"]}
-{"parent": "SliceLinearity.Tests.observation_4_6", "child": "SliceLinearity_Tests_FiniteFourier", "via": ["statement"]}
+{"parent": "SliceLinearity.Tests.observation_4_6", "child": "SliceLinearity_Tests_FiniteFourier", "via": ["solution", "statement"]}
 {"parent": "SliceLinearity.Tests.proposition_5_2", "child": "SliceLinearity_Tests_ActiveSet", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.proposition_5_2", "child": "SliceLinearity_Tests_BiasedAnalysis", "via": ["statement"]}
 {"parent": "SliceLinearity.Tests.proposition_6_17", "child": "SliceLinearity_Tests_Pivot", "via": ["statement"]}
@@ -50069,7 +50069,7 @@
 {"parent": "StengelZeroSum.relaxation_least_eq", "child": "StengelZeroSum_Feasible53", "via": ["statement"]}
 {"parent": "StengelZeroSum.relaxation_least_eq", "child": "StengelZeroSum_IsMin58", "via": ["statement"]}
 {"parent": "StengelZeroSum.relaxation_least_eq", "child": "StengelZeroSum_d57", "via": ["statement"]}
-{"parent": "StengelZeroSum.skew_symmetric_value_zero", "child": "ZeroSumLP_DantzigExt_MatrixGame", "via": ["statement"]}
+{"parent": "StengelZeroSum.skew_symmetric_value_zero", "child": "ZeroSumLP_DantzigExt_MatrixGame", "via": ["solution", "statement"]}
 {"parent": "StengelZeroSum.theorem_7", "child": "StengelZeroSum_IsSuitableM", "via": ["solution", "statement"]}
 {"parent": "StengelZeroSum.theorem_7", "child": "StengelZeroSum_bound55", "via": ["solution", "statement"]}
 {"parent": "StengelZeroSum.theorem_8", "child": "StengelZeroSum_DM", "via": ["statement"]}
@@ -54524,7 +54524,7 @@
 {"parent": "StreamColour.lemma_3_2", "child": "StreamColour_Params", "via": ["statement"]}
 {"parent": "StreamColour.lemma_3_2", "child": "StreamColour_Sketch", "via": ["statement"]}
 {"parent": "StreamColour.lemma_3_2", "child": "StreamColour_StreamModel", "via": ["statement"]}
-{"parent": "StreamColour.lemma_3_3", "child": "StreamColour_Certificate", "via": ["statement"]}
+{"parent": "StreamColour.lemma_3_3", "child": "StreamColour_Certificate", "via": ["solution", "statement"]}
 {"parent": "StreamColour.lemma_4_12", "child": "StreamColour_Params", "via": ["statement"]}
 {"parent": "StreamColour.lemma_4_12", "child": "StreamColour_Reduction", "via": ["statement"]}
 {"parent": "StreamColour.lemma_4_12", "child": "StreamColour_SampledPalette", "via": ["statement"]}
@@ -56414,7 +56414,7 @@
 {"parent": "SubcubicBA.PlainPKI.lemma_17", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.lemma_17", "child": "SubcubicBA_PlainPKI_Proofs", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.lemma_20", "child": "SubcubicBA_PlainPKI_Graphs", "via": ["statement"]}
-{"parent": "SubcubicBA.PlainPKI.lemma_7", "child": "SubcubicBA_PlainPKI_Graphs", "via": ["statement"]}
+{"parent": "SubcubicBA.PlainPKI.lemma_7", "child": "SubcubicBA_PlainPKI_Graphs", "via": ["solution", "statement"]}
 {"parent": "SubcubicBA.PlainPKI.lemma_9", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.lemma_9", "child": "SubcubicBA_PlainPKI_Proofs", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.theorem_1", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
@@ -72643,7 +72643,7 @@
 {"parent": "TDApprox.Sampling.delta_lower_bound", "child": "TDApprox_Sampling_Model", "via": ["solution", "statement"]}
 {"parent": "TDApprox.Sampling.exists_p", "child": "TDApprox_Sampling_Model", "via": ["solution", "statement"]}
 {"parent": "TDApprox.Sampling.mean_growth", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
-{"parent": "TDApprox.Sampling.mean_recursion", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
+{"parent": "TDApprox.Sampling.mean_recursion", "child": "TDApprox_Sampling_Model", "via": ["solution", "statement"]}
 {"parent": "TDApprox.Sampling.mean_recursion_instance", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
 {"parent": "TDApprox.Sampling.theorem_3", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
 {"parent": "TDApprox_Sampling_Model", "child": "TDApprox_Conv_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_59.Thm_PositivityTheory_RgUd_TP_Nil_Fib1_exists_PZ
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib1.exists_PZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:15:39.476304+00:00
 -- url     : https://prove2.me/theorems/435970e1-c9bf-5a59-be5e-0c087ef962a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_77.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TranslateRepresentations_GEquiv_th_of_translate
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.TranslateRepresentations.GEquiv.th_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:11.449077+00:00
 -- url     : https://prove2.me/theorems/6f77118e-8128-5492-a1d0-1ef65f800ce5

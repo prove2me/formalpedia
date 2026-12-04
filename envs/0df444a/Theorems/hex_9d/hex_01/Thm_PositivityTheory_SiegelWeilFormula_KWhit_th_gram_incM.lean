@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_01.Thm_PositivityTheory_SiegelWeilFormula_KWhit_th_gram_incM
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.th_gram_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:03.481789+00:00
 -- url     : https://prove2.me/theorems/9d01785f-5a6e-5fec-ac61-b7f2b0f9f344

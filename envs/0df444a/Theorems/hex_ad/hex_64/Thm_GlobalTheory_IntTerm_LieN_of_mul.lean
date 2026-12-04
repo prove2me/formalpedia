@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_64.Thm_GlobalTheory_IntTerm_LieN_of_mul
 -- name    : GlobalTheory.IntTerm.LieN.of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:14.006146+00:00
 -- url     : https://prove2.me/theorems/ad64e0dd-2d94-5ee2-a8f9-c9a7014e686a

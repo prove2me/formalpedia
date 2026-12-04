@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cf.Thm_PositivityTheory_Groth_GrothendieckCommutativity_class_product_irreducible_cast
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.class_product_irreducible_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:11:53.340808+00:00
 -- url     : https://prove2.me/theorems/75cf8b90-c110-5d70-9f63-1a2b73195e48

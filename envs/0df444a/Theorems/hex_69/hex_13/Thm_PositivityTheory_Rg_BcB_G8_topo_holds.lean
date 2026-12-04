@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_13.Thm_PositivityTheory_Rg_BcB_G8_topo_holds
 -- name    : PositivityTheory.Rg.BcB.G8.topo_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:24:55.754992+00:00
 -- url     : https://prove2.me/theorems/69131427-d7e5-5838-b03d-d355aaf492b6

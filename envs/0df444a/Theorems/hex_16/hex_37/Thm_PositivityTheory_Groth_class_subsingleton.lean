@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_37.Thm_PositivityTheory_Groth_class_subsingleton
 -- name    : PositivityTheory.Groth.class_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:39:30.810506+00:00
 -- url     : https://prove2.me/theorems/1637a449-243d-53c3-9bc4-ab11b90f19f5

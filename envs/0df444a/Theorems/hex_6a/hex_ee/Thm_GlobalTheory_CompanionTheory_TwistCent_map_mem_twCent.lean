@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ee.Thm_GlobalTheory_CompanionTheory_TwistCent_map_mem_twCent
 -- name    : GlobalTheory.CompanionTheory.TwistCent.map_mem_twCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:30.867575+00:00
 -- url     : https://prove2.me/theorems/6aee642e-15db-53c4-8174-309d1c3c8a2a

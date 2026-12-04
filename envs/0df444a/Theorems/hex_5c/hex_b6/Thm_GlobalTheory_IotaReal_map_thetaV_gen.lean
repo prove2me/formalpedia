@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b6.Thm_GlobalTheory_IotaReal_map_thetaV_gen
 -- name    : GlobalTheory.IotaReal.map_thetaV_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:33:42.344275+00:00
 -- url     : https://prove2.me/theorems/5cb69353-75ed-5dcc-b66e-f81789d44d0d

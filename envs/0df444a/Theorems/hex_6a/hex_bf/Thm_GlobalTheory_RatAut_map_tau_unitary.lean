@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bf.Thm_GlobalTheory_RatAut_map_tau_unitary
 -- name    : GlobalTheory.RatAut.map_tau_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:47.82848+00:00
 -- url     : https://prove2.me/theorems/6abfe368-8997-58f8-9dc6-5d4bea37f3c1

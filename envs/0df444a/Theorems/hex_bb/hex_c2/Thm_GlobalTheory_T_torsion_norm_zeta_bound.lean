@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c2.Thm_GlobalTheory_T_torsion_norm_zeta_bound
 -- name    : GlobalTheory.T.torsion_norm_zeta_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:28:54.410342+00:00
 -- url     : https://prove2.me/theorems/bbc25b55-dc49-5689-96a9-a8a323b3bff8

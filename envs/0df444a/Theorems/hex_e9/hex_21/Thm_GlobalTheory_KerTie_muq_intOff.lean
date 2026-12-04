@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_21.Thm_GlobalTheory_KerTie_muq_intOff
 -- name    : GlobalTheory.KerTie.muq_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:33:33.407235+00:00
 -- url     : https://prove2.me/theorems/e9216d2d-bce2-5e89-8d91-de05e5a57d4a

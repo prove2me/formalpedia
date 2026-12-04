@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0b.Thm_GlobalTheory_CompanionTheory_BZPairDescend_pair_iterPhi
 -- name    : GlobalTheory.CompanionTheory.BZPairDescend.pair_iterPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:03.935286+00:00
 -- url     : https://prove2.me/theorems/600b0c77-5040-5843-974e-7f0e34f912ff

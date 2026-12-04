@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e4.Thm_GlobalTheory_StableRange_exists_mem_KO
 -- name    : GlobalTheory.StableRange.exists_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:19:45.381598+00:00
 -- url     : https://prove2.me/theorems/0fe472b1-a19c-5428-a62f-56e76c599543

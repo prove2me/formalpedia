@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_28.Thm_GlobalTheory_InertLocFrame_mem_latAtV_iff_xm
 -- name    : GlobalTheory.InertLocFrame.mem_latAtV_iff_xm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:55:03.370862+00:00
 -- url     : https://prove2.me/theorems/e528ab0f-f373-5eeb-a06d-1bc3dd37f301

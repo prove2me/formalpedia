@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c6.Thm_GlobalTheory_InertHeckeLift_tie_label
 -- name    : GlobalTheory.InertHeckeLift.tie_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:04.691477+00:00
 -- url     : https://prove2.me/theorems/6fc6c5d0-7d17-5185-a7b9-803cdce05da5

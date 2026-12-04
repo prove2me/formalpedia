@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d9.Thm_GlobalTheory_TwOrbCent_invT_injective
 -- name    : GlobalTheory.TwOrbCent.invT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:38.823258+00:00
 -- url     : https://prove2.me/theorems/62d9d437-fa9d-5dc0-97f2-fbd7542abff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a9.Thm_GlobalTheory_StdUnn_Conj_matHom_chart_conj
 -- name    : GlobalTheory.StdUnn.Conj.matHom_chart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:00.310004+00:00
 -- url     : https://prove2.me/theorems/bfa9a747-37c3-598d-9bad-0609ca40f785

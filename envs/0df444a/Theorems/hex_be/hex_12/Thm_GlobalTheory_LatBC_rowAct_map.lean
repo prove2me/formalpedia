@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_12.Thm_GlobalTheory_LatBC_rowAct_map
 -- name    : GlobalTheory.LatBC.rowAct_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:10.291805+00:00
 -- url     : https://prove2.me/theorems/be12eba3-efd6-5d25-9a15-2eb3ca6d8cad

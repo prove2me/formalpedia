@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ea.Thm_GlobalTheory_WachRoots_lev_const
 -- name    : GlobalTheory.WachRoots.lev_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:19.79256+00:00
 -- url     : https://prove2.me/theorems/b3ea0b94-3448-5199-aa50-4941d62db047

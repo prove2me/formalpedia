@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d0.Thm_CompanionTheory_Groth_GrothendieckCommutativity_prodIrr_congr
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.prodIrr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:00.93456+00:00
 -- url     : https://prove2.me/theorems/21d02b01-660d-5881-b6ad-215c6225209d

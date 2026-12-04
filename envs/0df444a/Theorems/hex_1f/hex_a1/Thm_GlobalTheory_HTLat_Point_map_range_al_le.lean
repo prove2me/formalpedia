@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a1.Thm_GlobalTheory_HTLat_Point_map_range_al_le
 -- name    : GlobalTheory.HTLat.Point.map_range_al_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:56:07.832598+00:00
 -- url     : https://prove2.me/theorems/1fa19d82-e41c-5e37-b5ad-a5d1712f1720

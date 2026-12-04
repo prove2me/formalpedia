@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3d.Thm_Formalism_L2_AlgTh_xiConn
 -- name    : Formalism.L2.AlgTh.xiConn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:21:07.341599+00:00
 -- url     : https://prove2.me/theorems/103d0ede-31c0-5bb7-b668-0ee271e6209a

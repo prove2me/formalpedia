@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bf.Thm_GlobalTheory_HeisTotal_eq_zero_of_orthogonal_translates
 -- name    : GlobalTheory.HeisTotal.eq_zero_of_orthogonal_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:58.604359+00:00
 -- url     : https://prove2.me/theorems/6abff0c3-2c59-51d3-b0ae-8c10a21306f6

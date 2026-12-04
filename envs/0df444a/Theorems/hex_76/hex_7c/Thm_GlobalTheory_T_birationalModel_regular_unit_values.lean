@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7c.Thm_GlobalTheory_T_birationalModel_regular_unit_values
 -- name    : GlobalTheory.T.birationalModel_regular_unit_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:32.00829+00:00
 -- url     : https://prove2.me/theorems/767cc301-5c60-511a-a2c3-a2393844ccdc

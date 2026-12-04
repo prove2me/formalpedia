@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_17.Thm_GlobalTheory_HolDict_TransvCusp_mul_transv
 -- name    : GlobalTheory.HolDict.TransvCusp.mul_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:01.034567+00:00
 -- url     : https://prove2.me/theorems/1b17c71f-feef-5c66-ab57-532adcf5baac

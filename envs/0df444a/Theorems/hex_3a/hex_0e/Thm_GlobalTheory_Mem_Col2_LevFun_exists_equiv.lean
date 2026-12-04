@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0e.Thm_GlobalTheory_Mem_Col2_LevFun_exists_equiv
 -- name    : GlobalTheory.Mem.Col2.LevFun.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:23.627797+00:00
 -- url     : https://prove2.me/theorems/3a0e787e-c6c7-5eac-9d17-b5febf4ed684

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_17.Thm_PositivityTheory_RgHe_SM_dense_sm
 -- name    : PositivityTheory.RgHe.SM.dense_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:28:48.045952+00:00
 -- url     : https://prove2.me/theorems/7517ee03-bf3e-5fa4-90ff-9003b6910599

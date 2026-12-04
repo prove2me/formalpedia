@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_50.Thm_UpperTheory_ConvolutionTheory_G2_realSigned
 -- name    : UpperTheory.ConvolutionTheory.G2.realSigned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:29.931314+00:00
 -- url     : https://prove2.me/theorems/30506c16-6217-5958-8ac0-11b7889def23

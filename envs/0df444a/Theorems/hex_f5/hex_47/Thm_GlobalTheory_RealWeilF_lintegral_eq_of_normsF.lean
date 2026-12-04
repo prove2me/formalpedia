@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_47.Thm_GlobalTheory_RealWeilF_lintegral_eq_of_normsF
 -- name    : GlobalTheory.RealWeilF.lintegral_eq_of_normsF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:46.904135+00:00
 -- url     : https://prove2.me/theorems/f547580f-593c-508c-a9f8-885afb40c6de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a6.Thm_GlobalTheory_HSNef_gdeg_pull_model
 -- name    : GlobalTheory.HSNef.gdeg_pull_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:55:17.390484+00:00
 -- url     : https://prove2.me/theorems/9ca60574-f472-5c1f-b4f4-c2e69e028764

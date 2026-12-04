@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_62.Thm_GlobalTheory_T_doubledBasisSkewColumnMatrix_gram_inverse
 -- name    : GlobalTheory.T.doubledBasisSkewColumnMatrix_gram_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:32.71553+00:00
 -- url     : https://prove2.me/theorems/a662af00-b978-5232-bf6b-a60738e6786c

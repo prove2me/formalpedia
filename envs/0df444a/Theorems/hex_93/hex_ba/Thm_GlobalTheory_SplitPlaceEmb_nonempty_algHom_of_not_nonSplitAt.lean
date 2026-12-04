@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ba.Thm_GlobalTheory_SplitPlaceEmb_nonempty_algHom_of_not_nonSplitAt
 -- name    : GlobalTheory.SplitPlaceEmb.nonempty_algHom_of_not_nonSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:11:52.078141+00:00
 -- url     : https://prove2.me/theorems/93ba0d95-7be2-52e6-91c4-7c158f390d39

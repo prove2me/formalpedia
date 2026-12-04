@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ce.Thm_GlobalTheory_ProjFin_finrank_app_eq_residueDegree
 -- name    : GlobalTheory.ProjFin.finrank_app_eq_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:10.89749+00:00
 -- url     : https://prove2.me/theorems/e4cef3ff-be90-54bc-886b-cfca1ed5ed2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_38.Thm_GlobalTheory_T_addGroupFG_lineBundleSections_arithmeticVariety
 -- name    : GlobalTheory.T.addGroupFG_lineBundleSections_arithmeticVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:59.808688+00:00
 -- url     : https://prove2.me/theorems/9d38588b-cc0c-5729-9d71-d3ce71a8e924

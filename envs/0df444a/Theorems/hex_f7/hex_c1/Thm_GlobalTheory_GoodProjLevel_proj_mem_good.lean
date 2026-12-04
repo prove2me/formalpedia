@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c1.Thm_GlobalTheory_GoodProjLevel_proj_mem_good
 -- name    : GlobalTheory.GoodProjLevel.proj_mem_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:25:11.206528+00:00
 -- url     : https://prove2.me/theorems/f7c1aedb-d1d4-58f8-ab1e-2b6bf0726d50

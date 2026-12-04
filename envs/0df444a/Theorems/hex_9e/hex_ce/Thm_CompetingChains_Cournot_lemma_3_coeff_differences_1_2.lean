@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ce.Thm_CompetingChains_Cournot_lemma_3_coeff_differences_1_2
 -- name    : CompetingChains.Cournot.lemma_3_coeff_differences_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:25:33.893978+00:00
 -- url     : https://prove2.me/theorems/9ecedf13-bdb6-40c4-8fbc-082b9cb3163c

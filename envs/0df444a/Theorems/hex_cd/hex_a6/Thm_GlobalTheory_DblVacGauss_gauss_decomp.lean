@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a6.Thm_GlobalTheory_DblVacGauss_gauss_decomp
 -- name    : GlobalTheory.DblVacGauss.gauss_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:17:05.219403+00:00
 -- url     : https://prove2.me/theorems/cda69819-40d7-5f5c-9053-e26e2bc884e5

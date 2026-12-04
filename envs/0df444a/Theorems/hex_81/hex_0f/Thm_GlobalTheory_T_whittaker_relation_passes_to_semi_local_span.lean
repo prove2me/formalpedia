@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0f.Thm_GlobalTheory_T_whittaker_relation_passes_to_semi_local_span
 -- name    : GlobalTheory.T.whittaker_relation_passes_to_semi_local_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:42:14.265858+00:00
 -- url     : https://prove2.me/theorems/810fd7f8-21d5-550c-9ffe-67571a8529ef

@@ -20628,11 +20628,11 @@
 {"parent": "AdditiveConvexity.sensitivity_preserved", "child": "AdditiveConvexity_SlopeLEInCoord", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity.sensitivity_preserved", "child": "AdditiveConvexity_chainDomain", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity.sensitivity_preserved", "child": "AdditiveConvexity_transformSet", "via": ["solution", "statement"]}
-{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_IncreasingInCoord", "via": ["statement"]}
-{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_IsAdditivelyConvexOn", "via": ["statement"]}
-{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_SlopeLEInCoord", "via": ["statement"]}
-{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_chainDomain", "via": ["statement"]}
-{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_transformSet", "via": ["statement"]}
+{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_IncreasingInCoord", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_IsAdditivelyConvexOn", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_SlopeLEInCoord", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_chainDomain", "via": ["solution", "statement"]}
+{"parent": "AdditiveConvexity.theorem_1", "child": "AdditiveConvexity_transformSet", "via": ["solution", "statement"]}
 {"parent": "AdditiveConvexity_serialSet", "child": "AdditiveConvexity_chainDomain", "via": ["statement"]}
 {"parent": "AdditiveConvexity_transformSet", "child": "AdditiveConvexity_chainDomain", "via": ["statement"]}
 {"parent": "AdelicDock.exists_eq_unipotent_mul_diagZ_mul_of_mem_localLevelOne_pow_of_valued_bottomRow_le", "child": "AdelicDock_LocalEmbedding", "via": ["solution", "statement"]}
@@ -20931,21 +20931,21 @@
 {"parent": "AdvanceSellDistress.step1_low_spot_price", "child": "AdvanceSellDistress_Model", "via": ["statement"]}
 {"parent": "AdvanceSellDistress_ClosedForms", "child": "AdvanceSellDistress_Model", "via": ["statement"]}
 {"parent": "AdversarialBandit", "child": "BanditPolicy", "via": ["statement"]}
-{"parent": "AdviceBonus.claim_32", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.eq_36", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_1", "child": "AdviceBonus_Advisor", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_1", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_2", "child": "AdviceBonus_Equilibrium", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_2", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_3", "child": "AdviceBonus_Equilibrium", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_3", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_ClosedForms", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_Equilibrium", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.lemma_5", "child": "AdviceBonus_Model", "via": ["statement"]}
-{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_ClosedForms", "via": ["statement"]}
-{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_Equilibrium", "via": ["statement"]}
-{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_Model", "via": ["statement"]}
+{"parent": "AdviceBonus.claim_32", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.eq_36", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_1", "child": "AdviceBonus_Advisor", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_1", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_2", "child": "AdviceBonus_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_2", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_3", "child": "AdviceBonus_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_3", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_4", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.lemma_5", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_Equilibrium", "via": ["solution", "statement"]}
+{"parent": "AdviceBonus.proposition_2", "child": "AdviceBonus_Model", "via": ["solution", "statement"]}
 {"parent": "AdviceBonus_Advisor", "child": "AdviceBonus_Model", "via": ["statement"]}
 {"parent": "AdviceBonus_ClosedForms", "child": "AdviceBonus_Model", "via": ["statement"]}
 {"parent": "AdviceBonus_Equilibrium", "child": "AdviceBonus_Model", "via": ["statement"]}

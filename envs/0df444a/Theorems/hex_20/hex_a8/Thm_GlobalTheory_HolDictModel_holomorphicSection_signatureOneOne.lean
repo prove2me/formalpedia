@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a8.Thm_GlobalTheory_HolDictModel_holomorphicSection_signatureOneOne
 -- name    : GlobalTheory.HolDictModel.holomorphicSection_signatureOneOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:43.594923+00:00
 -- url     : https://prove2.me/theorems/20a8d6d6-e532-502e-a347-102a9984916b

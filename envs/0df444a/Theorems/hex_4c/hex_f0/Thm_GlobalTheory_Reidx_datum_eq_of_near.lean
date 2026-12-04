@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f0.Thm_GlobalTheory_Reidx_datum_eq_of_near
 -- name    : GlobalTheory.Reidx.datum_eq_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:52:36.018577+00:00
 -- url     : https://prove2.me/theorems/4cf06bdf-417c-5e73-96ec-a3cddce69ce2

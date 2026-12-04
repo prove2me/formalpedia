@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_81.Thm_L22EigEst_claim_3_3
 -- name    : L22EigEst.claim_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:20:28.463208+00:00
 -- url     : https://prove2.me/theorems/e281f85b-95f0-4b86-ab70-21f4b050e265

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_66.Thm_GlobalTheory_LeviCut_GridIntProof_intOn_divAdj
 -- name    : GlobalTheory.LeviCut.GridIntProof.intOn_divAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:18.250558+00:00
 -- url     : https://prove2.me/theorems/6b663143-9fb7-5091-aaef-0f8fb7d0e130

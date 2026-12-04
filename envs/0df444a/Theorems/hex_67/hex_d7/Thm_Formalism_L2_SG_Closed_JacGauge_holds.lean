@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d7.Thm_Formalism_L2_SG_Closed_JacGauge_holds
 -- name    : Formalism.L2.SG.Closed.JacGauge_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:42.774362+00:00
 -- url     : https://prove2.me/theorems/67d79fa8-57db-55d0-97f2-0ddae7c33b0d

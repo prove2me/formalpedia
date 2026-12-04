@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c4.Thm_P2M_period_ring_base_BaseB__C_dist_35686eb24ed7
 -- name    : P2M_period_ring_base_BaseB__C_dist_35686eb24ed7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:31.182479+00:00
 -- url     : https://prove2.me/theorems/c7c4acd7-df74-5325-8383-a1be782b6003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_65.Thm_GlobalTheory_TwLat_Unimod_invT_mem_iff
 -- name    : GlobalTheory.TwLat.Unimod.invT_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:30:22.162724+00:00
 -- url     : https://prove2.me/theorems/3d654cf3-1b11-5fb3-a147-5ff25b4b20d9

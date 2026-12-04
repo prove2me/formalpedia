@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_19.Thm_GlobalTheory_HeightDefinite_Generic_pn_continuous
 -- name    : GlobalTheory.HeightDefinite.Generic.pn_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:53.812141+00:00
 -- url     : https://prove2.me/theorems/58197cc8-bdc1-507b-a195-ab5e08312889

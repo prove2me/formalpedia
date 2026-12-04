@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_db.Thm_FunctorialResolution_EmbeddedResolution_isBlowupAlongIdealSheaf_strictTransformSubschemeLift
 -- name    : FunctorialResolution.EmbeddedResolution.isBlowupAlongIdealSheaf_strictTransformSubschemeLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:51:54.848241+00:00
 -- url     : https://prove2.me/theorems/72dbc3d2-7641-5977-887d-b088051b17f5

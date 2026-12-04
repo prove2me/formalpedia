@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1d.Thm_GlobalTheory_IotaLocA_gsmul_q
 -- name    : GlobalTheory.IotaLocA.gsmul_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:53.868002+00:00
 -- url     : https://prove2.me/theorems/ae1d33c3-55e9-55c7-967d-07c028822640

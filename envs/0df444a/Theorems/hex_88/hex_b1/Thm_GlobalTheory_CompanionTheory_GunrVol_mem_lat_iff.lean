@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b1.Thm_GlobalTheory_CompanionTheory_GunrVol_mem_lat_iff
 -- name    : GlobalTheory.CompanionTheory.GunrVol.mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:51.269183+00:00
 -- url     : https://prove2.me/theorems/88b14129-970f-50cc-a295-87aa46c279f6

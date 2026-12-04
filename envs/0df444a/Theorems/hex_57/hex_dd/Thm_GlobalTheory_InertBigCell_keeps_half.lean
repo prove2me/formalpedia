@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_dd.Thm_GlobalTheory_InertBigCell_keeps_half
 -- name    : GlobalTheory.InertBigCell.keeps_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:48:59.090587+00:00
 -- url     : https://prove2.me/theorems/57dd6967-0d80-5058-9ad1-bedf28fefb30

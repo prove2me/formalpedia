@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_45.Thm_GlobalTheory_Mem_Col2_MetricTie_nfAll_lamT
 -- name    : GlobalTheory.Mem.Col2.MetricTie.nfAll_lamT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:40:19.299644+00:00
 -- url     : https://prove2.me/theorems/1745cf74-4ebf-5822-8909-5973d67d382f

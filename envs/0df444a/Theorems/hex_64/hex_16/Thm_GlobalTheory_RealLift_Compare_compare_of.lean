@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_16.Thm_GlobalTheory_RealLift_Compare_compare_of
 -- name    : GlobalTheory.RealLift.Compare.compare_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:07:27.150899+00:00
 -- url     : https://prove2.me/theorems/64163232-8905-5388-8973-cbc099adc5b1

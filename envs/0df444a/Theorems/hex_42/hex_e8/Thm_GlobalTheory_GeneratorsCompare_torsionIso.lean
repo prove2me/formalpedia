@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e8.Thm_GlobalTheory_GeneratorsCompare_torsionIso
 -- name    : GlobalTheory.GeneratorsCompare.torsionIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:36.935522+00:00
 -- url     : https://prove2.me/theorems/42e814cc-bd4e-5ed2-a7c2-dfd9b0891ce3

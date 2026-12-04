@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_90.Thm_LLROPI_Shamir_lemma_2_4
 -- name    : LLROPI.Shamir.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T03:33:52.02578+00:00
 -- url     : https://prove2.me/theorems/b590ab0a-6262-4678-87f4-5dd97336314f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8e.Thm_Formalism_L2_SG_Pf_LocOrbCut_orbitDecomposition_of_integrand
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.orbitDecomposition_of_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:26:44.917487+00:00
 -- url     : https://prove2.me/theorems/e78e1efb-8896-5a37-827a-38f1759317b2

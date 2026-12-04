@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ad.Thm_GlobalTheory_GenMass_Norms_sqrt_norm_eq
 -- name    : GlobalTheory.GenMass.Norms.sqrt_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:30.488933+00:00
 -- url     : https://prove2.me/theorems/63ad7c8f-d985-5ed8-a240-bedc565d424a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_29.Thm_Formalism_L2_SG_Pf_TupOrb_orb_eq
 -- name    : Formalism.L2.SG.Pf.TupOrb.orb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:13:46.923278+00:00
 -- url     : https://prove2.me/theorems/c02915ee-adab-5796-bd48-27535c2da79d

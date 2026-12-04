@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d7.Thm_GlobalTheory_IntTerm_LiesAt_mul
 -- name    : GlobalTheory.IntTerm.LiesAt.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T14:22:02.687247+00:00
 -- url     : https://prove2.me/theorems/b3d7d832-e783-54b9-92ee-0d81f32a0e8e

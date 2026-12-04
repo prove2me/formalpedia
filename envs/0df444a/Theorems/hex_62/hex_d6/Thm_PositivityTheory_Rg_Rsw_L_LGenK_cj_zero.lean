@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d6.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cj_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:49.746003+00:00
 -- url     : https://prove2.me/theorems/62d670a5-4a6a-5e3a-ad70-a30633b0c422

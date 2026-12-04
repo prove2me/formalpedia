@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_16.Thm_GlobalTheory_KerT_UK_exists_lift
 -- name    : GlobalTheory.KerT.UK.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:29.667259+00:00
 -- url     : https://prove2.me/theorems/89168999-8ae4-55e9-98bc-8f7031119ef9

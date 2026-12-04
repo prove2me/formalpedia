@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_22.Thm_Formalism_L2_SG_Pf_Coef_wtL_count
 -- name    : Formalism.L2.SG.Pf.Coef.wtL_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:42.990628+00:00
 -- url     : https://prove2.me/theorems/4f22f196-0c0a-551e-bdd2-84b0d883ebdc

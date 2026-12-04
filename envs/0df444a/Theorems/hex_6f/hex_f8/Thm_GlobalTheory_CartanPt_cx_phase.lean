@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f8.Thm_GlobalTheory_CartanPt_cx_phase
 -- name    : GlobalTheory.CartanPt.cx_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:56:02.384833+00:00
 -- url     : https://prove2.me/theorems/6ff8184d-1b0b-550b-9011-e4d71960caa6

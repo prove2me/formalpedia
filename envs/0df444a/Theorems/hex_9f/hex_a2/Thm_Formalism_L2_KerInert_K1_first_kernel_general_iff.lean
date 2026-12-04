@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a2.Thm_Formalism_L2_KerInert_K1_first_kernel_general_iff
 -- name    : Formalism.L2.KerInert.K1.first_kernel_general_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:41:19.111316+00:00
 -- url     : https://prove2.me/theorems/9fa21f0f-12d3-5165-8c74-16bd796e862d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4c.Thm_GlobalTheory_InertBigCell_iotaW_adelic_place
 -- name    : GlobalTheory.InertBigCell.iotaW_adelic_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:26:33.06362+00:00
 -- url     : https://prove2.me/theorems/f64c1fb8-7cf2-5f64-a0f7-50951a267bb2

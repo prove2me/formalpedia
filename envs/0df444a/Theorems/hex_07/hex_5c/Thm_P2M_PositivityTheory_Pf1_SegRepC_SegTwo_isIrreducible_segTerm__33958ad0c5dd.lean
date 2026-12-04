@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5c.Thm_P2M_PositivityTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTerm__33958ad0c5dd
 -- name    : P2M_PositivityTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTerm__33958ad0c5dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:10:19.045786+00:00
 -- url     : https://prove2.me/theorems/075c3cea-65ce-5cdf-8bb8-a6ccab5e3f35

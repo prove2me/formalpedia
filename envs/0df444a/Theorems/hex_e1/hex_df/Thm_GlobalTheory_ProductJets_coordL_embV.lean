@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_df.Thm_GlobalTheory_ProductJets_coordL_embV
 -- name    : GlobalTheory.ProductJets.coordL_embV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:03.887319+00:00
 -- url     : https://prove2.me/theorems/e1df209d-1126-5df2-8170-f28456c3f398

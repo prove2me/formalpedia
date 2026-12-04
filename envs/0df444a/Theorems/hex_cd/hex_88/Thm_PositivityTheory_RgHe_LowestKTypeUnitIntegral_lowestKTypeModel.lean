@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_88.Thm_PositivityTheory_RgHe_LowestKTypeUnitIntegral_lowestKTypeModel
 -- name    : PositivityTheory.RgHe.LowestKTypeUnitIntegral.lowestKTypeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:35.762844+00:00
 -- url     : https://prove2.me/theorems/cd888665-d0cc-5437-9a9c-88a61bf34ca4

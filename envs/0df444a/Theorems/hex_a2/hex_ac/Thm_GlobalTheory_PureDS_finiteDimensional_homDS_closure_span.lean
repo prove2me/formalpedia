@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ac.Thm_GlobalTheory_PureDS_finiteDimensional_homDS_closure_span
 -- name    : GlobalTheory.PureDS.finiteDimensional_homDS_closure_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:20.124493+00:00
 -- url     : https://prove2.me/theorems/a2ac3743-bcb1-5d27-b68d-0fcbf78b476e

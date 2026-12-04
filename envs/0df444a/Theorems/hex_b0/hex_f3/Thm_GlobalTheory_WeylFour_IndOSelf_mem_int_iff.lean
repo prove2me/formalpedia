@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f3.Thm_GlobalTheory_WeylFour_IndOSelf_mem_int_iff
 -- name    : GlobalTheory.WeylFour.IndOSelf.mem_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:24.065071+00:00
 -- url     : https://prove2.me/theorems/b0f3f748-25e9-5388-9cd1-e67b357fe7a8

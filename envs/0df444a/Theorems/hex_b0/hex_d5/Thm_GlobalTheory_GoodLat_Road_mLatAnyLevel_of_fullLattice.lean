@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d5.Thm_GlobalTheory_GoodLat_Road_mLatAnyLevel_of_fullLattice
 -- name    : GlobalTheory.GoodLat.Road.mLatAnyLevel_of_fullLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:01:29.517984+00:00
 -- url     : https://prove2.me/theorems/b0d5f97f-7d6a-5ddd-8516-604396f64943

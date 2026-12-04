@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f7.Thm_GlobalTheory_ReadingEquivGood_phiC_eq
 -- name    : GlobalTheory.ReadingEquivGood.phiC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:58.273138+00:00
 -- url     : https://prove2.me/theorems/e9f741f6-1df9-50fd-b7e3-b149ca6f0be7

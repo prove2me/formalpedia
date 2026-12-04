@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a1.Thm_GlobalTheory_T_gridPath_cut_at_square_swap_route
 -- name    : GlobalTheory.T.gridPath_cut_at_square_swap_route
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:21:30.122105+00:00
 -- url     : https://prove2.me/theorems/c4a1c845-866d-59ed-9408-3bc49dcc680f

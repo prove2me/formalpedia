@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1b.Thm_GlobalTheory_IsoTypScalar_isoTyp_scalar
 -- name    : GlobalTheory.IsoTypScalar.isoTyp_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:45.424498+00:00
 -- url     : https://prove2.me/theorems/c11b26c7-d013-506a-b89b-68d1a0221422

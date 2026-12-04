@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f6.Thm_PositivityTheory_SiegelWeilFormula_Ald_YFA_eps_eq
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.YFA.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:36.161846+00:00
 -- url     : https://prove2.me/theorems/62f68c1c-79e7-529a-9c8c-2835c3f87f63

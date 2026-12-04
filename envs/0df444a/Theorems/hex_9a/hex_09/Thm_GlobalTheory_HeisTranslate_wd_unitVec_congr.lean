@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_09.Thm_GlobalTheory_HeisTranslate_wd_unitVec_congr
 -- name    : GlobalTheory.HeisTranslate.wd_unitVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:38:00.718136+00:00
 -- url     : https://prove2.me/theorems/9a09c109-2459-53f8-9ea0-16178bf02920

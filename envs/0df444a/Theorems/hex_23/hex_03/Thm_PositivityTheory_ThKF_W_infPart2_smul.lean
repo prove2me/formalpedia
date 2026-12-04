@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_03.Thm_PositivityTheory_ThKF_W_infPart2_smul
 -- name    : PositivityTheory.ThKF.W.infPart2_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:54.167353+00:00
 -- url     : https://prove2.me/theorems/23031a23-c698-59ca-b6be-8d91c5e0eb05

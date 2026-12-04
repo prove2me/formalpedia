@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cf.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_lc_indicator
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.lc_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:15:24.145303+00:00
 -- url     : https://prove2.me/theorems/61cf7db9-26e4-5926-be9e-2bbfcc8490ba

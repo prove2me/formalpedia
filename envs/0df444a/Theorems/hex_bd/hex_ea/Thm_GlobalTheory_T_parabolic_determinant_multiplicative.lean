@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ea.Thm_GlobalTheory_T_parabolic_determinant_multiplicative
 -- name    : GlobalTheory.T.parabolic_determinant_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:16:37.582616+00:00
 -- url     : https://prove2.me/theorems/bdeaf095-451a-5028-92dd-b70a5ff9681e

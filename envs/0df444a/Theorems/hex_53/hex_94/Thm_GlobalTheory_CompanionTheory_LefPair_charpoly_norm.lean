@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_94.Thm_GlobalTheory_CompanionTheory_LefPair_charpoly_norm
 -- name    : GlobalTheory.CompanionTheory.LefPair.charpoly_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:38:18.151619+00:00
 -- url     : https://prove2.me/theorems/5394bb02-4cc5-5b24-bc40-f016395127c3

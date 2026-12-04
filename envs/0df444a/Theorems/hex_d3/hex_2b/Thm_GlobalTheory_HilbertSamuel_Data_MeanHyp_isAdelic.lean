@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2b.Thm_GlobalTheory_HilbertSamuel_Data_MeanHyp_isAdelic
 -- name    : GlobalTheory.HilbertSamuel.Data.MeanHyp.isAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:23.704204+00:00
 -- url     : https://prove2.me/theorems/d32b96b6-aedd-5e95-9b42-f91c50116a7d

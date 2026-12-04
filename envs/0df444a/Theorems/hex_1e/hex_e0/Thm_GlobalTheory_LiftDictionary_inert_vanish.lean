@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e0.Thm_GlobalTheory_LiftDictionary_inert_vanish
 -- name    : GlobalTheory.LiftDictionary.inert_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:26:11.862316+00:00
 -- url     : https://prove2.me/theorems/1ee03e30-0772-5d38-98dc-8c6bf9cdcf9f

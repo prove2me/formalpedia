@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_GlobalTheory_HyodoFE_finrank_finite_le_exponential_add
 -- name    : GlobalTheory.HyodoFE.finrank_finite_le_exponential_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:45.409483+00:00
 -- url     : https://prove2.me/theorems/ba4d053a-6c88-50bb-851c-fc0a97174cc2

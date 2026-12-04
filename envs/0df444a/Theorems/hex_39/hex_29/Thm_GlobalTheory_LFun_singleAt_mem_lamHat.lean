@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_29.Thm_GlobalTheory_LFun_singleAt_mem_lamHat
 -- name    : GlobalTheory.LFun.singleAt_mem_lamHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:03:51.890546+00:00
 -- url     : https://prove2.me/theorems/392938aa-ceb3-535f-b149-44a9950f37c3

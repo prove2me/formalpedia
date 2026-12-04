@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_92.Thm_GlobalTheory_T_canonical_segments_reverse_ordered
 -- name    : GlobalTheory.T.canonical_segments_reverse_ordered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:31.139573+00:00
 -- url     : https://prove2.me/theorems/47929bbe-c72d-5ea8-a569-af3c03324516

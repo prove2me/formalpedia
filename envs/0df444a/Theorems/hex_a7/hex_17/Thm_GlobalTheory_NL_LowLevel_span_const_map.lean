@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_17.Thm_GlobalTheory_NL_LowLevel_span_const_map
 -- name    : GlobalTheory.NL.LowLevel.span_const_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:54:33.977042+00:00
 -- url     : https://prove2.me/theorems/a717da29-eb5e-5b29-a07f-8c321e0ccef5

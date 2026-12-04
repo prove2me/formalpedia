@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f0.Thm_GlobalTheory_T_residueTwistFactor_eq_unit_mul_flat_fourier
 -- name    : GlobalTheory.T.residueTwistFactor_eq_unit_mul_flat_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:08:50.294026+00:00
 -- url     : https://prove2.me/theorems/1cf05597-a287-5b45-af66-f8f5c89ae1bb

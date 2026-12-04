@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_LocRelIndex_main
 -- name    : GlobalTheory.LocRelIndex.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:38:49.662536+00:00
 -- url     : https://prove2.me/theorems/725dce5b-6c72-59b4-b753-03dcbabc19d0

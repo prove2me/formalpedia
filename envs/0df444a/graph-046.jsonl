@@ -26385,8 +26385,8 @@
 {"parent": "ReferencePricing.Myopic.lemma1_myopicPrice_monotone", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.lemma1_myopicPrice_monotone", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.lemma1_myopicPrice_monotone", "child": "ReferencePricing_Myopic_optPrice", "via": ["solution"]}
-{"parent": "ReferencePricing.Myopic.myopicPricePath_monotone", "child": "ReferencePricing_Myopic_Assumptions", "via": ["statement"]}
-{"parent": "ReferencePricing.Myopic.myopicPricePath_monotone", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["statement"]}
+{"parent": "ReferencePricing.Myopic.myopicPricePath_monotone", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.Myopic.myopicPricePath_monotone", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopicPrice_le_optPrice", "child": "ReferencePricing.Myopic.remark2_value_monotone", "via": ["solution"]}
 {"parent": "ReferencePricing.Myopic.myopicPrice_le_optPrice", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopicPrice_le_optPrice", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
@@ -26394,9 +26394,9 @@
 {"parent": "ReferencePricing.Myopic.myopic_steady_state_unique", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopic_steady_state_unique", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.myopic_steady_state_unique", "child": "ReferencePricing_Myopic_optPrice", "via": ["solution"]}
-{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_Assumptions", "via": ["statement"]}
-{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["statement"]}
-{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_optPrice", "via": ["statement"]}
+{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_Assumptions", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["solution", "statement"]}
+{"parent": "ReferencePricing.Myopic.myopic_underprices_along_paths", "child": "ReferencePricing_Myopic_optPrice", "via": ["solution", "statement"]}
 {"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_Assumptions", "via": ["statement"]}
 {"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_myopicPrice", "via": ["statement"]}
 {"parent": "ReferencePricing.Myopic.proposition1_myopic_vs_strategic", "child": "ReferencePricing_Myopic_optPrice", "via": ["statement"]}
@@ -28312,7 +28312,7 @@
 {"parent": "RegretMatching.Approach.exists_invariant_vector", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.support_negOrthant", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.theorem_A", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
-{"parent": "RegretMatching.Main.lemma_M4", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
+{"parent": "RegretMatching.Main.lemma_M4", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Main.lemma_M7", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
 {"parent": "RegretMatching.Main.main_theorem", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
 {"parent": "RegretMatching.Main.piMat_stochastic_diag_pos", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
@@ -28753,7 +28753,7 @@
 {"parent": "RelationalReciprocity.Dynamics.deviation_effort", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.final_period_comparison", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.kkt_monotone", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
-{"parent": "RelationalReciprocity.Dynamics.lemma_1", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
+{"parent": "RelationalReciprocity.Dynamics.lemma_1", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_2_existence", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_3", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_4", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
@@ -35015,7 +35015,7 @@
 {"parent": "RevShareCoord.Single.profit_split", "child": "RevShareCoord_Single_Model", "via": ["solution", "statement"]}
 {"parent": "RevShareCoord.Single.retailer_first_order", "child": "RevShareCoord_Single_Model", "via": ["solution", "statement"]}
 {"parent": "RevShareCoord.Single.revenue_sharing_coordinates", "child": "RevShareCoord_Single_Model", "via": ["solution", "statement"]}
-{"parent": "RevShareCoord.Wholesale.alpha_closed_forms", "child": "RevShareCoord_Wholesale_Model", "via": ["statement"]}
+{"parent": "RevShareCoord.Wholesale.alpha_closed_forms", "child": "RevShareCoord_Wholesale_Model", "via": ["solution", "statement"]}
 {"parent": "RevShareCoord.Wholesale.alpha_family_efficiency", "child": "RevShareCoord_Wholesale_Model", "via": ["solution", "statement"]}
 {"parent": "RevShareCoord.Wholesale.coordination_gain", "child": "RevShareCoord_Wholesale_Model", "via": ["statement"]}
 {"parent": "RevShareCoord.Wholesale.efficiency_formula_monotone", "child": "RevShareCoord_Wholesale_Model", "via": ["statement"]}
@@ -35210,19 +35210,19 @@
 {"parent": "RevenueOrdered_UDPmin_Reduction", "child": "RevenueOrdered_UDPmin_Pricing", "via": ["statement"]}
 {"parent": "ReverseLogisticsNEBS.corollary_1", "child": "ReverseLogisticsNEBS_Sched", "via": ["solution", "statement"]}
 {"parent": "ReverseLogisticsNEBS.eq_41", "child": "ReverseLogisticsNEBS_nebsE", "via": ["solution", "statement"]}
-{"parent": "ReverseLogisticsNEBS.lemma_1", "child": "ReverseLogisticsNEBS_fPlus", "via": ["statement"]}
+{"parent": "ReverseLogisticsNEBS.lemma_1", "child": "ReverseLogisticsNEBS_fPlus", "via": ["solution", "statement"]}
 {"parent": "ReverseLogisticsNEBS.proposition_1", "child": "ReverseLogisticsNEBS_Inst", "via": ["solution", "statement"]}
-{"parent": "ReverseLogisticsNEBS.proposition_2", "child": "ReverseLogisticsNEBS_Inst", "via": ["statement"]}
+{"parent": "ReverseLogisticsNEBS.proposition_2", "child": "ReverseLogisticsNEBS_Inst", "via": ["solution", "statement"]}
 {"parent": "ReverseLogisticsNEBS.theorem_1", "child": "ReverseLogisticsNEBS_Inst", "via": ["solution", "statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_2", "child": "ReverseLogisticsNEBS_Sched", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_3", "child": "ReverseLogisticsNEBS_Sched", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_3", "child": "ReverseLogisticsNEBS_comps", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_Sched", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_comps", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_nebsE", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_5", "child": "ReverseLogisticsNEBS_comps", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_8", "child": "ReverseLogisticsNEBS_IsOptimalInfinite", "via": ["statement"]}
-{"parent": "ReverseLogisticsNEBS.theorem_8", "child": "ReverseLogisticsNEBS_nebsE", "via": ["statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_2", "child": "ReverseLogisticsNEBS_Sched", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_3", "child": "ReverseLogisticsNEBS_Sched", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_3", "child": "ReverseLogisticsNEBS_comps", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_Sched", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_comps", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_4", "child": "ReverseLogisticsNEBS_nebsE", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_5", "child": "ReverseLogisticsNEBS_comps", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_8", "child": "ReverseLogisticsNEBS_IsOptimalInfinite", "via": ["solution", "statement"]}
+{"parent": "ReverseLogisticsNEBS.theorem_8", "child": "ReverseLogisticsNEBS_nebsE", "via": ["solution", "statement"]}
 {"parent": "ReverseLogisticsNEBS_Inst", "child": "ReverseLogisticsNEBS_Model", "via": ["statement"]}
 {"parent": "ReverseLogisticsNEBS_IsOptimalInfinite", "child": "ReverseLogisticsNEBS_Sched", "via": ["statement"]}
 {"parent": "ReverseLogisticsNEBS_IsOptimalInfinite", "child": "ReverseLogisticsNEBS_nebsE", "via": ["statement"]}
@@ -44776,7 +44776,7 @@
 {"parent": "SDCA.AlmostSmooth.lemma_3", "child": "SDCA_AlmostSmooth_Model", "via": ["statement"]}
 {"parent": "SDCA.AlmostSmooth.lemma_3", "child": "SDCA_Lipschitz_conj", "via": ["solution"]}
 {"parent": "SDCA.AlmostSmooth.lemma_5", "child": "SDCA_AlmostSmooth_Model", "via": ["statement"]}
-{"parent": "SDCA.AlmostSmooth.lemma_6", "child": "SDCA_AlmostSmooth_Model", "via": ["statement"]}
+{"parent": "SDCA.AlmostSmooth.lemma_6", "child": "SDCA_AlmostSmooth_Model", "via": ["solution", "statement"]}
 {"parent": "SDCA.AlmostSmooth.proposition_1", "child": "SDCA_AlmostSmooth_Model", "via": ["solution", "statement"]}
 {"parent": "SDCA.AlmostSmooth.theorem_5", "child": "SAGA_Convex_sagaRun", "via": ["statement"]}
 {"parent": "SDCA.AlmostSmooth.theorem_5", "child": "SDCA_AlmostSmooth_Model", "via": ["statement"]}

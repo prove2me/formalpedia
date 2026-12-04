@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2e.Thm_GlobalTheory_JoinArrows_exists_weil_rowArrow
 -- name    : GlobalTheory.JoinArrows.exists_weil_rowArrow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:36.205279+00:00
 -- url     : https://prove2.me/theorems/572ef9b2-fb03-5008-8865-ccfc7685eda3

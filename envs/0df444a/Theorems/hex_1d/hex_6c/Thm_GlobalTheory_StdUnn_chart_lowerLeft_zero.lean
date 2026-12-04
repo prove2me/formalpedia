@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6c.Thm_GlobalTheory_StdUnn_chart_lowerLeft_zero
 -- name    : GlobalTheory.StdUnn.chart_lowerLeft_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:34.266421+00:00
 -- url     : https://prove2.me/theorems/1d6c4afb-6bb4-5810-91ca-9bfd074b01dc

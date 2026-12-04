@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f2.Thm_CompanionTheory_Groth_GrothendieckCommutativity_occursTimes_contra
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.occursTimes_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:11.759953+00:00
 -- url     : https://prove2.me/theorems/74f220ba-9faf-5815-b21b-773b5c1b6e36

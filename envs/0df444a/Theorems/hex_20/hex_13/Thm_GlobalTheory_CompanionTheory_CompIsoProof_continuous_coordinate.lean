@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_13.Thm_GlobalTheory_CompanionTheory_CompIsoProof_continuous_coordinate
 -- name    : GlobalTheory.CompanionTheory.CompIsoProof.continuous_coordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:37:10.418602+00:00
 -- url     : https://prove2.me/theorems/2013c4c6-0c4d-58bc-ab47-dd12251e8d1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ae.Thm_GlobalTheory_IntTerm_LieN_of_isom
 -- name    : GlobalTheory.IntTerm.LieN.of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:12.981484+00:00
 -- url     : https://prove2.me/theorems/9baefefd-573b-5832-b306-a0a28d4363af

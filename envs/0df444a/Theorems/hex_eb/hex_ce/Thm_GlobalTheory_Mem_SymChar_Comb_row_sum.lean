@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ce.Thm_GlobalTheory_Mem_SymChar_Comb_row_sum
 -- name    : GlobalTheory.Mem.SymChar.Comb.row_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:37.870296+00:00
 -- url     : https://prove2.me/theorems/ebcec5c2-36ff-59fd-bbc6-afa9e647618f

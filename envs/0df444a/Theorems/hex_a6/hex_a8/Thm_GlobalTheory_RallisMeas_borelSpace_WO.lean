@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a8.Thm_GlobalTheory_RallisMeas_borelSpace_WO
 -- name    : GlobalTheory.RallisMeas.borelSpace_WO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:30.12166+00:00
 -- url     : https://prove2.me/theorems/a6a8d1a0-e943-5c38-8291-d88794a8a2ae

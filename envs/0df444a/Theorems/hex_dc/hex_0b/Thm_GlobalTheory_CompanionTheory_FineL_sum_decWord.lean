@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0b.Thm_GlobalTheory_CompanionTheory_FineL_sum_decWord
 -- name    : GlobalTheory.CompanionTheory.FineL.sum_decWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:40:24.463478+00:00
 -- url     : https://prove2.me/theorems/dc0b60fe-60a8-5bb8-a861-c29dab175376

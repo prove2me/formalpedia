@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5c.Thm_GlobalTheory_Katz_map_cob_swap_pull
 -- name    : GlobalTheory.Katz.map_cob_swap_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:09.401492+00:00
 -- url     : https://prove2.me/theorems/e35cc10b-4b6d-5fe1-95e0-d9b85db5e37b

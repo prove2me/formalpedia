@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ae.Thm_GlobalTheory_KerWt_sharp_vector_formula
 -- name    : GlobalTheory.KerWt.sharp_vector_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.14083+00:00
 -- url     : https://prove2.me/theorems/58ae7c00-b976-5d33-9168-569fc527f5f1

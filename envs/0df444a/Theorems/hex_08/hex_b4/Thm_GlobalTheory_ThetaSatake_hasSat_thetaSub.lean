@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b4.Thm_GlobalTheory_ThetaSatake_hasSat_thetaSub
 -- name    : GlobalTheory.ThetaSatake.hasSat_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:48.318421+00:00
 -- url     : https://prove2.me/theorems/08b4965a-37c0-54be-9e24-2b3585cb4d95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ea.Thm_PositivityTheory_Rg_Sw_Glob_hasTemperateGrowth_evalPoly
 -- name    : PositivityTheory.Rg.Sw.Glob.hasTemperateGrowth_evalPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:45.839891+00:00
 -- url     : https://prove2.me/theorems/00ea6556-7b6a-5a37-a70c-43942ea578a2

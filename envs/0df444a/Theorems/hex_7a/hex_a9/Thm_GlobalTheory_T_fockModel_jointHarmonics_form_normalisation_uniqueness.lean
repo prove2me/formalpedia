@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_GlobalTheory_T_fockModel_jointHarmonics_form_normalisation_uniqueness
 -- name    : GlobalTheory.T.fockModel_jointHarmonics_form_normalisation_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:45:31.629639+00:00
 -- url     : https://prove2.me/theorems/7aa9bb10-75a6-598d-b8f4-32f57aafb2da

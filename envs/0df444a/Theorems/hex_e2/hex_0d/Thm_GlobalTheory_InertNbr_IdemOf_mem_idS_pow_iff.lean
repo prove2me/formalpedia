@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0d.Thm_GlobalTheory_InertNbr_IdemOf_mem_idS_pow_iff
 -- name    : GlobalTheory.InertNbr.IdemOf.mem_idS_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:43:44.33404+00:00
 -- url     : https://prove2.me/theorems/e20dee26-848c-512a-b763-90734cde8c28

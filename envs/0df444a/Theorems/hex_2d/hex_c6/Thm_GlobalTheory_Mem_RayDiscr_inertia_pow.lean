@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c6.Thm_GlobalTheory_Mem_RayDiscr_inertia_pow
 -- name    : GlobalTheory.Mem.RayDiscr.inertia_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:57.164592+00:00
 -- url     : https://prove2.me/theorems/2dc66bf1-6089-5dab-8afb-a048ecc835e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4d.Thm_PositivityTheory_Groth_class_congr_equiv
 -- name    : PositivityTheory.Groth.class_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:17.852556+00:00
 -- url     : https://prove2.me/theorems/6e4d2299-f34d-5eef-8d65-acebceaef823

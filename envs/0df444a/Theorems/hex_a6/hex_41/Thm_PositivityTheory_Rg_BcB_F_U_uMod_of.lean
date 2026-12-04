@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_41.Thm_PositivityTheory_Rg_BcB_F_U_uMod_of
 -- name    : PositivityTheory.Rg.BcB.F.U.uMod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:59.784598+00:00
 -- url     : https://prove2.me/theorems/a64140f3-6a99-5171-a257-58e0f3494289

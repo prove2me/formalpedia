@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_34.Thm_GlobalTheory_InertLocFrame_HomW_homW
 -- name    : GlobalTheory.InertLocFrame.HomW.homW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:50:35.078777+00:00
 -- url     : https://prove2.me/theorems/4034ff1e-1083-5349-9d71-d0b7916b9e26

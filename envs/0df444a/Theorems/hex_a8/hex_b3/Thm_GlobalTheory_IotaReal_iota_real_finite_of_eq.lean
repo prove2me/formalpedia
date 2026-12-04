@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b3.Thm_GlobalTheory_IotaReal_iota_real_finite_of_eq
 -- name    : GlobalTheory.IotaReal.iota_real_finite_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:11.255311+00:00
 -- url     : https://prove2.me/theorems/a8b3be03-0a45-5730-afa9-024306542b31

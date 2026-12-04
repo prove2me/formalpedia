@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9b.Thm_GlobalTheory_ProductJets_AlgLe_mul
 -- name    : GlobalTheory.ProductJets.AlgLe.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:25.983433+00:00
 -- url     : https://prove2.me/theorems/de9b743c-28c4-58df-b9b4-c3b8fccb2d06

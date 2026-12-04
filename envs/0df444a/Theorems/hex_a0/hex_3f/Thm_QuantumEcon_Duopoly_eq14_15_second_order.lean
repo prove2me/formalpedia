@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3f.Thm_QuantumEcon_Duopoly_eq14_15_second_order
 -- name    : QuantumEcon.Duopoly.eq14_15_second_order
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T09:41:56.7689+00:00
 -- url     : https://prove2.me/theorems/a03f0675-846f-48a4-999b-42fc6022f1c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ca.Thm_GlobalTheory_CoreHt_RowsRange_nuRow_zero_le_three_mul
 -- name    : GlobalTheory.CoreHt.RowsRange.nuRow_zero_le_three_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:10.19361+00:00
 -- url     : https://prove2.me/theorems/6ccaa64b-4210-5fbd-910f-f0452dbf4b84

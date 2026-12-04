@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_42.Thm_GlobalTheory_T_mem_integralForms_of_rational_and_local_spans
 -- name    : GlobalTheory.T.mem_integralForms_of_rational_and_local_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:47:47.999893+00:00
 -- url     : https://prove2.me/theorems/11426836-7144-5464-bd66-8d6d3995bd65

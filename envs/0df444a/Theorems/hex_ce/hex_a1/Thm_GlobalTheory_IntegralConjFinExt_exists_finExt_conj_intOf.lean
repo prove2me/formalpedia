@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a1.Thm_GlobalTheory_IntegralConjFinExt_exists_finExt_conj_intOf
 -- name    : GlobalTheory.IntegralConjFinExt.exists_finExt_conj_intOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:45.866358+00:00
 -- url     : https://prove2.me/theorems/cea1d7bd-73f7-5d04-a337-73154f55931d

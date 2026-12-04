@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0f.Thm_GlobalTheory_KeyTest_exists_keyIn_rule_eq_discriminant
 -- name    : GlobalTheory.KeyTest.exists_keyIn_rule_eq_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:44.394655+00:00
 -- url     : https://prove2.me/theorems/110f2e6c-acdf-503d-9050-73b528a3ac76

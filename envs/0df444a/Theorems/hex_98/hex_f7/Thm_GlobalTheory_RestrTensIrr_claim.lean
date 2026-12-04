@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_RestrTensIrr_claim
 -- name    : GlobalTheory.RestrTensIrr.claim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:31.33952+00:00
 -- url     : https://prove2.me/theorems/98f7f01d-8274-5243-be92-aaae81f5e6cd

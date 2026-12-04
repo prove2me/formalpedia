@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_90.Thm_GlobalTheory_UnramDoublingProof_qpow_mul_inv_mul_qpow_eq
 -- name    : GlobalTheory.UnramDoublingProof.qpow_mul_inv_mul_qpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:09.287521+00:00
 -- url     : https://prove2.me/theorems/5c903aa4-1ef9-5813-8c28-97a538c5b727

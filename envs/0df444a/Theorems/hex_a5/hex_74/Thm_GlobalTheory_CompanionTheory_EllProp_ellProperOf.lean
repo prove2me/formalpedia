@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_74.Thm_GlobalTheory_CompanionTheory_EllProp_ellProperOf
 -- name    : GlobalTheory.CompanionTheory.EllProp.ellProperOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:37:02.278705+00:00
 -- url     : https://prove2.me/theorems/a5744ecd-7734-5140-92d6-4f4b98fa9cce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_32.Thm_P2M_ChowFormHeightComparison__CF_C_map_notMem_f96d155ae7e8
 -- name    : P2M_ChowFormHeightComparison__CF_C_map_notMem_f96d155ae7e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:30.028379+00:00
 -- url     : https://prove2.me/theorems/d332b3c5-14bf-5781-8070-ca9401772c43

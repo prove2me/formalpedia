@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c7.Thm_P2M_period_ring_base_base___mul_d1f2a908af59
 -- name    : P2M_period_ring_base_base___mul_d1f2a908af59
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:58.002718+00:00
 -- url     : https://prove2.me/theorems/30c7609b-5c4d-566a-9bce-ebf04d453e52

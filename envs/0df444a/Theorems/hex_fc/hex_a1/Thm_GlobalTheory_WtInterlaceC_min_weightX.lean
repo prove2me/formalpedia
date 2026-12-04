@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a1.Thm_GlobalTheory_WtInterlaceC_min_weightX
 -- name    : GlobalTheory.WtInterlaceC.min_weightX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:21.023271+00:00
 -- url     : https://prove2.me/theorems/fca1ede5-05d3-5572-bbf2-88f65f8e0866

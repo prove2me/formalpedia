@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_8b.Thm_GlobalTheory_KFiniteDetermined_restrInj
 -- name    : GlobalTheory.KFiniteDetermined.restrInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:51.339591+00:00
 -- url     : https://prove2.me/theorems/968bf330-f93d-556b-80f3-4e2261a18d4d

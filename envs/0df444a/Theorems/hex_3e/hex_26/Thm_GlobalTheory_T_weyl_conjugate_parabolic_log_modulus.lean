@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_26.Thm_GlobalTheory_T_weyl_conjugate_parabolic_log_modulus
 -- name    : GlobalTheory.T.weyl_conjugate_parabolic_log_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:05:43.206347+00:00
 -- url     : https://prove2.me/theorems/3e263b62-76b0-5db7-9901-1fcf843066c2

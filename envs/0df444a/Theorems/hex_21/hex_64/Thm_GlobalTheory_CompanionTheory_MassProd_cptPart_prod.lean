@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_GlobalTheory_CompanionTheory_MassProd_cptPart_prod
 -- name    : GlobalTheory.CompanionTheory.MassProd.cptPart_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:49.690537+00:00
 -- url     : https://prove2.me/theorems/21641e94-5ae9-54f4-a271-6a7031b8c55d

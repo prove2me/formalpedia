@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9e.Thm_PositivityTheory_Groth_mulR_zero_right
 -- name    : PositivityTheory.Groth.mulR_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:07.722777+00:00
 -- url     : https://prove2.me/theorems/df9ed467-7e26-555f-9b75-32c630e21136

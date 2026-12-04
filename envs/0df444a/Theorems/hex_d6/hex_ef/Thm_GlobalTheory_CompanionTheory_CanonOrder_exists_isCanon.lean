@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ef.Thm_GlobalTheory_CompanionTheory_CanonOrder_exists_isCanon
 -- name    : GlobalTheory.CompanionTheory.CanonOrder.exists_isCanon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:29.634856+00:00
 -- url     : https://prove2.me/theorems/d6efbbf6-3289-5b6c-934c-c2058d6dba20

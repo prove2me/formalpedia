@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_04.Thm_GlobalTheory_T_inert_unitary_coset_symmetry_hecke_even
 -- name    : GlobalTheory.T.inert_unitary_coset_symmetry_hecke_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:51:29.763321+00:00
 -- url     : https://prove2.me/theorems/d20411e2-56b5-549e-8567-d668a4a8b88d

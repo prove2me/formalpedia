@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8a.Thm_NearlyOptimalListLabeling_lemma19
 -- name    : NearlyOptimalListLabeling.lemma19
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T21:45:09.48481+00:00
 -- url     : https://prove2.me/theorems/f18ac0e2-3299-5ae1-bcf9-564213d9100f

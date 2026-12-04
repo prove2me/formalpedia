@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ad.Thm_GlobalTheory_Mem_Col2_TwAtStd_chrQ_top
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.chrQ_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:40:58.074523+00:00
 -- url     : https://prove2.me/theorems/61ad2581-788f-5427-ab39-445af059f664

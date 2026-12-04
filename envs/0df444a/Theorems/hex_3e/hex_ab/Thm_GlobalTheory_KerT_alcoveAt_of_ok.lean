@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ab.Thm_GlobalTheory_KerT_alcoveAt_of_ok
 -- name    : GlobalTheory.KerT.alcoveAt_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:30:06.061257+00:00
 -- url     : https://prove2.me/theorems/3eab11df-7bb6-598d-9c95-1f3db42a1e3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2f.Thm_GlobalTheory_InertBigCell_gl_map_one_eq
 -- name    : GlobalTheory.InertBigCell.gl_map_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:45:09.032428+00:00
 -- url     : https://prove2.me/theorems/502fda4c-131c-5645-b3ea-b0159de4a679

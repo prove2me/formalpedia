@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c7.Thm_Formalism_L2_SG_Pf_AllRowsPCount_res_Ep_coeff
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.res_Ep_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:47.671575+00:00
 -- url     : https://prove2.me/theorems/58c78ede-0a18-564a-96e7-da94aa558846

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_01.Thm_GlobalTheory_CompanionTheory_GGPS_ggps_bound
 -- name    : GlobalTheory.CompanionTheory.GGPS.ggps_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:17.020147+00:00
 -- url     : https://prove2.me/theorems/48013dc6-91fb-5711-bbf8-116bbac6e15b

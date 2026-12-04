@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_19.Thm_GlobalTheory_CompanionTheory_GoodHerm_isOpen_Rv
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.isOpen_Rv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:31.812285+00:00
 -- url     : https://prove2.me/theorems/5319423f-0f25-5462-9188-d6b4820cbe88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b4.Thm_GlobalTheory_CompanionTheory_RgHeA_CoefHS_inner_toLp
 -- name    : GlobalTheory.CompanionTheory.RgHeA.CoefHS.inner_toLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:32.909796+00:00
 -- url     : https://prove2.me/theorems/acb4c2b5-4eb8-5451-83cb-4c9942d8c25a

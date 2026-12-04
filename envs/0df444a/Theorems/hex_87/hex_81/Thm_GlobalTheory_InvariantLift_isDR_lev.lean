@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_81.Thm_GlobalTheory_InvariantLift_isDR_lev
 -- name    : GlobalTheory.InvariantLift.isDR_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:31.797246+00:00
 -- url     : https://prove2.me/theorems/87810ed0-302b-5837-b2b2-b64ff88c5b24

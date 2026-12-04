@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fa.Thm_Formalism_L2_SG_Pf_AllRowsPCount_ES_cyl_pA
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.ES_cyl_pA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:23.808475+00:00
 -- url     : https://prove2.me/theorems/7dfa29fb-71f8-51ca-bf14-7eac718c199f

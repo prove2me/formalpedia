@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_InertBigCell_iotaW_conjW
 -- name    : GlobalTheory.InertBigCell.iotaW_conjW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:46:04.233464+00:00
 -- url     : https://prove2.me/theorems/86d21ebc-90ea-55f7-b285-cff2324c19c4

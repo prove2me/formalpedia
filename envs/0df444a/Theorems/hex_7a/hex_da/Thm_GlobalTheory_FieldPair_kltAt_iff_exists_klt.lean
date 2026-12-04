@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_da.Thm_GlobalTheory_FieldPair_kltAt_iff_exists_klt
 -- name    : GlobalTheory.FieldPair.kltAt_iff_exists_klt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:55.364107+00:00
 -- url     : https://prove2.me/theorems/7ada0cb6-ab97-5983-9864-6ccb4171412a

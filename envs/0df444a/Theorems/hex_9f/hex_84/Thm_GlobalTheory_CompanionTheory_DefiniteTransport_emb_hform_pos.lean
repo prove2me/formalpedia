@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_84.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_emb_hform_pos
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.emb_hform_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:59.730859+00:00
 -- url     : https://prove2.me/theorems/9f84aca0-026e-5e4b-9280-fcf7a3acde5d

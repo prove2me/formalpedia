@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_65.Thm_GlobalTheory_SmallFInF_isOpen_cosetM
 -- name    : GlobalTheory.SmallFInF.isOpen_cosetM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:38.996685+00:00
 -- url     : https://prove2.me/theorems/7e658887-05b9-5d84-a408-9e22271532b9

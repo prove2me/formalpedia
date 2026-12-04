@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c2.Thm_GlobalTheory_CompanionTheory_CFin_Tri_inv_neg_tri
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.inv_neg_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:19:34.534328+00:00
 -- url     : https://prove2.me/theorems/2ec2a0c0-20c5-5041-afe5-5a2143e9f357

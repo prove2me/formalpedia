@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7e.Thm_GlobalTheory_CompanionTheory_TorCent_finite_torsion_centralizer
 -- name    : GlobalTheory.CompanionTheory.TorCent.finite_torsion_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:01:33.398078+00:00
 -- url     : https://prove2.me/theorems/1a7ed62b-0206-5bd9-9c6c-211cc98a7f69

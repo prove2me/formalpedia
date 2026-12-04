@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_GlobalTheory_Mem_Col2_RatMove_glEquiv_symm_apply
 -- name    : GlobalTheory.Mem.Col2.RatMove.glEquiv_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:39.206252+00:00
 -- url     : https://prove2.me/theorems/87baf387-983b-59a8-9763-78ae9771a72a

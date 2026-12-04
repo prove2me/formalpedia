@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c4.Thm_GlobalTheory_FormDict_RecTLaws_e_recT
 -- name    : GlobalTheory.FormDict.RecTLaws.e_recT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:36.327948+00:00
 -- url     : https://prove2.me/theorems/c4c4922c-5ba4-52d3-b3db-d82524f599a9

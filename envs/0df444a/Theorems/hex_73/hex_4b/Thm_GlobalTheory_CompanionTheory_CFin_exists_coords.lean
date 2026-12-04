@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4b.Thm_GlobalTheory_CompanionTheory_CFin_exists_coords
 -- name    : GlobalTheory.CompanionTheory.CFin.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:40.410103+00:00
 -- url     : https://prove2.me/theorems/734bd6fb-2e20-54cb-ba5a-2cf32114e267

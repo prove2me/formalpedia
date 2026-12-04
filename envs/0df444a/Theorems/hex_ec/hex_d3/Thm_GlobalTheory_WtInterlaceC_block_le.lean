@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d3.Thm_GlobalTheory_WtInterlaceC_block_le
 -- name    : GlobalTheory.WtInterlaceC.block_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:20.428092+00:00
 -- url     : https://prove2.me/theorems/ecd3c923-ec6c-58d5-a149-c10e2f9c8e64

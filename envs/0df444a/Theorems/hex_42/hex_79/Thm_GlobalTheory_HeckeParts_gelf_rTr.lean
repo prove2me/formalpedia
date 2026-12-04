@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_79.Thm_GlobalTheory_HeckeParts_gelf_rTr
 -- name    : GlobalTheory.HeckeParts.gelf_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:13.938692+00:00
 -- url     : https://prove2.me/theorems/4279875c-f439-50c7-ae1b-df75d35ea7fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_79.Thm_GlobalTheory_RealUnipFrame_mem_span_image_mulVec
 -- name    : GlobalTheory.RealUnipFrame.mem_span_image_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:41.551696+00:00
 -- url     : https://prove2.me/theorems/50795677-e71e-50b0-a6b9-2a76c2a15ced

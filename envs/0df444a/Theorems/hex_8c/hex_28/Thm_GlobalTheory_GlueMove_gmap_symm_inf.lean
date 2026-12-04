@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_28.Thm_GlobalTheory_GlueMove_gmap_symm_inf
 -- name    : GlobalTheory.GlueMove.gmap_symm_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:36:51.396665+00:00
 -- url     : https://prove2.me/theorems/8c28f5eb-eed2-51fa-ade3-7cd4a6f9feb0

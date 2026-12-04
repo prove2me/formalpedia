@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e8.Thm_GlobalTheory_T_unitaryAdelicHeight_blockDiagonalEmbedding_le_mul
 -- name    : GlobalTheory.T.unitaryAdelicHeight_blockDiagonalEmbedding_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:04:14.891596+00:00
 -- url     : https://prove2.me/theorems/75e87a0f-3be1-5595-8091-28101efdc2b9

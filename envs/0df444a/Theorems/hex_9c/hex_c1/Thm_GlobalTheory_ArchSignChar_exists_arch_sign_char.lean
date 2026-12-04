@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c1.Thm_GlobalTheory_ArchSignChar_exists_arch_sign_char
 -- name    : GlobalTheory.ArchSignChar.exists_arch_sign_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:04:33.083081+00:00
 -- url     : https://prove2.me/theorems/9cc14349-bf73-5a9a-ba69-3af2da8456a9

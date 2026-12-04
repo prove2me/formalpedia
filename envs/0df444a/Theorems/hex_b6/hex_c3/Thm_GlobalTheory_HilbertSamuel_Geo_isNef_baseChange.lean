@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c3.Thm_GlobalTheory_HilbertSamuel_Geo_isNef_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Geo.isNef_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:28.0785+00:00
 -- url     : https://prove2.me/theorems/b6c30858-2f4c-56c0-9b8c-c00264a2f4d4

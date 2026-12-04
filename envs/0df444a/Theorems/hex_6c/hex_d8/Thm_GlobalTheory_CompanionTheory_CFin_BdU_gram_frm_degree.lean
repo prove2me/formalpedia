@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d8.Thm_GlobalTheory_CompanionTheory_CFin_BdU_gram_frm_degree
 -- name    : GlobalTheory.CompanionTheory.CFin.BdU.gram_frm_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:50.544081+00:00
 -- url     : https://prove2.me/theorems/6cd8b9ba-3bd4-510d-90bb-b7fc4a00e58c

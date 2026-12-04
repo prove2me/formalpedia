@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_80.Thm_GlobalTheory_ArchRec_HighTie_wt_iff
 -- name    : GlobalTheory.ArchRec.HighTie.wt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:04.076588+00:00
 -- url     : https://prove2.me/theorems/2a807fdf-2d34-565c-a89e-2136f7048718

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3f.Thm_GlobalTheory_CBGal_Model_not_slightlyReg_of_not_hasInfChar
 -- name    : GlobalTheory.CBGal.Model.not_slightlyReg_of_not_hasInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:42.483321+00:00
 -- url     : https://prove2.me/theorems/f63f4e67-44ed-539f-8af9-75ddda0cecdd

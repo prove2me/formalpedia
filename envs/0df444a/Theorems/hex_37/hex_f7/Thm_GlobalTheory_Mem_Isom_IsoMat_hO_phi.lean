@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f7.Thm_GlobalTheory_Mem_Isom_IsoMat_hO_phi
 -- name    : GlobalTheory.Mem.Isom.IsoMat.hO_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:13.334484+00:00
 -- url     : https://prove2.me/theorems/37f7f868-c5e2-5261-8635-3bc4595f947d

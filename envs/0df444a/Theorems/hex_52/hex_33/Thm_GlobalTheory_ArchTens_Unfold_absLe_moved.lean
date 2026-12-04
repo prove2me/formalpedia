@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_33.Thm_GlobalTheory_ArchTens_Unfold_absLe_moved
 -- name    : GlobalTheory.ArchTens.Unfold.absLe_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:35:41.739352+00:00
 -- url     : https://prove2.me/theorems/52335f6f-452d-5e39-adef-eaeb4968be40

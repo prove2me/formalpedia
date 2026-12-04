@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_GlobalTheory_StdUnn_rat_Tm_mulVec_mem_diagSub_iff
 -- name    : GlobalTheory.StdUnn.rat_Tm_mulVec_mem_diagSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:08:07.244462+00:00
 -- url     : https://prove2.me/theorems/c7dbd227-538f-5a21-b835-5d3803af3b33

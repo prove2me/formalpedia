@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ff.Thm_GlobalTheory_T_multiplicity_power_formula
 -- name    : GlobalTheory.T.multiplicity_power_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:39.584517+00:00
 -- url     : https://prove2.me/theorems/4dffbaf5-5d08-5c59-aeeb-b2f43043ae79

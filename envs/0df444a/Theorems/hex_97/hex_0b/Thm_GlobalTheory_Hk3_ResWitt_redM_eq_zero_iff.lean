@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0b.Thm_GlobalTheory_Hk3_ResWitt_redM_eq_zero_iff
 -- name    : GlobalTheory.Hk3.ResWitt.redM_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:15.073047+00:00
 -- url     : https://prove2.me/theorems/970b5099-41d5-5b09-9832-0901d22ffa5f

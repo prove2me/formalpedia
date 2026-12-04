@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e6.Thm_CompanionTheory_WaveGrid_EqShift_shiftAtR_full
 -- name    : CompanionTheory.WaveGrid.EqShift.shiftAtR_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:27:23.523514+00:00
 -- url     : https://prove2.me/theorems/aae64ecb-1c16-54e5-9dc8-cfb313846e85

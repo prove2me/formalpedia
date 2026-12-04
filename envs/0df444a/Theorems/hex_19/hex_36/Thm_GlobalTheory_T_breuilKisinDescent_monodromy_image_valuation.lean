@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_36.Thm_GlobalTheory_T_breuilKisinDescent_monodromy_image_valuation
 -- name    : GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:31:21.378677+00:00
 -- url     : https://prove2.me/theorems/19369bd0-c488-4bd9-ab8f-7a8208b0aeb7

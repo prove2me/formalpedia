@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_df.Thm_GlobalTheory_KeyFormulaCompare_det_ne_zero
 -- name    : GlobalTheory.KeyFormulaCompare.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:36.784352+00:00
 -- url     : https://prove2.me/theorems/f5df3794-7606-557d-90df-c2f8a86d301a

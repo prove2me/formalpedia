@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c3.Thm_GlobalTheory_DefiniteEnd_invOp_one
 -- name    : GlobalTheory.DefiniteEnd.invOp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:02.889506+00:00
 -- url     : https://prove2.me/theorems/99c3e955-e10d-58aa-a7d9-fe44e01e7d5c

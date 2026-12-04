@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_57.Thm_FunctorialResolution_EmbeddedResolution_hasSmoothCoordCodim_affineSpaceInrEmbedding
 -- name    : FunctorialResolution.EmbeddedResolution.hasSmoothCoordCodim_affineSpaceInrEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:15:12.622785+00:00
 -- url     : https://prove2.me/theorems/2257c8cf-92e2-5551-91d2-f3eab0bc15a5

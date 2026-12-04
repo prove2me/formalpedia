@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fc.Thm_GlobalTheory_CompanionTheory_CuspTransfer_eq_one_of_mul_mem_splitFd
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.eq_one_of_mul_mem_splitFd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:26.819996+00:00
 -- url     : https://prove2.me/theorems/22fc7035-9940-524f-bd99-3f41237eebc7

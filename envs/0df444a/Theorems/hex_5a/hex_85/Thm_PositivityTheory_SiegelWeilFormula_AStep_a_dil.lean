@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_85.Thm_PositivityTheory_SiegelWeilFormula_AStep_a_dil
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.a_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:25:34.12595+00:00
 -- url     : https://prove2.me/theorems/5a855bdc-1537-5215-a8e7-0bb92c2a957c

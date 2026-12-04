@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c1.Thm_PositivityTheory_ThKF_W_mixedSpaceVecPairAsAdeles_add
 -- name    : PositivityTheory.ThKF.W.mixedSpaceVecPairAsAdeles_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:32.569116+00:00
 -- url     : https://prove2.me/theorems/1cc103fb-c8a9-57a9-bc88-a837a510fdb4

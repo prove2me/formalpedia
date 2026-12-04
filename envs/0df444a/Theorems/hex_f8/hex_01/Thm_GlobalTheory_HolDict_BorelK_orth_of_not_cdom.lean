@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_01.Thm_GlobalTheory_HolDict_BorelK_orth_of_not_cdom
 -- name    : GlobalTheory.HolDict.BorelK.orth_of_not_cdom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:56.068433+00:00
 -- url     : https://prove2.me/theorems/f8019499-008b-51e8-9435-9bc579f707c2

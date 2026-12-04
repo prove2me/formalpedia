@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ee.Thm_GlobalTheory_ChainOnto_stabLoc_isParamFun_frameLat
 -- name    : GlobalTheory.ChainOnto.stabLoc_isParamFun_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:27.984745+00:00
 -- url     : https://prove2.me/theorems/cceed17b-ad23-5895-b479-6c67baf18a39

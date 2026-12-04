@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fc.Thm_GlobalTheory_ThetaDens_WeilCompact_dRho_om
 -- name    : GlobalTheory.ThetaDens.WeilCompact.dRho_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:12:49.957635+00:00
 -- url     : https://prove2.me/theorems/0bfc7909-42e4-5c81-88b7-fab5e7004fc2

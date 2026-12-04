@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2a.Thm_GlobalTheory_WeylFour_IndOSelf_indO_mem_SB
 -- name    : GlobalTheory.WeylFour.IndOSelf.indO_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:26.410276+00:00
 -- url     : https://prove2.me/theorems/e92af3f9-e095-5a80-8bab-08796bf943a7

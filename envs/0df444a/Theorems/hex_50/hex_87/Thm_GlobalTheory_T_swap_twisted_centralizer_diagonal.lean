@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_GlobalTheory_T_swap_twisted_centralizer_diagonal
 -- name    : GlobalTheory.T.swap_twisted_centralizer_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:35.879638+00:00
 -- url     : https://prove2.me/theorems/5087a3cc-b9b1-5dbe-94cc-0a1ee967b7d0

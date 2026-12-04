@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_20.Thm_PositivityTheory_RgUd_Form_U_Eig_exists_eigen_of_subquot
 -- name    : PositivityTheory.RgUd.Form.U.Eig.exists_eigen_of_subquot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:12.324107+00:00
 -- url     : https://prove2.me/theorems/642016f8-fd86-5079-9e34-45dd7d821ceb

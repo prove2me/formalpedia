@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e6.Thm_GlobalTheory_CompanionTheory_EllProp_orbit_preimage_eq
 -- name    : GlobalTheory.CompanionTheory.EllProp.orbit_preimage_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:37:03.24448+00:00
 -- url     : https://prove2.me/theorems/8be649d7-53c7-5497-a79e-2ca9786cab4f

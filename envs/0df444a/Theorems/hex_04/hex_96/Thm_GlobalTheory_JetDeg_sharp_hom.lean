@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_96.Thm_GlobalTheory_JetDeg_sharp_hom
 -- name    : GlobalTheory.JetDeg.sharp_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:54:24.36415+00:00
 -- url     : https://prove2.me/theorems/0496fdd7-2371-5320-bb4a-e2a40cfd0010

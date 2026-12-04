@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_02.Thm_Formalism_L2_Ker_kerStdAmb
 -- name    : Formalism.L2.Ker.kerStdAmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:30:06.84558+00:00
 -- url     : https://prove2.me/theorems/15026c9c-8f5f-5ade-8d88-3c981774b541

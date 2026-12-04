@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_GlobalTheory_LFCompare_scalar_eq_of_diag
 -- name    : GlobalTheory.LFCompare.scalar_eq_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:14.606597+00:00
 -- url     : https://prove2.me/theorems/29a04ec8-836c-549e-ad87-4e16f610115a

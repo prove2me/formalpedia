@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_46.Thm_GlobalTheory_ProlongConj_mem_primeBelow
 -- name    : GlobalTheory.ProlongConj.mem_primeBelow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:09.348108+00:00
 -- url     : https://prove2.me/theorems/a9467cd6-bec7-532e-9731-f42d42bb1e21

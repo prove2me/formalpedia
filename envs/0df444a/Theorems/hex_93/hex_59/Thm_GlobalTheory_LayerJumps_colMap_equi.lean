@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_59.Thm_GlobalTheory_LayerJumps_colMap_equi
 -- name    : GlobalTheory.LayerJumps.colMap_equi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:38:55.748153+00:00
 -- url     : https://prove2.me/theorems/93599372-7678-56e4-b813-d64141d17037

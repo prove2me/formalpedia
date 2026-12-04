@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_33.Thm_GlobalTheory_T_nontrivial_character_uniformizer_or_unit
 -- name    : GlobalTheory.T.nontrivial_character_uniformizer_or_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:29:47.501226+00:00
 -- url     : https://prove2.me/theorems/4e330263-12c7-5c2c-a33f-01ff6be1bac1

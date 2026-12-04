@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_37.Thm_GlobalTheory_RowLevIndex_firstDiagonalBlock_of_diagonal_embedding
 -- name    : GlobalTheory.RowLevIndex.firstDiagonalBlock_of_diagonal_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:35.6625+00:00
 -- url     : https://prove2.me/theorems/f337452b-ebfb-5d03-bc55-c328cf75c985

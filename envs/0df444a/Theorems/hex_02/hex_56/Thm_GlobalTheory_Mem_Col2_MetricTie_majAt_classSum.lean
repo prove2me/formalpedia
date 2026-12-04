@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_56.Thm_GlobalTheory_Mem_Col2_MetricTie_majAt_classSum
 -- name    : GlobalTheory.Mem.Col2.MetricTie.majAt_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:55.407584+00:00
 -- url     : https://prove2.me/theorems/02564b58-2e6b-515d-a637-fbd763cffe27

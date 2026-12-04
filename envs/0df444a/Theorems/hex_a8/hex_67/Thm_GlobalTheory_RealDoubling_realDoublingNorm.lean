@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_GlobalTheory_RealDoubling_realDoublingNorm
 -- name    : GlobalTheory.RealDoubling.realDoublingNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:13:42.964559+00:00
 -- url     : https://prove2.me/theorems/a867f11f-b12a-5335-ae45-899aabbb8a62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_98.Thm_GlobalTheory_Core_Int_Model_le_zero_of_functional
 -- name    : GlobalTheory.Core.Int.Model.le_zero_of_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:19.5386+00:00
 -- url     : https://prove2.me/theorems/1798f047-ea67-572f-b7f8-c58d92f3f649

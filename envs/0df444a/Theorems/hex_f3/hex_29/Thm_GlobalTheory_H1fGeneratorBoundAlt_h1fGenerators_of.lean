@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_29.Thm_GlobalTheory_H1fGeneratorBoundAlt_h1fGenerators_of
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.h1fGenerators_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:18:04.134575+00:00
 -- url     : https://prove2.me/theorems/f3292422-5e54-5ee4-b40d-cfbe510aa063

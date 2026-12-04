@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e0.Thm_XinMartingaleInventory_Minimax_lemma_6
 -- name    : XinMartingaleInventory.Minimax.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:59:13.900001+00:00
 -- url     : https://prove2.me/theorems/4ee036ff-c410-43ae-9826-d98062d3137b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_89.Thm_GlobalTheory_Mem_Isom_act_conj
 -- name    : GlobalTheory.Mem.Isom.act_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:05.928259+00:00
 -- url     : https://prove2.me/theorems/9d893f6e-ae95-5311-b7df-e98a1c5e0f80

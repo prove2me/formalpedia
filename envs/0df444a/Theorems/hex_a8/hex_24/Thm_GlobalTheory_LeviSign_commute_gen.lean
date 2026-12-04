@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_24.Thm_GlobalTheory_LeviSign_commute_gen
 -- name    : GlobalTheory.LeviSign.commute_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:15:42.787747+00:00
 -- url     : https://prove2.me/theorems/a82474b0-a8c4-5609-9104-afad85019ab1

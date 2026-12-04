@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_dd.Thm_GlobalTheory_TwLat_Unimod_selfDual_iff
 -- name    : GlobalTheory.TwLat.Unimod.selfDual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:30:03.332637+00:00
 -- url     : https://prove2.me/theorems/45dd42e8-621a-518f-89e4-65fd3bcb0b45

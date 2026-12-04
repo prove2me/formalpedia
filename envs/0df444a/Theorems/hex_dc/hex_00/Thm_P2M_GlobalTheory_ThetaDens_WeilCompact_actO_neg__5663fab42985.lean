@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_00.Thm_P2M_GlobalTheory_ThetaDens_WeilCompact_actO_neg__5663fab42985
 -- name    : P2M_GlobalTheory_ThetaDens_WeilCompact_actO_neg__5663fab42985
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:12:40.324478+00:00
 -- url     : https://prove2.me/theorems/dc0056d7-60e1-5954-a000-43c98da040ea

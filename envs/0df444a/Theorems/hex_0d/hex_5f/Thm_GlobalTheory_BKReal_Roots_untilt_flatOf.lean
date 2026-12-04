@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5f.Thm_GlobalTheory_BKReal_Roots_untilt_flatOf
 -- name    : GlobalTheory.BKReal.Roots.untilt_flatOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:15.651624+00:00
 -- url     : https://prove2.me/theorems/0d5f689f-2ebf-594c-af8a-e347a7963a50

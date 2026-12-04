@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3f.Thm_GlobalTheory_IotaGraph_mem_orth_map
 -- name    : GlobalTheory.IotaGraph.mem_orth_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:06.653635+00:00
 -- url     : https://prove2.me/theorems/d13f6742-032f-5949-86af-1beb3f4314f5

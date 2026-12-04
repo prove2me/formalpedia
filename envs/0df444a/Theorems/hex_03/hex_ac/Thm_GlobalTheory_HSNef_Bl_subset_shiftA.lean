@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ac.Thm_GlobalTheory_HSNef_Bl_subset_shiftA
 -- name    : GlobalTheory.HSNef.Bl_subset_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:17.50086+00:00
 -- url     : https://prove2.me/theorems/03ac2a00-826a-5f23-9d20-815af51d9906

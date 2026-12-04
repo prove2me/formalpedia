@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5c.Thm_GlobalTheory_T_local_idempotent_character_value
 -- name    : GlobalTheory.T.local_idempotent_character_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:19:29.659115+00:00
 -- url     : https://prove2.me/theorems/885c2b22-09a8-5ce4-af44-aaa504886706

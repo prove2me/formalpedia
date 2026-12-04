@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_90.Thm_GlobalTheory_BrRat_covOf_desc
 -- name    : GlobalTheory.BrRat.covOf_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:27.789897+00:00
 -- url     : https://prove2.me/theorems/319098e4-2086-53b8-97e2-c87584b43ee4

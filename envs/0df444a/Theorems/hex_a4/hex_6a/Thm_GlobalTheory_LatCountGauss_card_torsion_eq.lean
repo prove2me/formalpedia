@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6a.Thm_GlobalTheory_LatCountGauss_card_torsion_eq
 -- name    : GlobalTheory.LatCountGauss.card_torsion_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:59.260364+00:00
 -- url     : https://prove2.me/theorems/a46a1d5a-29b3-5a6a-8d24-c5d777e0cac1

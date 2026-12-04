@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_db.Thm_GlobalTheory_DownLift_GenFinite_compF_type
 -- name    : GlobalTheory.DownLift.GenFinite.compF_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:46:52.185304+00:00
 -- url     : https://prove2.me/theorems/60dbca2d-9e62-5505-94b1-58d70db0133d

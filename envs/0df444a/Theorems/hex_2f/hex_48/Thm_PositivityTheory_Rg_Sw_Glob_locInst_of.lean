@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_48.Thm_PositivityTheory_Rg_Sw_Glob_locInst_of
 -- name    : PositivityTheory.Rg.Sw.Glob.locInst_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:28.394229+00:00
 -- url     : https://prove2.me/theorems/2f4815d5-4468-5963-9192-1d22e6d9deec

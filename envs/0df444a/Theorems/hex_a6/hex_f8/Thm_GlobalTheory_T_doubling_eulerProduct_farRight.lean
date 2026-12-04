@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f8.Thm_GlobalTheory_T_doubling_eulerProduct_farRight
 -- name    : GlobalTheory.T.doubling_eulerProduct_farRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:21:22.389988+00:00
 -- url     : https://prove2.me/theorems/a6f8c181-9114-51b8-8a7a-789ba88697a6

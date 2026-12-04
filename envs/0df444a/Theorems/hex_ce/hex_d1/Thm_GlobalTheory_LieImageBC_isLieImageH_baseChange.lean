@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d1.Thm_GlobalTheory_LieImageBC_isLieImageH_baseChange
 -- name    : GlobalTheory.LieImageBC.isLieImageH_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:48:18.460355+00:00
 -- url     : https://prove2.me/theorems/ced19b28-9a83-58ba-a291-2636f6cec6e1

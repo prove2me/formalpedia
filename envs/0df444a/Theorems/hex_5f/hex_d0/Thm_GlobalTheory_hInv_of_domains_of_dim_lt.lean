@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d0.Thm_GlobalTheory_hInv_of_domains_of_dim_lt
 -- name    : GlobalTheory.hInv_of_domains_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:54:55.102272+00:00
 -- url     : https://prove2.me/theorems/5fd04f8a-b39d-523e-8e56-ad43b344a7d6

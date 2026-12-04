@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0a.Thm_GlobalTheory_IsomTransport_transport
 -- name    : GlobalTheory.IsomTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:26.812725+00:00
 -- url     : https://prove2.me/theorems/8b0a26ec-9117-5177-bc8c-fb90bb4d0034

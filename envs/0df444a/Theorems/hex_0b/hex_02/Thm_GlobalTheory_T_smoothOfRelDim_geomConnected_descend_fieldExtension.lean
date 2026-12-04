@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_02.Thm_GlobalTheory_T_smoothOfRelDim_geomConnected_descend_fieldExtension
 -- name    : GlobalTheory.T.smoothOfRelDim_geomConnected_descend_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:11.048665+00:00
 -- url     : https://prove2.me/theorems/0b028540-9ab0-5179-a286-a67a22aea79b

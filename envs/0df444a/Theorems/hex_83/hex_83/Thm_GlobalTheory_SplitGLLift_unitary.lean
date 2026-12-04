@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_83.Thm_GlobalTheory_SplitGLLift_unitary
 -- name    : GlobalTheory.SplitGLLift.unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:04:29.134322+00:00
 -- url     : https://prove2.me/theorems/83833c38-990f-54ca-8723-a47aa4847376

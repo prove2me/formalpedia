@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f0.Thm_UpperTheory_Lit_Cas_lintegral_rpow_lt_top_of_cover
 -- name    : UpperTheory.Lit.Cas.lintegral_rpow_lt_top_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:14:34.719481+00:00
 -- url     : https://prove2.me/theorems/f9f0a887-7b03-592a-a588-c80502204297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_08.Thm_P2M_GlobalTheory_CompanionTheory_CFin_Tri_cT_one__08dc95b85052
 -- name    : P2M_GlobalTheory_CompanionTheory_CFin_Tri_cT_one__08dc95b85052
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:19.259078+00:00
 -- url     : https://prove2.me/theorems/770815e2-0648-5434-aae7-ee1e75c8fa35

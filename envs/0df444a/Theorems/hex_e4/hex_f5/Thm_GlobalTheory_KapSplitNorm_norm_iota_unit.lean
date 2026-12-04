@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f5.Thm_GlobalTheory_KapSplitNorm_norm_iota_unit
 -- name    : GlobalTheory.KapSplitNorm.norm_iota_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:58.137853+00:00
 -- url     : https://prove2.me/theorems/e4f5a6ff-269b-5112-a3a3-963088a8bc89

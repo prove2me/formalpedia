@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b6.Thm_GlobalTheory_T_seesaw_fubini_two_lifts_moderate_growth_kernels
 -- name    : GlobalTheory.T.seesaw_fubini_two_lifts_moderate_growth_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:11:19.779891+00:00
 -- url     : https://prove2.me/theorems/0fb66780-6879-5b25-80bc-dd175a740c16

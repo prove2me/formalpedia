@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_64.Thm_GlobalTheory_BCT_finU_eq_of_loc
 -- name    : GlobalTheory.BCT.finU_eq_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:16:45.85018+00:00
 -- url     : https://prove2.me/theorems/1764e819-2e98-5cd0-ab0a-91e011eacd30

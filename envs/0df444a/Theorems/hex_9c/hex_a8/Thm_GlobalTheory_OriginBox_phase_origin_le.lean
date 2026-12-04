@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a8.Thm_GlobalTheory_OriginBox_phase_origin_le
 -- name    : GlobalTheory.OriginBox.phase_origin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:03:24.181024+00:00
 -- url     : https://prove2.me/theorems/9ca86715-8e89-5f9b-a742-eae8e944b156

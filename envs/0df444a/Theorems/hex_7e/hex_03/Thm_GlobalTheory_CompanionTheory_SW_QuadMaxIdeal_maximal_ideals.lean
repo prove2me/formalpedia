@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_CompanionTheory_SW_QuadMaxIdeal_maximal_ideals
 -- name    : GlobalTheory.CompanionTheory.SW.QuadMaxIdeal.maximal_ideals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:06:14.812641+00:00
 -- url     : https://prove2.me/theorems/7e032d0b-21ae-5cc2-8d4f-d8e318d18f3d

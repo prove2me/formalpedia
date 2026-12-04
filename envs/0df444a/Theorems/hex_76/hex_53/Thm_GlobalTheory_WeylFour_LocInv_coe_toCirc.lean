@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_53.Thm_GlobalTheory_WeylFour_LocInv_coe_toCirc
 -- name    : GlobalTheory.WeylFour.LocInv.coe_toCirc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:35.651254+00:00
 -- url     : https://prove2.me/theorems/76532ae1-61a2-5994-a275-6c46b69eeb0e

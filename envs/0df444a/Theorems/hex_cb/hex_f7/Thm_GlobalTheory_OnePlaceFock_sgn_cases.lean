@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f7.Thm_GlobalTheory_OnePlaceFock_sgn_cases
 -- name    : GlobalTheory.OnePlaceFock.sgn_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:41.875416+00:00
 -- url     : https://prove2.me/theorems/cbf798fd-93f0-5e38-8cac-8af1141ac923

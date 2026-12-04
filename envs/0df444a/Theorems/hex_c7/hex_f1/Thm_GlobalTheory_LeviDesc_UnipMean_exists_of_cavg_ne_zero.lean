@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f1.Thm_GlobalTheory_LeviDesc_UnipMean_exists_of_cavg_ne_zero
 -- name    : GlobalTheory.LeviDesc.UnipMean.exists_of_cavg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:38.942283+00:00
 -- url     : https://prove2.me/theorems/c7f12881-d6c8-58c0-bf23-0484c40d5b72

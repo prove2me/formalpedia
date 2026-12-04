@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_83.Thm_PositivityTheory_RgGu_NR_SomeRed_smooth_of_equiv
 -- name    : PositivityTheory.RgGu.NR.SomeRed.smooth_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:23.894785+00:00
 -- url     : https://prove2.me/theorems/8f83e224-8ed6-5a93-a9a4-cfcaf135622b

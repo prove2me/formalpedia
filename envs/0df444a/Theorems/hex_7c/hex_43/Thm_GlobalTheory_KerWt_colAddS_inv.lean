@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_43.Thm_GlobalTheory_KerWt_colAddS_inv
 -- name    : GlobalTheory.KerWt.colAddS_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:49.971539+00:00
 -- url     : https://prove2.me/theorems/7c435bf9-a13e-5ae5-ab3b-bae3d54bb741

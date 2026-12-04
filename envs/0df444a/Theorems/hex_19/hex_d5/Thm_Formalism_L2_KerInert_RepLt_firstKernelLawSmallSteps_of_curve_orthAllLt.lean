@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d5.Thm_Formalism_L2_KerInert_RepLt_firstKernelLawSmallSteps_of_curve_orthAllLt
 -- name    : Formalism.L2.KerInert.RepLt.firstKernelLawSmallSteps_of_curve_orthAllLt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:52:05.288368+00:00
 -- url     : https://prove2.me/theorems/19d5c6fb-d585-5a50-9db2-20b562ca6686

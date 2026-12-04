@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_de.Thm_GlobalTheory_Mem_Col2_TwistLevel_assemble
 -- name    : GlobalTheory.Mem.Col2.TwistLevel.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:05.614329+00:00
 -- url     : https://prove2.me/theorems/7dde5775-d1dc-5c56-9d88-e0a31f21d29d

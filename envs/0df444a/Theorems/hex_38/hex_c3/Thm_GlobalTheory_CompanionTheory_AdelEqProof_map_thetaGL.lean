@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c3.Thm_GlobalTheory_CompanionTheory_AdelEqProof_map_thetaGL
 -- name    : GlobalTheory.CompanionTheory.AdelEqProof.map_thetaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:25:12.514071+00:00
 -- url     : https://prove2.me/theorems/38c30db7-c5ab-5cc5-a8fb-ee1231a3c7c5

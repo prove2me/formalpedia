@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7d.Thm_GlobalTheory_SmGL_RowOneCell_isSmooth_colRep
 -- name    : GlobalTheory.SmGL.RowOneCell.isSmooth_colRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:22.070381+00:00
 -- url     : https://prove2.me/theorems/5d7dedc4-376e-578b-b672-79f6087ed837

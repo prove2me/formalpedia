@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_06.Thm_PositivityTheory_Pf1_SegRepC_Lift_isSubquotient_jac_multiProd_of_sub
 -- name    : PositivityTheory.Pf1.SegRepC.Lift.isSubquotient_jac_multiProd_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:12:14.714367+00:00
 -- url     : https://prove2.me/theorems/dc06c114-4161-5cd6-8e93-a03eb5d9a09a

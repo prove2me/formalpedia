@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_26.Thm_GlobalTheory_InertLocSurj_exists_trivOutside_loc_eq
 -- name    : GlobalTheory.InertLocSurj.exists_trivOutside_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:51.493479+00:00
 -- url     : https://prove2.me/theorems/1426f012-b124-5859-b552-27da34e868b3

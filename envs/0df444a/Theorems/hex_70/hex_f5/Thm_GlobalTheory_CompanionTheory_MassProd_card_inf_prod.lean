@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f5.Thm_GlobalTheory_CompanionTheory_MassProd_card_inf_prod
 -- name    : GlobalTheory.CompanionTheory.MassProd.card_inf_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:48.145666+00:00
 -- url     : https://prove2.me/theorems/70f5d8c9-49ee-57fc-b834-c619d141e3c1

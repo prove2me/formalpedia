@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_17.Thm_GlobalTheory_BrPairF_brPair_mapVV
 -- name    : GlobalTheory.BrPairF.brPair_mapVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:17:49.504504+00:00
 -- url     : https://prove2.me/theorems/fa17dabf-4524-587c-8c13-a4659a5e37e2

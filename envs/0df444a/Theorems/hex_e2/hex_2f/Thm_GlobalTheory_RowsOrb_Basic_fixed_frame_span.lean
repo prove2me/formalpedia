@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2f.Thm_GlobalTheory_RowsOrb_Basic_fixed_frame_span
 -- name    : GlobalTheory.RowsOrb.Basic.fixed_frame_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:15.446588+00:00
 -- url     : https://prove2.me/theorems/e22fe3dd-29b3-5eae-a5c9-148d611f68ac

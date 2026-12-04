@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_T_torsionExponent_le_of_jumps_at_embeddings_unramified
 -- name    : GlobalTheory.T.torsionExponent_le_of_jumps_at_embeddings_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:20:52.271309+00:00
 -- url     : https://prove2.me/theorems/08951447-1716-5e19-af0d-a28b4f50a769

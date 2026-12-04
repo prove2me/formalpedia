@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_37.Thm_GlobalTheory_VacIso_eq_zero_of_at_split
 -- name    : GlobalTheory.VacIso.eq_zero_of_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:00.833329+00:00
 -- url     : https://prove2.me/theorems/a037e846-3cba-5d44-bd0f-9d87eb8968e4

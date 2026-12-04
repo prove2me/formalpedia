@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_76.Thm_GlobalTheory_T_schrodinger_orthogonality_relation
 -- name    : GlobalTheory.T.schrodinger_orthogonality_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:14.537108+00:00
 -- url     : https://prove2.me/theorems/dd76eebc-843f-544e-aed8-e154ddfb04c9

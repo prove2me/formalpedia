@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_be.Thm_GlobalTheory_KerT_UK_dn_unique
 -- name    : GlobalTheory.KerT.UK.dn_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:32.806067+00:00
 -- url     : https://prove2.me/theorems/01be1f37-2b34-50e9-ac15-c5bc716a1b36

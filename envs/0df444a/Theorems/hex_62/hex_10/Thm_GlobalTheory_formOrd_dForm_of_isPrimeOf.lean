@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_10.Thm_GlobalTheory_formOrd_dForm_of_isPrimeOf
 -- name    : GlobalTheory.formOrd_dForm_of_isPrimeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:53:15.879546+00:00
 -- url     : https://prove2.me/theorems/62100ab9-3abd-5ee8-a607-cc46d8b4b850

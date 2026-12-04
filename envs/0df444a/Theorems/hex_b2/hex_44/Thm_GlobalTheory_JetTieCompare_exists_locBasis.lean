@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_44.Thm_GlobalTheory_JetTieCompare_exists_locBasis
 -- name    : GlobalTheory.JetTieCompare.exists_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:51.029476+00:00
 -- url     : https://prove2.me/theorems/b244e400-e591-57ef-aaaa-d0ef47bb4486

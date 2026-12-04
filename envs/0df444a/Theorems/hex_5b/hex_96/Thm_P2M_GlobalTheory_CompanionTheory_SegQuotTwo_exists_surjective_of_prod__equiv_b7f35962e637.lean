@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_96.Thm_P2M_GlobalTheory_CompanionTheory_SegQuotTwo_exists_surjective_of_prod__equiv_b7f35962e637
 -- name    : P2M_GlobalTheory_CompanionTheory_SegQuotTwo_exists_surjective_of_prod__equiv_b7f35962e637
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:00.340834+00:00
 -- url     : https://prove2.me/theorems/5b96bbe3-5b9a-5b92-8acb-bc95cab150ac

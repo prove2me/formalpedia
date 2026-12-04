@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_39.Thm_GlobalTheory_UnramDiscr_not_dvd_iff_inertia
 -- name    : GlobalTheory.UnramDiscr.not_dvd_iff_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:32.353081+00:00
 -- url     : https://prove2.me/theorems/04392e04-a0eb-53cf-8519-eba05f05651f

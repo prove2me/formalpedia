@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_UpperTheory_V_Af_Bc_charEig_one
 -- name    : UpperTheory.V.Af.Bc.charEig_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:38.846734+00:00
 -- url     : https://prove2.me/theorems/bc651b47-fb2f-5423-a038-d08fdd82f739

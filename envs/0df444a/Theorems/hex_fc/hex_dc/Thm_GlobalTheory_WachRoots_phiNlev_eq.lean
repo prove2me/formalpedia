@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_dc.Thm_GlobalTheory_WachRoots_phiNlev_eq
 -- name    : GlobalTheory.WachRoots.phiNlev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:09.644252+00:00
 -- url     : https://prove2.me/theorems/fcdca984-94b5-5c26-86ca-73922ee5c26a

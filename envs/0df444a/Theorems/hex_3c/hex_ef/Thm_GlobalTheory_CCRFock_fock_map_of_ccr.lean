@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ef.Thm_GlobalTheory_CCRFock_fock_map_of_ccr
 -- name    : GlobalTheory.CCRFock.fock_map_of_ccr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:13:25.316537+00:00
 -- url     : https://prove2.me/theorems/3cef2396-9586-5dcd-98c6-72e1df74d5f6

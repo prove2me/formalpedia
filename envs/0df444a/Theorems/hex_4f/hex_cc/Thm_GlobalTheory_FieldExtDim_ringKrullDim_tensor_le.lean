@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_GlobalTheory_FieldExtDim_ringKrullDim_tensor_le
 -- name    : GlobalTheory.FieldExtDim.ringKrullDim_tensor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:53:14.280834+00:00
 -- url     : https://prove2.me/theorems/4fcc8d2d-0f2c-5c0f-be8f-dcc5ff76200f

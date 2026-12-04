@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d9.Thm_GlobalTheory_ResLoc_pairs_of_transport
 -- name    : GlobalTheory.ResLoc.pairs_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:14.669479+00:00
 -- url     : https://prove2.me/theorems/61d97ff7-e142-535b-bdea-b11b055ec48b

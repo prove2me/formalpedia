@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_GlobalTheory_Mem_GroupLoc_Dual_flagV_mem
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.flagV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:33.466905+00:00
 -- url     : https://prove2.me/theorems/4dc57482-0078-5bcd-a75b-4ae337bd7a51

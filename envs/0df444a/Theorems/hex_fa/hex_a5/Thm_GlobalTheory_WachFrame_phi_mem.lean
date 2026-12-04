@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a5.Thm_GlobalTheory_WachFrame_phi_mem
 -- name    : GlobalTheory.WachFrame.phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:03.787225+00:00
 -- url     : https://prove2.me/theorems/faa5429d-a55f-5ab3-a99d-e8b2d1c1ad12

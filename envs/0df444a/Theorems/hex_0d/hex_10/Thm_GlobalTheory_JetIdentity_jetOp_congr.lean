@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_10.Thm_GlobalTheory_JetIdentity_jetOp_congr
 -- name    : GlobalTheory.JetIdentity.jetOp_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:17.539068+00:00
 -- url     : https://prove2.me/theorems/0d109b4a-14f4-53ee-ad42-7d495dba1c28

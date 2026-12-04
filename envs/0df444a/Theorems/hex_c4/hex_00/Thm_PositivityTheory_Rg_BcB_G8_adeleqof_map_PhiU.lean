@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_00.Thm_PositivityTheory_Rg_BcB_G8_adeleqof_map_PhiU
 -- name    : PositivityTheory.Rg.BcB.G8.adeleqof_map_PhiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:25.626573+00:00
 -- url     : https://prove2.me/theorems/c4000696-50f4-598a-9125-8042180ea2c0

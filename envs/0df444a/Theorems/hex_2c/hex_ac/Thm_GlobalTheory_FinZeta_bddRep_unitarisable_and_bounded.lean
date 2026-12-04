@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ac.Thm_GlobalTheory_FinZeta_bddRep_unitarisable_and_bounded
 -- name    : GlobalTheory.FinZeta.bddRep_unitarisable_and_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:20.7431+00:00
 -- url     : https://prove2.me/theorems/2cac7b25-a188-54d5-9ee2-5e3901270916

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_48.Thm_GlobalTheory_InvolutionTraceUnit_clear_denominator
 -- name    : GlobalTheory.InvolutionTraceUnit.clear_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:30.807111+00:00
 -- url     : https://prove2.me/theorems/1b48ba5e-fc44-56d5-8c03-baaf509abd8f

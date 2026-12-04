@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1d.Thm_CompanionTheory_RgGu_NR_DerFin_phi_surjective
 -- name    : CompanionTheory.RgGu.NR.DerFin.phi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:51:36.488096+00:00
 -- url     : https://prove2.me/theorems/6c1d9a84-d1d0-5b6f-828a-a6b6e43e2065

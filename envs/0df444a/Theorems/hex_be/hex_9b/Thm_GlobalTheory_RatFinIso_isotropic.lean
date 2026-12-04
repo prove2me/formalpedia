@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9b.Thm_GlobalTheory_RatFinIso_isotropic
 -- name    : GlobalTheory.RatFinIso.isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:20.80185+00:00
 -- url     : https://prove2.me/theorems/be9b387b-4784-5abe-b4fa-1e9d5656f49c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0e.Thm_GlobalTheory_NefNumericsModel_big_iff_space
 -- name    : GlobalTheory.NefNumericsModel.big_iff_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:41.680666+00:00
 -- url     : https://prove2.me/theorems/760ea0cf-98df-5355-aaba-dbb63316ee2e

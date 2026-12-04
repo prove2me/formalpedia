@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1e.Thm_GlobalTheory_SwapAtPlace_swap_at_acts
 -- name    : GlobalTheory.SwapAtPlace.swap_at_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:08.40615+00:00
 -- url     : https://prove2.me/theorems/e41ebba7-5c4e-550f-9d17-6355affce272

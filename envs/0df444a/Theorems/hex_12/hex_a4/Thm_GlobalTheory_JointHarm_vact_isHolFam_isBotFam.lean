@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a4.Thm_GlobalTheory_JointHarm_vact_isHolFam_isBotFam
 -- name    : GlobalTheory.JointHarm.vact_isHolFam_isBotFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:28.778001+00:00
 -- url     : https://prove2.me/theorems/12a421bd-4b4e-567f-9f0e-c8c52dbf4499

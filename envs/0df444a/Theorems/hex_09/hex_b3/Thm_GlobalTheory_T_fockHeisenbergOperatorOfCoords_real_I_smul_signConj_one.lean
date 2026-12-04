@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b3.Thm_GlobalTheory_T_fockHeisenbergOperatorOfCoords_real_I_smul_signConj_one
 -- name    : GlobalTheory.T.fockHeisenbergOperatorOfCoords_real_I_smul_signConj_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:50:37.659321+00:00
 -- url     : https://prove2.me/theorems/09b33ebc-82fc-5336-999d-bd903fee6935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_82.Thm_GlobalTheory_ThK_Dbl_Hgt_det_ne
 -- name    : GlobalTheory.ThK.Dbl.Hgt.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:45:41.796568+00:00
 -- url     : https://prove2.me/theorems/688264f5-897a-5cd2-b7d6-0ff7473f7278

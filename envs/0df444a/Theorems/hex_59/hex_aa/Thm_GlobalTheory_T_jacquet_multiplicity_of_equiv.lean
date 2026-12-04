@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_aa.Thm_GlobalTheory_T_jacquet_multiplicity_of_equiv
 -- name    : GlobalTheory.T.jacquet_multiplicity_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:16:16.839071+00:00
 -- url     : https://prove2.me/theorems/59aaff3b-aabb-55ab-ae14-92b2ca6adf83

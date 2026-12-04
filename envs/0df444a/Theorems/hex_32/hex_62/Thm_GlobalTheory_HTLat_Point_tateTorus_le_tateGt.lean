@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_62.Thm_GlobalTheory_HTLat_Point_tateTorus_le_tateGt
 -- name    : GlobalTheory.HTLat.Point.tateTorus_le_tateGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:21.094696+00:00
 -- url     : https://prove2.me/theorems/3262ac6a-4979-5962-b01b-d31b6a987e4a

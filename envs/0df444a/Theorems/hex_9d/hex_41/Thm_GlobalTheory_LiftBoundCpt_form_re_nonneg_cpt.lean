@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_41.Thm_GlobalTheory_LiftBoundCpt_form_re_nonneg_cpt
 -- name    : GlobalTheory.LiftBoundCpt.form_re_nonneg_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:32.724544+00:00
 -- url     : https://prove2.me/theorems/9d41c60f-1344-50b1-bcf8-c2022d1b888b

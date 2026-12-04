@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_76.Thm_GlobalTheory_CompanionTheory_GenOneParam_eq_top_of_oneParam
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.eq_top_of_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:44:08.982774+00:00
 -- url     : https://prove2.me/theorems/bf76e1dd-fea9-5fe8-a13e-26b435569742

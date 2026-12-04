@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_31.Thm_GlobalTheory_Ker_LevMove_vanish_smul_mem
 -- name    : GlobalTheory.Ker.LevMove.vanish_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:47:20.849617+00:00
 -- url     : https://prove2.me/theorems/3c31b710-be2a-5073-bc0b-976e134dce27

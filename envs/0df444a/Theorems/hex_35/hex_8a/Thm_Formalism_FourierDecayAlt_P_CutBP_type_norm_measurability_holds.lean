@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8a.Thm_Formalism_FourierDecayAlt_P_CutBP_type_norm_measurability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.type_norm_measurability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:47.646963+00:00
 -- url     : https://prove2.me/theorems/358a6b41-bbdf-5327-bfdb-b4b1abb62a10

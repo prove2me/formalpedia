@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_de.Thm_GlobalTheory_InertConv_conv_of
 -- name    : GlobalTheory.InertConv.conv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:40.029178+00:00
 -- url     : https://prove2.me/theorems/3edee8e5-082d-50bd-957a-e9cdf376e79f

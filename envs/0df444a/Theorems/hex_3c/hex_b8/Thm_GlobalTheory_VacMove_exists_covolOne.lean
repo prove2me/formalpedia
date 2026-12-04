@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b8.Thm_GlobalTheory_VacMove_exists_covolOne
 -- name    : GlobalTheory.VacMove.exists_covolOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:55:56.656839+00:00
 -- url     : https://prove2.me/theorems/3cb8702a-5ed3-5e02-925d-595e79977143

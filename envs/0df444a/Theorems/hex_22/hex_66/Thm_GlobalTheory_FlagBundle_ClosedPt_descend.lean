@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_66.Thm_GlobalTheory_FlagBundle_ClosedPt_descend
 -- name    : GlobalTheory.FlagBundle.ClosedPt.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:42:41.645547+00:00
 -- url     : https://prove2.me/theorems/2266713c-ca12-52fc-84a1-df4571f46b8c

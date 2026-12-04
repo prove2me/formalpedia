@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_41.Thm_GlobalTheory_WachRoots_shiftSer_eq_graded
 -- name    : GlobalTheory.WachRoots.shiftSer_eq_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:53.048277+00:00
 -- url     : https://prove2.me/theorems/2141ac1b-cbc7-5381-8276-97739ede7830

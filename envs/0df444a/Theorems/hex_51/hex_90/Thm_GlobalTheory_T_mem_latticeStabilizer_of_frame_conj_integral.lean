@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_90.Thm_GlobalTheory_T_mem_latticeStabilizer_of_frame_conj_integral
 -- name    : GlobalTheory.T.mem_latticeStabilizer_of_frame_conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:29:28.092595+00:00
 -- url     : https://prove2.me/theorems/5190d66a-7a06-57cd-9fe9-0babee214347

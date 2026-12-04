@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e8.Thm_GlobalTheory_CompanionTheory_CountClosedComm_finite_doubleCoset
 -- name    : GlobalTheory.CompanionTheory.CountClosedComm.finite_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:12.668438+00:00
 -- url     : https://prove2.me/theorems/51e8f1ec-190c-57a0-a39b-651a6e5c37ce

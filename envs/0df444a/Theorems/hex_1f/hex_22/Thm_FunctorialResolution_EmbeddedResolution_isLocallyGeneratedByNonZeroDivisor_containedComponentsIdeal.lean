@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_22.Thm_FunctorialResolution_EmbeddedResolution_isLocallyGeneratedByNonZeroDivisor_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.isLocallyGeneratedByNonZeroDivisor_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:57.928453+00:00
 -- url     : https://prove2.me/theorems/1f22c256-686c-5fff-8851-3ae0c28e3634

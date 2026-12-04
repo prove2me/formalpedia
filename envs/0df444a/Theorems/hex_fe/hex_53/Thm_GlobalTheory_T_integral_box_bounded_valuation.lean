@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_53.Thm_GlobalTheory_T_integral_box_bounded_valuation
 -- name    : GlobalTheory.T.integral_box_bounded_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:06.425716+00:00
 -- url     : https://prove2.me/theorems/fe535777-788a-562a-9faa-bea53ee6e6c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_da.Thm_GlobalTheory_LieHt_SemiFibConj_conjInv
 -- name    : GlobalTheory.LieHt.SemiFibConj.conjInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:39:12.174247+00:00
 -- url     : https://prove2.me/theorems/17da6cf6-62f0-5656-9f06-9f8898c7975c

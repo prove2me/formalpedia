@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_53.Thm_GlobalTheory_CellDec_eq_of_tl_inv_mul_mem_C0_of_tl_inv_mul_mem_C0
 -- name    : GlobalTheory.CellDec.eq_of_tl_inv_mul_mem_C0_of_tl_inv_mul_mem_C0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:17:01.630017+00:00
 -- url     : https://prove2.me/theorems/9a53827a-1526-56d1-aa39-78bf920e369e

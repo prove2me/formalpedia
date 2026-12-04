@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_69.Thm_GlobalTheory_T_theta_function_heisenberg_invariant
 -- name    : GlobalTheory.T.theta_function_heisenberg_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:34:22.851895+00:00
 -- url     : https://prove2.me/theorems/80691d2f-c1eb-5133-a605-0eafe5a19bcd

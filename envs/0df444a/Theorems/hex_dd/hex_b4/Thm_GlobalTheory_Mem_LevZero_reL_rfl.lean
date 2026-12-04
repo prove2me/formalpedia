@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b4.Thm_GlobalTheory_Mem_LevZero_reL_rfl
 -- name    : GlobalTheory.Mem.LevZero.reL_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:09.110105+00:00
 -- url     : https://prove2.me/theorems/ddb43f59-8860-5db3-8ec1-7456eba42313

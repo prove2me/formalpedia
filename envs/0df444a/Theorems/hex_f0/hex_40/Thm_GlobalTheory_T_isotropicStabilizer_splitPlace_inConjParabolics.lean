@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_40.Thm_GlobalTheory_T_isotropicStabilizer_splitPlace_inConjParabolics
 -- name    : GlobalTheory.T.isotropicStabilizer_splitPlace_inConjParabolics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:41.285387+00:00
 -- url     : https://prove2.me/theorems/f04004bc-ce81-592b-b072-8150fe8b280f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_55.Thm_GlobalTheory_RunJoin_InhAll_domAt_index
 -- name    : GlobalTheory.RunJoin.InhAll.domAt_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:42:57.246418+00:00
 -- url     : https://prove2.me/theorems/0655de4c-2c99-551d-bf0a-9425fe8e5d86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a5.Thm_GlobalTheory_FunObj_CosFlip_cosetSet_mk
 -- name    : GlobalTheory.FunObj.CosFlip.cosetSet_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:41:19.545707+00:00
 -- url     : https://prove2.me/theorems/a5a50d60-b67c-5a28-8213-40846952eba4

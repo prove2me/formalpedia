@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cc.Thm_GlobalTheory_BrNormCompare_single_iff
 -- name    : GlobalTheory.BrNormCompare.single_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:48.136414+00:00
 -- url     : https://prove2.me/theorems/2ccc368f-5594-56bf-99ff-49e7c948a8d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c6.Thm_GlobalTheory_FunObj_isSBHalf_cosLoc_top
 -- name    : GlobalTheory.FunObj.isSBHalf_cosLoc_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:01.494797+00:00
 -- url     : https://prove2.me/theorems/81c6aed5-66c1-5963-8da6-2ed5f62d5923

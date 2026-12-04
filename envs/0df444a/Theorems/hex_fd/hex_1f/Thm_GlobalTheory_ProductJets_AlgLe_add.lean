@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1f.Thm_GlobalTheory_ProductJets_AlgLe_add
 -- name    : GlobalTheory.ProductJets.AlgLe.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:48.110763+00:00
 -- url     : https://prove2.me/theorems/fd1f77fc-e90d-5142-b215-e936ae3c95f7

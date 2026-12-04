@@ -55728,9 +55728,9 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_SeparableMatrixStability_PtDesc", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_SeparableMatrixStability_ComapLam", "via": ["statement"]}
 {"parent": "GlobalTheory.SeqCx.DblRow.hbd_incl", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_PairSeqHorizontalCycleIsBoundaryOfSlicesExact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeqCx.DblRow.hbd_incl", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LinkExactAff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuation", "via": ["statement"]}
-{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ImagePolynomialAction", "via": ["statement"]}
+{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.breuilKisinDescent_monodromy_image_valuation", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ImagePolynomialAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EZ.Shuf.alt_double_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeContractingHomotopy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EZ.Shuf.alt_double_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTotalBiChains", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EZ.Shuf.alt_double_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBisimplicialShuffleOperators", "via": ["solution", "statement"]}
@@ -81131,11 +81131,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjoinRootProdLinearFactorsStructureStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjoinRootProdLinearFactorsStructure", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjoinRootProdLinearFactorsStructureStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_MultiplicationKernelIdentity", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjoinRootProdLinearFactorsStructureStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PreEig", "via": ["statement"]}
-{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLe", "via": ["statement"]}
-{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
+{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MassDefectOrderLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.sumData_mass_be_eq_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "FD1D.V5.Dynamics.countLabel_le_total_all", "child": "FD1D_V5_TreePolicy", "via": ["solution", "statement"]}
 {"parent": "FD1D.V5.Dynamics.countLabel_le_total_all", "child": "FD1D_V5_Dynamics", "via": ["solution", "statement"]}
 {"parent": "FD1D.V5.Dynamics.countLabel_le_total_all", "child": "FD1D.HierarchicalDynamics.countLabel_le_total_all", "via": ["solution", "statement"]}

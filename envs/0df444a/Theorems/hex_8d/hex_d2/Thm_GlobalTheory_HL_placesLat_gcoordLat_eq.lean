@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d2.Thm_GlobalTheory_HL_placesLat_gcoordLat_eq
 -- name    : GlobalTheory.HL.placesLat_gcoordLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:38:30.209532+00:00
 -- url     : https://prove2.me/theorems/8dd2af6d-2a05-5ed0-b45f-49c85ab1f1d6

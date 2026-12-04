@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0d.Thm_PositivityTheory_ThKF_W_archimedeanPartAdeleTuplePair_mixedSpaceVecPairAsAdeles
 -- name    : PositivityTheory.ThKF.W.archimedeanPartAdeleTuplePair_mixedSpaceVecPairAsAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:43:49.410112+00:00
 -- url     : https://prove2.me/theorems/f20d75b2-c947-5b4e-bb3e-bdda1919005b

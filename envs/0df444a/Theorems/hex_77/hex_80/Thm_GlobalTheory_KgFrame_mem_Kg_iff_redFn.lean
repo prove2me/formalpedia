@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_80.Thm_GlobalTheory_KgFrame_mem_Kg_iff_redFn
 -- name    : GlobalTheory.KgFrame.mem_Kg_iff_redFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:12:34.692581+00:00
 -- url     : https://prove2.me/theorems/77800310-ed27-51a7-a20e-4aeab87bfab5

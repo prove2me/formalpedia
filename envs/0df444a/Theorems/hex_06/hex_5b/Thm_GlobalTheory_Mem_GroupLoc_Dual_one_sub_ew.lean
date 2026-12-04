@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5b.Thm_GlobalTheory_Mem_GroupLoc_Dual_one_sub_ew
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.one_sub_ew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:15.038746+00:00
 -- url     : https://prove2.me/theorems/065bcdb6-46cf-5cd1-b601-82ffa06e2926

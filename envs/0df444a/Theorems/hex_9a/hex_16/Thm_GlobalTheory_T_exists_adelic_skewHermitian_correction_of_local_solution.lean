@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_16.Thm_GlobalTheory_T_exists_adelic_skewHermitian_correction_of_local_solution
 -- name    : GlobalTheory.T.exists_adelic_skewHermitian_correction_of_local_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:30:38.966705+00:00
 -- url     : https://prove2.me/theorems/9a168dc5-91a2-544a-bf87-c234f4fc29f1

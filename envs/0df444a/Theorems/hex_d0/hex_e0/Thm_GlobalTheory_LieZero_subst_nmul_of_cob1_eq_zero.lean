@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e0.Thm_GlobalTheory_LieZero_subst_nmul_of_cob1_eq_zero
 -- name    : GlobalTheory.LieZero.subst_nmul_of_cob1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:51:58.495051+00:00
 -- url     : https://prove2.me/theorems/d0e0dc30-fccc-5f17-b021-bde42e3f635f

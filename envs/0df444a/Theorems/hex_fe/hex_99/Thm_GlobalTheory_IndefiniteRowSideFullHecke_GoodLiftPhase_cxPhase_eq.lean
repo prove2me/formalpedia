@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_99.Thm_GlobalTheory_IndefiniteRowSideFullHecke_GoodLiftPhase_cxPhase_eq
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.GoodLiftPhase.cxPhase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:14.125493+00:00
 -- url     : https://prove2.me/theorems/fe99892e-9d80-5658-b6dd-68d48e4729f4

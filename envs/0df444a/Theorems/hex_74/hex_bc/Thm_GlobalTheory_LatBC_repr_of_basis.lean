@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bc.Thm_GlobalTheory_LatBC_repr_of_basis
 -- name    : GlobalTheory.LatBC.repr_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:47.78456+00:00
 -- url     : https://prove2.me/theorems/74bca15d-e6e5-59e3-afcf-b06cf8ef30f8

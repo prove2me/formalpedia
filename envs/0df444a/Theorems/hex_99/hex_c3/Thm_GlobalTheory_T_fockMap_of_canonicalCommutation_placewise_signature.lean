@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c3.Thm_GlobalTheory_T_fockMap_of_canonicalCommutation_placewise_signature
 -- name    : GlobalTheory.T.fockMap_of_canonicalCommutation_placewise_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:29.687945+00:00
 -- url     : https://prove2.me/theorems/99c392cd-db2f-5c2c-a71d-4b1b483e6342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_20.Thm_PositivityTheory_SiegelWeilFormula_RD_stepM_gen
 -- name    : PositivityTheory.SiegelWeilFormula.RD.stepM_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:16:53.456711+00:00
 -- url     : https://prove2.me/theorems/c3205f60-50f7-523f-9ae7-b93b53895bce

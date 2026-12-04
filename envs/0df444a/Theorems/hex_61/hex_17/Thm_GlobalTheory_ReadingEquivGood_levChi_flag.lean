@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_17.Thm_GlobalTheory_ReadingEquivGood_levChi_flag
 -- name    : GlobalTheory.ReadingEquivGood.levChi_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:46.337153+00:00
 -- url     : https://prove2.me/theorems/6117b016-266f-5629-9822-6ca3501b21a4

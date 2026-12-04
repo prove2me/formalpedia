@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1a.Thm_GlobalTheory_IsoPull_cInf_star
 -- name    : GlobalTheory.IsoPull.cInf_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:55.385967+00:00
 -- url     : https://prove2.me/theorems/621a9667-9542-562c-90a9-b4b5fc1acd6a

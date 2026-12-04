@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6e.Thm_P2M_PositivityTheory_Rg_BcN_F2_Final_subOfNonNil__763da086b0b1
 -- name    : P2M_PositivityTheory_Rg_BcN_F2_Final_subOfNonNil__763da086b0b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:13:14.229365+00:00
 -- url     : https://prove2.me/theorems/876e99a1-c518-59de-ba0a-b2caf7d6b4a4

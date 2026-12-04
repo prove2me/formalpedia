@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_eb.Thm_GlobalTheory_UnramDoublingProof_isCommensurated_KO
 -- name    : GlobalTheory.UnramDoublingProof.isCommensurated_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:10.037751+00:00
 -- url     : https://prove2.me/theorems/00eb50d1-baab-54b1-be23-eb992fc44690

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7b.Thm_GlobalTheory_NefNumericsModel_riemannRoch_line
 -- name    : GlobalTheory.NefNumericsModel.riemannRoch_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:06.03161+00:00
 -- url     : https://prove2.me/theorems/ad7bc7f6-378c-5fe1-af41-908c095f2c69

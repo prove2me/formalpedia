@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_98.Thm_GlobalTheory_Chain_CoverContr_exists_isCoverIt
 -- name    : GlobalTheory.Chain.CoverContr.exists_isCoverIt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:35:54.942119+00:00
 -- url     : https://prove2.me/theorems/a29828dd-395f-5463-82a5-d833526b0328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_29.Thm_GlobalTheory_ChainTw_LevelYZero_levS_flat_gen
 -- name    : GlobalTheory.ChainTw.LevelYZero.levS_flat_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:25.699563+00:00
 -- url     : https://prove2.me/theorems/5b29a318-cef7-541b-9844-8b82c775838b

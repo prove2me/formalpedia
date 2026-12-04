@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_00.Thm_GlobalTheory_TypesFactor_hasQuotInt_integrand_zero
 -- name    : GlobalTheory.TypesFactor.hasQuotInt_integrand_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:36:08.194186+00:00
 -- url     : https://prove2.me/theorems/4300714b-defb-59a3-8e20-ef09a8f4e1c1

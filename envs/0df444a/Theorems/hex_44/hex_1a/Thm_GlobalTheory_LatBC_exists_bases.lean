@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1a.Thm_GlobalTheory_LatBC_exists_bases
 -- name    : GlobalTheory.LatBC.exists_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:46.231146+00:00
 -- url     : https://prove2.me/theorems/441a7cfa-9082-5ad6-a67e-427c76f7dda7

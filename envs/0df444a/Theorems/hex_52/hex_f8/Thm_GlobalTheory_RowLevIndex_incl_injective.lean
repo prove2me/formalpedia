@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f8.Thm_GlobalTheory_RowLevIndex_incl_injective
 -- name    : GlobalTheory.RowLevIndex.incl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:41.479511+00:00
 -- url     : https://prove2.me/theorems/52f89341-dcb7-5b76-9e39-0f494ceaae95

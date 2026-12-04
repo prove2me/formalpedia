@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d0.Thm_GlobalTheory_InertConjSq_mkS_mem_ParD
 -- name    : GlobalTheory.InertConjSq.mkS_mem_ParD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:45:04.282484+00:00
 -- url     : https://prove2.me/theorems/43d0a0c8-2d99-562c-938b-4f953e3c34d0

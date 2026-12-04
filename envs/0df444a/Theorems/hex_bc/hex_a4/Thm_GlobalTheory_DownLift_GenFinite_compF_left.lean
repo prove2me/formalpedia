@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a4.Thm_GlobalTheory_DownLift_GenFinite_compF_left
 -- name    : GlobalTheory.DownLift.GenFinite.compF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:47:09.74763+00:00
 -- url     : https://prove2.me/theorems/bca44e4c-07a1-589d-96e6-b6feaa138ad8

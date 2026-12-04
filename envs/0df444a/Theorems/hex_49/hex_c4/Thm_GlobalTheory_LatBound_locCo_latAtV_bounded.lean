@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c4.Thm_GlobalTheory_LatBound_locCo_latAtV_bounded
 -- name    : GlobalTheory.LatBound.locCo_latAtV_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:45:05.589627+00:00
 -- url     : https://prove2.me/theorems/49c4eab2-4680-5fbd-8cf1-e09a357a0e74

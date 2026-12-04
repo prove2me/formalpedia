@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d9.Thm_GlobalTheory_InertFrameAct_mul_secW
 -- name    : GlobalTheory.InertFrameAct.mul_secW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:54:59.961721+00:00
 -- url     : https://prove2.me/theorems/e7d93035-35da-537b-80d2-1828d8fe773b

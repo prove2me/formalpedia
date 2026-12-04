@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_50.Thm_GlobalTheory_HSNef_BoxProd_mul_mem_Bl
 -- name    : GlobalTheory.HSNef.BoxProd.mul_mem_Bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:22:31.514932+00:00
 -- url     : https://prove2.me/theorems/9450d8f7-313f-5fcc-9a7d-9c1273d0b550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ee.Thm_GlobalTheory_FibreProj_DetPol_pol_det_perturb_eq_zero
 -- name    : GlobalTheory.FibreProj.DetPol.pol_det_perturb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:39.460622+00:00
 -- url     : https://prove2.me/theorems/caee423e-117d-5de2-a044-536f438904c8

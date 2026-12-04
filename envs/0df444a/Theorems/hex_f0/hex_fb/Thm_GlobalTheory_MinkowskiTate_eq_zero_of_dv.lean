@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fb.Thm_GlobalTheory_MinkowskiTate_eq_zero_of_dv
 -- name    : GlobalTheory.MinkowskiTate.eq_zero_of_dv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:57.514185+00:00
 -- url     : https://prove2.me/theorems/f0fbc8b6-619e-5cbc-8daf-6e3fe4aea9b2

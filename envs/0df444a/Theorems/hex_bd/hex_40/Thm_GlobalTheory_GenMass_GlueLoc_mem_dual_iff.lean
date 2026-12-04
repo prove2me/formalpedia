@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_40.Thm_GlobalTheory_GenMass_GlueLoc_mem_dual_iff
 -- name    : GlobalTheory.GenMass.GlueLoc.mem_dual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:50.185298+00:00
 -- url     : https://prove2.me/theorems/bd40ab09-81e6-5d09-9a29-95d058d11bfb

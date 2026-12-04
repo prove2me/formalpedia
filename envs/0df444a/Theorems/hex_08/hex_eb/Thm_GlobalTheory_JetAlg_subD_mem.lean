@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_eb.Thm_GlobalTheory_JetAlg_subD_mem
 -- name    : GlobalTheory.JetAlg.subD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:30.886722+00:00
 -- url     : https://prove2.me/theorems/08ebca0f-d95d-53ed-a3ee-4e0f2d5f8f77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_92.Thm_GlobalTheory_CompanionTheory_AvgFree_scale_density
 -- name    : GlobalTheory.CompanionTheory.AvgFree.scale_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:02.787295+00:00
 -- url     : https://prove2.me/theorems/2592b4d9-3414-5ca1-8bfb-f1879daf13e2

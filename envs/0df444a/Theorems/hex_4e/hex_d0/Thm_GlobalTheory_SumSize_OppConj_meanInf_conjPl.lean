@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d0.Thm_GlobalTheory_SumSize_OppConj_meanInf_conjPl
 -- name    : GlobalTheory.SumSize.OppConj.meanInf_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:49:57.433304+00:00
 -- url     : https://prove2.me/theorems/4ed01a7a-bb16-5323-83a8-a340620d8c04

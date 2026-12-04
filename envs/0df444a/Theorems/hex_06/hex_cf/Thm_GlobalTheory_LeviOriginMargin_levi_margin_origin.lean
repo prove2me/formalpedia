@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cf.Thm_GlobalTheory_LeviOriginMargin_levi_margin_origin
 -- name    : GlobalTheory.LeviOriginMargin.levi_margin_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:42:18.719613+00:00
 -- url     : https://prove2.me/theorems/06cffb9b-47e3-5c9e-af96-0d14e9483e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2a.Thm_GlobalTheory_FockSph_killed_succ
 -- name    : GlobalTheory.FockSph.killed_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:46:44.49453+00:00
 -- url     : https://prove2.me/theorems/242a16fa-a653-54bf-93d3-fbd15d2d3deb

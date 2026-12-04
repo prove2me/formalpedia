@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_CompanionTheory_RgEis_phi_eqv
 -- name    : GlobalTheory.CompanionTheory.RgEis.phi_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:12.230966+00:00
 -- url     : https://prove2.me/theorems/c92da9a2-fcc9-5879-9e6b-7f4d2eede058

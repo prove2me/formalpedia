@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a5.Thm_GlobalTheory_TwOrbCent_ofCrd_add
 -- name    : GlobalTheory.TwOrbCent.ofCrd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:45.386163+00:00
 -- url     : https://prove2.me/theorems/54a57a58-d703-55ec-a748-eea53d3f7957

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_60.Thm_PositivityTheory_ThKF_W_mixedSpaceVecPair_archimedeanPart_idempotent_smul
 -- name    : PositivityTheory.ThKF.W.mixedSpaceVecPair_archimedeanPart_idempotent_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:52:00.389516+00:00
 -- url     : https://prove2.me/theorems/c1606037-ddf1-5898-b49b-680f2315370a

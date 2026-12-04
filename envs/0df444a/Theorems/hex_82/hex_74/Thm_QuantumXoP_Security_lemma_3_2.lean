@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_74.Thm_QuantumXoP_Security_lemma_3_2
 -- name    : QuantumXoP.Security.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:05:20.430278+00:00
 -- url     : https://prove2.me/theorems/8274880a-7cb6-430d-a252-e57d7f2a1a68

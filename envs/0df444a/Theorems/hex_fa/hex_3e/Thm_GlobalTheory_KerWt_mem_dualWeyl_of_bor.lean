@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_GlobalTheory_KerWt_mem_dualWeyl_of_bor
 -- name    : GlobalTheory.KerWt.mem_dualWeyl_of_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:56.885325+00:00
 -- url     : https://prove2.me/theorems/fa3eee48-fcbd-5aa5-a355-6545d2482f87

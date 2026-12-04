@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b7.Thm_GlobalTheory_KJInf_VnStable_lft_cspan
 -- name    : GlobalTheory.KJInf.VnStable.lft_cspan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:41.74312+00:00
 -- url     : https://prove2.me/theorems/1bb7e675-4b77-5d06-8da9-beb86f693aa6

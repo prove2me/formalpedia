@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e8.Thm_GlobalTheory_FlatForm_gaussGL_ne_zero
 -- name    : GlobalTheory.FlatForm.gaussGL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:46:27.454927+00:00
 -- url     : https://prove2.me/theorems/fae8b147-e1a3-5f0f-8719-f9c1e1fed41e

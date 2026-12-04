@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_18.Thm_GlobalTheory_KerTensor_ker_tensor
 -- name    : GlobalTheory.KerTensor.ker_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:27:45.275511+00:00
 -- url     : https://prove2.me/theorems/8418e96f-37ea-545d-b6d1-29b04147013e

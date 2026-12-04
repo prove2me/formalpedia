@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3c.Thm_GlobalTheory_InertiaRestrict_map_mem_of_lt_one_iff
 -- name    : GlobalTheory.InertiaRestrict.map_mem_of_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:15:34.043381+00:00
 -- url     : https://prove2.me/theorems/3b3c145f-e9c4-5d1f-8869-d439b183aa80

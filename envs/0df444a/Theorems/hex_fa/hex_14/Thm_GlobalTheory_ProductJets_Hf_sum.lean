@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_14.Thm_GlobalTheory_ProductJets_Hf_sum
 -- name    : GlobalTheory.ProductJets.Hf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:24:52.520678+00:00
 -- url     : https://prove2.me/theorems/fa140e41-262c-50e6-8cf9-5c8f6d0ba4fd

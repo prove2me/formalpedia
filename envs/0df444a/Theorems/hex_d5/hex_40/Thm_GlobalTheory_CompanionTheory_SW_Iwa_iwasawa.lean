@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_40.Thm_GlobalTheory_CompanionTheory_SW_Iwa_iwasawa
 -- name    : GlobalTheory.CompanionTheory.SW.Iwa.iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T20:03:59.612134+00:00
 -- url     : https://prove2.me/theorems/d5408798-3c87-522c-b6d0-24bf280ea683

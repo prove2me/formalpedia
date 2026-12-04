@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a8.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cj_fromBlocks
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cj_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:19:55.845182+00:00
 -- url     : https://prove2.me/theorems/eea828ec-2a07-5592-8cb4-4a79e5e1ec25

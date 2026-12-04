@@ -7029,9 +7029,9 @@
 {"parent": "Formalism.MainNotions.G.LatticeSystems.ch_chain", "child": "Formalism_SharpRestriction_GrowthBounds_LatticeSystems", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.LatticeSystems.ch_chain", "child": "Formalism_SharpRestriction_GrowthBounds_SelectionLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.LatticeSystems.ch_chain", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsMemTameDescentClassEqOfPowMem", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuationStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PrimePowDivisibilityOfDescentDatumStatement", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsMemTameDescentClassEqOfPowMem", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinDescentMonodromyImageValuationStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LcImage_exists_mem_Y__Lc_cls_eq_c14f70af0948", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PrimePowDivisibilityOfDescentDatumStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemTowerUnionAdjoinIntegralClosureIff", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NotIsTrDataGaussianIntOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemTowerUnionAdjoinIntegralClosureIff", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_CosetTrace", "via": ["statement"]}
 {"parent": "P2M_Formalism_MainNotions_BridgeLemma__rowsT_Tr_pos_dfd416b7dd2a", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LocalModelPeriodLattices", "via": ["solution", "statement"]}
@@ -90429,14 +90429,14 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ZpowWNe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_Integral", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ZpowWNe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_CoB", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ZpowWNe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_CharpolyFlag", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicPrimitiveVectorCompactRescaleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicAndBlockOneNondegenerateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompact", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicPrimitiveVectorCompactRescaleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicAndBlockOneNondegenerateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Iwa.iwasawa", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicUnitaryStabilizerCocompact", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsTorusExtensionPointsPullbackFieldPoint", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CubicalBundlePairingCompatiblePullback", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsTorusExtensionPointsPullbackFieldPoint", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_CubWeilOfInjective", "via": ["statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p4_w7", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_93.Thm_GlobalTheory_EtaVal_card_mul_phiC_le_valuation
 -- name    : GlobalTheory.EtaVal.card_mul_phiC_le_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:37:43.969754+00:00
 -- url     : https://prove2.me/theorems/0a93412d-8ae9-5465-8128-24d337d77277

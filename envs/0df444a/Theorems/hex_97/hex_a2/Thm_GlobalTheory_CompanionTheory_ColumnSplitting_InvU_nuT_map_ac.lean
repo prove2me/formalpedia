@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a2.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_InvU_nuT_map_ac
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.InvU.nuT_map_ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:03:20.640485+00:00
 -- url     : https://prove2.me/theorems/97a2d59b-1eb6-5117-9ef4-c108c3388391

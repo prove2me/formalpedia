@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7c.Thm_GroundTheory_PAdicHodge_WABridge_rep_eq
 -- name    : GroundTheory.PAdicHodge.WABridge.rep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:24.21013+00:00
 -- url     : https://prove2.me/theorems/dd7c1488-d9a9-5371-81d6-9603ea69ec61

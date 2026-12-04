@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b1.Thm_GlobalTheory_CompanionTheory_ReorderRev_exists_append_decomp
 -- name    : GlobalTheory.CompanionTheory.ReorderRev.exists_append_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:13.741543+00:00
 -- url     : https://prove2.me/theorems/18b1160d-11b3-51dd-9bce-081d0b2c9b30

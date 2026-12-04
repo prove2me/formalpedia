@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_dc.Thm_GlobalTheory_Proof_NarrowJetMoments_support_eq_dualPoints
 -- name    : GlobalTheory.Proof.NarrowJetMoments.support_eq_dualPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:40:28.140167+00:00
 -- url     : https://prove2.me/theorems/f9dcd400-ffe4-5bb9-908f-07158f66aa2f

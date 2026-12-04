@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a6.Thm_GlobalTheory_CompanionTheory_CFin_Tri_exists_least
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.exists_least
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:39.557273+00:00
 -- url     : https://prove2.me/theorems/9ea64f9a-897f-5f4c-852a-208379e38e7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_95.Thm_GlobalTheory_T_symplectic_hom_transpose_gram_darboux
 -- name    : GlobalTheory.T.symplectic_hom_transpose_gram_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:52:38.285046+00:00
 -- url     : https://prove2.me/theorems/54951915-3ab5-53a2-86e5-6ccde33a67aa

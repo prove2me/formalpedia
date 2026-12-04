@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d3.Thm_GlobalTheory_GdegPow_gdeg_pow
 -- name    : GlobalTheory.GdegPow.gdeg_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:45.447167+00:00
 -- url     : https://prove2.me/theorems/dbd3f107-666f-582f-a6ac-bc4068e17682

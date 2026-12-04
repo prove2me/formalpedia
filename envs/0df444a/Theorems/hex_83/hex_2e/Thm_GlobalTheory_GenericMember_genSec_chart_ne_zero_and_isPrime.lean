@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2e.Thm_GlobalTheory_GenericMember_genSec_chart_ne_zero_and_isPrime
 -- name    : GlobalTheory.GenericMember.genSec_chart_ne_zero_and_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:41.355712+00:00
 -- url     : https://prove2.me/theorems/832e4395-aa51-5152-a600-334aed9b5472

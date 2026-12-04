@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_eval_div_pow_dad3f3c1431d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_eval_div_pow_dad3f3c1431d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:06:49.247+00:00
 -- url     : https://prove2.me/theorems/1cd4695b-a12e-5f78-8c56-f2ca1258cf41

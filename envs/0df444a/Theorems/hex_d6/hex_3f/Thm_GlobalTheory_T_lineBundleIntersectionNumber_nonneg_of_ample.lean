@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3f.Thm_GlobalTheory_T_lineBundleIntersectionNumber_nonneg_of_ample
 -- name    : GlobalTheory.T.lineBundleIntersectionNumber_nonneg_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:26.468433+00:00
 -- url     : https://prove2.me/theorems/d63fcae2-68e8-518e-b52c-359847587328

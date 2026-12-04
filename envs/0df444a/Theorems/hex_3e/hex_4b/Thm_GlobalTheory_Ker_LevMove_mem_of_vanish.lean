@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4b.Thm_GlobalTheory_Ker_LevMove_mem_of_vanish
 -- name    : GlobalTheory.Ker.LevMove.mem_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:21.351701+00:00
 -- url     : https://prove2.me/theorems/3e4b95a8-6227-519d-bc5a-b6dbf71d22fc

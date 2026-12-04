@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_36.Thm_GlobalTheory_CompanionTheory_DiagProperProof_th_th
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.th_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:35:59.673351+00:00
 -- url     : https://prove2.me/theorems/f9366260-f228-5074-a2b4-b8b5adf8606b

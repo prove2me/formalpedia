@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2c.Thm_GlobalTheory_Mem_DiscRoot_exists_vieta_four
 -- name    : GlobalTheory.Mem.DiscRoot.exists_vieta_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:00.287226+00:00
 -- url     : https://prove2.me/theorems/7d2c098a-fc4c-5d7a-bc12-066ac8fd332d

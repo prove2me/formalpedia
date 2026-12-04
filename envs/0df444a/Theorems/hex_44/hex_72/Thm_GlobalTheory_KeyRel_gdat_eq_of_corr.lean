@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_72.Thm_GlobalTheory_KeyRel_gdat_eq_of_corr
 -- name    : GlobalTheory.KeyRel.gdat_eq_of_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:30:48.753565+00:00
 -- url     : https://prove2.me/theorems/44729d1b-cbed-5844-8a0a-cb17217b8be4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_54.Thm_GlobalTheory_InertKatFrame_mem_KAt_of_frame
 -- name    : GlobalTheory.InertKatFrame.mem_KAt_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:53:54.135724+00:00
 -- url     : https://prove2.me/theorems/51548244-75e7-513c-9a0c-05866f86f784

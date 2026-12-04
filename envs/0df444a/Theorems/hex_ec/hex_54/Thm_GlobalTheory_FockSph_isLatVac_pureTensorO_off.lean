@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_54.Thm_GlobalTheory_FockSph_isLatVac_pureTensorO_off
 -- name    : GlobalTheory.FockSph.isLatVac_pureTensorO_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:45:41.039423+00:00
 -- url     : https://prove2.me/theorems/ec54b748-9e5a-52cc-9b33-fc76c1ecec1b

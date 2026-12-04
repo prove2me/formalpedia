@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_91.Thm_GlobalTheory_HolDict_HolOf_core
 -- name    : GlobalTheory.HolDict.HolOf.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:21:32.388524+00:00
 -- url     : https://prove2.me/theorems/a39190c7-221e-5427-952f-23bf47bed397

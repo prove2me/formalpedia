@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a7.Thm_GlobalTheory_SameInner_map_latSpan
 -- name    : GlobalTheory.SameInner.map_latSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:29.671593+00:00
 -- url     : https://prove2.me/theorems/86a79f57-da83-5eb9-92b1-533b5a61f2a5

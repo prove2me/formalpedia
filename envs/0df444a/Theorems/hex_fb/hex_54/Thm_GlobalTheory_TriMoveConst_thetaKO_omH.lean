@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_54.Thm_GlobalTheory_TriMoveConst_thetaKO_omH
 -- name    : GlobalTheory.TriMoveConst.thetaKO_omH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:19:28.523821+00:00
 -- url     : https://prove2.me/theorems/fb544a9b-23b9-5d69-ac71-0fda531d07ea

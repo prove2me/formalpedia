@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c1.Thm_GlobalTheory_MumfordChart_hasChart_iff
 -- name    : GlobalTheory.MumfordChart.hasChart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:46:38.653252+00:00
 -- url     : https://prove2.me/theorems/a0c1554b-5de0-54a5-bf7f-b6a19f2e1e29

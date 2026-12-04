@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_92.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_cnt_le_card
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.cnt_le_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:14:30.395472+00:00
 -- url     : https://prove2.me/theorems/b3923e4c-820a-50a4-a408-3a06ab4b3228

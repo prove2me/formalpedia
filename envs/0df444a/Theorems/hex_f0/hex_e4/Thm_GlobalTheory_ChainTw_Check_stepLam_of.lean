@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e4.Thm_GlobalTheory_ChainTw_Check_stepLam_of
 -- name    : GlobalTheory.ChainTw.Check.stepLam_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:47:17.809184+00:00
 -- url     : https://prove2.me/theorems/f0e4a076-9525-543f-bdc6-ce6a2a4fa011

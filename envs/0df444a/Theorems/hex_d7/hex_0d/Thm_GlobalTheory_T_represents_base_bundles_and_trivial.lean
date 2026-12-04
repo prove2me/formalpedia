@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0d.Thm_GlobalTheory_T_represents_base_bundles_and_trivial
 -- name    : GlobalTheory.T.represents_base_bundles_and_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:19:55.83569+00:00
 -- url     : https://prove2.me/theorems/d70d6ad8-5944-5d53-84b6-92f99568070b

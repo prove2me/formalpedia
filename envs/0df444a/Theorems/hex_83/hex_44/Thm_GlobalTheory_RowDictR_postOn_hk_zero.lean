@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_44.Thm_GlobalTheory_RowDictR_postOn_hk_zero
 -- name    : GlobalTheory.RowDictR.postOn_hk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:18.3533+00:00
 -- url     : https://prove2.me/theorems/83447bb2-7418-52d0-8d16-9a51ae2625ea

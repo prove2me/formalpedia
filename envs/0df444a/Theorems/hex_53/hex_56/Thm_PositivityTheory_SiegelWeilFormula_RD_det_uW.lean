@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_56.Thm_PositivityTheory_SiegelWeilFormula_RD_det_uW
 -- name    : PositivityTheory.SiegelWeilFormula.RD.det_uW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:31.930904+00:00
 -- url     : https://prove2.me/theorems/5356cfb8-ae15-57bd-bf81-81d37cddce9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_20.Thm_GlobalTheory_T_finite_torsion_centralizer_alt
 -- name    : GlobalTheory.T.finite_torsion_centralizer_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:33:44.823304+00:00
 -- url     : https://prove2.me/theorems/1820732c-2190-5628-a20d-1245cbbc2cc4

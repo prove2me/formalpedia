@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ce.Thm_GlobalTheory_Eis_sphConv
 -- name    : GlobalTheory.Eis.sphConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:54.391114+00:00
 -- url     : https://prove2.me/theorems/8bce4fed-f927-594a-aab1-e294b1961034

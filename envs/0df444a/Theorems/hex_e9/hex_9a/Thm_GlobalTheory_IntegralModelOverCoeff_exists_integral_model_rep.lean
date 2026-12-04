@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9a.Thm_GlobalTheory_IntegralModelOverCoeff_exists_integral_model_rep
 -- name    : GlobalTheory.IntegralModelOverCoeff.exists_integral_model_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:37.074152+00:00
 -- url     : https://prove2.me/theorems/e99a5b1a-3842-59cc-861e-c5ed698d44f1

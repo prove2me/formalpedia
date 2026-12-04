@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5b.Thm_GlobalTheory_HyodoOrth_hyodo_orth
 -- name    : GlobalTheory.HyodoOrth.hyodo_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:52.659704+00:00
 -- url     : https://prove2.me/theorems/c65bb4a7-f76e-5b3b-b574-590b5cbc3812

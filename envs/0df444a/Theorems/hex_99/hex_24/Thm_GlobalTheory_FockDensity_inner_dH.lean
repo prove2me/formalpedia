@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_24.Thm_GlobalTheory_FockDensity_inner_dH
 -- name    : GlobalTheory.FockDensity.inner_dH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:47.289489+00:00
 -- url     : https://prove2.me/theorems/9924c61b-0f07-5898-8f7b-1f25ae8a4376

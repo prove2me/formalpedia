@@ -5116,7 +5116,7 @@
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.AdM.ring_clauses_at_uniformizer", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DvOZeroHigh", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2707", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3966", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2018", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2018", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.E.etale_a2_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.E.etale_a2_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.E.etale_a2_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator", "via": ["solution", "statement"]}
@@ -64719,7 +64719,7 @@
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave16_chunk126", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave16_chunk126", "child": "syracuseSevenMod32New28Step16Wave16Chunk126Classes", "via": ["solution", "statement"]}
 {"parent": "Development_EtaleCohomology_EtaleTrace_PrimSplitPf", "child": "Development_EtaleCohomology_EtaleTrace_TwZeroPfSplit", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2020", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2020", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagForms_proof_76ee866dcf5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsDiagDiv", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagForms_proof_76ee866dcf5f", "child": "P2M_GroundTheory_Heights__Heights_Inter_DiagR_proof_441a1a0d7a6f", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_DiagForms_proof_76ee866dcf5f", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagForms", "via": ["solution", "statement"]}

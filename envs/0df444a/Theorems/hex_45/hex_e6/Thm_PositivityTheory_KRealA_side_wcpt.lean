@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e6.Thm_PositivityTheory_KRealA_side_wcpt
 -- name    : PositivityTheory.KRealA.side_wcpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:39:01.888972+00:00
 -- url     : https://prove2.me/theorems/45e6b41e-da08-5190-93b7-ff2907dbe166

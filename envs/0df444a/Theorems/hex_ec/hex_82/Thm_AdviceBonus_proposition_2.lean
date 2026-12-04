@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_82.Thm_AdviceBonus_proposition_2
 -- name    : AdviceBonus.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:45:58.813156+00:00
 -- url     : https://prove2.me/theorems/ec822c70-de03-4642-9397-52b6ebf6e108

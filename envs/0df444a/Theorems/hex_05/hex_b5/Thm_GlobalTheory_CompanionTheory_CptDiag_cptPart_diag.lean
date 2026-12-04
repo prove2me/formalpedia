@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b5.Thm_GlobalTheory_CompanionTheory_CptDiag_cptPart_diag
 -- name    : GlobalTheory.CompanionTheory.CptDiag.cptPart_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:19.142943+00:00
 -- url     : https://prove2.me/theorems/05b5dc2e-e241-5708-b6e1-9d3874a20c97

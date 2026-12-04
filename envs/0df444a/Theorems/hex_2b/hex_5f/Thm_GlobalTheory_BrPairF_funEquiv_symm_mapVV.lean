@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5f.Thm_GlobalTheory_BrPairF_funEquiv_symm_mapVV
 -- name    : GlobalTheory.BrPairF.funEquiv_symm_mapVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:17:50.736003+00:00
 -- url     : https://prove2.me/theorems/2b5ff21d-1670-552e-86cb-392406d650fe

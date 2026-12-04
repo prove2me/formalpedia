@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ba.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_of_lt
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:25.033833+00:00
 -- url     : https://prove2.me/theorems/f5ba63fb-1504-5894-8a4a-a1248cb95919

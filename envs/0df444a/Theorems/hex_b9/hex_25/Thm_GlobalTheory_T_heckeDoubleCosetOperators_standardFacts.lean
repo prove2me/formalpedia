@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_25.Thm_GlobalTheory_T_heckeDoubleCosetOperators_standardFacts
 -- name    : GlobalTheory.T.heckeDoubleCosetOperators_standardFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:53:31.793517+00:00
 -- url     : https://prove2.me/theorems/b92594c5-6730-5d5c-802b-74b774f38015

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a8.Thm_GlobalTheory_T_weakExponential_action_on_fockVectors
 -- name    : GlobalTheory.T.weakExponential_action_on_fockVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:12:22.438828+00:00
 -- url     : https://prove2.me/theorems/d2a8b738-8cc7-5071-8ad3-3052f78cffc6

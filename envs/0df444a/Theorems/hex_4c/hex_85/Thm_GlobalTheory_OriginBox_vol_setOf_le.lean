@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_85.Thm_GlobalTheory_OriginBox_vol_setOf_le
 -- name    : GlobalTheory.OriginBox.vol_setOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:03:44.729759+00:00
 -- url     : https://prove2.me/theorems/4c853c78-c981-5571-9b4d-e9c5844805a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_45.Thm_GlobalTheory_NefNumericsModel_product_nonneg_curve
 -- name    : GlobalTheory.NefNumericsModel.product_nonneg_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:25.365392+00:00
 -- url     : https://prove2.me/theorems/1b4542f7-90a0-55ce-90de-c233e7f1f0cf

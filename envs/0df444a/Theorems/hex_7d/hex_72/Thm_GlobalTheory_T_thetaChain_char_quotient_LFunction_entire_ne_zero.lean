@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_72.Thm_GlobalTheory_T_thetaChain_char_quotient_LFunction_entire_ne_zero
 -- name    : GlobalTheory.T.thetaChain_char_quotient_LFunction_entire_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:21:26.237888+00:00
 -- url     : https://prove2.me/theorems/7d72f15f-b47c-5792-876e-0d19663ef51a

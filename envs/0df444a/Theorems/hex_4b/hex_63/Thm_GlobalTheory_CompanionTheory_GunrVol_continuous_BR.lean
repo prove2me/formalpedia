@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_63.Thm_GlobalTheory_CompanionTheory_GunrVol_continuous_BR
 -- name    : GlobalTheory.CompanionTheory.GunrVol.continuous_BR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:02.093481+00:00
 -- url     : https://prove2.me/theorems/4b631dc1-ad6d-5db4-a98a-08c06a538036

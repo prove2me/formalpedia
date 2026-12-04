@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_GlobalTheory_LeviShift_prod_absChi_Iic
 -- name    : GlobalTheory.LeviShift.prod_absChi_Iic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:50:34.060903+00:00
 -- url     : https://prove2.me/theorems/4e96219f-0b6d-5911-957e-0b231fb2dfe7

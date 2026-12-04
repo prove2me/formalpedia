@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_35.Thm_GlobalTheory_Reidx_phiQ_eq
 -- name    : GlobalTheory.Reidx.phiQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:51:41.738043+00:00
 -- url     : https://prove2.me/theorems/6a3595d1-45e4-5de9-b1ea-f5fa72d0e212

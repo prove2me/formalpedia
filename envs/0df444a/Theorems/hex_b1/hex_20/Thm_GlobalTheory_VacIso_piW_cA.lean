@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_20.Thm_GlobalTheory_VacIso_piW_cA
 -- name    : GlobalTheory.VacIso.piW_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:24:00.816392+00:00
 -- url     : https://prove2.me/theorems/b1205815-4a51-5e92-8514-a44012889c1c

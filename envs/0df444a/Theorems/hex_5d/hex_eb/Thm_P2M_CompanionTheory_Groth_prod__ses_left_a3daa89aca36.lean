@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_eb.Thm_P2M_CompanionTheory_Groth_prod__ses_left_a3daa89aca36
 -- name    : P2M_CompanionTheory_Groth_prod__ses_left_a3daa89aca36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:41.750478+00:00
 -- url     : https://prove2.me/theorems/5deba890-9bf2-5d62-ae07-d7536c3506ae

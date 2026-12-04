@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6d.Thm_GlobalTheory_Mem_Fld_TorsionSize_card_GL_le
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.card_GL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:40.477433+00:00
 -- url     : https://prove2.me/theorems/086de51b-a905-59fe-9ae1-094833a10c0f

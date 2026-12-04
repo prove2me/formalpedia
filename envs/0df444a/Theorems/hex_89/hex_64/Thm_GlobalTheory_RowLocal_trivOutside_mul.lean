@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_64.Thm_GlobalTheory_RowLocal_trivOutside_mul
 -- name    : GlobalTheory.RowLocal.trivOutside_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:28.297225+00:00
 -- url     : https://prove2.me/theorems/896411b9-0029-5d96-9098-30a548e02f20

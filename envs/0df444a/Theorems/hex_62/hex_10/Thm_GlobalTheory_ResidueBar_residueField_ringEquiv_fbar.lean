@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_10.Thm_GlobalTheory_ResidueBar_residueField_ringEquiv_fbar
 -- name    : GlobalTheory.ResidueBar.residueField_ringEquiv_fbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:04.958568+00:00
 -- url     : https://prove2.me/theorems/62104c47-ae36-5131-b517-547a87d3cfbb

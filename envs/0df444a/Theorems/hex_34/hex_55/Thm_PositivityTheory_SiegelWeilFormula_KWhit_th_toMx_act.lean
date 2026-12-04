@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_55.Thm_PositivityTheory_SiegelWeilFormula_KWhit_th_toMx_act
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.th_toMx_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:22.440476+00:00
 -- url     : https://prove2.me/theorems/34557706-a6d7-5f37-923b-2090de4253d4

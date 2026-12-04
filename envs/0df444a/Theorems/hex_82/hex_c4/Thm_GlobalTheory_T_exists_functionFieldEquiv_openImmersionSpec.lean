@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c4.Thm_GlobalTheory_T_exists_functionFieldEquiv_openImmersionSpec
 -- name    : GlobalTheory.T.exists_functionFieldEquiv_openImmersionSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:45.131584+00:00
 -- url     : https://prove2.me/theorems/82c4fcdb-8250-5206-836d-d2b02bd9a49f

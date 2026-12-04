@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2d.Thm_GlobalTheory_Mem_Fld_RayExp_pow_finrank_principal
 -- name    : GlobalTheory.Mem.Fld.RayExp.pow_finrank_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:01:28.748485+00:00
 -- url     : https://prove2.me/theorems/d32d9567-9174-5067-bf98-731b04c1133f

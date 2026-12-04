@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_15.Thm_FunctorialResolution_EmbeddedResolution_comap_strictTransform_of_iso
 -- name    : FunctorialResolution.EmbeddedResolution.comap_strictTransform_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:11.840488+00:00
 -- url     : https://prove2.me/theorems/a31595c7-616c-5488-947b-7198470a6eaf

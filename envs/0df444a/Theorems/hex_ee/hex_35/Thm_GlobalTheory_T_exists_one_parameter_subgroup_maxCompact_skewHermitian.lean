@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_35.Thm_GlobalTheory_T_exists_one_parameter_subgroup_maxCompact_skewHermitian
 -- name    : GlobalTheory.T.exists_one_parameter_subgroup_maxCompact_skewHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:15.730449+00:00
 -- url     : https://prove2.me/theorems/ee35d273-e6cb-534c-b366-6b8fb5162d22

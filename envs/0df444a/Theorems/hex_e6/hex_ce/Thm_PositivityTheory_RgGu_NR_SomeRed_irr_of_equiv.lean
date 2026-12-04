@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ce.Thm_PositivityTheory_RgGu_NR_SomeRed_irr_of_equiv
 -- name    : PositivityTheory.RgGu.NR.SomeRed.irr_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:07:02.724309+00:00
 -- url     : https://prove2.me/theorems/e6cefc20-7e4e-5d5f-8ffa-bdf99cb374f6

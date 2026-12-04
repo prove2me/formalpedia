@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_37.Thm_OTPPerfectSecrecy_posterior_equals_prior
 -- name    : OTPPerfectSecrecy.posterior_equals_prior
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:43:29.256182+00:00
 -- url     : https://prove2.me/theorems/58374fe9-0f8e-5abe-af17-537234980ca0

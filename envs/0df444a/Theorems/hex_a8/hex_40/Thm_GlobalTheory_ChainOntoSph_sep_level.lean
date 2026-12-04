@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_40.Thm_GlobalTheory_ChainOntoSph_sep_level
 -- name    : GlobalTheory.ChainOntoSph.sep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:39.503676+00:00
 -- url     : https://prove2.me/theorems/a8407914-f506-5ad3-a345-e54f9ba27a19

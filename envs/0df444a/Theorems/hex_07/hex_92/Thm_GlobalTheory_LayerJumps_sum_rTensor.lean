@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_92.Thm_GlobalTheory_LayerJumps_sum_rTensor
 -- name    : GlobalTheory.LayerJumps.sum_rTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:39:10.737695+00:00
 -- url     : https://prove2.me/theorems/079233ef-22af-5925-a61d-20bc3510a7e5

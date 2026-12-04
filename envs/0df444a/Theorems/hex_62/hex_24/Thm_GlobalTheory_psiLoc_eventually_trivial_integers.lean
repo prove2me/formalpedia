@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_24.Thm_GlobalTheory_psiLoc_eventually_trivial_integers
 -- name    : GlobalTheory.psiLoc_eventually_trivial_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:41:00.762601+00:00
 -- url     : https://prove2.me/theorems/62247292-8291-59e5-8a5e-cd641b014e92

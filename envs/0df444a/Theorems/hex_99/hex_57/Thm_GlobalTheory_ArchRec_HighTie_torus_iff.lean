@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_57.Thm_GlobalTheory_ArchRec_HighTie_torus_iff
 -- name    : GlobalTheory.ArchRec.HighTie.torus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:13.507559+00:00
 -- url     : https://prove2.me/theorems/9957ce39-e93d-5446-acea-7a409b3ada6f

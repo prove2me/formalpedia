@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_72.Thm_GlobalTheory_T_map_coboundary_swap_pullback_commute
 -- name    : GlobalTheory.T.map_coboundary_swap_pullback_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:26:14.316883+00:00
 -- url     : https://prove2.me/theorems/6c72e852-b12b-5a10-ae8b-d8e2ab5ee0bd

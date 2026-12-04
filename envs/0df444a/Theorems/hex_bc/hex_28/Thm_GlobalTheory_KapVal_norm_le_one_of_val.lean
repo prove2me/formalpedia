@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_28.Thm_GlobalTheory_KapVal_norm_le_one_of_val
 -- name    : GlobalTheory.KapVal.norm_le_one_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:25.456485+00:00
 -- url     : https://prove2.me/theorems/bc28a45b-ab33-5c55-b78a-66df76dff163

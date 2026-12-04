@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_01.Thm_GlobalTheory_JacBlock_blk_natAdd
 -- name    : GlobalTheory.JacBlock.blk_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:11:11.614681+00:00
 -- url     : https://prove2.me/theorems/3c013d92-52bf-5f3f-bfd4-32df0f21bb22

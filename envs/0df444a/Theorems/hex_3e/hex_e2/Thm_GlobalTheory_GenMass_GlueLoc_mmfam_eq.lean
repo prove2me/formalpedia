@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e2.Thm_GlobalTheory_GenMass_GlueLoc_mmfam_eq
 -- name    : GlobalTheory.GenMass.GlueLoc.mmfam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:12.318771+00:00
 -- url     : https://prove2.me/theorems/3ee2bf20-be92-5f48-a53c-85e922e10a57

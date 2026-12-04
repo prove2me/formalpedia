@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f6.Thm_GlobalTheory_DownLift_GenFinite_sum_compF_eq_zero
 -- name    : GlobalTheory.DownLift.GenFinite.sum_compF_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:46:46.990488+00:00
 -- url     : https://prove2.me/theorems/faf621c0-27a9-5955-9258-91e0d759d611

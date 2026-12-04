@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_GlobalTheory_ThetaDens_eLpNorm_sub_tendsto_of_unif
 -- name    : GlobalTheory.ThetaDens.eLpNorm_sub_tendsto_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:17.697569+00:00
 -- url     : https://prove2.me/theorems/9813147d-500b-5eb2-a977-d775900a04bd

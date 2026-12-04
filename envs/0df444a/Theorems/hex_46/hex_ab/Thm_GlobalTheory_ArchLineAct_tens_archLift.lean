@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ab.Thm_GlobalTheory_ArchLineAct_tens_archLift
 -- name    : GlobalTheory.ArchLineAct.tens_archLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:29.837482+00:00
 -- url     : https://prove2.me/theorems/46abd54a-7bbb-528a-bf00-a4c6828d0a58

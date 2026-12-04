@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ed.Thm_GlobalTheory_ArchRec_HighTie_sb_mul_self
 -- name    : GlobalTheory.ArchRec.HighTie.sb_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:40.833871+00:00
 -- url     : https://prove2.me/theorems/bced8d4b-cd06-56f1-9ea5-5bbcc248681d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e8.Thm_GlobalTheory_MaxLevelLift_exists_intG_cong
 -- name    : GlobalTheory.MaxLevelLift.exists_intG_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:48:25.623681+00:00
 -- url     : https://prove2.me/theorems/b3e877d4-3924-56b8-a5aa-b2d3c849a183

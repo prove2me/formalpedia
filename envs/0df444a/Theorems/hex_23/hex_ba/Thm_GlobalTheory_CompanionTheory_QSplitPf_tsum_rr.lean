@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ba.Thm_GlobalTheory_CompanionTheory_QSplitPf_tsum_rr
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.tsum_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:37:44.527833+00:00
 -- url     : https://prove2.me/theorems/23ba16a1-0ffe-5a70-8c6b-e9b02c0dbc2e

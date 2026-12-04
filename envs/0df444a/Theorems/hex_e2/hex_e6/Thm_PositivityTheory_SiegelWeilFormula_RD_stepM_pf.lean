@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e6.Thm_PositivityTheory_SiegelWeilFormula_RD_stepM_pf
 -- name    : PositivityTheory.SiegelWeilFormula.RD.stepM_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:59:52.773307+00:00
 -- url     : https://prove2.me/theorems/e2e631f5-6e1a-5207-822e-32dadaba5ee2

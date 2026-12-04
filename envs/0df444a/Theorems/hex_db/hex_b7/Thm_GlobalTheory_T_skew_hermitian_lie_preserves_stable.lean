@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b7.Thm_GlobalTheory_T_skew_hermitian_lie_preserves_stable
 -- name    : GlobalTheory.T.skew_hermitian_lie_preserves_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:53:54.192428+00:00
 -- url     : https://prove2.me/theorems/dbb7c997-75ad-53f9-8cc1-9d6850c170db

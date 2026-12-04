@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_65.Thm_GlobalTheory_KerWt_unfolding_gl_eval
 -- name    : GlobalTheory.KerWt.unfolding_gl_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:41.075612+00:00
 -- url     : https://prove2.me/theorems/4a6503bc-99ce-570c-a45e-deefb901afa7

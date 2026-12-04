@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f7.Thm_GlobalTheory_FockSph_killed_aPlus
 -- name    : GlobalTheory.FockSph.killed_aPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:45:34.327193+00:00
 -- url     : https://prove2.me/theorems/f4f76d06-6ce6-5762-bcd6-cdbb621f2b8e

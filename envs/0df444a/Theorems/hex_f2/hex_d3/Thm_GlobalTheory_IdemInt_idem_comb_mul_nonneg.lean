@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d3.Thm_GlobalTheory_IdemInt_idem_comb_mul_nonneg
 -- name    : GlobalTheory.IdemInt.idem_comb_mul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:23:57.279196+00:00
 -- url     : https://prove2.me/theorems/f2d34f18-8625-5d7c-9cc8-00b7aeb50afe

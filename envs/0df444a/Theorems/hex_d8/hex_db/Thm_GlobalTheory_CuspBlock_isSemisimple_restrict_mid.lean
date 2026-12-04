@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_db.Thm_GlobalTheory_CuspBlock_isSemisimple_restrict_mid
 -- name    : GlobalTheory.CuspBlock.isSemisimple_restrict_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:11:59.22291+00:00
 -- url     : https://prove2.me/theorems/d8dbdac0-435e-5678-b971-40c6a6622ee7

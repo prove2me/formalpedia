@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_58.Thm_GlobalTheory_CompanionTheory_OrbitCount_proj_mk
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.proj_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:29.567695+00:00
 -- url     : https://prove2.me/theorems/5c5881b2-39d3-5ab8-8ea2-150b686834ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a0.Thm_GroundTheory_Arith_SchemeCoh_cechK_succ_le
 -- name    : GroundTheory.Arith.SchemeCoh.cechK_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:17.905677+00:00
 -- url     : https://prove2.me/theorems/0aa09752-dad3-5877-a430-d8a762b9b817

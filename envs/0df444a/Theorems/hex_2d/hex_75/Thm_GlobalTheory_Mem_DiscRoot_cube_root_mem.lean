@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_75.Thm_GlobalTheory_Mem_DiscRoot_cube_root_mem
 -- name    : GlobalTheory.Mem.DiscRoot.cube_root_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:22.540373+00:00
 -- url     : https://prove2.me/theorems/2d75f766-22ee-5015-ab2d-433fe1495768

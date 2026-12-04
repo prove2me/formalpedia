@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_GlobalTheory_T_convolution_right_invariant_open_compact
 -- name    : GlobalTheory.T.convolution_right_invariant_open_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:46:04.695929+00:00
 -- url     : https://prove2.me/theorems/de04a27b-b2d9-5953-be49-a063cea76742

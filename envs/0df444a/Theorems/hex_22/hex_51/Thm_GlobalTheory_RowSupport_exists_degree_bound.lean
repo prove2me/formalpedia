@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_51.Thm_GlobalTheory_RowSupport_exists_degree_bound
 -- name    : GlobalTheory.RowSupport.exists_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:48.63322+00:00
 -- url     : https://prove2.me/theorems/2251fd76-cda7-52da-932e-7ed9aba2ac5b

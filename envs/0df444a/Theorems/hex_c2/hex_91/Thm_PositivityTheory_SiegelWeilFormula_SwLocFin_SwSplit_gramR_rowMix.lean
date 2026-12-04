@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_91.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_SwSplit_gramR_rowMix
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.SwSplit.gramR_rowMix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:01:46.410525+00:00
 -- url     : https://prove2.me/theorems/c291a745-218d-5300-9c15-665ab9b5dc4f

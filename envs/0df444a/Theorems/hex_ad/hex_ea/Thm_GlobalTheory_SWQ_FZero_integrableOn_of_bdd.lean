@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ea.Thm_GlobalTheory_SWQ_FZero_integrableOn_of_bdd
 -- name    : GlobalTheory.SWQ.FZero.integrableOn_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:32.442017+00:00
 -- url     : https://prove2.me/theorems/adea20cf-de9e-52f7-9314-ce117b704a0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_85.Thm_GlobalTheory_HolDictModel_der_pow
 -- name    : GlobalTheory.HolDictModel.der_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:54.778476+00:00
 -- url     : https://prove2.me/theorems/e18523fd-2bcd-59c5-a5da-fc81f641fa38

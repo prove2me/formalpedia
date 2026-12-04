@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b9.Thm_GlobalTheory_ChainOnto_satEig_map_add_seg
 -- name    : GlobalTheory.ChainOnto.satEig_map_add_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:11:37.297178+00:00
 -- url     : https://prove2.me/theorems/cfb97e94-72dc-5603-9a0b-2fc27d27d404

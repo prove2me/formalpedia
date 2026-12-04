@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f1.Thm_GlobalTheory_T_archimedean_compact_set_density_bounded
 -- name    : GlobalTheory.T.archimedean_compact_set_density_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:01:57.197174+00:00
 -- url     : https://prove2.me/theorems/98f15b24-7beb-5c5a-a35b-9e39a3d53c58

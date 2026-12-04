@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_40.Thm_FunctorialResolution_EmbeddedResolution_exists_iso_subscheme_of_ker_eq_strictTransform
 -- name    : FunctorialResolution.EmbeddedResolution.exists_iso_subscheme_of_ker_eq_strictTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:26.579507+00:00
 -- url     : https://prove2.me/theorems/e9408581-c084-5409-be63-e9fbb2d20204

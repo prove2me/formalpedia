@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_01.Thm_GlobalTheory_InertLatLength_length_eq_addVal
 -- name    : GlobalTheory.InertLatLength.length_eq_addVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:01:29.607593+00:00
 -- url     : https://prove2.me/theorems/920130d3-39be-5252-830d-6da3d5e0416c

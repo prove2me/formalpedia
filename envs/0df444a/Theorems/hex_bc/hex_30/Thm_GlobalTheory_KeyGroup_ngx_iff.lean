@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_KeyGroup_ngx_iff
 -- name    : GlobalTheory.KeyGroup.ngx_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:34:01.39349+00:00
 -- url     : https://prove2.me/theorems/bc306f19-4f3b-5b99-ae5c-907c472a154d

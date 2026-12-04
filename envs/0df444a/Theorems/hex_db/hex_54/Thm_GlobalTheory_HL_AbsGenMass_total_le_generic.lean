@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_54.Thm_GlobalTheory_HL_AbsGenMass_total_le_generic
 -- name    : GlobalTheory.HL.AbsGenMass.total_le_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:23:29.00332+00:00
 -- url     : https://prove2.me/theorems/db540c9c-4b97-5487-af50-410aec5b9571

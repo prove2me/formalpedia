@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_93.Thm_GlobalTheory_HWL_Rational_approx
 -- name    : GlobalTheory.HWL.Rational.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:09:21.264494+00:00
 -- url     : https://prove2.me/theorems/4f93ed71-d070-5371-a598-a98a7c1a4321

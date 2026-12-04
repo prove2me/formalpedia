@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_11.Thm_GlobalTheory_CartanPt_mixJ_map
 -- name    : GlobalTheory.CartanPt.mixJ_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:44:28.279216+00:00
 -- url     : https://prove2.me/theorems/0f114d14-7112-58f3-9f4b-916e2fef5811

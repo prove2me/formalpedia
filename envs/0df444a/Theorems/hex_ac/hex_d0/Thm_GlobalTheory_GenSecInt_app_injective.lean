@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d0.Thm_GlobalTheory_GenSecInt_app_injective
 -- name    : GlobalTheory.GenSecInt.app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:42:18.316275+00:00
 -- url     : https://prove2.me/theorems/acd04764-c904-51be-9e8b-9cfd9e958ba5

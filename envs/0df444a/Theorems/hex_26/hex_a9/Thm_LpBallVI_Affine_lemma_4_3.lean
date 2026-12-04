@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a9.Thm_LpBallVI_Affine_lemma_4_3
 -- name    : LpBallVI.Affine.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T21:11:02.601574+00:00
 -- url     : https://prove2.me/theorems/26a9af23-4e78-4c1a-ad75-187161003cf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d2.Thm_GlobalTheory_T_homLatticeIdeal_isUnit_splitPlace
 -- name    : GlobalTheory.T.homLatticeIdeal_isUnit_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:42.430374+00:00
 -- url     : https://prove2.me/theorems/d4d2c262-f000-5bb7-aaba-25f523727a7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e1.Thm_GlobalTheory_TwOrbLat_exists_norm_ge
 -- name    : GlobalTheory.TwOrbLat.exists_norm_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:37.207992+00:00
 -- url     : https://prove2.me/theorems/c8e145d3-93ff-51d9-85d2-6c5186342fd9

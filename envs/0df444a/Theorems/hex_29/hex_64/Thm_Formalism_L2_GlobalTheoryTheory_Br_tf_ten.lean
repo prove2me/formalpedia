@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_64.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_ten
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:59:23.691383+00:00
 -- url     : https://prove2.me/theorems/29648869-a8e0-5c05-b1d0-634fb8bb962d

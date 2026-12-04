@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_86.Thm_GlobalTheory_T_rel_index_ne_zero_of_open_le
 -- name    : GlobalTheory.T.rel_index_ne_zero_of_open_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:11.991511+00:00
 -- url     : https://prove2.me/theorems/2086b406-2af7-5da7-a37f-e86421bd43ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5a.Thm_Formalism_L2_SG_RealObj_EnergyIntQ_BM_locDDQ
 -- name    : Formalism.L2.SG.RealObj.EnergyIntQ.BM.locDDQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:50:12.760699+00:00
 -- url     : https://prove2.me/theorems/715aa915-1e5b-5625-b156-3cdb21369dd4

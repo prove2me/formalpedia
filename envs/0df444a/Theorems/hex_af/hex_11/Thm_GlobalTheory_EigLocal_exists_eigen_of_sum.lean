@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_11.Thm_GlobalTheory_EigLocal_exists_eigen_of_sum
 -- name    : GlobalTheory.EigLocal.exists_eigen_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:44.625483+00:00
 -- url     : https://prove2.me/theorems/af114058-050a-5221-b7c3-dc06c9569c41

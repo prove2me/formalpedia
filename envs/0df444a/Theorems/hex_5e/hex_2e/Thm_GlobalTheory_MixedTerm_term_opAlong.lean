@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2e.Thm_GlobalTheory_MixedTerm_term_opAlong
 -- name    : GlobalTheory.MixedTerm.term_opAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:49.139751+00:00
 -- url     : https://prove2.me/theorems/5e2e9ba1-e0f8-5885-978a-78167b714569

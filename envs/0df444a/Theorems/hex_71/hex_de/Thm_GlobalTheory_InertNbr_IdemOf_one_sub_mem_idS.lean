@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_de.Thm_GlobalTheory_InertNbr_IdemOf_one_sub_mem_idS
 -- name    : GlobalTheory.InertNbr.IdemOf.one_sub_mem_idS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:38:55.719641+00:00
 -- url     : https://prove2.me/theorems/71de65f3-dd4d-5443-ac66-a219956fa215

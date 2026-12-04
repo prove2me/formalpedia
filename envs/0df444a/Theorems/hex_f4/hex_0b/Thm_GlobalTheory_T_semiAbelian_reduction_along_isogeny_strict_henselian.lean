@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0b.Thm_GlobalTheory_T_semiAbelian_reduction_along_isogeny_strict_henselian
 -- name    : GlobalTheory.T.semiAbelian_reduction_along_isogeny_strict_henselian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:42.52447+00:00
 -- url     : https://prove2.me/theorems/f40be520-9816-5f8f-b543-72432feaf2e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a2.Thm_GlobalTheory_KerJ_CharModel_not_mtIs
 -- name    : GlobalTheory.KerJ.CharModel.not_mtIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:16:35.995638+00:00
 -- url     : https://prove2.me/theorems/3ea2417c-ed96-55f6-9522-f90e731d50c9

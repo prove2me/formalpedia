@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_83.Thm_GlobalTheory_InertLoc_Chart_pi_rk
 -- name    : GlobalTheory.InertLoc.Chart.pi_rk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:22.008689+00:00
 -- url     : https://prove2.me/theorems/ab830b99-a439-55f0-b82a-ef5e6913f652

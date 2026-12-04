@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bc.Thm_PositivityTheory_jumpWindows_finite_infinite_product_eq_one
 -- name    : PositivityTheory.jumpWindows.finite_infinite_product_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:22:52.100456+00:00
 -- url     : https://prove2.me/theorems/79bc4713-ea37-59b0-b638-c3b050842d5c

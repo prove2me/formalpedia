@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_GlobalTheory_T_inv_two_smul_mem_adelicLatticeAtFinitePlace
 -- name    : GlobalTheory.T.inv_two_smul_mem_adelicLatticeAtFinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:18:35.581668+00:00
 -- url     : https://prove2.me/theorems/ae03b59d-e041-52ac-accd-c64bccd60294

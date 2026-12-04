@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_60.Thm_GlobalTheory_InvariantLift_lat_bases
 -- name    : GlobalTheory.InvariantLift.lat_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:52.559858+00:00
 -- url     : https://prove2.me/theorems/fc603e1d-9461-5b0e-bdd6-8b6c243c7caf

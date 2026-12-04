@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bc.Thm_GlobalTheory_EvenTheta_transl_sq
 -- name    : GlobalTheory.EvenTheta.transl_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:55:19.258602+00:00
 -- url     : https://prove2.me/theorems/42bce1fb-6814-5bc6-9fcd-66b0278b1cfa

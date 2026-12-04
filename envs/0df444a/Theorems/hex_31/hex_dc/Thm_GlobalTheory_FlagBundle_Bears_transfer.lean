@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dc.Thm_GlobalTheory_FlagBundle_Bears_transfer
 -- name    : GlobalTheory.FlagBundle.Bears.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:02:53.237989+00:00
 -- url     : https://prove2.me/theorems/31dcb6a8-a5ea-5fa1-8958-48a90f2e43a4

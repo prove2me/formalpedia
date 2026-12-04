@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_30.Thm_GlobalTheory_RhoSum_card_and_rho_sum
 -- name    : GlobalTheory.RhoSum.card_and_rho_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:04.09171+00:00
 -- url     : https://prove2.me/theorems/d2305f10-2e42-580c-af35-114e11892ae3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c5.Thm_PositivityTheory_Rg_BcB_F_U_pu_sph_ne
 -- name    : PositivityTheory.Rg.BcB.F.U.pu_sph_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:24.286376+00:00
 -- url     : https://prove2.me/theorems/4fc59f2f-8a1f-5f64-abc4-100fc338c214

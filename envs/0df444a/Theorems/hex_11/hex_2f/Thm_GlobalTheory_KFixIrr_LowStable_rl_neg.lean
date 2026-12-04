@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2f.Thm_GlobalTheory_KFixIrr_LowStable_rl_neg
 -- name    : GlobalTheory.KFixIrr.LowStable.rl_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:32.973105+00:00
 -- url     : https://prove2.me/theorems/112f4ab5-2d11-5c51-8bf4-d970d990b698

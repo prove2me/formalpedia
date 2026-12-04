@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a1.Thm_GlobalTheory_T_finite_breuilKisin_quotient_prime_pow_X_pow
 -- name    : GlobalTheory.T.finite_breuilKisin_quotient_prime_pow_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:00.824979+00:00
 -- url     : https://prove2.me/theorems/e2a18db0-d69c-5112-a8cc-aa37b2e96696

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_80.Thm_GlobalTheory_DblVacFactor_half_smul_mem
 -- name    : GlobalTheory.DblVacFactor.half_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:42:48.90936+00:00
 -- url     : https://prove2.me/theorems/41805b4d-828d-5ceb-a350-b27d5567f164

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_02.Thm_GlobalTheory_FieldPair_Place_formOrd_dForm_nonneg
 -- name    : GlobalTheory.FieldPair.Place.formOrd_dForm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:28.904395+00:00
 -- url     : https://prove2.me/theorems/5d025299-6b5e-5c8b-9723-36fdae741103

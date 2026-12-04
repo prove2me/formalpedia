@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_11.Thm_PositivityTheory_PfEss_Zc2_irrGL_eq_of_isLSeg_same
 -- name    : PositivityTheory.PfEss.Zc2.irrGL_eq_of_isLSeg_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:27.329684+00:00
 -- url     : https://prove2.me/theorems/3111cfaa-8c14-50c5-98c7-602fd75dee73

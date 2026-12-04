@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ae.Thm_GlobalTheory_T_normalizedAbsDet_mul_integral_comp_mulVec_finitePlace
 -- name    : GlobalTheory.T.normalizedAbsDet_mul_integral_comp_mulVec_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:01.587579+00:00
 -- url     : https://prove2.me/theorems/baae3bfd-707f-5fb1-94ee-890f29ca0865

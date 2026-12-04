@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_da.Thm_GlobalTheory_T_exists_rational_budgets_twoPointInduction
 -- name    : GlobalTheory.T.exists_rational_budgets_twoPointInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:16.508469+00:00
 -- url     : https://prove2.me/theorems/64daa8de-197c-51c7-9485-791807895acb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c9.Thm_GlobalTheory_FunObj_StdDatum_congLev_le
 -- name    : GlobalTheory.FunObj.StdDatum.congLev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:21.8945+00:00
 -- url     : https://prove2.me/theorems/80c96590-9e67-5047-b471-39af9172121d

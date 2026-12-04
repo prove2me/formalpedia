@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b9.Thm_HermiteLaptop_MaxAgree_corollary_2_2
 -- name    : HermiteLaptop.MaxAgree.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:17:39.997739+00:00
 -- url     : https://prove2.me/theorems/82b94300-2e70-4e34-93be-bf6735527305

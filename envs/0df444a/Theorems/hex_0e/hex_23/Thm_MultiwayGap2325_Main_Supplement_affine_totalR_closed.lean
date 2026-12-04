@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_23.Thm_MultiwayGap2325_Main_Supplement_affine_totalR_closed
 -- name    : MultiwayGap2325.Main.Supplement.affine_totalR_closed
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-22T23:00:32.334803+00:00
 -- url     : https://prove2.me/theorems/0e23d4c2-b022-410e-a281-4d9453c5c518

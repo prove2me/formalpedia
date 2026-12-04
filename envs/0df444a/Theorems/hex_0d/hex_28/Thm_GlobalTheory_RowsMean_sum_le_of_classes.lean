@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_28.Thm_GlobalTheory_RowsMean_sum_le_of_classes
 -- name    : GlobalTheory.RowsMean.sum_le_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:46.374232+00:00
 -- url     : https://prove2.me/theorems/0d285601-9feb-5820-b453-2b3ba59b1f2a

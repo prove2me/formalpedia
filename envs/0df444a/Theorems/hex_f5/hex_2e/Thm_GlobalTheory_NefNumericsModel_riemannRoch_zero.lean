@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2e.Thm_GlobalTheory_NefNumericsModel_riemannRoch_zero
 -- name    : GlobalTheory.NefNumericsModel.riemannRoch_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:17.557597+00:00
 -- url     : https://prove2.me/theorems/f52e3dde-7053-5654-999d-5044deeddc9b

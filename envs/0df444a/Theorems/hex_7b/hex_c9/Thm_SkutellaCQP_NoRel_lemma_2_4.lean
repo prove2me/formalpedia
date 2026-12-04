@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c9.Thm_SkutellaCQP_NoRel_lemma_2_4
 -- name    : SkutellaCQP.NoRel.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:07:59.458997+00:00
 -- url     : https://prove2.me/theorems/7bc9ba33-c2b6-458e-8e3c-fb71066c1c3a

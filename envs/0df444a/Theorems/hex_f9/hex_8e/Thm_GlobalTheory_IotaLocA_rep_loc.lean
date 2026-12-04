@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8e.Thm_GlobalTheory_IotaLocA_rep_loc
 -- name    : GlobalTheory.IotaLocA.rep_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:05.75786+00:00
 -- url     : https://prove2.me/theorems/f98ec6ba-16b8-5a33-acb4-2289a816b72f

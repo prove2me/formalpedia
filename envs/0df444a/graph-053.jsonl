@@ -16824,12 +16824,12 @@
 {"parent": "XinMartingaleInventory.Minimax.lemma_17", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_2", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_2", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
-{"parent": "XinMartingaleInventory.Minimax.lemma_4", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
-{"parent": "XinMartingaleInventory.Minimax.lemma_4", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
+{"parent": "XinMartingaleInventory.Minimax.lemma_4", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["solution", "statement"]}
+{"parent": "XinMartingaleInventory.Minimax.lemma_4", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["solution", "statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_5", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_5", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
-{"parent": "XinMartingaleInventory.Minimax.lemma_6", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
-{"parent": "XinMartingaleInventory.Minimax.lemma_6", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
+{"parent": "XinMartingaleInventory.Minimax.lemma_6", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["solution", "statement"]}
+{"parent": "XinMartingaleInventory.Minimax.lemma_6", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["solution", "statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_7", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_7", "child": "XinMartingaleInventory_Minimax_continuation", "via": ["statement"]}
 {"parent": "XinMartingaleInventory.Minimax.lemma_8", "child": "XinMartingaleInventory_Minimax_constructions", "via": ["statement"]}
@@ -17296,10 +17296,10 @@
 {"parent": "YoungConventions.Perturbed.resistance_spec", "child": "YoungConventions_Perturbed_FiniteChain", "via": ["solution", "statement"]}
 {"parent": "YoungConventions.Perturbed.resistance_spec", "child": "YoungConventions_Perturbed_RegularPerturbation", "via": ["solution", "statement"]}
 {"parent": "YoungConventions.Perturbed.stationary_vanishes_off_recurrent", "child": "YoungConventions_Perturbed_FiniteChain", "via": ["solution", "statement"]}
-{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_FiniteChain", "via": ["statement"]}
-{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_InTree", "via": ["statement"]}
-{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_RegularPerturbation", "via": ["statement"]}
-{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_StochasticPotential", "via": ["statement"]}
+{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_FiniteChain", "via": ["solution", "statement"]}
+{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_InTree", "via": ["solution", "statement"]}
+{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_RegularPerturbation", "via": ["solution", "statement"]}
+{"parent": "YoungConventions.Perturbed.theorem_4", "child": "YoungConventions_Perturbed_StochasticPotential", "via": ["solution", "statement"]}
 {"parent": "YoungConventions.RiskDominance.corollary", "child": "YoungConventions_AdaptivePlay_History", "via": ["statement"]}
 {"parent": "YoungConventions.RiskDominance.corollary", "child": "YoungConventions_RiskDominance_IsBestReplyDistribution", "via": ["statement"]}
 {"parent": "YoungConventions.RiskDominance.corollary", "child": "YoungConventions_RiskDominance_IsConvention", "via": ["statement"]}

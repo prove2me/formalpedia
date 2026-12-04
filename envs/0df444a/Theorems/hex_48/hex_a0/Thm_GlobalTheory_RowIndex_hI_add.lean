@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a0.Thm_GlobalTheory_RowIndex_hI_add
 -- name    : GlobalTheory.RowIndex.hI_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:32.960488+00:00
 -- url     : https://prove2.me/theorems/48a0a73d-f359-555e-9068-08f7915ce37f

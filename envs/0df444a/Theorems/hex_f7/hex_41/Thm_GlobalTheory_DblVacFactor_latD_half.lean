@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_41.Thm_GlobalTheory_DblVacFactor_latD_half
 -- name    : GlobalTheory.DblVacFactor.latD_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:41:25.798579+00:00
 -- url     : https://prove2.me/theorems/f741432a-1453-599c-af60-3b3cb21d5153

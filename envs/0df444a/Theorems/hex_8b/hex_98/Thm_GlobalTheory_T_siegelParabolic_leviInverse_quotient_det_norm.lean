@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_98.Thm_GlobalTheory_T_siegelParabolic_leviInverse_quotient_det_norm
 -- name    : GlobalTheory.T.siegelParabolic_leviInverse_quotient_det_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:04:09.083259+00:00
 -- url     : https://prove2.me/theorems/8b982320-5a24-5a6c-adca-9cdd770161db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_RomanivSagan2026_hierarchy
 -- name    : RomanivSagan2026.hierarchy
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T16:58:01.078985+00:00
 -- url     : https://prove2.me/theorems/f722a677-4436-5e80-9014-ef9b81220393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f9.Thm_GlobalTheory_CompanionTheory_FinHalfAsm_finHalfOf
 -- name    : GlobalTheory.CompanionTheory.FinHalfAsm.finHalfOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:53.04337+00:00
 -- url     : https://prove2.me/theorems/78f93a98-b2d8-574c-b7de-1c5cca3d8167

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_GlobalTheory_Mem_PreXModel_mod_of_modEq
 -- name    : GlobalTheory.Mem.PreXModel.mod_of_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:35:58.205722+00:00
 -- url     : https://prove2.me/theorems/79ec271f-f7d9-52e7-8d31-ab98874a46e6

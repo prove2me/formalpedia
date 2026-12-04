@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_59.Thm_GlobalTheory_CompanionTheory_ThetaCoord_Cont_schA_bound
 -- name    : GlobalTheory.CompanionTheory.ThetaCoord.Cont.schA_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:16:55.19308+00:00
 -- url     : https://prove2.me/theorems/f85981db-dae6-59bd-a337-f262468f18ec

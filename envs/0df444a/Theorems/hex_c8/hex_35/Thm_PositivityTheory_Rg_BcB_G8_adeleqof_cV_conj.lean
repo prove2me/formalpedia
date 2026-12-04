@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_PositivityTheory_Rg_BcB_G8_adeleqof_cV_conj
 -- name    : PositivityTheory.Rg.BcB.G8.adeleqof_cV_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:29.271397+00:00
 -- url     : https://prove2.me/theorems/c83503a2-833a-5307-a42f-e1cdb4d87cc0

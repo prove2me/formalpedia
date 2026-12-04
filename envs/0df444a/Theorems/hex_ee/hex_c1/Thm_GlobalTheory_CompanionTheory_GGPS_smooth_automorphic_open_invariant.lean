@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_GlobalTheory_CompanionTheory_GGPS_smooth_automorphic_open_invariant
 -- name    : GlobalTheory.CompanionTheory.GGPS.smooth_automorphic_open_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:29.745744+00:00
 -- url     : https://prove2.me/theorems/eec1d1e6-2f44-53fd-84ac-27f916984731

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fd.Thm_GlobalTheory_WachRoots_eq_exp
 -- name    : GlobalTheory.WachRoots.eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:21.309173+00:00
 -- url     : https://prove2.me/theorems/b3fd2563-6574-532c-87f5-fa04f75fecbf

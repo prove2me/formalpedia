@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2b.Thm_GlobalTheory_T_fock_sign_transpose_exchanges_local_gl_actions
 -- name    : GlobalTheory.T.fock_sign_transpose_exchanges_local_gl_actions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:13:34.712911+00:00
 -- url     : https://prove2.me/theorems/db2b945e-0991-5adb-af4f-8fa9b13f63c0

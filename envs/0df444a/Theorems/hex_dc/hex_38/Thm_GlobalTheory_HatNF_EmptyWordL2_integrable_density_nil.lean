@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_38.Thm_GlobalTheory_HatNF_EmptyWordL2_integrable_density_nil
 -- name    : GlobalTheory.HatNF.EmptyWordL2.integrable_density_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:43.599552+00:00
 -- url     : https://prove2.me/theorems/dc383b74-271e-5ac9-b21d-adceb9599976

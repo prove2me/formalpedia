@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_14.Thm_GlobalTheory_T_localIdentity_of_tensorHeisenbergEigen
 -- name    : GlobalTheory.T.localIdentity_of_tensorHeisenbergEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:09.018884+00:00
 -- url     : https://prove2.me/theorems/68147aaa-495d-5334-b46d-58af5b0c7f3b

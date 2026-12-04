@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_48.Thm_GlobalTheory_CharValCompare_unit_iff
 -- name    : GlobalTheory.CharValCompare.unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:28:18.566333+00:00
 -- url     : https://prove2.me/theorems/8e48f394-e1e3-52e5-aa03-23e546630a8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6b.Thm_GlobalTheory_KapLat_ExModel_isReduced_of
 -- name    : GlobalTheory.KapLat.ExModel.isReduced_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:03:54.853814+00:00
 -- url     : https://prove2.me/theorems/b76bdd71-69f8-536a-80bf-93fe30755cc2

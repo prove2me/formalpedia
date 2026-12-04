@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_55.Thm_GlobalTheory_InertBigCell_iotaW_injective
 -- name    : GlobalTheory.InertBigCell.iotaW_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:13.511645+00:00
 -- url     : https://prove2.me/theorems/8b552e7f-9c2e-5c8b-b6c6-c8210d8d00ef

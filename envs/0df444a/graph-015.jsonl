@@ -15679,11 +15679,11 @@
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_row_sum_near_one", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetKernelRowSumNearOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_row_sum_near_one", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetKernelRowSumNearOneStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_row_sum_near_one", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMoveTermWeightCharacter", "via": ["solution", "statement"]}

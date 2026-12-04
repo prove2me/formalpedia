@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_56.Thm_GroundTheory_Arith_SchemeCoh_transMap_reesDeg_smul
 -- name    : GroundTheory.Arith.SchemeCoh.transMap_reesDeg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:08.959193+00:00
 -- url     : https://prove2.me/theorems/10561180-b1a2-561e-9188-c5b86f3ca784

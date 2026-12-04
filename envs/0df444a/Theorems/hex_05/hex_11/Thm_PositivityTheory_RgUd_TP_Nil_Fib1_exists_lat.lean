@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_11.Thm_PositivityTheory_RgUd_TP_Nil_Fib1_exists_lat
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib1.exists_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:56.914837+00:00
 -- url     : https://prove2.me/theorems/05115c94-450d-5912-b031-56b51214a574

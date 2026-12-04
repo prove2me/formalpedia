@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ba.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_loss_dlF
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.loss_dlF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:54:11.192567+00:00
 -- url     : https://prove2.me/theorems/66ba1a43-d129-55f1-aba5-307019d38383

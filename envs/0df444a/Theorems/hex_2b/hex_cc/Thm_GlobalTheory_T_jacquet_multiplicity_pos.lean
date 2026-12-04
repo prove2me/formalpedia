@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cc.Thm_GlobalTheory_T_jacquet_multiplicity_pos
 -- name    : GlobalTheory.T.jacquet_multiplicity_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:04:58.904057+00:00
 -- url     : https://prove2.me/theorems/2bcc33db-d07c-55e9-8b30-e93fe95416fb

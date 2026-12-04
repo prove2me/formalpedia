@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_45.Thm_GlobalTheory_HolDict_ShortVec_exists_bound
 -- name    : GlobalTheory.HolDict.ShortVec.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:53:18.27426+00:00
 -- url     : https://prove2.me/theorems/8d452281-5105-5aed-8b83-b4d66a94246f

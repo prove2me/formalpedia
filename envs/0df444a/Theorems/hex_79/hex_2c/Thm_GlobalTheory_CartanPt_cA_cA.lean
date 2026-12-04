@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2c.Thm_GlobalTheory_CartanPt_cA_cA
 -- name    : GlobalTheory.CartanPt.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:09.139431+00:00
 -- url     : https://prove2.me/theorems/792cc28a-687d-5736-bde0-56319d0615c7

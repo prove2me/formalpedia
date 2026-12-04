@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9e.Thm_GlobalTheory_IntCoefExt_intAt_rulBC_iff
 -- name    : GlobalTheory.IntCoefExt.intAt_rulBC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:41.483213+00:00
 -- url     : https://prove2.me/theorems/4d9e11ea-04c4-57a4-bcee-2fe4946a3dca

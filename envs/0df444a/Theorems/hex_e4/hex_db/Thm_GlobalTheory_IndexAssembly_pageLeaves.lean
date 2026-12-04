@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_db.Thm_GlobalTheory_IndexAssembly_pageLeaves
 -- name    : GlobalTheory.IndexAssembly.pageLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:50.459485+00:00
 -- url     : https://prove2.me/theorems/e4dbb056-b947-5871-9262-43824961269b

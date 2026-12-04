@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_58.Thm_GlobalTheory_T_thetaLiftChainHeckeParameter_twist_next_target_char
 -- name    : GlobalTheory.T.thetaLiftChainHeckeParameter_twist_next_target_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:52:46.908304+00:00
 -- url     : https://prove2.me/theorems/6d589fa5-3f4f-5693-8d7e-4857fc98c39b

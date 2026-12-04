@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_36.Thm_PositivityTheory_Rg_Sw_Glob_Vac_gramX_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.gramX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:58.718177+00:00
 -- url     : https://prove2.me/theorems/99362a22-4782-5bbc-a59d-f469609a6d0c

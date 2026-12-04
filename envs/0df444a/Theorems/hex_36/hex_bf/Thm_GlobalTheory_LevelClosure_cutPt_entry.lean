@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bf.Thm_GlobalTheory_LevelClosure_cutPt_entry
 -- name    : GlobalTheory.LevelClosure.cutPt_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:39:03.158333+00:00
 -- url     : https://prove2.me/theorems/36bf0acb-3e0d-5392-bb80-fbb887e32bca

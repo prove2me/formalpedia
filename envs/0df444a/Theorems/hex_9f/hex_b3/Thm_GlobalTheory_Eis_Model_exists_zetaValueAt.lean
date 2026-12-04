@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b3.Thm_GlobalTheory_Eis_Model_exists_zetaValueAt
 -- name    : GlobalTheory.Eis.Model.exists_zetaValueAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:15.686994+00:00
 -- url     : https://prove2.me/theorems/9fb389f2-427a-5b58-a409-b31c9b6cc13b

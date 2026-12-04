@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_33.Thm_GlobalTheory_StdUnn_exists_rat_Tm_mulVec_eq
 -- name    : GlobalTheory.StdUnn.exists_rat_Tm_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:08:21.062984+00:00
 -- url     : https://prove2.me/theorems/3133dd63-d55c-5d85-ae60-de6d8fa9ed0c

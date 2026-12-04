@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d8.Thm_GlobalTheory_T_exists_conj_integral_galoisRep
 -- name    : GlobalTheory.T.exists_conj_integral_galoisRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:20.799294+00:00
 -- url     : https://prove2.me/theorems/78d8bdeb-e9ee-56eb-9b30-3f23ffe7a026

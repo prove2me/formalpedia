@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_90.Thm_GlobalTheory_T_exists_topologicalKrullDim_closure_point_le
 -- name    : GlobalTheory.T.exists_topologicalKrullDim_closure_point_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:14:08.072782+00:00
 -- url     : https://prove2.me/theorems/33900bf9-6d01-5ba5-acf9-5a04466a911e

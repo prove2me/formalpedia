@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b9.Thm_PositivityTheory_Rg_Rsw_L_LGenK_isUnit_of_absBar
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.isUnit_of_absBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:46.763608+00:00
 -- url     : https://prove2.me/theorems/64b9d965-828d-5b8b-8052-621c0d791ee2

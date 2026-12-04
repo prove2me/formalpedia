@@ -27181,7 +27181,7 @@
 {"parent": "LLROPI.Shamir.corollary_2_5", "child": "LLROPI_Shamir_Fourier", "via": ["statement"]}
 {"parent": "LLROPI.Shamir.lemma_2_10", "child": "LLROPI_Shamir_Fourier", "via": ["statement"]}
 {"parent": "LLROPI.Shamir.lemma_2_10", "child": "ShamirLeak_gowersNorm", "via": ["statement"]}
-{"parent": "LLROPI.Shamir.lemma_2_4", "child": "LLROPI_Shamir_Fourier", "via": ["statement"]}
+{"parent": "LLROPI.Shamir.lemma_2_4", "child": "LLROPI_Shamir_Fourier", "via": ["solution", "statement"]}
 {"parent": "LLROPI.Shamir.lemma_2_8", "child": "ShamirLeak_gowersNorm", "via": ["statement"]}
 {"parent": "LL_Burst9MatrixC1.entry_3_0", "child": "LL_Burst9MatrixC1_Params", "via": ["solution", "statement"]}
 {"parent": "LL_Burst9MatrixC1.entry_3_0", "child": "LL_Burst9MatrixC1_Xi1", "via": ["solution", "statement"]}
@@ -98578,8 +98578,8 @@
 {"parent": "LemonsPoA.TwoSided.eq_48", "child": "LemonsPoA_TwoSided_Market", "via": ["statement"]}
 {"parent": "LemonsPoA.TwoSided.eq_48", "child": "LemonsPoA_TwoSided_Regular", "via": ["statement"]}
 {"parent": "LemonsPoA.TwoSided.lemma_3_3", "child": "LemonsPoA_TwoSided_Monopoly", "via": ["statement"]}
-{"parent": "LemonsPoA.TwoSided.lemma_3_4", "child": "LemonsPoA_TwoSided_Monopoly", "via": ["statement"]}
-{"parent": "LemonsPoA.TwoSided.lemma_3_4", "child": "LogConcaveOn", "via": ["statement"]}
+{"parent": "LemonsPoA.TwoSided.lemma_3_4", "child": "LemonsPoA_TwoSided_Monopoly", "via": ["solution", "statement"]}
+{"parent": "LemonsPoA.TwoSided.lemma_3_4", "child": "LogConcaveOn", "via": ["solution", "statement"]}
 {"parent": "LemonsPoA.TwoSided.lemma_4_3", "child": "LemonsPoA_TwoSided_Distributions", "via": ["statement"]}
 {"parent": "LemonsPoA.TwoSided.lemma_4_4", "child": "LemonsPoA_TwoSided_Distributions", "via": ["statement"]}
 {"parent": "LemonsPoA.TwoSided.theorem_4_5", "child": "LemonsPoA_TwoSided_Distributions", "via": ["statement"]}

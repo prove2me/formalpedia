@@ -32587,8 +32587,8 @@
 {"parent": "PermanentStars_Counting_Partitions", "child": "SetMultCost_RPerm", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_5_1", "child": "PermutationStreams_Parity_Supplement_OnePass", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_5_1", "child": "PermutationStreams_Parity_Supplement_Statistics", "via": ["statement"]}
-{"parent": "PermutationStreams.Parity.Supplement.lemma_5_2", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["statement"]}
-{"parent": "PermutationStreams.Parity.Supplement.lemma_5_2", "child": "PermutationStreams_Parity_Supplement_Statistics", "via": ["statement"]}
+{"parent": "PermutationStreams.Parity.Supplement.lemma_5_2", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["solution", "statement"]}
+{"parent": "PermutationStreams.Parity.Supplement.lemma_5_2", "child": "PermutationStreams_Parity_Supplement_Statistics", "via": ["solution", "statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_5_4", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_5_4", "child": "PermutationStreams_Parity_Supplement_Statistics", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_6_3", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["statement"]}
@@ -40891,7 +40891,7 @@
 {"parent": "PolarizedLearning.consumptionRate_converges", "child": "PolarizedLearning_Model", "via": ["statement"]}
 {"parent": "PolarizedLearning.expectedPosterior_informative", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.expectedPosterior_props", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
-{"parent": "PolarizedLearning.limit_bias", "child": "PolarizedLearning_Model", "via": ["statement"]}
+{"parent": "PolarizedLearning.limit_bias", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.mlProjection_eq", "child": "PolarizedLearning_Model", "via": ["statement"]}
 {"parent": "PolarizedLearning.piMinus_lt_one", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.theorem_2", "child": "PolarizedLearning_Model", "via": ["statement"]}
@@ -79716,9 +79716,9 @@
 {"parent": "PrivacyParadox.Alloc.theorem_1_only_if", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.theorem_2", "child": "PrivacyParadox_Alloc_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyQueue.Control.bracket_positive", "child": "PrivacyQueue_Control_Model", "via": ["statement"]}
-{"parent": "PrivacyQueue.Control.cs_closed_form", "child": "PrivacyQueue_Control_Model", "via": ["statement"]}
+{"parent": "PrivacyQueue.Control.cs_closed_form", "child": "PrivacyQueue_Control_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyQueue.Control.gamma_decreases", "child": "PrivacyQueue_Control_Model", "via": ["statement"]}
-{"parent": "PrivacyQueue.Control.lemma_1", "child": "PrivacyQueue_Control_Model", "via": ["statement"]}
+{"parent": "PrivacyQueue.Control.lemma_1", "child": "PrivacyQueue_Control_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyQueue.Control.lemma_4", "child": "PrivacyQueue_Control_Model", "via": ["statement"]}
 {"parent": "PrivacyQueue_Control_Model", "child": "PrivacyQueue_Control_PriorityQueue3", "via": ["statement"]}
 {"parent": "PrivateAgnosticHalfspace.Gaussian.Supplement.theorem_3_1", "child": "PrivateAgnosticHalfspace_Gaussian_Supplement_Proper", "via": ["statement"]}
@@ -91889,7 +91889,7 @@
 {"parent": "PsiVanishes", "child": "Tablet_PsiVanishes", "via": ["solution", "statement"]}
 {"parent": "PsiVanishes", "child": "Tablet_psi", "via": ["solution", "statement"]}
 {"parent": "PsiVanishes", "child": "Tablet_psiTilde", "via": ["solution", "statement"]}
-{"parent": "PubFrequency.eq_EC_6", "child": "PubFrequency_PublishingGame", "via": ["statement"]}
+{"parent": "PubFrequency.eq_EC_6", "child": "PubFrequency_PublishingGame", "via": ["solution", "statement"]}
 {"parent": "PubFrequency.lemma_EC_2", "child": "PubFrequency_MixedEquilibrium", "via": ["statement"]}
 {"parent": "PubFrequency.lemma_EC_2", "child": "PubFrequency_PricingGame", "via": ["statement"]}
 {"parent": "PubFrequency.lemma_EC_2", "child": "PubFrequency_PublishingGame", "via": ["statement"]}

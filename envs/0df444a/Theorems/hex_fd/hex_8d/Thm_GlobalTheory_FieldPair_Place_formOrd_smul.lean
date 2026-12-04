@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8d.Thm_GlobalTheory_FieldPair_Place_formOrd_smul
 -- name    : GlobalTheory.FieldPair.Place.formOrd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:02:32.830479+00:00
 -- url     : https://prove2.me/theorems/fd8dab0f-0327-535d-b4fa-ee0a748fb046

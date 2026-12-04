@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_69.Thm_GlobalTheory_Mem_RayDiscr_card_not_mem
 -- name    : GlobalTheory.Mem.RayDiscr.card_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:09.46815+00:00
 -- url     : https://prove2.me/theorems/cb69c14d-ae9c-5d3a-a43a-c22f5027a180

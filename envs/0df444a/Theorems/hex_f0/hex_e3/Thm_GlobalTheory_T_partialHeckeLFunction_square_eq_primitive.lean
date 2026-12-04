@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e3.Thm_GlobalTheory_T_partialHeckeLFunction_square_eq_primitive
 -- name    : GlobalTheory.T.partialHeckeLFunction_square_eq_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:17:44.765621+00:00
 -- url     : https://prove2.me/theorems/f0e3a0b4-c442-5893-9e7e-b0c3331a1bf2

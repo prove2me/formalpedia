@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b4.Thm_GlobalTheory_InertHomLattice_mem_map_latF_iff
 -- name    : GlobalTheory.InertHomLattice.mem_map_latF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:10.092664+00:00
 -- url     : https://prove2.me/theorems/a3b46a80-26dd-5357-bea7-7014964dab4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ac.Thm_GlobalTheory_CompanionTheory_SocleFrob_isIrreducible_piTensor
 -- name    : GlobalTheory.CompanionTheory.SocleFrob.isIrreducible_piTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:21.598137+00:00
 -- url     : https://prove2.me/theorems/78ac476d-c9db-58c6-9dbc-89764e7c564e

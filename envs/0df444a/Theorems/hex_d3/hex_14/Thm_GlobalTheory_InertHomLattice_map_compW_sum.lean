@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_14.Thm_GlobalTheory_InertHomLattice_map_compW_sum
 -- name    : GlobalTheory.InertHomLattice.map_compW_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:06:30.874155+00:00
 -- url     : https://prove2.me/theorems/d3140841-9dc6-527c-91ab-70eb174ddb71

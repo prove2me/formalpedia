@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c9.Thm_GlobalTheory_GeoTie_NumPt_vV_nonneg_of_mem
 -- name    : GlobalTheory.GeoTie.NumPt.vV_nonneg_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:37.919515+00:00
 -- url     : https://prove2.me/theorems/e0c97b1e-ac67-50f4-8fef-8fe24f256388

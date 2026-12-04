@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a5.Thm_GlobalTheory_CompanionTheory_GunrVol_isCompact_lat
 -- name    : GlobalTheory.CompanionTheory.GunrVol.isCompact_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:30.165648+00:00
 -- url     : https://prove2.me/theorems/3da52618-98f6-5c5b-ab68-1bff3ecaa94f

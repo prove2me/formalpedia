@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6f.Thm_GlobalTheory_CurveConjCompare_fixes_root_of_pullback
 -- name    : GlobalTheory.CurveConjCompare.fixes_root_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:00:21.522287+00:00
 -- url     : https://prove2.me/theorems/416f6949-39b3-5a6f-a987-20cbfce1730d

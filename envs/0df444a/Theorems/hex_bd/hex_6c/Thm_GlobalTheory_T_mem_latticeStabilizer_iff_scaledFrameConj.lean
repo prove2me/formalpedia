@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6c.Thm_GlobalTheory_T_mem_latticeStabilizer_iff_scaledFrameConj
 -- name    : GlobalTheory.T.mem_latticeStabilizer_iff_scaledFrameConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:10.385659+00:00
 -- url     : https://prove2.me/theorems/bd6cc301-b155-56aa-aa79-744c78631669

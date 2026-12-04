@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_81.Thm_GlobalTheory_BCT_toSub_mul_left_eq
 -- name    : GlobalTheory.BCT.toSub_mul_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:06.358749+00:00
 -- url     : https://prove2.me/theorems/1881771c-12d9-5320-80ef-c995317dd129

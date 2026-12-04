@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7e.Thm_GlobalTheory_LevelUnique_exists_matrix_hat
 -- name    : GlobalTheory.LevelUnique.exists_matrix_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:17:18.600052+00:00
 -- url     : https://prove2.me/theorems/fa7ec73f-5b5d-504b-b0e5-6a87febcad67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d8.Thm_GlobalTheory_Mem_KPsiRam_typeNorm_mem
 -- name    : GlobalTheory.Mem.KPsiRam.typeNorm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:16.901167+00:00
 -- url     : https://prove2.me/theorems/abd8878f-7696-5f64-8432-13c826c0f134

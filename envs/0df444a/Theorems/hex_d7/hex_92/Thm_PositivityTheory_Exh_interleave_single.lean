@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_92.Thm_PositivityTheory_Exh_interleave_single
 -- name    : PositivityTheory.Exh.interleave_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:43.373975+00:00
 -- url     : https://prove2.me/theorems/d7925267-be83-50e9-8718-6dd09f2a9e9f

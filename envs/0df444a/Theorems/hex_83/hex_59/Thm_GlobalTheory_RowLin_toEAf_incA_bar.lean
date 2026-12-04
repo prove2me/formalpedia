@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_59.Thm_GlobalTheory_RowLin_toEAf_incA_bar
 -- name    : GlobalTheory.RowLin.toEAf_incA_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:20.317006+00:00
 -- url     : https://prove2.me/theorems/8359b3cd-fa9a-58e1-91fd-9530b3ed0e54

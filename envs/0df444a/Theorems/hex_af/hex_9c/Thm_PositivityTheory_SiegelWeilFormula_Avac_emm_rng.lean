@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9c.Thm_PositivityTheory_SiegelWeilFormula_Avac_emm_rng
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.emm_rng
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:27.866256+00:00
 -- url     : https://prove2.me/theorems/af9c4219-1a83-5d73-8284-196965ff763e

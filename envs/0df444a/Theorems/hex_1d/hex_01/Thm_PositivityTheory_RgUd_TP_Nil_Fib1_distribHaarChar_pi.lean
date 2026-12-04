@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_01.Thm_PositivityTheory_RgUd_TP_Nil_Fib1_distribHaarChar_pi
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib1.distribHaarChar_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:42.421564+00:00
 -- url     : https://prove2.me/theorems/1d019188-3fad-5b9d-a1a7-ea51974a2b6c

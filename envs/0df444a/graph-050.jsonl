@@ -44567,9 +44567,9 @@
 {"parent": "TightContinualCounting.LowerBounds.lemma_3", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_4", "child": "TightContinualCounting_LowerBounds_probes", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_6", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
-{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "ContinualCounting_IsDP", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_errors", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["statement"]}
+{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "ContinualCounting_IsDP", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_errors", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting_LowerBounds_errors", "child": "ContinualCounting_linfError", "via": ["statement"]}
 {"parent": "TightContinualCounting_LowerBounds_errors", "child": "ContinualCounting_prefixSum", "via": ["statement"]}
 {"parent": "TightContinualCounting_LowerBounds_sampling", "child": "TightContinualCounting_LowerBounds_tree", "via": ["statement"]}

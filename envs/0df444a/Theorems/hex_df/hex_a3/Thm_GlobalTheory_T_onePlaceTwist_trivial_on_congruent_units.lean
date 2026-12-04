@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a3.Thm_GlobalTheory_T_onePlaceTwist_trivial_on_congruent_units
 -- name    : GlobalTheory.T.onePlaceTwist_trivial_on_congruent_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:57:24.238033+00:00
 -- url     : https://prove2.me/theorems/dfa36d25-556c-5fab-8e51-dd105a141a71

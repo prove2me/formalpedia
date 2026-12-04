@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_48.Thm_CompanionTheory_Pf1_SegRepC_MultOne_exists_other
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.exists_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:06.923479+00:00
 -- url     : https://prove2.me/theorems/cb48c8e0-6511-5886-b0c7-527d3071531e

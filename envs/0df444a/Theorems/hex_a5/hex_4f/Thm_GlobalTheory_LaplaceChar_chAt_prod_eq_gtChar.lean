@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4f.Thm_GlobalTheory_LaplaceChar_chAt_prod_eq_gtChar
 -- name    : GlobalTheory.LaplaceChar.chAt_prod_eq_gtChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:43:35.476017+00:00
 -- url     : https://prove2.me/theorems/a54fdf53-4d04-5fc1-a9cd-40cd3cb0ccfa

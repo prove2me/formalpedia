@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7a.Thm_GlobalTheory_T_standardUnitaryChart_blockDiagonal_eq_levi
 -- name    : GlobalTheory.T.standardUnitaryChart_blockDiagonal_eq_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:43.686615+00:00
 -- url     : https://prove2.me/theorems/3e7ae5c8-fb83-53be-a21b-11a1390c48f0

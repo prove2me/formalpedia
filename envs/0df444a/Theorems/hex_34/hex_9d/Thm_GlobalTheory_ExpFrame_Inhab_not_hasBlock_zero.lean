@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9d.Thm_GlobalTheory_ExpFrame_Inhab_not_hasBlock_zero
 -- name    : GlobalTheory.ExpFrame.Inhab.not_hasBlock_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:12.347214+00:00
 -- url     : https://prove2.me/theorems/349d857b-fc43-545a-889f-583834c64952

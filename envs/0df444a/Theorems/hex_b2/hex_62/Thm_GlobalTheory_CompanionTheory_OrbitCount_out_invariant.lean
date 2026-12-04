@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_62.Thm_GlobalTheory_CompanionTheory_OrbitCount_out_invariant
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.out_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:43:53.179215+00:00
 -- url     : https://prove2.me/theorems/b26241c9-1e29-59e4-983a-badafa554d6e

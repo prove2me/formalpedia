@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_97.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_toGLH_rat
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.toGLH_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:25.40965+00:00
 -- url     : https://prove2.me/theorems/0797712b-9f90-58ab-9456-3d96a71557ca

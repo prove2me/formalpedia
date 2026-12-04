@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2f.Thm_GlobalTheory_T_mittagLeffler_image_breuilKisin_modPow
 -- name    : GlobalTheory.T.mittagLeffler_image_breuilKisin_modPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:57:32.181543+00:00
 -- url     : https://prove2.me/theorems/3e2f8d44-3931-5d40-8016-fc37fac7e8e7

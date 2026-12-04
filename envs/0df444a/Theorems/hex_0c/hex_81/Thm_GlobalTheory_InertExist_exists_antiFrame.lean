@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_81.Thm_GlobalTheory_InertExist_exists_antiFrame
 -- name    : GlobalTheory.InertExist.exists_antiFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:59.140058+00:00
 -- url     : https://prove2.me/theorems/0c81587a-3e94-519d-9547-6c11e99b5000

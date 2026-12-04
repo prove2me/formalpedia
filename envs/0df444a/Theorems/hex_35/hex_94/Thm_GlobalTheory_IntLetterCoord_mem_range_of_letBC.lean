@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_94.Thm_GlobalTheory_IntLetterCoord_mem_range_of_letBC
 -- name    : GlobalTheory.IntLetterCoord.mem_range_of_letBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:01:46.435687+00:00
 -- url     : https://prove2.me/theorems/3594b7ce-de3f-43e5-acd2-95eaf91bf1aa

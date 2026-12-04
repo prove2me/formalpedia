@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ad.Thm_GlobalTheory_CompanionTheory_CFin_Tri_exists_between
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.exists_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:48.54804+00:00
 -- url     : https://prove2.me/theorems/75ad77cc-bb61-5792-a596-7f4ece516583

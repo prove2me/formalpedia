@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d4.Thm_GlobalTheory_ExpFrame_CongrBlock_blockFor_of_congr
 -- name    : GlobalTheory.ExpFrame.CongrBlock.blockFor_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:00.376579+00:00
 -- url     : https://prove2.me/theorems/3fd49eae-d47d-5226-b297-4ca07ca01e57

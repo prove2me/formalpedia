@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_48.Thm_GlobalTheory_T_heckeOperators_on_localisation_space_semisimple
 -- name    : GlobalTheory.T.heckeOperators_on_localisation_space_semisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:49:25.888487+00:00
 -- url     : https://prove2.me/theorems/47483dff-a408-5cf9-8c62-5ffabd9d0bca

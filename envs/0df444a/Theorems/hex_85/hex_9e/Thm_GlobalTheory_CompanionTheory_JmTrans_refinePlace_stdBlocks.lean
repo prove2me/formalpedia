@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9e.Thm_GlobalTheory_CompanionTheory_JmTrans_refinePlace_stdBlocks
 -- name    : GlobalTheory.CompanionTheory.JmTrans.refinePlace_stdBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:06:08.235809+00:00
 -- url     : https://prove2.me/theorems/859edc0c-3370-58ba-9ff8-4e1da5b07d62

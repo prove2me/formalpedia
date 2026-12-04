@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7c.Thm_PositivityTheory_jumpWindows_WeilJacquetShalikaLaw_whitW
 -- name    : PositivityTheory.jumpWindows.WeilJacquetShalikaLaw.whitW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:52:11.880319+00:00
 -- url     : https://prove2.me/theorems/377c7d7c-2e2f-58ee-9a61-926066dea18a

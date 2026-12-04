@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a3.Thm_GlobalTheory_CompanionTheory_CuspTransfer_FubiniCentre_exists_normOne_integral
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.FubiniCentre.exists_normOne_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:16.829995+00:00
 -- url     : https://prove2.me/theorems/1da32a94-1e84-5818-ae3c-e7f3033308f1

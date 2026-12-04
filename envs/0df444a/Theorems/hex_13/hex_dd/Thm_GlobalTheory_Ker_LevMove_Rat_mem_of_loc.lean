@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_dd.Thm_GlobalTheory_Ker_LevMove_Rat_mem_of_loc
 -- name    : GlobalTheory.Ker.LevMove.Rat.mem_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:56.926395+00:00
 -- url     : https://prove2.me/theorems/13dd0cae-79e4-5ff9-810f-8a395c8508ba

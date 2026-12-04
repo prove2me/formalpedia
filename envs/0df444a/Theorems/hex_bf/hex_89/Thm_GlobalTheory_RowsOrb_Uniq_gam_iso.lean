@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_89.Thm_GlobalTheory_RowsOrb_Uniq_gam_iso
 -- name    : GlobalTheory.RowsOrb.Uniq.gam_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:10.245484+00:00
 -- url     : https://prove2.me/theorems/bf8984f1-44a3-526d-950f-87a3d0ac9925

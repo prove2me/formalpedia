@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_49.Thm_GlobalTheory_HatNF_TodaLift_ahat_apply
 -- name    : GlobalTheory.HatNF.TodaLift.ahat_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:30.954506+00:00
 -- url     : https://prove2.me/theorems/b9499831-c801-5b33-8120-a4df2dff1008

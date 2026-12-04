@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9c.Thm_GlobalTheory_CompanionTheory_OrbitalCount_exists_compact_reps_of_finite_doubleCosets
 -- name    : GlobalTheory.CompanionTheory.OrbitalCount.exists_compact_reps_of_finite_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:24.825478+00:00
 -- url     : https://prove2.me/theorems/059cbbb0-d489-5ee3-80a5-d119e0038bd1

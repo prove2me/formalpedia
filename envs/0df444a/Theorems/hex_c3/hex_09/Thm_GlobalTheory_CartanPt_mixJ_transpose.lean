@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_09.Thm_GlobalTheory_CartanPt_mixJ_transpose
 -- name    : GlobalTheory.CartanPt.mixJ_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:57:25.395216+00:00
 -- url     : https://prove2.me/theorems/c309bc8d-a09f-526b-806b-b71a6a9d0979

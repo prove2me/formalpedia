@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5e.Thm_GlobalTheory_FunObj_SqNum_Model_kap_add
 -- name    : GlobalTheory.FunObj.SqNum.Model.kap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:14.492435+00:00
 -- url     : https://prove2.me/theorems/705ed79a-cc31-52c4-8f1b-5f8c35ffefe4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e2.Thm_Formalism_L2_GlobalTheoryTheory_Br_col_M
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.col_M
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:31:13.329568+00:00
 -- url     : https://prove2.me/theorems/13e28d09-c8a7-5b34-b1f8-facc01aa8941

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_41.Thm_GlobalTheory_T_center_commutes_one_parameter_flow
 -- name    : GlobalTheory.T.center_commutes_one_parameter_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:50:20.7256+00:00
 -- url     : https://prove2.me/theorems/23410447-dac6-58d1-bf4c-96b77fcc93b9

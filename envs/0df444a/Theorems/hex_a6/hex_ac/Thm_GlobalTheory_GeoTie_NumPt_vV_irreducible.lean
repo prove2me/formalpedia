@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ac.Thm_GlobalTheory_GeoTie_NumPt_vV_irreducible
 -- name    : GlobalTheory.GeoTie.NumPt.vV_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:50.594081+00:00
 -- url     : https://prove2.me/theorems/a6ac2609-435c-5fbf-ab38-9ab9b11da822

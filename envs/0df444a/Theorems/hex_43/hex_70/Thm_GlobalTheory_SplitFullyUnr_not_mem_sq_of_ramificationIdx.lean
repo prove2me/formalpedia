@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_70.Thm_GlobalTheory_SplitFullyUnr_not_mem_sq_of_ramificationIdx
 -- name    : GlobalTheory.SplitFullyUnr.not_mem_sq_of_ramificationIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:08:03.47492+00:00
 -- url     : https://prove2.me/theorems/4370ac66-6ad6-5a33-a135-d6e5e170aa4f

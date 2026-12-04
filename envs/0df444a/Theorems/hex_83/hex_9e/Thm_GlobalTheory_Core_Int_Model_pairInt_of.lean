@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9e.Thm_GlobalTheory_Core_Int_Model_pairInt_of
 -- name    : GlobalTheory.Core.Int.Model.pairInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:36.991059+00:00
 -- url     : https://prove2.me/theorems/839ec889-55df-51cb-87c1-96c91dd47bf0

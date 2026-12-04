@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c9.Thm_GlobalTheory_KerT_Bar_inBox_gmap
 -- name    : GlobalTheory.KerT.Bar.inBox_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:19.232215+00:00
 -- url     : https://prove2.me/theorems/65c9024c-3eda-5730-b0ad-f39b9a47bdd0

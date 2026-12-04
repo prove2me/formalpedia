@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_90.Thm_GlobalTheory_HilbertSamuel_Data_d_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Data.d_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:58.937966+00:00
 -- url     : https://prove2.me/theorems/3590e6c5-07cd-5844-901f-b0fe67b65c93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_50.Thm_CompanionTheory_RgGu_NR_SomeRed_intw_symm
 -- name    : CompanionTheory.RgGu.NR.SomeRed.intw_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:39.17187+00:00
 -- url     : https://prove2.me/theorems/135032bf-4532-5b6b-a67c-01808fcab72b

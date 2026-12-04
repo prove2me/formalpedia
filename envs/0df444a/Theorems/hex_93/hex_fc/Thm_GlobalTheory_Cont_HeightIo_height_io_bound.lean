@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fc.Thm_GlobalTheory_Cont_HeightIo_height_io_bound
 -- name    : GlobalTheory.Cont.HeightIo.height_io_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:03:57.558711+00:00
 -- url     : https://prove2.me/theorems/93fc4755-5e91-551c-bccd-93b452a532d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_02.Thm_GlobalTheory_Mem_Col2_LevRead_adAt_IE
 -- name    : GlobalTheory.Mem.Col2.LevRead.adAt_IE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:36.937484+00:00
 -- url     : https://prove2.me/theorems/5502c212-9ef6-5ff7-8078-20fe488b9362

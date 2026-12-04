@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cc.Thm_GlobalTheory_BKLim_mittagLeffler_image
 -- name    : GlobalTheory.BKLim.mittagLeffler_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:50.206883+00:00
 -- url     : https://prove2.me/theorems/dccc8099-b070-5bfe-838d-d862d536112c

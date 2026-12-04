@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_35.Thm_GlobalTheory_ArchRec_HighTie_Eab_bracket
 -- name    : GlobalTheory.ArchRec.HighTie.Eab_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:18.070481+00:00
 -- url     : https://prove2.me/theorems/c4356ace-8b68-5207-b662-612a1462274c

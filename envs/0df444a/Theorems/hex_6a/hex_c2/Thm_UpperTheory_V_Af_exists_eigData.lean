@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c2.Thm_UpperTheory_V_Af_exists_eigData
 -- name    : UpperTheory.V.Af.exists_eigData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:23.777363+00:00
 -- url     : https://prove2.me/theorems/6ac27a49-2ad5-578b-95fc-61b6e9820aa7

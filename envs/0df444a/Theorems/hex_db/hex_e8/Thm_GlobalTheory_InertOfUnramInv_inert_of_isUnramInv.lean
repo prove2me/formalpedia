@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e8.Thm_GlobalTheory_InertOfUnramInv_inert_of_isUnramInv
 -- name    : GlobalTheory.InertOfUnramInv.inert_of_isUnramInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:49:15.447516+00:00
 -- url     : https://prove2.me/theorems/dbe84e1b-ed39-592c-a3bf-61a933254015

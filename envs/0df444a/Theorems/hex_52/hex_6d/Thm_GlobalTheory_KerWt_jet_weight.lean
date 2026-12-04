@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6d.Thm_GlobalTheory_KerWt_jet_weight
 -- name    : GlobalTheory.KerWt.jet_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:31.379897+00:00
 -- url     : https://prove2.me/theorems/526d9318-29ce-5cb8-90d8-ab83efb6391b

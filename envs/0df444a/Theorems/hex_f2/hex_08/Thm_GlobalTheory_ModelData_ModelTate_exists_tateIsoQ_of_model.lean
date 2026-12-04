@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_08.Thm_GlobalTheory_ModelData_ModelTate_exists_tateIsoQ_of_model
 -- name    : GlobalTheory.ModelData.ModelTate.exists_tateIsoQ_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:08:36.734885+00:00
 -- url     : https://prove2.me/theorems/f20880cd-8392-57d1-be1e-16ed2f145467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f8.Thm_GlobalTheory_CompanionTheory_QSplitPf_integral_mul_rr
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.integral_mul_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:37:26.846694+00:00
 -- url     : https://prove2.me/theorems/0df88b30-83c3-5005-a6bc-9565221a7d85

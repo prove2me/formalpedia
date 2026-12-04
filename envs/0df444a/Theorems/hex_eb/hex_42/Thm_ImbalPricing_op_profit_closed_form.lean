@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_42.Thm_ImbalPricing_op_profit_closed_form
 -- name    : ImbalPricing.op_profit_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:37:05.999242+00:00
 -- url     : https://prove2.me/theorems/eb429f30-5e6d-4f02-976a-7b0fe28d0f5e

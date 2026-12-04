@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_da.Thm_CompanionTheory_Lit1_SegRep_PIrr_isIrreducible_piTensor_segTerm
 -- name    : CompanionTheory.Lit1.SegRep.PIrr.isIrreducible_piTensor_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:13:49.290535+00:00
 -- url     : https://prove2.me/theorems/60daeaa1-a294-5c56-81b6-0baf72e47e6c

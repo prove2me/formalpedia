@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e3.Thm_GlobalTheory_LayerJumps_exists_sum_comp
 -- name    : GlobalTheory.LayerJumps.exists_sum_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:38:48.912522+00:00
 -- url     : https://prove2.me/theorems/dfe382b2-bbcd-5e07-9ab9-60f07c107a51

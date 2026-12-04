@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ec.Thm_GlobalTheory_ArInt_appTop_injective_of_denseRange
 -- name    : GlobalTheory.ArInt.appTop_injective_of_denseRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:20:31.316667+00:00
 -- url     : https://prove2.me/theorems/d2ecc5b3-d777-573f-9522-cae78b207ce8

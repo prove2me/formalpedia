@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_66.Thm_PositivityTheory_Rg_Sw_Glob_gauss_split
 -- name    : PositivityTheory.Rg.Sw.Glob.gauss_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:52:09.033405+00:00
 -- url     : https://prove2.me/theorems/f066b6b0-c299-5a0e-9b84-7ed01bd6497c

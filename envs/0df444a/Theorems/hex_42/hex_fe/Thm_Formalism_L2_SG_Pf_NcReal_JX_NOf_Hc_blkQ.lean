@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fe.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Hc_blkQ
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Hc_blkQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:54:48.534424+00:00
 -- url     : https://prove2.me/theorems/42fe67b4-d047-5599-9776-64543027dda4

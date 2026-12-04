@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ad.Thm_GlobalTheory_ProductJets_AlgLe_inv_natCast
 -- name    : GlobalTheory.ProductJets.AlgLe.inv_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:25:25.678958+00:00
 -- url     : https://prove2.me/theorems/58ad5480-2a43-5a89-a497-f53f08d9a46b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_09.Thm_GlobalTheory_InertLoc_exists_chart
 -- name    : GlobalTheory.InertLoc.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:59:19.19361+00:00
 -- url     : https://prove2.me/theorems/4c091c16-1e0f-5a28-b0d0-25656e25bfb9

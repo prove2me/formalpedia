@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7e.Thm_GlobalTheory_GlueMove_locP_gmap
 -- name    : GlobalTheory.GlueMove.locP_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:17.165512+00:00
 -- url     : https://prove2.me/theorems/967e4957-ea56-5306-9740-110c4f707c13

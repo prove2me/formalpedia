@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2e.Thm_FunctorialResolution_EmbeddedResolution_det_derivation_notMem_comap_of_eq_one_or_mem
 -- name    : FunctorialResolution.EmbeddedResolution.det_derivation_notMem_comap_of_eq_one_or_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:37.29431+00:00
 -- url     : https://prove2.me/theorems/d22ed0b2-aa5c-5520-b90e-dfd222ee75ea

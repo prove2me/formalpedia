@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_28.Thm_RomanivSagan2026_abelian
 -- name    : RomanivSagan2026.abelian
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T17:31:41.759331+00:00
 -- url     : https://prove2.me/theorems/1e281fb6-03b8-5151-a335-b4597183116b

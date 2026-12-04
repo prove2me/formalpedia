@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_JetAlg_jetMap_mem
 -- name    : GlobalTheory.JetAlg.jetMap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:30.418087+00:00
 -- url     : https://prove2.me/theorems/20c72f16-7015-55e0-afe8-232887877527

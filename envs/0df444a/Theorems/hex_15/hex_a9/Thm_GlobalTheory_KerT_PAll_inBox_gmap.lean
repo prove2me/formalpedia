@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a9.Thm_GlobalTheory_KerT_PAll_inBox_gmap
 -- name    : GlobalTheory.KerT.PAll.inBox_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:04.022815+00:00
 -- url     : https://prove2.me/theorems/15a98df1-7446-5192-a075-e298dd501cb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a9.Thm_GlobalTheory_T_exists_cusp_form_semi_local_whittaker_space
 -- name    : GlobalTheory.T.exists_cusp_form_semi_local_whittaker_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T05:38:43.445513+00:00
 -- url     : https://prove2.me/theorems/38a92be1-6d09-5001-936f-0b1a63b28da0

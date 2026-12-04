@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_74.Thm_GlobalTheory_IsotropicPartner_exists_adapted_basis
 -- name    : GlobalTheory.IsotropicPartner.exists_adapted_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:50.462509+00:00
 -- url     : https://prove2.me/theorems/9b746646-ad5d-55a0-b326-4da24084dbbd

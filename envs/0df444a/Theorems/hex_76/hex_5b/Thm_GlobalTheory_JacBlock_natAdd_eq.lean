@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5b.Thm_GlobalTheory_JacBlock_natAdd_eq
 -- name    : GlobalTheory.JacBlock.natAdd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:28:32.15018+00:00
 -- url     : https://prove2.me/theorems/765b0798-66be-5a6f-9b98-ff69b682a985

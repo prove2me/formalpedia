@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_31.Thm_GlobalTheory_T_hermitianLineBundle_isNef_shift_monotone
 -- name    : GlobalTheory.T.hermitianLineBundle_isNef_shift_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:04.262881+00:00
 -- url     : https://prove2.me/theorems/b1314638-79f0-5b65-bc66-c0ee1167ce3e

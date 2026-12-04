@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3d.Thm_GlobalTheory_InertLatIndex_finMat_mulVec_fix
 -- name    : GlobalTheory.InertLatIndex.finMat_mulVec_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:54:38.454221+00:00
 -- url     : https://prove2.me/theorems/263d0aff-a4c3-5d92-b7c2-b798fbe32a1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_46.Thm_GlobalTheory_LevelClosure_map_smul_cut
 -- name    : GlobalTheory.LevelClosure.map_smul_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:39:08.083566+00:00
 -- url     : https://prove2.me/theorems/b546895b-4854-549e-858d-4dbf2e18e0c1

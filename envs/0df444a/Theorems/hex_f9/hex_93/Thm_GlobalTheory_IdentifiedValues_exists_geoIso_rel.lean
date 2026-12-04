@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_93.Thm_GlobalTheory_IdentifiedValues_exists_geoIso_rel
 -- name    : GlobalTheory.IdentifiedValues.exists_geoIso_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:18.356656+00:00
 -- url     : https://prove2.me/theorems/f9938ba7-afee-5255-b8d7-9c95a2a9be94

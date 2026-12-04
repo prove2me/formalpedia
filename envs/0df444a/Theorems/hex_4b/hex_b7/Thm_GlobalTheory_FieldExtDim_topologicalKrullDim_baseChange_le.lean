@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b7.Thm_GlobalTheory_FieldExtDim_topologicalKrullDim_baseChange_le
 -- name    : GlobalTheory.FieldExtDim.topologicalKrullDim_baseChange_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:42:04.010034+00:00
 -- url     : https://prove2.me/theorems/4bb72aac-0e08-5ac1-a081-8b294a818a6f

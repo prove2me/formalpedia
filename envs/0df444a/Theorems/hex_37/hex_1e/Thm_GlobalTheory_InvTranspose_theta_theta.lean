@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1e.Thm_GlobalTheory_InvTranspose_theta_theta
 -- name    : GlobalTheory.InvTranspose.theta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:04:24.48241+00:00
 -- url     : https://prove2.me/theorems/371ebdeb-b98b-5c4b-b243-77fda4e49495

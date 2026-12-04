@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_47.Thm_GlobalTheory_RunJoin_Inh_eRR7
 -- name    : GlobalTheory.RunJoin.Inh.eRR7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:42:47.560705+00:00
 -- url     : https://prove2.me/theorems/6747a7a1-3981-51d3-a486-9deba46875cf

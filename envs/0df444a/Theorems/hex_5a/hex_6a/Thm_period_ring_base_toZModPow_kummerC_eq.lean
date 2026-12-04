@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6a.Thm_period_ring_base_toZModPow_kummerC_eq
 -- name    : period_ring_base.toZModPow_kummerC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:23:23.36358+00:00
 -- url     : https://prove2.me/theorems/5a6aa5f4-839f-5d10-8663-2d845989dcba

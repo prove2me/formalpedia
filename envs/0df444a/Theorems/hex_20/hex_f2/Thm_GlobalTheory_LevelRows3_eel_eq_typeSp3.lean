@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f2.Thm_GlobalTheory_LevelRows3_eel_eq_typeSp3
 -- name    : GlobalTheory.LevelRows3.eel_eq_typeSp3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:28:44.451721+00:00
 -- url     : https://prove2.me/theorems/20f2f227-4462-5b10-ac6a-8c88dee4ed7a

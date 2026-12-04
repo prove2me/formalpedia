@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3d.Thm_GlobalTheory_Mem_Col2_TC_reGL_refl
 -- name    : GlobalTheory.Mem.Col2.TC.reGL_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:57.487075+00:00
 -- url     : https://prove2.me/theorems/e93d7365-4245-5d8c-8ca2-936e8bb17c0e

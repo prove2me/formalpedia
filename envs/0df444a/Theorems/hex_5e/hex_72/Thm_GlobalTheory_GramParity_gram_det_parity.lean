@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_72.Thm_GlobalTheory_GramParity_gram_det_parity
 -- name    : GlobalTheory.GramParity.gram_det_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:38:57.388348+00:00
 -- url     : https://prove2.me/theorems/5e729a73-758b-53af-8e39-9198b678072f

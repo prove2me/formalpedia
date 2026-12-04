@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_GlobalTheory_CompanionTheory_GunrLevChars_trace_algebraMap_eq
 -- name    : GlobalTheory.CompanionTheory.GunrLevChars.trace_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:48.965202+00:00
 -- url     : https://prove2.me/theorems/e9942a5a-3e7e-5d92-9c81-086091c6c054

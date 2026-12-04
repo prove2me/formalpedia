@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_63.Thm_GlobalTheory_FlagMod_FlagCover_toRule_injective
 -- name    : GlobalTheory.FlagMod.FlagCover.toRule_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:36:49.404583+00:00
 -- url     : https://prove2.me/theorems/1963c3f0-952d-5358-bd1f-ef5019b6f647

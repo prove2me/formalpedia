@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_ReverseLogisticsNEBS_theorem_8
 -- name    : ReverseLogisticsNEBS.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:54:17.176303+00:00
 -- url     : https://prove2.me/theorems/6bea42f0-ec32-4b8e-9d39-091b92d5c7ab

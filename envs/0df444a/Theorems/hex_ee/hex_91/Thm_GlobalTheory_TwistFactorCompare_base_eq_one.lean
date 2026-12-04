@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_91.Thm_GlobalTheory_TwistFactorCompare_base_eq_one
 -- name    : GlobalTheory.TwistFactorCompare.base_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:24.815715+00:00
 -- url     : https://prove2.me/theorems/ee91e560-cacb-5f89-a510-3086c09bcaef

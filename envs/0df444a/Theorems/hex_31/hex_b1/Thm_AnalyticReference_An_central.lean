@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b1.Thm_AnalyticReference_An_central
 -- name    : AnalyticReference.An.central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:41:28.985891+00:00
 -- url     : https://prove2.me/theorems/31b1d9f4-b1ba-5641-a329-d38f5956ad1b

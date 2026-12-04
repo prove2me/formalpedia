@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d1.Thm_GlobalTheory_InertLocUnitary_main
 -- name    : GlobalTheory.InertLocUnitary.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:09:08.247031+00:00
 -- url     : https://prove2.me/theorems/51d1887b-1321-559c-bfc5-eb70b3eefeca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_13.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_projection_eq
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.projection_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:52.938764+00:00
 -- url     : https://prove2.me/theorems/85139a80-3053-57a4-81f9-bf628d2b3ead

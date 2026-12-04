@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_54.Thm_GlobalTheory_CompanionTheory_OrbitCount_proj_lift
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.proj_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:17.964302+00:00
 -- url     : https://prove2.me/theorems/c2546ad3-9f8d-5a41-9b72-cb61896e905d

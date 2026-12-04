@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_28.Thm_NAGFlow_Nesterov_direct_computation
 -- name    : NAGFlow.Nesterov.direct_computation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T16:33:58.755276+00:00
 -- url     : https://prove2.me/theorems/9b284d20-26ec-4edc-b63e-30150a9196d9

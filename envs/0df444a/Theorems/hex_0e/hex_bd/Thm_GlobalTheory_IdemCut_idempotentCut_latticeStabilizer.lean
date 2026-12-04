@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bd.Thm_GlobalTheory_IdemCut_idempotentCut_latticeStabilizer
 -- name    : GlobalTheory.IdemCut.idempotentCut_latticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:56:28.832965+00:00
 -- url     : https://prove2.me/theorems/0ebd89cb-c3b4-5378-82a5-ed85abaabeca

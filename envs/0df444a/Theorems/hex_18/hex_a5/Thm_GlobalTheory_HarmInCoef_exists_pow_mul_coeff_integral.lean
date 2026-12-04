@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a5.Thm_GlobalTheory_HarmInCoef_exists_pow_mul_coeff_integral
 -- name    : GlobalTheory.HarmInCoef.exists_pow_mul_coeff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:30.347623+00:00
 -- url     : https://prove2.me/theorems/18a538d9-d861-502e-82bc-1db1ceb821c3

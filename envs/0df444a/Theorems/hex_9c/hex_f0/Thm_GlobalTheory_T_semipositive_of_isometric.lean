@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f0.Thm_GlobalTheory_T_semipositive_of_isometric
 -- name    : GlobalTheory.T.semipositive_of_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:57.972375+00:00
 -- url     : https://prove2.me/theorems/9cf0aa50-e4ae-5cb5-88c1-967006607879

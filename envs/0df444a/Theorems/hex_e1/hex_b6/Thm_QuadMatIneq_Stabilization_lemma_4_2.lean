@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b6.Thm_QuadMatIneq_Stabilization_lemma_4_2
 -- name    : QuadMatIneq.Stabilization.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:13:21.143031+00:00
 -- url     : https://prove2.me/theorems/e1b6e746-fad0-43bc-8c8f-a3c3dc44a65d

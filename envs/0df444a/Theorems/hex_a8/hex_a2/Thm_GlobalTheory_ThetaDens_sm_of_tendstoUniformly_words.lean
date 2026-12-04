@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a2.Thm_GlobalTheory_ThetaDens_sm_of_tendstoUniformly_words
 -- name    : GlobalTheory.ThetaDens.sm_of_tendstoUniformly_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:10.458311+00:00
 -- url     : https://prove2.me/theorems/a8a2577c-12f9-59b6-bb22-a4aedc5d20e2

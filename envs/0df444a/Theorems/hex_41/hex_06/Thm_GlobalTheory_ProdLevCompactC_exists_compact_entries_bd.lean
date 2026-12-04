@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_06.Thm_GlobalTheory_ProdLevCompactC_exists_compact_entries_bd
 -- name    : GlobalTheory.ProdLevCompactC.exists_compact_entries_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:01.307862+00:00
 -- url     : https://prove2.me/theorems/4106edf8-db71-573a-a8e4-89dff2610a2b

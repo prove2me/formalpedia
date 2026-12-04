@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_95.Thm_GlobalTheory_T_DictionaryStatement
 -- name    : GlobalTheory.T.DictionaryStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:58:49.253172+00:00
 -- url     : https://prove2.me/theorems/1f95b9ba-fd72-5eb0-96da-ec91b357b763

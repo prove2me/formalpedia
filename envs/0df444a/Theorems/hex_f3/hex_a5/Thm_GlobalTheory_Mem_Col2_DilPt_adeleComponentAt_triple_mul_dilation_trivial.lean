@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a5.Thm_GlobalTheory_Mem_Col2_DilPt_adeleComponentAt_triple_mul_dilation_trivial
 -- name    : GlobalTheory.Mem.Col2.DilPt.adeleComponentAt_triple_mul_dilation_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:10.096485+00:00
 -- url     : https://prove2.me/theorems/f3a5c298-683c-523d-b517-8d262c76b3c3

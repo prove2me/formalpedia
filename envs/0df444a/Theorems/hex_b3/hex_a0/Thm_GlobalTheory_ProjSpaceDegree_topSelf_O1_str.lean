@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a0.Thm_GlobalTheory_ProjSpaceDegree_topSelf_O1_str
 -- name    : GlobalTheory.ProjSpaceDegree.topSelf_O1_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:15.885171+00:00
 -- url     : https://prove2.me/theorems/b3a083c3-78b8-525d-8fad-f9e2b92faeda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ae.Thm_GlobalTheory_MoyalPointwise_moyal_pointwise
 -- name    : GlobalTheory.MoyalPointwise.moyal_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:26:20.25015+00:00
 -- url     : https://prove2.me/theorems/cfaeb5f2-ac9d-5f56-84a7-037dcf4c14cc

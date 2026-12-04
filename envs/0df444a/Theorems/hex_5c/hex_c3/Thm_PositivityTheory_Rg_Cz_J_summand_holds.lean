@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c3.Thm_PositivityTheory_Rg_Cz_J_summand_holds
 -- name    : PositivityTheory.Rg.Cz.J.summand_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:18:41.006389+00:00
 -- url     : https://prove2.me/theorems/5cc3e0b7-366c-5998-9938-b7159b21e9b7

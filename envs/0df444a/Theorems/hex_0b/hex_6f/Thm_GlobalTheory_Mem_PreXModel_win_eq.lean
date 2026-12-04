@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6f.Thm_GlobalTheory_Mem_PreXModel_win_eq
 -- name    : GlobalTheory.Mem.PreXModel.win_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:58.204589+00:00
 -- url     : https://prove2.me/theorems/0b6ff5d3-0186-53bd-82d0-216105d88bab

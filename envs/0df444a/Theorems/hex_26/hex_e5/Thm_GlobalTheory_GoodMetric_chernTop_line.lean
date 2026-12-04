@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e5.Thm_GlobalTheory_GoodMetric_chernTop_line
 -- name    : GlobalTheory.GoodMetric.chernTop_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:10.396834+00:00
 -- url     : https://prove2.me/theorems/26e53f87-317c-5f97-bb11-8a470f811648

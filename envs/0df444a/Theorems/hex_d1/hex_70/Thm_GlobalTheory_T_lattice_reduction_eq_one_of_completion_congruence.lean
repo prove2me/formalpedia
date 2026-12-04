@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_70.Thm_GlobalTheory_T_lattice_reduction_eq_one_of_completion_congruence
 -- name    : GlobalTheory.T.lattice_reduction_eq_one_of_completion_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:53:23.788775+00:00
 -- url     : https://prove2.me/theorems/d1709adb-7d49-5a1e-ba97-8931bd4aa478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_34.Thm_GlobalTheory_ArchTens_Unfold_absLe_flatTensor
 -- name    : GlobalTheory.ArchTens.Unfold.absLe_flatTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:35:30.537239+00:00
 -- url     : https://prove2.me/theorems/f534bb58-1827-5578-9c37-796eacd4991f

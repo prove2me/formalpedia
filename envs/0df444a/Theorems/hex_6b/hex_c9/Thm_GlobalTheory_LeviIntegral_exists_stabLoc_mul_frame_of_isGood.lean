@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c9.Thm_GlobalTheory_LeviIntegral_exists_stabLoc_mul_frame_of_isGood
 -- name    : GlobalTheory.LeviIntegral.exists_stabLoc_mul_frame_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:19.729629+00:00
 -- url     : https://prove2.me/theorems/6bc926de-1e0b-54f8-a2df-f21ace9664bb

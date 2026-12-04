@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f8.Thm_GlobalTheory_FieldTransport_mapGL_symm_mapGL
 -- name    : GlobalTheory.FieldTransport.mapGL_symm_mapGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:14.508324+00:00
 -- url     : https://prove2.me/theorems/95f8a01b-c7db-5f6b-87c6-46776d5ec070

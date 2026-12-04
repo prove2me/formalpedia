@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9c.Thm_SubcubicBA_PlainPKI_lemma_7
 -- name    : SubcubicBA.PlainPKI.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:43:04.830996+00:00
 -- url     : https://prove2.me/theorems/b19cfc18-be94-44b9-aa5b-f5a767441f31

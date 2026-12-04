@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_80.Thm_GlobalTheory_T_exists_projSpace_standardChart_fubiniStudy
 -- name    : GlobalTheory.T.exists_projSpace_standardChart_fubiniStudy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:31.694746+00:00
 -- url     : https://prove2.me/theorems/1e80f7c2-7301-5fd1-95f5-3ace22fcfec0

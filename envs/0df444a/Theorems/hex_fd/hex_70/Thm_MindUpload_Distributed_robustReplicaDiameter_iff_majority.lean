@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_MindUpload_Distributed_robustReplicaDiameter_iff_majority
 -- name    : MindUpload.Distributed.robustReplicaDiameter_iff_majority
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T17:07:28.082783+00:00
 -- url     : https://prove2.me/theorems/fd70b4f9-3e93-5e8a-aad0-8a0c5f47e219

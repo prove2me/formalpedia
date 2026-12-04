@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a8.Thm_P2M_period_ring_base_BaseB__C_coe_cc11db00fe57
 -- name    : P2M_period_ring_base_BaseB__C_coe_cc11db00fe57
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:48.897466+00:00
 -- url     : https://prove2.me/theorems/3da867b2-f6ac-5fa9-ac88-e698e0a78391

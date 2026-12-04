@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_20.Thm_Formalism_L2_SG_Pf_AllRowsPCount_res_mul
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.res_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:37.046913+00:00
 -- url     : https://prove2.me/theorems/bf20719f-403b-5894-b0d6-f6ed4d09acaf

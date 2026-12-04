@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_15.Thm_GlobalTheory_ExpFrame_Inhab_scFrame_ok
 -- name    : GlobalTheory.ExpFrame.Inhab.scFrame_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:02.506692+00:00
 -- url     : https://prove2.me/theorems/441560d9-eb4f-5dae-b70e-a382a9be77eb

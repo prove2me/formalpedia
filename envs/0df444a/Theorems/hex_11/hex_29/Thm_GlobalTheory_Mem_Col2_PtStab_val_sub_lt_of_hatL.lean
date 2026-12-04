@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_29.Thm_GlobalTheory_Mem_Col2_PtStab_val_sub_lt_of_hatL
 -- name    : GlobalTheory.Mem.Col2.PtStab.val_sub_lt_of_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:40:44.103285+00:00
 -- url     : https://prove2.me/theorems/11299e8c-1dff-5c43-9b74-47cd8d3aed8d

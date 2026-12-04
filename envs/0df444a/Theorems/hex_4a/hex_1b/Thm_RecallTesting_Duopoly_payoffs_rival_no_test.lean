@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1b.Thm_RecallTesting_Duopoly_payoffs_rival_no_test
 -- name    : RecallTesting.Duopoly.payoffs_rival_no_test
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:31.988458+00:00
 -- url     : https://prove2.me/theorems/4a1bb50b-4967-4603-80d0-6a52f4e5fd80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5b.Thm_GlobalTheory_HyodoOrth_orth_of_cont
 -- name    : GlobalTheory.HyodoOrth.orth_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:33.728003+00:00
 -- url     : https://prove2.me/theorems/ca5b9c0e-fd8e-5875-88cc-19eef7a811c8

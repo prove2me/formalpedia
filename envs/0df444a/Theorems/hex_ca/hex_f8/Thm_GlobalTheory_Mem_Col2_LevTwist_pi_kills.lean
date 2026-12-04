@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f8.Thm_GlobalTheory_Mem_Col2_LevTwist_pi_kills
 -- name    : GlobalTheory.Mem.Col2.LevTwist.pi_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:41.482596+00:00
 -- url     : https://prove2.me/theorems/caf89002-b876-55f4-827f-8ceab2318f3d

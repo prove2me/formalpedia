@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_96.Thm_GlobalTheory_CompanionTheory_FinLevelTw_finLevel
 -- name    : GlobalTheory.CompanionTheory.FinLevelTw.finLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:38:55.616322+00:00
 -- url     : https://prove2.me/theorems/069615d1-bd3f-5665-855b-bff08f3f0bef

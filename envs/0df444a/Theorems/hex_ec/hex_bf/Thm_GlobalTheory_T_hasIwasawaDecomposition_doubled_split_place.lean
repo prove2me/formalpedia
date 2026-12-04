@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bf.Thm_GlobalTheory_T_hasIwasawaDecomposition_doubled_split_place
 -- name    : GlobalTheory.T.hasIwasawaDecomposition_doubled_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:57:14.462509+00:00
 -- url     : https://prove2.me/theorems/ecbf0c4d-2efc-54d2-a380-1e7a5cd19c8e

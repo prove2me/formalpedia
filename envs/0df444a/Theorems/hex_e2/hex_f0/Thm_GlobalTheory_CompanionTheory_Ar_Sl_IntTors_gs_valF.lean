@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_gs_valF
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.gs_valF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:48.995898+00:00
 -- url     : https://prove2.me/theorems/e2f024a2-02ba-5af1-8687-a07b12ecd03f

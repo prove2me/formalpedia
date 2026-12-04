@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_89.Thm_GlobalTheory_exists_finite_points_regAt_div_of_affine
 -- name    : GlobalTheory.exists_finite_points_regAt_div_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:44.464607+00:00
 -- url     : https://prove2.me/theorems/d48942f8-cc80-5ad9-8168-b06557779d0e

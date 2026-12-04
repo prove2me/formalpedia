@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_83.Thm_GlobalTheory_HeckeRatio_heckeRatioPos
 -- name    : GlobalTheory.HeckeRatio.heckeRatioPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:27:20.580238+00:00
 -- url     : https://prove2.me/theorems/398326cc-dbc4-5387-8a0f-67b9dbd4d9d7

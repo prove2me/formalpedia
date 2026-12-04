@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0d.Thm_GlobalTheory_GamLoss_finGamK
 -- name    : GlobalTheory.GamLoss.finGamK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:39:41.832525+00:00
 -- url     : https://prove2.me/theorems/260dbbb5-614d-5f88-a76c-c6393b7e36d4

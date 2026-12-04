@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f3.Thm_MultiwayGap2325_Main_Supplement_affine_totalB_sum
 -- name    : MultiwayGap2325.Main.Supplement.affine_totalB_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-22T22:58:29.30531+00:00
 -- url     : https://prove2.me/theorems/4ff351b3-392c-474d-8178-50b5d9eddf39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5a.Thm_GlobalTheory_HolDictModel_exists_holModel
 -- name    : GlobalTheory.HolDictModel.exists_holModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:48.319415+00:00
 -- url     : https://prove2.me/theorems/7c5a8e17-42e5-5fd9-9ade-d17ec97bb231

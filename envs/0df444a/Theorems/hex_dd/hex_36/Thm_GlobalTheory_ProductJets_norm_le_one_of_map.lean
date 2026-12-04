@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_36.Thm_GlobalTheory_ProductJets_norm_le_one_of_map
 -- name    : GlobalTheory.ProductJets.norm_le_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:51.372941+00:00
 -- url     : https://prove2.me/theorems/dd36ed59-7801-54bd-96b4-8a007c3a1fd2

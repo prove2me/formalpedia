@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_20.Thm_GlobalTheory_T_hermitian_lattice_datum_equivariant_flag_isometries
 -- name    : GlobalTheory.T.hermitian_lattice_datum_equivariant_flag_isometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:31:46.366938+00:00
 -- url     : https://prove2.me/theorems/de20f3ec-0321-5155-b4b9-ddd18e7d62e1

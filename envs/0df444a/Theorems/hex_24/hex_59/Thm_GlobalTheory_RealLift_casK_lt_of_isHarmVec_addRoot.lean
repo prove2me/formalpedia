@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_59.Thm_GlobalTheory_RealLift_casK_lt_of_isHarmVec_addRoot
 -- name    : GlobalTheory.RealLift.casK_lt_of_isHarmVec_addRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:07.583862+00:00
 -- url     : https://prove2.me/theorems/2459280b-cbd6-57ec-898d-3e36e5a6d3cc

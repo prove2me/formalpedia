@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_78.Thm_GlobalTheory_TorsionJets_norm_jet_atU_scale
 -- name    : GlobalTheory.TorsionJets.norm_jet_atU_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:11:57.751299+00:00
 -- url     : https://prove2.me/theorems/2c78127d-9001-54e0-ba69-c3124144ab3f

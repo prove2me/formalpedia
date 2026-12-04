@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5f.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_jnPi_holds
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.jnPi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:03:53.308678+00:00
 -- url     : https://prove2.me/theorems/625f7c2a-2210-5eb0-b291-a3b33e9d39df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a7.Thm_GlobalTheory_FunObj_isSBHalf_cosLoc_chi
 -- name    : GlobalTheory.FunObj.isSBHalf_cosLoc_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:23.196483+00:00
 -- url     : https://prove2.me/theorems/81a763a0-a3c9-55fb-91cf-5a1427825276

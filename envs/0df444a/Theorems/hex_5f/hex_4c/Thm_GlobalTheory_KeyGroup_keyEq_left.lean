@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4c.Thm_GlobalTheory_KeyGroup_keyEq_left
 -- name    : GlobalTheory.KeyGroup.keyEq_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:34:27.831824+00:00
 -- url     : https://prove2.me/theorems/5f4c5daa-bf93-5f11-8609-d4bb034aeeee

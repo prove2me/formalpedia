@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_51.Thm_GlobalTheory_T_weil_symplectic_form_frame_coordinates_eq_local_trace
 -- name    : GlobalTheory.T.weil_symplectic_form_frame_coordinates_eq_local_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:30:54.135879+00:00
 -- url     : https://prove2.me/theorems/1e512ce4-8415-50ae-a59e-40810046124e

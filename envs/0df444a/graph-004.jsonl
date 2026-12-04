@@ -28450,8 +28450,8 @@
 {"parent": "CompetingAgents_scoreCDF", "child": "CompetingAgents_quantile", "via": ["statement"]}
 {"parent": "CompetingAgents_thresholdProcess", "child": "CompetingAgents_scoreCDF", "via": ["statement"]}
 {"parent": "CompetingChains.Cournot.lemma_2a_fixed_point", "child": "CompetingChains_Cournot_Setting", "via": ["solution", "statement"]}
-{"parent": "CompetingChains.Cournot.lemma_3_coeff_differences_1_2", "child": "CompetingChains_Cournot_Setting", "via": ["statement"]}
-{"parent": "CompetingChains.Cournot.lemma_3_coeff_differences_3_4", "child": "CompetingChains_Cournot_Setting", "via": ["statement"]}
+{"parent": "CompetingChains.Cournot.lemma_3_coeff_differences_1_2", "child": "CompetingChains_Cournot_Setting", "via": ["solution", "statement"]}
+{"parent": "CompetingChains.Cournot.lemma_3_coeff_differences_3_4", "child": "CompetingChains_Cournot_Setting", "via": ["solution", "statement"]}
 {"parent": "CompetingChains.Cournot.lemma_3_coeff_lt_one", "child": "CompetingChains_Cournot_Setting", "via": ["solution", "statement"]}
 {"parent": "CompetingChains.Cournot.manufacturer_gain", "child": "CompetingChains_Cournot_Setting", "via": ["solution", "statement"]}
 {"parent": "CompetingChains.Cournot.proposition_6a", "child": "CompetingChains_Cournot_Setting", "via": ["statement"]}
@@ -29439,8 +29439,8 @@
 {"parent": "ComplementarySourcing.key_inequality", "child": "ComplementarySourcing_riskLevel", "via": ["solution", "statement"]}
 {"parent": "ComplementarySourcing.key_inequality", "child": "ComplementarySourcing_smallestMaxIndex", "via": ["solution", "statement"]}
 {"parent": "ComplementarySourcing.key_inequality", "child": "ComplementarySourcing_weightedRisk", "via": ["solution", "statement"]}
-{"parent": "ComplementarySourcing.lemma_2", "child": "ComplementarySourcing_IsBestResponse", "via": ["statement"]}
-{"parent": "ComplementarySourcing.lemma_2", "child": "ComplementarySourcing_supplierStageProfit", "via": ["statement"]}
+{"parent": "ComplementarySourcing.lemma_2", "child": "ComplementarySourcing_IsBestResponse", "via": ["solution", "statement"]}
+{"parent": "ComplementarySourcing.lemma_2", "child": "ComplementarySourcing_supplierStageProfit", "via": ["solution", "statement"]}
 {"parent": "ComplementarySourcing.lemma_3", "child": "ComplementarySourcing_IsEffortCandidate1", "via": ["statement"]}
 {"parent": "ComplementarySourcing.lemma_3", "child": "ComplementarySourcing_IsEffortCandidate2", "via": ["statement"]}
 {"parent": "ComplementarySourcing.profit_closed_forms", "child": "ComplementarySourcing_IsEffortCandidate1", "via": ["statement"]}
@@ -37689,7 +37689,7 @@
 {"parent": "Corless.two_eq_zero_Z2X", "child": "LeanPool_CorlessNilpotent_Path", "via": ["solution", "statement"]}
 {"parent": "Corless.two_le_pow", "child": "LeanPool_CorlessNilpotent_Parity", "via": ["solution", "statement"]}
 {"parent": "Corless.two_le_pow", "child": "LeanPool_CorlessNilpotent_Path", "via": ["solution", "statement"]}
-{"parent": "CorrBoundsPoly.ExactDegree.corollary_3_10", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
+{"parent": "CorrBoundsPoly.ExactDegree.corollary_3_10", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["solution", "statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_7", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_7", "child": "CorrBoundsPoly_ExactDegree_Rho", "via": ["statement"]}
 {"parent": "CorrBoundsPoly.ExactDegree.corollary_3_9", "child": "CorrBoundsPoly_ExactDegree_ElemSym", "via": ["statement"]}
@@ -78416,7 +78416,7 @@
 {"parent": "CourierDispatch_Endogenous_Setting", "child": "CourierDispatch_Exogenous_Setting", "via": ["statement"]}
 {"parent": "CovariateSAA.lemma_1", "child": "CovariateSAA_Assumptions", "via": ["statement"]}
 {"parent": "CovariateSAA.lemma_1", "child": "ResidualsDRO_Wass_Setting", "via": ["statement"]}
-{"parent": "CovariateSAA.lemma_10", "child": "CovariateSAA_Optim", "via": ["statement"]}
+{"parent": "CovariateSAA.lemma_10", "child": "CovariateSAA_Optim", "via": ["solution", "statement"]}
 {"parent": "CovariateSAA.lemma_2_heteroscedastic", "child": "CovariateSAA_Setting", "via": ["statement"]}
 {"parent": "CovariateSAA.lemma_3", "child": "CovariateSAA_Setting", "via": ["solution", "statement"]}
 {"parent": "CovariateSAA.proposition_4", "child": "CovariateSAA_Assumptions", "via": ["statement"]}
@@ -80507,7 +80507,7 @@
 {"parent": "CrowdContest_Pooling_Setting", "child": "CrowdContest_Pooling_Density", "via": ["statement"]}
 {"parent": "CrowdContest_Pooling_Setting", "child": "LogConcaveOn", "via": ["statement"]}
 {"parent": "CrowdLastMile.crowd_supply_function", "child": "CrowdLastMile_ClosedForms", "via": ["solution", "statement"]}
-{"parent": "CrowdLastMile.feasible_P_iff", "child": "CrowdLastMile_ClosedForms", "via": ["statement"]}
+{"parent": "CrowdLastMile.feasible_P_iff", "child": "CrowdLastMile_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "CrowdLastMile.first_constraints_iff", "child": "CrowdLastMile_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_UK", "via": ["solution", "statement"]}
 {"parent": "CrowdLastMile.lemma_1", "child": "CrowdLastMile_sumCheapest", "via": ["solution", "statement"]}

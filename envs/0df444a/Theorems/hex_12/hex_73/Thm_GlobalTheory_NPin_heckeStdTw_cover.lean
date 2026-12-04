@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_73.Thm_GlobalTheory_NPin_heckeStdTw_cover
 -- name    : GlobalTheory.NPin.heckeStdTw_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:31.570388+00:00
 -- url     : https://prove2.me/theorems/12731778-3e62-52c3-bb9b-93386d187e5b

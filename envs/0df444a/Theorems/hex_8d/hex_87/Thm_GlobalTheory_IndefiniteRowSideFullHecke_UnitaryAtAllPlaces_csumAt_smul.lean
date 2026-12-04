@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_87.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnitaryAtAllPlaces_csumAt_smul
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.UnitaryAtAllPlaces.csumAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:49.056539+00:00
 -- url     : https://prove2.me/theorems/8d87912a-95d3-5a51-9c82-8e37fb2b438f

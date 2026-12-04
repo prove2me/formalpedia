@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f8.Thm_GlobalTheory_T_V0T_le_span_image_goodL
 -- name    : GlobalTheory.T.V0T_le_span_image_goodL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:00:15.178437+00:00
 -- url     : https://prove2.me/theorems/dcf8a97b-bb26-5b28-b316-d649d6ce843f

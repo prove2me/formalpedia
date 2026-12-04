@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c5.Thm_GlobalTheory_Mem_Isom_IsoMat_conj_mulVec
 -- name    : GlobalTheory.Mem.Isom.IsoMat.conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:28.68048+00:00
 -- url     : https://prove2.me/theorems/23c5c207-848b-5d7e-ac3c-9110dd4470fc

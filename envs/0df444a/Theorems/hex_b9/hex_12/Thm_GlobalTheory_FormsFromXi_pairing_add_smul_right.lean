@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_FormsFromXi_pairing_add_smul_right
 -- name    : GlobalTheory.FormsFromXi.pairing_add_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:49.735911+00:00
 -- url     : https://prove2.me/theorems/b9127b3e-bc57-526d-b4b2-a8d96df20b09

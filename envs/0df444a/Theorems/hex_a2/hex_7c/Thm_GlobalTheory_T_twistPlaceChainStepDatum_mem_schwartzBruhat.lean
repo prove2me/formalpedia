@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7c.Thm_GlobalTheory_T_twistPlaceChainStepDatum_mem_schwartzBruhat
 -- name    : GlobalTheory.T.twistPlaceChainStepDatum_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:21.24875+00:00
 -- url     : https://prove2.me/theorems/a27cea55-6d95-5031-9682-a41318eb8e9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_18.Thm_GlobalTheory_ChainOnto_QuotL_quotL_entire_ne_zero
 -- name    : GlobalTheory.ChainOnto.QuotL.quotL_entire_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:35:24.522483+00:00
 -- url     : https://prove2.me/theorems/60188e8d-b0fe-594a-b920-2857cef20928

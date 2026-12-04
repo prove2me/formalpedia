@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ca.Thm_P2M_GlobalTheory_CompanionTheory_BZSegComm_ind_Lower_equiv_comp_invT_5b88edd45ef8
 -- name    : P2M_GlobalTheory_CompanionTheory_BZSegComm_ind_Lower_equiv_comp_invT_5b88edd45ef8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:06:11.058655+00:00
 -- url     : https://prove2.me/theorems/40cac11c-28a1-5e5a-9676-f4afa4450d1a

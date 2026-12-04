@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_41.Thm_GlobalTheory_CompanionTheory_WordIrr_exists_irrRep_wd
 -- name    : GlobalTheory.CompanionTheory.WordIrr.exists_irrRep_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:32:54.115896+00:00
 -- url     : https://prove2.me/theorems/78413226-2739-5ab3-835f-72e70d8846ac

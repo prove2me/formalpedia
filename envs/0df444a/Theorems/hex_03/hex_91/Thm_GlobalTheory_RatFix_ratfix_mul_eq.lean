@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_91.Thm_GlobalTheory_RatFix_ratfix_mul_eq
 -- name    : GlobalTheory.RatFix.ratfix_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:48.969076+00:00
 -- url     : https://prove2.me/theorems/0391488a-675f-5181-8704-ac8203b9ce05

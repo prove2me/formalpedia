@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0c.Thm_GlobalTheory_T_height_right_translate_compact_bound
 -- name    : GlobalTheory.T.height_right_translate_compact_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:08.11276+00:00
 -- url     : https://prove2.me/theorems/070c2225-3f5a-5a7e-91db-63906b7b13da

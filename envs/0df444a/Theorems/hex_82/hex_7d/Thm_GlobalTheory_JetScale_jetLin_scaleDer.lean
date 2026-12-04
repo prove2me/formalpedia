@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7d.Thm_GlobalTheory_JetScale_jetLin_scaleDer
 -- name    : GlobalTheory.JetScale.jetLin_scaleDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:24.888052+00:00
 -- url     : https://prove2.me/theorems/827d0757-86cc-5bd6-b7eb-f0c706996cbd

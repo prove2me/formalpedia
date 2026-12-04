@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7d.Thm_GlobalTheory_T_meanValuationNormOverDegree_smul_eq_add_valuation
 -- name    : GlobalTheory.T.meanValuationNormOverDegree_smul_eq_add_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:19.346702+00:00
 -- url     : https://prove2.me/theorems/f57d5c1f-a7a7-54f6-bc8d-0a1702b3d29b

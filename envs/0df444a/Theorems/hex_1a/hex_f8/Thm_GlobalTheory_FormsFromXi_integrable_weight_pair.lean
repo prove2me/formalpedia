@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f8.Thm_GlobalTheory_FormsFromXi_integrable_weight_pair
 -- name    : GlobalTheory.FormsFromXi.integrable_weight_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:39.941489+00:00
 -- url     : https://prove2.me/theorems/1af8b115-39d7-5d88-9a56-cd005afa2397

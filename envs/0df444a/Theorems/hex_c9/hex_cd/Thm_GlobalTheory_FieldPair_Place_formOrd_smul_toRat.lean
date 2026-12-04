@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cd.Thm_GlobalTheory_FieldPair_Place_formOrd_smul_toRat
 -- name    : GlobalTheory.FieldPair.Place.formOrd_smul_toRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:06:36.772342+00:00
 -- url     : https://prove2.me/theorems/c9cd88ca-5ddf-5a43-b145-db6f94557ec5

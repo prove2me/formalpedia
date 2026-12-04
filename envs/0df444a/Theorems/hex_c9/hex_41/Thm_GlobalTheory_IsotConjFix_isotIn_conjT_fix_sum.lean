@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_41.Thm_GlobalTheory_IsotConjFix_isotIn_conjT_fix_sum
 -- name    : GlobalTheory.IsotConjFix.isotIn_conjT_fix_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:06:08.275893+00:00
 -- url     : https://prove2.me/theorems/c9410054-1742-5f00-b30a-967152f601de

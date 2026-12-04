@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d0.Thm_GlobalTheory_HeckeStdBase_heckeStd0_base
 -- name    : GlobalTheory.HeckeStdBase.heckeStd0_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:49.992482+00:00
 -- url     : https://prove2.me/theorems/28d0b886-7c68-5629-b271-ac72bd0bb5be

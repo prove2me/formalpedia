@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2d.Thm_GlobalTheory_T_whittaker_mul_torus_iterated_factorisation
 -- name    : GlobalTheory.T.whittaker_mul_torus_iterated_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:04.151186+00:00
 -- url     : https://prove2.me/theorems/b22d16a8-e18a-58fd-a891-3a43303d3a9d

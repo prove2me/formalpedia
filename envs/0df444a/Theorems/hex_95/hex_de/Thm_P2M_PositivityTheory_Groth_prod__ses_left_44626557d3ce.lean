@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_de.Thm_P2M_PositivityTheory_Groth_prod__ses_left_44626557d3ce
 -- name    : P2M_PositivityTheory_Groth_prod__ses_left_44626557d3ce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:41:00.453484+00:00
 -- url     : https://prove2.me/theorems/95deb92d-da74-5b28-8134-03da51b26ccd

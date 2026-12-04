@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_54.Thm_GroundTheory_PAdicHodge_WABridge_exists_tn_pow_le
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_tn_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:02:55.031185+00:00
 -- url     : https://prove2.me/theorems/0754362c-e561-58be-93e6-eaec5403fa17

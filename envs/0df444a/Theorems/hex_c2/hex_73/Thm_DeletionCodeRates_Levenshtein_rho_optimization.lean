@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_73.Thm_DeletionCodeRates_Levenshtein_rho_optimization
 -- name    : DeletionCodeRates.Levenshtein.rho_optimization
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:19:47.872855+00:00
 -- url     : https://prove2.me/theorems/c27326d2-7c97-4218-b713-bd6ec2442723

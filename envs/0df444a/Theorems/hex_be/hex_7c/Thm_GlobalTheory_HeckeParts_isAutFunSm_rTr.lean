@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_HeckeParts_isAutFunSm_rTr
 -- name    : GlobalTheory.HeckeParts.isAutFunSm_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:46.916721+00:00
 -- url     : https://prove2.me/theorems/be7cff0f-f2bf-5d36-9e36-1488b3e2452e

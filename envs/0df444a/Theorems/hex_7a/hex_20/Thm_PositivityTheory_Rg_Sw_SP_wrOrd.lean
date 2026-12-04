@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_20.Thm_PositivityTheory_Rg_Sw_SP_wrOrd
 -- name    : PositivityTheory.Rg.Sw.SP.wrOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:32:42.563156+00:00
 -- url     : https://prove2.me/theorems/7a209c9d-4f6e-5baf-a8f0-4f8f895a0fb9

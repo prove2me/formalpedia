@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_06.Thm_GlobalTheory_VolIdent_vol_nu_eq
 -- name    : GlobalTheory.VolIdent.vol_nu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:42.723688+00:00
 -- url     : https://prove2.me/theorems/db06eaf6-b2e3-5961-abfd-0cc2019264b7

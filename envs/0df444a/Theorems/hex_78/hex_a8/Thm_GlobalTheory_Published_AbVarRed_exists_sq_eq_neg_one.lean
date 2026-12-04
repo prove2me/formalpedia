@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a8.Thm_GlobalTheory_Published_AbVarRed_exists_sq_eq_neg_one
 -- name    : GlobalTheory.Published.AbVarRed.exists_sq_eq_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:18.147479+00:00
 -- url     : https://prove2.me/theorems/78a8765b-c970-56f6-9baf-da546bb87986

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e3.Thm_GlobalTheory_HolDict_IntoCusp_bchar_ne
 -- name    : GlobalTheory.HolDict.IntoCusp.bchar_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:53.901622+00:00
 -- url     : https://prove2.me/theorems/3fe39561-4602-536f-8782-88786d739da6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1c.Thm_GlobalTheory_BaseGoodPlace_exists_ram_prime_of_le
 -- name    : GlobalTheory.BaseGoodPlace.exists_ram_prime_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:21.181146+00:00
 -- url     : https://prove2.me/theorems/271caa25-80a9-560e-b4b3-8bbda91a4738

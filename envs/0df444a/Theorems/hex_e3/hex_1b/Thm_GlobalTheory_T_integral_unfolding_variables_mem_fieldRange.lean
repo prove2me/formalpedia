@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1b.Thm_GlobalTheory_T_integral_unfolding_variables_mem_fieldRange
 -- name    : GlobalTheory.T.integral_unfolding_variables_mem_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:21:04.014468+00:00
 -- url     : https://prove2.me/theorems/e31bafee-604b-57ae-a797-5cf19e0309d6

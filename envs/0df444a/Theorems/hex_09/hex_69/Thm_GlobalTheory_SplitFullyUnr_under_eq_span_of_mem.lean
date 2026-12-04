@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_69.Thm_GlobalTheory_SplitFullyUnr_under_eq_span_of_mem
 -- name    : GlobalTheory.SplitFullyUnr.under_eq_span_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:09:06.890408+00:00
 -- url     : https://prove2.me/theorems/096935a2-209e-547f-915e-143861c030a9

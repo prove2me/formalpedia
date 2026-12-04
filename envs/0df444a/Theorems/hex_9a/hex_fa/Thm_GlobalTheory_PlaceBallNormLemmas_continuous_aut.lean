@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_PlaceBallNormLemmas_continuous_aut
 -- name    : GlobalTheory.PlaceBallNormLemmas.continuous_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:59.178466+00:00
 -- url     : https://prove2.me/theorems/9afa4271-c794-5edb-8f28-f77b772f7810

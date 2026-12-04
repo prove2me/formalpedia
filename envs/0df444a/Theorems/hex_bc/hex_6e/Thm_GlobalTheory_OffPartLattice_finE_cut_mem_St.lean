@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6e.Thm_GlobalTheory_OffPartLattice_finE_cut_mem_St
 -- name    : GlobalTheory.OffPartLattice.finE_cut_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:02:05.694132+00:00
 -- url     : https://prove2.me/theorems/bc6ecfb7-93a0-5cf4-b3c5-ceb9c964d3cc

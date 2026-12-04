@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_79.Thm_Formalism_L2_Ker_kerStdExSplit
 -- name    : Formalism.L2.Ker.kerStdExSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:30:42.48389+00:00
 -- url     : https://prove2.me/theorems/ea79c7d3-1098-530f-b14d-cd44ee0b6bd8

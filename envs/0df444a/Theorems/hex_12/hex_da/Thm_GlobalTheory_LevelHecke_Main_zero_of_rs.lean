@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_LevelHecke_Main_zero_of_rs
 -- name    : GlobalTheory.LevelHecke.Main.zero_of_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:32.892617+00:00
 -- url     : https://prove2.me/theorems/12da5a53-b693-51be-a85c-4c49839503c5

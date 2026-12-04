@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_35.Thm_GlobalTheory_HarmInCoef_coeff_aeval_scale
 -- name    : GlobalTheory.HarmInCoef.coeff_aeval_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:38:29.523515+00:00
 -- url     : https://prove2.me/theorems/b535e042-4b2a-5906-b222-c3663daf558f

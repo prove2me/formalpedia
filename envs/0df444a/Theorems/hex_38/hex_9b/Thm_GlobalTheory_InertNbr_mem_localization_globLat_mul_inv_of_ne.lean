@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9b.Thm_GlobalTheory_InertNbr_mem_localization_globLat_mul_inv_of_ne
 -- name    : GlobalTheory.InertNbr.mem_localization_globLat_mul_inv_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:19.55264+00:00
 -- url     : https://prove2.me/theorems/389b271c-9c40-5b24-9eeb-f7275e3dc9cf

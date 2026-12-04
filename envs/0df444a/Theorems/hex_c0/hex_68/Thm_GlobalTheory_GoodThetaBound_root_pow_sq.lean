@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_68.Thm_GlobalTheory_GoodThetaBound_root_pow_sq
 -- name    : GlobalTheory.GoodThetaBound.root_pow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:56.318662+00:00
 -- url     : https://prove2.me/theorems/c068255a-603d-51d8-96d7-3815aca3c2d2

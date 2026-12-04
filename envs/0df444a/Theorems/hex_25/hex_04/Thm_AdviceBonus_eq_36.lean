@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_04.Thm_AdviceBonus_eq_36
 -- name    : AdviceBonus.eq_36
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:45:06.190303+00:00
 -- url     : https://prove2.me/theorems/2504774b-fa1a-4d30-9640-f96d2771fe56

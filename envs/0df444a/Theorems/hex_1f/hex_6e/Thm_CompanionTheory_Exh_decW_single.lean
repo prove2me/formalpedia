@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6e.Thm_CompanionTheory_Exh_decW_single
 -- name    : CompanionTheory.Exh.decW_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:30.833962+00:00
 -- url     : https://prove2.me/theorems/1f6e9947-111d-56cd-ac01-d0d21fd95e83

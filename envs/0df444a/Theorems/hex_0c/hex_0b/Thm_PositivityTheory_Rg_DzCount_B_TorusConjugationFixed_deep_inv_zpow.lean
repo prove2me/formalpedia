@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0b.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_deep_inv_zpow
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.deep_inv_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:34.388001+00:00
 -- url     : https://prove2.me/theorems/0c0b9b67-6220-58a9-be22-468caad6e6f1

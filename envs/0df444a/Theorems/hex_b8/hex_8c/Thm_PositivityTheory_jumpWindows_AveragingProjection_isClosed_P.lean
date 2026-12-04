@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8c.Thm_PositivityTheory_jumpWindows_AveragingProjection_isClosed_P
 -- name    : PositivityTheory.jumpWindows.AveragingProjection.isClosed_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:24:43.66511+00:00
 -- url     : https://prove2.me/theorems/b88c8441-2ca1-58b0-9764-61157340b481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_87.Thm_GlobalTheory_HSNef_DenOne_exists_den_one
 -- name    : GlobalTheory.HSNef.DenOne.exists_den_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:47.449769+00:00
 -- url     : https://prove2.me/theorems/b487f7be-d808-5421-a4ee-7cade2db75cd

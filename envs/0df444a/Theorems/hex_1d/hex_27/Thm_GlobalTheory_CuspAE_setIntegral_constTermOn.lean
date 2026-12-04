@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_27.Thm_GlobalTheory_CuspAE_setIntegral_constTermOn
 -- name    : GlobalTheory.CuspAE.setIntegral_constTermOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:10.077209+00:00
 -- url     : https://prove2.me/theorems/1d270e4e-01cd-5964-a398-520770306551

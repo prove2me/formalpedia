@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ab.Thm_GlobalTheory_Mem_Col2_RatMove_pullV_ratMul
 -- name    : GlobalTheory.Mem.Col2.RatMove.pullV_ratMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:38.85541+00:00
 -- url     : https://prove2.me/theorems/82ab4d75-be9a-54b9-af90-71a51b687d13

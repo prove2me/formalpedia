@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_af.Thm_GlobalTheory_LevelRows_rowsOfLevel_of_models
 -- name    : GlobalTheory.LevelRows.rowsOfLevel_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:05:39.304681+00:00
 -- url     : https://prove2.me/theorems/a8afd5fa-6ff9-5d21-b812-ec06a666fbd3

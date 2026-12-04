@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4a.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_ShNu_inv_small
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.ShNu.inv_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:00:50.108482+00:00
 -- url     : https://prove2.me/theorems/544a7adc-e54b-51a3-8e9e-c15e6b387398

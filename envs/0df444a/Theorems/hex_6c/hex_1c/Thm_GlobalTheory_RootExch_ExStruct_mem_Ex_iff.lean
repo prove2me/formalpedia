@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1c.Thm_GlobalTheory_RootExch_ExStruct_mem_Ex_iff
 -- name    : GlobalTheory.RootExch.ExStruct.mem_Ex_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:07:34.04622+00:00
 -- url     : https://prove2.me/theorems/6c1cb640-b8ed-58ca-97e1-ddb1e83ff760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ae.Thm_GlobalTheory_ArchRec_Joint_joint_harmonics
 -- name    : GlobalTheory.ArchRec.Joint.joint_harmonics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:41.042646+00:00
 -- url     : https://prove2.me/theorems/54aefb8f-33f6-5999-b60a-85692cc2f538

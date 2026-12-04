@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3f.Thm_GlobalTheory_CompanionTheory_CuspNotInd_isSupercuspidal_of_isCuspidal
 -- name    : GlobalTheory.CompanionTheory.CuspNotInd.isSupercuspidal_of_isCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:40:39.912145+00:00
 -- url     : https://prove2.me/theorems/803f1457-8b62-5d60-858c-4996addc5b22

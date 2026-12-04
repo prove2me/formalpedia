@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8a.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_LocalBound_mem_lastFib_blk
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.LocalBound.mem_lastFib_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:05:33.571505+00:00
 -- url     : https://prove2.me/theorems/5b8a88d0-f322-58e0-b353-f25879358847

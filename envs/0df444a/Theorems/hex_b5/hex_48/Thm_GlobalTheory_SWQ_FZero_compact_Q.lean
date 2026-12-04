@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_48.Thm_GlobalTheory_SWQ_FZero_compact_Q
 -- name    : GlobalTheory.SWQ.FZero.compact_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:15.91278+00:00
 -- url     : https://prove2.me/theorems/b548b56f-e953-5fe0-8459-53d9c27174f8

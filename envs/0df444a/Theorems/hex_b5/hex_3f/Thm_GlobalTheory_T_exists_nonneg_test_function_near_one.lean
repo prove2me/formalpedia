@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3f.Thm_GlobalTheory_T_exists_nonneg_test_function_near_one
 -- name    : GlobalTheory.T.exists_nonneg_test_function_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:50:32.246403+00:00
 -- url     : https://prove2.me/theorems/b53f75f7-1926-51f7-8d89-2e9b25f9b377

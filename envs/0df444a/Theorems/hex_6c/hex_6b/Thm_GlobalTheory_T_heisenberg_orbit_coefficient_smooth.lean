@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6b.Thm_GlobalTheory_T_heisenberg_orbit_coefficient_smooth
 -- name    : GlobalTheory.T.heisenberg_orbit_coefficient_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:38:22.120426+00:00
 -- url     : https://prove2.me/theorems/6c6b16f7-50e8-5205-a25b-2517507ac53c

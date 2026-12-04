@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d3.Thm_GlobalTheory_T_standardUnitaryChart_unipotent_eq_wittUnipotent
 -- name    : GlobalTheory.T.standardUnitaryChart_unipotent_eq_wittUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:38.52083+00:00
 -- url     : https://prove2.me/theorems/98d37091-2b93-5673-a952-9508881fe95a

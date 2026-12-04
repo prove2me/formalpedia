@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bd.Thm_GlobalTheory_Mem_SymChar_EwZero_ew_mem_wInt
 -- name    : GlobalTheory.Mem.SymChar.EwZero.ew_mem_wInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:03:49.613357+00:00
 -- url     : https://prove2.me/theorems/97bd5495-1a83-51f4-9274-844a75ddafb5

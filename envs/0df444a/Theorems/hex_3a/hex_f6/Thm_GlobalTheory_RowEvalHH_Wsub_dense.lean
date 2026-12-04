@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f6.Thm_GlobalTheory_RowEvalHH_Wsub_dense
 -- name    : GlobalTheory.RowEvalHH.Wsub_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:59.648484+00:00
 -- url     : https://prove2.me/theorems/3af62596-aeaa-5b7c-805d-ba774094380c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_97.Thm_GlobalTheory_KerOntoStd_exists_trivAt_isMov
 -- name    : GlobalTheory.KerOntoStd.exists_trivAt_isMov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:20:34.640277+00:00
 -- url     : https://prove2.me/theorems/b897eef0-5f5c-5778-a904-678b44cd1e68

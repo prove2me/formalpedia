@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1d.Thm_GlobalTheory_IntShell_lintegral_int_nabs_rpow_lt_top
 -- name    : GlobalTheory.IntShell.lintegral_int_nabs_rpow_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:55:07.087875+00:00
 -- url     : https://prove2.me/theorems/851d4371-34a0-516a-966b-dbdb43786f04

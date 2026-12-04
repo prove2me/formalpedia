@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_17.Thm_GlobalTheory_T_iterated_integrals_four_factors
 -- name    : GlobalTheory.T.iterated_integrals_four_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:41:02.672571+00:00
 -- url     : https://prove2.me/theorems/dc1759b8-acfe-5f6b-85be-3b9ec6428e3a

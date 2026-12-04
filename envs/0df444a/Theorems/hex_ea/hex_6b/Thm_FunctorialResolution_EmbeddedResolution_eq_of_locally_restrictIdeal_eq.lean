@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_FunctorialResolution_EmbeddedResolution_eq_of_locally_restrictIdeal_eq
 -- name    : FunctorialResolution.EmbeddedResolution.eq_of_locally_restrictIdeal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:42:04.652231+00:00
 -- url     : https://prove2.me/theorems/ea6b64c7-4e08-5f09-88d9-bbc343b051f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9b.Thm_GlobalTheory_NL_LatLevel_approx_step
 -- name    : GlobalTheory.NL.LatLevel.approx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:55.019044+00:00
 -- url     : https://prove2.me/theorems/6f9bd01f-f9b9-58dc-bb36-9677e97d97ee

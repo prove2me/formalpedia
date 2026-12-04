@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_02.Thm_GlobalTheory_T_isIntegral_baseChange_rationalFunctionField_finiteVars
 -- name    : GlobalTheory.T.isIntegral_baseChange_rationalFunctionField_finiteVars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:09.019234+00:00
 -- url     : https://prove2.me/theorems/e402e7e5-d4e5-5e54-97c6-fbfc634265fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_43.Thm_GlobalTheory_T_finite_on_compacts_orbit_measure
 -- name    : GlobalTheory.T.finite_on_compacts_orbit_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:41:05.652867+00:00
 -- url     : https://prove2.me/theorems/b643719e-ac1b-5386-a7a6-3a40077b6108

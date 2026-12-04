@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d8.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_exists_nM_mul
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.exists_nM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:26:40.424903+00:00
 -- url     : https://prove2.me/theorems/4fd86a0f-bf4b-5be8-93cf-c40e309aac19

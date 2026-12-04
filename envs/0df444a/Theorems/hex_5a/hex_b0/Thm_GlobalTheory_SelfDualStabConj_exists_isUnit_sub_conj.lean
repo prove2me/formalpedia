@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b0.Thm_GlobalTheory_SelfDualStabConj_exists_isUnit_sub_conj
 -- name    : GlobalTheory.SelfDualStabConj.exists_isUnit_sub_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:34.605561+00:00
 -- url     : https://prove2.me/theorems/5ab0626f-ae55-5fce-b40e-460dcfe30ee4

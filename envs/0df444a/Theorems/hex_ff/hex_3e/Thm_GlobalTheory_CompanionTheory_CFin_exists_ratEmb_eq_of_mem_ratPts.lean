@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3e.Thm_GlobalTheory_CompanionTheory_CFin_exists_ratEmb_eq_of_mem_ratPts
 -- name    : GlobalTheory.CompanionTheory.CFin.exists_ratEmb_eq_of_mem_ratPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:01.708171+00:00
 -- url     : https://prove2.me/theorems/ff3e9429-6789-53cf-a19a-33fc4a76000b

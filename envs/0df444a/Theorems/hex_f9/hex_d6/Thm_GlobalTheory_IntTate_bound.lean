@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d6.Thm_GlobalTheory_IntTate_bound
 -- name    : GlobalTheory.IntTate.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:38:35.666163+00:00
 -- url     : https://prove2.me/theorems/f9d6b16e-6f76-5f4a-bc6f-d1755f64ee78

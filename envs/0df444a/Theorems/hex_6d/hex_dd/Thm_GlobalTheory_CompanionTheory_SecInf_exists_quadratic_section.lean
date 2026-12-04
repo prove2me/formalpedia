@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dd.Thm_GlobalTheory_CompanionTheory_SecInf_exists_quadratic_section
 -- name    : GlobalTheory.CompanionTheory.SecInf.exists_quadratic_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:49.368625+00:00
 -- url     : https://prove2.me/theorems/6dddba05-2c98-52ce-ae45-d6d14ff69834

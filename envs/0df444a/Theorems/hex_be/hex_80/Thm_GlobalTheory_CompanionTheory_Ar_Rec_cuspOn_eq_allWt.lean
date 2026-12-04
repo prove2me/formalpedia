@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_Rec_cuspOn_eq_allWt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.cuspOn_eq_allWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:41:55.439125+00:00
 -- url     : https://prove2.me/theorems/be80ce13-a686-51cb-a067-09f1941c1990

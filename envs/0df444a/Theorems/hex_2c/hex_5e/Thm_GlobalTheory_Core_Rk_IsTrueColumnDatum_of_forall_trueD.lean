@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5e.Thm_GlobalTheory_Core_Rk_IsTrueColumnDatum_of_forall_trueD
 -- name    : GlobalTheory.Core.Rk.IsTrueColumnDatum.of_forall_trueD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:34:35.026195+00:00
 -- url     : https://prove2.me/theorems/2c5e6ffc-16ff-5a5e-aae9-c4c001efbf89

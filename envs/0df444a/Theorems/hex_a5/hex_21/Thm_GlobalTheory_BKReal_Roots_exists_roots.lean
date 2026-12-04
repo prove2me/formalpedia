@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_GlobalTheory_BKReal_Roots_exists_roots
 -- name    : GlobalTheory.BKReal.Roots.exists_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:19.758581+00:00
 -- url     : https://prove2.me/theorems/a52142d4-85a6-54ea-b049-3a40fde79448

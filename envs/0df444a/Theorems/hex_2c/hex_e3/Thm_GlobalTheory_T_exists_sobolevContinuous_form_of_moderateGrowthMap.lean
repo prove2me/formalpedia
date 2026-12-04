@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e3.Thm_GlobalTheory_T_exists_sobolevContinuous_form_of_moderateGrowthMap
 -- name    : GlobalTheory.T.exists_sobolevContinuous_form_of_moderateGrowthMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:06:26.406498+00:00
 -- url     : https://prove2.me/theorems/2ce3615e-f6fa-5fd9-8241-b7829de37645

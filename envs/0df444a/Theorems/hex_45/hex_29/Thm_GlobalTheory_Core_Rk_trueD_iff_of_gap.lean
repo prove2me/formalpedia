@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_29.Thm_GlobalTheory_Core_Rk_trueD_iff_of_gap
 -- name    : GlobalTheory.Core.Rk.trueD_iff_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:33:27.814987+00:00
 -- url     : https://prove2.me/theorems/4529815a-1cce-5547-a4d4-07a31082db90

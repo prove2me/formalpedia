@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_comap_exceptionalIdeal_of_commSq
 -- name    : FunctorialResolution.EmbeddedResolution.comap_exceptionalIdeal_of_commSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:11.760928+00:00
 -- url     : https://prove2.me/theorems/1e5c8a6a-2a02-59ba-af73-6a8ddc7253b7

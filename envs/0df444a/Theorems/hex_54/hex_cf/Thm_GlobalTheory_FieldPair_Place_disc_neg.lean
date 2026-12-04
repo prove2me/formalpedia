@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cf.Thm_GlobalTheory_FieldPair_Place_disc_neg
 -- name    : GlobalTheory.FieldPair.Place.disc_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:16.934574+00:00
 -- url     : https://prove2.me/theorems/54cf7168-46e4-5695-a379-9e23b8f68684

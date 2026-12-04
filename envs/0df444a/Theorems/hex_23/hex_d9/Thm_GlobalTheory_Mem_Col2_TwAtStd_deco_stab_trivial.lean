@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d9.Thm_GlobalTheory_Mem_Col2_TwAtStd_deco_stab_trivial
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.deco_stab_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:11.927496+00:00
 -- url     : https://prove2.me/theorems/23d94b42-4682-5dd4-81b1-ccaf426c6190

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0e.Thm_GlobalTheory_HeckeStdFacts_heckeStdPlain
 -- name    : GlobalTheory.HeckeStdFacts.heckeStdPlain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:50:45.268771+00:00
 -- url     : https://prove2.me/theorems/af0e80a1-95d6-54ee-81c9-b0589acf4f0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_GlobalTheory_exists_finiteEtale_heckeLists
 -- name    : GlobalTheory.exists_finiteEtale_heckeLists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:10.859475+00:00
 -- url     : https://prove2.me/theorems/cf44194f-e511-5fc1-9d55-8eb3b05476e1

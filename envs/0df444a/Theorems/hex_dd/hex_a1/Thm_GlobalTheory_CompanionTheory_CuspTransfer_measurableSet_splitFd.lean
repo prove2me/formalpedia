@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a1.Thm_GlobalTheory_CompanionTheory_CuspTransfer_measurableSet_splitFd
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.measurableSet_splitFd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:28.106694+00:00
 -- url     : https://prove2.me/theorems/dda1c72a-b4dc-5886-9225-c21bba7bd0b7

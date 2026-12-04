@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_25.Thm_GlobalTheory_VacShape_exists_at_coBar_eq
 -- name    : GlobalTheory.VacShape.exists_at_coBar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:26:30.813901+00:00
 -- url     : https://prove2.me/theorems/61259f6a-0ea5-51f8-8469-c3692f981415

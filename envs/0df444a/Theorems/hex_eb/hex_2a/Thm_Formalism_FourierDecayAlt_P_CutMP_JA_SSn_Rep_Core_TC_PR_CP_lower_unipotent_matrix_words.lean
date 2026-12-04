@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2a.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_lower_unipotent_matrix_words
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.lower_unipotent_matrix_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:47:29.551978+00:00
 -- url     : https://prove2.me/theorems/eb2a27a9-6ea3-5c4d-922d-b425f8e49c11

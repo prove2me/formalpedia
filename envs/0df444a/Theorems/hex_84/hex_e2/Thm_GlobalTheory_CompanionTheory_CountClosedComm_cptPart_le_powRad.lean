@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e2.Thm_GlobalTheory_CompanionTheory_CountClosedComm_cptPart_le_powRad
 -- name    : GlobalTheory.CompanionTheory.CountClosedComm.cptPart_le_powRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:02:25.509896+00:00
 -- url     : https://prove2.me/theorems/84e23d52-4f7a-5573-984f-234b461572dc

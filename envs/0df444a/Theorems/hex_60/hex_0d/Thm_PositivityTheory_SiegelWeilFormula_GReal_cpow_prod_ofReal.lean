@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_GReal_cpow_prod_ofReal
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.cpow_prod_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:42.280813+00:00
 -- url     : https://prove2.me/theorems/600d3fb4-b907-5530-b656-ff580cd670f6

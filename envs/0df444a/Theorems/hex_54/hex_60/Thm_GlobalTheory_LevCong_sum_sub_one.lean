@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_LevCong_sum_sub_one
 -- name    : GlobalTheory.LevCong.sum_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:43.263771+00:00
 -- url     : https://prove2.me/theorems/54600546-d05b-5bc6-a6d1-e9862d1e8b25

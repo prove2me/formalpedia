@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_99.Thm_GlobalTheory_TateFree_free_finite_finrank
 -- name    : GlobalTheory.TateFree.free_finite_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:16:14.020967+00:00
 -- url     : https://prove2.me/theorems/7599ed91-57ec-5238-b7cd-630e69ec5010

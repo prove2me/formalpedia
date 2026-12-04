@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0e.Thm_GlobalTheory_JointHarm_VV_le_span_vact_extremal
 -- name    : GlobalTheory.JointHarm.VV_le_span_vact_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:33.734151+00:00
 -- url     : https://prove2.me/theorems/150e1bf7-241b-5b03-9ef0-9ae903978694

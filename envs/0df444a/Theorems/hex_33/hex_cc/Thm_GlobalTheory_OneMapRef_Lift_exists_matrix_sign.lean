@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cc.Thm_GlobalTheory_OneMapRef_Lift_exists_matrix_sign
 -- name    : GlobalTheory.OneMapRef.Lift.exists_matrix_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:27.809488+00:00
 -- url     : https://prove2.me/theorems/33cc00e4-a15b-55d5-9785-878cd8e43e49

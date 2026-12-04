@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_AdeleCharProd_continuous_ofInt
 -- name    : GlobalTheory.AdeleCharProd.continuous_ofInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:03.414849+00:00
 -- url     : https://prove2.me/theorems/bd61f02d-3d40-58b2-8151-40f661053863

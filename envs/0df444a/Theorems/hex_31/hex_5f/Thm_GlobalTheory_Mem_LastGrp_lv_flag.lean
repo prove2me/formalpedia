@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5f.Thm_GlobalTheory_Mem_LastGrp_lv_flag
 -- name    : GlobalTheory.Mem.LastGrp.lv_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:34.868167+00:00
 -- url     : https://prove2.me/theorems/315f157c-8e0d-5595-94f5-0bb2e60f1b64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2a.Thm_PositivityTheory_Rg_BcB_F_U_UU_pu_hz
 -- name    : PositivityTheory.Rg.BcB.F.U.UU.pu_hz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:23:17.402297+00:00
 -- url     : https://prove2.me/theorems/ed2a92ff-adbc-516e-b50f-47c2c624075e

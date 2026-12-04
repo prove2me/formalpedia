@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_02.Thm_GlobalTheory_T_linearUniformisation_triples_torsion
 -- name    : GlobalTheory.T.linearUniformisation_triples_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:50:42.940492+00:00
 -- url     : https://prove2.me/theorems/ca028775-2348-52a2-8a31-f56e3dea6342

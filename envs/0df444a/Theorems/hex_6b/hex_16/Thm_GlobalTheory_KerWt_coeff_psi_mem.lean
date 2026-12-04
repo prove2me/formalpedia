@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_16.Thm_GlobalTheory_KerWt_coeff_psi_mem
 -- name    : GlobalTheory.KerWt.coeff_psi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:32.472285+00:00
 -- url     : https://prove2.me/theorems/6b16a4fb-0a1e-524b-9527-8515080c2f4f

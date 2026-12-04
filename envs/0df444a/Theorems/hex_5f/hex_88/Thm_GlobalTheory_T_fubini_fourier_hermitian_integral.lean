@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_88.Thm_GlobalTheory_T_fubini_fourier_hermitian_integral
 -- name    : GlobalTheory.T.fubini_fourier_hermitian_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:03.189304+00:00
 -- url     : https://prove2.me/theorems/5f887e2d-60ec-52ee-ad42-50c811388d80

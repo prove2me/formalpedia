@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_09.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_comap_comapAmbientCenter
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.comap_comapAmbientCenter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:23.864241+00:00
 -- url     : https://prove2.me/theorems/9409b37b-87b4-5dde-9470-a19e293d7708

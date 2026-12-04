@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_58.Thm_GlobalTheory_ThK_Dbl_Hgt_exists_scal
 -- name    : GlobalTheory.ThK.Dbl.Hgt.exists_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:08:51.347654+00:00
 -- url     : https://prove2.me/theorems/3b5859f1-ba68-5795-b304-98ef4ddb8e9b

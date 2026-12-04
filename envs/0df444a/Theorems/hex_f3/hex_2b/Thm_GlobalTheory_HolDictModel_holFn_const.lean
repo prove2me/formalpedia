@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2b.Thm_GlobalTheory_HolDictModel_holFn_const
 -- name    : GlobalTheory.HolDictModel.holFn_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:48.146556+00:00
 -- url     : https://prove2.me/theorems/f32b695c-64fd-50ac-a936-e64148c7c935

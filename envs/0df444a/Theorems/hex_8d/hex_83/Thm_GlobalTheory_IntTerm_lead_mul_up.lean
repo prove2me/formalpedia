@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_83.Thm_GlobalTheory_IntTerm_lead_mul_up
 -- name    : GlobalTheory.IntTerm.lead_mul_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:22:15.665771+00:00
 -- url     : https://prove2.me/theorems/8d839698-fb70-5a9a-a4f0-819f1f90856f

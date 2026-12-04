@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_73.Thm_GlobalTheory_HeisLaw_law
 -- name    : GlobalTheory.HeisLaw.law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:24:12.14448+00:00
 -- url     : https://prove2.me/theorems/7c73ad73-5e0f-5cc4-95dc-ff9e97a2b016

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_29.Thm_GlobalTheory_RealLift_hasForm_swap
 -- name    : GlobalTheory.RealLift.hasForm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:18.214134+00:00
 -- url     : https://prove2.me/theorems/c229238d-6a45-5a26-9f1e-0c91923ffba7

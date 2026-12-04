@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f8.Thm_GlobalTheory_Katz_ExtCoeff_map_pull2
 -- name    : GlobalTheory.Katz.ExtCoeff.map_pull2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:16.115488+00:00
 -- url     : https://prove2.me/theorems/1df83f0c-58da-5d18-a155-3de8b1980eaf

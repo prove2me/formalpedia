@@ -238,7 +238,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s44", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0468", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ThreeFlowLib_ThreeFlowDelete", "child": "ThreeFlowLib_ThreeFlowCut", "via": ["statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s52", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s52", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0743", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity_MixedSpiderCertificate", "child": "GreedyUniformity_MixedSpiderTuned", "via": ["statement"]}
 {"parent": "StabilityLib_StabilityGeneral", "child": "StabilityLib_CliqueRemoval", "via": ["statement"]}
@@ -480,7 +480,7 @@
 {"parent": "BOLDSelect.Balance.gamma_optimal_individual_balance", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
 {"parent": "HodgeChi.cubica_es_Fano", "child": "HodgeMathlib", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1074", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s71", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s71", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderArmPattern_eq_iff", "child": "GreedyUniformity_MixedSpiderExceptional", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.mixedSpiderArmPattern_eq_iff", "child": "GreedyUniformity_MixedSpiderFibreCount", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_27_mod96_1148307228_to_1349633883", "child": "syracuseStep", "via": ["solution", "statement"]}
@@ -706,7 +706,7 @@
 {"parent": "BOLDSelect.Balance.gammaRate_window", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.gammaRate_window", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_s44", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s67", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s67", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1160", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.five_countX", "child": "ThreeFlowLib_ThreeFlowSix", "via": ["solution", "statement"]}
 {"parent": "ThreeFlow.Inst.five_countX", "child": "ThreeFlowLib_ThreeFlowFive", "via": ["solution", "statement"]}
@@ -42661,7 +42661,7 @@
 {"parent": "UnitaryProducts.PaperProof.scalar_shift_eigenvalues", "child": "UnitaryProducts_Prose_FineSteps", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k1459", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k1567", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2019", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2019", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3759", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Besicovitch.isCompact_compactAttachmentUnion", "child": "Besicovitch_Rectifiability_ConvexAttachment", "via": ["solution", "statement"]}
 {"parent": "Besicovitch.isCompact_compactAttachmentUnion", "child": "Besicovitch_Rectifiability_CompactAttachmentUnion", "via": ["solution", "statement"]}
@@ -42817,7 +42817,7 @@
 {"parent": "GlobalTheory.PoleExistence.poleFn_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoleExistence.poleFn_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBlockDetGe", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k2063", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2021", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2021", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.eisG_eq_G_of_lattice", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_CubicFields_ComplexMultiplication_UniqInvOfLat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.eisG_eq_G_of_lattice", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_CubicFields_WeierstrassUniqueness_ExistsPeriodPairOfIsLat", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.FourPlusTwoResidual.Proof.normContactMap_offGraph_poly", "child": "HodgeComputerFPT_NormContactMap_Dominant", "via": ["solution", "statement"]}

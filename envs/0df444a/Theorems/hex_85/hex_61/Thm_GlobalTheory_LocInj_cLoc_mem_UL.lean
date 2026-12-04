@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_61.Thm_GlobalTheory_LocInj_cLoc_mem_UL
 -- name    : GlobalTheory.LocInj.cLoc_mem_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:11.02626+00:00
 -- url     : https://prove2.me/theorems/856189d4-c0f5-51d1-abf8-85ed9e24192d

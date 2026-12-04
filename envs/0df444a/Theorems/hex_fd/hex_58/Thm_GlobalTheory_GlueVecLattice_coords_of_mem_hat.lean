@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_GlobalTheory_GlueVecLattice_coords_of_mem_hat
 -- name    : GlobalTheory.GlueVecLattice.coords_of_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:29.099665+00:00
 -- url     : https://prove2.me/theorems/fd588315-5706-5fe5-8c87-6c03b23dc6e8

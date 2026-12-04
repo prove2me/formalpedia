@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f3.Thm_GlobalTheory_FockDensity_coe_dH
 -- name    : GlobalTheory.FockDensity.coe_dH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:46.833317+00:00
 -- url     : https://prove2.me/theorems/f6f3d5e6-37ed-5a0c-a05c-f4e83c1f34d4

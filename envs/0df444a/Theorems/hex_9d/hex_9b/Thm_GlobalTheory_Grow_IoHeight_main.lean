@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9b.Thm_GlobalTheory_Grow_IoHeight_main
 -- name    : GlobalTheory.Grow.IoHeight.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:04:08.282671+00:00
 -- url     : https://prove2.me/theorems/9d9b19e4-6b44-5e68-9be4-a598001fd785

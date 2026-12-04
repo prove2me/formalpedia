@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_13.Thm_GlobalTheory_JointHarm_MultiOp_core
 -- name    : GlobalTheory.JointHarm.MultiOp.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:44:34.793936+00:00
 -- url     : https://prove2.me/theorems/4d13b75c-6859-5780-99ad-3602307abefa

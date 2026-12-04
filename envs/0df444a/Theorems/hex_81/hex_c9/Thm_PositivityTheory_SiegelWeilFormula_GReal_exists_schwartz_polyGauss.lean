@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c9.Thm_PositivityTheory_SiegelWeilFormula_GReal_exists_schwartz_polyGauss
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.exists_schwartz_polyGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:52.879021+00:00
 -- url     : https://prove2.me/theorems/81c9ab67-5071-5425-a49a-ff19f41591d1

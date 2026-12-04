@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ae.Thm_GlobalTheory_VacIndic_symp_smul_incM
 -- name    : GlobalTheory.VacIndic.symp_smul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:08:07.75489+00:00
 -- url     : https://prove2.me/theorems/d9ae3088-bcdc-5f69-b47f-d26dde38417e

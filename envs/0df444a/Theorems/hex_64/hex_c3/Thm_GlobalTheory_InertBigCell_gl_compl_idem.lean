@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c3.Thm_GlobalTheory_InertBigCell_gl_compl_idem
 -- name    : GlobalTheory.InertBigCell.gl_compl_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:01.727488+00:00
 -- url     : https://prove2.me/theorems/64c3965e-4e0d-5b38-b428-87d3cd9a4c3d

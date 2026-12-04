@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_42.Thm_GlobalTheory_GeoTie_NumPt_vV_inv
 -- name    : GlobalTheory.GeoTie.NumPt.vV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:29:02.185353+00:00
 -- url     : https://prove2.me/theorems/b742f0c1-520e-5de7-b691-af67ad0ba1c6

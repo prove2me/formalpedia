@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ac.Thm_GlobalTheory_AnnPoly_contDiff_dirD
 -- name    : GlobalTheory.AnnPoly.contDiff_dirD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:10:28.049336+00:00
 -- url     : https://prove2.me/theorems/66acaf4e-ddac-5963-aebb-5d822dcb4b0d

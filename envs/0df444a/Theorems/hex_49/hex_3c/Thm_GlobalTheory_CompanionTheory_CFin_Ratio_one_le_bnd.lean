@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3c.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_one_le_bnd
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.one_le_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:13.084517+00:00
 -- url     : https://prove2.me/theorems/493cd395-81c5-54c2-8122-c56053a460f3

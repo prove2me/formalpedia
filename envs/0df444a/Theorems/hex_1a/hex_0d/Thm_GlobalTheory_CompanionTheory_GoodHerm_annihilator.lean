@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0d.Thm_GlobalTheory_CompanionTheory_GoodHerm_annihilator
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:02.209463+00:00
 -- url     : https://prove2.me/theorems/1a0daf25-a3e8-5976-b5c2-ad03da51d28c

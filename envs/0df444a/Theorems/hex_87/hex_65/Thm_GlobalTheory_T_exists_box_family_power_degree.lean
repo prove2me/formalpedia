@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_65.Thm_GlobalTheory_T_exists_box_family_power_degree
 -- name    : GlobalTheory.T.exists_box_family_power_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:07.024815+00:00
 -- url     : https://prove2.me/theorems/87652902-899b-5570-8eac-c4ba5c94ab2f

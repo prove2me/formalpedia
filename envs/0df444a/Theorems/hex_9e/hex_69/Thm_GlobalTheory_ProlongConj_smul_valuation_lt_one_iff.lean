@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_69.Thm_GlobalTheory_ProlongConj_smul_valuation_lt_one_iff
 -- name    : GlobalTheory.ProlongConj.smul_valuation_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:23.974158+00:00
 -- url     : https://prove2.me/theorems/9e694afc-15e6-5d74-b650-8d025d86d33c

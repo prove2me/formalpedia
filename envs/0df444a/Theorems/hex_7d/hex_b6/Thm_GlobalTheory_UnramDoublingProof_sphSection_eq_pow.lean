@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b6.Thm_GlobalTheory_UnramDoublingProof_sphSection_eq_pow
 -- name    : GlobalTheory.UnramDoublingProof.sphSection_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:27.351613+00:00
 -- url     : https://prove2.me/theorems/7db6f091-bb6d-5fb6-9137-965b0c0d9cf4

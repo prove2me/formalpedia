@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_19.Thm_GlobalTheory_CompanionTheory_WordCount_T_step
 -- name    : GlobalTheory.CompanionTheory.WordCount.T_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:46.924347+00:00
 -- url     : https://prove2.me/theorems/1419a774-5375-5dc5-92a4-82244d8b3da8

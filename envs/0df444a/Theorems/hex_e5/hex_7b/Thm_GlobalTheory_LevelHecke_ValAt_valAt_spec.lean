@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7b.Thm_GlobalTheory_LevelHecke_ValAt_valAt_spec
 -- name    : GlobalTheory.LevelHecke.ValAt.valAt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:08.469486+00:00
 -- url     : https://prove2.me/theorems/e57b19e3-8fbc-5106-a409-b8eef616bba0

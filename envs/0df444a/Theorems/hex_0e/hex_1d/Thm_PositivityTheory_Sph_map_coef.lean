@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1d.Thm_PositivityTheory_Sph_map_coef
 -- name    : PositivityTheory.Sph.map_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:27:59.147585+00:00
 -- url     : https://prove2.me/theorems/0e1d2635-8a9c-575b-bf53-2708f39098fb

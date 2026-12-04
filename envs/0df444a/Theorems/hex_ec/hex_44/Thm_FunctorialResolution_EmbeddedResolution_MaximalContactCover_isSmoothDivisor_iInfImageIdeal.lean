@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_44.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_isSmoothDivisor_iInfImageIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.isSmoothDivisor_iInfImageIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:16:21.75557+00:00
 -- url     : https://prove2.me/theorems/ec445e98-654a-5dda-b275-12c11aa8b189

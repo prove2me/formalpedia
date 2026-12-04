@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_Formalism_L2_GenusGluing_Gen_localAdelicEquiv_holds
 -- name    : Formalism.L2.GenusGluing.Gen.localAdelicEquiv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:21:54.383579+00:00
 -- url     : https://prove2.me/theorems/ef000d8e-6e53-5614-86c9-eade8857846b

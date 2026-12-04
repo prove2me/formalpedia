@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_73.Thm_PositivityTheory_jumpWindows_WeilJacquetShalikaLaw_exists_unit_one_add_generator
 -- name    : PositivityTheory.jumpWindows.WeilJacquetShalikaLaw.exists_unit_one_add_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:48.922079+00:00
 -- url     : https://prove2.me/theorems/017330bd-f630-5362-a4ce-730f1d9b3b37

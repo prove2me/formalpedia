@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_30.Thm_GlobalTheory_RatCls_tensEquiv_apply
 -- name    : GlobalTheory.RatCls.tensEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:16.733647+00:00
 -- url     : https://prove2.me/theorems/50306b23-6965-5e00-aea7-e6a095cc6b13

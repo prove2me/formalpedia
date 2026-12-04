@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_33.Thm_Formalism_L2_GlobalTheoryTheory_Br_extLevK_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extLevK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:30:01.970914+00:00
 -- url     : https://prove2.me/theorems/fb3399ce-9873-5b83-bd92-d5087ae19504

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ab.Thm_GlobalTheory_Mem_Isom_exp_rect
 -- name    : GlobalTheory.Mem.Isom.exp_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:08.147699+00:00
 -- url     : https://prove2.me/theorems/d0ab009e-7ba8-5363-a01d-e3354b322269

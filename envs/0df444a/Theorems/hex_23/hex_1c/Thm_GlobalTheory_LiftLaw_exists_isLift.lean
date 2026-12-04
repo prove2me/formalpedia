@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1c.Thm_GlobalTheory_LiftLaw_exists_isLift
 -- name    : GlobalTheory.LiftLaw.exists_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:51.964498+00:00
 -- url     : https://prove2.me/theorems/231cdecb-af17-58a1-9d0d-09aa6c774303

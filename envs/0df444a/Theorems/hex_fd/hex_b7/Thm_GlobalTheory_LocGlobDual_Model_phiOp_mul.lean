@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b7.Thm_GlobalTheory_LocGlobDual_Model_phiOp_mul
 -- name    : GlobalTheory.LocGlobDual.Model.phiOp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:24.911714+00:00
 -- url     : https://prove2.me/theorems/fdb7eb19-7b3e-5b23-a1db-176f1193aed2

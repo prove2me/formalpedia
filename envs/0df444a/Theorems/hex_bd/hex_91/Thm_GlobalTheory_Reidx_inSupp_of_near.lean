@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_91.Thm_GlobalTheory_Reidx_inSupp_of_near
 -- name    : GlobalTheory.Reidx.inSupp_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:49:54.577739+00:00
 -- url     : https://prove2.me/theorems/bd915c05-f77b-51af-bd16-8cfec623ac86

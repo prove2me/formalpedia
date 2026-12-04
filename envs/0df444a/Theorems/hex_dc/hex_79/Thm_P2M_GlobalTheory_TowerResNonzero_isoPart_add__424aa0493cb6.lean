@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_79.Thm_P2M_GlobalTheory_TowerResNonzero_isoPart_add__424aa0493cb6
 -- name    : P2M_GlobalTheory_TowerResNonzero_isoPart_add__424aa0493cb6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:23.736486+00:00
 -- url     : https://prove2.me/theorems/dc79b0b8-4f72-51a0-8345-5566985a7484

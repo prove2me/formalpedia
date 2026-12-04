@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e2.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_no_deep_of_cnt_card
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.no_deep_of_cnt_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:48.293961+00:00
 -- url     : https://prove2.me/theorems/4ce2efa7-a972-588f-97ad-a1e2c5373755

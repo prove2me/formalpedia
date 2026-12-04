@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e9.Thm_GlobalTheory_DblVacEigen_local_identity_of_tens_eigen
 -- name    : GlobalTheory.DblVacEigen.local_identity_of_tens_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:56:22.618134+00:00
 -- url     : https://prove2.me/theorems/03e94917-c06d-5612-8335-905aef69fbd4

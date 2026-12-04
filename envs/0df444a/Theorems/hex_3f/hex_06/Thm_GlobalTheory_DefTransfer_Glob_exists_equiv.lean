@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_06.Thm_GlobalTheory_DefTransfer_Glob_exists_equiv
 -- name    : GlobalTheory.DefTransfer.Glob.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:24:22.239285+00:00
 -- url     : https://prove2.me/theorems/3f068dd1-9934-54ff-b9b2-af62663d401d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_08.Thm_P2M_GlobalTheory_VolBr_NuEq_ratVal_pow__e3a1fa77642a
 -- name    : P2M_GlobalTheory_VolBr_NuEq_ratVal_pow__e3a1fa77642a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:41.130527+00:00
 -- url     : https://prove2.me/theorems/e7089205-1fd7-56a2-a28e-d1031c7501a5

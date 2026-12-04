@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_39.Thm_GlobalTheory_TwOrbLat_isCompact_closure_zpowers_iff
 -- name    : GlobalTheory.TwOrbLat.isCompact_closure_zpowers_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:49.763493+00:00
 -- url     : https://prove2.me/theorems/0539b841-d8bb-5f47-b4f4-74e2501241a9

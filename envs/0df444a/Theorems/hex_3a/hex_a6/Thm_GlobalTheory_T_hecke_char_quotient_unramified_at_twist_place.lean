@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_GlobalTheory_T_hecke_char_quotient_unramified_at_twist_place
 -- name    : GlobalTheory.T.hecke_char_quotient_unramified_at_twist_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:29:35.28723+00:00
 -- url     : https://prove2.me/theorems/3aa6a182-39ff-524a-a796-b580e2687cfc

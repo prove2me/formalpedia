@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_GlobalTheory_IdxHom_relIndex_homAt
 -- name    : GlobalTheory.IdxHom.relIndex_homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:32.730636+00:00
 -- url     : https://prove2.me/theorems/52e85470-35e2-5649-be99-65d749c427c6

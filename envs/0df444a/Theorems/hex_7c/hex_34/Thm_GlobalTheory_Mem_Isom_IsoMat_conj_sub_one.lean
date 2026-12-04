@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_34.Thm_GlobalTheory_Mem_Isom_IsoMat_conj_sub_one
 -- name    : GlobalTheory.Mem.Isom.IsoMat.conj_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:24.331051+00:00
 -- url     : https://prove2.me/theorems/7c347477-d7e7-5304-aa67-8cd2d42d66a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7d.Thm_GlobalTheory_T_principal_value_first_clopen_partition
 -- name    : GlobalTheory.T.principal_value_first_clopen_partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:29:31.537383+00:00
 -- url     : https://prove2.me/theorems/ed7d45d5-a58d-58cc-b52c-63f53e014468

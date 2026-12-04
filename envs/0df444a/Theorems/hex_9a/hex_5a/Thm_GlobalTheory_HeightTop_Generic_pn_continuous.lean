@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5a.Thm_GlobalTheory_HeightTop_Generic_pn_continuous
 -- name    : GlobalTheory.HeightTop.Generic.pn_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:25:48.428135+00:00
 -- url     : https://prove2.me/theorems/9a5a5b5d-2d46-5e06-a029-af12e98315e2

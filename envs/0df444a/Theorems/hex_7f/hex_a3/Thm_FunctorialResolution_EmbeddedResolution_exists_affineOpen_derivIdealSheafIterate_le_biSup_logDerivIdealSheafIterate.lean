@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a3.Thm_FunctorialResolution_EmbeddedResolution_exists_affineOpen_derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate
 -- name    : FunctorialResolution.EmbeddedResolution.exists_affineOpen_derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:12:50.640599+00:00
 -- url     : https://prove2.me/theorems/7fa3810b-5570-5bff-89fb-38dce9a35509

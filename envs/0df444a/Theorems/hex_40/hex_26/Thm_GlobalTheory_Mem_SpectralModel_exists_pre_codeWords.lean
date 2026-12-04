@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_26.Thm_GlobalTheory_Mem_SpectralModel_exists_pre_codeWords
 -- name    : GlobalTheory.Mem.SpectralModel.exists_pre_codeWords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:31.600058+00:00
 -- url     : https://prove2.me/theorems/4026fe3f-ca44-55c3-9bce-bf20561f2847

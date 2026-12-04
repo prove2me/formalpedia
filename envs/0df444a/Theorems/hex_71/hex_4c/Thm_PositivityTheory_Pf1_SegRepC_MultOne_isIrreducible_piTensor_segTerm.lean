@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4c.Thm_PositivityTheory_Pf1_SegRepC_MultOne_isIrreducible_piTensor_segTerm
 -- name    : PositivityTheory.Pf1.SegRepC.MultOne.isIrreducible_piTensor_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:31.560491+00:00
 -- url     : https://prove2.me/theorems/714c8dd4-4de9-5fb4-80d4-a13d34f7b3b2

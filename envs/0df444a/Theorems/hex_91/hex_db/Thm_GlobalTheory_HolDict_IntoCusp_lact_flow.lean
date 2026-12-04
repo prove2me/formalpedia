@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_db.Thm_GlobalTheory_HolDict_IntoCusp_lact_flow
 -- name    : GlobalTheory.HolDict.IntoCusp.lact_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:30.26342+00:00
 -- url     : https://prove2.me/theorems/91dba841-1a5b-59a5-b387-26f6b904d09d

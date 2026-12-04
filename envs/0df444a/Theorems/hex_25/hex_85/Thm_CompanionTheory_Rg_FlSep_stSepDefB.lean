@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_85.Thm_CompanionTheory_Rg_FlSep_stSepDefB
 -- name    : CompanionTheory.Rg.FlSep.stSepDefB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:15:33.817685+00:00
 -- url     : https://prove2.me/theorems/2585db6b-6b4f-509d-b5cc-4600efc1cd3c

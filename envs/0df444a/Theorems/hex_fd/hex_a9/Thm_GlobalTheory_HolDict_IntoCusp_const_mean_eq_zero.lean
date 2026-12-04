@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a9.Thm_GlobalTheory_HolDict_IntoCusp_const_mean_eq_zero
 -- name    : GlobalTheory.HolDict.IntoCusp.const_mean_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:04.606672+00:00
 -- url     : https://prove2.me/theorems/fda90489-7874-527d-8f8b-2070377aa08c

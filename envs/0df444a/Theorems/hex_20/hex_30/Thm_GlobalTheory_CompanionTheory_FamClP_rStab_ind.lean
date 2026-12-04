@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_30.Thm_GlobalTheory_CompanionTheory_FamClP_rStab_ind
 -- name    : GlobalTheory.CompanionTheory.FamClP.rStab_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:32.834053+00:00
 -- url     : https://prove2.me/theorems/2030638b-e3bb-56f4-bbf6-1736a31d7a2e

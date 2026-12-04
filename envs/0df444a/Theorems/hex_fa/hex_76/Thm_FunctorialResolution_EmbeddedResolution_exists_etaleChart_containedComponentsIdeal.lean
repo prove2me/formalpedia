@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_76.Thm_FunctorialResolution_EmbeddedResolution_exists_etaleChart_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.exists_etaleChart_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:08.188512+00:00
 -- url     : https://prove2.me/theorems/fa76c29a-f762-5904-88c1-fb44d41ec8a7

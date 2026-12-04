@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_84.Thm_GlobalTheory_ChainTw_LevelYZero_levChi_datYt
 -- name    : GlobalTheory.ChainTw.LevelYZero.levChi_datYt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:16.337556+00:00
 -- url     : https://prove2.me/theorems/30841e99-23d2-5f87-be5b-521ba292b851

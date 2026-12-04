@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9b.Thm_GlobalTheory_T_exists_oneParameter_in_unitaryArchimedeanMaxCompact
 -- name    : GlobalTheory.T.exists_oneParameter_in_unitaryArchimedeanMaxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:46:28.517018+00:00
 -- url     : https://prove2.me/theorems/4e9ba422-9c82-5139-ba17-60843d549859

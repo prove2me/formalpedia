@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f2.Thm_GlobalTheory_TwOrbUnimod_herm_add_left
 -- name    : GlobalTheory.TwOrbUnimod.herm_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:56.365565+00:00
 -- url     : https://prove2.me/theorems/f5f2d841-5366-5e0d-abe5-4c417ff25a18

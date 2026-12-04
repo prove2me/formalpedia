@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ec.Thm_GlobalTheory_T_split_projection_under_eq_residue_card_eq_absNorm
 -- name    : GlobalTheory.T.split_projection_under_eq_residue_card_eq_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:31:00.203298+00:00
 -- url     : https://prove2.me/theorems/b8ecb605-dcf6-5707-aee6-b19ea1e45b22

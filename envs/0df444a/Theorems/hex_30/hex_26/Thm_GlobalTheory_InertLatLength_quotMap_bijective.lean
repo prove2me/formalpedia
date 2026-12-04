@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_26.Thm_GlobalTheory_InertLatLength_quotMap_bijective
 -- name    : GlobalTheory.InertLatLength.quotMap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:00:16.58484+00:00
 -- url     : https://prove2.me/theorems/3026d8f9-c711-5fc6-a18d-d5f321246705

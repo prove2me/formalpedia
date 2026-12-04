@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b8.Thm_CompetingChains_Cournot_lemma_3_coeff_differences_3_4
 -- name    : CompetingChains.Cournot.lemma_3_coeff_differences_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:25:39.233706+00:00
 -- url     : https://prove2.me/theorems/b7b8cce3-6f61-45d7-9503-966aebf67ccc

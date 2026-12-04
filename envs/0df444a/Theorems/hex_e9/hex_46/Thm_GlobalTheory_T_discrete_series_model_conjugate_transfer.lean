@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_46.Thm_GlobalTheory_T_discrete_series_model_conjugate_transfer
 -- name    : GlobalTheory.T.discrete_series_model_conjugate_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:08:59.451489+00:00
 -- url     : https://prove2.me/theorems/e946b7f6-e9e8-573e-9c66-0a425563d9d5

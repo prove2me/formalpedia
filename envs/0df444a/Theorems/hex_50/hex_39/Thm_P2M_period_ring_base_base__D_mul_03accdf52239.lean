@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_39.Thm_P2M_period_ring_base_base__D_mul_03accdf52239
 -- name    : P2M_period_ring_base_base__D_mul_03accdf52239
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:25.304399+00:00
 -- url     : https://prove2.me/theorems/5039a230-b73f-5598-af23-76b5ae46e36f

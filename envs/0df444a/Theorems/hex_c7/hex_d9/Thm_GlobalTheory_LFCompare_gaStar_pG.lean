@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d9.Thm_GlobalTheory_LFCompare_gaStar_pG
 -- name    : GlobalTheory.LFCompare.gaStar_pG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:36.193173+00:00
 -- url     : https://prove2.me/theorems/c7d98f4a-327c-5efc-91b2-1db9ef183450

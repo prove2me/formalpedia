@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_00.Thm_GlobalTheory_isIsog_of_surjective_baseChange
 -- name    : GlobalTheory.isIsog_of_surjective_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:49.644328+00:00
 -- url     : https://prove2.me/theorems/7b00f89c-8a1d-56d2-8ec3-cd360dad7e0f

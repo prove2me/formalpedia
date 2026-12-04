@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8b.Thm_GlobalTheory_FlatFourierQ_omegaQ_eq_unit_mul_flat_transform
 -- name    : GlobalTheory.FlatFourierQ.omegaQ_eq_unit_mul_flat_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:27:26.529148+00:00
 -- url     : https://prove2.me/theorems/3b8b2f84-b751-58d9-a6ae-409350887f62

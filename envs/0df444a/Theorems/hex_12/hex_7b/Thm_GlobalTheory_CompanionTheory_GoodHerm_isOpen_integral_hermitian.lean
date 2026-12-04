@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7b.Thm_GlobalTheory_CompanionTheory_GoodHerm_isOpen_integral_hermitian
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.isOpen_integral_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:11:48.235212+00:00
 -- url     : https://prove2.me/theorems/127b3955-c5b1-523f-9443-33df7a44f05b

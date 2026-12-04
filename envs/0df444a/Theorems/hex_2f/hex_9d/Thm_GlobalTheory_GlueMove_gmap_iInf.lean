@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9d.Thm_GlobalTheory_GlueMove_gmap_iInf
 -- name    : GlobalTheory.GlueMove.gmap_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:35:53.927993+00:00
 -- url     : https://prove2.me/theorems/2f9d5eba-c84b-58fd-942a-7c4f100c8cd6

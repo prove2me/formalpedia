@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f2.Thm_GlobalTheory_T_splitFrames_transport_localLatticeIsometry
 -- name    : GlobalTheory.T.splitFrames_transport_localLatticeIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:12.004632+00:00
 -- url     : https://prove2.me/theorems/61f273a0-e977-53eb-a081-4c1ae4d2b3a5

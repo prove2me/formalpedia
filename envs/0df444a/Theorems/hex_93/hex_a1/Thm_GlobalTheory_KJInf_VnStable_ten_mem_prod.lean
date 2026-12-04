@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a1.Thm_GlobalTheory_KJInf_VnStable_ten_mem_prod
 -- name    : GlobalTheory.KJInf.VnStable.ten_mem_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:15.380483+00:00
 -- url     : https://prove2.me/theorems/93a1d3e5-1076-593f-9306-146feade7d03

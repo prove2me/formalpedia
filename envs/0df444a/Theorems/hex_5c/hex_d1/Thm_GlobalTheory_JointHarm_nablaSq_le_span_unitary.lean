@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d1.Thm_GlobalTheory_JointHarm_nablaSq_le_span_unitary
 -- name    : GlobalTheory.JointHarm.nablaSq_le_span_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:29.752561+00:00
 -- url     : https://prove2.me/theorems/5cd139b8-a6ce-53b1-96d0-23086de5e6ef

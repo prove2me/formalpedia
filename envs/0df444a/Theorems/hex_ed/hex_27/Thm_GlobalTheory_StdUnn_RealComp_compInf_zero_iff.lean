@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_27.Thm_GlobalTheory_StdUnn_RealComp_compInf_zero_iff
 -- name    : GlobalTheory.StdUnn.RealComp.compInf_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:07:32.790472+00:00
 -- url     : https://prove2.me/theorems/ed27e1ec-abe2-502b-93be-3383bd1742c4

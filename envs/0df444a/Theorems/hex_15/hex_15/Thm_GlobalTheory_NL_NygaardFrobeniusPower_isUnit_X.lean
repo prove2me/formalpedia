@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_15.Thm_GlobalTheory_NL_NygaardFrobeniusPower_isUnit_X
 -- name    : GlobalTheory.NL.NygaardFrobeniusPower.isUnit_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:43:56.95858+00:00
 -- url     : https://prove2.me/theorems/15152a51-34cf-5739-a3de-98fcccee08f1

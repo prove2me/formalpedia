@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_51.Thm_GlobalTheory_LevGChar_gU_val
 -- name    : GlobalTheory.LevGChar.gU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:57.794955+00:00
 -- url     : https://prove2.me/theorems/a651346f-34eb-5f19-acf3-fdf251fab525

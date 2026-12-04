@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_UpperTheory_Lit_Full_assocL
 -- name    : UpperTheory.Lit.Full.assocL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:37.142481+00:00
 -- url     : https://prove2.me/theorems/29e39b65-c08c-59ea-a366-aca0924f528c

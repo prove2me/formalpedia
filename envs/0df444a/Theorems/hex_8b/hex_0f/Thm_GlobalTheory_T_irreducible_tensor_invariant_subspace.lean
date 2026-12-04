@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0f.Thm_GlobalTheory_T_irreducible_tensor_invariant_subspace
 -- name    : GlobalTheory.T.irreducible_tensor_invariant_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:38:50.23919+00:00
 -- url     : https://prove2.me/theorems/8b0f3154-1497-5f48-933b-aa215851bf2d

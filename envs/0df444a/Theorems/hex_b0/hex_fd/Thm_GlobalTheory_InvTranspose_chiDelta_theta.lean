@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fd.Thm_GlobalTheory_InvTranspose_chiDelta_theta
 -- name    : GlobalTheory.InvTranspose.chiDelta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:54:22.057661+00:00
 -- url     : https://prove2.me/theorems/b0fd787a-c46b-51dd-989b-9458539cecc0

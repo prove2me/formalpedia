@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_GlobalTheory_T_langlands_factors_dual_reverse_ordered
 -- name    : GlobalTheory.T.langlands_factors_dual_reverse_ordered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:45.396525+00:00
 -- url     : https://prove2.me/theorems/92767708-c3ae-5bdd-a3af-35d3e470598f

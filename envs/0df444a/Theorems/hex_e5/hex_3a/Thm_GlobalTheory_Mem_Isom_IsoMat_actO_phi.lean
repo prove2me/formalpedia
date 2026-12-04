@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3a.Thm_GlobalTheory_Mem_Isom_IsoMat_actO_phi
 -- name    : GlobalTheory.Mem.Isom.IsoMat.actO_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:18.9024+00:00
 -- url     : https://prove2.me/theorems/e53a77de-726a-57c6-8bb5-a0fbc81d9729

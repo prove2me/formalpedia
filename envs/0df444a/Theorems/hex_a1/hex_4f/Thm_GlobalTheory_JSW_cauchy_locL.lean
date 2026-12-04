@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4f.Thm_GlobalTheory_JSW_cauchy_locL
 -- name    : GlobalTheory.JSW.cauchy_locL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:47:03.639223+00:00
 -- url     : https://prove2.me/theorems/a14fea10-e1cc-5a65-b9ab-6ed971a4cecd

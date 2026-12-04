@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bd.Thm_GlobalTheory_Mem_Fld_TorsionSize_unramIn_of_discr
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.unramIn_of_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:38.247523+00:00
 -- url     : https://prove2.me/theorems/c1bd0d5f-2b9d-5521-990d-43238c29a2c4

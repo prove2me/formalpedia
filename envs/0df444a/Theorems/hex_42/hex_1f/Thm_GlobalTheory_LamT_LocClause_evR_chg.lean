@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1f.Thm_GlobalTheory_LamT_LocClause_evR_chg
 -- name    : GlobalTheory.LamT.LocClause.evR_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:07.397487+00:00
 -- url     : https://prove2.me/theorems/421f6352-b74c-521d-819b-9c674a2c013c

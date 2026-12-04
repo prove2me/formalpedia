@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_da.Thm_GlobalTheory_FunObj_ProdOpen_mem_GLint_of_entries
 -- name    : GlobalTheory.FunObj.ProdOpen.mem_GLint_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:36:57.457327+00:00
 -- url     : https://prove2.me/theorems/3dda6ce2-cfdd-553a-bfcc-dae0afe4052d

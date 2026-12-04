@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_83.Thm_PositivityTheory_ThKW_Eta_exists_idem
 -- name    : PositivityTheory.ThKW.Eta.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:56:21.858453+00:00
 -- url     : https://prove2.me/theorems/03830687-fc9e-592c-a0d2-45c80842bdfd

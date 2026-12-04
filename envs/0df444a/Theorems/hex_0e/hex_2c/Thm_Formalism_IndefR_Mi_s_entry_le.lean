@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2c.Thm_Formalism_IndefR_Mi_s_entry_le
 -- name    : Formalism.IndefR.Mi.s_entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:02:06.538221+00:00
 -- url     : https://prove2.me/theorems/0e2cd119-5323-5c3a-8cd4-395945c7a451

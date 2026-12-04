@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_22.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_JR_map
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.JR_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:44:38.711142+00:00
 -- url     : https://prove2.me/theorems/7a226212-cca6-586c-9d57-7acfed22832d

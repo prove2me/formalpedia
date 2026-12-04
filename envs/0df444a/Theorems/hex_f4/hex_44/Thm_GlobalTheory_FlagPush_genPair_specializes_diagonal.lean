@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_44.Thm_GlobalTheory_FlagPush_genPair_specializes_diagonal
 -- name    : GlobalTheory.FlagPush.genPair_specializes_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:18.508824+00:00
 -- url     : https://prove2.me/theorems/f444db3b-0274-5b23-a79b-7a438a1eca35

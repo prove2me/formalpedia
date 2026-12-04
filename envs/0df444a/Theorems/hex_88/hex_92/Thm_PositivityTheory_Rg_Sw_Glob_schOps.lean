@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_92.Thm_PositivityTheory_Rg_Sw_Glob_schOps
 -- name    : PositivityTheory.Rg.Sw.Glob.schOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:39:03.284777+00:00
 -- url     : https://prove2.me/theorems/889219bd-8697-50f7-8282-920ce5f103b2

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.L2.AlgTh.xiEt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T20:24:41.600121+00:00
+-- url     : https://prove2.me/submissions/4f82200e-5b48-4986-ad54-8f7b68e199ea
+
+import Definitions.hex_50.hex_c1.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_LogDerivativeJetsIntegral
+import Definitions.hex_3d.hex_39.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_JetsInOfOneVariable
+import Definitions.hex_90.hex_24.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_UnitKer
+import Definitions.hex_48.hex_bb.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_EtPower
+import Definitions.hex_a6.hex_52.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_EtJets
+import Definitions.hex_cd.hex_38.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_TensZEt
+import Definitions.hex_7c.hex_9b.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_TensorFourthPowerScaling
+import Definitions.hex_0d.hex_bd.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_ScalarConst
+import Definitions.hex_e1.hex_29.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_DvdOfNormIntCastLt
+import Definitions.hex_50.hex_50.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_ColumnBoundOfPaths
+import Definitions.hex_8f.hex_49.Def_Formalism_LocalToGlobal_AlgebraicTheory_StatementPl
+import Definitions.hex_68.hex_3b.Def_ReciprocityTheory_ReductiveGroups_LatticeEmbeddings_IotaPlace
+import Definitions.hex_94.hex_db.Def_Formalism_LocalToGlobal_AlgebraicTheory_ColBoundOfPaths
+import Theorems.hex_04.hex_41.Thm_Formalism_L2_AlgTh_etLoc
+import Theorems.hex_18.hex_ac.Thm_Formalism_L2_AlgTh_xiEt_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.AlgTh
+namespace Formalism.L2.AlgTh
+theorem _root_.solution : XiEt := xiEt_of etLoc
+end Formalism.L2.AlgTh

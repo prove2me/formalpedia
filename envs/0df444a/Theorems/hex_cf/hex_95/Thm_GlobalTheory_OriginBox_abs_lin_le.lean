@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_95.Thm_GlobalTheory_OriginBox_abs_lin_le
 -- name    : GlobalTheory.OriginBox.abs_lin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:39.897494+00:00
 -- url     : https://prove2.me/theorems/cf95af28-435e-5c6b-9930-b548cd4af245

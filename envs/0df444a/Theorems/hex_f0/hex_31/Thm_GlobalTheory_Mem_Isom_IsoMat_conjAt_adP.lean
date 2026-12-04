@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_31.Thm_GlobalTheory_Mem_Isom_IsoMat_conjAt_adP
 -- name    : GlobalTheory.Mem.Isom.IsoMat.conjAt_adP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:03:33.862646+00:00
 -- url     : https://prove2.me/theorems/f031e15c-19d9-57a0-a900-c8dbcff8795a

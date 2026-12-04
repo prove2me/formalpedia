@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e2.Thm_GlobalTheory_CompanionTheory_LocalThetaTranslation_translEx
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTranslation.translEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:37:30.249619+00:00
 -- url     : https://prove2.me/theorems/12e215f5-2bf6-53cd-b3d2-2f0542027a99

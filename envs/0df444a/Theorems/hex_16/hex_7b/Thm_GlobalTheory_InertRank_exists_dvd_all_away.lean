@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7b.Thm_GlobalTheory_InertRank_exists_dvd_all_away
 -- name    : GlobalTheory.InertRank.exists_dvd_all_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:32.78666+00:00
 -- url     : https://prove2.me/theorems/167b4434-86b9-5cb6-9de4-0b3db823e528

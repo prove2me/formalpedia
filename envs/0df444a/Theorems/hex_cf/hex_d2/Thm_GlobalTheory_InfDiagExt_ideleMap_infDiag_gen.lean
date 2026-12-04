@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d2.Thm_GlobalTheory_InfDiagExt_ideleMap_infDiag_gen
 -- name    : GlobalTheory.InfDiagExt.ideleMap_infDiag_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:29.604478+00:00
 -- url     : https://prove2.me/theorems/cfd2855d-1f88-5680-95ff-1fac2311a160

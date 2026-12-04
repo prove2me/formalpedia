@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cb.Thm_GlobalTheory_FieldPair_Place_formOrd_neg
 -- name    : GlobalTheory.FieldPair.Place.formOrd_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:26.524827+00:00
 -- url     : https://prove2.me/theorems/bacb8e2a-93cc-5299-a06b-35ddea3a6648

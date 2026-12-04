@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fc.Thm_PositivityTheory_Groth_GrothendieckCommutativity_class_eq_of_jordan_holder_mult
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.class_eq_of_jordan_holder_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:11.180884+00:00
 -- url     : https://prove2.me/theorems/a6fc68ba-98b5-5b74-b4e3-01592907a4ae

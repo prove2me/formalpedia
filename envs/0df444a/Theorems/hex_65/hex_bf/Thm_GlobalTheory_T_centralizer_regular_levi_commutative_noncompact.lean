@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bf.Thm_GlobalTheory_T_centralizer_regular_levi_commutative_noncompact
 -- name    : GlobalTheory.T.centralizer_regular_levi_commutative_noncompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:48:49.69076+00:00
 -- url     : https://prove2.me/theorems/65bf2e93-ca44-50ad-bbec-296b5646ab70

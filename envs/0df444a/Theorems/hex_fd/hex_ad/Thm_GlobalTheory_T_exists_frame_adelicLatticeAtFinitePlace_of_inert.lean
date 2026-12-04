@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ad.Thm_GlobalTheory_T_exists_frame_adelicLatticeAtFinitePlace_of_inert
 -- name    : GlobalTheory.T.exists_frame_adelicLatticeAtFinitePlace_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:28:14.595493+00:00
 -- url     : https://prove2.me/theorems/fdad65b5-c31f-5362-b39d-97aba12d9980

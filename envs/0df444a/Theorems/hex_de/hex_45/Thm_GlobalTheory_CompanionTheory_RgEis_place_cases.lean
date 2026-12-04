@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_45.Thm_GlobalTheory_CompanionTheory_RgEis_place_cases
 -- name    : GlobalTheory.CompanionTheory.RgEis.place_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:56:20.109277+00:00
 -- url     : https://prove2.me/theorems/de45dc90-027e-5ae5-b383-20ab6d26125b

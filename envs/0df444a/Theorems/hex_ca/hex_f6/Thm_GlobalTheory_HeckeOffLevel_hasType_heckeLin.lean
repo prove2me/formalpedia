@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f6.Thm_GlobalTheory_HeckeOffLevel_hasType_heckeLin
 -- name    : GlobalTheory.HeckeOffLevel.hasType_heckeLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:35.875439+00:00
 -- url     : https://prove2.me/theorems/caf6eb8f-e05a-5649-b6b4-c5c977709baf

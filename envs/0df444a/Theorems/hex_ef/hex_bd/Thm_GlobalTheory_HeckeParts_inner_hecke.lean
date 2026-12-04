@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bd.Thm_GlobalTheory_HeckeParts_inner_hecke
 -- name    : GlobalTheory.HeckeParts.inner_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:44.836051+00:00
 -- url     : https://prove2.me/theorems/efbdce5f-bac9-5636-8c8b-cbbabcd2298e

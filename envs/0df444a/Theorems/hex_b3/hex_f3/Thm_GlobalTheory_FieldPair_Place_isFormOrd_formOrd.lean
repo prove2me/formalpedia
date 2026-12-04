@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f3.Thm_GlobalTheory_FieldPair_Place_isFormOrd_formOrd
 -- name    : GlobalTheory.FieldPair.Place.isFormOrd_formOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:10:28.088519+00:00
 -- url     : https://prove2.me/theorems/b3f36513-1b5b-5ce4-bb72-f297849cb029

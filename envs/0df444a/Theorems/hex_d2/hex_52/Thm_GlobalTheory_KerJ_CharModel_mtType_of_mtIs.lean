@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_52.Thm_GlobalTheory_KerJ_CharModel_mtType_of_mtIs
 -- name    : GlobalTheory.KerJ.CharModel.mtType_of_mtIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:41.545565+00:00
 -- url     : https://prove2.me/theorems/d25257d1-3a03-57e4-bbab-56907b6eaffb

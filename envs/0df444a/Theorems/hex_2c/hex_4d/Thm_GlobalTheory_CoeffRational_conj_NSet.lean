@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4d.Thm_GlobalTheory_CoeffRational_conj_NSet
 -- name    : GlobalTheory.CoeffRational.conj_NSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:52.562821+00:00
 -- url     : https://prove2.me/theorems/2c4d0cef-6cf5-59b0-a66b-ffea7a40528a

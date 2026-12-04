@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6b.Thm_GlobalTheory_DecoClassCount_card_classes_le
 -- name    : GlobalTheory.DecoClassCount.card_classes_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:58:22.748708+00:00
 -- url     : https://prove2.me/theorems/266bbe0d-0d76-5038-a281-699088c48b59

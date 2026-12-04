@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6a.Thm_Formalism_L2_GlobalTheoryTheory_Br_extLevS_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extLevS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:30:13.15971+00:00
 -- url     : https://prove2.me/theorems/226a3148-6afc-5d9e-8799-de8f359ee75a

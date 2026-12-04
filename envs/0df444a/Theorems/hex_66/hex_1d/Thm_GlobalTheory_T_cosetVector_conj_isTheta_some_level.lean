@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1d.Thm_GlobalTheory_T_cosetVector_conj_isTheta_some_level
 -- name    : GlobalTheory.T.cosetVector_conj_isTheta_some_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:42:12.986061+00:00
 -- url     : https://prove2.me/theorems/661d627d-73ab-5414-8c14-8518d35df5d4

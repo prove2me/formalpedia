@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_44.Thm_GlobalTheory_EigLocal_exists_eigen_local
 -- name    : GlobalTheory.EigLocal.exists_eigen_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:43.647653+00:00
 -- url     : https://prove2.me/theorems/0844ea2a-ad19-55be-ae1d-73521b71c18a

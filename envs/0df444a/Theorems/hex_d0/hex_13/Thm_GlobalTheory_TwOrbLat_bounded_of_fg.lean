@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_13.Thm_GlobalTheory_TwOrbLat_bounded_of_fg
 -- name    : GlobalTheory.TwOrbLat.bounded_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:15.693157+00:00
 -- url     : https://prove2.me/theorems/d0132d5e-d884-509b-b8cd-c9a3c50f6ef5

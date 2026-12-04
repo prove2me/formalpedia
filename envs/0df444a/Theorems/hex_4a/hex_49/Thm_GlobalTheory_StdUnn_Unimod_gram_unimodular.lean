@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_GlobalTheory_StdUnn_Unimod_gram_unimodular
 -- name    : GlobalTheory.StdUnn.Unimod.gram_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:08:08.717363+00:00
 -- url     : https://prove2.me/theorems/4a49291f-0b25-5594-bb63-d35fab1686fb

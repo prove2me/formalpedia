@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8b.Thm_P2M_GlobalTheory_ProdLength_prod__hasFiniteLength_8e022a2cd153
 -- name    : P2M_GlobalTheory_ProdLength_prod__hasFiniteLength_8e022a2cd153
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:02:46.20285+00:00
 -- url     : https://prove2.me/theorems/ef8bc837-2cfd-5e21-a969-911c9d802fc7

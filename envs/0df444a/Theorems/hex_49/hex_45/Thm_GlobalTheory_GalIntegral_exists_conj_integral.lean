@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_45.Thm_GlobalTheory_GalIntegral_exists_conj_integral
 -- name    : GlobalTheory.GalIntegral.exists_conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:25:40.074635+00:00
 -- url     : https://prove2.me/theorems/4945e504-e019-565a-847b-cb15b9813844

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e1.Thm_GlobalTheory_CompanionTheory_AgreeO_Sys_HeisD_phase_line
 -- name    : GlobalTheory.CompanionTheory.AgreeO.Sys.HeisD.phase_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:43:00.828651+00:00
 -- url     : https://prove2.me/theorems/03e15368-97fb-5bd1-8973-90d01cc479f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_GlobalTheory_T_isFubiniStudy_ratFns_mem_pairSections
 -- name    : GlobalTheory.T.isFubiniStudy_ratFns_mem_pairSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:50.9176+00:00
 -- url     : https://prove2.me/theorems/86352528-408f-5c9f-ae1b-0c1238fa2ca8

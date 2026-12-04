@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_71.Thm_UpperTheory_Lit_Cas_norm_le_of_norm_mul_cpow_le
 -- name    : UpperTheory.Lit.Cas.norm_le_of_norm_mul_cpow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:55.511313+00:00
 -- url     : https://prove2.me/theorems/267152bc-9cc9-52f1-aca8-d96443bbe48b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_88.Thm_GlobalTheory_T_meanValuation_ge_of_integral_at_prime
 -- name    : GlobalTheory.T.meanValuation_ge_of_integral_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:14.987701+00:00
 -- url     : https://prove2.me/theorems/c9886f39-265f-54d3-9b7b-655a8d4ea1ef

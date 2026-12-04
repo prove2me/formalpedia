@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_60.Thm_GlobalTheory_FunObj_ProdOpen_inBasis_apply
 -- name    : GlobalTheory.FunObj.ProdOpen.inBasis_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:07.694207+00:00
 -- url     : https://prove2.me/theorems/64601c19-a128-502c-aca8-136a48a56985

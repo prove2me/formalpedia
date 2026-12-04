@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6a.Thm_GlobalTheory_LeviDesc_UnipMean_isOpen_core
 -- name    : GlobalTheory.LeviDesc.UnipMean.isOpen_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:39.381745+00:00
 -- url     : https://prove2.me/theorems/846af940-8e6b-5762-ad36-84e670257741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_03.Thm_GlobalTheory_ThetaGLCover_exists_generator
 -- name    : GlobalTheory.ThetaGLCover.exists_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:11:52.946421+00:00
 -- url     : https://prove2.me/theorems/9703c5d6-7a90-57eb-9c85-789abe8279d2

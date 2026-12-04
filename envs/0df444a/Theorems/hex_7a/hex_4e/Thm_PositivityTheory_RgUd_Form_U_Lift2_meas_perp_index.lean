@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4e.Thm_PositivityTheory_RgUd_Form_U_Lift2_meas_perp_index
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.meas_perp_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:33.916277+00:00
 -- url     : https://prove2.me/theorems/7a4ee97b-b279-5e47-93cc-c6b8f3ea6dbf

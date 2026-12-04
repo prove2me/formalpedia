@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_dc.Thm_GlobalTheory_InertCellLocal_wMi_diagCols
 -- name    : GlobalTheory.InertCellLocal.wMi_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:02:22.425241+00:00
 -- url     : https://prove2.me/theorems/1adc1ffa-61a9-511f-8896-62942c8f07f0

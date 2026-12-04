@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4e.Thm_GlobalTheory_IntTerm_Unip_norm_eq
 -- name    : GlobalTheory.IntTerm.Unip.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:21:28.526402+00:00
 -- url     : https://prove2.me/theorems/874e743c-689b-5325-bbc4-e689513d3d28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c2.Thm_GlobalTheory_SmGL_RowOneCell_eq_sz
 -- name    : GlobalTheory.SmGL.RowOneCell.eq_sz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:10.092182+00:00
 -- url     : https://prove2.me/theorems/b1c2c917-c6c9-5f9c-908f-a8698ab23863

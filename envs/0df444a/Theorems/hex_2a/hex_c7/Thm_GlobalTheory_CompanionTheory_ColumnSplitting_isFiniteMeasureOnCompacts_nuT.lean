@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c7.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_isFiniteMeasureOnCompacts_nuT
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.isFiniteMeasureOnCompacts_nuT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:04:21.421583+00:00
 -- url     : https://prove2.me/theorems/2ac7da28-d8c3-5edf-a50b-ce23d2617485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6c.Thm_GlobalTheory_HeckeTraceIndep_hfun_mul_right
 -- name    : GlobalTheory.HeckeTraceIndep.hfun_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:22.646554+00:00
 -- url     : https://prove2.me/theorems/b56c6060-d7c7-5e8e-b408-65972bb78b97

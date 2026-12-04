@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6d.Thm_GlobalTheory_InertBigCell_gl_map_mul_map
 -- name    : GlobalTheory.InertBigCell.gl_map_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:07.338704+00:00
 -- url     : https://prove2.me/theorems/fb6d2e6e-23da-50b5-a676-b04f4e4e2452

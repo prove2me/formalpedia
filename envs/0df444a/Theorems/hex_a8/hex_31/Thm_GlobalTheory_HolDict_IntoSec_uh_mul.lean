@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_31.Thm_GlobalTheory_HolDict_IntoSec_uh_mul
 -- name    : GlobalTheory.HolDict.IntoSec.uh_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:35:56.972222+00:00
 -- url     : https://prove2.me/theorems/a831b4e4-b03a-563c-b1d4-9114fd64cf26

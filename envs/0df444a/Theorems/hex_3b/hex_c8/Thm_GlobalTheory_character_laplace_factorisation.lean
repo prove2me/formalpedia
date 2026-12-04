@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c8.Thm_GlobalTheory_character_laplace_factorisation
 -- name    : GlobalTheory.character_laplace_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:01.589767+00:00
 -- url     : https://prove2.me/theorems/3bc8b6d2-7501-54aa-9aca-53e697ebad73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fe.Thm_CorrBoundsPoly_ExactDegree_corollary_3_10
 -- name    : CorrBoundsPoly.ExactDegree.corollary_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:58:53.022202+00:00
 -- url     : https://prove2.me/theorems/4ffeae9b-9cb3-4f73-b6e7-1fcfdb24ad72

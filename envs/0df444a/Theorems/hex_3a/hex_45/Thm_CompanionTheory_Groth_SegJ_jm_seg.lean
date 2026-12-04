@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_45.Thm_CompanionTheory_Groth_SegJ_jm_seg
 -- name    : CompanionTheory.Groth.SegJ.jm_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:05:34.86472+00:00
 -- url     : https://prove2.me/theorems/3a45866c-92a2-555f-9ed9-93230f60477b

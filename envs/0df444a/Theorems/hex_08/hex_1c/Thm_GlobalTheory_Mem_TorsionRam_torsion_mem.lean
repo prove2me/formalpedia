@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1c.Thm_GlobalTheory_Mem_TorsionRam_torsion_mem
 -- name    : GlobalTheory.Mem.TorsionRam.torsion_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:12:02.641284+00:00
 -- url     : https://prove2.me/theorems/081c5f41-5a73-5b74-b8c0-6514b884e46e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8f.Thm_GlobalTheory_Mem_Isom_IsoMat_isIsoFrame_Q
 -- name    : GlobalTheory.Mem.Isom.IsoMat.isIsoFrame_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:34.889862+00:00
 -- url     : https://prove2.me/theorems/4d8fd4de-d757-5af1-a3a1-cf7f68ec6381

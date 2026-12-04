@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2c.Thm_GlobalTheory_T_idempotentSum_conjSum_orthogonal_dvd
 -- name    : GlobalTheory.T.idempotentSum_conjSum_orthogonal_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:31.302151+00:00
 -- url     : https://prove2.me/theorems/1c2c421e-ce48-5e86-bdef-ce01bc397b05

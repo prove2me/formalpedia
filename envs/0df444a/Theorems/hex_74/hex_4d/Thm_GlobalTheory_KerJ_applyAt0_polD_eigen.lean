@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4d.Thm_GlobalTheory_KerJ_applyAt0_polD_eigen
 -- name    : GlobalTheory.KerJ.applyAt0_polD_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:04:07.631878+00:00
 -- url     : https://prove2.me/theorems/744da793-472b-5e7d-b2dc-f6a4898da183

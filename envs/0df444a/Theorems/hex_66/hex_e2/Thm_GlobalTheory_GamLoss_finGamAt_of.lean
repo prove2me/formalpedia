@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e2.Thm_GlobalTheory_GamLoss_finGamAt_of
 -- name    : GlobalTheory.GamLoss.finGamAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:39:08.921488+00:00
 -- url     : https://prove2.me/theorems/66e2df98-7200-5822-ac6a-7b0b113013ea

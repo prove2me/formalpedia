@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9f.Thm_GlobalTheory_T_breuilKisin_evW_isUnit_injective_dvd
 -- name    : GlobalTheory.T.breuilKisin_evW_isUnit_injective_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:16.291414+00:00
 -- url     : https://prove2.me/theorems/1d9fc378-9455-5e10-8f75-b360d45c0904

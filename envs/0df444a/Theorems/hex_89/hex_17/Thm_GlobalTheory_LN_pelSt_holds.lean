@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_17.Thm_GlobalTheory_LN_pelSt_holds
 -- name    : GlobalTheory.LN.pelSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:45:04.571322+00:00
 -- url     : https://prove2.me/theorems/891777b2-14e3-5996-b438-ec24c5492dae

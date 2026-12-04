@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f0.Thm_GlobalTheory_BrNormCompare_whole_iff
 -- name    : GlobalTheory.BrNormCompare.whole_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:44.999099+00:00
 -- url     : https://prove2.me/theorems/8bf0ac08-9ae9-5c74-b677-6592e382a448

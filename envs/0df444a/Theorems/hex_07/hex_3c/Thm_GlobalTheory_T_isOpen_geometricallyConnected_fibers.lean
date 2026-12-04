@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3c.Thm_GlobalTheory_T_isOpen_geometricallyConnected_fibers
 -- name    : GlobalTheory.T.isOpen_geometricallyConnected_fibers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:43:37.568699+00:00
 -- url     : https://prove2.me/theorems/073c8896-de2a-5457-9250-df7fd7d8c030

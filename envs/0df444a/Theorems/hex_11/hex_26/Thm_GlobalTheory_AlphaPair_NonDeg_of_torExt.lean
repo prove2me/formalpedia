@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_26.Thm_GlobalTheory_AlphaPair_NonDeg_of_torExt
 -- name    : GlobalTheory.AlphaPair.NonDeg.of_torExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:05.588978+00:00
 -- url     : https://prove2.me/theorems/112691b4-31ab-5c84-924a-059721d1312d

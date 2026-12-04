@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b1.Thm_GlobalTheory_KerWt_liftL_subD
 -- name    : GlobalTheory.KerWt.liftL_subD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:19:35.996511+00:00
 -- url     : https://prove2.me/theorems/05b17315-a0d5-55f3-a119-35cc0bfc25d5

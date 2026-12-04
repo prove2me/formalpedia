@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ad.Thm_GlobalTheory_uniformisation_linear_and_torsion
 -- name    : GlobalTheory.uniformisation_linear_and_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:56:21.600084+00:00
 -- url     : https://prove2.me/theorems/14ad6c72-4e7b-5771-a519-48ca2b3ea39a

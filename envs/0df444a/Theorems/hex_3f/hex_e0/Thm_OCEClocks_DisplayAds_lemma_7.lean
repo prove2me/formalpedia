@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e0.Thm_OCEClocks_DisplayAds_lemma_7
 -- name    : OCEClocks.DisplayAds.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:21:23.955033+00:00
 -- url     : https://prove2.me/theorems/3fe0b396-385a-40a5-bffa-b6e72fbe5586

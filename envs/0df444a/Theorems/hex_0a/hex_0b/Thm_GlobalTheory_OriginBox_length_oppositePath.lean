@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0b.Thm_GlobalTheory_OriginBox_length_oppositePath
 -- name    : GlobalTheory.OriginBox.length_oppositePath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:40.294025+00:00
 -- url     : https://prove2.me/theorems/0a0b2a88-774d-5f5c-8d85-91a46b79a08f

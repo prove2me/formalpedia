@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_21.Thm_GlobalTheory_SquareAgree_finprod_htFin_kapX_le
 -- name    : GlobalTheory.SquareAgree.finprod_htFin_kapX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:37.448524+00:00
 -- url     : https://prove2.me/theorems/332131ba-20b3-51ae-b3bb-3ce36d42c8c9

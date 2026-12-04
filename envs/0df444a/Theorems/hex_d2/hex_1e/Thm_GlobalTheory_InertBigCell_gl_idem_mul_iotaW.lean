@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1e.Thm_GlobalTheory_InertBigCell_gl_idem_mul_iotaW
 -- name    : GlobalTheory.InertBigCell.gl_idem_mul_iotaW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:47:43.38493+00:00
 -- url     : https://prove2.me/theorems/d21ec8dc-781a-589d-acf8-33edb5febc1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2e.Thm_OTPPerfectSecrecy_ciphertext_probability_uniform
 -- name    : OTPPerfectSecrecy.ciphertext_probability_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:42:11.765287+00:00
 -- url     : https://prove2.me/theorems/fa2e2083-fa89-5881-885a-ee4deb22aeef

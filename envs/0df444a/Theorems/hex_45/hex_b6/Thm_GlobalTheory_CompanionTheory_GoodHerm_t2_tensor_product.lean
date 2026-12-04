@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b6.Thm_GlobalTheory_CompanionTheory_GoodHerm_t2_tensor_product
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.t2_tensor_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:11:41.759262+00:00
 -- url     : https://prove2.me/theorems/45b6aa76-3d34-58c3-a064-3c67877e88c0

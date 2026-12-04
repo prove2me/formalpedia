@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_de.Thm_GlobalTheory_AdeleCharProd_finite_decomp
 -- name    : GlobalTheory.AdeleCharProd.finite_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:48.508121+00:00
 -- url     : https://prove2.me/theorems/cfde829d-e628-5c3d-b8ad-3d64a8f160d4

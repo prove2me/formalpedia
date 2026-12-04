@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f4.Thm_GlobalTheory_T_satake_esymm_scaled_multiset_add_segment
 -- name    : GlobalTheory.T.satake_esymm_scaled_multiset_add_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:29:36.612877+00:00
 -- url     : https://prove2.me/theorems/57f45070-5a86-52cd-bdcb-02492a91bebd

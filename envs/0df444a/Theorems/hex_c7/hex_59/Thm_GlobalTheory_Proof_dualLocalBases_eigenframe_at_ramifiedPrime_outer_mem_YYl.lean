@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_59.Thm_GlobalTheory_Proof_dualLocalBases_eigenframe_at_ramifiedPrime_outer_mem_YYl
 -- name    : GlobalTheory.Proof.dualLocalBases_eigenframe_at_ramifiedPrime.outer_mem_YYl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:16.805465+00:00
 -- url     : https://prove2.me/theorems/c7595b2d-e5c3-53fe-95fc-3a8b66c1d72f

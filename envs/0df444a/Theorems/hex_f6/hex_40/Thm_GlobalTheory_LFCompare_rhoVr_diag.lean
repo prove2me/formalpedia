@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_40.Thm_GlobalTheory_LFCompare_rhoVr_diag
 -- name    : GlobalTheory.LFCompare.rhoVr_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:53.214483+00:00
 -- url     : https://prove2.me/theorems/f640e665-2d6a-5766-86eb-9cca6c976b0e

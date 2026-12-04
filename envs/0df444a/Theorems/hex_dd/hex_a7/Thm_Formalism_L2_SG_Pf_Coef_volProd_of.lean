@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a7.Thm_Formalism_L2_SG_Pf_Coef_volProd_of
 -- name    : Formalism.L2.SG.Pf.Coef.volProd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:44.946353+00:00
 -- url     : https://prove2.me/theorems/dda702e2-d538-5c4a-a773-15e1c9d4b11c

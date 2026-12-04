@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_65.Thm_GlobalTheory_T_rational_darboux_coordinates_compare
 -- name    : GlobalTheory.T.rational_darboux_coordinates_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:21:34.098594+00:00
 -- url     : https://prove2.me/theorems/d865f78e-724a-5f7d-9cb0-525b5ce393d9

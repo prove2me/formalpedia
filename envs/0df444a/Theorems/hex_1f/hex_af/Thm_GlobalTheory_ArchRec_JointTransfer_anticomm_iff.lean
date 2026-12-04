@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_af.Thm_GlobalTheory_ArchRec_JointTransfer_anticomm_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.anticomm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:06.191486+00:00
 -- url     : https://prove2.me/theorems/1fafd0f5-47a2-535e-8acf-2295e687824c

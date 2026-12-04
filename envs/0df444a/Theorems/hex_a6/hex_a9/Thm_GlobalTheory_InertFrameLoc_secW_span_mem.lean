@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a9.Thm_GlobalTheory_InertFrameLoc_secW_span_mem
 -- name    : GlobalTheory.InertFrameLoc.secW_span_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:47.3891+00:00
 -- url     : https://prove2.me/theorems/a6a92bdf-d72d-5384-8673-ffa59b0623bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_20.Thm_GlobalTheory_BotPairSmall_IdemChoice_exists_idem_of_limit
 -- name    : GlobalTheory.BotPairSmall.IdemChoice.exists_idem_of_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:28:24.334133+00:00
 -- url     : https://prove2.me/theorems/be20c579-78d4-5c5b-916b-82b979d059e4

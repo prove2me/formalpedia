@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6a.Thm_GlobalTheory_HeisTotal_eq_zero_abstract
 -- name    : GlobalTheory.HeisTotal.eq_zero_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:45:06.087612+00:00
 -- url     : https://prove2.me/theorems/266abeca-cb90-5f3a-8da5-d7e650efe953

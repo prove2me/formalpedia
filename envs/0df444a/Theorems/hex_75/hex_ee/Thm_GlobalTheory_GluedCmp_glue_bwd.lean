@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ee.Thm_GlobalTheory_GluedCmp_glue_bwd
 -- name    : GlobalTheory.GluedCmp.glue_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:05.820709+00:00
 -- url     : https://prove2.me/theorems/75ee59c3-2858-52c4-9f9a-1f5d7139e711

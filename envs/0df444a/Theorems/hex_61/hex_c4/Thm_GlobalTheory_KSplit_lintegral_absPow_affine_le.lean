@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c4.Thm_GlobalTheory_KSplit_lintegral_absPow_affine_le
 -- name    : GlobalTheory.KSplit.lintegral_absPow_affine_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:02.149488+00:00
 -- url     : https://prove2.me/theorems/61c4795b-2f9e-5ffc-97a6-425a27b636c4

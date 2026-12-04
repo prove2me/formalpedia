@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4b.Thm_GlobalTheory_GluedCmp_unit_bwd
 -- name    : GlobalTheory.GluedCmp.unit_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:27.755387+00:00
 -- url     : https://prove2.me/theorems/ae4b9f0f-7d8e-5db7-89c6-05fef9e3a37c

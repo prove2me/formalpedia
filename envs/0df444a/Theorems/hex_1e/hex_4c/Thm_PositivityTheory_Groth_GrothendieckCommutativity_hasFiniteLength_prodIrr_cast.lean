@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4c.Thm_PositivityTheory_Groth_GrothendieckCommutativity_hasFiniteLength_prodIrr_cast
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.hasFiniteLength_prodIrr_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:11:52.107884+00:00
 -- url     : https://prove2.me/theorems/1e4cc435-f2c4-5ff5-94d0-e760b29d5afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5e.Thm_GlobalTheory_LamT_FieldPoly_exists_isFrPoly_field
 -- name    : GlobalTheory.LamT.FieldPoly.exists_isFrPoly_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:34.173871+00:00
 -- url     : https://prove2.me/theorems/7b5e7958-6915-5961-83a3-72e0ff70d168

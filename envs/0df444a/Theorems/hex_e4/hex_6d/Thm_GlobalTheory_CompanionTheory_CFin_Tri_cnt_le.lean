@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6d.Thm_GlobalTheory_CompanionTheory_CFin_Tri_cnt_le
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.cnt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:02.018322+00:00
 -- url     : https://prove2.me/theorems/e46d1b4d-84db-5f96-b02c-4df227168089

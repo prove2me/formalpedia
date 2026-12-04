@@ -14612,7 +14612,7 @@
 {"parent": "HalfIndMatch.eq_8", "child": "HalfIndMatch_OnlineAlg", "via": ["statement"]}
 {"parent": "HalfIndMatch.eq_8", "child": "HalfIndMatch_tauR", "via": ["statement"]}
 {"parent": "HalfIndMatch.eq_8", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
-{"parent": "HalfIndMatch.eq_9", "child": "HalfIndMatch_Lval", "via": ["statement"]}
+{"parent": "HalfIndMatch.eq_9", "child": "HalfIndMatch_Lval", "via": ["solution", "statement"]}
 {"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_IsInducedMatching", "via": ["statement"]}
 {"parent": "HalfIndMatch.greedy_maximal", "child": "HalfIndMatch_greedyOut", "via": ["statement"]}
 {"parent": "HalfIndMatch.lemma_3_2", "child": "HalfIndMatch_OnlineAlg", "via": ["statement"]}
@@ -27613,7 +27613,7 @@
 {"parent": "HermiteLEAN.polynomial_times_gaussian_le_gaussian", "child": "LeanPool_PhaseRetrieval_DimdPoly_Internal_Hermite_MissingMathlib", "via": ["solution", "statement"]}
 {"parent": "HermiteLEAN.squareBlock_card", "child": "LeanPool_PhaseRetrieval_DimdPoly_Internal_Hermite_Definitions", "via": ["solution", "statement"]}
 {"parent": "HermiteLEAN.squareBlock_card", "child": "LeanPool_PhaseRetrieval_DimdPoly_Internal_Hermite_MissingMathlib", "via": ["solution", "statement"]}
-{"parent": "HermiteLaptop.MaxAgree.corollary_2_2", "child": "HermiteLaptop_MaxAgree_Mixture", "via": ["statement"]}
+{"parent": "HermiteLaptop.MaxAgree.corollary_2_2", "child": "HermiteLaptop_MaxAgree_Mixture", "via": ["solution", "statement"]}
 {"parent": "HermiteLaptop.MaxAgree.corollary_2_5", "child": "HermiteLaptop_MaxAgree_Hermite", "via": ["statement"]}
 {"parent": "HermiteLaptop.MaxAgree.corollary_2_5", "child": "HermiteLaptop_MaxAgree_TruncBounds", "via": ["statement"]}
 {"parent": "HermiteLaptop.MaxAgree.eq_10_11", "child": "HermiteLaptop_MaxAgree_Hermite", "via": ["statement"]}
@@ -27626,7 +27626,7 @@
 {"parent": "HermiteLaptop.MaxAgree.five_spoke_degree20_lower_bounds", "child": "HermiteLaptop_MaxAgree_OneDim", "via": ["solution"]}
 {"parent": "HermiteLaptop.MaxAgree.four_spoke_degree20_lower_bounds", "child": "HermiteLaptop_MaxAgree_Hermite", "via": ["solution", "statement"]}
 {"parent": "HermiteLaptop.MaxAgree.four_spoke_degree20_lower_bounds", "child": "HermiteLaptop_MaxAgree_OneDim", "via": ["solution"]}
-{"parent": "HermiteLaptop.MaxAgree.lemma_2_1", "child": "HermiteLaptop_MaxAgree_KSpokes", "via": ["statement"]}
+{"parent": "HermiteLaptop.MaxAgree.lemma_2_1", "child": "HermiteLaptop_MaxAgree_KSpokes", "via": ["solution", "statement"]}
 {"parent": "HermiteLaptop.MaxAgree.lemma_3_1", "child": "HermiteLaptop_MaxAgree_OneDim", "via": ["statement"]}
 {"parent": "HermiteLaptop.MaxAgree.lemma_3_2", "child": "HermiteLaptop_MaxAgree_OneDim", "via": ["statement"]}
 {"parent": "HermiteLaptop.MaxAgree.lemma_3_4", "child": "HermiteLaptop_MaxAgree_OneDim", "via": ["statement"]}

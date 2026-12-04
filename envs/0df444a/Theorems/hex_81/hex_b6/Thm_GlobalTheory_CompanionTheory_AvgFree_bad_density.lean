@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b6.Thm_GlobalTheory_CompanionTheory_AvgFree_bad_density
 -- name    : GlobalTheory.CompanionTheory.AvgFree.bad_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:53:17.716683+00:00
 -- url     : https://prove2.me/theorems/81b63522-ff22-506d-ab93-1809faad1bd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_52.Thm_GlobalTheory_SWQ_FZero_bdd_of_periodic
 -- name    : GlobalTheory.SWQ.FZero.bdd_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:31.523945+00:00
 -- url     : https://prove2.me/theorems/c9520f64-27f1-54f6-bf5a-014a04ef49f8

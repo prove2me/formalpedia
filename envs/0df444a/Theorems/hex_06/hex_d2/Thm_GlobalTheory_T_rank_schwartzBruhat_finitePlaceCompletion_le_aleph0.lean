@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d2.Thm_GlobalTheory_T_rank_schwartzBruhat_finitePlaceCompletion_le_aleph0
 -- name    : GlobalTheory.T.rank_schwartzBruhat_finitePlaceCompletion_le_aleph0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:21:22.995173+00:00
 -- url     : https://prove2.me/theorems/06d2782e-8d5c-5e93-9728-3035347c96ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_25.Thm_PositivityTheory_SiegelWeilFormula_Avac_emEq_inl
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.emEq_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:07.376625+00:00
 -- url     : https://prove2.me/theorems/4125081a-afa5-5b05-8370-2131dd0a7d30

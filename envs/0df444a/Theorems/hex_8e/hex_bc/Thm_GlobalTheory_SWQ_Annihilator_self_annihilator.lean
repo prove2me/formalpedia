@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bc.Thm_GlobalTheory_SWQ_Annihilator_self_annihilator
 -- name    : GlobalTheory.SWQ.Annihilator.self_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:17:33.861985+00:00
 -- url     : https://prove2.me/theorems/8ebcdfdc-49da-55b5-b5b1-f71ee8d9be02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_51.Thm_PositivityTheory_Rg_Rs_PLocDual_contraMap_surjective
 -- name    : PositivityTheory.Rg.Rs.PLocDual.contraMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:54.535916+00:00
 -- url     : https://prove2.me/theorems/d251d921-af6d-5f8e-9e52-f99793fc3c72

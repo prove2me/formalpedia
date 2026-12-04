@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_52.Thm_GlobalTheory_KapVal_norm_le_one_of_int
 -- name    : GlobalTheory.KapVal.norm_le_one_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:02:03.213491+00:00
 -- url     : https://prove2.me/theorems/6352d7b4-6c68-58c3-a333-56f96061aa34

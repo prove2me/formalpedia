@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f5.Thm_GlobalTheory_LeviDesc_UnipMean_blk_val
 -- name    : GlobalTheory.LeviDesc.UnipMean.blk_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:31.170783+00:00
 -- url     : https://prove2.me/theorems/8ef56745-b903-5ee2-adae-205a618fcbc1

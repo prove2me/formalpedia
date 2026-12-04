@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0f.Thm_GlobalTheory_HolDictModel_orthFr_x0Mat
 -- name    : GlobalTheory.HolDictModel.orthFr_x0Mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:08.926486+00:00
 -- url     : https://prove2.me/theorems/700f0c10-0fcc-50d5-9ca2-330cbdf0e196

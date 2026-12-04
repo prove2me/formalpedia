@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b6.Thm_PositivityTheory_Rg_Rs_JExpNegGlue_dec_zero
 -- name    : PositivityTheory.Rg.Rs.JExpNegGlue.dec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:18.108969+00:00
 -- url     : https://prove2.me/theorems/16b6dc22-65f4-5ca6-9d20-7d0da0eec5f4

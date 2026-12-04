@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_69.Thm_GlobalTheory_Mem_Col2_TC_stepBefore_cl_nonempty_tup
 -- name    : GlobalTheory.Mem.Col2.TC.stepBefore_cl_nonempty_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:38.820727+00:00
 -- url     : https://prove2.me/theorems/d069ca9f-1460-54bb-831a-d853d4e9c9c8

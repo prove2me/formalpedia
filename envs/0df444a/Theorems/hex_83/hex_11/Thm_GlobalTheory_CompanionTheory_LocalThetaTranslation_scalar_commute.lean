@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_11.Thm_GlobalTheory_CompanionTheory_LocalThetaTranslation_scalar_commute
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTranslation.scalar_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:37:04.097477+00:00
 -- url     : https://prove2.me/theorems/83117e42-5328-5c5a-9297-145f6713b285

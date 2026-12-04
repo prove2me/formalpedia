@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7e.Thm_GlobalTheory_RatDenseEnd_ratOfUJ
 -- name    : GlobalTheory.RatDenseEnd.ratOfUJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:28.497977+00:00
 -- url     : https://prove2.me/theorems/f07e2729-423b-5bcf-80d7-18b033b42f81

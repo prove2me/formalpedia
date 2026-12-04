@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_df.Thm_GlobalTheory_EvenOnto_reach_is
 -- name    : GlobalTheory.EvenOnto.reach_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:47.198511+00:00
 -- url     : https://prove2.me/theorems/10dfb4d0-0b4f-5da1-a0f4-8cee1f717088

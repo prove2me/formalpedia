@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_48.Thm_GlobalTheory_RawLift_Eu_placeSupportedDoubleCosetMap_bijective
 -- name    : GlobalTheory.RawLift.Eu.placeSupportedDoubleCosetMap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:24.259742+00:00
 -- url     : https://prove2.me/theorems/6048dd9a-8b90-5e6f-a992-86e9630a40a6

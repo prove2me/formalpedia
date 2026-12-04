@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_WildeQIT_EntManip_lemma_19_4_1
 -- name    : WildeQIT.EntManip.lemma_19_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T18:36:27.303954+00:00
 -- url     : https://prove2.me/theorems/cbc9de69-aa09-4f28-b06e-5e581c17930f

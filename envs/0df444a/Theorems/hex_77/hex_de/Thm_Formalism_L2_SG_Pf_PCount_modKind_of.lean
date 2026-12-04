@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_de.Thm_Formalism_L2_SG_Pf_PCount_modKind_of
 -- name    : Formalism.L2.SG.Pf.PCount.modKind_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:29:46.325905+00:00
 -- url     : https://prove2.me/theorems/77de22a7-e7a1-5239-900b-b57b04526006

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fe.Thm_GlobalTheory_SingleBlockJac_isSubquotient_piTensor_jac
 -- name    : GlobalTheory.SingleBlockJac.isSubquotient_piTensor_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:32:23.493734+00:00
 -- url     : https://prove2.me/theorems/a0fe9988-8545-582a-8eba-bb3418f7507d

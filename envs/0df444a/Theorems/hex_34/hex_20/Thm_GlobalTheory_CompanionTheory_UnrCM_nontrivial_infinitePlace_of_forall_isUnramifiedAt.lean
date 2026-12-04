@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_20.Thm_GlobalTheory_CompanionTheory_UnrCM_nontrivial_infinitePlace_of_forall_isUnramifiedAt
 -- name    : GlobalTheory.CompanionTheory.UnrCM.nontrivial_infinitePlace_of_forall_isUnramifiedAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:17.849826+00:00
 -- url     : https://prove2.me/theorems/34208bc1-95cf-57e7-90f2-6d276cfa218b

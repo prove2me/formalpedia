@@ -84749,21 +84749,21 @@
 {"parent": "Formalism.BasicNotions.gram_family", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.gram_family", "child": "Formalism_GradedWeylDivisibility_FinalB", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.gram_family", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_BlockOneRightInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeBlockOneExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InvariantMeasureCompactCoverBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainOfSubgroupFromCosetRepsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicAndBlockOneNondegenerateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ArithmeticUnitaryGroupDiscrete", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WittExtensionGlobalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HaarFundamentalDomainExistsUnitaryStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_BlockOneRightInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeBlockOneExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InvariantMeasureCompactCoverBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramOrbitCompactRepresentativeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainOfSubgroupFromCosetRepsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicAndBlockOneNondegenerateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ArithmeticUnitaryGroupDiscrete", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_WittExtensionGlobalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HaarFundamentalDomainExistsUnitaryStatement", "via": ["solution", "statement"]}
 {"parent": "jump_zero", "child": "BrownianMotion_StochasticIntegral_Jump_F000", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Automorphic_ArchWhittaker_d__smul_left_bcb47516a174", "child": "GroundTheory_AutomorphicForms_ArchimedeanWhittaker_Density", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Automorphic_ArchWhittaker_d__smul_left_bcb47516a174", "child": "GroundTheory_AutomorphicForms_ArchimedeanWhittaker_WronskianEqZeroOfModerate", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f8.Thm_Formalism_L2_AlgTh_xiEt
 -- name    : Formalism.L2.AlgTh.xiEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:41:06.637818+00:00
 -- url     : https://prove2.me/theorems/94f8b92f-fff2-5af5-be34-a77996eae19d

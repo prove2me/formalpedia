@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cb.Thm_GlobalTheory_HolDict_IntoCusp_rmul_flow
 -- name    : GlobalTheory.HolDict.IntoCusp.rmul_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:28.023463+00:00
 -- url     : https://prove2.me/theorems/8dcb383e-4042-5891-acda-75983a9fcf11

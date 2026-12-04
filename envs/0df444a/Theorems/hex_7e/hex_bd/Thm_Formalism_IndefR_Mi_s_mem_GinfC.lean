@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_bd.Thm_Formalism_IndefR_Mi_s_mem_GinfC
 -- name    : Formalism.IndefR.Mi.s_mem_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:46:49.112866+00:00
 -- url     : https://prove2.me/theorems/7ebd60fb-5d43-5d96-8151-7c1379f28be3

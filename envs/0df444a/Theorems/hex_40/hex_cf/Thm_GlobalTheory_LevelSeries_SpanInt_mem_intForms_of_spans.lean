@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cf.Thm_GlobalTheory_LevelSeries_SpanInt_mem_intForms_of_spans
 -- name    : GlobalTheory.LevelSeries.SpanInt.mem_intForms_of_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:30:36.464489+00:00
 -- url     : https://prove2.me/theorems/40cf9531-f132-5134-b959-67caf1edf215

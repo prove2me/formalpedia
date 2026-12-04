@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_GlobalTheory_ProlongConj_exists_smul_eq_of_isAbove
 -- name    : GlobalTheory.ProlongConj.exists_smul_eq_of_isAbove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:46.709814+00:00
 -- url     : https://prove2.me/theorems/8fbba452-c73a-5356-917a-e6959fb427b6

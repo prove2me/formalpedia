@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a0.Thm_GlobalTheory_T_adelic_iwasawa_cells_disjoint_off_finset
 -- name    : GlobalTheory.T.adelic_iwasawa_cells_disjoint_off_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:11.500496+00:00
 -- url     : https://prove2.me/theorems/22a026d5-e619-5629-87f3-54f17b99fb94

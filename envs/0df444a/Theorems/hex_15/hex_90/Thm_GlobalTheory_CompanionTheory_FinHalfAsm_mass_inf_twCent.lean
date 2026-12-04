@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_90.Thm_GlobalTheory_CompanionTheory_FinHalfAsm_mass_inf_twCent
 -- name    : GlobalTheory.CompanionTheory.FinHalfAsm.mass_inf_twCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:53.461037+00:00
 -- url     : https://prove2.me/theorems/15900f17-5092-51c7-8cdb-b7600a06f4c8

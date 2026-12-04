@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d0.Thm_GlobalTheory_KerT_PStd_inClosure_of
 -- name    : GlobalTheory.KerT.PStd.inClosure_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:13.347396+00:00
 -- url     : https://prove2.me/theorems/65d04079-8648-53f0-b5f7-ff9f9ede73db

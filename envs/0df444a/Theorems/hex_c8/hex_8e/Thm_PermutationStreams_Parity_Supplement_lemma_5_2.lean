@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8e.Thm_PermutationStreams_Parity_Supplement_lemma_5_2
 -- name    : PermutationStreams.Parity.Supplement.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:55:27.584342+00:00
 -- url     : https://prove2.me/theorems/c88eb400-8017-4c1e-add4-2a07a2640c56

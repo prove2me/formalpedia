@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_09.Thm_GlobalTheory_HolDictModel_plOf_tauE
 -- name    : GlobalTheory.HolDictModel.plOf_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:45.791132+00:00
 -- url     : https://prove2.me/theorems/b30905ad-ed16-59b5-a234-9027ee4b1c5e

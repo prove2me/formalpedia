@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bb.Thm_GroundTheory_Global_Elliptic_frobenius_at_primes_of_degree_one
 -- name    : GroundTheory.Global.Elliptic.frobenius_at_primes_of_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:59:37.178915+00:00
 -- url     : https://prove2.me/theorems/45bb8261-5301-58b9-8224-fd0bd1fc2232

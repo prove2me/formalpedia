@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4a.Thm_GlobalTheory_T_hermitianLineBundle_isNef_shift_of_nonneg
 -- name    : GlobalTheory.T.hermitianLineBundle_isNef_shift_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:23.899556+00:00
 -- url     : https://prove2.me/theorems/5f4acf56-6c27-528f-8acf-745083e5fa6d

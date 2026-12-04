@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_66.Thm_UpperTheory_V_Af_eventually_natCast_notMem
 -- name    : UpperTheory.V.Af.eventually_natCast_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:30.824474+00:00
 -- url     : https://prove2.me/theorems/c766d784-7251-524d-a440-ffe14b3eb890

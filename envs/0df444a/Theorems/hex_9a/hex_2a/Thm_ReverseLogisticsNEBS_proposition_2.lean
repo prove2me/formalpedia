@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2a.Thm_ReverseLogisticsNEBS_proposition_2
 -- name    : ReverseLogisticsNEBS.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:43.531742+00:00
 -- url     : https://prove2.me/theorems/9a2aa8de-bd36-44a9-b52d-4004625ea72e

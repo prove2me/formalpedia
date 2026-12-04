@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7a.Thm_P2M_ChowFormHeightComparison__CF_C_euc_injective_e8fad26a90e1
 -- name    : P2M_ChowFormHeightComparison__CF_C_euc_injective_e8fad26a90e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:51:10.245478+00:00
 -- url     : https://prove2.me/theorems/fa7aff39-74ad-5c4c-8bed-194d86667ed0

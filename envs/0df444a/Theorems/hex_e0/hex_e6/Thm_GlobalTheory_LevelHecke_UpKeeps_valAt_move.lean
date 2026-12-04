@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e6.Thm_GlobalTheory_LevelHecke_UpKeeps_valAt_move
 -- name    : GlobalTheory.LevelHecke.UpKeeps.valAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:09.56491+00:00
 -- url     : https://prove2.me/theorems/e0e6e300-b12f-5df1-9c4b-8e838ce17e09

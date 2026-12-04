@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5d.Thm_FunctorialResolution_EmbeddedResolution_eq_of_restrictIdeal_eq_of_iSup_eq_top
 -- name    : FunctorialResolution.EmbeddedResolution.eq_of_restrictIdeal_eq_of_iSup_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:42:59.959273+00:00
 -- url     : https://prove2.me/theorems/c65d7661-4a89-5c69-a450-966b06c28c32

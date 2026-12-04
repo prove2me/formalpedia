@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f2.Thm_GlobalTheory_IdeleNinety_finiteIdeles_normOne_eq_div_conj_with_congruence
 -- name    : GlobalTheory.IdeleNinety.finiteIdeles_normOne_eq_div_conj_with_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:06:11.108336+00:00
 -- url     : https://prove2.me/theorems/bef28b38-3e99-5835-a20f-e5bce3eeff5a

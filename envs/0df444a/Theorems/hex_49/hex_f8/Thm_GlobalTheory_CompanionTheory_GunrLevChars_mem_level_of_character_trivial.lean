@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f8.Thm_GlobalTheory_CompanionTheory_GunrLevChars_mem_level_of_character_trivial
 -- name    : GlobalTheory.CompanionTheory.GunrLevChars.mem_level_of_character_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:31.512026+00:00
 -- url     : https://prove2.me/theorems/49f81ef6-fe7b-5a47-876c-0940195eb65e

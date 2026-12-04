@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_de.Thm_GlobalTheory_GivenField_stepFn_mem
 -- name    : GlobalTheory.GivenField.stepFn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:22:56.750965+00:00
 -- url     : https://prove2.me/theorems/9cdec96e-e033-5ddb-b11a-6046c422e8e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c4.Thm_GlobalTheory_LFCompare_scalar_eq
 -- name    : GlobalTheory.LFCompare.scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:13.549633+00:00
 -- url     : https://prove2.me/theorems/9fc4be5f-f753-50ae-9675-29e004db232a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_89.Thm_Formalism_L2_Ker_kerStdLat
 -- name    : Formalism.L2.Ker.kerStdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:30:42.676794+00:00
 -- url     : https://prove2.me/theorems/9889e5a6-e1a6-558a-8272-a3bc1008ec80

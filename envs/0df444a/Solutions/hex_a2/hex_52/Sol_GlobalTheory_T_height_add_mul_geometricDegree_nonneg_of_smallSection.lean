@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.T.height_add_mul_geometricDegree_nonneg_of_smallSection
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-04T20:28:42.047621+00:00
+-- url     : https://prove2.me/submissions/8753a966-35c9-44eb-974c-74d0c51c1c72
+
+import Mathlib
+import Definitions.hex_29.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightAddMulGeometricDegreeNonnegOfSmallSection
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_3b.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightAddMulGeometricDegreeNonnegOfSmallSectionStatement
+import Theorems.hex_93.hex_91.Thm_GlobalTheory_Cartier_IsRegularFn_pow
+import Theorems.hex_61.hex_91.Thm_GlobalTheory_HSNef_height_add_mul_gdeg_nonneg_of_smallSec
+import Theorems.hex_c2.hex_4a.Thm_GlobalTheory_HermLB_Isometric_pow
+import Theorems.hex_32.hex_27.Thm_GlobalTheory_IsGenerated_pow
+import Theorems.hex_a9.hex_90.Thm_GlobalTheory_IsGradedMap_shift
+import Theorems.hex_b2.hex_71.Thm_GlobalTheory_IsHilbertPoly_shift
+import Theorems.hex_e9.hex_d1.Thm_P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254
+import Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
+import Theorems.hex_e7.hex_d0.Thm_P2M_UpperTheory_Reformulated_B_Qe3b_measurePreserving_swapPi__572dad87e320
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : GlobalTheory.Published.ArCalc → ∀ (k : Type) [CommRing k] (X : Scheme.{0}) [IsIntegral X] (p : X ⟶ Sp k) (D : ℕ), IsArithVar p D → 1 ≤ D → ∀ (C : HermLB p) (h : X → ℝ), C.SemiPos D → C.IsArithHeight h → (∀ z, z ≠ genericPoint X → 0 ≤ h z) → ∀ (m : ℕ) (u : ℝ), 0 < m → 0 ≤ u → (∃ s ∈ ((C.shift (fun _ => u) fun _ => rfl).pow m).smallSec, s ≠ 0) → 0 ≤ h (genericPoint X) + u * gdeg C D := by
+  first | exact @GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec | exact GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec | (intros; apply GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec <;> assumption)
+end _root_.GlobalTheory.T

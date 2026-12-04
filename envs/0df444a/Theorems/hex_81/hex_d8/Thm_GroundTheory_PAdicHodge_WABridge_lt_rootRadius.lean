@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d8.Thm_GroundTheory_PAdicHodge_WABridge_lt_rootRadius
 -- name    : GroundTheory.PAdicHodge.WABridge.lt_rootRadius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:15:23.427768+00:00
 -- url     : https://prove2.me/theorems/81d807a9-7f70-56d7-92a0-0090c2a04206

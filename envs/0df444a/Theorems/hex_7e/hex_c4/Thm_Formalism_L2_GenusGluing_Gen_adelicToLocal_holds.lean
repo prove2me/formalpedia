@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c4.Thm_Formalism_L2_GenusGluing_Gen_adelicToLocal_holds
 -- name    : Formalism.L2.GenusGluing.Gen.adelicToLocal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:01.978047+00:00
 -- url     : https://prove2.me/theorems/7ec48704-9839-523c-a7dd-01c325818926

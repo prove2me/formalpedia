@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_64.Thm_GlobalTheory_Pass_HfCharStep_main
 -- name    : GlobalTheory.Pass.HfCharStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:26:56.472983+00:00
 -- url     : https://prove2.me/theorems/f464bf81-1dbc-50e8-93e4-74359548aeb7

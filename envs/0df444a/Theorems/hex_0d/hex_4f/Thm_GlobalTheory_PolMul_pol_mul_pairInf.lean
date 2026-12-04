@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4f.Thm_GlobalTheory_PolMul_pol_mul_pairInf
 -- name    : GlobalTheory.PolMul.pol_mul_pairInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:21:21.848314+00:00
 -- url     : https://prove2.me/theorems/0d4f3b4d-76ca-5244-ae7e-283f607eafe0

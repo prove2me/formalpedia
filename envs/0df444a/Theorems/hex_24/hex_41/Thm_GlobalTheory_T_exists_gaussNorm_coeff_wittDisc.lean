@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_41.Thm_GlobalTheory_T_exists_gaussNorm_coeff_wittDisc
 -- name    : GlobalTheory.T.exists_gaussNorm_coeff_wittDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:50.350002+00:00
 -- url     : https://prove2.me/theorems/244111b0-4c81-54f9-9d0d-597f27737915

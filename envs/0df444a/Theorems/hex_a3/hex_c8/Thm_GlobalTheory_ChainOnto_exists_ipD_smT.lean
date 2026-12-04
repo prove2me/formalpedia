@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c8.Thm_GlobalTheory_ChainOnto_exists_ipD_smT
 -- name    : GlobalTheory.ChainOnto.exists_ipD_smT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:59.891649+00:00
 -- url     : https://prove2.me/theorems/a3c81ad0-a852-52f9-99cc-ca4cc3fc78d1

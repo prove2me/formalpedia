@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3b.Thm_GlobalTheory_SympChangeGen_upM_eq
 -- name    : GlobalTheory.SympChangeGen.upM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:54.055589+00:00
 -- url     : https://prove2.me/theorems/363bca59-9558-5900-95b2-75f94534c37c

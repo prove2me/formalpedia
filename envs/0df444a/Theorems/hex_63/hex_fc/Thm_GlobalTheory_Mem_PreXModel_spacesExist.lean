@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fc.Thm_GlobalTheory_Mem_PreXModel_spacesExist
 -- name    : GlobalTheory.Mem.PreXModel.spacesExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:08.35734+00:00
 -- url     : https://prove2.me/theorems/63fc3b1e-befa-524b-ad89-793058df6c23

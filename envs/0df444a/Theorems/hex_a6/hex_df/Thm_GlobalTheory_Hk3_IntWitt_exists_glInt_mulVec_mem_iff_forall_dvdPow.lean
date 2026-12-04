@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_df.Thm_GlobalTheory_Hk3_IntWitt_exists_glInt_mulVec_mem_iff_forall_dvdPow
 -- name    : GlobalTheory.Hk3.IntWitt.exists_glInt_mulVec_mem_iff_forall_dvdPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:48.349487+00:00
 -- url     : https://prove2.me/theorems/a6df76a9-a5e7-514e-9682-56a74e0f26f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d9.Thm_Formalism_MainNotions_BridgeCS3dBOW_besselOfW_holds
 -- name    : Formalism.MainNotions.BridgeCS3dBOW.besselOfW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:42:38.951483+00:00
 -- url     : https://prove2.me/theorems/a1d94b34-73d6-5381-b5fa-5f569deb2526

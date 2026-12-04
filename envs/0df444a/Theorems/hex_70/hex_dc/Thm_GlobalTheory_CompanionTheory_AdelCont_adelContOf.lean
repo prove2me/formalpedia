@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dc.Thm_GlobalTheory_CompanionTheory_AdelCont_adelContOf
 -- name    : GlobalTheory.CompanionTheory.AdelCont.adelContOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:35:56.893992+00:00
 -- url     : https://prove2.me/theorems/70dc4967-c3e5-50f9-baa0-8044465a5c48

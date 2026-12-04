@@ -27033,18 +27033,18 @@
 {"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.mass_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GluingImageCardPowLeDefectGroupCardStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFrameClassesTotalWeightLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMassEqSumFrameClassesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianTermCountFrameClassLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.MassGlue.mass_le_and_finite", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.sumCls_le", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.sumCls_le", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HL.MassGlue.sumCls_le", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
@@ -54458,18 +54458,18 @@
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.isLocalRing_tensor", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteDvrTorusExtensionSpecialFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSmoothTorusQuotientOfGoodOpenCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SemiabelianTorusAfterSeparable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsMonHomIffOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ESecCompOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsMemCommonChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsPullbackKernelBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InsepDescent.nonempty_torusExtension", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusStableOfSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.stable_basicOpen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatQuotientIsoOfSameKernel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.stable_basicOpen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomOfFlatQuotientOfAffineKernel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InsepDescent.stable_basicOpen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SplitTorusHomProperTrivialLocal", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d6.Thm_GlobalTheory_GramParity_gram_parity_gen
 -- name    : GlobalTheory.GramParity.gram_parity_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:38:34.156197+00:00
 -- url     : https://prove2.me/theorems/e0d6ea98-b346-5a1c-8fc0-94eb7c803dc7

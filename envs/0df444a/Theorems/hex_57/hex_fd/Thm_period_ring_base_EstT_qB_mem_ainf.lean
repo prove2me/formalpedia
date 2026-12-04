@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fd.Thm_period_ring_base_EstT_qB_mem_ainf
 -- name    : period_ring_base.EstT.qB_mem_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:52.142592+00:00
 -- url     : https://prove2.me/theorems/57fd5544-f36b-5f91-9f3b-f9a47f158286

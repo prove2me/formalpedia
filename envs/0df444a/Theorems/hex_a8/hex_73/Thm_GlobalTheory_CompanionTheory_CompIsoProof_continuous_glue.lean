@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_73.Thm_GlobalTheory_CompanionTheory_CompIsoProof_continuous_glue
 -- name    : GlobalTheory.CompanionTheory.CompIsoProof.continuous_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:38:00.366971+00:00
 -- url     : https://prove2.me/theorems/a8734906-4ea3-5feb-89d2-da1825e1fa6a

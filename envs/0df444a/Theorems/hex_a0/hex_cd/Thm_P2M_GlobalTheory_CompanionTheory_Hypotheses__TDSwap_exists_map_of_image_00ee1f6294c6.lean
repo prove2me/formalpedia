@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_of_image_00ee1f6294c6
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_of_image_00ee1f6294c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:16:26.663674+00:00
 -- url     : https://prove2.me/theorems/a0cd3e9e-1841-519c-a95c-645940e89535

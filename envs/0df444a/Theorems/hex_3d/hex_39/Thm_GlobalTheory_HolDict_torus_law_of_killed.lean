@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_39.Thm_GlobalTheory_HolDict_torus_law_of_killed
 -- name    : GlobalTheory.HolDict.torus_law_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:22:58.628898+00:00
 -- url     : https://prove2.me/theorems/3d3927d7-7893-5d87-a0d3-56d0f862159a

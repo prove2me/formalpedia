@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_87.Thm_FunctorialResolution_EmbeddedResolution_restrictIdeal_strictTransform_preimage
 -- name    : FunctorialResolution.EmbeddedResolution.restrictIdeal_strictTransform_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:51.462555+00:00
 -- url     : https://prove2.me/theorems/0987e90d-ad01-5697-98d0-f4f266c95e1a

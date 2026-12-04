@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_24.Thm_GlobalTheory_CartanPt_four_right
 -- name    : GlobalTheory.CartanPt.four_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:24.525481+00:00
 -- url     : https://prove2.me/theorems/2f24c428-48c1-5243-8058-37c17366139e

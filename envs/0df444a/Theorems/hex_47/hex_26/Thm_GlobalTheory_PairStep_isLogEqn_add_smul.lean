@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_GlobalTheory_PairStep_isLogEqn_add_smul
 -- name    : GlobalTheory.PairStep.isLogEqn_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:00.954258+00:00
 -- url     : https://prove2.me/theorems/4726de38-ad1d-5586-a9e1-e0582ee8bdad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4b.Thm_GlobalTheory_T_integral_unimodular_completion
 -- name    : GlobalTheory.T.integral_unimodular_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:54:48.306994+00:00
 -- url     : https://prove2.me/theorems/754bbaec-9e0f-5154-a27d-2c3e68603949

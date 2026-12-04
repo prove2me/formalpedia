@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_74.Thm_GlobalTheory_CompanionTheory_OrbInv_twConj_ratGL
 -- name    : GlobalTheory.CompanionTheory.OrbInv.twConj_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:37:57.365477+00:00
 -- url     : https://prove2.me/theorems/7d7453e3-b7ce-5104-818f-42edd9f5777f

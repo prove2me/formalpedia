@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3e.Thm_GlobalTheory_HeightCounting_FormsStep_goodTwistSideForms_le_span_goodLiftForms
 -- name    : GlobalTheory.HeightCounting.FormsStep.goodTwistSideForms_le_span_goodLiftForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:57:13.22792+00:00
 -- url     : https://prove2.me/theorems/b63ecae3-3879-5bc1-80dd-c072d40133fc

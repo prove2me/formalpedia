@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4c.Thm_GlobalTheory_HoweR_SecondQuad_qop_mem_coinv
 -- name    : GlobalTheory.HoweR.SecondQuad.qop_mem_coinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:53:34.082261+00:00
 -- url     : https://prove2.me/theorems/b74ccda7-a52c-5f4a-863f-6fce0a655bb0

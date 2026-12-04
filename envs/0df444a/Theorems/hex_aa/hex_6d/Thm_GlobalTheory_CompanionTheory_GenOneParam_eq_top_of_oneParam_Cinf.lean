@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6d.Thm_GlobalTheory_CompanionTheory_GenOneParam_eq_top_of_oneParam_Cinf
 -- name    : GlobalTheory.CompanionTheory.GenOneParam.eq_top_of_oneParam_Cinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:42:27.920051+00:00
 -- url     : https://prove2.me/theorems/aa6da139-6dcd-5f38-8ead-5411eb5aa424

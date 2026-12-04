@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8b.Thm_period_ring_base_base_th_zero
 -- name    : period_ring_base.base_th_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:56.598121+00:00
 -- url     : https://prove2.me/theorems/0c8b6a83-446e-5b83-9e2f-1689cb7f554b

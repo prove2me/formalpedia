@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a3.Thm_GlobalTheory_IwArchMin_iwasawa_minPar
 -- name    : GlobalTheory.IwArchMin.iwasawa_minPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:03:09.478655+00:00
 -- url     : https://prove2.me/theorems/63a3748d-dce8-5a6c-ac25-61d59cfba597

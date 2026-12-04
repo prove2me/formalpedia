@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_53.Thm_GlobalTheory_CompanionTheory_NormPoly_polEq
 -- name    : GlobalTheory.CompanionTheory.NormPoly.polEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:38:28.421646+00:00
 -- url     : https://prove2.me/theorems/aa53e7a4-fe31-55b4-9547-92acebe569b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_48.Thm_GlobalTheory_SWQ_FinAnnih_ext_evalV
 -- name    : GlobalTheory.SWQ.FinAnnih.ext_evalV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:16.588118+00:00
 -- url     : https://prove2.me/theorems/81484cd8-d818-56ff-bccf-530e0c699192

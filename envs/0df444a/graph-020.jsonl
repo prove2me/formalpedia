@@ -28879,7 +28879,7 @@
 {"parent": "LpBallVI.Affine.lemma_4_10", "child": "LpBallVI_Affine_Construction", "via": ["statement"]}
 {"parent": "LpBallVI.Affine.lemma_4_11", "child": "CEPolytopeHard_PPADHard", "via": ["statement"]}
 {"parent": "LpBallVI.Affine.lemma_4_11", "child": "LpBallVI_Affine_LinVI", "via": ["statement"]}
-{"parent": "LpBallVI.Affine.lemma_4_3", "child": "LpBallVI_Affine_Sigma", "via": ["statement"]}
+{"parent": "LpBallVI.Affine.lemma_4_3", "child": "LpBallVI_Affine_Sigma", "via": ["solution", "statement"]}
 {"parent": "LpBallVI.Affine.lemma_4_4", "child": "LpBallVI_Affine_Sigma", "via": ["statement"]}
 {"parent": "LpBallVI.Affine.lemma_4_6", "child": "LpBallVI_Affine_WeightedApprox", "via": ["statement"]}
 {"parent": "LpBallVI.Affine.lemma_4_7", "child": "LpBallVI_Affine_WeightedApprox", "via": ["statement"]}
@@ -30524,7 +30524,7 @@
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_11", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_2", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
-{"parent": "MCAListDecoding.PowersGenerator.lemma_4_3", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
+{"parent": "MCAListDecoding.PowersGenerator.lemma_4_3", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["solution", "statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_5", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_5", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_6", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}

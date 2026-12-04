@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_GlobalTheory_LatStabAct_mulVec_pure_mem
 -- name    : GlobalTheory.LatStabAct.mulVec_pure_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:18.219479+00:00
 -- url     : https://prove2.me/theorems/cdbe437b-6699-54ae-b158-45c625bdbe97

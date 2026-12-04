@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_84.Thm_GlobalTheory_IndexCount_cong_of_resMat_eq
 -- name    : GlobalTheory.IndexCount.cong_of_resMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:54.132093+00:00
 -- url     : https://prove2.me/theorems/7b8481b0-7fe7-5357-9f07-1bce154f2a7b

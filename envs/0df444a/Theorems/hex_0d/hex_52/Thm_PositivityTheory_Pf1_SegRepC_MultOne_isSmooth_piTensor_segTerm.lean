@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_PositivityTheory_Pf1_SegRepC_MultOne_isSmooth_piTensor_segTerm
 -- name    : PositivityTheory.Pf1.SegRepC.MultOne.isSmooth_piTensor_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:24.491314+00:00
 -- url     : https://prove2.me/theorems/0d52a4b3-ec1c-5cad-a2c6-98f4680a251c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_03.Thm_GlobalTheory_DerClosedSmooth_smooth_of_closed
 -- name    : GlobalTheory.DerClosedSmooth.smooth_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:53.007354+00:00
 -- url     : https://prove2.me/theorems/ed0361be-9fa5-5888-836c-947a657c99c9

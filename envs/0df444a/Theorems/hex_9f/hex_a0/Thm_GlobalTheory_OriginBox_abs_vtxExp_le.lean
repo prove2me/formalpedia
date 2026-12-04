@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a0.Thm_GlobalTheory_OriginBox_abs_vtxExp_le
 -- name    : GlobalTheory.OriginBox.abs_vtxExp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:33.21857+00:00
 -- url     : https://prove2.me/theorems/9fa0f63d-0510-5ada-87a8-c76ce542906e

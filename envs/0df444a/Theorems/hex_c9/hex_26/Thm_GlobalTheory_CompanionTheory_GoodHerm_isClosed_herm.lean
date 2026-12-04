@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_26.Thm_GlobalTheory_CompanionTheory_GoodHerm_isClosed_herm
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.isClosed_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:11:35.261987+00:00
 -- url     : https://prove2.me/theorems/c9262cdd-6255-56d1-a19b-a556e20bdb89

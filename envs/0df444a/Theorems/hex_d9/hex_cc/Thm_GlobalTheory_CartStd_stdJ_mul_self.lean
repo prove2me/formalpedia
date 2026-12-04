@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_cc.Thm_GlobalTheory_CartStd_stdJ_mul_self
 -- name    : GlobalTheory.CartStd.stdJ_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:42.044413+00:00
 -- url     : https://prove2.me/theorems/d9cc6e5b-2186-5672-b682-0b0787b2a469

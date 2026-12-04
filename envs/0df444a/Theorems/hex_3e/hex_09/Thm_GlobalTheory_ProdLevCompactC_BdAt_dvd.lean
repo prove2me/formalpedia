@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_09.Thm_GlobalTheory_ProdLevCompactC_BdAt_dvd
 -- name    : GlobalTheory.ProdLevCompactC.BdAt.dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:59.942204+00:00
 -- url     : https://prove2.me/theorems/3e09ad1a-0d58-5c5f-91d4-a5aa7b35d92c

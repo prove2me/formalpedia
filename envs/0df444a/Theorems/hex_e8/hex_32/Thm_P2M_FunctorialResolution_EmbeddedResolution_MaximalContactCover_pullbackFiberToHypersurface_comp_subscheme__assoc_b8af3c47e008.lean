@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_32.Thm_P2M_FunctorialResolution_EmbeddedResolution_MaximalContactCover_pullbackFiberToHypersurface_comp_subscheme__assoc_b8af3c47e008
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_MaximalContactCover_pullbackFiberToHypersurface_comp_subscheme__assoc_b8af3c47e008
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:50.336518+00:00
 -- url     : https://prove2.me/theorems/e8323b63-c085-5d3d-9cb2-92c709653039

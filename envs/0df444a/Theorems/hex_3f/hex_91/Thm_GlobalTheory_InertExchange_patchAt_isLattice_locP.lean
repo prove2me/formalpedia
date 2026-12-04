@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_91.Thm_GlobalTheory_InertExchange_patchAt_isLattice_locP
 -- name    : GlobalTheory.InertExchange.patchAt_isLattice_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:50.468812+00:00
 -- url     : https://prove2.me/theorems/3f9195a0-31bb-5f35-914f-9274203b320b

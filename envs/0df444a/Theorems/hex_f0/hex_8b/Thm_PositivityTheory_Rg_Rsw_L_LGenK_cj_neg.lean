@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8b.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cj_neg
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cj_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:00.055068+00:00
 -- url     : https://prove2.me/theorems/f08b8ddd-d586-5d08-831c-91daca1f3e21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a6.Thm_GlobalTheory_T_thetaSection_norm_and_hermitianForm_indep_uniformisation
 -- name    : GlobalTheory.T.thetaSection_norm_and_hermitianForm_indep_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T22:48:15.254051+00:00
 -- url     : https://prove2.me/theorems/b5a63ef4-c26b-56b5-ae89-d2106e120c75

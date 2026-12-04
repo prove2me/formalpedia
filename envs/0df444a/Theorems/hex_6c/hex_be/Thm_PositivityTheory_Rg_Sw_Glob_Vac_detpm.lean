@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_be.Thm_PositivityTheory_Rg_Sw_Glob_Vac_detpm
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.detpm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:59.801484+00:00
 -- url     : https://prove2.me/theorems/6cbe62f7-542c-53b0-93eb-9e86f1e16f67

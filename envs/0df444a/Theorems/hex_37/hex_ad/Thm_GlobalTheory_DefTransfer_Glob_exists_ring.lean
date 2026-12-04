@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ad.Thm_GlobalTheory_DefTransfer_Glob_exists_ring
 -- name    : GlobalTheory.DefTransfer.Glob.exists_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:43.727058+00:00
 -- url     : https://prove2.me/theorems/37adb304-97bb-5f15-9a86-92e623ffc1d7

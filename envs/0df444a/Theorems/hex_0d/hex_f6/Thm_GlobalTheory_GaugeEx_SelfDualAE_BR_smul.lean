@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_GlobalTheory_GaugeEx_SelfDualAE_BR_smul
 -- name    : GlobalTheory.GaugeEx.SelfDualAE.BR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:43:52.921922+00:00
 -- url     : https://prove2.me/theorems/0df6e0dd-e2b5-5365-bbe3-3d93cac02c34

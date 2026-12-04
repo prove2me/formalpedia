@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_55.Thm_GlobalTheory_T_frame_coordinates_action_of_identity_off_place
 -- name    : GlobalTheory.T.frame_coordinates_action_of_identity_off_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:16:10.464268+00:00
 -- url     : https://prove2.me/theorems/a35573ac-637d-5ed7-881a-0447c0770d30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_be.Thm_PositivityTheory_SiegelWeilFormula_Ald_frame_of
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.frame_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:15:01.617008+00:00
 -- url     : https://prove2.me/theorems/34bee269-3ed2-5553-944f-9f1197028e0a

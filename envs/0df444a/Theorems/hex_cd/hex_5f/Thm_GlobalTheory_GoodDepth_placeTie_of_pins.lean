@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5f.Thm_GlobalTheory_GoodDepth_placeTie_of_pins
 -- name    : GlobalTheory.GoodDepth.placeTie_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:52.250765+00:00
 -- url     : https://prove2.me/theorems/cd5f4553-5a6f-5dab-9bd2-d8f06ec31cda

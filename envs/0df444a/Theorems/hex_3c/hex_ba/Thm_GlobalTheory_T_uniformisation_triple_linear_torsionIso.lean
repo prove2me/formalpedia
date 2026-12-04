@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ba.Thm_GlobalTheory_T_uniformisation_triple_linear_torsionIso
 -- name    : GlobalTheory.T.uniformisation_triple_linear_torsionIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:59.214967+00:00
 -- url     : https://prove2.me/theorems/3cbae42e-ba6c-56e0-be16-3b9cf7f49e2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_dd.Thm_GlobalTheory_FullRankCoinv_mem_augRk_of_fibre_eq_zero
 -- name    : GlobalTheory.FullRankCoinv.mem_augRk_of_fibre_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:26:30.616801+00:00
 -- url     : https://prove2.me/theorems/f4dd4aee-e014-5a8a-9ff7-06f61fee6efb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d6.Thm_GlobalTheory_HatNF_MulRelActual_commute_of_ptAdj
 -- name    : GlobalTheory.HatNF.MulRelActual.commute_of_ptAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:33.482857+00:00
 -- url     : https://prove2.me/theorems/85d61206-d87a-57f7-936f-bb4b2f080dab

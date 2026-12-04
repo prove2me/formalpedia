@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3e.Thm_GlobalTheory_KFixIrr_TensProj_homogeneousComponent_mem_chiOne
 -- name    : GlobalTheory.KFixIrr.TensProj.homogeneousComponent_mem_chiOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:01.200027+00:00
 -- url     : https://prove2.me/theorems/1b3ee607-7eb0-5a48-9a81-41521464b6dd

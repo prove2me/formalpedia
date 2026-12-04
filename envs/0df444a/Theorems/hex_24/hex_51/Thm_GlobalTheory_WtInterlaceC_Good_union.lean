@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_51.Thm_GlobalTheory_WtInterlaceC_Good_union
 -- name    : GlobalTheory.WtInterlaceC.Good.union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:32:42.269484+00:00
 -- url     : https://prove2.me/theorems/24514774-fbaf-556c-b98d-6c6a5ac0aacd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8f.Thm_GlobalTheory_SquareAgree_IsOver_theta_eq_A
 -- name    : GlobalTheory.SquareAgree.IsOver.theta_eq_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:36.017672+00:00
 -- url     : https://prove2.me/theorems/918f66c6-489f-5387-b4e8-383e2f1f7e20

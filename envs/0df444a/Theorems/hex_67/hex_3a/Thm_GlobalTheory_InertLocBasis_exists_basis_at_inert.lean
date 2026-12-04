@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3a.Thm_GlobalTheory_InertLocBasis_exists_basis_at_inert
 -- name    : GlobalTheory.InertLocBasis.exists_basis_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:51:25.105023+00:00
 -- url     : https://prove2.me/theorems/673a6763-e998-5f2b-9385-42582196e373

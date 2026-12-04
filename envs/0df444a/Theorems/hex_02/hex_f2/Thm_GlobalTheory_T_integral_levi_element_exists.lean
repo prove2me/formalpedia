@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f2.Thm_GlobalTheory_T_integral_levi_element_exists
 -- name    : GlobalTheory.T.integral_levi_element_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:47:30.924682+00:00
 -- url     : https://prove2.me/theorems/02f2c2f3-0662-522e-9c7d-65dedcffb01a

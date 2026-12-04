@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_32.Thm_GlobalTheory_ConjModelTr_exists_conjModelTr
 -- name    : GlobalTheory.ConjModelTr.exists_conjModelTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:53.05538+00:00
 -- url     : https://prove2.me/theorems/3e3294f9-8245-5ea6-9c56-3711f5ca4ef1

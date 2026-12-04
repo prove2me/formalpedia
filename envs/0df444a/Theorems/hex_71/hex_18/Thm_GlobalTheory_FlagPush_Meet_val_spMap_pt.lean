@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_18.Thm_GlobalTheory_FlagPush_Meet_val_spMap_pt
 -- name    : GlobalTheory.FlagPush.Meet.val_spMap_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:30.597381+00:00
 -- url     : https://prove2.me/theorems/71184fbd-7a13-5082-b31e-44285075fce4

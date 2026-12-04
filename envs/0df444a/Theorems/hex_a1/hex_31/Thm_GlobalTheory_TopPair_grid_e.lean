@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_31.Thm_GlobalTheory_TopPair_grid_e
 -- name    : GlobalTheory.TopPair.grid_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:18.773926+00:00
 -- url     : https://prove2.me/theorems/a131e862-3f66-512b-ab7e-d6fd53d8d175

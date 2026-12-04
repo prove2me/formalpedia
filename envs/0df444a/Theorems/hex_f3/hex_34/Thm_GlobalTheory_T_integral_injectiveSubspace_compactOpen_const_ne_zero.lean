@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_34.Thm_GlobalTheory_T_integral_injectiveSubspace_compactOpen_const_ne_zero
 -- name    : GlobalTheory.T.integral_injectiveSubspace_compactOpen_const_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:18.935526+00:00
 -- url     : https://prove2.me/theorems/f334d89e-5911-5ffb-ac46-c9b53a19c1d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7c.Thm_GlobalTheory_FockJetOrigin_fockIn_gauss_zero
 -- name    : GlobalTheory.FockJetOrigin.fockIn_gauss_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:51:59.656146+00:00
 -- url     : https://prove2.me/theorems/da7c579b-cbc3-547c-9c54-fa8d14cb1369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_82.Thm_GlobalTheory_KapLevel_kset_stab
 -- name    : GlobalTheory.KapLevel.kset_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:09:22.72502+00:00
 -- url     : https://prove2.me/theorems/9d82ffc3-074a-557b-b8b2-f9d329cb1a26

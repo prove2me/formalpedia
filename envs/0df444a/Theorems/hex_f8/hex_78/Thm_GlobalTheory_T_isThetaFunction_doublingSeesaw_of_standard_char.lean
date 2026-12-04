@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_78.Thm_GlobalTheory_T_isThetaFunction_doublingSeesaw_of_standard_char
 -- name    : GlobalTheory.T.isThetaFunction_doublingSeesaw_of_standard_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:00:26.661893+00:00
 -- url     : https://prove2.me/theorems/f8781a41-d5c9-5aab-9b37-76bffe86716e

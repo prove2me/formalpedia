@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ac.Thm_GlobalTheory_Mem_Col2_Lv_reGL_rfl_map
 -- name    : GlobalTheory.Mem.Col2.Lv.reGL_rfl_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:34.122379+00:00
 -- url     : https://prove2.me/theorems/a3ac73d5-54f3-5e81-b7c1-480fe254f83f

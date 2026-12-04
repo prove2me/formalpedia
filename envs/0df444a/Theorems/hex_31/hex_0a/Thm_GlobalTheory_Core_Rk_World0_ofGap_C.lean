@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0a.Thm_GlobalTheory_Core_Rk_World0_ofGap_C
 -- name    : GlobalTheory.Core.Rk.World0.ofGap_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:34:05.950741+00:00
 -- url     : https://prove2.me/theorems/310a8416-5247-5ed8-aec5-ab3e51abe7f3

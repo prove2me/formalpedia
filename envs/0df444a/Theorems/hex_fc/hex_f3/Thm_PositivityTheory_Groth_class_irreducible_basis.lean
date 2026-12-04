@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f3.Thm_PositivityTheory_Groth_class_irreducible_basis
 -- name    : PositivityTheory.Groth.class_irreducible_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:55.574763+00:00
 -- url     : https://prove2.me/theorems/fcf324e7-82d5-504f-990f-d19f69b44a50

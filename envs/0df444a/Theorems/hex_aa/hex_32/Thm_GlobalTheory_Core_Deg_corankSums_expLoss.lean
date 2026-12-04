@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_32.Thm_GlobalTheory_Core_Deg_corankSums_expLoss
 -- name    : GlobalTheory.Core.Deg.corankSums_expLoss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:16.264589+00:00
 -- url     : https://prove2.me/theorems/aa32431f-2574-53b5-80e2-59bc08d23e01

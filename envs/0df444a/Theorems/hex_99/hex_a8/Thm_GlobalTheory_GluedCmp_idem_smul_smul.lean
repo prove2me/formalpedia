@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a8.Thm_GlobalTheory_GluedCmp_idem_smul_smul
 -- name    : GlobalTheory.GluedCmp.idem_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:38.680671+00:00
 -- url     : https://prove2.me/theorems/99a8fbcc-1d03-5a6f-8dc8-2f350d8848d1

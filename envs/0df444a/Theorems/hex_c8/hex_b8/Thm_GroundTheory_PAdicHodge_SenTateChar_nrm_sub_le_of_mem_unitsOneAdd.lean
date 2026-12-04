@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b8.Thm_GroundTheory_PAdicHodge_SenTateChar_nrm_sub_le_of_mem_unitsOneAdd
 -- name    : GroundTheory.PAdicHodge.SenTateChar.nrm_sub_le_of_mem_unitsOneAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:37:43.009356+00:00
 -- url     : https://prove2.me/theorems/c8b82891-e34b-566e-8c48-472eb5512d63

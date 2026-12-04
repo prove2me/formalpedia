@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_de.Thm_GlobalTheory_CuspAE_constTermOn_convR
 -- name    : GlobalTheory.CuspAE.constTermOn_convR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:34.412168+00:00
 -- url     : https://prove2.me/theorems/4dde9d50-7f3f-5b41-9a10-caa91b29bd9c

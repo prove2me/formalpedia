@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_06.Thm_GlobalTheory_T_parabolicProduct_hasFiniteLength_GL
 -- name    : GlobalTheory.T.parabolicProduct_hasFiniteLength_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:35:26.021334+00:00
 -- url     : https://prove2.me/theorems/c6066da1-2db1-589b-b112-6593c26ad7db

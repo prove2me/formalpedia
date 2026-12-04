@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_GlobalTheory_CompRatModel_not_actsBy_neg
 -- name    : GlobalTheory.CompRatModel.not_actsBy_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:53:39.46957+00:00
 -- url     : https://prove2.me/theorems/18424f1c-50f5-5423-b5c9-8c45602423f1

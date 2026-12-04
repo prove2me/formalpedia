@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_Mem_Isom_IsoMat_mat_kap_sub
 -- name    : GlobalTheory.Mem.Isom.IsoMat.mat_kap_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:27.31348+00:00
 -- url     : https://prove2.me/theorems/0895e2f3-6ea9-5fef-a567-6b8b36b83e11

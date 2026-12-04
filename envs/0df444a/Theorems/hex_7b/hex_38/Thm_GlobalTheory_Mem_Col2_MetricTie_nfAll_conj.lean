@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_38.Thm_GlobalTheory_Mem_Col2_MetricTie_nfAll_conj
 -- name    : GlobalTheory.Mem.Col2.MetricTie.nfAll_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:40:20.147658+00:00
 -- url     : https://prove2.me/theorems/7b38a31e-c24f-555e-836c-41d7e98cb98c

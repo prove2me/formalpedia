@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ea.Thm_GlobalTheory_RestrSchA_restrS_apply
 -- name    : GlobalTheory.RestrSchA.restrS_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:03.024913+00:00
 -- url     : https://prove2.me/theorems/84ea62d4-967d-5f2e-b73f-553046af50bb

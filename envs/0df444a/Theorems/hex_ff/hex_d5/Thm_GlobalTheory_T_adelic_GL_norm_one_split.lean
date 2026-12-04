@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d5.Thm_GlobalTheory_T_adelic_GL_norm_one_split
 -- name    : GlobalTheory.T.adelic_GL_norm_one_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:13:29.306182+00:00
 -- url     : https://prove2.me/theorems/ffd5ac2d-20a8-5a4f-acab-f2075998d4c8

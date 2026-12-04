@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f6.Thm_GlobalTheory_CompanionTheory_CuspTransfer_exists_lattice_smul_mem_splitFd
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.exists_lattice_smul_mem_splitFd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:15:39.452848+00:00
 -- url     : https://prove2.me/theorems/cbf64414-38cb-5bf7-bba5-b52577042ec4

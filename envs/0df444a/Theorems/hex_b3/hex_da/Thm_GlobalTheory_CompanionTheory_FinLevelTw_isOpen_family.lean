@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_da.Thm_GlobalTheory_CompanionTheory_FinLevelTw_isOpen_family
 -- name    : GlobalTheory.CompanionTheory.FinLevelTw.isOpen_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:33:40.186682+00:00
 -- url     : https://prove2.me/theorems/b3da7a59-2f98-51b0-bc4a-84bed104f058

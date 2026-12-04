@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dc.Thm_GlobalTheory_T_twistPlaceChainStepDatum_mul_conj_eq_indicator
 -- name    : GlobalTheory.T.twistPlaceChainStepDatum_mul_conj_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:11.472281+00:00
 -- url     : https://prove2.me/theorems/dbdc3164-d221-5510-88d4-7dcad77d33e9

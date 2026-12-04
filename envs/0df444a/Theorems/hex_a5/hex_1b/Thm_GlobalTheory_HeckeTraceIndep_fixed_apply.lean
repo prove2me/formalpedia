@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1b.Thm_GlobalTheory_HeckeTraceIndep_fixed_apply
 -- name    : GlobalTheory.HeckeTraceIndep.fixed_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:33:58.765754+00:00
 -- url     : https://prove2.me/theorems/a51b93fc-9450-5add-9a24-8e57c52f056a

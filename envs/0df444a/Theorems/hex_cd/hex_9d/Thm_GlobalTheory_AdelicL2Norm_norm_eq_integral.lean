@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_AdelicL2Norm_norm_eq_integral
 -- name    : GlobalTheory.AdelicL2Norm.norm_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:20.098592+00:00
 -- url     : https://prove2.me/theorems/cd9d3ed0-c3e6-5a35-a0f9-e893d9aa4d4e

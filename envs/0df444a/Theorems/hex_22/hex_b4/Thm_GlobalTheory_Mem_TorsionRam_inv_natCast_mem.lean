@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b4.Thm_GlobalTheory_Mem_TorsionRam_inv_natCast_mem
 -- name    : GlobalTheory.Mem.TorsionRam.inv_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:17.380001+00:00
 -- url     : https://prove2.me/theorems/22b4f132-cfe6-5676-8956-10788be5b20b

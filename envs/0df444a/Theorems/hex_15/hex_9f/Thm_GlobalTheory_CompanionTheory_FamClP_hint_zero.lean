@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9f.Thm_GlobalTheory_CompanionTheory_FamClP_hint_zero
 -- name    : GlobalTheory.CompanionTheory.FamClP.hint_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:09:12.589826+00:00
 -- url     : https://prove2.me/theorems/159fa322-4132-5c39-98ed-94902e20ae89

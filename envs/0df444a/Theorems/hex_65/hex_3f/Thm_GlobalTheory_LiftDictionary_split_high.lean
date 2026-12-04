@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3f.Thm_GlobalTheory_LiftDictionary_split_high
 -- name    : GlobalTheory.LiftDictionary.split_high
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:26:21.299504+00:00
 -- url     : https://prove2.me/theorems/653f6d24-d26f-52db-bb49-a7946492bf5f

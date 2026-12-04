@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_55.Thm_GlobalTheory_KeyRel_xsp_map_of_tri
 -- name    : GlobalTheory.KeyRel.xsp_map_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:19:16.849674+00:00
 -- url     : https://prove2.me/theorems/195500f9-dc20-54f5-a381-d014ce1c3d47

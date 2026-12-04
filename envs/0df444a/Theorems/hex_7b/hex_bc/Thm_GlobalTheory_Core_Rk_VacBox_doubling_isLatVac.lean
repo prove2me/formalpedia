@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bc.Thm_GlobalTheory_Core_Rk_VacBox_doubling_isLatVac
 -- name    : GlobalTheory.Core.Rk.VacBox.doubling_isLatVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:31:17.818563+00:00
 -- url     : https://prove2.me/theorems/7bbc9216-c7ca-5081-b655-307b8434dc52

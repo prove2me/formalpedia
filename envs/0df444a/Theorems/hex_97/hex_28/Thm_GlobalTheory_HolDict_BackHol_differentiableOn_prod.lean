@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_28.Thm_GlobalTheory_HolDict_BackHol_differentiableOn_prod
 -- name    : GlobalTheory.HolDict.BackHol.differentiableOn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:37:19.453186+00:00
 -- url     : https://prove2.me/theorems/9728387d-b831-5841-a9cd-4af36a846406

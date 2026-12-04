@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e1.Thm_GlobalTheory_LeviCut_nablaBdd
 -- name    : GlobalTheory.LeviCut.nablaBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:29.959682+00:00
 -- url     : https://prove2.me/theorems/7ae104dc-572a-5928-9ef3-2746f1864831

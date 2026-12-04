@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_78.Thm_Formalism_L2_GlobalTheoryTheory_Br_ipV_co_ofS
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.ipV_co_ofS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:30:32.581512+00:00
 -- url     : https://prove2.me/theorems/24780f8a-f4dc-5d0d-82ee-a89db17a4985

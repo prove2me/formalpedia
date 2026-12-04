@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_67.Thm_DynMomentum_ShortHorizon_eq_A13_A1
 -- name    : DynMomentum.ShortHorizon.eq_A13_A1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:32.546189+00:00
 -- url     : https://prove2.me/theorems/ed67bda8-764e-4e32-a241-ed3fcf042520

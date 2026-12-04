@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_04.Thm_GlobalTheory_CurveConjCompare_fixes_root_of_acts_torsion
 -- name    : GlobalTheory.CurveConjCompare.fixes_root_of_acts_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:02:05.615301+00:00
 -- url     : https://prove2.me/theorems/580459b3-18ec-5b7c-a1b0-ef98fce2f6f2

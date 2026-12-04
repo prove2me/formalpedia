@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f4.Thm_GlobalTheory_MassTor_mem_closure_cpt_iff
 -- name    : GlobalTheory.MassTor.mem_closure_cpt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:40:18.084545+00:00
 -- url     : https://prove2.me/theorems/c7f430ad-f1e6-5c23-b892-8622fd9573a4

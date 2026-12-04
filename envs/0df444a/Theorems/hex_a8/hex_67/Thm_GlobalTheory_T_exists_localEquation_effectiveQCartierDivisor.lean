@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_GlobalTheory_T_exists_localEquation_effectiveQCartierDivisor
 -- name    : GlobalTheory.T.exists_localEquation_effectiveQCartierDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:18:28.186229+00:00
 -- url     : https://prove2.me/theorems/a867930b-5043-5794-b4f3-f946fcc44132

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3b.Thm_P2M_GlobalTheory_NL_NygaardFrobeniusPower_Q_pow___mem_422b79dcb3f8
 -- name    : P2M_GlobalTheory_NL_NygaardFrobeniusPower_Q_pow___mem_422b79dcb3f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:23.772483+00:00
 -- url     : https://prove2.me/theorems/f03b6fb3-2a1d-530e-9c30-43950dba3ebe

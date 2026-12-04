@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_16.Thm_GlobalTheory_ArcInputCompare_typings_agree
 -- name    : GlobalTheory.ArcInputCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:03:26.084748+00:00
 -- url     : https://prove2.me/theorems/b1167552-995b-5d8c-b871-cd93b8e88fba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7d.Thm_GlobalTheory_RatCls_sigR_inclR
 -- name    : GlobalTheory.RatCls.sigR_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:42:32.176057+00:00
 -- url     : https://prove2.me/theorems/4d7d9e59-b96c-5592-8503-17d2c983340f

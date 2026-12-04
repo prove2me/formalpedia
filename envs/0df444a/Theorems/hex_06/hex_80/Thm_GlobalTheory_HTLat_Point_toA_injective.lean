@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_80.Thm_GlobalTheory_HTLat_Point_toA_injective
 -- name    : GlobalTheory.HTLat.Point.toA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:44:01.267483+00:00
 -- url     : https://prove2.me/theorems/06802172-e5a8-538e-906f-81f35bc7a22e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6e.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_finite_rat_coset
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.finite_rat_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:56:11.273242+00:00
 -- url     : https://prove2.me/theorems/d16e9dd2-73a2-54c0-8042-6b6f6203556b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e2.Thm_GlobalTheory_WachBlock_finrank_sup_span_singleton_of_not_mem
 -- name    : GlobalTheory.WachBlock.finrank_sup_span_singleton_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:07:09.367583+00:00
 -- url     : https://prove2.me/theorems/9ce278a1-0f25-5739-993a-f5617dc75716

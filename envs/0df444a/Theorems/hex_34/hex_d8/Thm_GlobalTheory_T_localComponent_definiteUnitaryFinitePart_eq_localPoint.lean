@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d8.Thm_GlobalTheory_T_localComponent_definiteUnitaryFinitePart_eq_localPoint
 -- name    : GlobalTheory.T.localComponent_definiteUnitaryFinitePart_eq_localPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:22.256995+00:00
 -- url     : https://prove2.me/theorems/34d8b0a7-97e4-570f-958a-18031e138948

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8f.Thm_GlobalTheory_IndexAssembly_numericLeaves
 -- name    : GlobalTheory.IndexAssembly.numericLeaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:55.985541+00:00
 -- url     : https://prove2.me/theorems/248f9ed8-56b4-5355-9fc4-51b39bc3c0da

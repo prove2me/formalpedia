@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cb.Thm_GlobalTheory_NormKill_chi_finIdl_norm_eq_one
 -- name    : GlobalTheory.NormKill.chi_finIdl_norm_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:25:37.299271+00:00
 -- url     : https://prove2.me/theorems/e3cb8f3b-22bf-550c-8b66-5bace6cd3808

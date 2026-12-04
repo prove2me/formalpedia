@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_da.Thm_GlobalTheory_FormDict_RecTLaws_recProd_recT
 -- name    : GlobalTheory.FormDict.RecTLaws.recProd_recT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:02.496882+00:00
 -- url     : https://prove2.me/theorems/2dda22f9-b0b6-532d-904c-912f3e42bb6b

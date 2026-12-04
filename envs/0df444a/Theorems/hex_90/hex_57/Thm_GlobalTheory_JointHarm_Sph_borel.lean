@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_57.Thm_GlobalTheory_JointHarm_Sph_borel
 -- name    : GlobalTheory.JointHarm.Sph.borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:46:49.740703+00:00
 -- url     : https://prove2.me/theorems/905798eb-806f-5605-b189-214a955a1e12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6b.Thm_GlobalTheory_Mem_TypePrimes_residue_natCast
 -- name    : GlobalTheory.Mem.TypePrimes.residue_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:52.061485+00:00
 -- url     : https://prove2.me/theorems/8d6b6f78-8ef3-58ea-a08c-46eeb1104809

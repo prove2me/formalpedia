@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_55.Thm_GlobalTheory_CompanionTheory_LefPair_lefOne_eval
 -- name    : GlobalTheory.CompanionTheory.LefPair.lefOne_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:37:48.661508+00:00
 -- url     : https://prove2.me/theorems/6a550065-a186-52b5-9059-f7c84c83b879

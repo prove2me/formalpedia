@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b2.Thm_GlobalTheory_CompanionTheory_LocalThetaTopology_top_GL
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTopology.top_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:25:36.703486+00:00
 -- url     : https://prove2.me/theorems/a1b2175b-4ca7-5fb4-b6dd-0aad9dae2783

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5f.Thm_GlobalTheory_T_tensor_irreducible_of_countable_dimension_irreducible
 -- name    : GlobalTheory.T.tensor_irreducible_of_countable_dimension_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:16:47.085749+00:00
 -- url     : https://prove2.me/theorems/315f85bd-9ee3-541f-9d02-14bf13074c00

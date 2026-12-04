@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c7.Thm_GlobalTheory_Core_Ht2_IndexCountS_card_index_le_sharp
 -- name    : GlobalTheory.Core.Ht2.IndexCountS.card_index_le_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:15.260993+00:00
 -- url     : https://prove2.me/theorems/86c7196f-a85a-5021-b2a6-4e688c4e6efe

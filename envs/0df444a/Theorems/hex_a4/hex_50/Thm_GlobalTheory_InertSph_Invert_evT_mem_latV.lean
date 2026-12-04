@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_50.Thm_GlobalTheory_InertSph_Invert_evT_mem_latV
 -- name    : GlobalTheory.InertSph.Invert.evT_mem_latV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:13.799266+00:00
 -- url     : https://prove2.me/theorems/a4509141-0788-581a-9584-841051fea117

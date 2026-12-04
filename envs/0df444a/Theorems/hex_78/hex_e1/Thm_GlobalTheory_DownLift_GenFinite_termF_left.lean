@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e1.Thm_GlobalTheory_DownLift_GenFinite_termF_left
 -- name    : GlobalTheory.DownLift.GenFinite.termF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:47:34.029767+00:00
 -- url     : https://prove2.me/theorems/78e10965-26d8-5de6-9277-793776a25c77

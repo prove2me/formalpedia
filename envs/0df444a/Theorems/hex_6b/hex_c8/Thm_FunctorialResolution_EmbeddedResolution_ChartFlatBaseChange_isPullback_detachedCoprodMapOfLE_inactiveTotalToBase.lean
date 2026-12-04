@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c8.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_detachedCoprodMapOfLE_inactiveTotalToBase
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullback_detachedCoprodMapOfLE_inactiveTotalToBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:36.369483+00:00
 -- url     : https://prove2.me/theorems/6bc89b7c-8a6d-55b5-ac96-f83aaa1f148e

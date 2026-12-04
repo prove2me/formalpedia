@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a1.Thm_FunctorialResolution_EmbeddedResolution_exists_disjointEtaleChart
 -- name    : FunctorialResolution.EmbeddedResolution.exists_disjointEtaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:48.625092+00:00
 -- url     : https://prove2.me/theorems/cea1f3db-4421-5c50-8f0d-21fc37c45056

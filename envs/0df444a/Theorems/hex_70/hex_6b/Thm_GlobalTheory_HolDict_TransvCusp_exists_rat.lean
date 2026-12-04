@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6b.Thm_GlobalTheory_HolDict_TransvCusp_exists_rat
 -- name    : GlobalTheory.HolDict.TransvCusp.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:23.096734+00:00
 -- url     : https://prove2.me/theorems/706bf810-7ebd-58d7-a186-b58df4d3c176

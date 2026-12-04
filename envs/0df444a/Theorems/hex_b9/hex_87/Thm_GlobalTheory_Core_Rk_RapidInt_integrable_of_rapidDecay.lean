@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_87.Thm_GlobalTheory_Core_Rk_RapidInt_integrable_of_rapidDecay
 -- name    : GlobalTheory.Core.Rk.RapidInt.integrable_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:10:07.80057+00:00
 -- url     : https://prove2.me/theorems/b987bf23-e3da-58d0-8b89-bbae66b25abc

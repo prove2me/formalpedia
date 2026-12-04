@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e6.Thm_GlobalTheory_EigLocal_exists_trivOutside_map_loc
 -- name    : GlobalTheory.EigLocal.exists_trivOutside_map_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:45.225482+00:00
 -- url     : https://prove2.me/theorems/d7e69b7c-fe50-5288-a580-bbd8c41b19ed

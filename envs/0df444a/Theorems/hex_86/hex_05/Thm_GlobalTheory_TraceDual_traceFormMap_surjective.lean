@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_05.Thm_GlobalTheory_TraceDual_traceFormMap_surjective
 -- name    : GlobalTheory.TraceDual.traceFormMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:39:16.377923+00:00
 -- url     : https://prove2.me/theorems/860534c7-296f-540e-81e8-2d3516835648

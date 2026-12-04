@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a6.Thm_GlobalTheory_CompanionTheory_SecInf_tau_mul_mul_eq
 -- name    : GlobalTheory.CompanionTheory.SecInf.tau_mul_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:13.478997+00:00
 -- url     : https://prove2.me/theorems/c1a6fc03-2c14-515b-acf3-38f4f9f62640

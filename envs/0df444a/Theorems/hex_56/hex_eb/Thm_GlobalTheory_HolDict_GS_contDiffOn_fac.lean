@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_eb.Thm_GlobalTheory_HolDict_GS_contDiffOn_fac
 -- name    : GlobalTheory.HolDict.GS.contDiffOn_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:09.972903+00:00
 -- url     : https://prove2.me/theorems/56eb9fba-3894-5fd0-bb1b-91a62576a597

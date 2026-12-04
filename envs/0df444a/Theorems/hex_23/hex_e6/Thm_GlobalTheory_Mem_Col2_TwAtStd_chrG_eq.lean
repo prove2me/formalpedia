@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e6.Thm_GlobalTheory_Mem_Col2_TwAtStd_chrG_eq
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.chrG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:40:55.757812+00:00
 -- url     : https://prove2.me/theorems/23e68577-2b3f-55c1-999d-6e1fe3fb4ee8

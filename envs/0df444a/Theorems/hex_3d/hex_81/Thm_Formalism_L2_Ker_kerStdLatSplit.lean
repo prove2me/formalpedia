@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_81.Thm_Formalism_L2_Ker_kerStdLatSplit
 -- name    : Formalism.L2.Ker.kerStdLatSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:26:10.256482+00:00
 -- url     : https://prove2.me/theorems/3d81f015-9de0-5310-9470-3405bf36892a

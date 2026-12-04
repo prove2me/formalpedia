@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_PositivityTheory_jumpWindows_WeilJacquetShalikaLaw_dot_eLast
 -- name    : PositivityTheory.jumpWindows.WeilJacquetShalikaLaw.dot_eLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:08.522901+00:00
 -- url     : https://prove2.me/theorems/e2d84559-7d4d-5c04-b96a-1f062cd30ec8

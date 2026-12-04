@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_datum_transitivity_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.datum_transitivity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:33:53.496826+00:00
 -- url     : https://prove2.me/theorems/def4977b-9eab-5d82-ba64-6118aab6e59d

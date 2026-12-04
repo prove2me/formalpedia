@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_83.Thm_UpperTheory_V_WeylC_isReg_conj
 -- name    : UpperTheory.V.WeylC.isReg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:51:54.77692+00:00
 -- url     : https://prove2.me/theorems/568345b2-54f0-5bd4-8436-9c074d634e2e

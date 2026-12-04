@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1f.Thm_GlobalTheory_CompanionTheory_UnitaryWord_isHecke_lone
 -- name    : GlobalTheory.CompanionTheory.UnitaryWord.isHecke_lone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:33.907565+00:00
 -- url     : https://prove2.me/theorems/961f99b5-1cd2-5be3-90ed-19fee09f72c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1f.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_LatticeCovolumeGrowth_nV_single_le
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.LatticeCovolumeGrowth.nV_single_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:30:20.826676+00:00
 -- url     : https://prove2.me/theorems/fa1f0f41-acdf-5fd4-9033-0b466896793d

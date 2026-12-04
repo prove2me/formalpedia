@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_T_exists_localFockIntertwiner_realPlace_of_coverContraction
 -- name    : GlobalTheory.T.exists_localFockIntertwiner_realPlace_of_coverContraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:45.554518+00:00
 -- url     : https://prove2.me/theorems/e71d8b06-a23e-524f-a675-11e3ab3c079c

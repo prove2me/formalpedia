@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0c.Thm_GlobalTheory_PlaceBallNormLemmas_mem_dec
 -- name    : GlobalTheory.PlaceBallNormLemmas.mem_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:51.756948+00:00
 -- url     : https://prove2.me/theorems/6d0cb09d-d953-5e69-a30a-861e592d0a20

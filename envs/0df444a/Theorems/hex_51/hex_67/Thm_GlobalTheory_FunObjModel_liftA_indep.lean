@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_GlobalTheory_FunObjModel_liftA_indep
 -- name    : GlobalTheory.FunObjModel.liftA_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:29.037586+00:00
 -- url     : https://prove2.me/theorems/5167a9aa-6bfe-59e3-80e6-7ba5f6ea1fc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0a.Thm_GlobalTheory_HeckeInj_smul_sum_sub_mem_span
 -- name    : GlobalTheory.HeckeInj.smul_sum_sub_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:12.344815+00:00
 -- url     : https://prove2.me/theorems/c50a3a05-ac03-5e62-aa74-0660b7d39640

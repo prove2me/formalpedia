@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6a.Thm_PositivityTheory_RgGu_NR_DerFin_phi_surjective
 -- name    : PositivityTheory.RgGu.NR.DerFin.phi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:48.258817+00:00
 -- url     : https://prove2.me/theorems/ae6abb91-4226-5d40-aa58-3db96d85c6ef

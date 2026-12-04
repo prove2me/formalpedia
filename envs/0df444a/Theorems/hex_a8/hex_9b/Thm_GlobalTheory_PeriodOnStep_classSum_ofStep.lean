@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9b.Thm_GlobalTheory_PeriodOnStep_classSum_ofStep
 -- name    : GlobalTheory.PeriodOnStep.classSum_ofStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:43:43.396841+00:00
 -- url     : https://prove2.me/theorems/a89b60ca-a58a-5307-8882-5b9b97281007

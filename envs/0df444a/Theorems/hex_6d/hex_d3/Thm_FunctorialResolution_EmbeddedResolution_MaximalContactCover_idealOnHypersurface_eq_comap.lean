@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d3.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_idealOnHypersurface_eq_comap
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.idealOnHypersurface_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:55.824979+00:00
 -- url     : https://prove2.me/theorems/6dd32802-23b1-5c81-b9af-952e6ac930f6

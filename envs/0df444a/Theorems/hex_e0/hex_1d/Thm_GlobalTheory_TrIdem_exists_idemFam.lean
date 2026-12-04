@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1d.Thm_GlobalTheory_TrIdem_exists_idemFam
 -- name    : GlobalTheory.TrIdem.exists_idemFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:35:04.874136+00:00
 -- url     : https://prove2.me/theorems/e01db36f-1033-59bb-a0ac-ff8ca23d9ed0

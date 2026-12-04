@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_GlobalTheory_CompanionTheory_CellFew_few_core
 -- name    : GlobalTheory.CompanionTheory.CellFew.few_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:01:52.591237+00:00
 -- url     : https://prove2.me/theorems/8e4b5a52-ad1d-5d12-be1e-f92737496cef

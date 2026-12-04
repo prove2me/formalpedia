@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ba.Thm_GlobalTheory_T_maximal_compact_sorted_frame_acts_through_model_compact
 -- name    : GlobalTheory.T.maximal_compact_sorted_frame_acts_through_model_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:50:57.080027+00:00
 -- url     : https://prove2.me/theorems/bfbaf959-6e90-5c96-be7b-f80687671deb

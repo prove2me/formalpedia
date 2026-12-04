@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_77.Thm_GlobalTheory_DefiniteEnd_exists_deriv
 -- name    : GlobalTheory.DefiniteEnd.exists_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:36.136086+00:00
 -- url     : https://prove2.me/theorems/2b77c904-44f8-5b25-8372-b0841c8c38d8

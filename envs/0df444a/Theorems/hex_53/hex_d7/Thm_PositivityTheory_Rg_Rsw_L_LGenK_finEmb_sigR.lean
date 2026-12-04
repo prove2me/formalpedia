@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d7.Thm_PositivityTheory_Rg_Rsw_L_LGenK_finEmb_sigR
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.finEmb_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:01.291939+00:00
 -- url     : https://prove2.me/theorems/53d7f4b9-e5bf-5c97-a6a8-be1c968fa263

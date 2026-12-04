@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0e.Thm_GlobalTheory_RealLieOp_exists_realOp
 -- name    : GlobalTheory.RealLieOp.exists_realOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:48:12.013027+00:00
 -- url     : https://prove2.me/theorems/a40ec621-aa60-5354-ad58-0f380b395e0d

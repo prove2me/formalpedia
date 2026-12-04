@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_73.Thm_GlobalTheory_CompanionTheory_CFin_archMat_projArch_ratEmb
 -- name    : GlobalTheory.CompanionTheory.CFin.archMat_projArch_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:59.80158+00:00
 -- url     : https://prove2.me/theorems/bf73f284-02a5-51f5-9744-791999f68667

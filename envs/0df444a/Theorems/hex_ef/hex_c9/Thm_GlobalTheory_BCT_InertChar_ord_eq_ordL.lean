@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c9.Thm_GlobalTheory_BCT_InertChar_ord_eq_ordL
 -- name    : GlobalTheory.BCT.InertChar.ord_eq_ordL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:42.520036+00:00
 -- url     : https://prove2.me/theorems/efc90884-8286-5084-a863-6c9b3a6573fd

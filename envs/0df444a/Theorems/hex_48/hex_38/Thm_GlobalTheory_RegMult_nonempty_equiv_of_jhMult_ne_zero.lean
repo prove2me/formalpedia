@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_GlobalTheory_RegMult_nonempty_equiv_of_jhMult_ne_zero
 -- name    : GlobalTheory.RegMult.nonempty_equiv_of_jhMult_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:34.659619+00:00
 -- url     : https://prove2.me/theorems/483884b6-c06d-5d37-9895-4431564d587c

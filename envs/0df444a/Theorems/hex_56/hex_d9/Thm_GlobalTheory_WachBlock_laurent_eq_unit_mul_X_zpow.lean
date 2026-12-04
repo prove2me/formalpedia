@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d9.Thm_GlobalTheory_WachBlock_laurent_eq_unit_mul_X_zpow
 -- name    : GlobalTheory.WachBlock.laurent_eq_unit_mul_X_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:07:35.248622+00:00
 -- url     : https://prove2.me/theorems/56d999ff-05d1-570d-89e5-c30aee817493

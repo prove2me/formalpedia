@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ef.Thm_GlobalTheory_InnerSteps_exists_rect
 -- name    : GlobalTheory.InnerSteps.exists_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:30.788905+00:00
 -- url     : https://prove2.me/theorems/6defc744-ca29-5ee7-ad16-a7172bab79ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_24.Thm_GlobalTheory_PlaceBallNormLemmas_compl_eq
 -- name    : GlobalTheory.PlaceBallNormLemmas.compl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:18.663291+00:00
 -- url     : https://prove2.me/theorems/ca24acee-09c6-58ef-b9b4-297f9e802829

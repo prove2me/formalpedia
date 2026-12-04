@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_47.Thm_GlobalTheory_IndexCount_mem_JGsym_of_cong
 -- name    : GlobalTheory.IndexCount.mem_JGsym_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:29.710718+00:00
 -- url     : https://prove2.me/theorems/86475376-6fda-566e-84f2-48de005c91b5

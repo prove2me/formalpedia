@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_87.Thm_GlobalTheory_Published_HeckeFEModel_zero_iff
 -- name    : GlobalTheory.Published.HeckeFEModel.zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:50.473836+00:00
 -- url     : https://prove2.me/theorems/0087d144-bb30-5987-afdb-7820a41fa337

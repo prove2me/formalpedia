@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fe.Thm_FunctorialResolution_EmbeddedResolution_exists_adaptedEtaleChart
 -- name    : FunctorialResolution.EmbeddedResolution.exists_adaptedEtaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:50.335617+00:00
 -- url     : https://prove2.me/theorems/71fe97df-e302-5625-98c0-4e16f131c872

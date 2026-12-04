@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f9.Thm_GlobalTheory_InertSphLat_gen_mem
 -- name    : GlobalTheory.InertSphLat.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:47:04.178673+00:00
 -- url     : https://prove2.me/theorems/27f9a44e-2cf9-5973-bb20-97e40719185e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_Mem_KPsiRam_prime_dvd_of_mem_different
 -- name    : GlobalTheory.Mem.KPsiRam.prime_dvd_of_mem_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:15.687201+00:00
 -- url     : https://prove2.me/theorems/4049cb43-38c7-508c-9617-0a95d723153e

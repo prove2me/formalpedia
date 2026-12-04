@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_17.Thm_GlobalTheory_T_primitive_vectors_content_decomposition
 -- name    : GlobalTheory.T.primitive_vectors_content_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:34:08.432684+00:00
 -- url     : https://prove2.me/theorems/a3176ceb-84c6-55fd-85c0-f49a5144d59e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_12.Thm_GlobalTheory_CharValCompare_partC_iff
 -- name    : GlobalTheory.CharValCompare.partC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:46:19.193194+00:00
 -- url     : https://prove2.me/theorems/3c12b233-3d39-5506-a3e2-6365d0d73635

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e6.Thm_FixedPriceTrade_eq_5_closed_form
 -- name    : FixedPriceTrade.eq_5_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:41:31.425636+00:00
 -- url     : https://prove2.me/theorems/fae6fcaa-ed92-4034-879a-c68083ae6d78

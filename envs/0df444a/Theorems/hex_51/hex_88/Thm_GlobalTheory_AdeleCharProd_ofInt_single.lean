@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_GlobalTheory_AdeleCharProd_ofInt_single
 -- name    : GlobalTheory.AdeleCharProd.ofInt_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:18.607934+00:00
 -- url     : https://prove2.me/theorems/518843e7-3df6-502a-a659-9dcd314f31ce

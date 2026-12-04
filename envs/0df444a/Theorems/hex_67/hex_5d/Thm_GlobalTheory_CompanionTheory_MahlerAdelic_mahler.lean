@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5d.Thm_GlobalTheory_CompanionTheory_MahlerAdelic_mahler
 -- name    : GlobalTheory.CompanionTheory.MahlerAdelic.mahler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:20:33.419873+00:00
 -- url     : https://prove2.me/theorems/675d69c3-a525-578e-9faa-1f985cb44bbb

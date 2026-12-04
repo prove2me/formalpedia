@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9c.Thm_GlobalTheory_Discrepancy_kltAt_lcAt_generisation
 -- name    : GlobalTheory.Discrepancy.kltAt_lcAt_generisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:54:02.305504+00:00
 -- url     : https://prove2.me/theorems/979c901c-4e56-5d01-88c7-c72ee63229a3

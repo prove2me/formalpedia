@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_74.Thm_GlobalTheory_UnifEvery_IsEqv_eq_zero
 -- name    : GlobalTheory.UnifEvery.IsEqv.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:59.509407+00:00
 -- url     : https://prove2.me/theorems/ec74e797-e6f6-5766-848e-32ca7fe3cc5e

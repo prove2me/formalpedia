@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_32.Thm_GlobalTheory_Mem_R3_Model_baseLevel_eq_unipotent
 -- name    : GlobalTheory.Mem.R3.Model.baseLevel_eq_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:16:10.679514+00:00
 -- url     : https://prove2.me/theorems/cb32142e-9d56-552c-8e6f-39e83f1a64be

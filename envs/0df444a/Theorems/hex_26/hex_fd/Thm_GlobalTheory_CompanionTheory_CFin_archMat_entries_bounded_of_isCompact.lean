@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fd.Thm_GlobalTheory_CompanionTheory_CFin_archMat_entries_bounded_of_isCompact
 -- name    : GlobalTheory.CompanionTheory.CFin.archMat_entries_bounded_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:40.585414+00:00
 -- url     : https://prove2.me/theorems/26fd08bf-0c3b-5bf3-adec-ab746a4c1c30

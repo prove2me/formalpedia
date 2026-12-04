@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_50.Thm_GlobalTheory_KapRedII_ipM_smul_of_vec
 -- name    : GlobalTheory.KapRedII.ipM_smul_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:26.151511+00:00
 -- url     : https://prove2.me/theorems/dc5084fb-d6d9-56d4-ac6e-4ae6df41fdc0

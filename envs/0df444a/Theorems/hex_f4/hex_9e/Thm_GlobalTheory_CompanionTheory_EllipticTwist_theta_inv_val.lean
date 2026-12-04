@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9e.Thm_GlobalTheory_CompanionTheory_EllipticTwist_theta_inv_val
 -- name    : GlobalTheory.CompanionTheory.EllipticTwist.theta_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:35:03.835265+00:00
 -- url     : https://prove2.me/theorems/f49ed200-93fe-56a1-a3e9-4fdb2a319af3

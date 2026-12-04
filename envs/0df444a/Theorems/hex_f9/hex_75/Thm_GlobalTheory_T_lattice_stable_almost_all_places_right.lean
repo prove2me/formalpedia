@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_75.Thm_GlobalTheory_T_lattice_stable_almost_all_places_right
 -- name    : GlobalTheory.T.lattice_stable_almost_all_places_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:59.276747+00:00
 -- url     : https://prove2.me/theorems/f97594af-a048-5f6b-8d34-bff9e4ce4c85

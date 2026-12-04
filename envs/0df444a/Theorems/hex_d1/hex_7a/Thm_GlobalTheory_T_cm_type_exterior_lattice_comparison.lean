@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7a.Thm_GlobalTheory_T_cm_type_exterior_lattice_comparison
 -- name    : GlobalTheory.T.cm_type_exterior_lattice_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:06.918564+00:00
 -- url     : https://prove2.me/theorems/d17a81de-7f5b-52e3-b54c-327c8607a047

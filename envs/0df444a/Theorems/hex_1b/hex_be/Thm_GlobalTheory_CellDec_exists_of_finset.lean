@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_be.Thm_GlobalTheory_CellDec_exists_of_finset
 -- name    : GlobalTheory.CellDec.exists_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:17:59.971285+00:00
 -- url     : https://prove2.me/theorems/1bbe7574-dbf3-5af9-80bc-34baae0306dc

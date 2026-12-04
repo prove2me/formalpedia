@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ad.Thm_AdviceBonus_lemma_3
 -- name    : AdviceBonus.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:45:48.401661+00:00
 -- url     : https://prove2.me/theorems/4bad220a-3dad-4a51-b7a2-1f9571209135

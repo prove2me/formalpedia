@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_77.Thm_GlobalTheory_Mem_R3_Model_mem_vGs_iff
 -- name    : GlobalTheory.Mem.R3.Model.mem_vGs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:02.157135+00:00
 -- url     : https://prove2.me/theorems/4677db00-b044-5640-9d8f-01a630b52cab

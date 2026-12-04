@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_FunObj_sumOK_vec_indep
 -- name    : GlobalTheory.FunObj.sumOK_vec_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:56:48.566913+00:00
 -- url     : https://prove2.me/theorems/0670916b-23e8-5d86-9b21-f86a3af70217

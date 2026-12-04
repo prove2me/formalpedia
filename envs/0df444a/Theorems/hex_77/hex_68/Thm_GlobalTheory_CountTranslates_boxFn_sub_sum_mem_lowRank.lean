@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_68.Thm_GlobalTheory_CountTranslates_boxFn_sub_sum_mem_lowRank
 -- name    : GlobalTheory.CountTranslates.boxFn_sub_sum_mem_lowRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:25:15.989719+00:00
 -- url     : https://prove2.me/theorems/7768280e-6514-4902-87f8-931d46f4129f

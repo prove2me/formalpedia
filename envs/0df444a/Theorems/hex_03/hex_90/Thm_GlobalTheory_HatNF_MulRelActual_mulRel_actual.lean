@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_90.Thm_GlobalTheory_HatNF_MulRelActual_mulRel_actual
 -- name    : GlobalTheory.HatNF.MulRelActual.mulRel_actual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:29.126917+00:00
 -- url     : https://prove2.me/theorems/0390156f-2491-500f-a5d8-4fa1f3f08f0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6c.Thm_GlobalTheory_HeightCounting_TrueConjLabels_exists_labels_true_conj
 -- name    : GlobalTheory.HeightCounting.TrueConjLabels.exists_labels_true_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:03.136706+00:00
 -- url     : https://prove2.me/theorems/ce6cd9a4-884e-5a15-9831-a7c95f84bd0f

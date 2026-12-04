@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4c.Thm_KLTNuclear_Lasso_noise_sup_bound
 -- name    : KLTNuclear.Lasso.noise_sup_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T07:52:30.041094+00:00
 -- url     : https://prove2.me/theorems/5e4c5679-43eb-4ecc-b83b-2865e01ba6a9

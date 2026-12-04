@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_db.Thm_GlobalTheory_InertBigCell_gl_iotaW_mul
 -- name    : GlobalTheory.InertBigCell.gl_iotaW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:45:19.777885+00:00
 -- url     : https://prove2.me/theorems/fddbc2e7-ff1d-5a39-93dc-d100d88c0ac9

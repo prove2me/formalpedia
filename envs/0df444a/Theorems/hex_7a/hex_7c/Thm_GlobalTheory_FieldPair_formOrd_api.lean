@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7c.Thm_GlobalTheory_FieldPair_formOrd_api
 -- name    : GlobalTheory.FieldPair.formOrd_api
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:23.775814+00:00
 -- url     : https://prove2.me/theorems/7a7cca55-5bc6-5e91-8e8d-6b3a43714ee6

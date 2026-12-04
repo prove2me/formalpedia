@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ac.Thm_GlobalTheory_T_topologicalKrullDim_le_of_isClosed_ne_univ_integral
 -- name    : GlobalTheory.T.topologicalKrullDim_le_of_isClosed_ne_univ_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:39.274188+00:00
 -- url     : https://prove2.me/theorems/d8acf200-87dc-5e4e-b118-f3aef34fe737

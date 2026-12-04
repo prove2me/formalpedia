@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_66.Thm_GlobalTheory_CompanionTheory_Affgl_minpoly_on_killed
 -- name    : GlobalTheory.CompanionTheory.Affgl.minpoly_on_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:03:23.643021+00:00
 -- url     : https://prove2.me/theorems/b0661f66-9c6b-51fa-9cca-2f5bdb36027f

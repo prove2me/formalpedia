@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_29.Thm_GlobalTheory_CartanPt_blkJ_map
 -- name    : GlobalTheory.CartanPt.blkJ_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:23.409777+00:00
 -- url     : https://prove2.me/theorems/d0295da1-359d-5d90-b52e-721abbe17f8a

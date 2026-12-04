@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e5.Thm_GlobalTheory_LevelHecke_ValAt_val_self
 -- name    : GlobalTheory.LevelHecke.ValAt.val_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:09.725295+00:00
 -- url     : https://prove2.me/theorems/41e5aa85-ee15-58f1-a5e3-37e71da6ac25

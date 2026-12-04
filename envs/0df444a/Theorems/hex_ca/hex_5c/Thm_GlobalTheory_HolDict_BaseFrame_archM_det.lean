@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5c.Thm_GlobalTheory_HolDict_BaseFrame_archM_det
 -- name    : GlobalTheory.HolDict.BaseFrame.archM_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:35:35.823552+00:00
 -- url     : https://prove2.me/theorems/ca5cae9a-c44e-542f-aadc-d7139316e2fe

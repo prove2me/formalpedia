@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_19.Thm_GlobalTheory_InertExist_exists_std
 -- name    : GlobalTheory.InertExist.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:12.697881+00:00
 -- url     : https://prove2.me/theorems/bb19e424-dcbf-58d0-90af-070c21247b4e

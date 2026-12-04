@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1d.Thm_GlobalTheory_T_inertCompletionConjugation_properties
 -- name    : GlobalTheory.T.inertCompletionConjugation_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:27:48.870669+00:00
 -- url     : https://prove2.me/theorems/671d5dc5-89d4-5e8e-8e96-267e332905c2

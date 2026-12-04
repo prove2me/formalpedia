@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_46.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_eq_of_subsingleton_step_6599593521b8
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_eq_of_subsingleton_step_6599593521b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:16:25.514741+00:00
 -- url     : https://prove2.me/theorems/e946e0b8-5e0f-5a94-a031-1e2c71b4d12d

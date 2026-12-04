@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bc.Thm_GlobalTheory_Mem_LevZero_crdLat0_fin
 -- name    : GlobalTheory.Mem.LevZero.crdLat0_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:41:40.416626+00:00
 -- url     : https://prove2.me/theorems/edbc0973-c248-530f-b0d7-fb576cc95301

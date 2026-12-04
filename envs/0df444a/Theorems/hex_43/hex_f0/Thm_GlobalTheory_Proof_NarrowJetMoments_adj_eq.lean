@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f0.Thm_GlobalTheory_Proof_NarrowJetMoments_adj_eq
 -- name    : GlobalTheory.Proof.NarrowJetMoments.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:15.654174+00:00
 -- url     : https://prove2.me/theorems/43f04a3d-9489-5061-8146-13eb13e9f478

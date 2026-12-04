@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_9d.Thm_GlobalTheory_KurValue_exists_finite
 -- name    : GlobalTheory.KurValue.exists_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:13.511891+00:00
 -- url     : https://prove2.me/theorems/0d9d57ac-911d-5f5c-9971-521ebd4897a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_97.Thm_GlobalTheory_KerT_localization_delAtr_eq_localization_nabAtr
 -- name    : GlobalTheory.KerT.localization_delAtr_eq_localization_nabAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:38.868513+00:00
 -- url     : https://prove2.me/theorems/0f97e472-bdb8-5a22-8ec4-1d3b8f5916f7

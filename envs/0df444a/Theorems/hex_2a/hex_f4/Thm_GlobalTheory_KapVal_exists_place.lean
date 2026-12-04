@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f4.Thm_GlobalTheory_KapVal_exists_place
 -- name    : GlobalTheory.KapVal.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:33.496893+00:00
 -- url     : https://prove2.me/theorems/2af452e2-f57b-5f02-a579-11521464f502

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c5.Thm_GlobalTheory_StdUnn_exists_height
 -- name    : GlobalTheory.StdUnn.exists_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:10:17.608147+00:00
 -- url     : https://prove2.me/theorems/b6c58484-d4d0-5aee-bd73-00e2a036923a

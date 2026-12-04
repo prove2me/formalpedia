@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_81.Thm_GlobalTheory_HTLat_Point_toA_act
 -- name    : GlobalTheory.HTLat.Point.toA_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:23.939307+00:00
 -- url     : https://prove2.me/theorems/e58108c4-832c-5cf1-ab3b-56d87399d76a

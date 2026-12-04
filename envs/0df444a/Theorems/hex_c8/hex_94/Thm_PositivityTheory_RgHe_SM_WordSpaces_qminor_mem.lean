@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_94.Thm_PositivityTheory_RgHe_SM_WordSpaces_qminor_mem
 -- name    : PositivityTheory.RgHe.SM.WordSpaces.qminor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:14:17.151573+00:00
 -- url     : https://prove2.me/theorems/c8949058-33db-5eae-8a3c-482d78778e97

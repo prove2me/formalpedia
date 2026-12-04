@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7c.Thm_GlobalTheory_CompanionTheory_UnitaryWord_isHecke_lconv
 -- name    : GlobalTheory.CompanionTheory.UnitaryWord.isHecke_lconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:17:48.125536+00:00
 -- url     : https://prove2.me/theorems/2a7c2f6f-0341-5733-a6a1-393b58cf5f65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_82.Thm_GlobalTheory_FixLevOpen_tendsto_ad
 -- name    : GlobalTheory.FixLevOpen.tendsto_ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:16.634488+00:00
 -- url     : https://prove2.me/theorems/a5829c36-da7b-5270-a2fe-9c86ccd06a80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a1.Thm_GlobalTheory_DblVacSplitConj_exists_conj_diag
 -- name    : GlobalTheory.DblVacSplitConj.exists_conj_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:19:16.661511+00:00
 -- url     : https://prove2.me/theorems/00a159b0-2d89-53c9-b315-bb07a5f177af

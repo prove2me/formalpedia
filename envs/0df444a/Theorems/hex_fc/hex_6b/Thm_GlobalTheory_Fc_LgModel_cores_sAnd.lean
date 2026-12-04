@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6b.Thm_GlobalTheory_Fc_LgModel_cores_sAnd
 -- name    : GlobalTheory.Fc.LgModel.cores_sAnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:29:03.663591+00:00
 -- url     : https://prove2.me/theorems/fc6b6b11-73e1-5a6a-b7cc-b734e1cc9f35

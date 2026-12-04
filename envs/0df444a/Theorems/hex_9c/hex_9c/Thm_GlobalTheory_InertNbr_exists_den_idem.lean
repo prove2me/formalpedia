@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9c.Thm_GlobalTheory_InertNbr_exists_den_idem
 -- name    : GlobalTheory.InertNbr.exists_den_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:21.562094+00:00
 -- url     : https://prove2.me/theorems/9c9c2093-85fa-5152-8ce1-fc4a37be769e

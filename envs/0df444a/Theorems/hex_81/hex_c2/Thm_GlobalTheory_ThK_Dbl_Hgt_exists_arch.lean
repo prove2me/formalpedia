@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c2.Thm_GlobalTheory_ThK_Dbl_Hgt_exists_arch
 -- name    : GlobalTheory.ThK.Dbl.Hgt.exists_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:41:10.902179+00:00
 -- url     : https://prove2.me/theorems/81c2aae2-afed-56cd-97ce-8f08f20b6ba9

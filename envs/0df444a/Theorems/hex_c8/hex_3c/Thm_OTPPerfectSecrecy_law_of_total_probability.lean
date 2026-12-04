@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3c.Thm_OTPPerfectSecrecy_law_of_total_probability
 -- name    : OTPPerfectSecrecy.law_of_total_probability
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:41:46.285706+00:00
 -- url     : https://prove2.me/theorems/c83c0631-57c1-528c-9ac9-86a0c1fd5bb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_83.Thm_GlobalTheory_T_flagDualVector_pairing_symmetricFrame_mod_place
 -- name    : GlobalTheory.T.flagDualVector_pairing_symmetricFrame_mod_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:26:30.110486+00:00
 -- url     : https://prove2.me/theorems/f183effb-31a3-5772-8146-1d7751e29c92

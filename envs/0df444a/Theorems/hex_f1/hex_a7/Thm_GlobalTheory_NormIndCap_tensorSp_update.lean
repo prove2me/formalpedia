@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a7.Thm_GlobalTheory_NormIndCap_tensorSp_update
 -- name    : GlobalTheory.NormIndCap.tensorSp_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:56.213074+00:00
 -- url     : https://prove2.me/theorems/f1a7e467-6862-5a47-914a-0da538ebcaef

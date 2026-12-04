@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b2.Thm_GlobalTheory_HoweR_act_eq_sum_units
 -- name    : GlobalTheory.HoweR.act_eq_sum_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:57:23.482286+00:00
 -- url     : https://prove2.me/theorems/64b2cb72-7a3c-532c-afd8-f011ce1aff86

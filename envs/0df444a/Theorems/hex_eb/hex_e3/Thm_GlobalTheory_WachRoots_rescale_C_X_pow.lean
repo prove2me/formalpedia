@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e3.Thm_GlobalTheory_WachRoots_rescale_C_X_pow
 -- name    : GlobalTheory.WachRoots.rescale_C_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:43.641077+00:00
 -- url     : https://prove2.me/theorems/ebe3ef3e-8864-5780-a717-5b5969e03340

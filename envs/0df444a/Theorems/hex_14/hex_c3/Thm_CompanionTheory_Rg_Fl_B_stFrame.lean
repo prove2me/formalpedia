@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_CompanionTheory_Rg_Fl_B_stFrame
 -- name    : CompanionTheory.Rg.Fl.B.stFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:25:28.201395+00:00
 -- url     : https://prove2.me/theorems/14c39a47-1c5a-5f24-a331-643df51929bb

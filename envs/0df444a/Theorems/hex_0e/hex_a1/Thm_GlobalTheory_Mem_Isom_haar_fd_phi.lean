@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a1.Thm_GlobalTheory_Mem_Isom_haar_fd_phi
 -- name    : GlobalTheory.Mem.Isom.haar_fd_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:17:00.159941+00:00
 -- url     : https://prove2.me/theorems/0ea1b610-edd5-5108-ba5d-a76938837fe5

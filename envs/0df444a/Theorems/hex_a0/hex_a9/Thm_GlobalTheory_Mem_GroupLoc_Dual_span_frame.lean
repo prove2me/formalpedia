@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a9.Thm_GlobalTheory_Mem_GroupLoc_Dual_span_frame
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.span_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:26:31.527042+00:00
 -- url     : https://prove2.me/theorems/a0a92e0d-11d5-5e58-933c-16cc9e3824b2

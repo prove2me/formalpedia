@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d4.Thm_GlobalTheory_RatCls_hform_inclR
 -- name    : GlobalTheory.RatCls.hform_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:16.793722+00:00
 -- url     : https://prove2.me/theorems/59d498aa-19f0-503a-9f14-7364fd882fe3

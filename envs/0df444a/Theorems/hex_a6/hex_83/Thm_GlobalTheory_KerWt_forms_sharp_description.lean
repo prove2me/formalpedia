@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_83.Thm_GlobalTheory_KerWt_forms_sharp_description
 -- name    : GlobalTheory.KerWt.forms_sharp_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:29.373284+00:00
 -- url     : https://prove2.me/theorems/a683120a-6304-563d-bbd4-cd4cd83d0b8c

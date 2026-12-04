@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c3.Thm_PositivityTheory_ThKR_projArch_eq_one_of_unipMin
 -- name    : PositivityTheory.ThKR.projArch_eq_one_of_unipMin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:17:38.512397+00:00
 -- url     : https://prove2.me/theorems/19c31c82-fab9-536e-a5c7-48134b21e2c3

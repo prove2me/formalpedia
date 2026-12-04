@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_81.Thm_GlobalTheory_AlphaPair_NonDeg_of_perf
 -- name    : GlobalTheory.AlphaPair.NonDeg.of_perf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:27.290584+00:00
 -- url     : https://prove2.me/theorems/5681547a-b95e-5087-8b85-41ca47a7f89e

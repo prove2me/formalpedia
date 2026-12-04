@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_59.Thm_GlobalTheory_T_integral_order_data_exist_at_place
 -- name    : GlobalTheory.T.integral_order_data_exist_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:06.769807+00:00
 -- url     : https://prove2.me/theorems/f459e1c0-0a3b-5663-98cc-70dfb8be3527

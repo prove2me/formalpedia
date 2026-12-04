@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e5.Thm_GlobalTheory_KurValue_exists_norm_eq
 -- name    : GlobalTheory.KurValue.exists_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:31:37.610527+00:00
 -- url     : https://prove2.me/theorems/ece5bb0a-2146-583f-a50a-1c834a43dea4

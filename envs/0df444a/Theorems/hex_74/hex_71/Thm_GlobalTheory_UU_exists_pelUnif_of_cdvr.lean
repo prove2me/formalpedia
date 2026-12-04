@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_71.Thm_GlobalTheory_UU_exists_pelUnif_of_cdvr
 -- name    : GlobalTheory.UU.exists_pelUnif_of_cdvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:35:34.553716+00:00
 -- url     : https://prove2.me/theorems/7471ca27-8761-54ca-a51f-bd38ca03dd09

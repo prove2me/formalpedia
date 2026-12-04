@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8d.Thm_GlobalTheory_HL_GCoordEx_loc_dual
 -- name    : GlobalTheory.HL.GCoordEx.loc_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:51.958999+00:00
 -- url     : https://prove2.me/theorems/508d95a7-112e-5dc6-9c8d-e5d3bab0b57a

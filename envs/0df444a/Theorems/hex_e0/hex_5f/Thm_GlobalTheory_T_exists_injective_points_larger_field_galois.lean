@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5f.Thm_GlobalTheory_T_exists_injective_points_larger_field_galois
 -- name    : GlobalTheory.T.exists_injective_points_larger_field_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:02:46.935025+00:00
 -- url     : https://prove2.me/theorems/e05f6b11-5916-57ed-b2c3-09cbebde2199

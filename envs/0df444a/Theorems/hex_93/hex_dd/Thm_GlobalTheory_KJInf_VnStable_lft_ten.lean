@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dd.Thm_GlobalTheory_KJInf_VnStable_lft_ten
 -- name    : GlobalTheory.KJInf.VnStable.lft_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:55.029292+00:00
 -- url     : https://prove2.me/theorems/93dda8b5-0f54-54f1-884e-cd8350100d6c

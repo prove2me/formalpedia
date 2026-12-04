@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c3.Thm_GlobalTheory_LocGlobDual_Model_fin_cpt
 -- name    : GlobalTheory.LocGlobDual.Model.fin_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:38:25.108023+00:00
 -- url     : https://prove2.me/theorems/29c37434-62b3-50a4-9ae0-e601ece65aac

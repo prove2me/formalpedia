@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6d.Thm_PositivityTheory_Rg_BcB_G8_translAd_holds
 -- name    : PositivityTheory.Rg.BcB.G8.translAd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:25:50.030934+00:00
 -- url     : https://prove2.me/theorems/d56d6fea-ae66-5603-88b0-57497301e9d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_Br_frame_on
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.frame_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:31:11.514061+00:00
 -- url     : https://prove2.me/theorems/6f68cec6-d28c-5ab8-89f1-6691e36c1657

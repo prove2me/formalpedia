@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_db.Thm_GlobalTheory_HolDict_BorelK_isWtOn_proj
 -- name    : GlobalTheory.HolDict.BorelK.isWtOn_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:45.698486+00:00
 -- url     : https://prove2.me/theorems/dfdbe60d-e79c-5256-aba2-15ae1695468a

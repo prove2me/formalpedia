@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_40.Thm_GlobalTheory_InertBigCell_glueW_map_cA
 -- name    : GlobalTheory.InertBigCell.glueW_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:02.098616+00:00
 -- url     : https://prove2.me/theorems/3b400a56-4dc7-5662-bfd3-601802148745

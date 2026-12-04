@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a2.Thm_GlobalTheory_Mem_Col2_TC_reL_refl
 -- name    : GlobalTheory.Mem.Col2.TC.reL_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:58.522599+00:00
 -- url     : https://prove2.me/theorems/34a27a30-5c60-588a-a892-5dfd4d33dd2f

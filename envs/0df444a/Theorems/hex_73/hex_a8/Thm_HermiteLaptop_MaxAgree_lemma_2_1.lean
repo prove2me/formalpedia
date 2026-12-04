@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a8.Thm_HermiteLaptop_MaxAgree_lemma_2_1
 -- name    : HermiteLaptop.MaxAgree.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:16:30.976431+00:00
 -- url     : https://prove2.me/theorems/73a83ac2-b663-42bc-9ca4-327516234855

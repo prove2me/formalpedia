@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_99.Thm_GlobalTheory_CompanionTheory_SiegLoc_NuIndex_sum_mem_lev_iff
 -- name    : GlobalTheory.CompanionTheory.SiegLoc.NuIndex.sum_mem_lev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:11:41.24558+00:00
 -- url     : https://prove2.me/theorems/3d991ebf-c9ab-5fac-8f85-5002d2ee7659

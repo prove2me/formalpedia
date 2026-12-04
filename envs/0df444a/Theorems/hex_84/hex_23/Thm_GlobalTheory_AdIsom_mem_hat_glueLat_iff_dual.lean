@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_23.Thm_GlobalTheory_AdIsom_mem_hat_glueLat_iff_dual
 -- name    : GlobalTheory.AdIsom.mem_hat_glueLat_iff_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:55:44.153824+00:00
 -- url     : https://prove2.me/theorems/84239733-3232-52ed-a63d-3ca63b96bf68

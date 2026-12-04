@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a5.Thm_GlobalTheory_T_doubled_hermitian_space_frame_of_frame
 -- name    : GlobalTheory.T.doubled_hermitian_space_frame_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:45:57.82884+00:00
 -- url     : https://prove2.me/theorems/c5a5ba83-6296-5070-8266-28a760207951

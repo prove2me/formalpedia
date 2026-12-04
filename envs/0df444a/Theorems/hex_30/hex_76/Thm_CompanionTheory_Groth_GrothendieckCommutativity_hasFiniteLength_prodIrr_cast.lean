@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_76.Thm_CompanionTheory_Groth_GrothendieckCommutativity_hasFiniteLength_prodIrr_cast
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.hasFiniteLength_prodIrr_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:50.282545+00:00
 -- url     : https://prove2.me/theorems/3076a1ce-ebe4-5676-82c2-933097d1b645

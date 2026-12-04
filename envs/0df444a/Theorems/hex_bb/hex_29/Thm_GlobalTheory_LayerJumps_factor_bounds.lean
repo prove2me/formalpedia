@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_LayerJumps_factor_bounds
 -- name    : GlobalTheory.LayerJumps.factor_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:38:52.203764+00:00
 -- url     : https://prove2.me/theorems/bb29d597-9774-5586-9be5-55e02f2d1e8a

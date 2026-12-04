@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ec.Thm_GlobalTheory_HSNef_genAt_shiftA
 -- name    : GlobalTheory.HSNef.genAt_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:55:06.815885+00:00
 -- url     : https://prove2.me/theorems/33ecc45a-75d8-536b-88a2-8bbf756d44d7

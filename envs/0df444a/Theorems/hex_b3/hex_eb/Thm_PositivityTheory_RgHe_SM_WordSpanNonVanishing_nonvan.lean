@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_eb.Thm_PositivityTheory_RgHe_SM_WordSpanNonVanishing_nonvan
 -- name    : PositivityTheory.RgHe.SM.WordSpanNonVanishing.nonvan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:55.393682+00:00
 -- url     : https://prove2.me/theorems/b3ebe6f4-0735-5e86-82c1-c34aeb294a1e

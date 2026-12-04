@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5d.Thm_GlobalTheory_Pst_ResLetter_alpha_eq
 -- name    : GlobalTheory.Pst.ResLetter.alpha_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:13.744145+00:00
 -- url     : https://prove2.me/theorems/a65d603a-f2c0-597f-8bb4-c15b5bd5aba1

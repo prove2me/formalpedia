@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f6.Thm_GlobalTheory_Mem_Col2_MetricTie_fockF_conj
 -- name    : GlobalTheory.Mem.Col2.MetricTie.fockF_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:58.202142+00:00
 -- url     : https://prove2.me/theorems/79f64386-fb43-5971-8812-3c35b9f2075d

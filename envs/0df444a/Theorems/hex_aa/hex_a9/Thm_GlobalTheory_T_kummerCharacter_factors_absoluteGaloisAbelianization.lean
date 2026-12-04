@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a9.Thm_GlobalTheory_T_kummerCharacter_factors_absoluteGaloisAbelianization
 -- name    : GlobalTheory.T.kummerCharacter_factors_absoluteGaloisAbelianization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:29.332226+00:00
 -- url     : https://prove2.me/theorems/aaa98797-21c5-5101-8aea-7498d4f43c85

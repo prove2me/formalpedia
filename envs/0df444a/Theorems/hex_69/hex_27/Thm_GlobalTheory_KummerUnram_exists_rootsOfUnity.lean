@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_27.Thm_GlobalTheory_KummerUnram_exists_rootsOfUnity
 -- name    : GlobalTheory.KummerUnram.exists_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:50.903387+00:00
 -- url     : https://prove2.me/theorems/6927232c-245f-5cb2-8bcc-e2904ca7282e

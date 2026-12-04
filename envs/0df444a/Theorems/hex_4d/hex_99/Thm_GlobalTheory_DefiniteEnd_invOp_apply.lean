@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_99.Thm_GlobalTheory_DefiniteEnd_invOp_apply
 -- name    : GlobalTheory.DefiniteEnd.invOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:25.321172+00:00
 -- url     : https://prove2.me/theorems/4d994de5-04bc-593a-a410-f4f30e64023e

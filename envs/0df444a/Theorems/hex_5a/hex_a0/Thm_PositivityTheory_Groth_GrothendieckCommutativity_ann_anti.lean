@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a0.Thm_PositivityTheory_Groth_GrothendieckCommutativity_ann_anti
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.ann_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:10:27.543595+00:00
 -- url     : https://prove2.me/theorems/5aa0095f-51d5-5de8-ac2c-9d3e06148ee2

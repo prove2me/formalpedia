@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_92.Thm_GlobalTheory_TwOrbUnimod_herm_smul_right
 -- name    : GlobalTheory.TwOrbUnimod.herm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:59.422377+00:00
 -- url     : https://prove2.me/theorems/11922692-757a-5dde-8e8d-0e3a49982969

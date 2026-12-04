@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_87.Thm_GlobalTheory_WachPlace_FrameHeight_exists_inv
 -- name    : GlobalTheory.WachPlace.FrameHeight.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:54:10.335566+00:00
 -- url     : https://prove2.me/theorems/2687c51a-2c1a-516e-8a79-b15bdc3696ae

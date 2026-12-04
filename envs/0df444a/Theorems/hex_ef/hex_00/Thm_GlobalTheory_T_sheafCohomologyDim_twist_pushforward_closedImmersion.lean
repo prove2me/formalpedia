@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_GlobalTheory_T_sheafCohomologyDim_twist_pushforward_closedImmersion
 -- name    : GlobalTheory.T.sheafCohomologyDim_twist_pushforward_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:50.376765+00:00
 -- url     : https://prove2.me/theorems/ef001222-e745-5b80-b0ae-c3347c0c4f2d

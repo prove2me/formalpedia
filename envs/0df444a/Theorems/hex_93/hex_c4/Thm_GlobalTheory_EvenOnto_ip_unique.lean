@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c4.Thm_GlobalTheory_EvenOnto_ip_unique
 -- name    : GlobalTheory.EvenOnto.ip_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:46.792202+00:00
 -- url     : https://prove2.me/theorems/93c43aec-048c-517c-a05c-1ee07de8c0e3

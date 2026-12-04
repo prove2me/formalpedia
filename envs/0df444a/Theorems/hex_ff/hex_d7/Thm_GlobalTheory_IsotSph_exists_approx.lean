@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d7.Thm_GlobalTheory_IsotSph_exists_approx
 -- name    : GlobalTheory.IsotSph.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:14.423738+00:00
 -- url     : https://prove2.me/theorems/ffd7947a-c53f-5dd8-8386-1a684e1e8efc

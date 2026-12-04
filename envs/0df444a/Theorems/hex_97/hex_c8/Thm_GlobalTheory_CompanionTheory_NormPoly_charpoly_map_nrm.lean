@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c8.Thm_GlobalTheory_CompanionTheory_NormPoly_charpoly_map_nrm
 -- name    : GlobalTheory.CompanionTheory.NormPoly.charpoly_map_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:04.55478+00:00
 -- url     : https://prove2.me/theorems/97c8def2-b913-590b-ab36-3545c1bd4503

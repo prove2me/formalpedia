@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_91.Thm_GlobalTheory_JointHarm_vhol_ext
 -- name    : GlobalTheory.JointHarm.vhol_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:16.808754+00:00
 -- url     : https://prove2.me/theorems/ae9197fd-c03e-50d7-b850-0c867c98c472

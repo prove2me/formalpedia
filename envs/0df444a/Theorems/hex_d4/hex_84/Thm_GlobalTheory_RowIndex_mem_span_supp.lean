@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_84.Thm_GlobalTheory_RowIndex_mem_span_supp
 -- name    : GlobalTheory.RowIndex.mem_span_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:19.671223+00:00
 -- url     : https://prove2.me/theorems/d48423c1-eb17-5321-a608-0a304321d30a

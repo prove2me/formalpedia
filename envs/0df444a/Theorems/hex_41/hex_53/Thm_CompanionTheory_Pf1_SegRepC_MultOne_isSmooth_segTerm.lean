@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_53.Thm_CompanionTheory_Pf1_SegRepC_MultOne_isSmooth_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.isSmooth_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:33.302811+00:00
 -- url     : https://prove2.me/theorems/415389ce-1a9b-5aef-8f0e-235252bccb7e

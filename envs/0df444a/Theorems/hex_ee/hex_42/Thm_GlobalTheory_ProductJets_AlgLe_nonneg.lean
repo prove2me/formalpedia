@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_GlobalTheory_ProductJets_AlgLe_nonneg
 -- name    : GlobalTheory.ProductJets.AlgLe.nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:29.664522+00:00
 -- url     : https://prove2.me/theorems/ee427274-5847-5a8b-88ea-ff3032f6d585

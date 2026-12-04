@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ce.Thm_GlobalTheory_BlockHeight_ht_blkU_le
 -- name    : GlobalTheory.BlockHeight.ht_blkU_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:27:50.974488+00:00
 -- url     : https://prove2.me/theorems/ffce0958-62a4-5518-99aa-74fd1ed7cd18

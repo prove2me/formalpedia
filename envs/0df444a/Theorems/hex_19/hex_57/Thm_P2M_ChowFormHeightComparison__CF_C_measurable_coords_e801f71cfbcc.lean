@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_57.Thm_P2M_ChowFormHeightComparison__CF_C_measurable_coords_e801f71cfbcc
 -- name    : P2M_ChowFormHeightComparison__CF_C_measurable_coords_e801f71cfbcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:15.986397+00:00
 -- url     : https://prove2.me/theorems/19571e4d-a1d6-5c1f-aaac-93cbabc4f1c1

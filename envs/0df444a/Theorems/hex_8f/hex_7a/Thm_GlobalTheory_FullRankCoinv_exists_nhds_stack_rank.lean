@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7a.Thm_GlobalTheory_FullRankCoinv_exists_nhds_stack_rank
 -- name    : GlobalTheory.FullRankCoinv.exists_nhds_stack_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:03.717243+00:00
 -- url     : https://prove2.me/theorems/8f7a7783-7895-509f-b42f-68e9200b02b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_43.Thm_GlobalTheory_InertLoc_mem_latO_iff
 -- name    : GlobalTheory.InertLoc.mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:52.849761+00:00
 -- url     : https://prove2.me/theorems/f8434968-f67e-563c-8dce-2c7320300515

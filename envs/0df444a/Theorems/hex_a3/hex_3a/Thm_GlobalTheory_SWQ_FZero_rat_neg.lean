@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3a.Thm_GlobalTheory_SWQ_FZero_rat_neg
 -- name    : GlobalTheory.SWQ.FZero.rat_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:23:14.085622+00:00
 -- url     : https://prove2.me/theorems/a33a380d-9db9-55ee-abe2-71d5f55c1203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_66.Thm_GlobalTheory_T_finite_level_facts
 -- name    : GlobalTheory.T.finite_level_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:09:38.051071+00:00
 -- url     : https://prove2.me/theorems/30666c25-f167-54a6-bab6-dbd27255abca

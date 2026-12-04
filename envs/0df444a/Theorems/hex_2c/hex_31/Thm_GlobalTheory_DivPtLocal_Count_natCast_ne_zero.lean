@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_31.Thm_GlobalTheory_DivPtLocal_Count_natCast_ne_zero
 -- name    : GlobalTheory.DivPtLocal.Count.natCast_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:49.614765+00:00
 -- url     : https://prove2.me/theorems/2c311cb9-68f4-5aaa-a321-5b0e9914aae3

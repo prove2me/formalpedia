@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b4.Thm_PositivityTheory_Rg_BcB_F_U_UU_pu_sph_hecke
 -- name    : PositivityTheory.Rg.BcB.F.U.UU.pu_sph_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:23:39.829901+00:00
 -- url     : https://prove2.me/theorems/63b40192-5c5e-507e-88ea-1c94a99f015c

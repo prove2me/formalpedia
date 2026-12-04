@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1c.Thm_GlobalTheory_KerWt_jetMap_scal
 -- name    : GlobalTheory.KerWt.jetMap_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:01.782501+00:00
 -- url     : https://prove2.me/theorems/291cbec4-b810-5ef0-9548-f033972edc0e

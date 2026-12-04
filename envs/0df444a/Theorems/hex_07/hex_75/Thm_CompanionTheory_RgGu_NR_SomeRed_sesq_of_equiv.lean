@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_75.Thm_CompanionTheory_RgGu_NR_SomeRed_sesq_of_equiv
 -- name    : CompanionTheory.RgGu.NR.SomeRed.sesq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:52:57.926917+00:00
 -- url     : https://prove2.me/theorems/077522b9-1752-5d4e-81d1-738de4d253d5

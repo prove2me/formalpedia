@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8e.Thm_PubFrequency_eq_EC_6
 -- name    : PubFrequency.eq_EC_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:31:01.491162+00:00
 -- url     : https://prove2.me/theorems/9d8ec2d8-6f80-4451-9fdf-bc0c941932c3

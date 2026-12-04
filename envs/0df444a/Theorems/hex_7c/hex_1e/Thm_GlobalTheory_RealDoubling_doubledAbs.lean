@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1e.Thm_GlobalTheory_RealDoubling_doubledAbs
 -- name    : GlobalTheory.RealDoubling.doubledAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:13:17.597757+00:00
 -- url     : https://prove2.me/theorems/7c1ea8b8-58cd-5726-b417-9a3fbe269c18

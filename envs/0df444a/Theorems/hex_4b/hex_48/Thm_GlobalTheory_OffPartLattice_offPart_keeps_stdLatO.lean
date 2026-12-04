@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_48.Thm_GlobalTheory_OffPartLattice_offPart_keeps_stdLatO
 -- name    : GlobalTheory.OffPartLattice.offPart_keeps_stdLatO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:00:54.272544+00:00
 -- url     : https://prove2.me/theorems/4b482f48-c3d6-5505-a550-f635a51eb1e1

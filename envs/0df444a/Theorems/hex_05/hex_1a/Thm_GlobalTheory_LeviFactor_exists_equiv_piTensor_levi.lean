@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1a.Thm_GlobalTheory_LeviFactor_exists_equiv_piTensor_levi
 -- name    : GlobalTheory.LeviFactor.exists_equiv_piTensor_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:58:08.450097+00:00
 -- url     : https://prove2.me/theorems/051a2755-2538-5907-b3fd-f53e03a0e640

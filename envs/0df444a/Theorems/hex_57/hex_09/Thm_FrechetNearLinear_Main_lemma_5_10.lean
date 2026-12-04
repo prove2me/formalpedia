@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_09.Thm_FrechetNearLinear_Main_lemma_5_10
 -- name    : FrechetNearLinear.Main.lemma_5_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:35:48.908008+00:00
 -- url     : https://prove2.me/theorems/57092b35-41c4-4a15-90b9-54498a431412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_39.Thm_GlobalTheory_LawTrace_term_mul
 -- name    : GlobalTheory.LawTrace.term_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:24.786216+00:00
 -- url     : https://prove2.me/theorems/83397a0b-c399-542e-ac9b-21b4fecf9e81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_19.Thm_PositivityTheory_Rg_Sw_Glob_OpGenAH_isSch_phase
 -- name    : PositivityTheory.Rg.Sw.Glob.OpGenAH.isSch_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:38:48.58093+00:00
 -- url     : https://prove2.me/theorems/0c1932c9-5e03-5b31-8ebb-9247c9d347c0

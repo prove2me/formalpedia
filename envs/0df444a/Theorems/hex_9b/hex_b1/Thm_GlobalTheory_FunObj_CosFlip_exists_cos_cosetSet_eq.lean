@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b1.Thm_GlobalTheory_FunObj_CosFlip_exists_cos_cosetSet_eq
 -- name    : GlobalTheory.FunObj.CosFlip.exists_cos_cosetSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:42:37.766278+00:00
 -- url     : https://prove2.me/theorems/9bb1222a-e161-5f36-a6ce-668324c276e2

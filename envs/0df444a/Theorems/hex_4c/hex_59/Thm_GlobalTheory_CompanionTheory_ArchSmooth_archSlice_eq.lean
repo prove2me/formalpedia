@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_59.Thm_GlobalTheory_CompanionTheory_ArchSmooth_archSlice_eq
 -- name    : GlobalTheory.CompanionTheory.ArchSmooth.archSlice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:33:00.276865+00:00
 -- url     : https://prove2.me/theorems/4c59552f-79e1-5ee2-bf19-8c93075bd9fb

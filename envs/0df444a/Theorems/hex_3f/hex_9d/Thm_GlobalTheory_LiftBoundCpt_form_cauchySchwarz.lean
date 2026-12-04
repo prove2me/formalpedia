@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9d.Thm_GlobalTheory_LiftBoundCpt_form_cauchySchwarz
 -- name    : GlobalTheory.LiftBoundCpt.form_cauchySchwarz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:03.119462+00:00
 -- url     : https://prove2.me/theorems/3f9df340-0db7-59f0-b1f3-e8946a40d4ad

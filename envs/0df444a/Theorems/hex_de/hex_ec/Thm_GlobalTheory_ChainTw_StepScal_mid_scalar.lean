@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ec.Thm_GlobalTheory_ChainTw_StepScal_mid_scalar
 -- name    : GlobalTheory.ChainTw.StepScal.mid_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:48.110161+00:00
 -- url     : https://prove2.me/theorems/deece858-8b61-5810-9ded-7721441141b1

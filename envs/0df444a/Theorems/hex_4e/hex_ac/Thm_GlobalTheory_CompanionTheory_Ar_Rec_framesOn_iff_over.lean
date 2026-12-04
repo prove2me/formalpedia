@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Rec_framesOn_iff_over
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.framesOn_iff_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:42:19.251997+00:00
 -- url     : https://prove2.me/theorems/4eac1f2a-aa75-59c9-85e6-4f777072a0fb

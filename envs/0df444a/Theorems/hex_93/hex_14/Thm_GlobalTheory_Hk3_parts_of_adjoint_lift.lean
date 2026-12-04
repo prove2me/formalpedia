@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_Hk3_parts_of_adjoint_lift
 -- name    : GlobalTheory.Hk3.parts_of_adjoint_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:39.453016+00:00
 -- url     : https://prove2.me/theorems/931435d0-a35c-54d4-bd27-b52ebe7a4ab3

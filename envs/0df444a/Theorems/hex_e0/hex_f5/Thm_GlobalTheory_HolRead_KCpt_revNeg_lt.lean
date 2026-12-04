@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_HolRead_KCpt_revNeg_lt
 -- name    : GlobalTheory.HolRead.KCpt.revNeg_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:14:47.510728+00:00
 -- url     : https://prove2.me/theorems/e0f586f2-e61a-5ca1-bc65-bfafbf8e6438

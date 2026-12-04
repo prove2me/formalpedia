@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_GlobalTheory_BrRat_covOf_eq
 -- name    : GlobalTheory.BrRat.covOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:38:04.166069+00:00
 -- url     : https://prove2.me/theorems/3dfe1d11-f3d9-5cfc-8670-c468e7b736b6

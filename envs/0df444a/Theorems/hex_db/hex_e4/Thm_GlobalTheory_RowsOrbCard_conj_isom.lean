@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e4.Thm_GlobalTheory_RowsOrbCard_conj_isom
 -- name    : GlobalTheory.RowsOrbCard.conj_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:24.11338+00:00
 -- url     : https://prove2.me/theorems/dbe49f2d-f655-5880-92c5-29bb222195a6

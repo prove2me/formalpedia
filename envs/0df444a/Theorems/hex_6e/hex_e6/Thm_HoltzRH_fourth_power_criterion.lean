@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e6.Thm_HoltzRH_fourth_power_criterion
 -- name    : HoltzRH.fourth_power_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T13:08:33.395535+00:00
 -- url     : https://prove2.me/theorems/6ee6b885-6271-54bf-958e-f63230648d3a

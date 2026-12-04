@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_quot_map_add2e8208c8b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_quot_map_add2e8208c8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:16:24.688351+00:00
 -- url     : https://prove2.me/theorems/82e764b1-4fc3-5e40-b0ae-ef06f5c5a57d

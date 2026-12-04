@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_50.Thm_PositivityTheory_RgUd_TP_Nil_Fib1_lat_smul_le
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib1.lat_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:37.48913+00:00
 -- url     : https://prove2.me/theorems/5a50a468-beb6-54f4-8740-039caf7e5c9b

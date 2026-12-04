@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_GlobalTheory_IndefiniteRowSideFullHecke_RadicalPowers_Lifts_of_hyp
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.RadicalPowers.Lifts.of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:19.721851+00:00
 -- url     : https://prove2.me/theorems/4ff7a937-74b8-53e2-abda-577b1af3c199

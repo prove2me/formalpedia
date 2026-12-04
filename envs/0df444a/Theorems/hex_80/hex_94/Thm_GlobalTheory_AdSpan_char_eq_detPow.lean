@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_94.Thm_GlobalTheory_AdSpan_char_eq_detPow
 -- name    : GlobalTheory.AdSpan.char_eq_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:51.207901+00:00
 -- url     : https://prove2.me/theorems/80947983-bfc6-510a-8e92-5d027bf43e20

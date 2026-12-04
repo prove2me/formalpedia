@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ff.Thm_PositivityTheory_RgUd_Form_U_Lift2_meas_perp_ne_zero
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.meas_perp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:00.772554+00:00
 -- url     : https://prove2.me/theorems/97ff0217-2dd3-5cf6-acc7-c8b247a4d6cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6c.Thm_PositivityTheory_SiegelWeilFormula_KWhit_rel_incM_injective
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.rel_incM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:32:16.413749+00:00
 -- url     : https://prove2.me/theorems/4e6c5c7f-1177-54d9-af42-95fdda8f2fd6

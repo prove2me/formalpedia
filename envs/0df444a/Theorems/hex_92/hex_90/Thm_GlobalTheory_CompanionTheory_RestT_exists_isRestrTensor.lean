@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_90.Thm_GlobalTheory_CompanionTheory_RestT_exists_isRestrTensor
 -- name    : GlobalTheory.CompanionTheory.RestT.exists_isRestrTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:23:46.907188+00:00
 -- url     : https://prove2.me/theorems/9290c0c8-3fdf-538a-bedb-61ee99f1bcca

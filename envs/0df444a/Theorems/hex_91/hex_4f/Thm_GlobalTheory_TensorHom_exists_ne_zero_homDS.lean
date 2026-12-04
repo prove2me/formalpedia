@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4f.Thm_GlobalTheory_TensorHom_exists_ne_zero_homDS
 -- name    : GlobalTheory.TensorHom.exists_ne_zero_homDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:28:10.037579+00:00
 -- url     : https://prove2.me/theorems/914f4b3e-d94b-54a6-9c63-5ec294f5b404

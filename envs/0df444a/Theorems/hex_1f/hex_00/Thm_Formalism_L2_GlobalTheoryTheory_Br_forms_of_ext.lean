@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_00.Thm_Formalism_L2_GlobalTheoryTheory_Br_forms_of_ext
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.forms_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:29:45.101109+00:00
 -- url     : https://prove2.me/theorems/1f006187-008a-53f0-b543-ddcd620265b6

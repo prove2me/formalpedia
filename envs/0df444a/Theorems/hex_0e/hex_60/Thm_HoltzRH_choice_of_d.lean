@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_60.Thm_HoltzRH_choice_of_d
 -- name    : HoltzRH.choice_of_d
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-12-04T13:08:11.499417+00:00
 -- url     : https://prove2.me/theorems/0e607400-b7cf-5174-bd5b-dfbc986e933f

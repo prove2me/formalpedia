@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_78.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_MC_s_raise_section
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.MC.s_raise_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:55:12.882099+00:00
 -- url     : https://prove2.me/theorems/d978a664-f94a-529f-aac9-760432bb7772

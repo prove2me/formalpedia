@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fb.Thm_GlobalTheory_CompanionTheory_WignerShift_update_eq_uPlus
 -- name    : GlobalTheory.CompanionTheory.WignerShift.update_eq_uPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:26.231427+00:00
 -- url     : https://prove2.me/theorems/06fb2d4a-5339-5cbc-b3a7-9ce4c0cac0bb

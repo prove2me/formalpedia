@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_GlobalTheory_Katz_not_isUnit_coeff_of_coboundary_small
 -- name    : GlobalTheory.Katz.not_isUnit_coeff_of_coboundary_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:24.199673+00:00
 -- url     : https://prove2.me/theorems/c656d399-919a-5300-b0a5-3376451f2df2

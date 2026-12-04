@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_39.Thm_GlobalTheory_CompanionTheory_LocalThetaTopology_locallyCompact_units
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTopology.locallyCompact_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:25:51.251073+00:00
 -- url     : https://prove2.me/theorems/2239c99c-0c62-5cd8-8792-8242e1acc41a

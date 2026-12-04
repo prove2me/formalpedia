@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e2.Thm_GlobalTheory_StdUnn_Frame_rat_Jst
 -- name    : GlobalTheory.StdUnn.Frame.rat_Jst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:08:06.720019+00:00
 -- url     : https://prove2.me/theorems/ace2f540-9f38-5d5e-9644-c32466bdc546

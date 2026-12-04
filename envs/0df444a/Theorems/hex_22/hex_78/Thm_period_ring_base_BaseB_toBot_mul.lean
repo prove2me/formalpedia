@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_78.Thm_period_ring_base_BaseB_toBot_mul
 -- name    : period_ring_base.BaseB.toBot_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:22:36.287648+00:00
 -- url     : https://prove2.me/theorems/227891b6-6799-50a2-b286-daf4f2458097

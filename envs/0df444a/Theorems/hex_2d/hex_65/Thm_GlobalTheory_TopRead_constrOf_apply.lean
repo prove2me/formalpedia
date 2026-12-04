@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_65.Thm_GlobalTheory_TopRead_constrOf_apply
 -- name    : GlobalTheory.TopRead.constrOf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:48.257139+00:00
 -- url     : https://prove2.me/theorems/2d65e39f-b566-56d2-b8cf-97aee4a9e663

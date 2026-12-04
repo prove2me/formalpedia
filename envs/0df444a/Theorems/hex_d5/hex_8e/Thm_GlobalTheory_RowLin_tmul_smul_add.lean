@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8e.Thm_GlobalTheory_RowLin_tmul_smul_add
 -- name    : GlobalTheory.RowLin.tmul_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:48.796419+00:00
 -- url     : https://prove2.me/theorems/d58eeec1-88b9-526c-8327-f71fcea0aebb

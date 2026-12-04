@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2d.Thm_GlobalTheory_CuspRep_UnrSat_eventually_hasSatGL_locRep
 -- name    : GlobalTheory.CuspRep.UnrSat.eventually_hasSatGL_locRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:50.104568+00:00
 -- url     : https://prove2.me/theorems/122d7ed0-50c1-5773-a36b-ccd2880e61b1

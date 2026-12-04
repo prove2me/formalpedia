@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_18.Thm_GlobalTheory_DiagIdx_relIndex_intMat_diag
 -- name    : GlobalTheory.DiagIdx.relIndex_intMat_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:45:07.268267+00:00
 -- url     : https://prove2.me/theorems/0a18ea59-61f4-5abd-8a39-6a844acaa544

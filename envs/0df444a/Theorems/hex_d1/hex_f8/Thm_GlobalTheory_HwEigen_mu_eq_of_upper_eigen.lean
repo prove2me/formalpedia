@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f8.Thm_GlobalTheory_HwEigen_mu_eq_of_upper_eigen
 -- name    : GlobalTheory.HwEigen.mu_eq_of_upper_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:34.981847+00:00
 -- url     : https://prove2.me/theorems/d1f8b76b-818c-5d79-9247-0ce79804f7f2

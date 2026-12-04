@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_18.Thm_GlobalTheory_T_doubledVacuumLatticeStabilizer_blocks_keep_lattice
 -- name    : GlobalTheory.T.doubledVacuumLatticeStabilizer_blocks_keep_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:31.369777+00:00
 -- url     : https://prove2.me/theorems/7a18f152-3be6-5bbe-9559-e8d69327fa5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d9.Thm_GlobalTheory_ArchLineAct_archMap_comp
 -- name    : GlobalTheory.ArchLineAct.archMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:33:34.261478+00:00
 -- url     : https://prove2.me/theorems/a5d910cc-df99-5794-b0dd-9d3821bdf0c5

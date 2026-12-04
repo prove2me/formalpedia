@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ad.Thm_GlobalTheory_T_word_occurs_irreducible_subquotient
 -- name    : GlobalTheory.T.word_occurs_irreducible_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:06:02.626683+00:00
 -- url     : https://prove2.me/theorems/b9adfbcb-a52c-5853-83ed-6513b7d1f426

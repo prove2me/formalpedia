@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_29.Thm_GlobalTheory_HilbertSamuel_Data_z_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Data.z_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:49.222988+00:00
 -- url     : https://prove2.me/theorems/dc29c7db-437a-5efe-94a4-f917474f5c04

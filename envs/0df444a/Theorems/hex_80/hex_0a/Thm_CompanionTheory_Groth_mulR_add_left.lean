@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_CompanionTheory_Groth_mulR_add_left
 -- name    : CompanionTheory.Groth.mulR_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:48.100573+00:00
 -- url     : https://prove2.me/theorems/800ab7a0-c7ff-5899-b216-865efbde9aa3

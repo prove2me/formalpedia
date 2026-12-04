@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5e.Thm_GlobalTheory_T_hatLetter_mul_boundedFactor_mem_normalFormSpan
 -- name    : GlobalTheory.T.hatLetter_mul_boundedFactor_mem_normalFormSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:41.75456+00:00
 -- url     : https://prove2.me/theorems/ba5eebcb-2a5f-52b5-a45e-c18ea4f128f8

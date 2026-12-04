@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_aa.Thm_GlobalTheory_DefTransfer_Glob_exists_group
 -- name    : GlobalTheory.DefTransfer.Glob.exists_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:58.63287+00:00
 -- url     : https://prove2.me/theorems/e6aa20fd-2cfb-57b8-9137-ac242721715f

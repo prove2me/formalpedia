@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_38.Thm_GlobalTheory_ConvSeries_gauss_mul_diag_mem
 -- name    : GlobalTheory.ConvSeries.gauss_mul_diag_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:09.429164+00:00
 -- url     : https://prove2.me/theorems/ff387f03-37d0-5317-bac4-8c719a7ed131

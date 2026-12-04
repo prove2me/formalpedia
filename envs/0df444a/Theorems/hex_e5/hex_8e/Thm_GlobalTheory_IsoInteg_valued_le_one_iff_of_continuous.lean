@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8e.Thm_GlobalTheory_IsoInteg_valued_le_one_iff_of_continuous
 -- name    : GlobalTheory.IsoInteg.valued_le_one_iff_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:16:46.929077+00:00
 -- url     : https://prove2.me/theorems/e58ecc09-a3cd-5641-8746-5faf57c7053a

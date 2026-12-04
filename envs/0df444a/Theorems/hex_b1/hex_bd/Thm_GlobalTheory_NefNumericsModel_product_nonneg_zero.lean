@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bd.Thm_GlobalTheory_NefNumericsModel_product_nonneg_zero
 -- name    : GlobalTheory.NefNumericsModel.product_nonneg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:19.938474+00:00
 -- url     : https://prove2.me/theorems/b1bd4b71-7b7d-5bc4-a76c-9a0c55d57da8

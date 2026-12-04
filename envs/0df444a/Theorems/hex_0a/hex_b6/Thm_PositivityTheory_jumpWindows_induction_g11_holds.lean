@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b6.Thm_PositivityTheory_jumpWindows_induction_g11_holds
 -- name    : PositivityTheory.jumpWindows.induction_g11_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:21:37.44113+00:00
 -- url     : https://prove2.me/theorems/0ab6abd3-3459-570a-8408-dcdce2e86645

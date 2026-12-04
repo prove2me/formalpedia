@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ef.Thm_P2M_ChowFormHeightComparison__CF_C_integral_of_lintegral_32806f011691
 -- name    : P2M_ChowFormHeightComparison__CF_C_integral_of_lintegral_32806f011691
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:52.000908+00:00
 -- url     : https://prove2.me/theorems/8eefe4af-69fe-5a1c-8df8-6e17fc549ed9

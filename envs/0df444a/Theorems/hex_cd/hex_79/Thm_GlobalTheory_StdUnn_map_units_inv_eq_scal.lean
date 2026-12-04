@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_79.Thm_GlobalTheory_StdUnn_map_units_inv_eq_scal
 -- name    : GlobalTheory.StdUnn.map_units_inv_eq_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:37.646612+00:00
 -- url     : https://prove2.me/theorems/cd79936e-16b3-5357-9d1a-bd19bead32d6

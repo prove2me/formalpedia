@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_GJForm_exists_integral_ne_zero
 -- name    : GlobalTheory.GJForm.exists_integral_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:25.579996+00:00
 -- url     : https://prove2.me/theorems/5f699032-378e-5863-a298-dea9603aeac0

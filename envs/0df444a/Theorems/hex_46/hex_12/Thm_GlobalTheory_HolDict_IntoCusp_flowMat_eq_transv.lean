@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_12.Thm_GlobalTheory_HolDict_IntoCusp_flowMat_eq_transv
 -- name    : GlobalTheory.HolDict.IntoCusp.flowMat_eq_transv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:06.698126+00:00
 -- url     : https://prove2.me/theorems/4612e32b-7c07-5bbe-9e5a-9f637e7ca44c

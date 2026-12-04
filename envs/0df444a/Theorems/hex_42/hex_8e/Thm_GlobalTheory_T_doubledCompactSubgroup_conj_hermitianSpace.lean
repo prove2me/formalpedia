@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8e.Thm_GlobalTheory_T_doubledCompactSubgroup_conj_hermitianSpace
 -- name    : GlobalTheory.T.doubledCompactSubgroup_conj_hermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:20:29.651798+00:00
 -- url     : https://prove2.me/theorems/428ea132-cade-5299-ad6a-048f2aca50c1

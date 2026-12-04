@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f6.Thm_GlobalTheory_T_isBigLineBundle_pullback_fieldExtension_iff
 -- name    : GlobalTheory.T.isBigLineBundle_pullback_fieldExtension_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:36.992316+00:00
 -- url     : https://prove2.me/theorems/8cf6de83-5359-5a70-9e36-b5c85da9e397

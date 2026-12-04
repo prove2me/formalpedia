@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_59.Thm_GlobalTheory_T_local_compact_cover_by_unit_scalings
 -- name    : GlobalTheory.T.local_compact_cover_by_unit_scalings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:28:41.6935+00:00
 -- url     : https://prove2.me/theorems/fb594c56-3671-587c-9c5c-f8f7849ec387

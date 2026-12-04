@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_aa.Thm_GlobalTheory_CompanionTheory_ContraProd_contra_prodIrr_multiProd
 -- name    : GlobalTheory.CompanionTheory.ContraProd.contra_prodIrr_multiProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:33:57.707518+00:00
 -- url     : https://prove2.me/theorems/a0aa45de-7a47-5b2b-8c72-38f42a431e8c

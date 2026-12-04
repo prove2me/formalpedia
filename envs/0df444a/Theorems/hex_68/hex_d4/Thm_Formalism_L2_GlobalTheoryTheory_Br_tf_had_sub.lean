@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d4.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_had_sub
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_had_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:56.10357+00:00
 -- url     : https://prove2.me/theorems/68d4ecca-3b54-51f1-89e3-5ab73c3d893a

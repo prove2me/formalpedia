@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_55.Thm_GlobalTheory_Hk3_ResWitt_isQA_sigK
 -- name    : GlobalTheory.Hk3.ResWitt.isQA_sigK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:17.773389+00:00
 -- url     : https://prove2.me/theorems/3255a3a8-c37e-5db3-a6a8-f4255f3031d8

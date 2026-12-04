@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c4.Thm_GlobalTheory_T_pointCarriesFrameFlags_transfer_between_flag_bundles
 -- name    : GlobalTheory.T.pointCarriesFrameFlags_transfer_between_flag_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:23:51.704988+00:00
 -- url     : https://prove2.me/theorems/8dc4c145-a021-5434-aafe-1ca10f2abe80

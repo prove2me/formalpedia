@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_58.Thm_GlobalTheory_CompanionTheory_UnrCM_algebraMap_int_ringOfIntegers_surjective
 -- name    : GlobalTheory.CompanionTheory.UnrCM.algebraMap_int_ringOfIntegers_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:17.441359+00:00
 -- url     : https://prove2.me/theorems/36589e58-81f7-512b-8ab4-67371289a2cc

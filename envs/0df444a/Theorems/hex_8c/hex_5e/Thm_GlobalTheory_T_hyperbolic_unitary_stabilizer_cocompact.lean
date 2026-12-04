@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5e.Thm_GlobalTheory_T_hyperbolic_unitary_stabilizer_cocompact
 -- name    : GlobalTheory.T.hyperbolic_unitary_stabilizer_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:07:30.635257+00:00
 -- url     : https://prove2.me/theorems/8c5ebf31-bc99-5a83-af6c-d79fd9e4d00b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_df.Thm_GlobalTheory_InertTypeIso_inType_iso_sorted_pos
 -- name    : GlobalTheory.InertTypeIso.inType_iso_sorted_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:51.40486+00:00
 -- url     : https://prove2.me/theorems/45dff0eb-c1da-5583-bb6b-b2164674b657

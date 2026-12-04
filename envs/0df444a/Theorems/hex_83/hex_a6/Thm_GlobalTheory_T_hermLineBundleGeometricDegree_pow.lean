@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a6.Thm_GlobalTheory_T_hermLineBundleGeometricDegree_pow
 -- name    : GlobalTheory.T.hermLineBundleGeometricDegree_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:44.358585+00:00
 -- url     : https://prove2.me/theorems/83a60b6a-eb99-5237-90a0-51c336b525d4

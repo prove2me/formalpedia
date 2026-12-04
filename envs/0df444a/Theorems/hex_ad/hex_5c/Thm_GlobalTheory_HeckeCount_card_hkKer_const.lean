@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5c.Thm_GlobalTheory_HeckeCount_card_hkKer_const
 -- name    : GlobalTheory.HeckeCount.card_hkKer_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:54:33.185832+00:00
 -- url     : https://prove2.me/theorems/ad5cfcd8-d581-5462-bf49-4b1bc06597cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_GlobalTheory_T_unitaryMatrix_of_orthonormal_localBasis_allPlaces
 -- name    : GlobalTheory.T.unitaryMatrix_of_orthonormal_localBasis_allPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:02:37.123835+00:00
 -- url     : https://prove2.me/theorems/b37847ac-08f2-5d6b-afee-2ecb4ed17669

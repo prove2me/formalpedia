@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f1.Thm_GlobalTheory_CompanionTheory_OrbitCount_ncard_orbit
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.ncard_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:58:02.670569+00:00
 -- url     : https://prove2.me/theorems/e1f1040d-eca1-5791-a841-d2d6d5f2b49d

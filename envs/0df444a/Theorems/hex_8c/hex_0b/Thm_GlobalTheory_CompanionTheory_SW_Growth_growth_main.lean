@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0b.Thm_GlobalTheory_CompanionTheory_SW_Growth_growth_main
 -- name    : GlobalTheory.CompanionTheory.SW.Growth.growth_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:45:32.837665+00:00
 -- url     : https://prove2.me/theorems/8c0b3f0e-0c04-5875-b7ff-b1c7dd62fb82

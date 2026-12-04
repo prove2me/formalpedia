@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0c.Thm_GlobalTheory_Mem_Col2_Lv_exists_herm_level
 -- name    : GlobalTheory.Mem.Col2.Lv.exists_herm_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:08:58.219298+00:00
 -- url     : https://prove2.me/theorems/7e0c709f-015f-5818-9de0-705d2851be61

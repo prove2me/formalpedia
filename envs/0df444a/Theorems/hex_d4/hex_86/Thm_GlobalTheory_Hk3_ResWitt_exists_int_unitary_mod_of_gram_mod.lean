@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_86.Thm_GlobalTheory_Hk3_ResWitt_exists_int_unitary_mod_of_gram_mod
 -- name    : GlobalTheory.Hk3.ResWitt.exists_int_unitary_mod_of_gram_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:33.114201+00:00
 -- url     : https://prove2.me/theorems/d4869c27-ce5e-5a05-b912-011ad13f1747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_96.Thm_GlobalTheory_eq_one_of_forall_norm_pow_sub_one_lt
 -- name    : GlobalTheory.eq_one_of_forall_norm_pow_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:17.312976+00:00
 -- url     : https://prove2.me/theorems/8c964237-edbc-53f3-8421-f76f02358ea2

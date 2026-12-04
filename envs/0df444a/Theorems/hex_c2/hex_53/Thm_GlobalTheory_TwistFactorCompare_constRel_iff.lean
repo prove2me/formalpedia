@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_53.Thm_GlobalTheory_TwistFactorCompare_constRel_iff
 -- name    : GlobalTheory.TwistFactorCompare.constRel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:30.754605+00:00
 -- url     : https://prove2.me/theorems/c253775f-948e-5f9d-8196-f94a5edacbc7

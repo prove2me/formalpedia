@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_49.Thm_Formalism_L2_SG_Pf_AllRowsPCount_Ep_supp
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.Ep_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:04.483241+00:00
 -- url     : https://prove2.me/theorems/2c49dada-c2b5-5e76-a9a2-ade79f39d8e2

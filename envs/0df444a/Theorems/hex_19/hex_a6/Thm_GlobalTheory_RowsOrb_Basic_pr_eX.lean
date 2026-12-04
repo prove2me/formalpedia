@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a6.Thm_GlobalTheory_RowsOrb_Basic_pr_eX
 -- name    : GlobalTheory.RowsOrb.Basic.pr_eX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:03.558367+00:00
 -- url     : https://prove2.me/theorems/19a678b9-d5d4-566f-b1bd-3a003f77da59

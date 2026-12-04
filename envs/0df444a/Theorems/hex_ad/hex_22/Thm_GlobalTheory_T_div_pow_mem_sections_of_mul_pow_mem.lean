@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_T_div_pow_mem_sections_of_mul_pow_mem
 -- name    : GlobalTheory.T.div_pow_mem_sections_of_mul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:29.325484+00:00
 -- url     : https://prove2.me/theorems/ad22cbbc-114e-52b4-accb-b76949ca183f

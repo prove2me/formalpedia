@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_51.Thm_GlobalTheory_T_eisenstein_coefficient_block_unfolding
 -- name    : GlobalTheory.T.eisenstein_coefficient_block_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:24:24.858872+00:00
 -- url     : https://prove2.me/theorems/7951f5fa-f5a2-5612-9fd7-0a45601414a5

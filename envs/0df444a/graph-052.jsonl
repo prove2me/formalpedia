@@ -94363,7 +94363,7 @@
 {"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsChoiKrausDecomposition", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsEntanglementBreaking", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_1", "child": "WildeQIT_classicalTraceDist", "via": ["statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_1", "child": "WildeQIT_classicalTraceDist", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_EntManip_schmidtVec", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}

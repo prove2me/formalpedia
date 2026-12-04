@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_55.Thm_GlobalTheory_NL_CokerKill_key_inclusion
 -- name    : GlobalTheory.NL.CokerKill.key_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:26:17.104967+00:00
 -- url     : https://prove2.me/theorems/2b5504a2-bd44-5461-a9f7-eb5d61d013a6

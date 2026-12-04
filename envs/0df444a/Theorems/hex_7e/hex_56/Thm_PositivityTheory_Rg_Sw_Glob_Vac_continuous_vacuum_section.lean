@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_PositivityTheory_Rg_Sw_Glob_Vac_continuous_vacuum_section
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.continuous_vacuum_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:10:02.314854+00:00
 -- url     : https://prove2.me/theorems/7e56e096-ef78-548f-8f60-51976c6c84de

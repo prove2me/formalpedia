@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bb.Thm_GlobalTheory_InertCellLocal_wMi_mul_wM
 -- name    : GlobalTheory.InertCellLocal.wMi_mul_wM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:02:18.679879+00:00
 -- url     : https://prove2.me/theorems/82bbf012-e6c0-5572-9ea2-34b0a8177127

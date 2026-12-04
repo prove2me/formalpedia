@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bf.Thm_PositivityTheory_SiegelWeilFormula_GReal_isOpen_unitDet
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.isOpen_unitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:36.054822+00:00
 -- url     : https://prove2.me/theorems/2bbfe1d0-b152-5057-b650-06e21370c750

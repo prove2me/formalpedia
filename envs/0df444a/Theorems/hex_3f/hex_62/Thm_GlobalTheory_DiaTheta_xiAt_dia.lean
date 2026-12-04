@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_62.Thm_GlobalTheory_DiaTheta_xiAt_dia
 -- name    : GlobalTheory.DiaTheta.xiAt_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:13.140153+00:00
 -- url     : https://prove2.me/theorems/3f623687-db33-5ce5-ba47-29efb7bf91b0

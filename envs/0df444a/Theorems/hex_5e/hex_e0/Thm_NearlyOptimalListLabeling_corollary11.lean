@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e0.Thm_NearlyOptimalListLabeling_corollary11
 -- name    : NearlyOptimalListLabeling.corollary11
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T21:56:45.397444+00:00
 -- url     : https://prove2.me/theorems/5ee08b4c-d9b1-539f-a86d-367b8953cc62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_29.Thm_GlobalTheory_IsoInteg_map_le_one
 -- name    : GlobalTheory.IsoInteg.map_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:25:21.101669+00:00
 -- url     : https://prove2.me/theorems/13296109-38b6-5541-90fe-9fca43d7ccc1

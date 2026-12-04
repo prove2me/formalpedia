@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ae.Thm_GlobalTheory_Mem_TorsionRam_valuation_sub_lt
 -- name    : GlobalTheory.Mem.TorsionRam.valuation_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:28.228488+00:00
 -- url     : https://prove2.me/theorems/d2ae88cf-7c46-5fad-adda-b737f3b8a7d3

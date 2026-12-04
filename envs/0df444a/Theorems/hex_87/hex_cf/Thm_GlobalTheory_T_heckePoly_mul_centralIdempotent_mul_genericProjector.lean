@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cf.Thm_GlobalTheory_T_heckePoly_mul_centralIdempotent_mul_genericProjector
 -- name    : GlobalTheory.T.heckePoly_mul_centralIdempotent_mul_genericProjector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:26.335633+00:00
 -- url     : https://prove2.me/theorems/87cffb08-22b6-59c1-b315-75a5788e93cb

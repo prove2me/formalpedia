@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_22.Thm_GlobalTheory_CompanionTheory_GunrVol_entry_mem
 -- name    : GlobalTheory.CompanionTheory.GunrVol.entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:35.416587+00:00
 -- url     : https://prove2.me/theorems/b82289ac-ceeb-5498-b798-59775fc1142f

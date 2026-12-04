@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_34.Thm_PositivityTheory_Sph_coef_aug
 -- name    : PositivityTheory.Sph.coef_aug
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:13:51.610162+00:00
 -- url     : https://prove2.me/theorems/e434068c-e3d6-5ddc-b349-02398f95670c

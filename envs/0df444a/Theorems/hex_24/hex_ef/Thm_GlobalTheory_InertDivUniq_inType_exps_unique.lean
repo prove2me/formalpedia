@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ef.Thm_GlobalTheory_InertDivUniq_inType_exps_unique
 -- name    : GlobalTheory.InertDivUniq.inType_exps_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:34.87048+00:00
 -- url     : https://prove2.me/theorems/24ef571f-f552-5850-a7c4-e7b69b49687f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_GlobalTheory_FockSph_killed_mono
 -- name    : GlobalTheory.FockSph.killed_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:46:42.354106+00:00
 -- url     : https://prove2.me/theorems/dbabe797-9884-51f2-985d-4723545a938a

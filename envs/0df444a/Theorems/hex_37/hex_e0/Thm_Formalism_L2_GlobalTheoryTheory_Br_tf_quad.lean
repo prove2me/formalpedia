@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e0.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_quad
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:36.267932+00:00
 -- url     : https://prove2.me/theorems/37e07a1b-df86-566e-a1fa-f2be42b56b04

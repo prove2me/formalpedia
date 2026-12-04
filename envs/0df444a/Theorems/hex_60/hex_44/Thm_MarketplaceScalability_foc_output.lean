@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_MarketplaceScalability_foc_output
 -- name    : MarketplaceScalability.foc_output
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:51:08.332088+00:00
 -- url     : https://prove2.me/theorems/60447f5d-552f-4be7-96fc-645be13e488c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_67.Thm_GlobalTheory_RatAut_of_oi_comm
 -- name    : GlobalTheory.RatAut.of_oi_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:05.258563+00:00
 -- url     : https://prove2.me/theorems/4467de89-d78c-539d-b39b-801e770dbfef

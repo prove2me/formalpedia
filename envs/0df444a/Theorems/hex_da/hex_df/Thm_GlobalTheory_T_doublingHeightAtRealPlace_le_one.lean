@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_df.Thm_GlobalTheory_T_doublingHeightAtRealPlace_le_one
 -- name    : GlobalTheory.T.doublingHeightAtRealPlace_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:04:08.015482+00:00
 -- url     : https://prove2.me/theorems/dadfbcc1-4f85-544f-9204-986d92d773ac

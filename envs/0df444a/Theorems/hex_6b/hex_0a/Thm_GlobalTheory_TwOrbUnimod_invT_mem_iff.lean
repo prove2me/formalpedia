@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0a.Thm_GlobalTheory_TwOrbUnimod_invT_mem_iff
 -- name    : GlobalTheory.TwOrbUnimod.invT_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:06:37.12407+00:00
 -- url     : https://prove2.me/theorems/6b0a4fcc-d63c-5027-be81-6aef3bc9647a

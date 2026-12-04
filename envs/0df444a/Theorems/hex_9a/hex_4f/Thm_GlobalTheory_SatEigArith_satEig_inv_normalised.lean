@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4f.Thm_GlobalTheory_SatEigArith_satEig_inv_normalised
 -- name    : GlobalTheory.SatEigArith.satEig_inv_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:28:47.19359+00:00
 -- url     : https://prove2.me/theorems/9a4fbb6d-4eb2-5eed-9000-3b742387f81c

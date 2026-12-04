@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_13.Thm_PositivityTheory_Groth_SegJ_jm_seg
 -- name    : PositivityTheory.Groth.SegJ.jm_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:04:51.752852+00:00
 -- url     : https://prove2.me/theorems/f1135756-8dff-54ae-8c56-d9106caa2c67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_PositivityTheory_Pf1_SegRepC_Twist_not_equiv_segTerm
 -- name    : PositivityTheory.Pf1.SegRepC.Twist.not_equiv_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:05.633034+00:00
 -- url     : https://prove2.me/theorems/47e65e9d-d95c-58b1-80a6-bf60dff5a025

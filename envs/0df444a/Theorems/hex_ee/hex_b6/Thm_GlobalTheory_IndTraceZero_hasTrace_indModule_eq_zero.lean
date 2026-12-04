@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b6.Thm_GlobalTheory_IndTraceZero_hasTrace_indModule_eq_zero
 -- name    : GlobalTheory.IndTraceZero.hasTrace_indModule_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:51.665578+00:00
 -- url     : https://prove2.me/theorems/eeb6fe01-8309-5982-98d9-de5e817fb9ce

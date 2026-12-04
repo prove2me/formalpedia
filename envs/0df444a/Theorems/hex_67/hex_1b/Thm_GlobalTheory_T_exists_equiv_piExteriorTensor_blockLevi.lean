@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1b.Thm_GlobalTheory_T_exists_equiv_piExteriorTensor_blockLevi
 -- name    : GlobalTheory.T.exists_equiv_piExteriorTensor_blockLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:35:02.737067+00:00
 -- url     : https://prove2.me/theorems/671b1e16-68a4-543e-af31-11b31d870bee

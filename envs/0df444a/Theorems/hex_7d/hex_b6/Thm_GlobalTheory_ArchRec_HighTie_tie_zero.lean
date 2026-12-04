@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b6.Thm_GlobalTheory_ArchRec_HighTie_tie_zero
 -- name    : GlobalTheory.ArchRec.HighTie.tie_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:22.156823+00:00
 -- url     : https://prove2.me/theorems/7db63e45-9737-53ca-a0df-2ac83f0a8d78

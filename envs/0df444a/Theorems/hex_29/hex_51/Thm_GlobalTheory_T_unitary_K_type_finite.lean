@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_51.Thm_GlobalTheory_T_unitary_K_type_finite
 -- name    : GlobalTheory.T.unitary_K_type_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:14:17.645997+00:00
 -- url     : https://prove2.me/theorems/29516c60-be81-5d2e-83e9-01fab757b8d9

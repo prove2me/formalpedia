@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_06.Thm_GlobalTheory_ThA_BpDict_weightFrom_swap
 -- name    : GlobalTheory.ThA.BpDict.weightFrom_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:07:17.903715+00:00
 -- url     : https://prove2.me/theorems/6806cef0-396e-5e79-a8e9-853a4fd5d6e5

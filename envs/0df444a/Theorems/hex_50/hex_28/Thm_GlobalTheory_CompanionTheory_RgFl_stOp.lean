@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_GlobalTheory_CompanionTheory_RgFl_stOp
 -- name    : GlobalTheory.CompanionTheory.RgFl.stOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:11:33.636403+00:00
 -- url     : https://prove2.me/theorems/502809ce-0201-53d0-82ee-8f46df9b7494

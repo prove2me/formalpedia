@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cf.Thm_GlobalTheory_HyodoFE_finrank_finite_cocycles_le
 -- name    : GlobalTheory.HyodoFE.finrank_finite_cocycles_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:54:59.155856+00:00
 -- url     : https://prove2.me/theorems/10cf041c-cded-5059-9034-5368acdbf8a4

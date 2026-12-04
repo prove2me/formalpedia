@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_02.Thm_GlobalTheory_KerT_UK_intAt_smul_mem
 -- name    : GlobalTheory.KerT.UK.intAt_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:03:46.533295+00:00
 -- url     : https://prove2.me/theorems/0502373c-e3d2-5b7a-8230-9eef1f855155

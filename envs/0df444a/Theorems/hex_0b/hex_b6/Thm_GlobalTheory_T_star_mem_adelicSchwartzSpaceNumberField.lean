@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b6.Thm_GlobalTheory_T_star_mem_adelicSchwartzSpaceNumberField
 -- name    : GlobalTheory.T.star_mem_adelicSchwartzSpaceNumberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:27:34.52145+00:00
 -- url     : https://prove2.me/theorems/0bb60377-384a-52f7-87aa-2bf8efb21bfb

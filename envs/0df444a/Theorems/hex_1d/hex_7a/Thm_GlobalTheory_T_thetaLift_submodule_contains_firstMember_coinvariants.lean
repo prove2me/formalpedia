@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7a.Thm_GlobalTheory_T_thetaLift_submodule_contains_firstMember_coinvariants
 -- name    : GlobalTheory.T.thetaLift_submodule_contains_firstMember_coinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:31.802376+00:00
 -- url     : https://prove2.me/theorems/1d7ac18a-8d7c-5bff-a32a-930fea70c4d4

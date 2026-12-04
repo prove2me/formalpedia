@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_43.Thm_GlobalTheory_NormalCore_ebox_eq_biUnion_disjoint
 -- name    : GlobalTheory.NormalCore.ebox_eq_biUnion_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:25:57.43347+00:00
 -- url     : https://prove2.me/theorems/3c434f99-1851-5e95-ac86-94c86f899f48

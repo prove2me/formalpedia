@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8d.Thm_GlobalTheory_T_mem_tensorLatticeAtPlace_iff_frame_coordinates_integral
 -- name    : GlobalTheory.T.mem_tensorLatticeAtPlace_iff_frame_coordinates_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:28:45.753577+00:00
 -- url     : https://prove2.me/theorems/918d9ad7-d3a2-5047-acb0-a748e77aeb24

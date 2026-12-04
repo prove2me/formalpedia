@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_80.Thm_GlobalTheory_SWQ_FZero_liftC_apply
 -- name    : GlobalTheory.SWQ.FZero.liftC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:22.861001+00:00
 -- url     : https://prove2.me/theorems/0280ccdc-929c-5f89-833d-0f12adcfb7c7

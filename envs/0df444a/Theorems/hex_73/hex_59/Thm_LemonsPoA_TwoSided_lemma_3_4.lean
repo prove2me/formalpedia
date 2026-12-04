@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_59.Thm_LemonsPoA_TwoSided_lemma_3_4
 -- name    : LemonsPoA.TwoSided.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:11:22.890426+00:00
 -- url     : https://prove2.me/theorems/73595cba-df8f-445b-9cbd-dfd3b798bbdc

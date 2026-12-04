@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_09.Thm_GlobalTheory_CompactLine_exists_line_in_kInf_skew
 -- name    : GlobalTheory.CompactLine.exists_line_in_kInf_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:45:47.236717+00:00
 -- url     : https://prove2.me/theorems/0f099165-2ce0-55ed-9c66-08da4c5eb69a

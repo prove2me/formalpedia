@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0f.Thm_GlobalTheory_UnramDiscr_unramIn_iff_differentIdeal_eq_top
 -- name    : GlobalTheory.UnramDiscr.unramIn_iff_differentIdeal_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:58:02.990058+00:00
 -- url     : https://prove2.me/theorems/f70f9f2a-2d46-56fc-b20f-2b6f0a0fd5e8

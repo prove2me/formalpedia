@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c6.Thm_PositivityTheory_SiegelWeilFormula_Gen_WQ_lpack
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.WQ.lpack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:03:31.552746+00:00
 -- url     : https://prove2.me/theorems/dcc6dd06-6b6e-5426-a00d-6e33775d8d80

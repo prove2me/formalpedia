@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4b.Thm_UpperTheory_V_WeylC_dOf_conj
 -- name    : UpperTheory.V.WeylC.dOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:03:39.915482+00:00
 -- url     : https://prove2.me/theorems/cf4b5e78-1d30-5033-8779-3e7c5ca7e86b

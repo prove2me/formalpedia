@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ba.Thm_GlobalTheory_T_doublingSiegel_eq_levi_mul_unipotent
 -- name    : GlobalTheory.T.doublingSiegel_eq_levi_mul_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:35:54.79997+00:00
 -- url     : https://prove2.me/theorems/b9ba2e7c-adca-56a8-a055-cdc5d2b9ba8c

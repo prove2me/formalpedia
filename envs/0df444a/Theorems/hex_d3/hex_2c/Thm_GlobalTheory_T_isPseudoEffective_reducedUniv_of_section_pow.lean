@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2c.Thm_GlobalTheory_T_isPseudoEffective_reducedUniv_of_section_pow
 -- name    : GlobalTheory.T.isPseudoEffective_reducedUniv_of_section_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:49.442422+00:00
 -- url     : https://prove2.me/theorems/d32c5816-1511-551a-87a3-e8836d984a59

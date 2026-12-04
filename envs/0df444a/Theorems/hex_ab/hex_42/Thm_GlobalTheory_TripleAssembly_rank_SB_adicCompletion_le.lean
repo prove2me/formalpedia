@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_42.Thm_GlobalTheory_TripleAssembly_rank_SB_adicCompletion_le
 -- name    : GlobalTheory.TripleAssembly.rank_SB_adicCompletion_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:51:32.54558+00:00
 -- url     : https://prove2.me/theorems/ab42bd6d-28da-5721-a1d4-bb0e362ae54c

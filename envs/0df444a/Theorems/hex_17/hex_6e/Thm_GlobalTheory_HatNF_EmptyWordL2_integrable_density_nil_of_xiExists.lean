@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6e.Thm_GlobalTheory_HatNF_EmptyWordL2_integrable_density_nil_of_xiExists
 -- name    : GlobalTheory.HatNF.EmptyWordL2.integrable_density_nil_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:31.567196+00:00
 -- url     : https://prove2.me/theorems/176e9949-a005-5949-b70d-38988dbfcacd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_63.Thm_GlobalTheory_BSP_HeightSInt_step
 -- name    : GlobalTheory.BSP.HeightSInt.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:15.027831+00:00
 -- url     : https://prove2.me/theorems/07636d40-6b9c-5c68-a13a-e8ca8bbf2d3a

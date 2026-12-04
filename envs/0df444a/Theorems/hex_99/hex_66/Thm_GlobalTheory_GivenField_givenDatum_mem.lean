@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_66.Thm_GlobalTheory_GivenField_givenDatum_mem
 -- name    : GlobalTheory.GivenField.givenDatum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:23:09.785778+00:00
 -- url     : https://prove2.me/theorems/996654bd-2584-5868-89d0-1bf8d3ace6bb

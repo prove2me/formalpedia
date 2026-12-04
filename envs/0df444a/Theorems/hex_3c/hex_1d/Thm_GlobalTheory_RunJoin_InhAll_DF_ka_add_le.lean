@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1d.Thm_GlobalTheory_RunJoin_InhAll_DF_ka_add_le
 -- name    : GlobalTheory.RunJoin.InhAll.DF_ka_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:16.550046+00:00
 -- url     : https://prove2.me/theorems/3c1d93de-1fba-537d-b512-ae3ff479c802

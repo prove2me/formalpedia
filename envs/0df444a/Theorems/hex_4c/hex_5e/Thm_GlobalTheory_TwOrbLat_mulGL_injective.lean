@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5e.Thm_GlobalTheory_TwOrbLat_mulGL_injective
 -- name    : GlobalTheory.TwOrbLat.mulGL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:27:26.5901+00:00
 -- url     : https://prove2.me/theorems/4c5e3c8a-4a0d-5f64-9f44-ece053cd906e

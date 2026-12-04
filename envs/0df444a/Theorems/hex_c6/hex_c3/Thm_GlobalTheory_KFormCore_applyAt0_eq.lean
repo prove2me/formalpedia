@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_GlobalTheory_KFormCore_applyAt0_eq
 -- name    : GlobalTheory.KFormCore.applyAt0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:00.815668+00:00
 -- url     : https://prove2.me/theorems/c6c3dd23-9cca-5bc2-8bda-5508f965981b

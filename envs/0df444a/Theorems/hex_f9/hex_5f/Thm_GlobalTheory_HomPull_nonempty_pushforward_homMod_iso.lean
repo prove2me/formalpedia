@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5f.Thm_GlobalTheory_HomPull_nonempty_pushforward_homMod_iso
 -- name    : GlobalTheory.HomPull.nonempty_pushforward_homMod_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:38:11.109635+00:00
 -- url     : https://prove2.me/theorems/f95f1c1c-d650-5d49-91f8-4442a3b5a331

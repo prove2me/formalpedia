@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_GlobalTheory_Core_Rk_World0_bare_ofGap
 -- name    : GlobalTheory.Core.Rk.World0.bare_ofGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:33:17.11715+00:00
 -- url     : https://prove2.me/theorems/5bccb997-6b0a-5f80-93f1-d9671b2104c4

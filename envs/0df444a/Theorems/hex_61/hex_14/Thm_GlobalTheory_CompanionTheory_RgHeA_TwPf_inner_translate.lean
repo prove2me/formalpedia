@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_14.Thm_GlobalTheory_CompanionTheory_RgHeA_TwPf_inner_translate
 -- name    : GlobalTheory.CompanionTheory.RgHeA.TwPf.inner_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:54.696763+00:00
 -- url     : https://prove2.me/theorems/61140dcd-b68d-57eb-8f2e-e7edd28932f3

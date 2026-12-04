@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cb.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabFix_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabFix_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:34:31.441079+00:00
 -- url     : https://prove2.me/theorems/b2cb68c0-c7bd-5d48-bbd9-1fea2b7f5810

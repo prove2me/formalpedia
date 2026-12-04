@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_df.Thm_GlobalTheory_HolDict_BackHol_continuous_archM
 -- name    : GlobalTheory.HolDict.BackHol.continuous_archM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:37:23.72159+00:00
 -- url     : https://prove2.me/theorems/8ddfbb1f-5d85-56e8-83e7-66f2a3b16596

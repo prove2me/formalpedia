@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_aa.Thm_GlobalTheory_KFinStable_exists_finDim_stable
 -- name    : GlobalTheory.KFinStable.exists_finDim_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:17.077482+00:00
 -- url     : https://prove2.me/theorems/76aa2407-be46-58ce-b631-852d32303193

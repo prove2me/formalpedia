@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_RemoveBlock_partner_true_eq
 -- name    : GlobalTheory.RemoveBlock.partner_true_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:51.963483+00:00
 -- url     : https://prove2.me/theorems/e179d95a-0ab5-5d41-ad9f-c32c679c9cd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_60.Thm_GlobalTheory_Mem_R3_Model_grpAt_iff
 -- name    : GlobalTheory.Mem.R3.Model.grpAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:51.799022+00:00
 -- url     : https://prove2.me/theorems/6f60f098-5fd1-5f17-8e5b-af9e0834f996

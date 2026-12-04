@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7e.Thm_GlobalTheory_Mem_R3_Rw_NumDef_lidx_map_inj
 -- name    : GlobalTheory.Mem.R3.Rw.NumDef.lidx_map_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:02:53.637927+00:00
 -- url     : https://prove2.me/theorems/647e97fd-6de4-55ce-9d28-dd2b776c7898

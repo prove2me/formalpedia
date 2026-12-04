@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e7.Thm_GlobalTheory_CompanionTheory_RswNoFrame_congrOver_of_free
 -- name    : GlobalTheory.CompanionTheory.RswNoFrame.congrOver_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:11.975282+00:00
 -- url     : https://prove2.me/theorems/08e7fa07-f38f-5079-92c1-4d10b8210dd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_75.Thm_GlobalTheory_T_doubling_sphericalVacua_to_doubled_lattice_vacuum
 -- name    : GlobalTheory.T.doubling_sphericalVacua_to_doubled_lattice_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:03:17.22002+00:00
 -- url     : https://prove2.me/theorems/1e751abc-394e-5dd3-ac52-1b048d773aab

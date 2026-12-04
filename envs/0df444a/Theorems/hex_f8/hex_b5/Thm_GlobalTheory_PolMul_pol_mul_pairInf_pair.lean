@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b5.Thm_GlobalTheory_PolMul_pol_mul_pairInf_pair
 -- name    : GlobalTheory.PolMul.pol_mul_pairInf_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:56:07.556215+00:00
 -- url     : https://prove2.me/theorems/f8b5e86d-a204-54ab-8adb-4de9222f1645

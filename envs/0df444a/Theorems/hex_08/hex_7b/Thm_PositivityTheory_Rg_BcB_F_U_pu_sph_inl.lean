@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7b.Thm_PositivityTheory_Rg_BcB_F_U_pu_sph_inl
 -- name    : PositivityTheory.Rg.BcB.F.U.pu_sph_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:40.548134+00:00
 -- url     : https://prove2.me/theorems/087b7a24-ca03-5e2a-b632-8dcd605fb229

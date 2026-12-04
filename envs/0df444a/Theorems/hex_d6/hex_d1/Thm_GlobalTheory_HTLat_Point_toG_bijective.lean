@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d1.Thm_GlobalTheory_HTLat_Point_toG_bijective
 -- name    : GlobalTheory.HTLat.Point.toG_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:54:49.497088+00:00
 -- url     : https://prove2.me/theorems/d6d18680-2a4e-5429-bd48-b6dfad8a3ab8

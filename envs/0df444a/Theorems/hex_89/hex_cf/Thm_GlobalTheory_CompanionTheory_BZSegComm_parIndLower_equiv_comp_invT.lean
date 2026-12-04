@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cf.Thm_GlobalTheory_CompanionTheory_BZSegComm_parIndLower_equiv_comp_invT
 -- name    : GlobalTheory.CompanionTheory.BZSegComm.parIndLower_equiv_comp_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:05:04.810274+00:00
 -- url     : https://prove2.me/theorems/89cfa72f-a06a-5b04-b2a8-90c45085bf6e

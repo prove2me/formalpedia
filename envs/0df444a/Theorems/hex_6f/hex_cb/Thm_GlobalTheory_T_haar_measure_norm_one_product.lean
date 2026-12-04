@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cb.Thm_GlobalTheory_T_haar_measure_norm_one_product
 -- name    : GlobalTheory.T.haar_measure_norm_one_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:53:40.625124+00:00
 -- url     : https://prove2.me/theorems/6fcb5a56-822a-5b17-bd9e-9998604ad9af

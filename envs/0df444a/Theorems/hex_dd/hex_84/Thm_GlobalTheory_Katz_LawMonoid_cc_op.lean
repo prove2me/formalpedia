@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_84.Thm_GlobalTheory_Katz_LawMonoid_cc_op
 -- name    : GlobalTheory.Katz.LawMonoid.cc_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:08.485562+00:00
 -- url     : https://prove2.me/theorems/dd846ffa-039b-5880-a1b0-3d7ac9abde2c

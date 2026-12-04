@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fe.Thm_GlobalTheory_RowDictR_entry_zero
 -- name    : GlobalTheory.RowDictR.entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:18:11.205639+00:00
 -- url     : https://prove2.me/theorems/8cfee118-7294-52ed-a447-ccd9d8aae3f7

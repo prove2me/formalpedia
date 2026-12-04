@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bd.Thm_GlobalTheory_BrNormCompare_const_eq
 -- name    : GlobalTheory.BrNormCompare.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:00:46.151018+00:00
 -- url     : https://prove2.me/theorems/a5bd9b51-0c0b-5eb1-b39e-a97aa95e3284

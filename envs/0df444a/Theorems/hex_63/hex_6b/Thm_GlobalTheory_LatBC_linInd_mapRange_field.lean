@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6b.Thm_GlobalTheory_LatBC_linInd_mapRange_field
 -- name    : GlobalTheory.LatBC.linInd_mapRange_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:49.576005+00:00
 -- url     : https://prove2.me/theorems/636b019c-d5fc-5ac1-b69c-6a881af33c4a

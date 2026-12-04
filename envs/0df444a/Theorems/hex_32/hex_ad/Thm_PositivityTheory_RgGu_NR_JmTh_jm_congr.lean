@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ad.Thm_PositivityTheory_RgGu_NR_JmTh_jm_congr
 -- name    : PositivityTheory.RgGu.NR.JmTh.jm_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:06:56.128714+00:00
 -- url     : https://prove2.me/theorems/32ad2cae-fc58-5a0f-9230-7529a7de92f7

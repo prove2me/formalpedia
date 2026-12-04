@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f0.Thm_GlobalTheory_Mem_TypePrimes_exists_over_vGs
 -- name    : GlobalTheory.Mem.TypePrimes.exists_over_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:31.978167+00:00
 -- url     : https://prove2.me/theorems/f2f01707-d0ac-5775-9a54-b408a9d100c4

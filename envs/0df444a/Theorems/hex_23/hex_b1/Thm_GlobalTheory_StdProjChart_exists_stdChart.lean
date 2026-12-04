@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b1.Thm_GlobalTheory_StdProjChart_exists_stdChart
 -- name    : GlobalTheory.StdProjChart.exists_stdChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:43:02.529232+00:00
 -- url     : https://prove2.me/theorems/23b13fd7-bbbe-527e-91f9-3ea6b7d787d8

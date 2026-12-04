@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f0.Thm_GlobalTheory_CompanionTheory_EllipticTwist_theta_theta
 -- name    : GlobalTheory.CompanionTheory.EllipticTwist.theta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:37:32.704565+00:00
 -- url     : https://prove2.me/theorems/63f0475b-de2c-5c47-ab04-6f47cfc6e075

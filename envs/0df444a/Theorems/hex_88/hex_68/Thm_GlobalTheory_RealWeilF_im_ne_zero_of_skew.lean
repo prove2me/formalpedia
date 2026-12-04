@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_68.Thm_GlobalTheory_RealWeilF_im_ne_zero_of_skew
 -- name    : GlobalTheory.RealWeilF.im_ne_zero_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:39.181126+00:00
 -- url     : https://prove2.me/theorems/8868cb1d-ff8a-55ee-abfd-998943be5a19

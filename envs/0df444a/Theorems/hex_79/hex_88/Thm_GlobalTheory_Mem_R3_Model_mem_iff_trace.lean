@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_88.Thm_GlobalTheory_Mem_R3_Model_mem_iff_trace
 -- name    : GlobalTheory.Mem.R3.Model.mem_iff_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:42:00.213381+00:00
 -- url     : https://prove2.me/theorems/798854d5-5ae3-529e-b9e6-6060de5c01b6

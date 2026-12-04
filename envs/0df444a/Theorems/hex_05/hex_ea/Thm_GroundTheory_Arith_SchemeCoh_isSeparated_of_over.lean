@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ea.Thm_GroundTheory_Arith_SchemeCoh_isSeparated_of_over
 -- name    : GroundTheory.Arith.SchemeCoh.isSeparated_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:31.290965+00:00
 -- url     : https://prove2.me/theorems/05ea12e6-519f-54c2-8316-56de298c09d3

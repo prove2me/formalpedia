@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bf.Thm_GlobalTheory_CompanionTheory_SquareIntegrableSegments_length_le_one_of_partial_products
 -- name    : GlobalTheory.CompanionTheory.SquareIntegrableSegments.length_le_one_of_partial_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:12:53.716106+00:00
 -- url     : https://prove2.me/theorems/ddbf505b-0e7d-54e1-9b0f-96bf2cdb890a

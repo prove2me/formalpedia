@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d1.Thm_GlobalTheory_HoweR_QuadT_negT_fockAct2_quad
 -- name    : GlobalTheory.HoweR.QuadT.negT_fockAct2_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:31.066892+00:00
 -- url     : https://prove2.me/theorems/edd18ad2-7a8e-5db3-a2d3-4a7cdab8209e

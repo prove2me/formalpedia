@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_35.Thm_GlobalTheory_CompanionTheory_OrbInv_orbInvOf
 -- name    : GlobalTheory.CompanionTheory.OrbInv.orbInvOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:38:25.526772+00:00
 -- url     : https://prove2.me/theorems/1f35a7d5-3011-50bc-9223-9604ce370024

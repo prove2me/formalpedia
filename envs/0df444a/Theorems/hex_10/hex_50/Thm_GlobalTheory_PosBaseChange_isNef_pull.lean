@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_50.Thm_GlobalTheory_PosBaseChange_isNef_pull
 -- name    : GlobalTheory.PosBaseChange.isNef_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:51.477249+00:00
 -- url     : https://prove2.me/theorems/10504503-50c7-5012-b67a-7fb25e7c23bf

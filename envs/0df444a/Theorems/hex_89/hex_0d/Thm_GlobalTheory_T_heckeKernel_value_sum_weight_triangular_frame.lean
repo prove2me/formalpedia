@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0d.Thm_GlobalTheory_T_heckeKernel_value_sum_weight_triangular_frame
 -- name    : GlobalTheory.T.heckeKernel_value_sum_weight_triangular_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:56:49.477615+00:00
 -- url     : https://prove2.me/theorems/890dbf7b-fe71-5bf1-9014-660e20ff2a25

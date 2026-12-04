@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4f.Thm_GlobalTheory_T_representedBundle_sections_rationalFunctions_dict
 -- name    : GlobalTheory.T.representedBundle_sections_rationalFunctions_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:38.853802+00:00
 -- url     : https://prove2.me/theorems/514fbd9a-364d-5c75-923f-abd0812fd5da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_40.Thm_CompanionTheory_Groth_mulR_sg_sg
 -- name    : CompanionTheory.Groth.mulR_sg_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:51:42.567285+00:00
 -- url     : https://prove2.me/theorems/4040d325-7b75-562f-832e-f618369a9c0c

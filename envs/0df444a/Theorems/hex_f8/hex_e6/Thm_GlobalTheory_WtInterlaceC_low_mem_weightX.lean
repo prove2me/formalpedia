@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e6.Thm_GlobalTheory_WtInterlaceC_low_mem_weightX
 -- name    : GlobalTheory.WtInterlaceC.low_mem_weightX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:31:01.329359+00:00
 -- url     : https://prove2.me/theorems/f8e67d8c-1e9b-591a-baa5-e5c80315a6bd

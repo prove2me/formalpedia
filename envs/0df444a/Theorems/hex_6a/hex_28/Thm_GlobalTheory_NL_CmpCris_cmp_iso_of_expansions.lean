@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_28.Thm_GlobalTheory_NL_CmpCris_cmp_iso_of_expansions
 -- name    : GlobalTheory.NL.CmpCris.cmp_iso_of_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:48:28.978886+00:00
 -- url     : https://prove2.me/theorems/6a283dc0-1bce-5f93-8756-73a42a69c7ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6c.Thm_GlobalTheory_RealWeil_SchurSchwartz_schur_schwartz
 -- name    : GlobalTheory.RealWeil.SchurSchwartz.schur_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:32.531137+00:00
 -- url     : https://prove2.me/theorems/e16c8dd9-9c84-5a64-b387-157eca202ca3

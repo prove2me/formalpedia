@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b2.Thm_GlobalTheory_CartanPt_cT_mixJ
 -- name    : GlobalTheory.CartanPt.cT_mixJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:35.565268+00:00
 -- url     : https://prove2.me/theorems/b7b2c165-5585-5ce0-96b7-931d02c48bde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c3.Thm_GlobalTheory_HilbertSamuel_Data_MulBound_mulBoundAt_of_not_isReal
 -- name    : GlobalTheory.HilbertSamuel.Data.MulBound.mulBoundAt_of_not_isReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:24:31.888598+00:00
 -- url     : https://prove2.me/theorems/55c3106b-0ee0-5e07-923f-10a0c54a7fd9

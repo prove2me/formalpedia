@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f3.Thm_GlobalTheory_LevelUnique_sub_mem_of_approx
 -- name    : GlobalTheory.LevelUnique.sub_mem_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:58:59.631982+00:00
 -- url     : https://prove2.me/theorems/5cf3bf6a-ec23-56a4-873b-b8bc2f57a0ed

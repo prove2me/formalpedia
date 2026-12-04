@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fa.Thm_PositivityTheory_RgGu_NR_SomeRed_sesq_of_equiv
 -- name    : PositivityTheory.RgGu.NR.SomeRed.sesq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:06:26.088985+00:00
 -- url     : https://prove2.me/theorems/effad801-bfe4-5d1c-bff6-8d583fbcd231

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_GlobalTheory_SURankOneSeries_term_odd
 -- name    : GlobalTheory.SURankOneSeries.term_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:40.936982+00:00
 -- url     : https://prove2.me/theorems/ed376227-12b2-549f-9f72-988555a9f6ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1e.Thm_GlobalTheory_HolDict_BorelK_isWtOn_root
 -- name    : GlobalTheory.HolDict.BorelK.isWtOn_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:48.938902+00:00
 -- url     : https://prove2.me/theorems/6a1efcb1-bf5f-5935-ac3a-e06d1e958a12

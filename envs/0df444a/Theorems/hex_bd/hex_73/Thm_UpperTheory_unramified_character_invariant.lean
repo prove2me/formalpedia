@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_73.Thm_UpperTheory_unramified_character_invariant
 -- name    : UpperTheory.unramified_character_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:56:12.651113+00:00
 -- url     : https://prove2.me/theorems/bd730d9b-71f0-5627-84f4-bb846d9ee40c

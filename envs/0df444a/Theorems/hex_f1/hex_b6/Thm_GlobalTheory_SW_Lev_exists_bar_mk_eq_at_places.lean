@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b6.Thm_GlobalTheory_SW_Lev_exists_bar_mk_eq_at_places
 -- name    : GlobalTheory.SW.Lev.exists_bar_mk_eq_at_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:46:19.535058+00:00
 -- url     : https://prove2.me/theorems/f1b680a8-4577-51bc-ae3a-efd95261dc0d

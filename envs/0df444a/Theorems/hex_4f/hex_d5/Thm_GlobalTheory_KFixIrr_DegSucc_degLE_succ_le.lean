@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d5.Thm_GlobalTheory_KFixIrr_DegSucc_degLE_succ_le
 -- name    : GlobalTheory.KFixIrr.DegSucc.degLE_succ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:40:13.11049+00:00
 -- url     : https://prove2.me/theorems/4fd5998b-4933-504d-97f8-9ee74d1c5689

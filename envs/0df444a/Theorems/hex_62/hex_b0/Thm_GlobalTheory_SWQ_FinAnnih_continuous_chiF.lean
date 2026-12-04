@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b0.Thm_GlobalTheory_SWQ_FinAnnih_continuous_chiF
 -- name    : GlobalTheory.SWQ.FinAnnih.continuous_chiF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:03.521286+00:00
 -- url     : https://prove2.me/theorems/62b055d5-f0d5-594d-a3af-f21927452398

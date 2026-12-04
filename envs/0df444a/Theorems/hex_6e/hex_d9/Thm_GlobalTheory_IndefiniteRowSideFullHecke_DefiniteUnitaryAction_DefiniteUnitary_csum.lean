@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d9.Thm_GlobalTheory_IndefiniteRowSideFullHecke_DefiniteUnitaryAction_DefiniteUnitary_csum
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.DefiniteUnitaryAction.DefiniteUnitary.csum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:15:55.269538+00:00
 -- url     : https://prove2.me/theorems/6ed9b60e-45e7-5c73-9f3e-3a2e20346e95

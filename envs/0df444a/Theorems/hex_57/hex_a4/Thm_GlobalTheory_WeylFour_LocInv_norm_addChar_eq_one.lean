@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a4.Thm_GlobalTheory_WeylFour_LocInv_norm_addChar_eq_one
 -- name    : GlobalTheory.WeylFour.LocInv.norm_addChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:07.12348+00:00
 -- url     : https://prove2.me/theorems/57a44d94-29a8-5feb-911a-af916cff483e

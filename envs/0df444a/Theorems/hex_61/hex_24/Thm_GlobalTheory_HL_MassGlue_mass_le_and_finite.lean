@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_24.Thm_GlobalTheory_HL_MassGlue_mass_le_and_finite
 -- name    : GlobalTheory.HL.MassGlue.mass_le_and_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:00:37.069957+00:00
 -- url     : https://prove2.me/theorems/612443e3-88a5-431c-a0ac-043e368c0522

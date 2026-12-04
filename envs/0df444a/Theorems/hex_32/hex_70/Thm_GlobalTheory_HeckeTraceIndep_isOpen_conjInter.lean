@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_70.Thm_GlobalTheory_HeckeTraceIndep_isOpen_conjInter
 -- name    : GlobalTheory.HeckeTraceIndep.isOpen_conjInter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:46.473483+00:00
 -- url     : https://prove2.me/theorems/3270ee6f-ee64-54e2-aa88-9c706a01e055

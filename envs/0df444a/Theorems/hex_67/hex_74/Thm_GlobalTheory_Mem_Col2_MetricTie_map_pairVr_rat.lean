@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_74.Thm_GlobalTheory_Mem_Col2_MetricTie_map_pairVr_rat
 -- name    : GlobalTheory.Mem.Col2.MetricTie.map_pairVr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:59.787863+00:00
 -- url     : https://prove2.me/theorems/677455ca-0d83-595e-9d2d-3a949a46028b

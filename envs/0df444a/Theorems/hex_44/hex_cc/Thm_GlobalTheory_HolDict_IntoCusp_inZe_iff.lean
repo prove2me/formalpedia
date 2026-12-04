@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_cc.Thm_GlobalTheory_HolDict_IntoCusp_inZe_iff
 -- name    : GlobalTheory.HolDict.IntoCusp.inZe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:10.332694+00:00
 -- url     : https://prove2.me/theorems/44cc57cd-8d06-515c-984b-bb37c6cbd283

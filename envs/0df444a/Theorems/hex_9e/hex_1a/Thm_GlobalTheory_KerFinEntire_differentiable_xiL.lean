@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1a.Thm_GlobalTheory_KerFinEntire_differentiable_xiL
 -- name    : GlobalTheory.KerFinEntire.differentiable_xiL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:39:57.024513+00:00
 -- url     : https://prove2.me/theorems/9e1a8789-53b7-59a5-af52-48d5931d35db

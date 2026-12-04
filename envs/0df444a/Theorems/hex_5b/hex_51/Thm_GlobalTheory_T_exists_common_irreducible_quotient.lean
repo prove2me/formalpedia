@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_51.Thm_GlobalTheory_T_exists_common_irreducible_quotient
 -- name    : GlobalTheory.T.exists_common_irreducible_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:15:56.841119+00:00
 -- url     : https://prove2.me/theorems/5b51d545-f586-5920-be75-be98a7b963ea

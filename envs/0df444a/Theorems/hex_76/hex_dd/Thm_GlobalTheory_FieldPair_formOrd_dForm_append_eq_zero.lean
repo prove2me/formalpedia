@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dd.Thm_GlobalTheory_FieldPair_formOrd_dForm_append_eq_zero
 -- name    : GlobalTheory.FieldPair.formOrd_dForm_append_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:56.447702+00:00
 -- url     : https://prove2.me/theorems/76dd263b-3a42-5c78-b1e9-084a651c9c8d

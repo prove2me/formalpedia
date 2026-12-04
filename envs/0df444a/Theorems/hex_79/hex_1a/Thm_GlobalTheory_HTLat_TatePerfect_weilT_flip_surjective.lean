@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1a.Thm_GlobalTheory_HTLat_TatePerfect_weilT_flip_surjective
 -- name    : GlobalTheory.HTLat.TatePerfect.weilT_flip_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:45.613821+00:00
 -- url     : https://prove2.me/theorems/791a84f3-a31c-5a4f-8043-7cada065b8f8

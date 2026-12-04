@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_93.Thm_GlobalTheory_EigLocalSum_exists_eigen_local_sum
 -- name    : GlobalTheory.EigLocalSum.exists_eigen_local_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:33:12.872892+00:00
 -- url     : https://prove2.me/theorems/949382d8-2001-5e29-a4a3-8b7a620b143e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_92.Thm_GlobalTheory_Mem_R3_Rw_NumDef_ijIdx_eq_can
 -- name    : GlobalTheory.Mem.R3.Rw.NumDef.ijIdx_eq_can
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:02:51.12928+00:00
 -- url     : https://prove2.me/theorems/9092be31-ba87-5a3d-9a8d-dd0a47a39b3a

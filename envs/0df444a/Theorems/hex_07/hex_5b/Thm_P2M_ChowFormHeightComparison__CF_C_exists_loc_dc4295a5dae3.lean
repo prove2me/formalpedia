@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5b.Thm_P2M_ChowFormHeightComparison__CF_C_exists_loc_dc4295a5dae3
 -- name    : P2M_ChowFormHeightComparison__CF_C_exists_loc_dc4295a5dae3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:19.49237+00:00
 -- url     : https://prove2.me/theorems/075bc022-6e6d-575f-a193-71aa9ffa1b3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9e.Thm_GlobalTheory_CompanionTheory_LocalThetaTranslation_phi_mul_self
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTranslation.phi_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:52.836183+00:00
 -- url     : https://prove2.me/theorems/bb9e74c4-7a62-5473-a050-7312c46e3484

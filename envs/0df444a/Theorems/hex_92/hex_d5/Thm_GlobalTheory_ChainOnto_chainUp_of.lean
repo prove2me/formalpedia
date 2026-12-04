@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_ChainOnto_chainUp_of
 -- name    : GlobalTheory.ChainOnto.chainUp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:13:00.227469+00:00
 -- url     : https://prove2.me/theorems/92d59231-d4d7-5e2c-827b-8214825b9bee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a0.Thm_WarrantyMatch_moment_identity
 -- name    : WarrantyMatch.moment_identity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:38:15.684989+00:00
 -- url     : https://prove2.me/theorems/b6a021f3-5ecc-4c97-9ba9-49a6e9d6d9b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ca.Thm_GlobalTheory_InvolutionTraceUnit_exists_unit_length
 -- name    : GlobalTheory.InvolutionTraceUnit.exists_unit_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:26.663564+00:00
 -- url     : https://prove2.me/theorems/e8ca6c39-7fec-56cc-ad99-94982fe5961a

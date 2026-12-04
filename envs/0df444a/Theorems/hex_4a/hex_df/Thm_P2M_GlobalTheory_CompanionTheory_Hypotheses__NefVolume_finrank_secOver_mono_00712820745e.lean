@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_df.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_finrank_secOver_mono_00712820745e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_finrank_secOver_mono_00712820745e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:53:26.453473+00:00
 -- url     : https://prove2.me/theorems/4adf361e-92fc-5cba-9813-ed811a97e3dc

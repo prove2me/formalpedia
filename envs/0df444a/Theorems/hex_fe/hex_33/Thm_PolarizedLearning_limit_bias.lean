@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_33.Thm_PolarizedLearning_limit_bias
 -- name    : PolarizedLearning.limit_bias
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:18:47.806435+00:00
 -- url     : https://prove2.me/theorems/fe334367-7df0-48a1-8dc1-8b86d38230f1

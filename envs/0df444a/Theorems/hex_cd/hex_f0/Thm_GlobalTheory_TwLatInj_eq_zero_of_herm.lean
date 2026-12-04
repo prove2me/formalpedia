@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_GlobalTheory_TwLatInj_eq_zero_of_herm
 -- name    : GlobalTheory.TwLatInj.eq_zero_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:22.931309+00:00
 -- url     : https://prove2.me/theorems/cdf07b07-7b38-54e8-8c6f-7dd1ad8f4a2a

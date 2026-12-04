@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f7.Thm_GlobalTheory_ChainTw_LevelYZero_levS_flat
 -- name    : GlobalTheory.ChainTw.LevelYZero.levS_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:37.833412+00:00
 -- url     : https://prove2.me/theorems/47f7e62c-2684-5f78-84a4-026bc3190aba

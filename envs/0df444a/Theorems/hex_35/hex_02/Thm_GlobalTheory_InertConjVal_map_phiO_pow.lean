@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_02.Thm_GlobalTheory_InertConjVal_map_phiO_pow
 -- name    : GlobalTheory.InertConjVal.map_phiO_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:40.171718+00:00
 -- url     : https://prove2.me/theorems/3502466b-a278-5259-9034-2721ddb6e903

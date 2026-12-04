@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3e.Thm_GlobalTheory_LeviDesc_UnipMean_cavg_mul_core
 -- name    : GlobalTheory.LeviDesc.UnipMean.cavg_mul_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:55.193476+00:00
 -- url     : https://prove2.me/theorems/2f3edc06-b5cf-5108-bccd-f5cae811afff

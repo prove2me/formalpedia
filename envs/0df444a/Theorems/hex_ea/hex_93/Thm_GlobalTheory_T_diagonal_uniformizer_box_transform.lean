@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_93.Thm_GlobalTheory_T_diagonal_uniformizer_box_transform
 -- name    : GlobalTheory.T.diagonal_uniformizer_box_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:30:02.727577+00:00
 -- url     : https://prove2.me/theorems/ea9385fd-489b-537c-b76a-852eedcdf581

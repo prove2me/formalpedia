@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cb.Thm_GlobalTheory_SlopeRec_facWith_DY
 -- name    : GlobalTheory.SlopeRec.facWith_DY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:29.827486+00:00
 -- url     : https://prove2.me/theorems/6ccb0c73-a055-5bcf-aa3a-b2a973bbd90b

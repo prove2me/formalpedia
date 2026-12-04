@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutBP_TNM_HM_householder_measurability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.TNM.HM.householder_measurability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:56:00.416676+00:00
 -- url     : https://prove2.me/theorems/0ba695fb-7114-5ccc-9dd9-234c43f8046c

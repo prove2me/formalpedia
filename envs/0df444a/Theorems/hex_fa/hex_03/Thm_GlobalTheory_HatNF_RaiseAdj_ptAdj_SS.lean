@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_03.Thm_GlobalTheory_HatNF_RaiseAdj_ptAdj_SS
 -- name    : GlobalTheory.HatNF.RaiseAdj.ptAdj_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:33.226885+00:00
 -- url     : https://prove2.me/theorems/fa0348a5-fd9b-5a9c-9832-c4c708ce7044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b6.Thm_PositivityTheory_RgUd_Form_U_Lift2_meas_perp_gmap
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.meas_perp_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:36.608497+00:00
 -- url     : https://prove2.me/theorems/beb6bd5d-016d-5dbd-bd27-8b03fb0eff23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_91.Thm_PositivityTheory_Pf1_SegRepC_Perm_entries_zero_or_d
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.entries_zero_or_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:50.078139+00:00
 -- url     : https://prove2.me/theorems/769163d4-e745-5ff3-b196-526ce601b71c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0f.Thm_GlobalTheory_RealLift_SteepHarm_harm_shape_inr_inl
 -- name    : GlobalTheory.RealLift.SteepHarm.harm_shape_inr_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:46:55.339497+00:00
 -- url     : https://prove2.me/theorems/5e0fa8e8-bcc6-5ee2-b04c-bd322cf01ee8

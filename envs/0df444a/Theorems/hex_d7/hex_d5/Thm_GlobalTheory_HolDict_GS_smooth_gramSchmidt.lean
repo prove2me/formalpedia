@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d5.Thm_GlobalTheory_HolDict_GS_smooth_gramSchmidt
 -- name    : GlobalTheory.HolDict.GS.smooth_gramSchmidt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:04:41.140885+00:00
 -- url     : https://prove2.me/theorems/d7d57b76-2724-586e-a8d3-d506cb39cbd1

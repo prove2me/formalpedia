@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ab.Thm_GlobalTheory_Adopt_latticeStabilizer_reduction_eq_local_reduction
 -- name    : GlobalTheory.Adopt.latticeStabilizer_reduction_eq_local_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:30.455044+00:00
 -- url     : https://prove2.me/theorems/b7ab1769-5738-5a50-aa42-5d21b51106e1

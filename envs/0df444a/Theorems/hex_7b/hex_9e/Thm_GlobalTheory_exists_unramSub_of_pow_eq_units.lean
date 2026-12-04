@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_GlobalTheory_exists_unramSub_of_pow_eq_units
 -- name    : GlobalTheory.exists_unramSub_of_pow_eq_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:17.145555+00:00
 -- url     : https://prove2.me/theorems/7b9ea935-0f90-5773-9771-e3d550e4c5f4

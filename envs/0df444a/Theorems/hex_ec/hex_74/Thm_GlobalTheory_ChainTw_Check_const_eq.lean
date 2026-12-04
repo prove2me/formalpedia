@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_74.Thm_GlobalTheory_ChainTw_Check_const_eq
 -- name    : GlobalTheory.ChainTw.Check.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:48:27.153995+00:00
 -- url     : https://prove2.me/theorems/ec74b674-1fd8-5dcf-98c3-96614946905f

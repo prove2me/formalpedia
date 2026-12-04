@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d4.Thm_GlobalTheory_HoweR_re_diag_le_of_eigen_bound
 -- name    : GlobalTheory.HoweR.re_diag_le_of_eigen_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:03.205542+00:00
 -- url     : https://prove2.me/theorems/a9d4a8aa-0376-5a5c-9feb-f48409a306a2

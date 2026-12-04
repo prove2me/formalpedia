@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b4.Thm_GlobalTheory_HeightCounting_FormsStep_hkStab_all
 -- name    : GlobalTheory.HeightCounting.FormsStep.hkStab_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:45:40.74648+00:00
 -- url     : https://prove2.me/theorems/f1b43330-3b22-5bbc-bffa-76b1ffc7ed8d

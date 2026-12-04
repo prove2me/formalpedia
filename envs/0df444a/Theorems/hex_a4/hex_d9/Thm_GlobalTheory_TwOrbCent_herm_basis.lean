@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d9.Thm_GlobalTheory_TwOrbCent_herm_basis
 -- name    : GlobalTheory.TwOrbCent.herm_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:02:30.853338+00:00
 -- url     : https://prove2.me/theorems/a4d97d51-643d-5c0b-a85b-66a7c31e587a

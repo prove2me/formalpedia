@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_19.Thm_P2M_period_ring_base_EstT__C_coe_c2a077e2c121
 -- name    : P2M_period_ring_base_EstT__C_coe_c2a077e2c121
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:34.986712+00:00
 -- url     : https://prove2.me/theorems/3519f487-9338-5351-9e6b-af64f209d225

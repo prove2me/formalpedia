@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d3.Thm_GlobalTheory_IotaLocA_typed_q_mem
 -- name    : GlobalTheory.IotaLocA.typed_q_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:56:02.596976+00:00
 -- url     : https://prove2.me/theorems/f2d30b66-6e38-5538-80d5-c17bd40f0a7d

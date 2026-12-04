@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_04.Thm_FunctorialResolution_EmbeddedResolution_noetherianSpace_boundary_subscheme
 -- name    : FunctorialResolution.EmbeddedResolution.noetherianSpace_boundary_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:59.889091+00:00
 -- url     : https://prove2.me/theorems/c004db62-c2fa-55da-a264-1d08a15cda03

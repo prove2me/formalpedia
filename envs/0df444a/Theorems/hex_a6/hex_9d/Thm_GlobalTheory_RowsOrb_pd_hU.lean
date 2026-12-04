@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9d.Thm_GlobalTheory_RowsOrb_pd_hU
 -- name    : GlobalTheory.RowsOrb.pd_hU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:42.486308+00:00
 -- url     : https://prove2.me/theorems/a69da281-f704-5cc9-a5ed-ff0e28a04ebb

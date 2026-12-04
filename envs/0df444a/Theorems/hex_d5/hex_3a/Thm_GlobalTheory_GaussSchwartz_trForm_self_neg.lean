@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3a.Thm_GlobalTheory_GaussSchwartz_trForm_self_neg
 -- name    : GlobalTheory.GaussSchwartz.trForm_self_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:07:33.076122+00:00
 -- url     : https://prove2.me/theorems/d53a344f-da76-5364-a502-fcced66aea3a

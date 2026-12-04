@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_95.Thm_KhachiyanRound_BCD_line_identity
 -- name    : KhachiyanRound.BCD.line_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:15:29.563401+00:00
 -- url     : https://prove2.me/theorems/dd959518-4673-4119-a539-2958049231ba

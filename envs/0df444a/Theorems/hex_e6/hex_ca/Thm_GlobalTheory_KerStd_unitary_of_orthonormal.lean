@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ca.Thm_GlobalTheory_KerStd_unitary_of_orthonormal
 -- name    : GlobalTheory.KerStd.unitary_of_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:02.674294+00:00
 -- url     : https://prove2.me/theorems/e6ca0f44-bbfc-5344-8122-abc538c46e82

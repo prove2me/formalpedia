@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6b.Thm_GlobalTheory_InertSphLat_mem_latAt_iff
 -- name    : GlobalTheory.InertSphLat.mem_latAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:47:11.251088+00:00
 -- url     : https://prove2.me/theorems/1e6bf4e8-4dc5-5b6c-889f-1f6259ef968f

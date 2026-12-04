@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_56.Thm_P2M_GlobalTheory_VolBr_NuEq_ratVal_inv__c6eec0e0ec73
 -- name    : P2M_GlobalTheory_VolBr_NuEq_ratVal_inv__c6eec0e0ec73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:01.325381+00:00
 -- url     : https://prove2.me/theorems/ca566b87-a2bd-5e00-84cb-34989258b502

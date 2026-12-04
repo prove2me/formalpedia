@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_08.Thm_GlobalTheory_JetPoint_sum_ptTable
 -- name    : GlobalTheory.JetPoint.sum_ptTable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:58:33.494156+00:00
 -- url     : https://prove2.me/theorems/4808c813-4fee-5c43-a28f-d1c26d9ac55c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0c.Thm_GroundTheory_PAdicHodge_WABridge_ainfTilde_eq
 -- name    : GroundTheory.PAdicHodge.WABridge.ainfTilde_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:51:59.277478+00:00
 -- url     : https://prove2.me/theorems/540c0135-2b42-5439-8102-2ac1eb7ec1f0

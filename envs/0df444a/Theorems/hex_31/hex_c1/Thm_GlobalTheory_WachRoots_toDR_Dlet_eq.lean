@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c1.Thm_GlobalTheory_WachRoots_toDR_Dlet_eq
 -- name    : GlobalTheory.WachRoots.toDR_Dlet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:01.477729+00:00
 -- url     : https://prove2.me/theorems/31c10ac6-20f0-5f63-8cbf-e559de6332ea

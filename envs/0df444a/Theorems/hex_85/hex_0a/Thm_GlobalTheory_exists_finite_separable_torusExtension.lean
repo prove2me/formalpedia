@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0a.Thm_GlobalTheory_exists_finite_separable_torusExtension
 -- name    : GlobalTheory.exists_finite_separable_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:50:49.603206+00:00
 -- url     : https://prove2.me/theorems/850a9db4-4a23-4c72-95c4-b722012cb1c6

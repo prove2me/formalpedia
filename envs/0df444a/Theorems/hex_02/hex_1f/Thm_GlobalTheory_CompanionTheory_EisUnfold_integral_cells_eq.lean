@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1f.Thm_GlobalTheory_CompanionTheory_EisUnfold_integral_cells_eq
 -- name    : GlobalTheory.CompanionTheory.EisUnfold.integral_cells_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:49:06.635691+00:00
 -- url     : https://prove2.me/theorems/021f6a3a-bb72-561f-abf8-ad5b30880d1b

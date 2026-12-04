@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_23.Thm_CompanionTheory_Lime_BM_ampUnif_holds
 -- name    : CompanionTheory.Lime.BM.ampUnif_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:22:16.097544+00:00
 -- url     : https://prove2.me/theorems/2823f5a6-6fd6-59b1-a95e-f916d9f04a76

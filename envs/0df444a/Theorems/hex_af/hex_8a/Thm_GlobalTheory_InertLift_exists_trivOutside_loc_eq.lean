@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8a.Thm_GlobalTheory_InertLift_exists_trivOutside_loc_eq
 -- name    : GlobalTheory.InertLift.exists_trivOutside_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:24.894554+00:00
 -- url     : https://prove2.me/theorems/af8ac0d9-a190-5bb0-9325-66624859609d

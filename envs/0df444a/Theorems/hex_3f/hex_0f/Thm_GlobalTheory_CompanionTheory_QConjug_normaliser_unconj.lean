@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0f.Thm_GlobalTheory_CompanionTheory_QConjug_normaliser_unconj
 -- name    : GlobalTheory.CompanionTheory.QConjug.normaliser_unconj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:38:20.336489+00:00
 -- url     : https://prove2.me/theorems/3f0f1f1b-d22b-5fb5-a94b-5450adad8b45

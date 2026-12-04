@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a5.Thm_Formalism_L2_GlobalTheoryTheory_Br_crdFacts_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.crdFacts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:52:53.926641+00:00
 -- url     : https://prove2.me/theorems/24a59c85-b16c-5c92-8208-66d14f7588c1

@@ -23087,10 +23087,10 @@
 {"parent": "ImbalPricing.eq_4", "child": "ImbalPricing_HCGCost", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.full_commitment_min_dwl", "child": "ImbalPricing_ExpectedDWL", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.full_commitment_min_dwl", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
-{"parent": "ImbalPricing.lemma_1", "child": "ImbalPricing_ExpectedDWL", "via": ["statement"]}
-{"parent": "ImbalPricing.lemma_1", "child": "ImbalPricing_Market", "via": ["statement"]}
-{"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_Market", "via": ["statement"]}
-{"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_OPMechanism", "via": ["statement"]}
+{"parent": "ImbalPricing.lemma_1", "child": "ImbalPricing_ExpectedDWL", "via": ["solution", "statement"]}
+{"parent": "ImbalPricing.lemma_1", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
+{"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
+{"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_OPMechanism", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_Market", "via": ["statement"]}
 {"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_OPMechanism", "via": ["statement"]}
 {"parent": "ImbalPricing.theorem_5", "child": "ImbalPricing_ExpectedDWL", "via": ["statement"]}
@@ -23677,7 +23677,7 @@
 {"parent": "IncInfoDebt.FallenAngel.d20_limit", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt.FallenAngel.d24_integral", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt.FallenAngel.d25_intensity_eq_deriv", "child": "IncInfoDebt_FallenAngel_Model", "via": ["statement"]}
-{"parent": "IncInfoDebt.FallenAngel.deriv_closed_form", "child": "IncInfoDebt_FallenAngel_Model", "via": ["statement"]}
+{"parent": "IncInfoDebt.FallenAngel.deriv_closed_form", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt.FallenAngel.killedKernel_zero", "child": "IncInfoDebt_FallenAngel_Model", "via": ["solution", "statement"]}
 {"parent": "IncInfoDebt.FallenAngel.lemma_1", "child": "IncInfoDebt_FallenAngel_Model", "via": ["statement"]}
 {"parent": "IncInfoDebt_FallenAngel_Model", "child": "BlackScholesModel_Core", "via": ["statement"]}
@@ -24872,8 +24872,8 @@
 {"parent": "InfoBargaining.SellerPayoff.proposition_2_seller_payoff_reversals", "child": "InfoBargaining_SellerPayoff_sellerPayoffOpportunity", "via": ["solution", "statement"]}
 {"parent": "InfoBargaining.SellerPayoff.surplusGain_unimodal", "child": "InfoBargaining_SellerPayoff_totalSurplus", "via": ["statement"]}
 {"parent": "InfoBargaining.SellerPayoff.totalSurplus_monotone_convex", "child": "InfoBargaining_SellerPayoff_totalSurplus", "via": ["statement"]}
-{"parent": "InfoBargaining.SellerPayoff.uniform_totalSurplus_closed_form", "child": "InfoBargaining_SellerPayoff_FocalPrior_measure", "via": ["statement"]}
-{"parent": "InfoBargaining.SellerPayoff.uniform_totalSurplus_closed_form", "child": "InfoBargaining_SellerPayoff_totalSurplus", "via": ["statement"]}
+{"parent": "InfoBargaining.SellerPayoff.uniform_totalSurplus_closed_form", "child": "InfoBargaining_SellerPayoff_FocalPrior_measure", "via": ["solution", "statement"]}
+{"parent": "InfoBargaining.SellerPayoff.uniform_totalSurplus_closed_form", "child": "InfoBargaining_SellerPayoff_totalSurplus", "via": ["solution", "statement"]}
 {"parent": "InfoBargaining.Uniform.A_constant_then_convex", "child": "InfoBargaining_Uniform_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoBargaining.Uniform.corollary1_i_threshold_theta", "child": "InfoBargaining_Uniform_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoBargaining.Uniform.corollary1_ii_threshold_cost", "child": "InfoBargaining_Uniform_Setting", "via": ["solution", "statement"]}
@@ -26316,7 +26316,7 @@
 {"parent": "InputSparsity.Regress.theorem_36", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
 {"parent": "InputSparsity.Regress.theorem_39", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
 {"parent": "InputSparsity_Regress_Basic", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["statement"]}
-{"parent": "InsiderDonations.donor_foc", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.donor_foc", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.eq_A3", "child": "InsiderDonations_Model", "via": ["statement"]}
 {"parent": "InsiderDonations.eq_A4", "child": "InsiderDonations_Model", "via": ["statement"]}
 {"parent": "InsiderDonations.eq_A6", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
@@ -26324,7 +26324,7 @@
 {"parent": "InsiderDonations.price_recast", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.proposition_1", "child": "InsiderDonations_Model", "via": ["statement"]}
 {"parent": "InsiderDonations.proposition_3", "child": "InsiderDonations_Model", "via": ["statement"]}
-{"parent": "InsiderDonations.trader_foc", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.trader_foc", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "Int.exists_modEq_and_modEq_and_isCoprime", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Int.exists_not_dvd_and_le_and_not_isSquare_and_forall_prime_of_sq_sub_four_mul_ne_zero", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Int.exists_pos_and_not_isSquare_sq_sub_mul_add_of_sq_lt_four_mul", "child": "P2M_Util", "via": ["solution"]}
@@ -50626,7 +50626,7 @@
 {"parent": "KLTNuclear.Completion.theorem_4", "child": "KLTNuclear_Completion_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.Lasso.cone_step", "child": "KLTNuclear_Lasso_Model", "via": ["solution", "statement"]}
 {"parent": "KLTNuclear.Lasso.gaussian_tail", "child": "KLTNuclear_Lasso_Model", "via": ["solution", "statement"]}
-{"parent": "KLTNuclear.Lasso.noise_sup_bound", "child": "KLTNuclear_Lasso_Model", "via": ["statement"]}
+{"parent": "KLTNuclear.Lasso.noise_sup_bound", "child": "KLTNuclear_Lasso_Model", "via": ["solution", "statement"]}
 {"parent": "KLTNuclear.Lasso.theorem_14", "child": "KLTNuclear_Lasso_Model", "via": ["statement"]}
 {"parent": "KLTNuclear.Lasso.theorem_2_lasso", "child": "KLTNuclear_Lasso_Model", "via": ["solution", "statement"]}
 {"parent": "KLTNuclear.Oracle.basic_inequality", "child": "KLTNuclear_Oracle_Model", "via": ["solution", "statement"]}
@@ -53980,11 +53980,11 @@
 {"parent": "KallMayerSLP.Bonferroni.binomial_moment_one_marginals", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.binomial_moment_one_marginals", "child": "KallMayerSLP_Bonferroni_lowerEvent", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.binomial_moment_one_marginals", "child": "KallMayerSLP_Bonferroni_marginalCDF", "via": ["solution", "statement"]}
-{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_bivariateCDF", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_lowerEvent", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_marginalCDF", "via": ["statement"]}
+{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_bivariateCDF", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_lowerEvent", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_marginalCDF", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.bonferroni_inequalities", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.bonferroni_inequalities", "child": "KallMayerSLP_Bonferroni_occurrenceCount", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
@@ -54010,10 +54010,10 @@
 {"parent": "KallMayerSLP.Bonferroni.eq_3_15_lp_closed_forms", "child": "KallMayerSLP_Bonferroni_lpObjectiveValues", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_15_lp_closed_forms", "child": "KallMayerSLP_Bonferroni_vMaxClosedForm", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_15_lp_closed_forms", "child": "KallMayerSLP_Bonferroni_vMinClosedForm", "via": ["solution", "statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_jointCDF", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_treeWeight", "via": ["statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_jointCDF", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound", "child": "KallMayerSLP_Bonferroni_treeWeight", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_8_3_9_distribution_function", "child": "KallMayerSLP_Bonferroni_exceedanceEvent", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_8_3_9_distribution_function", "child": "KallMayerSLP_Bonferroni_jointCDF", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_8_3_9_distribution_function", "child": "KallMayerSLP_Bonferroni_lowerEvent", "via": ["solution", "statement"]}
@@ -54149,7 +54149,7 @@
 {"parent": "KallMayerSLP.Multistage.proposition_3_1", "child": "KallMayerSLP_Multistage_Assumption32", "via": ["statement"]}
 {"parent": "KallMayerSLP.Multistage.proposition_3_1", "child": "KallMayerSLP_Multistage_IsCutAndPaste", "via": ["statement"]}
 {"parent": "KallMayerSLP.Multistage.proposition_3_1", "child": "KallMayerSLP_Multistage_aggValue", "via": ["statement"]}
-{"parent": "KallMayerSLP.NormalCC.eq_2_30", "child": "HighDimProb_RandomVectors_IsStandardGaussianVector", "via": ["statement"]}
+{"parent": "KallMayerSLP.NormalCC.eq_2_30", "child": "HighDimProb_RandomVectors_IsStandardGaussianVector", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.NormalCC.eq_2_32", "child": "HighDimProb_RandomVectors_IsStandardGaussianVector", "via": ["statement"]}
 {"parent": "KallMayerSLP.NormalCC.eq_2_32", "child": "KallMayerSLP_NormalCC_probFun", "via": ["statement"]}
 {"parent": "KallMayerSLP.NormalCC.eq_2_32", "child": "fd06_standardNormalCDF", "via": ["statement"]}
@@ -54251,7 +54251,7 @@
 {"parent": "KallMayerSLP.Recourse.theorem_2_4", "child": "KallMayer_Recourse_ExpectedRecourse", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Recourse.theorem_2_4", "child": "KallMayer_Recourse_PointwiseRecourse", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Recourse.theorem_2_4", "child": "Wets1974.Stability.LPValue_polyhedral_or_bot", "via": ["solution"]}
-{"parent": "KallMayerSLP.RecourseBounds.corollary_2_2", "child": "NumStochOpt_Bounds_EdmundsonMadansky", "via": ["statement"]}
+{"parent": "KallMayerSLP.RecourseBounds.corollary_2_2", "child": "NumStochOpt_Bounds_EdmundsonMadansky", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.RecourseBounds.corollary_2_3", "child": "KallMayerSLP_RecourseBounds_IsBoxPartition", "via": ["statement"]}
 {"parent": "KallMayerSLP.RecourseBounds.corollary_2_3", "child": "KallMayerSLP_RecourseBounds_IsRefinement", "via": ["statement"]}
 {"parent": "KallMayerSLP.RecourseBounds.corollary_2_3", "child": "KallMayerSLP_RecourseBounds_emPartitionBound", "via": ["statement"]}
@@ -57483,7 +57483,7 @@
 {"parent": "KeskinZeevi.LowerBound.regret_recursive_lower_bound", "child": "RobustBooking_Shared_GaussianNoise", "via": ["statement"]}
 {"parent": "KeskinZeevi.SufficientConditions.estimation_error_exponential_decay", "child": "KeskinZeevi_SufficientConditions_LeastSquares", "via": ["statement"]}
 {"parent": "KeskinZeevi.SufficientConditions.estimation_error_exponential_decay", "child": "RobustBooking_Shared_Noise", "via": ["statement"]}
-{"parent": "KeskinZeevi.SufficientConditions.min_eigenvalue_fisher_lower_bound", "child": "KeskinZeevi_SufficientConditions_LeastSquares", "via": ["statement"]}
+{"parent": "KeskinZeevi.SufficientConditions.min_eigenvalue_fisher_lower_bound", "child": "KeskinZeevi_SufficientConditions_LeastSquares", "via": ["solution", "statement"]}
 {"parent": "KeskinZeevi.SufficientConditions.regret_eq_neg_beta_sum_sqErr", "child": "KeskinZeevi_SufficientConditions_Regret", "via": ["solution", "statement"]}
 {"parent": "KeskinZeevi.SufficientConditions.regret_eq_neg_beta_sum_sqErr", "child": "RobustBooking_Shared_Noise", "via": ["solution", "statement"]}
 {"parent": "KeskinZeevi.SufficientConditions.regret_sqrt_log_upper_bound", "child": "KeskinZeevi_SufficientConditions_LeastSquares", "via": ["statement"]}
@@ -57508,7 +57508,7 @@
 {"parent": "KeskinZeevi_SufficientConditions_Policy", "child": "KeskinZeevi_SufficientConditions_Model", "via": ["statement"]}
 {"parent": "KeskinZeevi_SufficientConditions_Regret", "child": "KeskinZeevi_SufficientConditions_Policy", "via": ["statement"]}
 {"parent": "Kesten.isAmenableAction_iff_limsup_stepProb_rpow_eq_one", "child": "IntervalExchange", "via": ["solution", "statement"]}
-{"parent": "KeySchedules.Iterative.eq_10", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
+{"parent": "KeySchedules.Iterative.eq_10", "child": "KeySchedules_Iterative_Schedule", "via": ["solution", "statement"]}
 {"parent": "KeySchedules.Iterative.eq_11", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
 {"parent": "KeySchedules.Iterative.eq_12", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
 {"parent": "KeySchedules.Iterative.eq_7", "child": "KeySchedules_Iterative_KeyedGames", "via": ["statement"]}
@@ -57622,8 +57622,8 @@
 {"parent": "KhachiyanRound.BCD.lemma_4", "child": "LinearOptimization_Ellipsoid", "via": ["statement"]}
 {"parent": "KhachiyanRound.BCD.lemma_5", "child": "KhachiyanRound_BCD_Setting", "via": ["statement"]}
 {"parent": "KhachiyanRound.BCD.lemma_5", "child": "LinearOptimization_Ellipsoid", "via": ["statement"]}
-{"parent": "KhachiyanRound.BCD.line_identity", "child": "KhachiyanRound_BCD_Setting", "via": ["statement"]}
-{"parent": "KhachiyanRound.BCD.line_identity", "child": "LinearOptimization_Ellipsoid", "via": ["statement"]}
+{"parent": "KhachiyanRound.BCD.line_identity", "child": "KhachiyanRound_BCD_Setting", "via": ["solution", "statement"]}
+{"parent": "KhachiyanRound.BCD.line_identity", "child": "LinearOptimization_Ellipsoid", "via": ["solution", "statement"]}
 {"parent": "KhachiyanRound.BCD.rank_one_correction", "child": "KhachiyanRound_BCD_Setting", "via": ["solution", "statement"]}
 {"parent": "KhachiyanRound.BCD.rank_one_correction", "child": "LinearOptimization_Ellipsoid", "via": ["solution", "statement"]}
 {"parent": "KhachiyanRound.BCD.step_gain_ge_c2", "child": "KhachiyanRound_BCD_Setting", "via": ["statement"]}
@@ -80016,7 +80016,7 @@
 {"parent": "L22EigEst.Supplement.theorem_9", "child": "L22EigEst_Supplement_SpecQueryAlg", "via": ["statement"]}
 {"parent": "L22EigEst.claim_3_2", "child": "L22EigEst_rowSq", "via": ["solution", "statement"]}
 {"parent": "L22EigEst.claim_3_2", "child": "L22EigEst_stackV", "via": ["solution", "statement"]}
-{"parent": "L22EigEst.claim_3_3", "child": "L22EigEst_stackV", "via": ["statement"]}
+{"parent": "L22EigEst.claim_3_3", "child": "L22EigEst_stackV", "via": ["solution", "statement"]}
 {"parent": "L22EigEst.claim_4_8", "child": "L22EigEst_BoundedRowNorm", "via": ["statement"]}
 {"parent": "L22EigEst.claim_4_8", "child": "L22EigEst_bernW", "via": ["statement"]}
 {"parent": "L22EigEst.claim_4_8", "child": "L22EigEst_eventE4", "via": ["statement"]}

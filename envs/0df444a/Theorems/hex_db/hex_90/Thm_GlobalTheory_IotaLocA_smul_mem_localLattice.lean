@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_90.Thm_GlobalTheory_IotaLocA_smul_mem_localLattice
 -- name    : GlobalTheory.IotaLocA.smul_mem_localLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:24.863623+00:00
 -- url     : https://prove2.me/theorems/db907d65-4cd5-55f4-b86d-42b1764b0c67

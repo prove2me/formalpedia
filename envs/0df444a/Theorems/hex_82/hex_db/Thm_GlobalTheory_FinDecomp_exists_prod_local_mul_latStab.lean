@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_db.Thm_GlobalTheory_FinDecomp_exists_prod_local_mul_latStab
 -- name    : GlobalTheory.FinDecomp.exists_prod_local_mul_latStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:58.076481+00:00
 -- url     : https://prove2.me/theorems/82dbcde5-05f6-54f1-a9a0-12af8c778fb6

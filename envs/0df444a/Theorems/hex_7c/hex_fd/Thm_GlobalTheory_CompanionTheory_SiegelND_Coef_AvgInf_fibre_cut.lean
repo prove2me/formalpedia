@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fd.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_AvgInf_fibre_cut
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.AvgInf.fibre_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:55:38.35493+00:00
 -- url     : https://prove2.me/theorems/7cfda40d-3c39-5964-9126-5edb8acc5cf4

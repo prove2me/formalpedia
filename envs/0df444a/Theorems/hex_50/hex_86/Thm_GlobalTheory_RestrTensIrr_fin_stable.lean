@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_86.Thm_GlobalTheory_RestrTensIrr_fin_stable
 -- name    : GlobalTheory.RestrTensIrr.fin_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:02:56.490791+00:00
 -- url     : https://prove2.me/theorems/50867296-f3cf-58a9-9b16-25cb4db15856

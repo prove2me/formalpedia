@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e1.Thm_PositivityTheory_Groth_class_additive_exact
 -- name    : PositivityTheory.Groth.class_additive_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:40:59.887914+00:00
 -- url     : https://prove2.me/theorems/40e18dd9-4ad5-53de-a146-2ca4024d2d6b

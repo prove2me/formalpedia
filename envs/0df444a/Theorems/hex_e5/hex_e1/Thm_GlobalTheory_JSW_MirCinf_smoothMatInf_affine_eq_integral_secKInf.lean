@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_GlobalTheory_JSW_MirCinf_smoothMatInf_affine_eq_integral_secKInf
 -- name    : GlobalTheory.JSW.MirCinf.smoothMatInf_affine_eq_integral_secKInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:47:57.640566+00:00
 -- url     : https://prove2.me/theorems/e5e1d376-f113-5a8a-b7c0-5863d92bdbb6

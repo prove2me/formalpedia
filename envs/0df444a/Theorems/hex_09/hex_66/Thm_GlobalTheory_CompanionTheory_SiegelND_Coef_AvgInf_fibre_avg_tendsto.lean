@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_66.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_AvgInf_fibre_avg_tendsto
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.AvgInf.fibre_avg_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:55:19.138729+00:00
 -- url     : https://prove2.me/theorems/09662683-6dfe-5df5-bdb5-8067be41107c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_22.Thm_GlobalTheory_T_twisted_lattice_finitely_generated_spanning
 -- name    : GlobalTheory.T.twisted_lattice_finitely_generated_spanning
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:23:56.992486+00:00
 -- url     : https://prove2.me/theorems/c52200a9-bbec-5086-bfa9-009a3f773071

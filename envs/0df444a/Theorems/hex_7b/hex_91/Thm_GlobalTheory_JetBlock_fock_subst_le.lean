@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_91.Thm_GlobalTheory_JetBlock_fock_subst_le
 -- name    : GlobalTheory.JetBlock.fock_subst_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:44:37.096667+00:00
 -- url     : https://prove2.me/theorems/7b91e17f-412e-512c-832b-a1ce8c7ff819

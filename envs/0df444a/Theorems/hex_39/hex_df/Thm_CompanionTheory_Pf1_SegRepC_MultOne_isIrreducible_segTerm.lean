@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_df.Thm_CompanionTheory_Pf1_SegRepC_MultOne_isIrreducible_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.isIrreducible_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:31.252351+00:00
 -- url     : https://prove2.me/theorems/39df579c-390b-5986-84ec-4a554def5357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ac.Thm_GlobalTheory_JointHarm_OrbitMap_adj_fam
 -- name    : GlobalTheory.JointHarm.OrbitMap.adj_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:42.770054+00:00
 -- url     : https://prove2.me/theorems/beacb2bc-2a43-5c13-a449-2924880d385a

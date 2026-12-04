@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_95.Thm_GlobalTheory_StdUnn_Conj_infinitePlaceComponent_tensorConjugation
 -- name    : GlobalTheory.StdUnn.Conj.infinitePlaceComponent_tensorConjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:31.303618+00:00
 -- url     : https://prove2.me/theorems/0195a8a4-67c1-5864-923c-79116c715c0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d8.Thm_GlobalTheory_TriMoveConst_preimage_kapME
 -- name    : GlobalTheory.TriMoveConst.preimage_kapME
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:20:47.178648+00:00
 -- url     : https://prove2.me/theorems/83d80c06-030d-5c80-8799-460b35a8c5d6

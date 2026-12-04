@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_15.Thm_GlobalTheory_InertLocField_at_iff
 -- name    : GlobalTheory.InertLocField.at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:09:46.885657+00:00
 -- url     : https://prove2.me/theorems/aa15549e-3f47-5ebc-86c5-fb6648cc8a8d

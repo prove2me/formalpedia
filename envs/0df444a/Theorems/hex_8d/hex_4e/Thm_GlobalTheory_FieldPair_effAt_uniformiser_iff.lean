@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4e.Thm_GlobalTheory_FieldPair_effAt_uniformiser_iff
 -- name    : GlobalTheory.FieldPair.effAt_uniformiser_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:19.664579+00:00
 -- url     : https://prove2.me/theorems/8d4e0250-5678-541b-811f-ee8c89bff412

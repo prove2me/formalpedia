@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6f.Thm_GlobalTheory_T_quadratic_character_extends_to_idele_class
 -- name    : GlobalTheory.T.quadratic_character_extends_to_idele_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:40:42.16618+00:00
 -- url     : https://prove2.me/theorems/366f57a1-ab3e-5fec-bfa4-808f4202c633

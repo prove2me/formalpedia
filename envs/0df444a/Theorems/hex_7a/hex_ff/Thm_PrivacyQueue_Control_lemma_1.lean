@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ff.Thm_PrivacyQueue_Control_lemma_1
 -- name    : PrivacyQueue.Control.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:22:04.645957+00:00
 -- url     : https://prove2.me/theorems/7aff839d-c1d6-43dd-bb92-9de9bbe299b6

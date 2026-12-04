@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3c.Thm_GlobalTheory_HeckeInj_exists_lift_pair
 -- name    : GlobalTheory.HeckeInj.exists_lift_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:53.003059+00:00
 -- url     : https://prove2.me/theorems/003c81ed-99cf-574f-8c17-2d2fe0b12b15

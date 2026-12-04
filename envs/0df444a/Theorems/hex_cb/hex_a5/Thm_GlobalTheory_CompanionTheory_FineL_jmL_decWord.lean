@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_CompanionTheory_FineL_jmL_decWord
 -- name    : GlobalTheory.CompanionTheory.FineL.jmL_decWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:41:05.393858+00:00
 -- url     : https://prove2.me/theorems/cba504c4-9fe4-5761-88aa-f7c8b1125a94

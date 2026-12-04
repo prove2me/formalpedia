@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f9.Thm_Formalism_L2_GlobalTheoryTheory_Br_proj_dual
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.proj_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:17:56.402109+00:00
 -- url     : https://prove2.me/theorems/83f97ed3-2374-50e6-9f65-bc99644e7d18

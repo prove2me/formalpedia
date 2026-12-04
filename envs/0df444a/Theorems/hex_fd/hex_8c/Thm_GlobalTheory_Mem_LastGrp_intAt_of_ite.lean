@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8c.Thm_GlobalTheory_Mem_LastGrp_intAt_of_ite
 -- name    : GlobalTheory.Mem.LastGrp.intAt_of_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:46.889299+00:00
 -- url     : https://prove2.me/theorems/fd8c2bbf-58d1-5416-a276-cebb9f1fe7da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_GlobalTheory_ThetaDens_sum_coord_single
 -- name    : GlobalTheory.ThetaDens.sum_coord_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:03.611488+00:00
 -- url     : https://prove2.me/theorems/8fa89717-a2ef-5240-a9d4-3661aba9a45d

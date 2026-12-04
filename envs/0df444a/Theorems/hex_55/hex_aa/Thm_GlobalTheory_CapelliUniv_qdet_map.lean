@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_aa.Thm_GlobalTheory_CapelliUniv_qdet_map
 -- name    : GlobalTheory.CapelliUniv.qdet_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:08.103564+00:00
 -- url     : https://prove2.me/theorems/55aad73d-d539-58ad-9d45-b625dabe6bbb

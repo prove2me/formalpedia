@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5d.Thm_P2M_GlobalTheory_SympChangeBij_spAct_mul__a1ce9b32df31
 -- name    : P2M_GlobalTheory_SympChangeBij_spAct_mul__a1ce9b32df31
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:50.978767+00:00
 -- url     : https://prove2.me/theorems/8b5d3c9a-10f4-566c-9a20-d4018d57756e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_39.Thm_GlobalTheory_HSNef_shiftA_props
 -- name    : GlobalTheory.HSNef.shiftA_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:12.587581+00:00
 -- url     : https://prove2.me/theorems/86393a9b-0947-5a07-be8a-3cb0150a570d

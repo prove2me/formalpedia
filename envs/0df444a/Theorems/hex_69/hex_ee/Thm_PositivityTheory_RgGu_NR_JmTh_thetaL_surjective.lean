@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ee.Thm_PositivityTheory_RgGu_NR_JmTh_thetaL_surjective
 -- name    : PositivityTheory.RgGu.NR.JmTh.thetaL_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:07:10.02863+00:00
 -- url     : https://prove2.me/theorems/69ee4889-9137-5ec4-b78a-6d1d447ca5cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_70.Thm_PositivityTheory_Rg_Rs_JExpNegGlue_dec_smul
 -- name    : PositivityTheory.Rg.Rs.JExpNegGlue.dec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:21.722439+00:00
 -- url     : https://prove2.me/theorems/8b706044-018b-5b84-83a3-71d0e5ceb194

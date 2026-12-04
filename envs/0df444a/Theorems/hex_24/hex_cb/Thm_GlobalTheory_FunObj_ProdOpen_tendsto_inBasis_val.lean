@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cb.Thm_GlobalTheory_FunObj_ProdOpen_tendsto_inBasis_val
 -- name    : GlobalTheory.FunObj.ProdOpen.tendsto_inBasis_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:38:11.503486+00:00
 -- url     : https://prove2.me/theorems/24cbd2f3-bc0a-5751-a9e8-7db8853603db

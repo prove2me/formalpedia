@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d7.Thm_GlobalTheory_LeviOriginMargin_coeff_la
 -- name    : GlobalTheory.LeviOriginMargin.coeff_la
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:50.13413+00:00
 -- url     : https://prove2.me/theorems/73d777fb-e2de-5b4b-8977-c279c388370e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_63.Thm_GlobalTheory_Mem_FieldsEx_isAlgebraic_snd_of_equation
 -- name    : GlobalTheory.Mem.FieldsEx.isAlgebraic_snd_of_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:36.515402+00:00
 -- url     : https://prove2.me/theorems/036387aa-7aa4-5c28-b5b1-c34e033018b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_50.Thm_GlobalTheory_CompanionTheory_OrbitCount_cj_mul_left
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.cj_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:54:05.60557+00:00
 -- url     : https://prove2.me/theorems/53500c45-6fcc-528c-9db5-76bdf1850e2b

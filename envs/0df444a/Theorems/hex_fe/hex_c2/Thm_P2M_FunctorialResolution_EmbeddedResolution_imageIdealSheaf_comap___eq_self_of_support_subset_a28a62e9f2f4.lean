@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_P2M_FunctorialResolution_EmbeddedResolution_imageIdealSheaf_comap___eq_self_of_support_subset_a28a62e9f2f4
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_imageIdealSheaf_comap___eq_self_of_support_subset_a28a62e9f2f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:23.3259+00:00
 -- url     : https://prove2.me/theorems/fec286ca-bb0b-5375-b7b4-e0352143f277

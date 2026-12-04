@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a5.Thm_CompanionTheory_Exh_interleave_single
 -- name    : CompanionTheory.Exh.interleave_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:31.801836+00:00
 -- url     : https://prove2.me/theorems/c9a5b7ea-f7bd-534d-90da-29dc815941ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_bd.Thm_GlobalTheory_LowerTower_lamA_mem
 -- name    : GlobalTheory.LowerTower.lamA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:45.025454+00:00
 -- url     : https://prove2.me/theorems/85bdf66a-1e5c-5ca5-8420-1eb2d3ab3cba

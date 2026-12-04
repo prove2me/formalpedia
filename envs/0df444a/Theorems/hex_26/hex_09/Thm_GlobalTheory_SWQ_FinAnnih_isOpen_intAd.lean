@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_09.Thm_GlobalTheory_SWQ_FinAnnih_isOpen_intAd
 -- name    : GlobalTheory.SWQ.FinAnnih.isOpen_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:25.606009+00:00
 -- url     : https://prove2.me/theorems/26090ada-0db2-56c6-940d-ba9630f653e3

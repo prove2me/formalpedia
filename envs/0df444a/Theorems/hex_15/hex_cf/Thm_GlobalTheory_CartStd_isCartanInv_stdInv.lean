@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cf.Thm_GlobalTheory_CartStd_isCartanInv_stdInv
 -- name    : GlobalTheory.CartStd.isCartanInv_stdInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:43:21.059986+00:00
 -- url     : https://prove2.me/theorems/15cf6099-9ec0-530f-b448-fcbc3030f1f9

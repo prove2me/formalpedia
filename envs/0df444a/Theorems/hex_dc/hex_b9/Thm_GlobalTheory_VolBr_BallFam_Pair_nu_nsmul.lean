@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b9.Thm_GlobalTheory_VolBr_BallFam_Pair_nu_nsmul
 -- name    : GlobalTheory.VolBr.BallFam.Pair.nu_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:59.039706+00:00
 -- url     : https://prove2.me/theorems/dcb9938e-986e-5adb-809c-a117054802d6

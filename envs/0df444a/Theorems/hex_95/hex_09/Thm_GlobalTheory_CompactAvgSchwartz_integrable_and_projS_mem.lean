@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_GlobalTheory_CompactAvgSchwartz_integrable_and_projS_mem
 -- name    : GlobalTheory.CompactAvgSchwartz.integrable_and_projS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:55.740139+00:00
 -- url     : https://prove2.me/theorems/9509296f-5b78-5d7d-8f01-ce7831a54b1c

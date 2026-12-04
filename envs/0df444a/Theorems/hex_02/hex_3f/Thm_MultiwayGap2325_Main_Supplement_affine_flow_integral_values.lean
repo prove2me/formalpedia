@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3f.Thm_MultiwayGap2325_Main_Supplement_affine_flow_integral_values
 -- name    : MultiwayGap2325.Main.Supplement.affine_flow_integral_values
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-22T23:18:38.305164+00:00
 -- url     : https://prove2.me/theorems/023f80fe-d273-4dc3-8ca4-f54038769129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_48.Thm_GlobalTheory_KerT_Hyp_alcoveAt
 -- name    : GlobalTheory.KerT.Hyp.alcoveAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:16:51.814028+00:00
 -- url     : https://prove2.me/theorems/2c4842ad-a150-5a92-b8fd-f969140805c7

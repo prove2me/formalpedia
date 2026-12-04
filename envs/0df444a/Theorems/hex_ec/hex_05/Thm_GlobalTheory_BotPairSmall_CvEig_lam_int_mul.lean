@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_05.Thm_GlobalTheory_BotPairSmall_CvEig_lam_int_mul
 -- name    : GlobalTheory.BotPairSmall.CvEig.lam_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:27:16.85159+00:00
 -- url     : https://prove2.me/theorems/ec05ae5b-0c74-5f04-a4fb-361ffe0f965c

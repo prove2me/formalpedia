@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_83.Thm_GlobalTheory_Ker_AutRead_wG_phi_std
 -- name    : GlobalTheory.Ker.AutRead.wG_phi_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:56.534574+00:00
 -- url     : https://prove2.me/theorems/7a83d689-1815-596f-94f9-7f360ea9342b

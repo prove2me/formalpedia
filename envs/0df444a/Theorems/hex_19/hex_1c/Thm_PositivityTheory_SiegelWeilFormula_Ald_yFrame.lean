@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1c.Thm_PositivityTheory_SiegelWeilFormula_Ald_yFrame
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.yFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:15:50.087944+00:00
 -- url     : https://prove2.me/theorems/191c0266-0c56-5f31-a4e4-05dd1d14629a

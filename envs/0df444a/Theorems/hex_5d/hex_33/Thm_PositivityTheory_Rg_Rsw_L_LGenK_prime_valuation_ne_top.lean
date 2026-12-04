@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_33.Thm_PositivityTheory_Rg_Rsw_L_LGenK_prime_valuation_ne_top
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.prime_valuation_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:12.940658+00:00
 -- url     : https://prove2.me/theorems/5d33a563-1df1-580b-8a57-567afc35a95d

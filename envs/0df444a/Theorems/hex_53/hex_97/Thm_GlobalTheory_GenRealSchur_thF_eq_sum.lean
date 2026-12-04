@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_97.Thm_GlobalTheory_GenRealSchur_thF_eq_sum
 -- name    : GlobalTheory.GenRealSchur.thF_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:46:52.505351+00:00
 -- url     : https://prove2.me/theorems/5397242d-fa50-58b6-b1ea-6c79d69b6fd9

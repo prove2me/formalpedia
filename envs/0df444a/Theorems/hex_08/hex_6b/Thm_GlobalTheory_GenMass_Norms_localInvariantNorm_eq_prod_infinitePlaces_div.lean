@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6b.Thm_GlobalTheory_GenMass_Norms_localInvariantNorm_eq_prod_infinitePlaces_div
 -- name    : GlobalTheory.GenMass.Norms.localInvariantNorm_eq_prod_infinitePlaces_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:41.748585+00:00
 -- url     : https://prove2.me/theorems/086b3912-c326-5458-9650-b91411d3e3d6

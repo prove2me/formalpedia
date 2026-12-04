@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5c.Thm_FunctorialResolution_EmbeddedResolution_nonempty_maximalContactCover
 -- name    : FunctorialResolution.EmbeddedResolution.nonempty_maximalContactCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:43.995556+00:00
 -- url     : https://prove2.me/theorems/2c5c8e7f-9ae7-52f5-a8a6-c8c9de1de37f

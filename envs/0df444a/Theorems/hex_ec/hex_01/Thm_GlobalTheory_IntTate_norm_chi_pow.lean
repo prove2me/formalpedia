@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_01.Thm_GlobalTheory_IntTate_norm_chi_pow
 -- name    : GlobalTheory.IntTate.norm_chi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:26:51.002105+00:00
 -- url     : https://prove2.me/theorems/ec0181a0-7701-5008-ae46-b7403df516fb

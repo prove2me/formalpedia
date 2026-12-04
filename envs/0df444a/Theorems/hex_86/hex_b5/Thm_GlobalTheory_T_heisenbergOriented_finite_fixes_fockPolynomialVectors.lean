@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b5.Thm_GlobalTheory_T_heisenbergOriented_finite_fixes_fockPolynomialVectors
 -- name    : GlobalTheory.T.heisenbergOriented_finite_fixes_fockPolynomialVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:20.975065+00:00
 -- url     : https://prove2.me/theorems/86b58f4e-833b-5d9f-bc6f-bc45494f8a35

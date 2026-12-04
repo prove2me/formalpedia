@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f9.Thm_GlobalTheory_ArchLineAct_at_symm
 -- name    : GlobalTheory.ArchLineAct.at_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:33:58.734435+00:00
 -- url     : https://prove2.me/theorems/4cf9f393-16a1-5303-b123-a132bc89c13f

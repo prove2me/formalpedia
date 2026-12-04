@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_27.Thm_GlobalTheory_T_sumData_mass_be_eq_le
 -- name    : GlobalTheory.T.sumData_mass_be_eq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:27:18.078362+00:00
 -- url     : https://prove2.me/theorems/2a271c07-1226-5477-aaf0-0dd57571ce60

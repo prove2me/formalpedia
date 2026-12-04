@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_03.Thm_GlobalTheory_T_subst_sub_subst_mem_mul_of_coeff_sub_mem
 -- name    : GlobalTheory.T.subst_sub_subst_mem_mul_of_coeff_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:19:02.256235+00:00
 -- url     : https://prove2.me/theorems/13031bbe-5e5b-5a72-a230-d9609267206a

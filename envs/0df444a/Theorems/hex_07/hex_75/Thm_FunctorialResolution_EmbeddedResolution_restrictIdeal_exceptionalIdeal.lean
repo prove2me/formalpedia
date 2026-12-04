@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_75.Thm_FunctorialResolution_EmbeddedResolution_restrictIdeal_exceptionalIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.restrictIdeal_exceptionalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:52.099821+00:00
 -- url     : https://prove2.me/theorems/077540d2-67c9-5d11-b666-938eb1f24c4d

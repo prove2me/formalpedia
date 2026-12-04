@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5d.Thm_Formalism_L2_GlobalTheoryTheory_Br_ext_of_fix
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.ext_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:35.668192+00:00
 -- url     : https://prove2.me/theorems/155ddd26-ee84-5f77-b506-9c67424bc3d2

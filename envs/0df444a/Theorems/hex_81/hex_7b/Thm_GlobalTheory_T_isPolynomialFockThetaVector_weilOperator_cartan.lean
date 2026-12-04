@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7b.Thm_GlobalTheory_T_isPolynomialFockThetaVector_weilOperator_cartan
 -- name    : GlobalTheory.T.isPolynomialFockThetaVector_weilOperator_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:45:06.75749+00:00
 -- url     : https://prove2.me/theorems/817bd61d-d68e-5cfb-acc2-54191191bbc3

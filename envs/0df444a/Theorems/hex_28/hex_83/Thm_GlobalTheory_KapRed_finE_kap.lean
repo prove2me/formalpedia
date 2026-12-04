@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_83.Thm_GlobalTheory_KapRed_finE_kap
 -- name    : GlobalTheory.KapRed.finE_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:27.684618+00:00
 -- url     : https://prove2.me/theorems/28836b23-461e-522a-9a84-da51c10b5f88

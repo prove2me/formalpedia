@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_93.Thm_GlobalTheory_IntegralGerm_sval_comp
 -- name    : GlobalTheory.IntegralGerm.sval_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:00.004323+00:00
 -- url     : https://prove2.me/theorems/1993ce45-8a0e-5693-a7b3-bcc29924405c

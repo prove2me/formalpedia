@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_67.Thm_GlobalTheory_KapSplitNorm_norm_rt_eq_one
 -- name    : GlobalTheory.KapSplitNorm.norm_rt_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:21:16.869496+00:00
 -- url     : https://prove2.me/theorems/786787a7-dfcf-5083-9de5-308d1b7eb626

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_32.Thm_GlobalTheory_RestrSchA_sb_comp_extend
 -- name    : GlobalTheory.RestrSchA.sb_comp_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:23:45.451125+00:00
 -- url     : https://prove2.me/theorems/d7328b70-ad25-543b-9c51-47d6e2e3e874

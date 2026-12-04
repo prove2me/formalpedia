@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b5.Thm_GlobalTheory_BotPairSmall_CvEig_int_of_inc
 -- name    : GlobalTheory.BotPairSmall.CvEig.int_of_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:29:14.387881+00:00
 -- url     : https://prove2.me/theorems/fdb550ff-d63c-5084-833b-f2bc9999e691

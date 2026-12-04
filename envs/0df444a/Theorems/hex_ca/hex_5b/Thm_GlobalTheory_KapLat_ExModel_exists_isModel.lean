@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5b.Thm_GlobalTheory_KapLat_ExModel_exists_isModel
 -- name    : GlobalTheory.KapLat.ExModel.exists_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:03:29.113263+00:00
 -- url     : https://prove2.me/theorems/ca5bab02-06dd-5f20-9362-ca583670cdbd

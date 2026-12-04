@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9e.Thm_GlobalTheory_CompanionTheory_NormPoly_polE_translate
 -- name    : GlobalTheory.CompanionTheory.NormPoly.polE_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:11.861353+00:00
 -- url     : https://prove2.me/theorems/809ee494-3045-548c-bc93-7a9407cb1b9c

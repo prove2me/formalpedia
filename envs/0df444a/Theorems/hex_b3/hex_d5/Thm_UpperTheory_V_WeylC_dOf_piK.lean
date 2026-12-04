@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_UpperTheory_V_WeylC_dOf_piK
 -- name    : UpperTheory.V.WeylC.dOf_piK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:05.447059+00:00
 -- url     : https://prove2.me/theorems/b3d52071-019a-588c-aab0-fc6883772079

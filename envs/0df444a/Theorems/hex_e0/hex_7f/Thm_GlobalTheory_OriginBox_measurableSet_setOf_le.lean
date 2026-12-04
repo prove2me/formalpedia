@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7f.Thm_GlobalTheory_OriginBox_measurableSet_setOf_le
 -- name    : GlobalTheory.OriginBox.measurableSet_setOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:02:04.209554+00:00
 -- url     : https://prove2.me/theorems/e07fff3a-25cb-52dc-8a88-851c57ceccbd

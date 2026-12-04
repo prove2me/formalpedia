@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fe.Thm_GlobalTheory_FockJetOrigin_fock_monomial_zero
 -- name    : GlobalTheory.FockJetOrigin.fock_monomial_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:15:29.438254+00:00
 -- url     : https://prove2.me/theorems/16fe6796-af27-53dc-82ac-1867bbf8ad6c

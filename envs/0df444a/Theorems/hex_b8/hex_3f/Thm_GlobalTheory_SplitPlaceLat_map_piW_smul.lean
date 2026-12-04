@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3f.Thm_GlobalTheory_SplitPlaceLat_map_piW_smul
 -- name    : GlobalTheory.SplitPlaceLat.map_piW_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:39.290501+00:00
 -- url     : https://prove2.me/theorems/b83f6afe-51e6-58ac-adba-ced548212946

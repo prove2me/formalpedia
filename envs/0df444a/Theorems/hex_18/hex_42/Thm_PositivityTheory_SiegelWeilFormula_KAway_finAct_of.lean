@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_PositivityTheory_SiegelWeilFormula_KAway_finAct_of
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.finAct_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:29:04.685338+00:00
 -- url     : https://prove2.me/theorems/184267ba-9601-5264-8961-2f02f4c88a25

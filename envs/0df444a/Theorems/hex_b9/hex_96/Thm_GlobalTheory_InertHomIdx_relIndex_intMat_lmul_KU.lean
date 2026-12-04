@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_96.Thm_GlobalTheory_InertHomIdx_relIndex_intMat_lmul_KU
 -- name    : GlobalTheory.InertHomIdx.relIndex_intMat_lmul_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:15.717785+00:00
 -- url     : https://prove2.me/theorems/b996d63d-f97e-57c3-9f46-ef14fa15b9fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_12.Thm_GlobalTheory_FlagPlucker_isAmpleLB_of_finite_fibres
 -- name    : GlobalTheory.FlagPlucker.isAmpleLB_of_finite_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:36:43.659949+00:00
 -- url     : https://prove2.me/theorems/f212f08c-ce26-5bfa-859f-85ec8698fba1

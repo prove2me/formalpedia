@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_GlobalTheory_InertPlaceConj_exists_isUnramInv_of_inert
 -- name    : GlobalTheory.InertPlaceConj.exists_isUnramInv_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:38:17.349561+00:00
 -- url     : https://prove2.me/theorems/aa5f6c3a-e0b9-5418-b4a5-7be40b89d03c

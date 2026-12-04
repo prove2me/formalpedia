@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1e.Thm_GlobalTheory_FieldTransport_repRel_iff
 -- name    : GlobalTheory.FieldTransport.repRel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:24.518495+00:00
 -- url     : https://prove2.me/theorems/7e1e7a48-5e6e-599f-a12a-e21f033d9f78

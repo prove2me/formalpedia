@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_22.Thm_GlobalTheory_RowOnto_exists_row
 -- name    : GlobalTheory.RowOnto.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:06.37448+00:00
 -- url     : https://prove2.me/theorems/5f22c7d5-97fb-557d-8832-f5c04900cf67

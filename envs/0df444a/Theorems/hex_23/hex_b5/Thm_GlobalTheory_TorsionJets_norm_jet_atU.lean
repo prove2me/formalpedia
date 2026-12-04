@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b5.Thm_GlobalTheory_TorsionJets_norm_jet_atU
 -- name    : GlobalTheory.TorsionJets.norm_jet_atU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:12:02.867357+00:00
 -- url     : https://prove2.me/theorems/23b5c63f-773c-5b37-882f-268c80265eda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c2.Thm_GlobalTheory_ProductJets_AlgLe_of_isIntegral
 -- name    : GlobalTheory.ProductJets.AlgLe.of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:29.925271+00:00
 -- url     : https://prove2.me/theorems/a8c23879-80c6-5308-b129-487008b87a9e

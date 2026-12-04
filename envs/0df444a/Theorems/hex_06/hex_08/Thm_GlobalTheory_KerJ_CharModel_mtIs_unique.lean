@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_KerJ_CharModel_mtIs_unique
 -- name    : GlobalTheory.KerJ.CharModel.mtIs_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:15:56.208553+00:00
 -- url     : https://prove2.me/theorems/06087a93-9148-539d-b2b8-42bb4d3d17e2

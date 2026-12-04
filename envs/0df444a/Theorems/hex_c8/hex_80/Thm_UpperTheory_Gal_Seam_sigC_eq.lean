@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_80.Thm_UpperTheory_Gal_Seam_sigC_eq
 -- name    : UpperTheory.Gal.Seam.sigC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:17:42.073488+00:00
 -- url     : https://prove2.me/theorems/c880eb4d-5e54-5466-ac2f-639a68c85dd8

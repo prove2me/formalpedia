@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7f.Thm_GlobalTheory_Mem_LevZero_mem_Uloc_iff_iwU
 -- name    : GlobalTheory.Mem.LevZero.mem_Uloc_iff_iwU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:39.471915+00:00
 -- url     : https://prove2.me/theorems/067faa71-f622-5e88-8661-bd79131ead0d

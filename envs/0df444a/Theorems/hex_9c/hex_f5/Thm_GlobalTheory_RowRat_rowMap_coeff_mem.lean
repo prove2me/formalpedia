@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f5.Thm_GlobalTheory_RowRat_rowMap_coeff_mem
 -- name    : GlobalTheory.RowRat.rowMap_coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:31:14.125108+00:00
 -- url     : https://prove2.me/theorems/9cf5a0b4-5a0b-5bc4-8915-dd509f5f4391

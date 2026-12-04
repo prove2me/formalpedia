@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_92.Thm_GlobalTheory_T_rayClassField_finrank_pow_principal
 -- name    : GlobalTheory.T.rayClassField_finrank_pow_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:40.620508+00:00
 -- url     : https://prove2.me/theorems/42920b09-3632-589e-8611-bac33878b95e

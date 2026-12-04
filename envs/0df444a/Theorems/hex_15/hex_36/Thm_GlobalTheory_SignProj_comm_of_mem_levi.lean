@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_36.Thm_GlobalTheory_SignProj_comm_of_mem_levi
 -- name    : GlobalTheory.SignProj.comm_of_mem_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:18:25.108201+00:00
 -- url     : https://prove2.me/theorems/15363418-f875-5ee6-9fc0-1d082608a475

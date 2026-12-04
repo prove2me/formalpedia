@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5e.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_dictGram_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.dictGram_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:44:21.920882+00:00
 -- url     : https://prove2.me/theorems/995efc72-2bd0-5def-893f-dfe38603fb2b

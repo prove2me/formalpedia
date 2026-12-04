@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_90.Thm_GlobalTheory_ExpFrame_Inhab_twoFrame_isEig
 -- name    : GlobalTheory.ExpFrame.Inhab.twoFrame_isEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:29.436929+00:00
 -- url     : https://prove2.me/theorems/23902b8d-6e3a-5d4a-b277-71edaa571f3b

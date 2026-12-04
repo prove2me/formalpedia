@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_db.Thm_GlobalTheory_Mem_Isom_skew_rect
 -- name    : GlobalTheory.Mem.Isom.skew_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:25.273878+00:00
 -- url     : https://prove2.me/theorems/3ddb8045-3065-5f71-a4af-099631d999e3

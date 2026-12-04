@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_63.Thm_P2M_FunctorialResolution_EmbeddedResolution_smooth_subscheme__containedComponentsIdeal_comp_94f7a8ef5d4d
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_smooth_subscheme__containedComponentsIdeal_comp_94f7a8ef5d4d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:03.166551+00:00
 -- url     : https://prove2.me/theorems/97636569-40be-5048-a046-932c32c86d12

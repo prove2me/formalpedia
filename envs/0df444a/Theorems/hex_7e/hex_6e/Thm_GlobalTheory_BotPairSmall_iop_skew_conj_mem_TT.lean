@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6e.Thm_GlobalTheory_BotPairSmall_iop_skew_conj_mem_TT
 -- name    : GlobalTheory.BotPairSmall.iop_skew_conj_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:42:38.223781+00:00
 -- url     : https://prove2.me/theorems/7e6e48e2-285c-5f74-b38e-4c040451b305

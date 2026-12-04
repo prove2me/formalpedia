@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6b.Thm_GlobalTheory_Core_Rk_miPinned0_of_gap
 -- name    : GlobalTheory.Core.Rk.miPinned0_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:35:17.924358+00:00
 -- url     : https://prove2.me/theorems/bd6bbb1b-a457-5362-b714-00c84a33e53c

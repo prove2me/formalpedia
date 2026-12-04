@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fe.Thm_GlobalTheory_LatStabAct_fin_smul_mem
 -- name    : GlobalTheory.LatStabAct.fin_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:16.912705+00:00
 -- url     : https://prove2.me/theorems/46feacb9-0320-50ef-81d0-e07b35f0a74d

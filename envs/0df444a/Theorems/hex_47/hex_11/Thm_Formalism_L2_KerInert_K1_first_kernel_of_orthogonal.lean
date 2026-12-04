@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_11.Thm_Formalism_L2_KerInert_K1_first_kernel_of_orthogonal
 -- name    : Formalism.L2.KerInert.K1.first_kernel_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:40:22.481399+00:00
 -- url     : https://prove2.me/theorems/47114b41-a38f-5d23-8702-a1bc9a9f3472

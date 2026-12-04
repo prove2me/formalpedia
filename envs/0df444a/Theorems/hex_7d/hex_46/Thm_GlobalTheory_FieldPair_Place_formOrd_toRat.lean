@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_46.Thm_GlobalTheory_FieldPair_Place_formOrd_toRat
 -- name    : GlobalTheory.FieldPair.Place.formOrd_toRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:10.63293+00:00
 -- url     : https://prove2.me/theorems/7d4698d1-fc28-51ae-b0c2-0c1fe19abd37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fa.Thm_FunctorialResolution_EmbeddedResolution_isBoundaryPositionInvariant_divisorFamily_of_divisorReductionSeqEqAmbient
 -- name    : FunctorialResolution.EmbeddedResolution.isBoundaryPositionInvariant_divisorFamily_of_divisorReductionSeqEqAmbient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:45:03.142339+00:00
 -- url     : https://prove2.me/theorems/aefafe51-68ba-545e-8835-7b58ca928f45

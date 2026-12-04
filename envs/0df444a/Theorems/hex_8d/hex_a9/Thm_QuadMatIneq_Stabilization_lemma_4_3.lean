@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a9.Thm_QuadMatIneq_Stabilization_lemma_4_3
 -- name    : QuadMatIneq.Stabilization.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:13:21.422951+00:00
 -- url     : https://prove2.me/theorems/8da90e40-1bc9-4312-94db-a9ca375653e9

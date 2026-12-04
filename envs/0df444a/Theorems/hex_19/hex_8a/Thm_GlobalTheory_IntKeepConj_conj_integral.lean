@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8a.Thm_GlobalTheory_IntKeepConj_conj_integral
 -- name    : GlobalTheory.IntKeepConj.conj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:25:37.83261+00:00
 -- url     : https://prove2.me/theorems/198ae7ed-5fff-5f5e-bfe4-5a730026daae

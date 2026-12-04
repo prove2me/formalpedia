@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_17.Thm_GlobalTheory_T_inert_place_local_character_conjugation_inverse
 -- name    : GlobalTheory.T.inert_place_local_character_conjugation_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:31:45.786877+00:00
 -- url     : https://prove2.me/theorems/731759ab-000f-5d18-8315-9182b6a3bc36

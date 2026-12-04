@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fe.Thm_PositivityTheory_Groth_GrothendieckCommutativity_occursTimes_comp
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.occursTimes_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:52.816115+00:00
 -- url     : https://prove2.me/theorems/64fe7028-230e-5043-a5e9-a229067de7d7

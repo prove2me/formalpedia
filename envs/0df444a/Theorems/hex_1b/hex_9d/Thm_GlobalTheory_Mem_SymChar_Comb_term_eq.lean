@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9d.Thm_GlobalTheory_Mem_SymChar_Comb_term_eq
 -- name    : GlobalTheory.Mem.SymChar.Comb.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:38.293248+00:00
 -- url     : https://prove2.me/theorems/1b9d7bb1-ad6e-558e-ba36-458d554d46d1

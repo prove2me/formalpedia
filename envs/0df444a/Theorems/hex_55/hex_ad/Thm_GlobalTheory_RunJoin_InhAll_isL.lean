@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ad.Thm_GlobalTheory_RunJoin_InhAll_isL
 -- name    : GlobalTheory.RunJoin.InhAll.isL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:24.339164+00:00
 -- url     : https://prove2.me/theorems/55ad8687-f874-5d82-8c9a-e1583c0d1b05

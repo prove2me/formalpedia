@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8c.Thm_Formalism_L2_Ker_kerStdEx
 -- name    : Formalism.L2.Ker.kerStdEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:59.504732+00:00
 -- url     : https://prove2.me/theorems/6f8c68ee-f337-522d-9f9f-060ad806a5d4

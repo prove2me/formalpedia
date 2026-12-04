@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cf.Thm_GlobalTheory_SplitPlaceIdem_exists_trace_norm
 -- name    : GlobalTheory.SplitPlaceIdem.exists_trace_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:43:25.159803+00:00
 -- url     : https://prove2.me/theorems/10cf623e-c0f9-537b-9d49-7598e410e105

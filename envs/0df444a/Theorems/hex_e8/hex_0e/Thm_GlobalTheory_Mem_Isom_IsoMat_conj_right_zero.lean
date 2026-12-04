@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0e.Thm_GlobalTheory_Mem_Isom_IsoMat_conj_right_zero
 -- name    : GlobalTheory.Mem.Isom.IsoMat.conj_right_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:22.230243+00:00
 -- url     : https://prove2.me/theorems/e80e6226-51d8-53a0-be12-d26ffc55c2fc

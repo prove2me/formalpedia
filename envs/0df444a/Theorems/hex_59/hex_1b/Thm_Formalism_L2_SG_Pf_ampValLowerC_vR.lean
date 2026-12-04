@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1b.Thm_Formalism_L2_SG_Pf_ampValLowerC_vR
 -- name    : Formalism.L2.SG.Pf.ampValLowerC_vR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:54:53.366878+00:00
 -- url     : https://prove2.me/theorems/591b22a9-f687-531e-825c-faae5436d12d

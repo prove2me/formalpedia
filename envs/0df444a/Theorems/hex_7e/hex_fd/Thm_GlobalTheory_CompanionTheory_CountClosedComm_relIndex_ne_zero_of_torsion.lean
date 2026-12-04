@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fd.Thm_GlobalTheory_CompanionTheory_CountClosedComm_relIndex_ne_zero_of_torsion
 -- name    : GlobalTheory.CompanionTheory.CountClosedComm.relIndex_ne_zero_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:03.813487+00:00
 -- url     : https://prove2.me/theorems/7efdb147-26a2-5cdf-b825-fbfd02e9f37b

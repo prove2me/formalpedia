@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c8.Thm_GlobalTheory_Mem_SpectralModel_codeWords_of
 -- name    : GlobalTheory.Mem.SpectralModel.codeWords_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:09.852201+00:00
 -- url     : https://prove2.me/theorems/14c84708-9ecf-50a8-8dcb-68cd814d47df

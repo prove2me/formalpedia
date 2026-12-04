@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b6.Thm_GlobalTheory_JacBlock_act_single
 -- name    : GlobalTheory.JacBlock.act_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:57:50.370991+00:00
 -- url     : https://prove2.me/theorems/0cb63ab3-cf2d-5a1c-92ba-272a5a6bb897

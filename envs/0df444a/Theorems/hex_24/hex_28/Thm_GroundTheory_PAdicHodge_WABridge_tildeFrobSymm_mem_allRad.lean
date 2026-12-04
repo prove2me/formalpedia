@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_28.Thm_GroundTheory_PAdicHodge_WABridge_tildeFrobSymm_mem_allRad
 -- name    : GroundTheory.PAdicHodge.WABridge.tildeFrobSymm_mem_allRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:02.428053+00:00
 -- url     : https://prove2.me/theorems/2428402b-4a1e-5d0d-ac1f-e6fb11192130

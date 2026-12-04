@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2c.Thm_GlobalTheory_CompanionTheory_SliceFubini_exists_compact_cover
 -- name    : GlobalTheory.CompanionTheory.SliceFubini.exists_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:17.762911+00:00
 -- url     : https://prove2.me/theorems/c92ce73b-3b91-528b-867e-42f2e6034b45

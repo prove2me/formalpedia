@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_11.Thm_GlobalTheory_T_zeta_polynomial_identity
 -- name    : GlobalTheory.T.zeta_polynomial_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:48.344585+00:00
 -- url     : https://prove2.me/theorems/5c119c56-03e1-54f5-9589-c7fd0d7e295e

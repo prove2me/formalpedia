@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2e.Thm_QuadMatIneq_Petersen_lemma_A_1
 -- name    : QuadMatIneq.Petersen.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:16:31.81391+00:00
 -- url     : https://prove2.me/theorems/8a2e25fd-24de-4289-8a3f-f37406e63493

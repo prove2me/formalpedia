@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f4.Thm_GlobalTheory_IsotPartVec_exists_typeVec_of_isotL
 -- name    : GlobalTheory.IsotPartVec.exists_typeVec_of_isotL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:11:26.427591+00:00
 -- url     : https://prove2.me/theorems/a0f42e2c-35d8-5f4f-9af6-1765b0f8bbbe

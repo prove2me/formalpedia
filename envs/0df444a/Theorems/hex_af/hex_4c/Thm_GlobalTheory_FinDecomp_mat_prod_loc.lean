@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4c.Thm_GlobalTheory_FinDecomp_mat_prod_loc
 -- name    : GlobalTheory.FinDecomp.mat_prod_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:17:38.372053+00:00
 -- url     : https://prove2.me/theorems/af4c2fa3-5496-554b-a445-9e9fb05ddcf2

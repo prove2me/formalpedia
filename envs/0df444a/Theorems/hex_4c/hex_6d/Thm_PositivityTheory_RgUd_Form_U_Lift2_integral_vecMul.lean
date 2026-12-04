@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6d.Thm_PositivityTheory_RgUd_Form_U_Lift2_integral_vecMul
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.integral_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:19.994483+00:00
 -- url     : https://prove2.me/theorems/4c6d7398-102e-5862-a306-bd9162118f2d

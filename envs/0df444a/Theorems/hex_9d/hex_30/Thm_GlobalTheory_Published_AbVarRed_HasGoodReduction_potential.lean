@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_30.Thm_GlobalTheory_Published_AbVarRed_HasGoodReduction_potential
 -- name    : GlobalTheory.Published.AbVarRed.HasGoodReduction.potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:11.171424+00:00
 -- url     : https://prove2.me/theorems/9d30ad58-a000-5630-a00f-7c59b4be64e5

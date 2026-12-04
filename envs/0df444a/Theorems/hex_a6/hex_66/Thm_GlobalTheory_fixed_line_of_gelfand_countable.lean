@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_66.Thm_GlobalTheory_fixed_line_of_gelfand_countable
 -- name    : GlobalTheory.fixed_line_of_gelfand_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:52:00.078848+00:00
 -- url     : https://prove2.me/theorems/a6662a9e-7c78-54eb-a35e-cacdec46ce27

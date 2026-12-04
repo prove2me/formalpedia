@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_60.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_LatticeCovolumeGrowth_digits_sep
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.LatticeCovolumeGrowth.digits_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:28:48.618473+00:00
 -- url     : https://prove2.me/theorems/2b60d562-875e-5a91-95d2-a89c6c82febf

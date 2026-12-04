@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7a.Thm_GlobalTheory_T_unramifiedHeight_lattice_index_identity
 -- name    : GlobalTheory.T.unramifiedHeight_lattice_index_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:50.843743+00:00
 -- url     : https://prove2.me/theorems/987a302e-bb5f-5c64-8101-9c1cf2f0b04b

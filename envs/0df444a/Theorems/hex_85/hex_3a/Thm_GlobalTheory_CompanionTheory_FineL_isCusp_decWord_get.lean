@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3a.Thm_GlobalTheory_CompanionTheory_FineL_isCusp_decWord_get
 -- name    : GlobalTheory.CompanionTheory.FineL.isCusp_decWord_get
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:40:14.700639+00:00
 -- url     : https://prove2.me/theorems/853ab8d6-e3ca-5367-b71c-cdb2c780bc4b

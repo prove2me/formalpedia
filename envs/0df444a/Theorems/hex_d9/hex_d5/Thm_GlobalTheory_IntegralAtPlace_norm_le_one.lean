@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d5.Thm_GlobalTheory_IntegralAtPlace_norm_le_one
 -- name    : GlobalTheory.IntegralAtPlace.norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:20:13.569571+00:00
 -- url     : https://prove2.me/theorems/d9d5f26e-08da-5adf-be8d-ab7922943fbd

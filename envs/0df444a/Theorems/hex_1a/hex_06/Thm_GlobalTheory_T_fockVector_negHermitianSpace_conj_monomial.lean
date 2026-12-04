@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_06.Thm_GlobalTheory_T_fockVector_negHermitianSpace_conj_monomial
 -- name    : GlobalTheory.T.fockVector_negHermitianSpace_conj_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:20:08.070669+00:00
 -- url     : https://prove2.me/theorems/1a063c93-9b47-50c5-b4de-6838ab90a821

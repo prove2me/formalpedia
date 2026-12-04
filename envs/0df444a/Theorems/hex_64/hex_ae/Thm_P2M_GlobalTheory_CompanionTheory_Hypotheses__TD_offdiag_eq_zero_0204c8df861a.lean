@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ae.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_offdiag_eq_zero_0204c8df861a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_offdiag_eq_zero_0204c8df861a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:30.075334+00:00
 -- url     : https://prove2.me/theorems/64aeba7b-fb59-5ade-8415-65e58141acee

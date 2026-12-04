@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cd.Thm_GlobalTheory_ArcGamma_vV_gamma
 -- name    : GlobalTheory.ArcGamma.vV_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:59:35.007423+00:00
 -- url     : https://prove2.me/theorems/6ecd55f5-6336-5331-b197-3a55aa7e0570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c4.Thm_PositivityTheory_Rg_BcB_G8_global_character_of_holds
 -- name    : PositivityTheory.Rg.BcB.G8.global_character_of_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:36:54.166074+00:00
 -- url     : https://prove2.me/theorems/3ec41809-f7ba-5b8f-87ac-698cca7a7068

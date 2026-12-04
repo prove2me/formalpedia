@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b1.Thm_GlobalTheory_CompanionTheory_Exhaustion_tsum_exhaust
 -- name    : GlobalTheory.CompanionTheory.Exhaustion.tsum_exhaust
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:12:56.633645+00:00
 -- url     : https://prove2.me/theorems/2ab1d2a0-7447-520f-a4f9-22cc739c959b

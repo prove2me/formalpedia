@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_DeltaFormSums_GlobalTheory_CompanionTheory_InfAssembly_test_bound
 -- name    : DeltaFormSums.GlobalTheory.CompanionTheory.InfAssembly.test_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:38:00.045682+00:00
 -- url     : https://prove2.me/theorems/25efd78c-32ae-5e46-ad7f-67d04578b2b2

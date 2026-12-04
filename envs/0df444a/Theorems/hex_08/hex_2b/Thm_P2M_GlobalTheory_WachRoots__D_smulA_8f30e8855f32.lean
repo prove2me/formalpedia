@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2b.Thm_P2M_GlobalTheory_WachRoots__D_smulA_8f30e8855f32
 -- name    : P2M_GlobalTheory_WachRoots__D_smulA_8f30e8855f32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:09.017168+00:00
 -- url     : https://prove2.me/theorems/082baff8-6d5e-5b54-8142-70c1585b80a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ae.Thm_GlobalTheory_DiaTheta_th_dia
 -- name    : GlobalTheory.DiaTheta.th_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:53:33.276496+00:00
 -- url     : https://prove2.me/theorems/1aae50f9-e581-5433-b1e1-2ef1ab928f8e

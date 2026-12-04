@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d8.Thm_GlobalTheory_Published_HeckeFEModel_isCMType_embedding
 -- name    : GlobalTheory.Published.HeckeFEModel.isCMType_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:37.820866+00:00
 -- url     : https://prove2.me/theorems/dbd81c93-b58d-5100-888f-0d90b1c80da2

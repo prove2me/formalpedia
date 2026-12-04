@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_00.Thm_GlobalTheory_HeckeTraceIndep_levOp_hfun
 -- name    : GlobalTheory.HeckeTraceIndep.levOp_hfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:52.568696+00:00
 -- url     : https://prove2.me/theorems/4200e2a3-1aa8-5578-8f80-0ba51e078928

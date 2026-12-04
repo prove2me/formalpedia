@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_39.Thm_GlobalTheory_Mem_Isom_form_conj
 -- name    : GlobalTheory.Mem.Isom.form_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:09.865929+00:00
 -- url     : https://prove2.me/theorems/f039ac75-d46b-5109-95d5-4d3aca6d17c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fb.Thm_GlobalTheory_AdIsom_flat_inj
 -- name    : GlobalTheory.AdIsom.flat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:55:32.730744+00:00
 -- url     : https://prove2.me/theorems/d4fbcc70-1e99-5563-bda3-c4a8c53b154f

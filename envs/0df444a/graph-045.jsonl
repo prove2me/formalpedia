@@ -20343,7 +20343,7 @@
 {"parent": "RandModSubsetSum.eq_41", "child": "RandModSubsetSum_PaperParams", "via": ["statement"]}
 {"parent": "RandModSubsetSum.eq_41", "child": "RandModSubsetSum_Strata", "via": ["statement"]}
 {"parent": "RandModSubsetSum.eq_48", "child": "RandModSubsetSum_CRT", "via": ["statement"]}
-{"parent": "RandModSubsetSum.eq_54", "child": "RandModSubsetSum_RoundingLoss", "via": ["statement"]}
+{"parent": "RandModSubsetSum.eq_54", "child": "RandModSubsetSum_RoundingLoss", "via": ["solution", "statement"]}
 {"parent": "RandModSubsetSum.eq_59", "child": "RandModSubsetSum_Overhead", "via": ["statement"]}
 {"parent": "RandModSubsetSum.eq_59", "child": "RandModSubsetSum_Problem", "via": ["statement"]}
 {"parent": "RandModSubsetSum.eq_61", "child": "RandModSubsetSum_Overhead", "via": ["statement"]}
@@ -35245,7 +35245,7 @@
 {"parent": "RecallTesting.Duopoly.lemma_1_equal_quality", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
 {"parent": "RecallTesting.Duopoly.lemma_1_mn", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
 {"parent": "RecallTesting.Duopoly.lemma_1_nr", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
-{"parent": "RecallTesting.Duopoly.payoffs_rival_no_test", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
+{"parent": "RecallTesting.Duopoly.payoffs_rival_no_test", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting.Duopoly.payoffs_rival_tests", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}
 {"parent": "RecallTesting.Duopoly.proposition_2", "child": "RecallTesting_Duopoly_Model", "via": ["solution", "statement"]}
 {"parent": "RecallTesting.Duopoly.rho_thresholds", "child": "RecallTesting_Duopoly_Model", "via": ["statement"]}

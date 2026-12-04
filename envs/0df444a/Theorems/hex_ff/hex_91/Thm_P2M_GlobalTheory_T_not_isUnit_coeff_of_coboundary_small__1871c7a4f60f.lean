@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_91.Thm_P2M_GlobalTheory_T_not_isUnit_coeff_of_coboundary_small__1871c7a4f60f
 -- name    : P2M_GlobalTheory_T_not_isUnit_coeff_of_coboundary_small__1871c7a4f60f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:28.171169+00:00
 -- url     : https://prove2.me/theorems/ff91fe4b-777c-536f-bf4c-37aebd1a01ae

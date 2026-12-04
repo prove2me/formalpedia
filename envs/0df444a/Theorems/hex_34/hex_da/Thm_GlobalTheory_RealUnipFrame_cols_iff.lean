@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_da.Thm_GlobalTheory_RealUnipFrame_cols_iff
 -- name    : GlobalTheory.RealUnipFrame.cols_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:46.735455+00:00
 -- url     : https://prove2.me/theorems/34dab42b-bc13-56f7-b6f7-b8ac73db0ef9

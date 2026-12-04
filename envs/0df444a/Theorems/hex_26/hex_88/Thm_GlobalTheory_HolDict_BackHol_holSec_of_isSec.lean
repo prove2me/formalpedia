@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_88.Thm_GlobalTheory_HolDict_BackHol_holSec_of_isSec
 -- name    : GlobalTheory.HolDict.BackHol.holSec_of_isSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:36:41.910167+00:00
 -- url     : https://prove2.me/theorems/26887f47-5cbf-59e2-b75f-a1d430876be4

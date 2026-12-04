@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_31.Thm_GlobalTheory_T_pureTensorOperator_split_oneRealPlace
 -- name    : GlobalTheory.T.pureTensorOperator_split_oneRealPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:41:14.941603+00:00
 -- url     : https://prove2.me/theorems/f931a285-9d8e-5c2d-89df-59a8c27800aa

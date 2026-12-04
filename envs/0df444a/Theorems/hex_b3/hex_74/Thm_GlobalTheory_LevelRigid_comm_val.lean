@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_74.Thm_GlobalTheory_LevelRigid_comm_val
 -- name    : GlobalTheory.LevelRigid.comm_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:34.015494+00:00
 -- url     : https://prove2.me/theorems/b37441c0-b4ee-550a-bc8a-2279f07cde6c

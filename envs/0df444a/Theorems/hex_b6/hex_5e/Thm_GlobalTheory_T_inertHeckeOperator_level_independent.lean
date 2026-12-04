@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5e.Thm_GlobalTheory_T_inertHeckeOperator_level_independent
 -- name    : GlobalTheory.T.inertHeckeOperator_level_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:16:15.588476+00:00
 -- url     : https://prove2.me/theorems/b65efa26-bccc-582b-acb9-b3a3debbb15e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_T_chart_compact_support_continuous
 -- name    : GlobalTheory.T.chart_compact_support_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:51:06.769009+00:00
 -- url     : https://prove2.me/theorems/1e43b158-f1d1-5b05-a5d6-0dd95793402a

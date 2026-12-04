@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_36.Thm_GlobalTheory_SympChange_darboux_change_rat
 -- name    : GlobalTheory.SympChange.darboux_change_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:46:28.468268+00:00
 -- url     : https://prove2.me/theorems/30365e38-eebe-5046-96d1-3d4065ffa269

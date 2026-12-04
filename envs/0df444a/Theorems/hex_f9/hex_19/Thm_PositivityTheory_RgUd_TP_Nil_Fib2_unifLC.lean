@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_19.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_unifLC
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.unifLC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:30.016516+00:00
 -- url     : https://prove2.me/theorems/f919e909-22c9-5d7e-ac95-b0cde65e8c6b

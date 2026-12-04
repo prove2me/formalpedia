@@ -8088,7 +8088,7 @@
 {"parent": "ManIAL.eq_3_29_3_32", "child": "ProjLikeRetr_Retractor_tangentBundle", "via": ["statement"]}
 {"parent": "ManIAL.eq_3_29_3_32", "child": "SAGA_StronglyConvex_IsProxPoint", "via": ["statement"]}
 {"parent": "ManIAL.eq_3_29_3_32", "child": "ZORiem_RGD_rgrad", "via": ["statement"]}
-{"parent": "ManIAL.eq_3_31", "child": "ManIAL_dualStep", "via": ["statement"]}
+{"parent": "ManIAL.eq_3_31", "child": "ManIAL_dualStep", "via": ["solution", "statement"]}
 {"parent": "ManIAL.eq_3_36_3_37", "child": "ManIAL_psi", "via": ["statement"]}
 {"parent": "ManIAL.lemma_3_2", "child": "ManIAL_IsRetrSmooth", "via": ["statement"]}
 {"parent": "ManIAL.lemma_3_2", "child": "ManIAL_rgdSeq", "via": ["statement"]}
@@ -9539,7 +9539,7 @@
 {"parent": "MarketplaceScalability.comparison_chain", "child": "MarketplaceScalability_Params_piM", "via": ["statement"]}
 {"parent": "MarketplaceScalability.comparison_chain", "child": "MarketplaceScalability_Params_piO", "via": ["statement"]}
 {"parent": "MarketplaceScalability.cutoff_price", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.foc_output", "child": "MarketplaceScalability_Model", "via": ["statement"]}
+{"parent": "MarketplaceScalability.foc_output", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_pi", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_pi", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_q", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}

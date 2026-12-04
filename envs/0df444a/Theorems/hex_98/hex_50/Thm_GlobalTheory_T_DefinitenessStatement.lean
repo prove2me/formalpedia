@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_50.Thm_GlobalTheory_T_DefinitenessStatement
 -- name    : GlobalTheory.T.DefinitenessStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:46:36.6387+00:00
 -- url     : https://prove2.me/theorems/9850322b-12cc-542a-8e49-43fa3014e20c

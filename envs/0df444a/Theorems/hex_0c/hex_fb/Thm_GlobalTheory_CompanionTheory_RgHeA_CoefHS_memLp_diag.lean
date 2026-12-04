@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fb.Thm_GlobalTheory_CompanionTheory_RgHeA_CoefHS_memLp_diag
 -- name    : GlobalTheory.CompanionTheory.RgHeA.CoefHS.memLp_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:19:17.187201+00:00
 -- url     : https://prove2.me/theorems/0cfbb244-e1db-5f57-a873-0b16d2bde1f0

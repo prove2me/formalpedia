@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_01.Thm_GlobalTheory_LayerJumps_rTensor_mem_filV
 -- name    : GlobalTheory.LayerJumps.rTensor_mem_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:15.908198+00:00
 -- url     : https://prove2.me/theorems/060160f6-ccc3-5a8e-9511-0aec7b84c790

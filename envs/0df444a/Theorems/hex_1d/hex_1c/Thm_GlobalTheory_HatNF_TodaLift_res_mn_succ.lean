@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1c.Thm_GlobalTheory_HatNF_TodaLift_res_mn_succ
 -- name    : GlobalTheory.HatNF.TodaLift.res_mn_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:59.205099+00:00
 -- url     : https://prove2.me/theorems/1d1cc3e2-19b6-59ce-92c9-087d48210f9b

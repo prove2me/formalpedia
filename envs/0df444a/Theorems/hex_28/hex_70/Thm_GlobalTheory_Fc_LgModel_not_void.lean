@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_GlobalTheory_Fc_LgModel_not_void
 -- name    : GlobalTheory.Fc.LgModel.not_void
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:17:37.250383+00:00
 -- url     : https://prove2.me/theorems/287029b0-3623-59c8-9129-24bd1b54d9d0

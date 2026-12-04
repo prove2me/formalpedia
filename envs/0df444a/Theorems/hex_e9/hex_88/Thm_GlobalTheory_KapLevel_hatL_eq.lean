@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_88.Thm_GlobalTheory_KapLevel_hatL_eq
 -- name    : GlobalTheory.KapLevel.hatL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:41.880312+00:00
 -- url     : https://prove2.me/theorems/e988086a-b024-551c-8f7c-1adca06ee0e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ad.Thm_GlobalTheory_GenRealSchur_lift_vanish_single
 -- name    : GlobalTheory.GenRealSchur.lift_vanish_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:46:39.648483+00:00
 -- url     : https://prove2.me/theorems/30ad1683-93c8-5a9e-bef3-ca98985e7f97

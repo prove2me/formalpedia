@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_86.Thm_GlobalTheory_IsotPartVec_main
 -- name    : GlobalTheory.IsotPartVec.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:43.657468+00:00
 -- url     : https://prove2.me/theorems/e986be65-e184-5604-af6c-6af58b7c4ccd

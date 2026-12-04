@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b4.Thm_GlobalTheory_InertiaRestrict_smul_eq_of_lt_one_iff
 -- name    : GlobalTheory.InertiaRestrict.smul_eq_of_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:15:09.201815+00:00
 -- url     : https://prove2.me/theorems/67b49709-4288-5b2d-89f5-b706485737e9

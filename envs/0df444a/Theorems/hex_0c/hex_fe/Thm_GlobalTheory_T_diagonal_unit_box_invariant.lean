@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fe.Thm_GlobalTheory_T_diagonal_unit_box_invariant
 -- name    : GlobalTheory.T.diagonal_unit_box_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:31:02.310481+00:00
 -- url     : https://prove2.me/theorems/0cfeb951-eaa6-5f20-843d-b31af7fc7ffc

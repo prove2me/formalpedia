@@ -2345,7 +2345,7 @@
 {"parent": "NetworkSumSecure_Solvability_network", "child": "AtomicDynRouting_ResidenceTime_Network", "via": ["statement"]}
 {"parent": "NetworkSumSecure_Solvability_transformation", "child": "NetworkSumSecure_Solvability_algebra", "via": ["statement"]}
 {"parent": "NetworkVolatility.Robust.eq_6", "child": "NetworkVolatility_Robust_Model", "via": ["statement"]}
-{"parent": "NetworkVolatility.Robust.lamMax_eq_norm_of_symm", "child": "NetworkVolatility_Robust_Model", "via": ["statement"]}
+{"parent": "NetworkVolatility.Robust.lamMax_eq_norm_of_symm", "child": "NetworkVolatility_Robust_Model", "via": ["solution", "statement"]}
 {"parent": "NetworkVolatility.Robust.lemma_1", "child": "NetworkVolatility_Robust_Model", "via": ["solution", "statement"]}
 {"parent": "NetworkVolatility.Robust.proposition_1", "child": "NetworkVolatility_Robust_Model", "via": ["statement"]}
 {"parent": "NetworkVolatility.Robust.proposition_2", "child": "NetworkVolatility_Robust_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9e.Thm_Formalism_L2_SG_Pf_TupOrb_orbZT_holds
 -- name    : Formalism.L2.SG.Pf.TupOrb.orbZT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:59:52.146821+00:00
 -- url     : https://prove2.me/theorems/eb9e4e16-3ee3-59bc-9745-1c039c204121

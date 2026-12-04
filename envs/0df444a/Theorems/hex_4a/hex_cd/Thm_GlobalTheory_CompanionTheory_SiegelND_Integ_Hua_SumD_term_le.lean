@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cd.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_SumD_term_le
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.SumD.term_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:04.498931+00:00
 -- url     : https://prove2.me/theorems/4acd4bb0-ddd1-58e7-bab2-8d5d98f2e7f5

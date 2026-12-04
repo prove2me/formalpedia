@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_41.Thm_GlobalTheory_DivPtLocal_Count_red_surjective
 -- name    : GlobalTheory.DivPtLocal.Count.red_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:23:59.560417+00:00
 -- url     : https://prove2.me/theorems/4d41bce8-5d8e-5554-9476-a3de901be9f5

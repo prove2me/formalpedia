@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_RevShareCoord_Wholesale_alpha_closed_forms
 -- name    : RevShareCoord.Wholesale.alpha_closed_forms
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T02:07:00.357734+00:00
 -- url     : https://prove2.me/theorems/ec5e3c02-54a6-47ef-8893-b4348bfcc64e

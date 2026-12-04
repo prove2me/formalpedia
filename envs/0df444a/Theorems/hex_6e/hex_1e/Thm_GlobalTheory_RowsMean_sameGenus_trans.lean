@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1e.Thm_GlobalTheory_RowsMean_sameGenus_trans
 -- name    : GlobalTheory.RowsMean.sameGenus_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:28.582942+00:00
 -- url     : https://prove2.me/theorems/6e1ea396-fdd0-5c24-a8f7-0278fbe201e9

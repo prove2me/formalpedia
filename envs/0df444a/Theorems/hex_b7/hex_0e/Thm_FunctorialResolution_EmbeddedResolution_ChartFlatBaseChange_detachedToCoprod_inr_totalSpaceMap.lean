@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0e.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_detachedToCoprod_inr_totalSpaceMap
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.detachedToCoprod_inr_totalSpaceMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:02.13855+00:00
 -- url     : https://prove2.me/theorems/b70ead56-d17b-5627-9dce-bcf4a7eab359

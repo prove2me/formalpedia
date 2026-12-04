@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_46.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_preimage_detachedClosureCompl
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.preimage_detachedClosureCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:15:15.655376+00:00
 -- url     : https://prove2.me/theorems/a4460f82-aa61-5a06-ba84-fb59f472d4b1

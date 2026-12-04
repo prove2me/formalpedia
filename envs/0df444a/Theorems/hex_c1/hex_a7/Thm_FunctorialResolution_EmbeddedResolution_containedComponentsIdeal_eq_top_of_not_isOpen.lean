@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a7.Thm_FunctorialResolution_EmbeddedResolution_containedComponentsIdeal_eq_top_of_not_isOpen
 -- name    : FunctorialResolution.EmbeddedResolution.containedComponentsIdeal_eq_top_of_not_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:53.477+00:00
 -- url     : https://prove2.me/theorems/c1a7a4c4-9dcf-5773-8f66-5c6d90aeac8e

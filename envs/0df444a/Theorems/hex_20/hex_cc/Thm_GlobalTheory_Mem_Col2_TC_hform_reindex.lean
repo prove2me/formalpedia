@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_GlobalTheory_Mem_Col2_TC_hform_reindex
 -- name    : GlobalTheory.Mem.Col2.TC.hform_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:05.12648+00:00
 -- url     : https://prove2.me/theorems/20cc1dd5-f76c-5bdb-97c2-03bb798e0dff

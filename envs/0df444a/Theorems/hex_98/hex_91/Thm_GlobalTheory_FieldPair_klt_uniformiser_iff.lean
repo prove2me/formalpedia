@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_91.Thm_GlobalTheory_FieldPair_klt_uniformiser_iff
 -- name    : GlobalTheory.FieldPair.klt_uniformiser_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:42.798408+00:00
 -- url     : https://prove2.me/theorems/989168c9-3177-527a-b716-7f7dffdd8d3e

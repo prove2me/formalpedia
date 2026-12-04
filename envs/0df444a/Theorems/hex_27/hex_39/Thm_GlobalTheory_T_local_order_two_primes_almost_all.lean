@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_39.Thm_GlobalTheory_T_local_order_two_primes_almost_all
 -- name    : GlobalTheory.T.local_order_two_primes_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:23:18.561162+00:00
 -- url     : https://prove2.me/theorems/27397ac3-0f1e-5cec-a832-08726d838d4b

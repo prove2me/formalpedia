@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2c.Thm_GlobalTheory_LatVac_DualLoc_at_form
 -- name    : GlobalTheory.LatVac.DualLoc.at_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:41:19.345553+00:00
 -- url     : https://prove2.me/theorems/5c2c9de5-4098-573d-98e9-9f48ebeb9fa6

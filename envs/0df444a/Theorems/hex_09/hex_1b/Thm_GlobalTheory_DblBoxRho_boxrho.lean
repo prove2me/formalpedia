@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1b.Thm_GlobalTheory_DblBoxRho_boxrho
 -- name    : GlobalTheory.DblBoxRho.boxrho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:16:51.433139+00:00
 -- url     : https://prove2.me/theorems/091b09ed-8644-593f-9646-d825d1faae8c

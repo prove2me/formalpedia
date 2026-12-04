@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_GlobalTheory_CompanionTheory_WeilSiegel_SphereCover_coverF
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.SphereCover.coverF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:59:03.489384+00:00
 -- url     : https://prove2.me/theorems/8b3845fc-3337-5611-9fdc-a8db7b717dc6

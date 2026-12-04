@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ad.Thm_GlobalTheory_LevelActionOnto_quotMap_mk
 -- name    : GlobalTheory.LevelActionOnto.quotMap_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:46.185315+00:00
 -- url     : https://prove2.me/theorems/7dad17f2-53fb-5d89-afbc-5fcafb4df719

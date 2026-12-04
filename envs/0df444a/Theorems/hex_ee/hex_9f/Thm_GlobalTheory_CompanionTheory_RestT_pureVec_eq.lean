@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9f.Thm_GlobalTheory_CompanionTheory_RestT_pureVec_eq
 -- name    : GlobalTheory.CompanionTheory.RestT.pureVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:23:23.542893+00:00
 -- url     : https://prove2.me/theorems/ee9f7d1e-968c-5fe1-a356-341f5d7a1b35

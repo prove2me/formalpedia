@@ -73496,9 +73496,9 @@
 {"parent": "MultiwayGap2325.Main.Supplement.affine_flow_validity", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["statement"]}
 {"parent": "MultiwayGap2325.Main.Supplement.affine_regular", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["statement"]}
 {"parent": "MultiwayGap2325.Main.Supplement.affine_terminal", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["solution", "statement"]}
-{"parent": "MultiwayGap2325.Main.Supplement.affine_totalB_sum", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["statement"]}
-{"parent": "MultiwayGap2325.Main.Supplement.affine_totalL_interior", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["statement"]}
-{"parent": "MultiwayGap2325.Main.Supplement.affine_totalR_closed", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["statement"]}
+{"parent": "MultiwayGap2325.Main.Supplement.affine_totalB_sum", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["solution", "statement"]}
+{"parent": "MultiwayGap2325.Main.Supplement.affine_totalL_interior", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["solution", "statement"]}
+{"parent": "MultiwayGap2325.Main.Supplement.affine_totalR_closed", "child": "MultiwayGap2325_Main_Supplement_AffineData", "via": ["solution", "statement"]}
 {"parent": "MultiwayGap2325.Main.Supplement.cell_flow_integrable", "child": "MultiwayGap2325_Main_Supplement_Flows", "via": ["solution", "statement"]}
 {"parent": "MultiwayGap2325.Main.Supplement.computer_aided_flow_instance", "child": "MultiwayGap2325_Main_Supplement_Flows", "via": ["statement"]}
 {"parent": "MultiwayGap2325.Main.Supplement.expectedCrossingMeasure_bound", "child": "MultiwayGap2325_Main_Supplement_FluxJumps", "via": ["statement"]}
@@ -85696,7 +85696,7 @@
 {"parent": "NAGFlow.Implicit.last_term_identity", "child": "NAGFlow_Implicit_Setting", "via": ["solution", "statement"]}
 {"parent": "NAGFlow.Implicit.scheme_identity", "child": "NAGFlow_Implicit_Setting", "via": ["solution", "statement"]}
 {"parent": "NAGFlow.Implicit.theorem_4_1", "child": "NAGFlow_Implicit_Setting", "via": ["solution", "statement"]}
-{"parent": "NAGFlow.Nesterov.direct_computation", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
+{"parent": "NAGFlow.Nesterov.direct_computation", "child": "NAGFlow_Nesterov_Setting", "via": ["solution", "statement"]}
 {"parent": "NAGFlow.Nesterov.lyap_step_bound", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
 {"parent": "NAGFlow.Nesterov.mu_convexity_bound", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
 {"parent": "NAGFlow.Nesterov.scheme_96", "child": "NAGFlow_Nesterov_Setting", "via": ["statement"]}
@@ -96309,7 +96309,7 @@
 {"parent": "NahmiasPerishable_Inventory_Issuance", "child": "NahmiasPerishable_Inventory_FIFO", "via": ["statement"]}
 {"parent": "NahmiasPerishable_Inventory_Stationary", "child": "NahmiasPerishable_Inventory_Cycles", "via": ["statement"]}
 {"parent": "NahmiasPerishable_Inventory_Threshold", "child": "NahmiasPerishable_Inventory_FIFO", "via": ["statement"]}
-{"parent": "NaiveFS.Multinomial.claim_rho_indicator", "child": "NaiveFS_Multinomial_DualityGap", "via": ["statement"]}
+{"parent": "NaiveFS.Multinomial.claim_rho_indicator", "child": "NaiveFS_Multinomial_DualityGap", "via": ["solution", "statement"]}
 {"parent": "NaiveFS.Multinomial.claim_w_ge_v", "child": "NaiveFS_Multinomial_Dual", "via": ["statement"]}
 {"parent": "NaiveFS.Multinomial.claim_w_ge_v", "child": "NaiveFS_Multinomial_Model", "via": ["statement"]}
 {"parent": "NaiveFS.Multinomial.dual_identity", "child": "NaiveFS_Multinomial_Dual", "via": ["statement"]}

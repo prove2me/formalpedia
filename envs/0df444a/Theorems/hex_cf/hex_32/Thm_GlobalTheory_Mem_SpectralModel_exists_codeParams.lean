@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_32.Thm_GlobalTheory_Mem_SpectralModel_exists_codeParams
 -- name    : GlobalTheory.Mem.SpectralModel.exists_codeParams
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:27.668607+00:00
 -- url     : https://prove2.me/theorems/cf3220b4-b96c-5b8d-9b09-ca6ecfd0a249

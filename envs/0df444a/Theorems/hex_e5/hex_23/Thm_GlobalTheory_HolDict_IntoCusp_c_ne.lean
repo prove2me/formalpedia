@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_23.Thm_GlobalTheory_HolDict_IntoCusp_c_ne
 -- name    : GlobalTheory.HolDict.IntoCusp.c_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:08.372474+00:00
 -- url     : https://prove2.me/theorems/e523518c-366c-5a39-a1b3-c4ecf828c07a

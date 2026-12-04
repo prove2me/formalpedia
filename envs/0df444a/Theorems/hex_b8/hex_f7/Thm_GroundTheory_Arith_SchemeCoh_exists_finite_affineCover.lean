@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f7.Thm_GroundTheory_Arith_SchemeCoh_exists_finite_affineCover
 -- name    : GroundTheory.Arith.SchemeCoh.exists_finite_affineCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:30.602044+00:00
 -- url     : https://prove2.me/theorems/b8f7f142-0d00-525d-b729-f79ca26030be

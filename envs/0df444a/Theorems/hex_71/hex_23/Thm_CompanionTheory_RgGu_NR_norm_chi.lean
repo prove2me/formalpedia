@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_23.Thm_CompanionTheory_RgGu_NR_norm_chi
 -- name    : CompanionTheory.RgGu.NR.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:52:16.04238+00:00
 -- url     : https://prove2.me/theorems/7123f5a1-5fee-55b3-83bc-0c8e08aa3d0a

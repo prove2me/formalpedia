@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_14.Thm_GlobalTheory_InvTransposeTwist_twist_comp_invTranspose
 -- name    : GlobalTheory.InvTransposeTwist.twist_comp_invTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:58:13.378281+00:00
 -- url     : https://prove2.me/theorems/0114f1b0-38cb-5b0e-bbf8-24600321cf40

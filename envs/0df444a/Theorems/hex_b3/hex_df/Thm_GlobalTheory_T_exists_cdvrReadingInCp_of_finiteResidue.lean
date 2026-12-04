@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_df.Thm_GlobalTheory_T_exists_cdvrReadingInCp_of_finiteResidue
 -- name    : GlobalTheory.T.exists_cdvrReadingInCp_of_finiteResidue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:08:21.755609+00:00
 -- url     : https://prove2.me/theorems/b3df95bd-a87c-5aae-9879-0b7c4c9be38e

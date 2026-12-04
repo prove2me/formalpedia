@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_GlobalTheory_FlagPush_Meet_meet
 -- name    : GlobalTheory.FlagPush.Meet.meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:22.978524+00:00
 -- url     : https://prove2.me/theorems/87d0cc20-03e3-59eb-b847-4de8f849d170

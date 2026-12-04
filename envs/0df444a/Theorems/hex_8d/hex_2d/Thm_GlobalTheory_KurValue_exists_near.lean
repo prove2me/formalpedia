@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2d.Thm_GlobalTheory_KurValue_exists_near
 -- name    : GlobalTheory.KurValue.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:05.636617+00:00
 -- url     : https://prove2.me/theorems/8d2d952c-f500-5c62-af38-d522c2fce6e4

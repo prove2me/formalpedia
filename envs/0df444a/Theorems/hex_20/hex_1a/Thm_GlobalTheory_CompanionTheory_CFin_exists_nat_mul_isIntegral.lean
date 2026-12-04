@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1a.Thm_GlobalTheory_CompanionTheory_CFin_exists_nat_mul_isIntegral
 -- name    : GlobalTheory.CompanionTheory.CFin.exists_nat_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:46.942519+00:00
 -- url     : https://prove2.me/theorems/201abfc9-cb53-5ae1-a2eb-f59fd330e417

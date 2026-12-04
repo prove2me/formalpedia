@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_56.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_exists_trace_ge
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.exists_trace_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:27:49.772529+00:00
 -- url     : https://prove2.me/theorems/30569b73-8b55-5035-9b92-cbb4690690f4

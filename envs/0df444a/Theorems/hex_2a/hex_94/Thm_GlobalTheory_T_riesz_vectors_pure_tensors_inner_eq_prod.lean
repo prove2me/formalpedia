@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_94.Thm_GlobalTheory_T_riesz_vectors_pure_tensors_inner_eq_prod
 -- name    : GlobalTheory.T.riesz_vectors_pure_tensors_inner_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:51:09.662611+00:00
 -- url     : https://prove2.me/theorems/2a94984f-8882-57bd-af55-8276bbbbb771

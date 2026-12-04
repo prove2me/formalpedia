@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_aa.Thm_GlobalTheory_LeviSign_levi_le
 -- name    : GlobalTheory.LeviSign.levi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:15:34.942405+00:00
 -- url     : https://prove2.me/theorems/deaab53a-8545-5a77-b287-08bfec392c0a

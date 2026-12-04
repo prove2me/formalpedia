@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3a.Thm_GlobalTheory_BaseGoodPlace_trInf_eq_trace
 -- name    : GlobalTheory.BaseGoodPlace.trInf_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:34:45.978615+00:00
 -- url     : https://prove2.me/theorems/cd3a0fab-2e3e-58d8-9074-b4dbfe6b26ba

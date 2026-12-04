@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_37.Thm_GlobalTheory_Katz_LawMonoid_mon
 -- name    : GlobalTheory.Katz.LawMonoid.mon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:25.563627+00:00
 -- url     : https://prove2.me/theorems/fa372faa-f562-5d7d-b695-467fdefe10c0

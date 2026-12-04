@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_T_split_lattice_double_vector
 -- name    : GlobalTheory.T.split_lattice_double_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:46:41.253473+00:00
 -- url     : https://prove2.me/theorems/0071457c-78fa-5c59-a481-e1eb98228022

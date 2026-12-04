@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d5.Thm_GlobalTheory_HtInfKapX_htInf_kapX_le
 -- name    : GlobalTheory.HtInfKapX.htInf_kapX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:44:36.639683+00:00
 -- url     : https://prove2.me/theorems/b8d58fc1-5d41-53bc-b64b-17f1081ebd37

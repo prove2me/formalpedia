@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1d.Thm_GlobalTheory_InertFrameSympl_hO_map_secW
 -- name    : GlobalTheory.InertFrameSympl.hO_map_secW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:55:28.341613+00:00
 -- url     : https://prove2.me/theorems/ba1d2561-e172-59bf-b7d6-54f81d561747

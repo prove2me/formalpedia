@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_16.Thm_GlobalTheory_IntTerm_lead_lo_mul
 -- name    : GlobalTheory.IntTerm.lead_lo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:32.087998+00:00
 -- url     : https://prove2.me/theorems/7916a076-57dc-5a85-8e5d-b7e4292af07b

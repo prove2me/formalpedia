@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d0.Thm_GlobalTheory_T_column_twisted_args_first
 -- name    : GlobalTheory.T.column_twisted_args_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:19.140658+00:00
 -- url     : https://prove2.me/theorems/b4d011c5-4730-5e45-9827-e708aba52195

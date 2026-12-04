@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_21.Thm_GlobalTheory_SemiPosEtale_PosOn_of_etale
 -- name    : GlobalTheory.SemiPosEtale.PosOn.of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:03:40.080481+00:00
 -- url     : https://prove2.me/theorems/c921b5aa-50b4-55fa-b8d6-018bf44e3ad2

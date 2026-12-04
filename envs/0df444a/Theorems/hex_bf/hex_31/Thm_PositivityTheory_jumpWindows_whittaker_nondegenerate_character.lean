@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_31.Thm_PositivityTheory_jumpWindows_whittaker_nondegenerate_character
 -- name    : PositivityTheory.jumpWindows.whittaker_nondegenerate_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:22:07.227089+00:00
 -- url     : https://prove2.me/theorems/bf31fa99-6738-50fb-bd53-8f567a6de940

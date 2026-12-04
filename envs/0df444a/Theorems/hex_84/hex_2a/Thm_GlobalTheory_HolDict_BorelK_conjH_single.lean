@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2a.Thm_GlobalTheory_HolDict_BorelK_conjH_single
 -- name    : GlobalTheory.HolDict.BorelK.conjH_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:42:31.572895+00:00
 -- url     : https://prove2.me/theorems/842a14bf-ca80-51b1-93d1-5bcb4d668714

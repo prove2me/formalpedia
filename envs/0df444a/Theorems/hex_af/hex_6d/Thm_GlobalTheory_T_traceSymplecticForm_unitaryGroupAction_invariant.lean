@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6d.Thm_GlobalTheory_T_traceSymplecticForm_unitaryGroupAction_invariant
 -- name    : GlobalTheory.T.traceSymplecticForm_unitaryGroupAction_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:03.48218+00:00
 -- url     : https://prove2.me/theorems/af6d4533-fe70-52d2-853c-a0444f2b10c8

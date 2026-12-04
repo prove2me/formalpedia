@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7e.Thm_GlobalTheory_T_branchingPairing_extendScalars
 -- name    : GlobalTheory.T.branchingPairing_extendScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:21:26.90339+00:00
 -- url     : https://prove2.me/theorems/4b7e9a73-8ee1-5718-8e5e-0c719dd16be8

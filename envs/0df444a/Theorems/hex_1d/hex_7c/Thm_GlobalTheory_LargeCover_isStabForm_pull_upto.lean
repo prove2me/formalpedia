@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7c.Thm_GlobalTheory_LargeCover_isStabForm_pull_upto
 -- name    : GlobalTheory.LargeCover.isStabForm_pull_upto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:44.164748+00:00
 -- url     : https://prove2.me/theorems/1d7ca3ea-2ab1-5198-b35f-0d1eecc466af

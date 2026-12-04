@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_InertLocUnitary_loc_mem_GU
 -- name    : GlobalTheory.InertLocUnitary.loc_mem_GU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:47.256824+00:00
 -- url     : https://prove2.me/theorems/808c3ab8-c677-5fb1-9719-c7b25cc68463

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6b.Thm_GlobalTheory_T_heisenbergEigen_proportional_localField
 -- name    : GlobalTheory.T.heisenbergEigen_proportional_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:01.466479+00:00
 -- url     : https://prove2.me/theorems/586beed8-aa9e-5860-8ea5-9920bd5f4ebf

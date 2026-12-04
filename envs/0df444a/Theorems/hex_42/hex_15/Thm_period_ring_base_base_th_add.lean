@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_15.Thm_period_ring_base_base_th_add
 -- name    : period_ring_base.base_th_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:54.378871+00:00
 -- url     : https://prove2.me/theorems/421575bd-1e13-5453-b5b0-9e315a86a70d

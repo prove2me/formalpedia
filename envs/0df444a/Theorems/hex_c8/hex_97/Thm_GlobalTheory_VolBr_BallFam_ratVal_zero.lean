@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_97.Thm_GlobalTheory_VolBr_BallFam_ratVal_zero
 -- name    : GlobalTheory.VolBr.BallFam.ratVal_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:02:55.207261+00:00
 -- url     : https://prove2.me/theorems/c8974289-1f2f-5e38-b21e-17caf781cfa5

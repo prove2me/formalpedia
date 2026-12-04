@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_94.Thm_P2M_ChowFormHeightComparison__CF_C_sheet_ne_zero_b3f81946b68c
 -- name    : P2M_ChowFormHeightComparison__CF_C_sheet_ne_zero_b3f81946b68c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:51:40.638607+00:00
 -- url     : https://prove2.me/theorems/7894b4cc-c709-589c-a1dc-15cf3ab03226

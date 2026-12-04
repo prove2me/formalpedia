@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_97.Thm_GlobalTheory_HeightCounting_MtIndep_typeV_iSup_indep
 -- name    : GlobalTheory.HeightCounting.MtIndep.typeV_iSup_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:07.747684+00:00
 -- url     : https://prove2.me/theorems/6e97a8e1-0551-5382-8e28-9d8e5993ee61

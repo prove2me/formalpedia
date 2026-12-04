@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_52.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_of_ge
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:13.237471+00:00
 -- url     : https://prove2.me/theorems/57527b40-5c95-50c2-a657-a7bd3347c09a

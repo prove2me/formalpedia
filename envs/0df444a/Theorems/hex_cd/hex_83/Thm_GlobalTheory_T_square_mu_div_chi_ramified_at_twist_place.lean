@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_83.Thm_GlobalTheory_T_square_mu_div_chi_ramified_at_twist_place
 -- name    : GlobalTheory.T.square_mu_div_chi_ramified_at_twist_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:30:23.589474+00:00
 -- url     : https://prove2.me/theorems/cd8335df-1640-5003-a7cf-69e469a7f316

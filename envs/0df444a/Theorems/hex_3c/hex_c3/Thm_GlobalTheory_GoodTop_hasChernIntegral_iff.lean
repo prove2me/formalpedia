@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c3.Thm_GlobalTheory_GoodTop_hasChernIntegral_iff
 -- name    : GlobalTheory.GoodTop.hasChernIntegral_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:26.900314+00:00
 -- url     : https://prove2.me/theorems/3cc3dcec-4368-534e-a512-39ed9a71143d

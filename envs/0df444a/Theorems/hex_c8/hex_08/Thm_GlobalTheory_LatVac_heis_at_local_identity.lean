@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_08.Thm_GlobalTheory_LatVac_heis_at_local_identity
 -- name    : GlobalTheory.LatVac.heis_at_local_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:45:22.561607+00:00
 -- url     : https://prove2.me/theorems/c808580a-c651-541a-ac64-13cfe6bcbc83

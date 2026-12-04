@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_52.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_div_of_squeeze_c9ccd974c07b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_div_of_squeeze_c9ccd974c07b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:06:55.945647+00:00
 -- url     : https://prove2.me/theorems/b45287b9-cf1c-558f-b953-3405a32d0cbf

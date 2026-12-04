@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_21.Thm_GlobalTheory_HolDict_TransvCusp_exists_mean_zero
 -- name    : GlobalTheory.HolDict.TransvCusp.exists_mean_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:05.305035+00:00
 -- url     : https://prove2.me/theorems/eb21437a-b38a-5b4d-807e-a78bbcd54c31

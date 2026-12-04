@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_03.Thm_GlobalTheory_LatCongImage_exists_nat_mul_mem_of_latHat
 -- name    : GlobalTheory.LatCongImage.exists_nat_mul_mem_of_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:55.137945+00:00
 -- url     : https://prove2.me/theorems/4c03da4a-dc1d-5c81-91f6-3175811685aa

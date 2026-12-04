@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e9.Thm_GlobalTheory_FieldPair_kltAt_iff_klt
 -- name    : GlobalTheory.FieldPair.kltAt_iff_klt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:30:42.283983+00:00
 -- url     : https://prove2.me/theorems/80e989cf-9746-5db1-9e49-9996d15ab9d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e2.Thm_GlobalTheory_CompanionTheory_CFin_exists_witt_basis
 -- name    : GlobalTheory.CompanionTheory.CFin.exists_witt_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:22.084994+00:00
 -- url     : https://prove2.me/theorems/78e2a09c-51d8-5fee-bcea-be9606e5397f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0c.Thm_GlobalTheory_Mem_GroupLoc_Dual_mul_mem_wInt
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.mul_mem_wInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:26:18.753491+00:00
 -- url     : https://prove2.me/theorems/6a0cc665-2a05-567c-8749-ca60e5754bbd

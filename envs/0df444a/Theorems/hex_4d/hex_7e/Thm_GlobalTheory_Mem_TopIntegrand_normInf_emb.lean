@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7e.Thm_GlobalTheory_Mem_TopIntegrand_normInf_emb
 -- name    : GlobalTheory.Mem.TopIntegrand.normInf_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:02.458978+00:00
 -- url     : https://prove2.me/theorems/4d7e1c09-a4fa-58bb-bef0-4d1ac7a51174

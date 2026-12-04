@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5f.Thm_GlobalTheory_IntegralBox_box_indep
 -- name    : GlobalTheory.IntegralBox.box_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:46:09.0689+00:00
 -- url     : https://prove2.me/theorems/c85fb838-e23e-587d-b5b6-f94b1d0fee61

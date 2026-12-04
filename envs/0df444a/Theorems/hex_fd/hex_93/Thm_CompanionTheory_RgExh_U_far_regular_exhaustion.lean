@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_93.Thm_CompanionTheory_RgExh_U_far_regular_exhaustion
 -- name    : CompanionTheory.RgExh.U.far_regular_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:30:29.390627+00:00
 -- url     : https://prove2.me/theorems/fd933548-7788-51e3-8a1d-56af7da1ce88

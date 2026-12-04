@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_86.Thm_GlobalTheory_InertRank_exists_dep_away
 -- name    : GlobalTheory.InertRank.exists_dep_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:32.425957+00:00
 -- url     : https://prove2.me/theorems/3f867dc0-90c8-55cf-aec5-e45e5a4c0aa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_GlobalTheory_T_schwartzBruhat_matrixCoefficient_compactSupport_finitePlace
 -- name    : GlobalTheory.T.schwartzBruhat_matrixCoefficient_compactSupport_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:29:47.49407+00:00
 -- url     : https://prove2.me/theorems/31474b50-349a-57cf-8963-681ec7c49207

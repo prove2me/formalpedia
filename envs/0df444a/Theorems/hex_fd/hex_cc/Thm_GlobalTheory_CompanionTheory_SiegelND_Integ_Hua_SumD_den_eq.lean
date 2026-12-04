@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_cc.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_SumD_den_eq
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.SumD.den_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:20.39149+00:00
 -- url     : https://prove2.me/theorems/fdcc1afa-32be-5c0b-a12b-aed982260efa

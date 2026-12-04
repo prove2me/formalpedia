@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_72.Thm_GlobalTheory_FlagZ_flagPt_eq_iff_below
 -- name    : GlobalTheory.FlagZ.flagPt_eq_iff_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:04.379552+00:00
 -- url     : https://prove2.me/theorems/9f72fd28-9c0a-5345-95df-3e3ad8bb0c37

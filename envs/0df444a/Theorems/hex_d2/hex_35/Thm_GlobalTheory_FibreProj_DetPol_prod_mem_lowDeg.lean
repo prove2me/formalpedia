@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_35.Thm_GlobalTheory_FibreProj_DetPol_prod_mem_lowDeg
 -- name    : GlobalTheory.FibreProj.DetPol.prod_mem_lowDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:30.469267+00:00
 -- url     : https://prove2.me/theorems/d2351771-b478-5c8b-a079-8ac1784e370d

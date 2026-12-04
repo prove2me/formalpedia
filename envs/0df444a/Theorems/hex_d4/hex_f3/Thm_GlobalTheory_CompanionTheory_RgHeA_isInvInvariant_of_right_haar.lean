@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f3.Thm_GlobalTheory_CompanionTheory_RgHeA_isInvInvariant_of_right_haar
 -- name    : GlobalTheory.CompanionTheory.RgHeA.isInvInvariant_of_right_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:17.072001+00:00
 -- url     : https://prove2.me/theorems/d4f36635-c186-5666-853c-113775553d3b

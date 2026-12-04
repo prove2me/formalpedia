@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2e.Thm_GlobalTheory_HSNef_ChangePair_exists_chart
 -- name    : GlobalTheory.HSNef.ChangePair.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:07.01567+00:00
 -- url     : https://prove2.me/theorems/182ed862-d142-56ed-8a1c-948f2ec0dd06

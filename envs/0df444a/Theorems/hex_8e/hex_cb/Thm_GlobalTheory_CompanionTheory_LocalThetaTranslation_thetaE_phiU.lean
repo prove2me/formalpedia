@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cb.Thm_GlobalTheory_CompanionTheory_LocalThetaTranslation_thetaE_phiU
 -- name    : GlobalTheory.CompanionTheory.LocalThetaTranslation.thetaE_phiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:59.189548+00:00
 -- url     : https://prove2.me/theorems/8ecb39c2-2351-540b-954f-10efa73ba8bf

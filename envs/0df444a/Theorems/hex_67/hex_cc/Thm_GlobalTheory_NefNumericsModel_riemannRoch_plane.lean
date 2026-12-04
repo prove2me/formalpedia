@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_NefNumericsModel_riemannRoch_plane
 -- name    : GlobalTheory.NefNumericsModel.riemannRoch_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:50.1744+00:00
 -- url     : https://prove2.me/theorems/67cc2b08-2fb6-595e-8d00-0f1dfe7b5d76

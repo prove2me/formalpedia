@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6e.Thm_GlobalTheory_HwEigen_rowDiv_eq_zero_of_fixed
 -- name    : GlobalTheory.HwEigen.rowDiv_eq_zero_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:09.899506+00:00
 -- url     : https://prove2.me/theorems/7d6e365a-b189-589e-adfc-022bbad555cc

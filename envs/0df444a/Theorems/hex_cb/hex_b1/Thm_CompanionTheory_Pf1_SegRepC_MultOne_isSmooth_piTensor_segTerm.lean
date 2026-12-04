@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b1.Thm_CompanionTheory_Pf1_SegRepC_MultOne_isSmooth_piTensor_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.isSmooth_piTensor_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:50.465564+00:00
 -- url     : https://prove2.me/theorems/cbb1492b-e385-52ad-a501-d055f4cd3000

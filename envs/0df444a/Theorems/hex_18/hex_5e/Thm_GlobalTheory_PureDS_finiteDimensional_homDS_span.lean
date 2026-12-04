@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5e.Thm_GlobalTheory_PureDS_finiteDimensional_homDS_span
 -- name    : GlobalTheory.PureDS.finiteDimensional_homDS_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:16:58.150177+00:00
 -- url     : https://prove2.me/theorems/185e41df-1712-5d52-9c29-f912c9dfbd6d

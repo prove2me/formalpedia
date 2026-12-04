@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fc.Thm_GlobalTheory_FirstRowLevel_finE_cast_mem
 -- name    : GlobalTheory.FirstRowLevel.finE_cast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:47.081827+00:00
 -- url     : https://prove2.me/theorems/5bfc4da4-a0b0-560e-9ad9-e23185f02781

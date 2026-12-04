@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b1.Thm_GlobalTheory_RatGen_rational_points_generate
 -- name    : GlobalTheory.RatGen.rational_points_generate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:48:38.390611+00:00
 -- url     : https://prove2.me/theorems/bcb105d3-90d5-50b0-9f30-56329da93e06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_51.Thm_GlobalTheory_RowIndex_hI_latEnd
 -- name    : GlobalTheory.RowIndex.hI_latEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:42.221487+00:00
 -- url     : https://prove2.me/theorems/8f510bc3-a31d-5fab-b7ee-30cfac1c3860

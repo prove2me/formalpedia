@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0f.Thm_GlobalTheory_HSNef_isModel_id_and_comp
 -- name    : GlobalTheory.HSNef.isModel_id_and_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:56:18.570362+00:00
 -- url     : https://prove2.me/theorems/400f6e25-4734-51b8-823b-436468fcc95a

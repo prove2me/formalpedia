@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_29.Thm_GlobalTheory_PlaceBallNormLemmas_denseRange_of_isAlgClosed
 -- name    : GlobalTheory.PlaceBallNormLemmas.denseRange_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:17.059803+00:00
 -- url     : https://prove2.me/theorems/9329cd04-3599-5de9-8a5b-4dfd6aa204a1

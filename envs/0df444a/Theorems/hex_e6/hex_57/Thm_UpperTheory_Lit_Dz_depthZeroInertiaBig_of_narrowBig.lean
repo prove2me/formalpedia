@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_57.Thm_UpperTheory_Lit_Dz_depthZeroInertiaBig_of_narrowBig
 -- name    : UpperTheory.Lit.Dz.depthZeroInertiaBig_of_narrowBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:28:56.185063+00:00
 -- url     : https://prove2.me/theorems/e657d399-91c4-5bb1-9038-10fed91cd3e6

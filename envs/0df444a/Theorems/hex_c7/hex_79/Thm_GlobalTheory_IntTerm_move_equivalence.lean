@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_79.Thm_GlobalTheory_IntTerm_move_equivalence
 -- name    : GlobalTheory.IntTerm.move_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:33.326153+00:00
 -- url     : https://prove2.me/theorems/c7794000-9d4b-53fa-b574-86ec107204ce

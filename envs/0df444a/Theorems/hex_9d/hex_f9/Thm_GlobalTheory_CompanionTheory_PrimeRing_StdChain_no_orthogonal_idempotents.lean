@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f9.Thm_GlobalTheory_CompanionTheory_PrimeRing_StdChain_no_orthogonal_idempotents
 -- name    : GlobalTheory.CompanionTheory.PrimeRing.StdChain.no_orthogonal_idempotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:23:05.367083+00:00
 -- url     : https://prove2.me/theorems/9df9c15a-7fb3-5479-b31b-60bb33c153d9

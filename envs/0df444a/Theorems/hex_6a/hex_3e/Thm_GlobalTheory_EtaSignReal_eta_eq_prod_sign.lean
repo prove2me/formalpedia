@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3e.Thm_GlobalTheory_EtaSignReal_eta_eq_prod_sign
 -- name    : GlobalTheory.EtaSignReal.eta_eq_prod_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:16:30.69949+00:00
 -- url     : https://prove2.me/theorems/6a3e24e5-ad25-5070-83c6-4a441ef11c07

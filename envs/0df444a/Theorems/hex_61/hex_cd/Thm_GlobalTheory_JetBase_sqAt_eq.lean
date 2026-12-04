@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cd.Thm_GlobalTheory_JetBase_sqAt_eq
 -- name    : GlobalTheory.JetBase.sqAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:42.175343+00:00
 -- url     : https://prove2.me/theorems/61cd776f-3eab-5e5a-b456-fbd51b824f20

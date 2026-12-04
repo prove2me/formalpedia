@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_27.Thm_GlobalTheory_LFun_isFrameAt_sumLat_blkGL
 -- name    : GlobalTheory.LFun.isFrameAt_sumLat_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:20.611488+00:00
 -- url     : https://prove2.me/theorems/5a2700b3-2e47-53fc-9f54-da12d3269aa2

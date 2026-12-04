@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_43.Thm_GlobalTheory_CompanionTheory_CanonOrder_key_injective
 -- name    : GlobalTheory.CompanionTheory.CanonOrder.key_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:56:09.018435+00:00
 -- url     : https://prove2.me/theorems/6b438953-da8e-5e41-98ea-42964a87d627

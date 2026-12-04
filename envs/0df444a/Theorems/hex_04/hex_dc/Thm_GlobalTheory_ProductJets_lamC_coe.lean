@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dc.Thm_GlobalTheory_ProductJets_lamC_coe
 -- name    : GlobalTheory.ProductJets.lamC_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:57.803776+00:00
 -- url     : https://prove2.me/theorems/04dcb2d2-d1c5-565f-8fbe-7f9a5728862b

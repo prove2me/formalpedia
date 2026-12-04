@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d5.Thm_GlobalTheory_subD_sharp_inDeg
 -- name    : GlobalTheory.subD_sharp_inDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:27.556642+00:00
 -- url     : https://prove2.me/theorems/8ad57ec1-435d-54f2-b15a-dac4c5dbc935

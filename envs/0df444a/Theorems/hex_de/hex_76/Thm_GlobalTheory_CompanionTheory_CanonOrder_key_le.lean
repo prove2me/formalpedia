@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_76.Thm_GlobalTheory_CompanionTheory_CanonOrder_key_le
 -- name    : GlobalTheory.CompanionTheory.CanonOrder.key_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:17.100254+00:00
 -- url     : https://prove2.me/theorems/de765ea2-4bc0-5769-8348-311458a2d056

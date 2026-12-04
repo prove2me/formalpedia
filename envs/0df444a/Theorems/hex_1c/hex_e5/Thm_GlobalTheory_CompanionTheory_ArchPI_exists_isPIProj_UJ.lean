@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e5.Thm_GlobalTheory_CompanionTheory_ArchPI_exists_isPIProj_UJ
 -- name    : GlobalTheory.CompanionTheory.ArchPI.exists_isPIProj_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:20:35.689675+00:00
 -- url     : https://prove2.me/theorems/1ce5083d-f6ac-5b35-8c84-ea36e89fbb13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_de.Thm_GlobalTheory_Mem_TopIntegrand_emb_GinfC
 -- name    : GlobalTheory.Mem.TopIntegrand.emb_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:02.539811+00:00
 -- url     : https://prove2.me/theorems/1dde149d-482e-5c6f-b3f1-8c9c1abaf3a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3b.Thm_GlobalTheory_Published_AbVarRed_finrank_gaussField
 -- name    : GlobalTheory.Published.AbVarRed.finrank_gaussField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:12:30.365396+00:00
 -- url     : https://prove2.me/theorems/7d3b5c5a-a486-5f17-9846-845bcf10af99

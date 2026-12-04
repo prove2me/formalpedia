@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b2.Thm_GlobalTheory_LFCompare_pow_eq_one_of_det
 -- name    : GlobalTheory.LFCompare.pow_eq_one_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:21.221601+00:00
 -- url     : https://prove2.me/theorems/f9b24efa-2b49-5466-ab21-bd516e991643

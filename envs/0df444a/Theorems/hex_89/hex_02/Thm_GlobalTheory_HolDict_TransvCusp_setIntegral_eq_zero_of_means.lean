@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_02.Thm_GlobalTheory_HolDict_TransvCusp_setIntegral_eq_zero_of_means
 -- name    : GlobalTheory.HolDict.TransvCusp.setIntegral_eq_zero_of_means
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:23:51.71687+00:00
 -- url     : https://prove2.me/theorems/890291e4-3de5-5d5c-a9b7-b854f2cb8919

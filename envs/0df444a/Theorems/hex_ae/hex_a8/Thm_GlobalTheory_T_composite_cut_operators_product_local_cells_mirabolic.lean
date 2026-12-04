@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a8.Thm_GlobalTheory_T_composite_cut_operators_product_local_cells_mirabolic
 -- name    : GlobalTheory.T.composite_cut_operators_product_local_cells_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:40:06.988471+00:00
 -- url     : https://prove2.me/theorems/aea8e539-6f9d-5d6b-a9d7-71af6e8dc8a5

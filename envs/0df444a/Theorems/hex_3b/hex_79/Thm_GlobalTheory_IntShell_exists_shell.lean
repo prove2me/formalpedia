@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_79.Thm_GlobalTheory_IntShell_exists_shell
 -- name    : GlobalTheory.IntShell.exists_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:52.699487+00:00
 -- url     : https://prove2.me/theorems/3b79d141-e7ad-57dd-a903-1f7a631fbb2a

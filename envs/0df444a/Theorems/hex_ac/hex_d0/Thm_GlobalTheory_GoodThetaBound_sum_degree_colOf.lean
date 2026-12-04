@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d0.Thm_GlobalTheory_GoodThetaBound_sum_degree_colOf
 -- name    : GlobalTheory.GoodThetaBound.sum_degree_colOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:38:16.151525+00:00
 -- url     : https://prove2.me/theorems/acd07ada-6962-5d1a-8ae8-3f5595602812

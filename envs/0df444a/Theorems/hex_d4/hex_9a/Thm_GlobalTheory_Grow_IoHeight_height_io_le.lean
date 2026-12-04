@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_GlobalTheory_Grow_IoHeight_height_io_le
 -- name    : GlobalTheory.Grow.IoHeight.height_io_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:03:46.441069+00:00
 -- url     : https://prove2.me/theorems/d49a9178-8a4e-5179-9732-e8e633fbb171

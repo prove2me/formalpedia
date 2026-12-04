@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d2.Thm_GlobalTheory_CompanionTheory_TraceHerm_core
 -- name    : GlobalTheory.CompanionTheory.TraceHerm.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:31.394193+00:00
 -- url     : https://prove2.me/theorems/86d2537d-3695-5b36-8008-0ba039393066

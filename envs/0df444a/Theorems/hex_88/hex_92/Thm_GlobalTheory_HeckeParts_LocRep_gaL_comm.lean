@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_92.Thm_GlobalTheory_HeckeParts_LocRep_gaL_comm
 -- name    : GlobalTheory.HeckeParts.LocRep.gaL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:12.771117+00:00
 -- url     : https://prove2.me/theorems/8892f0bd-63bb-5ec8-a8ba-b71d171f1df0

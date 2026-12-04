@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3b.Thm_GlobalTheory_ExpFrame_Inhab_hasLevelSetting
 -- name    : GlobalTheory.ExpFrame.Inhab.hasLevelSetting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:56:53.752522+00:00
 -- url     : https://prove2.me/theorems/ac3ba439-5a9e-5cdf-b516-97355fced7af

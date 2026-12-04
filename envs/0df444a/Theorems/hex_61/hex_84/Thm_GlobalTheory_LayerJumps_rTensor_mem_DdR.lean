@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_84.Thm_GlobalTheory_LayerJumps_rTensor_mem_DdR
 -- name    : GlobalTheory.LayerJumps.rTensor_mem_DdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:00.604708+00:00
 -- url     : https://prove2.me/theorems/61849a6f-b609-5f88-bbac-f696ac372042

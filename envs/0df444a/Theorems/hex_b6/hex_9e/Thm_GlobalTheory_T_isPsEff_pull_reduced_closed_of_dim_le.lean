@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9e.Thm_GlobalTheory_T_isPsEff_pull_reduced_closed_of_dim_le
 -- name    : GlobalTheory.T.isPsEff_pull_reduced_closed_of_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:26.54817+00:00
 -- url     : https://prove2.me/theorems/b69ef9c1-d765-517e-ac67-661d76737bb0

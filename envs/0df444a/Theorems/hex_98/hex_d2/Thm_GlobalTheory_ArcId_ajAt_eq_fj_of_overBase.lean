@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d2.Thm_GlobalTheory_ArcId_ajAt_eq_fj_of_overBase
 -- name    : GlobalTheory.ArcId.ajAt_eq_fj_of_overBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:50:55.420679+00:00
 -- url     : https://prove2.me/theorems/98d2c1e2-26a2-5265-b665-00e3c26ed887

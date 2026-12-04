@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_GlobalTheory_KeyRel_tri_comp
 -- name    : GlobalTheory.KeyRel.tri_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:44:00.913164+00:00
 -- url     : https://prove2.me/theorems/a3d17ec7-75ad-5842-b506-7bcbc5cc5ebb

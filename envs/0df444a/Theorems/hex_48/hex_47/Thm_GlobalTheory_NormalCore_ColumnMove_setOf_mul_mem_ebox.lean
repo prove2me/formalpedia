@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_47.Thm_GlobalTheory_NormalCore_ColumnMove_setOf_mul_mem_ebox
 -- name    : GlobalTheory.NormalCore.ColumnMove.setOf_mul_mem_ebox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:57:40.85217+00:00
 -- url     : https://prove2.me/theorems/48477ced-4e0a-55cd-994f-bfc90e97a221

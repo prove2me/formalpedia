@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c7.Thm_GlobalTheory_InertDetChr_mulVec_mem_latAt
 -- name    : GlobalTheory.InertDetChr.mulVec_mem_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:46:38.122335+00:00
 -- url     : https://prove2.me/theorems/72c7b7f5-03c8-50af-86a8-d652fedc8eca

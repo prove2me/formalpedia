@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_05.Thm_GlobalTheory_LamT_FieldPoly_exists_isFrPoly_isHomogeneous
 -- name    : GlobalTheory.LamT.FieldPoly.exists_isFrPoly_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:35.651004+00:00
 -- url     : https://prove2.me/theorems/15056b40-80f0-5e5f-808f-171685b314f1

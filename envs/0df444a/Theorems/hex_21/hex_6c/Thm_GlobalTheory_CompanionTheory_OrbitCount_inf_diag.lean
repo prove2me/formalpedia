@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6c.Thm_GlobalTheory_CompanionTheory_OrbitCount_inf_diag
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.inf_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:03.098784+00:00
 -- url     : https://prove2.me/theorems/216c1ec8-0be5-5537-8aa9-43ed67129aab

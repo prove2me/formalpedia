@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f6.Thm_GlobalTheory_HermTransport_classTie_of_reindex
 -- name    : GlobalTheory.HermTransport.classTie_of_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:42:32.299931+00:00
 -- url     : https://prove2.me/theorems/5cf6e4f5-4b27-5ba3-af24-f28fea81d568

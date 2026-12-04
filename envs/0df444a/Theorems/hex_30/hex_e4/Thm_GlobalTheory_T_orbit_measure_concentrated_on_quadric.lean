@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e4.Thm_GlobalTheory_T_orbit_measure_concentrated_on_quadric
 -- name    : GlobalTheory.T.orbit_measure_concentrated_on_quadric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:38:56.501481+00:00
 -- url     : https://prove2.me/theorems/30e4c359-ee50-5dfd-ba78-147e6e1ade4e

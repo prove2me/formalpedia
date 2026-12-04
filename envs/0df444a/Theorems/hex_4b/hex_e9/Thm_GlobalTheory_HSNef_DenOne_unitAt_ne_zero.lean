@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e9.Thm_GlobalTheory_HSNef_DenOne_unitAt_ne_zero
 -- name    : GlobalTheory.HSNef.DenOne.unitAt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:21:06.252162+00:00
 -- url     : https://prove2.me/theorems/4be98937-fd60-5979-9800-63a850d15076

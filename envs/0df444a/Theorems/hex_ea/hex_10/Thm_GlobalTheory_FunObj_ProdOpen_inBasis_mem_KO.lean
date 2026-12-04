@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_10.Thm_GlobalTheory_FunObj_ProdOpen_inBasis_mem_KO
 -- name    : GlobalTheory.FunObj.ProdOpen.inBasis_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:10.303005+00:00
 -- url     : https://prove2.me/theorems/ea106afa-6e0c-52bc-a0c7-b003c45cb198

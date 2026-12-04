@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e1.Thm_GlobalTheory_Mem_GroupLoc_Dual_range_eq_img
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.range_eq_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:28:02.060868+00:00
 -- url     : https://prove2.me/theorems/99e1adbf-1163-5370-8006-420b9e5a6531

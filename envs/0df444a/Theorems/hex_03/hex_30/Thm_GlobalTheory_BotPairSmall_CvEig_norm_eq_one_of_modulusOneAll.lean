@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_30.Thm_GlobalTheory_BotPairSmall_CvEig_norm_eq_one_of_modulusOneAll
 -- name    : GlobalTheory.BotPairSmall.CvEig.norm_eq_one_of_modulusOneAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:54.420484+00:00
 -- url     : https://prove2.me/theorems/03308faf-04b5-54c3-b542-f313224e181c

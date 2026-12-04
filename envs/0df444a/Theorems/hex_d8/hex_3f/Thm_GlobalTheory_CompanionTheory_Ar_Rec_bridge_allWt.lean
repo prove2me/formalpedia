@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Rec_bridge_allWt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.bridge_allWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:50:48.164185+00:00
 -- url     : https://prove2.me/theorems/d83f4dee-52e4-559e-b722-d4545ec05dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_13.Thm_GlobalTheory_InertConjVal_intVal_phi_le
 -- name    : GlobalTheory.InertConjVal.intVal_phi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:10:34.019796+00:00
 -- url     : https://prove2.me/theorems/e9132280-4a2a-5ef8-b2e2-4138053e7768

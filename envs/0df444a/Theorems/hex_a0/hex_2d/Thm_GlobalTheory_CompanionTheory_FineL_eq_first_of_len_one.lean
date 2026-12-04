@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2d.Thm_GlobalTheory_CompanionTheory_FineL_eq_first_of_len_one
 -- name    : GlobalTheory.CompanionTheory.FineL.eq_first_of_len_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:40:39.937374+00:00
 -- url     : https://prove2.me/theorems/a02d9764-9296-5b3e-b91c-552d4a3a24a1

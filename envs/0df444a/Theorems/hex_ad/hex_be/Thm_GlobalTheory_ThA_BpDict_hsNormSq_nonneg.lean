@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_be.Thm_GlobalTheory_ThA_BpDict_hsNormSq_nonneg
 -- name    : GlobalTheory.ThA.BpDict.hsNormSq_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:07:09.175503+00:00
 -- url     : https://prove2.me/theorems/adbe1ecc-1009-5c24-9648-447c0f03fe74

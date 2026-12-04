@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3d.Thm_GlobalTheory_ScalarSigmaBasis_core
 -- name    : GlobalTheory.ScalarSigmaBasis.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:37.029458+00:00
 -- url     : https://prove2.me/theorems/953dc40b-1bac-5da3-9bde-c2a17746f2c9

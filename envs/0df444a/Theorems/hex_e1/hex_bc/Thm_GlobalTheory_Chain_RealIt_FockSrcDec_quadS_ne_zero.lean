@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_bc.Thm_GlobalTheory_Chain_RealIt_FockSrcDec_quadS_ne_zero
 -- name    : GlobalTheory.Chain.RealIt.FockSrcDec.quadS_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:54.656701+00:00
 -- url     : https://prove2.me/theorems/e1bce377-b7c1-5151-9813-49cdec94c58a

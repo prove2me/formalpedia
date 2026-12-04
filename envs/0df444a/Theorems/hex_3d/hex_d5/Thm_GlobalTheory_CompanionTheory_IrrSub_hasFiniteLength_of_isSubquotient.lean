@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d5.Thm_GlobalTheory_CompanionTheory_IrrSub_hasFiniteLength_of_isSubquotient
 -- name    : GlobalTheory.CompanionTheory.IrrSub.hasFiniteLength_of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:35:11.175826+00:00
 -- url     : https://prove2.me/theorems/3dd5453b-712e-50dd-930f-d4339dfcbd63

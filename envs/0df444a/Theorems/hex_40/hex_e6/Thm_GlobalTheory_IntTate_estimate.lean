@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e6.Thm_GlobalTheory_IntTate_estimate
 -- name    : GlobalTheory.IntTate.estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:39:00.913405+00:00
 -- url     : https://prove2.me/theorems/40e6a28e-c019-51cf-9246-ea7862095ebf

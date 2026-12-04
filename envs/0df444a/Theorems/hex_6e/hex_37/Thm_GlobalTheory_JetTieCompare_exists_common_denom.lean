@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_37.Thm_GlobalTheory_JetTieCompare_exists_common_denom
 -- name    : GlobalTheory.JetTieCompare.exists_common_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:58:36.164358+00:00
 -- url     : https://prove2.me/theorems/6e37d1d9-e373-5a48-845d-3626a11b980e

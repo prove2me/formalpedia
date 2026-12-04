@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_31.Thm_PositivityTheory_RgUd_Form_U_Eig_mem_fixed_iff
 -- name    : PositivityTheory.RgUd.Form.U.Eig.mem_fixed_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:15.865826+00:00
 -- url     : https://prove2.me/theorems/5d31f9c0-6f05-542b-8362-6a0301fa81e7

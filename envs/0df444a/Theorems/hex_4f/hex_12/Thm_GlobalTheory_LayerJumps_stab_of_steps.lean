@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_12.Thm_GlobalTheory_LayerJumps_stab_of_steps
 -- name    : GlobalTheory.LayerJumps.stab_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:20.685182+00:00
 -- url     : https://prove2.me/theorems/4f12b920-730a-596c-8344-60918e46875d

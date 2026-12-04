@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_58.Thm_KeskinZeevi_SufficientConditions_min_eigenvalue_fisher_lower_bound
 -- name    : KeskinZeevi.SufficientConditions.min_eigenvalue_fisher_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T04:00:37.992656+00:00
 -- url     : https://prove2.me/theorems/9d587121-5541-4059-8f3b-d9951f87c38a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_43.Thm_GlobalTheory_T_exists_inverse_integral_matrices_preserving_doubled_lattice
 -- name    : GlobalTheory.T.exists_inverse_integral_matrices_preserving_doubled_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:28:24.650853+00:00
 -- url     : https://prove2.me/theorems/c94345be-cdb7-5196-a35a-358369cc50fd

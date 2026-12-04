@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_81.Thm_GlobalTheory_HolDict_TransvCusp_exists_isIso
 -- name    : GlobalTheory.HolDict.TransvCusp.exists_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:22.238766+00:00
 -- url     : https://prove2.me/theorems/5c8117b9-e632-5bf6-ae91-12842e837c38

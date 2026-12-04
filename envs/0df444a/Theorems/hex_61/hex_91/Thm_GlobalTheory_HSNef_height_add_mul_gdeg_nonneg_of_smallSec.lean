@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_91.Thm_GlobalTheory_HSNef_height_add_mul_gdeg_nonneg_of_smallSec
 -- name    : GlobalTheory.HSNef.height_add_mul_gdeg_nonneg_of_smallSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:12.243167+00:00
 -- url     : https://prove2.me/theorems/6191131f-fbee-52fb-b223-b74d3a1aed08

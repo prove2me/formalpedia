@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6d.Thm_GlobalTheory_LayerJumps_card_emb_of_le
 -- name    : GlobalTheory.LayerJumps.card_emb_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:38:40.113273+00:00
 -- url     : https://prove2.me/theorems/4a6d8bc6-7bef-5357-ac58-4fd1aa488084

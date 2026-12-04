@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_03.Thm_GlobalTheory_FieldPair_Model_simple_zero
 -- name    : GlobalTheory.FieldPair.Model.simple_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:14.468797+00:00
 -- url     : https://prove2.me/theorems/f0033fad-7e8e-5d72-a862-408b3073993e

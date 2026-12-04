@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_RowsOrb_Basic_latSpan_le
 -- name    : GlobalTheory.RowsOrb.Basic.latSpan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:18.541016+00:00
 -- url     : https://prove2.me/theorems/cdeab953-709f-59e1-9125-edf440017adf

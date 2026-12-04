@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkDg_cl
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkDg_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:47.039614+00:00
 -- url     : https://prove2.me/theorems/c1ca91b4-db73-5a9c-8b2d-2f0ae4883e1f

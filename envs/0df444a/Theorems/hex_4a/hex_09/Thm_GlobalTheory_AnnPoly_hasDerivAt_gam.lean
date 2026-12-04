@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_GlobalTheory_AnnPoly_hasDerivAt_gam
 -- name    : GlobalTheory.AnnPoly.hasDerivAt_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:07:40.420808+00:00
 -- url     : https://prove2.me/theorems/4a0981bf-d769-53aa-b02b-12a8ea6c03a8

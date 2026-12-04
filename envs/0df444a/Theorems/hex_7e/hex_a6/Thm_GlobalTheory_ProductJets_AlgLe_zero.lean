@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a6.Thm_GlobalTheory_ProductJets_AlgLe_zero
 -- name    : GlobalTheory.ProductJets.AlgLe.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:29.33851+00:00
 -- url     : https://prove2.me/theorems/7ea662ac-7eac-557b-bc42-91d82a2ff877

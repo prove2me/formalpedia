@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_55.Thm_GlobalTheory_HoweD_tensAny_coinv_le_comap
 -- name    : GlobalTheory.HoweD.tensAny_coinv_le_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:25:43.287713+00:00
 -- url     : https://prove2.me/theorems/f0551a8a-57ee-5bbd-9a62-8be59de8e648

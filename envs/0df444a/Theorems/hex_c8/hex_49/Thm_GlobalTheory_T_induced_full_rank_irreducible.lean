@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_49.Thm_GlobalTheory_T_induced_full_rank_irreducible
 -- name    : GlobalTheory.T.induced_full_rank_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:18:15.757153+00:00
 -- url     : https://prove2.me/theorems/c849b3c2-624c-5da9-aa5e-54b3ca2c58f8

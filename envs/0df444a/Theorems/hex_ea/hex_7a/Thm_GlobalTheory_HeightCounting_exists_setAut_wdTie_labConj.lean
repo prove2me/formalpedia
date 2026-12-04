@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_HeightCounting_exists_setAut_wdTie_labConj
 -- name    : GlobalTheory.HeightCounting.exists_setAut_wdTie_labConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:26:29.282751+00:00
 -- url     : https://prove2.me/theorems/ea7aede7-a44b-58d9-bd5c-8910f22ccf52

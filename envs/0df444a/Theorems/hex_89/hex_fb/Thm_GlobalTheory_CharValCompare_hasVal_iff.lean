@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_GlobalTheory_CharValCompare_hasVal_iff
 -- name    : GlobalTheory.CharValCompare.hasVal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:45:49.733728+00:00
 -- url     : https://prove2.me/theorems/89fb2dcc-221f-5623-9e92-6d7fc514f6b4

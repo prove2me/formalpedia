@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_GlobalTheory_InvariantLift_beta_act
 -- name    : GlobalTheory.InvariantLift.beta_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:59.452186+00:00
 -- url     : https://prove2.me/theorems/ba96b18b-3bfa-5548-8cbf-368ddcc5a8a8

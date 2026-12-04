@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ed.Thm_GlobalTheory_OriginBox_card_stepVar_le
 -- name    : GlobalTheory.OriginBox.card_stepVar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:24:57.565348+00:00
 -- url     : https://prove2.me/theorems/05ed475f-d532-5fd4-921e-b44a218535c9

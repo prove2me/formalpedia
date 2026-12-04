@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3e.Thm_GlobalTheory_BaseGoodPlace_isStd_of_isStdChar
 -- name    : GlobalTheory.BaseGoodPlace.isStd_of_isStdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:14.145688+00:00
 -- url     : https://prove2.me/theorems/ff3e520c-5e66-5007-9fb9-4431203615fb

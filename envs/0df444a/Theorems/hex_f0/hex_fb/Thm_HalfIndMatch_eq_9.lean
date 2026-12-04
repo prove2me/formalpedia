@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fb.Thm_HalfIndMatch_eq_9
 -- name    : HalfIndMatch.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:11:41.849228+00:00
 -- url     : https://prove2.me/theorems/f0fbf405-fbab-431a-99e0-def1d9ad5268

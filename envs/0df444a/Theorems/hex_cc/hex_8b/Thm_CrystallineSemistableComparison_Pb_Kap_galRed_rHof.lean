@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8b.Thm_CrystallineSemistableComparison_Pb_Kap_galRed_rHof
 -- name    : CrystallineSemistableComparison.Pb.Kap.galRed_rHof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:19:03.111496+00:00
 -- url     : https://prove2.me/theorems/cc8b7cb7-9d88-50b8-8511-e4f50abeefc5

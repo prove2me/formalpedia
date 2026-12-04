@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_94.Thm_GlobalTheory_InertNbr_coordMod_surj
 -- name    : GlobalTheory.InertNbr.coordMod_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:42:25.099503+00:00
 -- url     : https://prove2.me/theorems/25940165-e78f-51e8-b87e-08594adcff69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_64.Thm_GlobalTheory_EulerTwSplit_thU_mem_KU
 -- name    : GlobalTheory.EulerTwSplit.thU_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:07:56.431407+00:00
 -- url     : https://prove2.me/theorems/9564f743-6bc1-539a-9bc6-08316672cf3d

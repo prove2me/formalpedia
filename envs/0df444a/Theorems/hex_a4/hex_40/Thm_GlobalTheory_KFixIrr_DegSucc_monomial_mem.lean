@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_40.Thm_GlobalTheory_KFixIrr_DegSucc_monomial_mem
 -- name    : GlobalTheory.KFixIrr.DegSucc.monomial_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:43.942434+00:00
 -- url     : https://prove2.me/theorems/a440d495-7de4-538c-87ee-1f6b9df3aa5c

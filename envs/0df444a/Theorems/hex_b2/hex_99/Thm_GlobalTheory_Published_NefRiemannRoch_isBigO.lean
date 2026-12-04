@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_99.Thm_GlobalTheory_Published_NefRiemannRoch_isBigO
 -- name    : GlobalTheory.Published.NefRiemannRoch.isBigO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:24:08.049522+00:00
 -- url     : https://prove2.me/theorems/b2993230-5773-57db-99c6-3ddf1175e382

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c3.Thm_GlobalTheory_T_kawamataLogTerminal_logCanonical_generisation
 -- name    : GlobalTheory.T.kawamataLogTerminal_logCanonical_generisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:59.421478+00:00
 -- url     : https://prove2.me/theorems/cac3c233-3e98-5809-ad54-819389d95b90

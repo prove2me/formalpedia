@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c8.Thm_GlobalTheory_CompanionTheory_GunrVol_isClopen_lat
 -- name    : GlobalTheory.CompanionTheory.GunrVol.isClopen_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:44:45.368539+00:00
 -- url     : https://prove2.me/theorems/4ac8f50e-738b-58d3-a96b-b6b51329ca14

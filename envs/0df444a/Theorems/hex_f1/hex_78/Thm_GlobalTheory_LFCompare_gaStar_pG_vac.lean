@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_78.Thm_GlobalTheory_LFCompare_gaStar_pG_vac
 -- name    : GlobalTheory.LFCompare.gaStar_pG_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:43.744591+00:00
 -- url     : https://prove2.me/theorems/f17893fa-7953-58cf-8661-c670480a75e3

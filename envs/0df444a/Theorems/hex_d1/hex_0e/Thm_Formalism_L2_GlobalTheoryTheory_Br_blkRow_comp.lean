@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0e.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkRow_comp
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkRow_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:04.719556+00:00
 -- url     : https://prove2.me/theorems/d10e81f8-f8f3-5aed-9547-5770895d4221

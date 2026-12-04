@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_56.Thm_GlobalTheory_FunObj_EigUnit_skewLat_eq
 -- name    : GlobalTheory.FunObj.EigUnit.skewLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:38:10.488413+00:00
 -- url     : https://prove2.me/theorems/81561b88-4b23-5056-a821-d4a4d6996d5b

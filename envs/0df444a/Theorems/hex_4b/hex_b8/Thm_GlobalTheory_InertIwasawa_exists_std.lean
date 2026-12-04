@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b8.Thm_GlobalTheory_InertIwasawa_exists_std
 -- name    : GlobalTheory.InertIwasawa.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:31:41.852179+00:00
 -- url     : https://prove2.me/theorems/4bb8c3b6-7f43-54d5-b841-a24c76fdd779

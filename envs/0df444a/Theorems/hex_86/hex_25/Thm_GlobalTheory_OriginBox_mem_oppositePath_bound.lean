@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_25.Thm_GlobalTheory_OriginBox_mem_oppositePath_bound
 -- name    : GlobalTheory.OriginBox.mem_oppositePath_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:23:35.646253+00:00
 -- url     : https://prove2.me/theorems/862561ca-bb7a-5176-97bf-33511f2feabf

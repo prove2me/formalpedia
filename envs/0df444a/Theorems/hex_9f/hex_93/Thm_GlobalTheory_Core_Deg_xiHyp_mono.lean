@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_93.Thm_GlobalTheory_Core_Deg_xiHyp_mono
 -- name    : GlobalTheory.Core.Deg.xiHyp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:20.340644+00:00
 -- url     : https://prove2.me/theorems/9f93e505-ca72-5e9b-94d1-6a8d53fe352b

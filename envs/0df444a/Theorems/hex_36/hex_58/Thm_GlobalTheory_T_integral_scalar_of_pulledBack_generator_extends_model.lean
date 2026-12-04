@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_58.Thm_GlobalTheory_T_integral_scalar_of_pulledBack_generator_extends_model
 -- name    : GlobalTheory.T.integral_scalar_of_pulledBack_generator_extends_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:48.269092+00:00
 -- url     : https://prove2.me/theorems/36589262-4f60-5ff0-a0f7-24baf06c274d

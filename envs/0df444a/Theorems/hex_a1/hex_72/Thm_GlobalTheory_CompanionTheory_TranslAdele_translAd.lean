@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_72.Thm_GlobalTheory_CompanionTheory_TranslAdele_translAd
 -- name    : GlobalTheory.CompanionTheory.TranslAdele.translAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:38:18.151467+00:00
 -- url     : https://prove2.me/theorems/a172891d-9782-5ccf-bbcc-af8d3bc18623

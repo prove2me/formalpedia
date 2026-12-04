@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_GlobalTheory_SBTwist_phiQ_mem_SB
 -- name    : GlobalTheory.SBTwist.phiQ_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:02:43.069882+00:00
 -- url     : https://prove2.me/theorems/d636e510-3833-50f3-8a92-57a67b7e2283

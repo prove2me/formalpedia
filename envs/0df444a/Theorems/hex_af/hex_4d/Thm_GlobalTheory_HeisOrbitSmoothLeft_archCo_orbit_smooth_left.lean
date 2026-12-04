@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4d.Thm_GlobalTheory_HeisOrbitSmoothLeft_archCo_orbit_smooth_left
 -- name    : GlobalTheory.HeisOrbitSmoothLeft.archCo_orbit_smooth_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:36:58.380818+00:00
 -- url     : https://prove2.me/theorems/af4dc231-34ab-5964-98cb-8bcad7aec9d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d0.Thm_GlobalTheory_IoExtend_exists_ioLFRec_over
 -- name    : GlobalTheory.IoExtend.exists_ioLFRec_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:30:45.987024+00:00
 -- url     : https://prove2.me/theorems/dcd020a9-e07f-5863-86ae-7c3f808c2570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_41.Thm_CompanionTheory_Groth_GrothendieckCommutativity_ann_anti
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.ann_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:30.447482+00:00
 -- url     : https://prove2.me/theorems/9f41cac1-5c45-5627-8b13-89f0ba0ae9ee

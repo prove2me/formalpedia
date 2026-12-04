@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4f.Thm_GlobalTheory_HilbertLevels_finiteDimensional_model
 -- name    : GlobalTheory.HilbertLevels.finiteDimensional_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:25.759346+00:00
 -- url     : https://prove2.me/theorems/ff4fd960-70cd-53b7-9d58-6650ccc8dfc7

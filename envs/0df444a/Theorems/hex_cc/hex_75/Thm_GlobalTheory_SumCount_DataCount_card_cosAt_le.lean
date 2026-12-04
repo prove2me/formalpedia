@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_75.Thm_GlobalTheory_SumCount_DataCount_card_cosAt_le
 -- name    : GlobalTheory.SumCount.DataCount.card_cosAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:25:37.566669+00:00
 -- url     : https://prove2.me/theorems/cc75d688-2615-5c92-adc4-c6055b9a057b

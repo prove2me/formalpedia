@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_db.Thm_GlobalTheory_Mem_Fld_TorsionSize_invariantField
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.invariantField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:09.448367+00:00
 -- url     : https://prove2.me/theorems/02db824a-1077-50c4-aa84-5ec3d07e67b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e1.Thm_PositivityTheory_Pf1_CLGD_K_ConjugatePlaceNorm_satFlip
 -- name    : PositivityTheory.Pf1.CLGD.K.ConjugatePlaceNorm.satFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:02:47.870305+00:00
 -- url     : https://prove2.me/theorems/65e16732-467e-5d0b-8d3e-1aecafef4d95

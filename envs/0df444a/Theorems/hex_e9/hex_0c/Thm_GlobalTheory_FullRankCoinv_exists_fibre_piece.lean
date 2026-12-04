@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0c.Thm_GlobalTheory_FullRankCoinv_exists_fibre_piece
 -- name    : GlobalTheory.FullRankCoinv.exists_fibre_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:54:44.093559+00:00
 -- url     : https://prove2.me/theorems/e90c0901-eb89-5fc7-9293-f24ad8d3a0dd

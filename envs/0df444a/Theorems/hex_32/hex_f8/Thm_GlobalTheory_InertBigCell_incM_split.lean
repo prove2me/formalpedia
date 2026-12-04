@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f8.Thm_GlobalTheory_InertBigCell_incM_split
 -- name    : GlobalTheory.InertBigCell.incM_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:45:48.593548+00:00
 -- url     : https://prove2.me/theorems/32f885f9-e67a-5150-9c8b-b9ccea7cd50b

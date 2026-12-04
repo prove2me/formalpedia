@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_47.Thm_GlobalTheory_Cont_HeightIo_height_io_le_mul
 -- name    : GlobalTheory.Cont.HeightIo.height_io_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:04:16.576006+00:00
 -- url     : https://prove2.me/theorems/ef47e2cb-c171-5ec0-b85f-07f14bf81a3a

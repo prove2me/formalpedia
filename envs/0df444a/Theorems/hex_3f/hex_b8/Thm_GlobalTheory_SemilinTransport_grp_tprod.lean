@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b8.Thm_GlobalTheory_SemilinTransport_grp_tprod
 -- name    : GlobalTheory.SemilinTransport.grp_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:47.437795+00:00
 -- url     : https://prove2.me/theorems/3fb81595-0aac-56ee-a47c-c537d3d1da1e

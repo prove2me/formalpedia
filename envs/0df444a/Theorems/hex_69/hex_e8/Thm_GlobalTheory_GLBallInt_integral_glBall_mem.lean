@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e8.Thm_GlobalTheory_GLBallInt_integral_glBall_mem
 -- name    : GlobalTheory.GLBallInt.integral_glBall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:17:01.564202+00:00
 -- url     : https://prove2.me/theorems/69e85e85-312d-56bd-a3fc-6664c9457783

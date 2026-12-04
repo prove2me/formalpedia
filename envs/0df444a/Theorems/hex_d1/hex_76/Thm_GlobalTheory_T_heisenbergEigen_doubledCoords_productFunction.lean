@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_76.Thm_GlobalTheory_T_heisenbergEigen_doubledCoords_productFunction
 -- name    : GlobalTheory.T.heisenbergEigen_doubledCoords_productFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:20.589722+00:00
 -- url     : https://prove2.me/theorems/d176291e-3303-5b9c-bb30-7f15a72c3fa1

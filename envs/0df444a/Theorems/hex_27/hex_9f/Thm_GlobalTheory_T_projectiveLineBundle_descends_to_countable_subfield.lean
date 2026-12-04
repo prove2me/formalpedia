@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9f.Thm_GlobalTheory_T_projectiveLineBundle_descends_to_countable_subfield
 -- name    : GlobalTheory.T.projectiveLineBundle_descends_to_countable_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:22.876104+00:00
 -- url     : https://prove2.me/theorems/279f6a3a-acf6-5f42-b61f-7fd9143727b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fc.Thm_GlobalTheory_TopRead_semi_decomp
 -- name    : GlobalTheory.TopRead.semi_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:43.345275+00:00
 -- url     : https://prove2.me/theorems/0cfcf68b-c3c1-5a85-b29f-56ffd4019b7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_16.Thm_PositivityTheory_Groth_mulR_add_left
 -- name    : PositivityTheory.Groth.mulR_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:40:40.652889+00:00
 -- url     : https://prove2.me/theorems/57164dda-bde9-5286-88fa-20d3181102b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_77.Thm_GlobalTheory_AnnPoly_annC_gam_mul
 -- name    : GlobalTheory.AnnPoly.annC_gam_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:10:08.301329+00:00
 -- url     : https://prove2.me/theorems/cf77bc2f-17a6-5eb5-b386-2ef3f012a4d5

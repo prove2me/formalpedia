@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_11.Thm_GlobalTheory_Core_Rk_HgtArch_hgtW_le_one
 -- name    : GlobalTheory.Core.Rk.HgtArch.hgtW_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:31:54.335354+00:00
 -- url     : https://prove2.me/theorems/be11267c-0e7b-5da6-a1d4-923460ad37a4

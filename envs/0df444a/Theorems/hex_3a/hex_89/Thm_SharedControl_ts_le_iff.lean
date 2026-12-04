@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_89.Thm_SharedControl_ts_le_iff
 -- name    : SharedControl.ts_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:07:52.241456+00:00
 -- url     : https://prove2.me/theorems/3a89408f-423a-43ca-8c75-5740e872972c

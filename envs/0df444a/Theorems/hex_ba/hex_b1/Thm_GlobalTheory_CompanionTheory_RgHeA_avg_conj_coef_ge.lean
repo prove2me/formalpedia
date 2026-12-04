@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b1.Thm_GlobalTheory_CompanionTheory_RgHeA_avg_conj_coef_ge
 -- name    : GlobalTheory.CompanionTheory.RgHeA.avg_conj_coef_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:30.952415+00:00
 -- url     : https://prove2.me/theorems/bab10de5-a041-5839-94c9-ee3188be8e52

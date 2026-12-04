@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isOpen_geometricallyConnected_fibres
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isOpen_geometricallyConnected_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:17.023419+00:00
 -- url     : https://prove2.me/theorems/37e57197-77bf-54c3-9b2f-289d7c3f5443

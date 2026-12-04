@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1e.Thm_GlobalTheory_ThetaDens_WeilCompact_continuous_dirSize
 -- name    : GlobalTheory.ThetaDens.WeilCompact.continuous_dirSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:13:33.020632+00:00
 -- url     : https://prove2.me/theorems/281ed289-1c27-58bb-a075-c95f5a4127c2

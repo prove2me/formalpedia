@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_PositivityTheory_RgHe_SM_word_growth
 -- name    : PositivityTheory.RgHe.SM.word_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:05:27.526781+00:00
 -- url     : https://prove2.me/theorems/a86ff399-f149-5c92-be66-2c98134c1824

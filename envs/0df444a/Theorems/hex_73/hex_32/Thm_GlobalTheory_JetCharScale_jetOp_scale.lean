@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_32.Thm_GlobalTheory_JetCharScale_jetOp_scale
 -- name    : GlobalTheory.JetCharScale.jetOp_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:11:12.400711+00:00
 -- url     : https://prove2.me/theorems/7332bcd0-96b9-525a-a17d-bc0e0b0fb236

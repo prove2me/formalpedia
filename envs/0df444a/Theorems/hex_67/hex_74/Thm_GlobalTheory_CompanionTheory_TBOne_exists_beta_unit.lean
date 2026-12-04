@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_74.Thm_GlobalTheory_CompanionTheory_TBOne_exists_beta_unit
 -- name    : GlobalTheory.CompanionTheory.TBOne.exists_beta_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:09:16.000192+00:00
 -- url     : https://prove2.me/theorems/6774161f-eeeb-5fc8-81af-e3c86f9e99ed

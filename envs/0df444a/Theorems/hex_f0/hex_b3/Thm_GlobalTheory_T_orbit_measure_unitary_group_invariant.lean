@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_T_orbit_measure_unitary_group_invariant
 -- name    : GlobalTheory.T.orbit_measure_unitary_group_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:39:48.120393+00:00
 -- url     : https://prove2.me/theorems/f0b3c865-8fb4-5de1-bfdb-87be97d82bcc

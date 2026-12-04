@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_88.Thm_GlobalTheory_T_exists_injective_irreducible_subrepresentation
 -- name    : GlobalTheory.T.exists_injective_irreducible_subrepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:11:12.003126+00:00
 -- url     : https://prove2.me/theorems/0b8899a3-100d-5650-ba99-93359d738119

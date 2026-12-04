@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a4.Thm_GlobalTheory_FockConj_pureTensorO_negSp_monomial
 -- name    : GlobalTheory.FockConj.pureTensorO_negSp_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:04:43.95522+00:00
 -- url     : https://prove2.me/theorems/2fa4d2ad-274b-5e68-9522-401b1e46063e

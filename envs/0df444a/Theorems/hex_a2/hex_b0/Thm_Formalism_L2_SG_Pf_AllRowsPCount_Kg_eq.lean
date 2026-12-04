@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b0.Thm_Formalism_L2_SG_Pf_AllRowsPCount_Kg_eq
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.Kg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:54.409003+00:00
 -- url     : https://prove2.me/theorems/a2b02e33-fdb7-5452-bd46-8c45b5b0b7c8

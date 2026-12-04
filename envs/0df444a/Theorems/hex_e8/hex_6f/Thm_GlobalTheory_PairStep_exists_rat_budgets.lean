@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6f.Thm_GlobalTheory_PairStep_exists_rat_budgets
 -- name    : GlobalTheory.PairStep.exists_rat_budgets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:32.191804+00:00
 -- url     : https://prove2.me/theorems/e86f402e-3944-5f92-99a7-9963a9aa7f28

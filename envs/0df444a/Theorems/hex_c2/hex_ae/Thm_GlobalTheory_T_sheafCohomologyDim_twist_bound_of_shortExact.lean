@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ae.Thm_GlobalTheory_T_sheafCohomologyDim_twist_bound_of_shortExact
 -- name    : GlobalTheory.T.sheafCohomologyDim_twist_bound_of_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:48.836352+00:00
 -- url     : https://prove2.me/theorems/c2ae8df6-db40-5e53-af20-4d6fb97b2939

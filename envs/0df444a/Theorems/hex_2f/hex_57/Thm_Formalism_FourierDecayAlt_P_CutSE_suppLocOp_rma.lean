@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_57.Thm_Formalism_FourierDecayAlt_P_CutSE_suppLocOp_rma
 -- name    : Formalism.FourierDecayAlt.P.CutSE.suppLocOp_rma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:28.32109+00:00
 -- url     : https://prove2.me/theorems/2f570761-1e88-523f-bc00-04a48ce973f0

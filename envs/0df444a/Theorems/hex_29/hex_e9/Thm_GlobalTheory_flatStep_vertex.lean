@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e9.Thm_GlobalTheory_flatStep_vertex
 -- name    : GlobalTheory.flatStep_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:48:04.426435+00:00
 -- url     : https://prove2.me/theorems/29e9ec7e-3063-5e45-9225-706529623a74

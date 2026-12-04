@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ef.Thm_GlobalTheory_DblVacGauss_inv_mem_KD
 -- name    : GlobalTheory.DblVacGauss.inv_mem_KD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:15.570196+00:00
 -- url     : https://prove2.me/theorems/0eef9b97-bc08-5dad-a93c-be5d7b2c4972

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_09.Thm_GlobalTheory_GoodThetaBound_splitModel_of_good
 -- name    : GlobalTheory.GoodThetaBound.splitModel_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:38:05.561486+00:00
 -- url     : https://prove2.me/theorems/26097fc4-690f-5f2b-ad1e-e7eaa077a8db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b7.Thm_GlobalTheory_HeckeLevelFree_rTup_eq_one
 -- name    : GlobalTheory.HeckeLevelFree.rTup_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:40.068742+00:00
 -- url     : https://prove2.me/theorems/96b75282-66ca-51c9-b4fe-da629336b3ba

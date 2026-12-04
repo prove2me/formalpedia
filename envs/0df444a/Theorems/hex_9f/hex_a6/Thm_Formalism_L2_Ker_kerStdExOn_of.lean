@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a6.Thm_Formalism_L2_Ker_kerStdExOn_of
 -- name    : Formalism.L2.Ker.kerStdExOn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:14:42.862109+00:00
 -- url     : https://prove2.me/theorems/9fa6cc6f-12e1-55d0-8f54-964f6aabbede

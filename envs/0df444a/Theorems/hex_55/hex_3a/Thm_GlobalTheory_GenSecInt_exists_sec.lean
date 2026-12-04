@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3a.Thm_GlobalTheory_GenSecInt_exists_sec
 -- name    : GlobalTheory.GenSecInt.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:56:56.616962+00:00
 -- url     : https://prove2.me/theorems/553a5f42-9244-5d9d-baf7-3cf6c12a53ad

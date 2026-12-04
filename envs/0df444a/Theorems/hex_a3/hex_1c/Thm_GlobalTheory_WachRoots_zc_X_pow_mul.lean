@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1c.Thm_GlobalTheory_WachRoots_zc_X_pow_mul
 -- name    : GlobalTheory.WachRoots.zc_X_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:50.506087+00:00
 -- url     : https://prove2.me/theorems/a31c889c-dd29-5a8f-8203-77be14945bee

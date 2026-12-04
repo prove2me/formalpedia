@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f6.Thm_GlobalTheory_StdUnn_isLatticeFrame_idemGlue
 -- name    : GlobalTheory.StdUnn.isLatticeFrame_idemGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:22:26.863703+00:00
 -- url     : https://prove2.me/theorems/20f6a4de-62bc-509f-9c49-33fef25ad1ac

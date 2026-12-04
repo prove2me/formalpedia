@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ee.Thm_FunctorialResolution_EmbeddedResolution_support_containedComponentsIdeal_subset_orderAtLeastLocus
 -- name    : FunctorialResolution.EmbeddedResolution.support_containedComponentsIdeal_subset_orderAtLeastLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:57.148032+00:00
 -- url     : https://prove2.me/theorems/63eefdcf-f5b0-5e7f-9e3f-37da042e5fd7

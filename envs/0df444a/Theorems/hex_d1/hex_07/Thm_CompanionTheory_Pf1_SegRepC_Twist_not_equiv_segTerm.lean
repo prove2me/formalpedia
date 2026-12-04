@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_07.Thm_CompanionTheory_Pf1_SegRepC_Twist_not_equiv_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.Twist.not_equiv_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:15:21.053485+00:00
 -- url     : https://prove2.me/theorems/d10780fe-2621-516c-95ab-ce0e2e6c0ee7

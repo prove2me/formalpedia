@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ed.Thm_GlobalTheory_JetPoint_jetMap_eq_sum
 -- name    : GlobalTheory.JetPoint.jetMap_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:36:06.929743+00:00
 -- url     : https://prove2.me/theorems/c9eda149-a9f7-55ee-be77-7203c91bf295

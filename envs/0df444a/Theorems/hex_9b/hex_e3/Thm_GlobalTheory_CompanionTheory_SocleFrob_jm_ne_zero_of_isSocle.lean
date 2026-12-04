@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e3.Thm_GlobalTheory_CompanionTheory_SocleFrob_jm_ne_zero_of_isSocle
 -- name    : GlobalTheory.CompanionTheory.SocleFrob.jm_ne_zero_of_isSocle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:05:08.083318+00:00
 -- url     : https://prove2.me/theorems/9be32e6f-e9c5-5573-8264-29aaf528e11e

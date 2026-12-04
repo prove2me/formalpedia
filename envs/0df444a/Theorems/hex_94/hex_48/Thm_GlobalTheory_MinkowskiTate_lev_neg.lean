@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_48.Thm_GlobalTheory_MinkowskiTate_lev_neg
 -- name    : GlobalTheory.MinkowskiTate.lev_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:21.357597+00:00
 -- url     : https://prove2.me/theorems/94487d57-4630-5202-9582-4dfa7e4f36ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b4.Thm_Formalism_L2_KerInert_weakApprox_of_approx_and_separation
 -- name    : Formalism.L2.KerInert.weakApprox_of_approx_and_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:54:29.151487+00:00
 -- url     : https://prove2.me/theorems/04b40b4a-c63a-54b3-8c60-95c45aacccbb

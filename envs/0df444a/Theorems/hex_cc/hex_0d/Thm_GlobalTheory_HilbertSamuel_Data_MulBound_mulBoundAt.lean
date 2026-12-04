@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0d.Thm_GlobalTheory_HilbertSamuel_Data_MulBound_mulBoundAt
 -- name    : GlobalTheory.HilbertSamuel.Data.MulBound.mulBoundAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:16:33.979024+00:00
 -- url     : https://prove2.me/theorems/cc0df3c2-73db-5091-a5bd-93190f09ad5c

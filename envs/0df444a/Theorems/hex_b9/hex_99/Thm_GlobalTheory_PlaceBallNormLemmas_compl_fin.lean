@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_99.Thm_GlobalTheory_PlaceBallNormLemmas_compl_fin
 -- name    : GlobalTheory.PlaceBallNormLemmas.compl_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:17:16.254089+00:00
 -- url     : https://prove2.me/theorems/b999b6d0-a57e-5290-81c6-10691c2ebaac

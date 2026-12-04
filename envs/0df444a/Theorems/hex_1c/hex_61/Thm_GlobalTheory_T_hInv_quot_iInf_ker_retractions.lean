@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_61.Thm_GlobalTheory_T_hInv_quot_iInf_ker_retractions
 -- name    : GlobalTheory.T.hInv_quot_iInf_ker_retractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:52.934489+00:00
 -- url     : https://prove2.me/theorems/1c61a66d-444d-5b59-a943-679740b682a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6b.Thm_GroundTheory_Global_reducePoint_vcPoint
 -- name    : GroundTheory.Global.reducePoint_vcPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:27:38.089741+00:00
 -- url     : https://prove2.me/theorems/db6bf381-3f92-5ce8-b765-08f3186fc64c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_58.Thm_GlobalTheory_RatCls_tensEquiv_tmul
 -- name    : GlobalTheory.RatCls.tensEquiv_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:04:46.817628+00:00
 -- url     : https://prove2.me/theorems/ec58ff52-0895-5f2d-b041-b823466653be

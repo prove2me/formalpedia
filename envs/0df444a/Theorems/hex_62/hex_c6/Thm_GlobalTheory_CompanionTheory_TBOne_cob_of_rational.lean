@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c6.Thm_GlobalTheory_CompanionTheory_TBOne_cob_of_rational
 -- name    : GlobalTheory.CompanionTheory.TBOne.cob_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:09:37.264661+00:00
 -- url     : https://prove2.me/theorems/62c62929-eec1-5dfc-94f4-d011a41b07b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b1.Thm_P2M_CompanionTheory_Groth_prod__ses_right_e89896b8690a
 -- name    : P2M_CompanionTheory_Groth_prod__ses_right_e89896b8690a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:55.994398+00:00
 -- url     : https://prove2.me/theorems/6cb1131a-c4fe-5989-8058-13ef7daecec8

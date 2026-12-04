@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_HSNef_exists_isFS
 -- name    : GlobalTheory.HSNef.exists_isFS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:54:02.380796+00:00
 -- url     : https://prove2.me/theorems/a2153440-ec1f-5711-8fe5-9ae0c51effe6

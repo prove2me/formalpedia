@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_02.Thm_GlobalTheory_TensorIrr_stable_all_position
 -- name    : GlobalTheory.TensorIrr.stable_all_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:55:32.662265+00:00
 -- url     : https://prove2.me/theorems/0502058e-28be-517a-8434-8e58222a9e8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_de.Thm_GlobalTheory_VacIso_symp_self_eq_zero
 -- name    : GlobalTheory.VacIso.symp_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:52.772282+00:00
 -- url     : https://prove2.me/theorems/54de766e-485b-57d8-bb60-4764fead214d

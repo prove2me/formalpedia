@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_00.Thm_GlobalTheory_DefiniteEnd_invOp_mul
 -- name    : GlobalTheory.DefiniteEnd.invOp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:29.788288+00:00
 -- url     : https://prove2.me/theorems/1b00af92-138e-50ff-bd74-5f4bbb896743

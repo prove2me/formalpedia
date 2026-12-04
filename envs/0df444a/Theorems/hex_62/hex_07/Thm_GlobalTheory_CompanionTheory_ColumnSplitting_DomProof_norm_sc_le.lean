@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_07.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_norm_sc_le
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.norm_sc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:17.941074+00:00
 -- url     : https://prove2.me/theorems/6207f4ec-9c12-5700-b3d2-b02583f3b80d

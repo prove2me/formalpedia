@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b1.Thm_GlobalTheory_T_fourierJacobiStep_leftChange_measurePreserving
 -- name    : GlobalTheory.T.fourierJacobiStep_leftChange_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:10:04.806735+00:00
 -- url     : https://prove2.me/theorems/f9b1a71c-df23-523f-9114-630c8487de6e

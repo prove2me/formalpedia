@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f7.Thm_GlobalTheory_Hk3_snf_generators
 -- name    : GlobalTheory.Hk3.snf_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:49.195213+00:00
 -- url     : https://prove2.me/theorems/4df72edd-c515-5df1-b78f-247bdd348687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_65.Thm_GlobalTheory_T_tame_lift_residue_character_isTame_not_unramified
 -- name    : GlobalTheory.T.tame_lift_residue_character_isTame_not_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:27:56.025574+00:00
 -- url     : https://prove2.me/theorems/4765a9a4-ca27-520f-8143-f307ed248d73

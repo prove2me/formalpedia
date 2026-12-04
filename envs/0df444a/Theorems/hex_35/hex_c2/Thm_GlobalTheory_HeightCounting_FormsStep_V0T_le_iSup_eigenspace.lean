@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c2.Thm_GlobalTheory_HeightCounting_FormsStep_V0T_le_iSup_eigenspace
 -- name    : GlobalTheory.HeightCounting.FormsStep.V0T_le_iSup_eigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:20.605674+00:00
 -- url     : https://prove2.me/theorems/35c23812-80f2-5f7b-8c56-f6b6c63c38a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1c.Thm_GlobalTheory_Mem_SpectralModel_exists_conjIsom
 -- name    : GlobalTheory.Mem.SpectralModel.exists_conjIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:25.172511+00:00
 -- url     : https://prove2.me/theorems/8f1c336f-9857-5a45-8460-3b37f96512ed

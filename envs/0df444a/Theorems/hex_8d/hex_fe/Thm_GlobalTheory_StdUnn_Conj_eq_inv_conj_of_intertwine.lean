@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fe.Thm_GlobalTheory_StdUnn_Conj_eq_inv_conj_of_intertwine
 -- name    : GlobalTheory.StdUnn.Conj.eq_inv_conj_of_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:16.19435+00:00
 -- url     : https://prove2.me/theorems/8dfedaec-6383-5232-b44d-4aafbd7e8e11

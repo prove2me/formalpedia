@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_32.Thm_GlobalTheory_AdeleCharProd_addChar_sum
 -- name    : GlobalTheory.AdeleCharProd.addChar_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:30.003576+00:00
 -- url     : https://prove2.me/theorems/0b32c1b4-429b-5be1-afde-77dcaa4a053b

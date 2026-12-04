@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d0.Thm_GlobalTheory_ThetaSchurBdd_exists_bound
 -- name    : GlobalTheory.ThetaSchurBdd.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:44.014152+00:00
 -- url     : https://prove2.me/theorems/09d040b5-084d-5ff2-8287-513349468be4

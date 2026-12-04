@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_98.Thm_GlobalTheory_DefiniteEnd_coefFun_mul
 -- name    : GlobalTheory.DefiniteEnd.coefFun_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:53.631479+00:00
 -- url     : https://prove2.me/theorems/f1983d7c-c944-59d8-9b07-12382bce3d51

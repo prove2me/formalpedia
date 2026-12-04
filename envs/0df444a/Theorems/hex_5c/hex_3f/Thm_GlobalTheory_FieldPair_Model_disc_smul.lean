@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3f.Thm_GlobalTheory_FieldPair_Model_disc_smul
 -- name    : GlobalTheory.FieldPair.Model.disc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:48:02.580257+00:00
 -- url     : https://prove2.me/theorems/5c3fd43a-c692-5018-96e9-8e7af0b682c9

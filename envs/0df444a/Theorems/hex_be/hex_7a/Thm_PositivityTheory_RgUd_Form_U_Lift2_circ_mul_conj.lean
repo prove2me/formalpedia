@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7a.Thm_PositivityTheory_RgUd_Form_U_Lift2_circ_mul_conj
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.circ_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:09:05.14986+00:00
 -- url     : https://prove2.me/theorems/be7ae7f8-2235-5f34-90ba-f53974b244c5

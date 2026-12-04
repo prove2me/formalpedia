@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cc.Thm_GlobalTheory_KChar_kchar
 -- name    : GlobalTheory.KChar.kchar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:21.79301+00:00
 -- url     : https://prove2.me/theorems/5acc08e2-2f27-5523-ab8a-75283f390cfb

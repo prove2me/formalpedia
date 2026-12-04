@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_00.Thm_GlobalTheory_T_symplecticForm_eq_zero_of_lagrangianAtPlace
 -- name    : GlobalTheory.T.symplecticForm_eq_zero_of_lagrangianAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:03.531961+00:00
 -- url     : https://prove2.me/theorems/b20089a0-74e2-51f2-9422-76a98e1dbee3

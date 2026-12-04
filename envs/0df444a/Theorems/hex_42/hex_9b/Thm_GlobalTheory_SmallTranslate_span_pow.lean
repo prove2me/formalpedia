@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9b.Thm_GlobalTheory_SmallTranslate_span_pow
 -- name    : GlobalTheory.SmallTranslate.span_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:29:01.546514+00:00
 -- url     : https://prove2.me/theorems/429b326d-7e07-5e1f-9877-316c53509a84

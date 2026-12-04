@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_58.Thm_P2M_PositivityTheory_Groth_prod__ses_right_a931e02a93f5
 -- name    : P2M_PositivityTheory_Groth_prod__ses_right_a931e02a93f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:39:31.977481+00:00
 -- url     : https://prove2.me/theorems/ec582614-07ed-59c0-ac18-73cee2df3210

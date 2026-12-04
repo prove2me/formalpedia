@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f1.Thm_GlobalTheory_PlaceOrbit_unramified_of_inertia
 -- name    : GlobalTheory.PlaceOrbit.unramified_of_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:24.055793+00:00
 -- url     : https://prove2.me/theorems/d0f15e83-cdad-5e9e-9675-fc000d76140f

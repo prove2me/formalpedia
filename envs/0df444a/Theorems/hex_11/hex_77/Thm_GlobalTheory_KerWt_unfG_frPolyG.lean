@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_KerWt_unfG_frPolyG
 -- name    : GlobalTheory.KerWt.unfG_frPolyG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.703588+00:00
 -- url     : https://prove2.me/theorems/11777460-3676-56b4-8e1c-6bdb1dea8517

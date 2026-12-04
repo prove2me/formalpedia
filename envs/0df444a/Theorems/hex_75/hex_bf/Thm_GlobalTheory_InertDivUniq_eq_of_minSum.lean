@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_bf.Thm_GlobalTheory_InertDivUniq_eq_of_minSum
 -- name    : GlobalTheory.InertDivUniq.eq_of_minSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:21.316042+00:00
 -- url     : https://prove2.me/theorems/75bf7e76-79d6-55e8-97ff-e6c7c7687edc

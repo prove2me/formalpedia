@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_25.Thm_GlobalTheory_LatBC_dwAct_map
 -- name    : GlobalTheory.LatBC.dwAct_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:47.302062+00:00
 -- url     : https://prove2.me/theorems/59251734-31db-54c8-ad4e-b96964ff9faf

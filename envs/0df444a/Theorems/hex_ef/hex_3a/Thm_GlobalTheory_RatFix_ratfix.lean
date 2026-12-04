@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3a.Thm_GlobalTheory_RatFix_ratfix
 -- name    : GlobalTheory.RatFix.ratfix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:24.847434+00:00
 -- url     : https://prove2.me/theorems/ef3a4803-c1d6-5b1b-a9a9-88b25866a009

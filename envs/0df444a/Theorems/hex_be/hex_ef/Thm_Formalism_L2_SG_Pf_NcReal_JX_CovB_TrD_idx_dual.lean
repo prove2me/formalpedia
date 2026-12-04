@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ef.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_idx_dual
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.idx_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:12.582484+00:00
 -- url     : https://prove2.me/theorems/beef60ec-762b-5a29-bcf7-018af394dd85

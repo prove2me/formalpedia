@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f2.Thm_GlobalTheory_T_chart_integral_formula_hyperbolic
 -- name    : GlobalTheory.T.chart_integral_formula_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:26:47.590481+00:00
 -- url     : https://prove2.me/theorems/45f21bdf-a86f-5dea-a7b7-e06110f34702

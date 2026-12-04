@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_15.Thm_ComplementarySourcing_lemma_2
 -- name    : ComplementarySourcing.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:07:28.450416+00:00
 -- url     : https://prove2.me/theorems/d6152a2c-6588-4d1b-8b82-cba41a27a6db

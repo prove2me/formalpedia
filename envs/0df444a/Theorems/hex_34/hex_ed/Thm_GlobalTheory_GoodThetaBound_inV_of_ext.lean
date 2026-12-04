@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ed.Thm_GlobalTheory_GoodThetaBound_inV_of_ext
 -- name    : GlobalTheory.GoodThetaBound.inV_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:32.55738+00:00
 -- url     : https://prove2.me/theorems/34ed6381-f066-57db-802c-1ddaa0b260ae

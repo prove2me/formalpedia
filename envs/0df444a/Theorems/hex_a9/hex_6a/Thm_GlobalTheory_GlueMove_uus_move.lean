@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6a.Thm_GlobalTheory_GlueMove_uus_move
 -- name    : GlobalTheory.GlueMove.uus_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:04.794219+00:00
 -- url     : https://prove2.me/theorems/a96a80a8-c592-5584-9f1d-2af9f2bcd630

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1d.Thm_GlobalTheory_RowsOrb_Basic_exists_smul_mem_lat
 -- name    : GlobalTheory.RowsOrb.Basic.exists_smul_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:45.926064+00:00
 -- url     : https://prove2.me/theorems/e11d3e6f-528f-503f-984c-bf750ca62d45

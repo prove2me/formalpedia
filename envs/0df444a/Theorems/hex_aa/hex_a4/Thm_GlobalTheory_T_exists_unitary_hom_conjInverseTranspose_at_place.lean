@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a4.Thm_GlobalTheory_T_exists_unitary_hom_conjInverseTranspose_at_place
 -- name    : GlobalTheory.T.exists_unitary_hom_conjInverseTranspose_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:30:39.685584+00:00
 -- url     : https://prove2.me/theorems/aaa4161c-1212-526c-a826-65f68bdb9e6f

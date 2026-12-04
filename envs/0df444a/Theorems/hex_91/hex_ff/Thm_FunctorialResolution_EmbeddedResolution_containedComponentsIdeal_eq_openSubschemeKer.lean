@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ff.Thm_FunctorialResolution_EmbeddedResolution_containedComponentsIdeal_eq_openSubschemeKer
 -- name    : FunctorialResolution.EmbeddedResolution.containedComponentsIdeal_eq_openSubschemeKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:51.70157+00:00
 -- url     : https://prove2.me/theorems/91ff69bc-8972-53b9-93fb-b8d68184333f

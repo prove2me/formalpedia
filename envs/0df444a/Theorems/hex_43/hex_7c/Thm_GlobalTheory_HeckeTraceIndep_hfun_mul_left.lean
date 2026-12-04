@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7c.Thm_GlobalTheory_HeckeTraceIndep_hfun_mul_left
 -- name    : GlobalTheory.HeckeTraceIndep.hfun_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:47.615408+00:00
 -- url     : https://prove2.me/theorems/437c2299-84e4-55c2-821a-f2817f1788ac

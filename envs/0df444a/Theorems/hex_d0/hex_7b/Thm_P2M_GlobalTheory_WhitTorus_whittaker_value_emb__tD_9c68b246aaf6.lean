@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7b.Thm_P2M_GlobalTheory_WhitTorus_whittaker_value_emb__tD_9c68b246aaf6
 -- name    : P2M_GlobalTheory_WhitTorus_whittaker_value_emb__tD_9c68b246aaf6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:24.359904+00:00
 -- url     : https://prove2.me/theorems/d07b3f1c-7519-52e7-bd0d-d0947b6933c8

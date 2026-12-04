@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ac.Thm_GlobalTheory_SmoothRep_exists_smooth_rep
 -- name    : GlobalTheory.SmoothRep.exists_smooth_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:32:03.367526+00:00
 -- url     : https://prove2.me/theorems/b5ac0bfa-ee4f-4744-81d4-18d26e9912ca

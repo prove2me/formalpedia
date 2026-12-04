@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_11.Thm_GlobalTheory_ShortMove_evR_mul
 -- name    : GlobalTheory.ShortMove.evR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:23:08.705517+00:00
 -- url     : https://prove2.me/theorems/781198bb-3b62-577e-8b51-1bb0b464dad8

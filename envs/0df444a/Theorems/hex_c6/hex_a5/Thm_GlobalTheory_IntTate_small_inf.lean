@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a5.Thm_GlobalTheory_IntTate_small_inf
 -- name    : GlobalTheory.IntTate.small_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:08.075556+00:00
 -- url     : https://prove2.me/theorems/c6a52aa0-8997-5fd4-a201-8061b119172e

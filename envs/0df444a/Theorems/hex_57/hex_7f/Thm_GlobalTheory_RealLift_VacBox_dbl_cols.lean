@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7f.Thm_GlobalTheory_RealLift_VacBox_dbl_cols
 -- name    : GlobalTheory.RealLift.VacBox.dbl_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:33:07.893062+00:00
 -- url     : https://prove2.me/theorems/577f4d2c-9ad6-5fda-94aa-c5db88cee199

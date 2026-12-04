@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_89.Thm_GlobalTheory_KeepInt_keepLat
 -- name    : GlobalTheory.KeepInt.keepLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:24:57.239563+00:00
 -- url     : https://prove2.me/theorems/4189197e-2205-51b1-9421-788befdc59c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_40.Thm_GlobalTheory_CechPic_exists_generating_secs_of_cls_eq
 -- name    : GlobalTheory.CechPic.exists_generating_secs_of_cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:35.943606+00:00
 -- url     : https://prove2.me/theorems/334095a1-57f2-533c-9534-69b80204e014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_83.Thm_GlobalTheory_RunWeightTest_gapZ_nonneg
 -- name    : GlobalTheory.RunWeightTest.gapZ_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:04.485576+00:00
 -- url     : https://prove2.me/theorems/ad835f95-fbcb-5af7-bad3-20482fab72c1

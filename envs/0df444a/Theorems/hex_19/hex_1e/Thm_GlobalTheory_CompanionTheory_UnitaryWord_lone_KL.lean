@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1e.Thm_GlobalTheory_CompanionTheory_UnitaryWord_lone_KL
 -- name    : GlobalTheory.CompanionTheory.UnitaryWord.lone_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:13.959185+00:00
 -- url     : https://prove2.me/theorems/191e1400-17ae-5c8f-b9b6-d53c725ed9ce

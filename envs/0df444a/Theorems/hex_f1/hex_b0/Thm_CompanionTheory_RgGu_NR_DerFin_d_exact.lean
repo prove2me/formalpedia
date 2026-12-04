@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b0.Thm_CompanionTheory_RgGu_NR_DerFin_d_exact
 -- name    : CompanionTheory.RgGu.NR.DerFin.d_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:51:19.645469+00:00
 -- url     : https://prove2.me/theorems/f1b0f079-7961-5226-a84d-6b09e55b0eeb

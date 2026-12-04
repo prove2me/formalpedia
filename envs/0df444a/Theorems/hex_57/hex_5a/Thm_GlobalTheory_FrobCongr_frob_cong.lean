@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5a.Thm_GlobalTheory_FrobCongr_frob_cong
 -- name    : GlobalTheory.FrobCongr.frob_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:55:32.198283+00:00
 -- url     : https://prove2.me/theorems/575a25c0-8f2e-5515-ad35-e1d329050799

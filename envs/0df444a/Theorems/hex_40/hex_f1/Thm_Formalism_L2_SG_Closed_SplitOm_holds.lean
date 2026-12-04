@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f1.Thm_Formalism_L2_SG_Closed_SplitOm_holds
 -- name    : Formalism.L2.SG.Closed.SplitOm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:51.006112+00:00
 -- url     : https://prove2.me/theorems/40f12317-2222-5318-9bdd-dfc773b033a3

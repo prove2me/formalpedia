@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a3.Thm_GlobalTheory_FockSecondSwap_rename_fockAct1
 -- name    : GlobalTheory.FockSecondSwap.rename_fockAct1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:38:17.765366+00:00
 -- url     : https://prove2.me/theorems/3ba30e7f-d292-5371-8360-5e117fedac44

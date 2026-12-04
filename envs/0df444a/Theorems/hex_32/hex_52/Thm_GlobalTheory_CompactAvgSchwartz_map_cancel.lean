@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_52.Thm_GlobalTheory_CompactAvgSchwartz_map_cancel
 -- name    : GlobalTheory.CompactAvgSchwartz.map_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:28.443477+00:00
 -- url     : https://prove2.me/theorems/3252f100-81fd-5d02-8827-068fd8c2a847

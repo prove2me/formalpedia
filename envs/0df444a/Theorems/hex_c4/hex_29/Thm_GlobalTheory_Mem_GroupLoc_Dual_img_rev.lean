@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_29.Thm_GlobalTheory_Mem_GroupLoc_Dual_img_rev
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.img_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:29.590922+00:00
 -- url     : https://prove2.me/theorems/c429339b-bfa3-56cf-a052-af49a82c304b

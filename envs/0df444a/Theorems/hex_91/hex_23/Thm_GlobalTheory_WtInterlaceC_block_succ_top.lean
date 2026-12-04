@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_23.Thm_GlobalTheory_WtInterlaceC_block_succ_top
 -- name    : GlobalTheory.WtInterlaceC.block_succ_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:42.642405+00:00
 -- url     : https://prove2.me/theorems/9123c18f-e3cd-5d08-a247-d836241b66ce

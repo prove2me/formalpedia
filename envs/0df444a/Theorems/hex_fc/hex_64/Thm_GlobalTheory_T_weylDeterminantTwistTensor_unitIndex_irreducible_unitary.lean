@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_64.Thm_GlobalTheory_T_weylDeterminantTwistTensor_unitIndex_irreducible_unitary
 -- name    : GlobalTheory.T.weylDeterminantTwistTensor_unitIndex_irreducible_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:15:25.856366+00:00
 -- url     : https://prove2.me/theorems/fc645241-ccf7-50a7-86ee-808980e05fdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_44.Thm_P2M_Formalism_L2_KerInert_RepFrame_frameHyp_of_local__b76786f027e2
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_frameHyp_of_local__b76786f027e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:44.784121+00:00
 -- url     : https://prove2.me/theorems/2044811a-e47e-5996-be0b-66a075d17bcd

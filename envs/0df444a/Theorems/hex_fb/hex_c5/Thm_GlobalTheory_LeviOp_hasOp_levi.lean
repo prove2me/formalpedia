@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c5.Thm_GlobalTheory_LeviOp_hasOp_levi
 -- name    : GlobalTheory.LeviOp.hasOp_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:23.038915+00:00
 -- url     : https://prove2.me/theorems/fbc58aff-538f-5854-be20-7b2736cc3855

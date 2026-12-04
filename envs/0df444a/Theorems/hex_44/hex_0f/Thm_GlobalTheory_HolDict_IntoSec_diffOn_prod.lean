@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0f.Thm_GlobalTheory_HolDict_IntoSec_diffOn_prod
 -- name    : GlobalTheory.HolDict.IntoSec.diffOn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:35:51.468313+00:00
 -- url     : https://prove2.me/theorems/440fe784-86c7-55f6-8e03-c0fc177dfa64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_58.Thm_GlobalTheory_CompanionTheory_LefPair_sigmaFinite_haar
 -- name    : GlobalTheory.CompanionTheory.LefPair.sigmaFinite_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:37:43.746053+00:00
 -- url     : https://prove2.me/theorems/9b587ba9-8985-591c-8238-8ff7c2263e99

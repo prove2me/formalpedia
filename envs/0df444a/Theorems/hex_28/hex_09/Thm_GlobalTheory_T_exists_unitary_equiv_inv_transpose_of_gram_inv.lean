@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_09.Thm_GlobalTheory_T_exists_unitary_equiv_inv_transpose_of_gram_inv
 -- name    : GlobalTheory.T.exists_unitary_equiv_inv_transpose_of_gram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:50:47.837255+00:00
 -- url     : https://prove2.me/theorems/2809036a-3f14-58ed-98db-ffa02ce34313

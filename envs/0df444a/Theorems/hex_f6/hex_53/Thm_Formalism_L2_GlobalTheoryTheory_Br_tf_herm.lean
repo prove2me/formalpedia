@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_53.Thm_Formalism_L2_GlobalTheoryTheory_Br_tf_herm
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.tf_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:00:02.189126+00:00
 -- url     : https://prove2.me/theorems/f65302a4-83ee-50fa-9000-2590003e3654

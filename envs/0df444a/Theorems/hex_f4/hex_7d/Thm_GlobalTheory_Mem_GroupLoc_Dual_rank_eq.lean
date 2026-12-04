@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7d.Thm_GlobalTheory_Mem_GroupLoc_Dual_rank_eq
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:15.916538+00:00
 -- url     : https://prove2.me/theorems/f47dae88-dc89-5de9-90ca-5b1a5a880be0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_37.Thm_CompanionTheory_Lime_BM_ampUnif
 -- name    : CompanionTheory.Lime.BM.ampUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:16:47.045933+00:00
 -- url     : https://prove2.me/theorems/d137dd28-e644-5c9d-95e5-6ecb6173b0cb

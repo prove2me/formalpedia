@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_78.Thm_GlobalTheory_T_box_function_action_bounded_matrix
 -- name    : GlobalTheory.T.box_function_action_bounded_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:51:31.09306+00:00
 -- url     : https://prove2.me/theorems/b478bf0a-00f2-5f6a-8ab4-3a1708c0c2de

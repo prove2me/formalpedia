@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b5.Thm_GlobalTheory_CompanionTheory_CyclicScalar_exists_isIrredSubrep
 -- name    : GlobalTheory.CompanionTheory.CyclicScalar.exists_isIrredSubrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:23:46.522143+00:00
 -- url     : https://prove2.me/theorems/9bb5efb2-74f2-5a67-a874-42c460995b86

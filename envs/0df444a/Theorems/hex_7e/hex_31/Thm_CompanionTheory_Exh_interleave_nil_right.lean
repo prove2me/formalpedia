@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_31.Thm_CompanionTheory_Exh_interleave_nil_right
 -- name    : CompanionTheory.Exh.interleave_nil_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:01.903031+00:00
 -- url     : https://prove2.me/theorems/7e31aa88-60cb-55a0-92b7-416869e05252

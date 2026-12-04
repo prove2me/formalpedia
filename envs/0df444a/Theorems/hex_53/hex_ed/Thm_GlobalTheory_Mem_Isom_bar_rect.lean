@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ed.Thm_GlobalTheory_Mem_Isom_bar_rect
 -- name    : GlobalTheory.Mem.Isom.bar_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:41:09.338779+00:00
 -- url     : https://prove2.me/theorems/53ed34be-cb79-51d5-a840-d733f03f9850

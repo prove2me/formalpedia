@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_de.Thm_GlobalTheory_GenMass_GlueLoc_span_mmfam
 -- name    : GlobalTheory.GenMass.GlueLoc.span_mmfam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:33:58.909112+00:00
 -- url     : https://prove2.me/theorems/55de6207-85a3-599a-b90e-fca7cfc38382

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1a.Thm_GlobalTheory_HolDict_frDoms_open_preconnected_stable
 -- name    : GlobalTheory.HolDict.frDoms_open_preconnected_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:57:32.70355+00:00
 -- url     : https://prove2.me/theorems/891a3e92-7e5f-5282-b289-d994c5cc8882

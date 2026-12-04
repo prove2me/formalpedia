@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_34.Thm_GlobalTheory_T_exists_oneParamSubgroup_transposeGram_lieAt
 -- name    : GlobalTheory.T.exists_oneParamSubgroup_transposeGram_lieAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:18:09.037531+00:00
 -- url     : https://prove2.me/theorems/f0347327-645d-580d-8b24-b895dd56d656

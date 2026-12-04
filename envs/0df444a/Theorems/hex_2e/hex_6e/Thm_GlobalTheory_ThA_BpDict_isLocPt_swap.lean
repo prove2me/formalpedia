@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6e.Thm_GlobalTheory_ThA_BpDict_isLocPt_swap
 -- name    : GlobalTheory.ThA.BpDict.isLocPt_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:56.40049+00:00
 -- url     : https://prove2.me/theorems/2e6e85ca-54fd-5b15-96f1-49e77172e750

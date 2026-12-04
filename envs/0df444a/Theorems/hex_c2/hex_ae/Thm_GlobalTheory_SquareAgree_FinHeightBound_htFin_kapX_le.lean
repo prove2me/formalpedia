@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ae.Thm_GlobalTheory_SquareAgree_FinHeightBound_htFin_kapX_le
 -- name    : GlobalTheory.SquareAgree.FinHeightBound.htFin_kapX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:48:07.620521+00:00
 -- url     : https://prove2.me/theorems/c2ae6def-6fed-57b3-a360-d93716b55f35

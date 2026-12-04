@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_IotaGraph_mem_graph_congr
 -- name    : GlobalTheory.IotaGraph.mem_graph_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:29.752324+00:00
 -- url     : https://prove2.me/theorems/b578a3f2-813d-5dbf-9b6e-76dead423f68

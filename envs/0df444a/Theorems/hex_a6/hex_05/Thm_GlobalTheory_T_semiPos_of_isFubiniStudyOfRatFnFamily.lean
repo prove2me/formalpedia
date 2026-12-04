@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_05.Thm_GlobalTheory_T_semiPos_of_isFubiniStudyOfRatFnFamily
 -- name    : GlobalTheory.T.semiPos_of_isFubiniStudyOfRatFnFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:15.526983+00:00
 -- url     : https://prove2.me/theorems/a60583d4-8f32-5067-b62f-c0de9040f790

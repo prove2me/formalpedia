@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_GlobalTheory_Jets_eigen_equation_generic
 -- name    : GlobalTheory.Jets.eigen_equation_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:46.446709+00:00
 -- url     : https://prove2.me/theorems/98c760d0-361a-518c-9d39-c50d67160451

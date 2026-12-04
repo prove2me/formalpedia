@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9c.Thm_GlobalTheory_CompanionTheory_RgFl_exists_op
 -- name    : GlobalTheory.CompanionTheory.RgFl.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:11:09.425697+00:00
 -- url     : https://prove2.me/theorems/8b9c1539-0d70-53c4-a382-dae68a8c5ba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_GlobalTheory_CompanionTheory_ReorderRev_rel_comp_perm
 -- name    : GlobalTheory.CompanionTheory.ReorderRev.rel_comp_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:02.146546+00:00
 -- url     : https://prove2.me/theorems/3eee7e97-4695-539b-9faf-2ed63614cbf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_locFinX_of
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.locFinX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:08.137622+00:00
 -- url     : https://prove2.me/theorems/9cb002a3-1349-567f-bd9e-876c0e479836

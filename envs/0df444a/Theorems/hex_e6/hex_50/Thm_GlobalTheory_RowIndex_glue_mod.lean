@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_50.Thm_GlobalTheory_RowIndex_glue_mod
 -- name    : GlobalTheory.RowIndex.glue_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:42:28.745302+00:00
 -- url     : https://prove2.me/theorems/e65024a7-778f-5dac-9667-56fed70b3086

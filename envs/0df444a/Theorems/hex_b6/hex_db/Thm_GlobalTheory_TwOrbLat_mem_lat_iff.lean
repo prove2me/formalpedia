@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_GlobalTheory_TwOrbLat_mem_lat_iff
 -- name    : GlobalTheory.TwOrbLat.mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:13.685532+00:00
 -- url     : https://prove2.me/theorems/b6dbbefc-82f5-5d91-a774-c4bd7e144286

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c6.Thm_GlobalTheory_T_thetaLiftChain_surjective_of_adjoint_nonvanishing
 -- name    : GlobalTheory.T.thetaLiftChain_surjective_of_adjoint_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:27:30.938047+00:00
 -- url     : https://prove2.me/theorems/48c6ef10-891c-5a0f-a2ee-4b8652bbee68

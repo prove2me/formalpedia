@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_87.Thm_MindUpload_HumanFlux_quadraticFeature_recoverableFromReferencedSubset_iff
 -- name    : MindUpload.HumanFlux.quadraticFeature_recoverableFromReferencedSubset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T19:05:27.49235+00:00
 -- url     : https://prove2.me/theorems/ba87329b-1fe8-5709-a0f4-79a3db05ce7e

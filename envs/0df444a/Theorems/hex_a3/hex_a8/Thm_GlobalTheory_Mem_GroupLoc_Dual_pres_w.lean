@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a8.Thm_GlobalTheory_Mem_GroupLoc_Dual_pres_w
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.pres_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:26:15.699715+00:00
 -- url     : https://prove2.me/theorems/a3a86541-8076-5382-a172-8dc581286648

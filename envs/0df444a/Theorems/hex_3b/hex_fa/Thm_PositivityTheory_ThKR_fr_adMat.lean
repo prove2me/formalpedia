@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fa.Thm_PositivityTheory_ThKR_fr_adMat
 -- name    : PositivityTheory.ThKR.fr_adMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:07.829973+00:00
 -- url     : https://prove2.me/theorems/3bfa4373-466e-5fb0-a54a-a54538d64bde

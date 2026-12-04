@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_06.Thm_GlobalTheory_T_weil_operator_right_intertwines_heisenberg_derivative
 -- name    : GlobalTheory.T.weil_operator_right_intertwines_heisenberg_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:03.243026+00:00
 -- url     : https://prove2.me/theorems/dd060772-006c-5129-ac30-d8ad23d1fe81

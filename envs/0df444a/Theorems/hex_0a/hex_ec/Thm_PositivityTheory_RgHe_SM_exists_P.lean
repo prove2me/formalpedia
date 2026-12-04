@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ec.Thm_PositivityTheory_RgHe_SM_exists_P
 -- name    : PositivityTheory.RgHe.SM.exists_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:26:55.547502+00:00
 -- url     : https://prove2.me/theorems/0aec47a0-3319-54ce-95e4-3abae0e4b412

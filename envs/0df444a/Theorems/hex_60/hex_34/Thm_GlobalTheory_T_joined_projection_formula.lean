@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_34.Thm_GlobalTheory_T_joined_projection_formula
 -- name    : GlobalTheory.T.joined_projection_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:38:49.60772+00:00
 -- url     : https://prove2.me/theorems/60344eb6-cae3-50a8-8a43-d02a99d6bdda

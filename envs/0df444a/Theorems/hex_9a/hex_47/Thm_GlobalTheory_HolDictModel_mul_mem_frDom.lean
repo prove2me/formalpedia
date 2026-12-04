@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_47.Thm_GlobalTheory_HolDictModel_mul_mem_frDom
 -- name    : GlobalTheory.HolDictModel.mul_mem_frDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:54.745881+00:00
 -- url     : https://prove2.me/theorems/9a4765ee-053c-5db8-b88f-984f8c13e658

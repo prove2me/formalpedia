@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ea.Thm_PositivityTheory_ThKF_W_pureA_schrInf
 -- name    : PositivityTheory.ThKF.W.pureA_schrInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:44:42.49708+00:00
 -- url     : https://prove2.me/theorems/08ea9ff5-cc6a-58b6-84c1-7c637ab7ea84

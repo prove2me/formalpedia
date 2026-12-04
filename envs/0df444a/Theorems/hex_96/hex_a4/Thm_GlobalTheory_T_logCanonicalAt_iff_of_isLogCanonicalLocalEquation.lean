@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a4.Thm_GlobalTheory_T_logCanonicalAt_iff_of_isLogCanonicalLocalEquation
 -- name    : GlobalTheory.T.logCanonicalAt_iff_of_isLogCanonicalLocalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:01.51854+00:00
 -- url     : https://prove2.me/theorems/96a4af63-8012-510d-8535-b7dc913112d7

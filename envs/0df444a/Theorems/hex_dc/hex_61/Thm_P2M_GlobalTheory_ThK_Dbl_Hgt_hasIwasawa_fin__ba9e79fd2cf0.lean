@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_61.Thm_P2M_GlobalTheory_ThK_Dbl_Hgt_hasIwasawa_fin__ba9e79fd2cf0
 -- name    : P2M_GlobalTheory_ThK_Dbl_Hgt_hasIwasawa_fin__ba9e79fd2cf0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:16.986003+00:00
 -- url     : https://prove2.me/theorems/dc610b9e-177c-5397-8756-693d01e5a66f

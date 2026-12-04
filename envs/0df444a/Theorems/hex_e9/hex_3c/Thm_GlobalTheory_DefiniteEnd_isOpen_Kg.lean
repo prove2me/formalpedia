@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3c.Thm_GlobalTheory_DefiniteEnd_isOpen_Kg
 -- name    : GlobalTheory.DefiniteEnd.isOpen_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:07.924822+00:00
 -- url     : https://prove2.me/theorems/e93cd6b8-7ad5-5ea4-99ca-64c84fb7ae9d

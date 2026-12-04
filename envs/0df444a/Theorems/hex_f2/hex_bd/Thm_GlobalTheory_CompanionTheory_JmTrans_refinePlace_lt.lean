@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bd.Thm_GlobalTheory_CompanionTheory_JmTrans_refinePlace_lt
 -- name    : GlobalTheory.CompanionTheory.JmTrans.refinePlace_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:05:27.525855+00:00
 -- url     : https://prove2.me/theorems/f2bd21ba-6ceb-534b-81e3-4b22d8968f5f

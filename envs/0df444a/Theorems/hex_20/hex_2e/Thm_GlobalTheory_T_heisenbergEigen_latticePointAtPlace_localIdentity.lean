@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_T_heisenbergEigen_latticePointAtPlace_localIdentity
 -- name    : GlobalTheory.T.heisenbergEigen_latticePointAtPlace_localIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:27:41.743289+00:00
 -- url     : https://prove2.me/theorems/202e7664-a0cd-5437-b315-de7be63e9556

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6d.Thm_GlobalTheory_Core_Rk_World0_of_forall_world
 -- name    : GlobalTheory.Core.Rk.World0.of_forall_world
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:35:11.845843+00:00
 -- url     : https://prove2.me/theorems/0c6dc880-c7f3-5c79-ba78-a9ad8e1f73f2

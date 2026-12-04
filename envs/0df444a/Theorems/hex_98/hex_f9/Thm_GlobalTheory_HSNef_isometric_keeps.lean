@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f9.Thm_GlobalTheory_HSNef_isometric_keeps
 -- name    : GlobalTheory.HSNef.isometric_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:54.58277+00:00
 -- url     : https://prove2.me/theorems/98f9ca7a-eef3-5628-bec0-afdfe0668391

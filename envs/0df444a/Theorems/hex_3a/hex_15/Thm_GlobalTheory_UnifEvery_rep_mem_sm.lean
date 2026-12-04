@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_15.Thm_GlobalTheory_UnifEvery_rep_mem_sm
 -- name    : GlobalTheory.UnifEvery.rep_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:35.514654+00:00
 -- url     : https://prove2.me/theorems/3a159154-9bca-5dff-9b09-49a4db49ca9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c7.Thm_GlobalTheory_Per_FJConv_continuous_theta
 -- name    : GlobalTheory.Per.FJConv.continuous_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:32:48.705758+00:00
 -- url     : https://prove2.me/theorems/4ac70fd2-16ff-5332-935c-7959089bd82e

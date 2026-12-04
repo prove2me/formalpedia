@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9c.Thm_GlobalTheory_HeisDense_approx_periodic
 -- name    : GlobalTheory.HeisDense.approx_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:01.259412+00:00
 -- url     : https://prove2.me/theorems/e09cbc59-d2a0-50e6-8adc-077556b5990b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6c.Thm_GlobalTheory_HolRead_Holo_differentiableOn_of_killed
 -- name    : GlobalTheory.HolRead.Holo.differentiableOn_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:01.715507+00:00
 -- url     : https://prove2.me/theorems/fa6c38ed-2947-582e-85ff-3e89379c5a2e

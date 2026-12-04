@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c1.Thm_GlobalTheory_CompanionTheory_ThTot_EucT_eucTotal
 -- name    : GlobalTheory.CompanionTheory.ThTot.EucT.eucTotal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:19:58.804982+00:00
 -- url     : https://prove2.me/theorems/0ac1ab69-4a71-5ca5-8df6-27e1e3028640

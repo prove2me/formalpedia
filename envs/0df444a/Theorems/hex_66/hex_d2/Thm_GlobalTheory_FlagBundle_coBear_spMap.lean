@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d2.Thm_GlobalTheory_FlagBundle_coBear_spMap
 -- name    : GlobalTheory.FlagBundle.coBear_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:00:47.559829+00:00
 -- url     : https://prove2.me/theorems/66d292d9-0c01-5378-be9d-4288ef6faaac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_GlobalTheory_Core_Rk_Seesaw_seesaw_fubini
 -- name    : GlobalTheory.Core.Rk.Seesaw.seesaw_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:36:03.695489+00:00
 -- url     : https://prove2.me/theorems/e246a239-8cb5-5b44-aa4d-e5ead260e56c

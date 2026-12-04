@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8f.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_exists_rat
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:30.457824+00:00
 -- url     : https://prove2.me/theorems/358f6c99-42c5-5f8a-862c-818e64cab526

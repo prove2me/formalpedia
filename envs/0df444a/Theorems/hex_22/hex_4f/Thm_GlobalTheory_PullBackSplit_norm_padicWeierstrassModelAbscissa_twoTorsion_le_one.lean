@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4f.Thm_GlobalTheory_PullBackSplit_norm_padicWeierstrassModelAbscissa_twoTorsion_le_one
 -- name    : GlobalTheory.PullBackSplit.norm_padicWeierstrassModelAbscissa_twoTorsion_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:32:34.437836+00:00
 -- url     : https://prove2.me/theorems/224ff73b-e04b-53f1-97b7-0405381117e8

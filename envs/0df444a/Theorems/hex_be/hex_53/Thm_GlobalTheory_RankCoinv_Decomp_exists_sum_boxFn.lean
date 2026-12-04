@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_53.Thm_GlobalTheory_RankCoinv_Decomp_exists_sum_boxFn
 -- name    : GlobalTheory.RankCoinv.Decomp.exists_sum_boxFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:12:28.182946+00:00
 -- url     : https://prove2.me/theorems/be53326f-1be4-5e42-b4eb-53fba2519944

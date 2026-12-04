@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9e.Thm_GlobalTheory_BotPairSmall_cvec_conj_mem_TT
 -- name    : GlobalTheory.BotPairSmall.cvec_conj_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:22:40.616635+00:00
 -- url     : https://prove2.me/theorems/de9e61bf-1559-56a6-9ab0-a85775c94448

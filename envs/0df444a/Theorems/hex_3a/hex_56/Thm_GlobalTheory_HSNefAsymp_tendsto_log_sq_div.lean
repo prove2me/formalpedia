@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_56.Thm_GlobalTheory_HSNefAsymp_tendsto_log_sq_div
 -- name    : GlobalTheory.HSNefAsymp.tendsto_log_sq_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:54:53.643585+00:00
 -- url     : https://prove2.me/theorems/3a56d4c1-5d40-57b0-8453-1ff523d6d202

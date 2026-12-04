@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9f.Thm_P2M_GlobalTheory_SeeConjGroup_Bwd_rank_Y__7dd679fabb41
 -- name    : P2M_GlobalTheory_SeeConjGroup_Bwd_rank_Y__7dd679fabb41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:07.256064+00:00
 -- url     : https://prove2.me/theorems/f89f7638-16e3-57fe-95b6-67b0af473078

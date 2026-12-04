@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_92.Thm_GlobalTheory_GalHyps_Model_isLAdicCharOf_unique
 -- name    : GlobalTheory.GalHyps.Model.isLAdicCharOf_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:00.623825+00:00
 -- url     : https://prove2.me/theorems/3392c10c-96c5-5285-9f97-a55ed6bbc564

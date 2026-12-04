@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3e.Thm_GlobalTheory_ExpFrame_Inhab_twoFrame_ok
 -- name    : GlobalTheory.ExpFrame.Inhab.twoFrame_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:43.567203+00:00
 -- url     : https://prove2.me/theorems/2b3e0c4b-92b5-5ca6-a974-1c90838393a6

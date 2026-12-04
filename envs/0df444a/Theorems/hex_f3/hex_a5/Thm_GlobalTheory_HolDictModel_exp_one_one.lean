@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a5.Thm_GlobalTheory_HolDictModel_exp_one_one
 -- name    : GlobalTheory.HolDictModel.exp_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:45.856762+00:00
 -- url     : https://prove2.me/theorems/f3a5784f-f42f-56b6-93d3-9633988c5183

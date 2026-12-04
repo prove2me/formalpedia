@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5e.Thm_GlobalTheory_Mem_GroupLoc_Dual_sig_mem
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.sig_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:28:00.649457+00:00
 -- url     : https://prove2.me/theorems/ac5e4c68-c7bd-5c54-b6a4-bd942a8dbd92

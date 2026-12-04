@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bf.Thm_GlobalTheory_Mem_Col2_cosetIn_mv_up
 -- name    : GlobalTheory.Mem.Col2.cosetIn_mv_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:41:17.035195+00:00
 -- url     : https://prove2.me/theorems/0cbf7756-aa7a-5b2e-ae0c-67081abf3d88

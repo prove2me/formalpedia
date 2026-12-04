@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1d.Thm_GlobalTheory_ShortMove_trivAt_of_dvd
 -- name    : GlobalTheory.ShortMove.trivAt_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:30.359384+00:00
 -- url     : https://prove2.me/theorems/e21d59bb-3035-5c94-b91b-e3aec4baa033

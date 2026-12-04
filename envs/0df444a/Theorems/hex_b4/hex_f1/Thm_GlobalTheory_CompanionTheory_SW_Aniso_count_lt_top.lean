@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f1.Thm_GlobalTheory_CompanionTheory_SW_Aniso_count_lt_top
 -- name    : GlobalTheory.CompanionTheory.SW.Aniso.count_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T20:04:22.195876+00:00
 -- url     : https://prove2.me/theorems/b4f184b5-2d99-5c74-af09-cfe7e97a0d69

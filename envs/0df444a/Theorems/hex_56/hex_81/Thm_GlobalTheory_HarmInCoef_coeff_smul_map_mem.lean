@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_81.Thm_GlobalTheory_HarmInCoef_coeff_smul_map_mem
 -- name    : GlobalTheory.HarmInCoef.coeff_smul_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:25.917512+00:00
 -- url     : https://prove2.me/theorems/56816a23-a306-50c6-ac5b-9996394e7a99

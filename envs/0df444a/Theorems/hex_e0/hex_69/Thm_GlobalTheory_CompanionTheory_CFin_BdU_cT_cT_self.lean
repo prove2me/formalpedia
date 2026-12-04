@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_69.Thm_GlobalTheory_CompanionTheory_CFin_BdU_cT_cT_self
 -- name    : GlobalTheory.CompanionTheory.CFin.BdU.cT_cT_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:19.685999+00:00
 -- url     : https://prove2.me/theorems/e069b82a-1f57-5358-b1ab-1f71853a7e3c

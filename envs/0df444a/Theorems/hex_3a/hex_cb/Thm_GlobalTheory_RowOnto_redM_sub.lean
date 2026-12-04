@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cb.Thm_GlobalTheory_RowOnto_redM_sub
 -- name    : GlobalTheory.RowOnto.redM_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:35.413484+00:00
 -- url     : https://prove2.me/theorems/3acb4de2-732b-552d-a49b-65d4a3e0ef6c

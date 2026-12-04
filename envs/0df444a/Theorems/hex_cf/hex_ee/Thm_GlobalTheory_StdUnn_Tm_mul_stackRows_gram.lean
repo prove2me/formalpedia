@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ee.Thm_GlobalTheory_StdUnn_Tm_mul_stackRows_gram
 -- name    : GlobalTheory.StdUnn.Tm_mul_stackRows_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:16.708267+00:00
 -- url     : https://prove2.me/theorems/cfeeab48-4b4b-5320-82f9-28a293c9d52f

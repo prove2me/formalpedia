@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_GlobalTheory_CompanionTheory_OrbitCount_wt_invariant
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.wt_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:45.517092+00:00
 -- url     : https://prove2.me/theorems/40812404-b5bd-5300-ae8d-ca187bf725ef

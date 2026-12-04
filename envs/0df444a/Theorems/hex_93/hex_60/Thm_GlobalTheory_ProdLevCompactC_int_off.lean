@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_60.Thm_GlobalTheory_ProdLevCompactC_int_off
 -- name    : GlobalTheory.ProdLevCompactC.int_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:16.587016+00:00
 -- url     : https://prove2.me/theorems/9360419f-d309-503c-badd-922108b3c6ad

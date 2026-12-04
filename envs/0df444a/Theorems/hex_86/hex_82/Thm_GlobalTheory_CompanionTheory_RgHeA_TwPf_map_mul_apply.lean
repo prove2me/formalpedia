@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_82.Thm_GlobalTheory_CompanionTheory_RgHeA_TwPf_map_mul_apply
 -- name    : GlobalTheory.CompanionTheory.RgHeA.TwPf.map_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:20.294205+00:00
 -- url     : https://prove2.me/theorems/868224b4-d692-53cc-9c6c-aba38dda7b0e

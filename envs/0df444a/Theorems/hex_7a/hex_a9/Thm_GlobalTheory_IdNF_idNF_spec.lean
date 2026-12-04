@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_GlobalTheory_IdNF_idNF_spec
 -- name    : GlobalTheory.IdNF.idNF_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:05.421875+00:00
 -- url     : https://prove2.me/theorems/7aa9c012-f799-5673-8ed5-73246fe2bdcf

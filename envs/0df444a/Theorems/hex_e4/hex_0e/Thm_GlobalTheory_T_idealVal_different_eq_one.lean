@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0e.Thm_GlobalTheory_T_idealVal_different_eq_one
 -- name    : GlobalTheory.T.idealVal_different_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:35:26.966481+00:00
 -- url     : https://prove2.me/theorems/e40e9e82-ed40-5051-b03a-d719bfa8224c

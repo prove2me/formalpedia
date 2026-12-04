@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ed.Thm_GroundTheory_PAdicHodge_WABridge_radA_lt_radTwo
 -- name    : GroundTheory.PAdicHodge.WABridge.radA_lt_radTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:27.117454+00:00
 -- url     : https://prove2.me/theorems/2bedd40b-1bfd-52e7-9143-c59ce11b50ab

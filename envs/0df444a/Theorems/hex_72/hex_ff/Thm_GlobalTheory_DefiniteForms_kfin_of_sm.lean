@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_DefiniteForms_kfin_of_sm
 -- name    : GlobalTheory.DefiniteForms.kfin_of_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:10.628439+00:00
 -- url     : https://prove2.me/theorems/72ffab6a-84c4-5951-96e7-a4d0444492bc

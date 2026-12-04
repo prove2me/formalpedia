@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_48.Thm_GlobalTheory_InvolutionTraceUnit_exists_trace_unit
 -- name    : GlobalTheory.InvolutionTraceUnit.exists_trace_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:19.050402+00:00
 -- url     : https://prove2.me/theorems/0948ccf4-ee63-578e-8398-c98f93e9ce52

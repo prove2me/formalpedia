@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_aa.Thm_GlobalTheory_CompanionTheory_ContraProd_contra_piTensor_rep
 -- name    : GlobalTheory.CompanionTheory.ContraProd.contra_piTensor_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:33:33.659615+00:00
 -- url     : https://prove2.me/theorems/dfaa7954-9542-5547-8ccb-cc3f7debda98

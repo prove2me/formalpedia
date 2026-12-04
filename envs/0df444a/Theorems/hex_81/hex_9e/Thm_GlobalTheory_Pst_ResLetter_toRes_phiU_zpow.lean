@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9e.Thm_GlobalTheory_Pst_ResLetter_toRes_phiU_zpow
 -- name    : GlobalTheory.Pst.ResLetter.toRes_phiU_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:03:56.172577+00:00
 -- url     : https://prove2.me/theorems/819ef659-537f-559c-9f63-77de4448d485

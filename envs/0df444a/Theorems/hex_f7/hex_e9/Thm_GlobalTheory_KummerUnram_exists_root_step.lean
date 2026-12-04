@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e9.Thm_GlobalTheory_KummerUnram_exists_root_step
 -- name    : GlobalTheory.KummerUnram.exists_root_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:54.303321+00:00
 -- url     : https://prove2.me/theorems/f7e93022-f082-5522-89a4-c66b22704fdd

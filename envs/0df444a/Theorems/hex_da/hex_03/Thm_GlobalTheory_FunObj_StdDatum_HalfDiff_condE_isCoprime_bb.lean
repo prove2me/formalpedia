@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_03.Thm_GlobalTheory_FunObj_StdDatum_HalfDiff_condE_isCoprime_bb
 -- name    : GlobalTheory.FunObj.StdDatum.HalfDiff.condE_isCoprime_bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:08:51.348392+00:00
 -- url     : https://prove2.me/theorems/da03db77-cc92-5a4e-8523-9a8967dca859

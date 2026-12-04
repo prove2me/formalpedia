@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_T_indicator_smallCoset_half_isSchwartzBruhat
 -- name    : GlobalTheory.T.indicator_smallCoset_half_isSchwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:45:52.28091+00:00
 -- url     : https://prove2.me/theorems/610861a7-3a1c-537c-a89c-51da7475babb

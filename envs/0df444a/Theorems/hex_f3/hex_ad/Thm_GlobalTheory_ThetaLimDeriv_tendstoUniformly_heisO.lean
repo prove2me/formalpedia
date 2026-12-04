@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ad.Thm_GlobalTheory_ThetaLimDeriv_tendstoUniformly_heisO
 -- name    : GlobalTheory.ThetaLimDeriv.tendstoUniformly_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:11:37.301609+00:00
 -- url     : https://prove2.me/theorems/f3ad6490-2a6b-52ba-aaf1-3d59f03859ea

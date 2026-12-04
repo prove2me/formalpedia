@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ae.Thm_GlobalTheory_BCT_InertChar_valued_eq_exp_ordL
 -- name    : GlobalTheory.BCT.InertChar.valued_eq_exp_ordL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:32.246702+00:00
 -- url     : https://prove2.me/theorems/72aed866-abca-5e4b-a57d-4cc2ae595ffe

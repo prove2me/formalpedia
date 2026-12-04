@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_56.Thm_GlobalTheory_SWQ_FinAnnih_Bd_zero_right
 -- name    : GlobalTheory.SWQ.FinAnnih.Bd_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:26.742077+00:00
 -- url     : https://prove2.me/theorems/9f56766d-9165-5764-a0c1-c19b2068e633

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_07.Thm_GlobalTheory_CompanionTheory_SliceFubini_quotIntegral_prod
 -- name    : GlobalTheory.CompanionTheory.SliceFubini.quotIntegral_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:53:50.788598+00:00
 -- url     : https://prove2.me/theorems/ee070ad0-529e-5c71-87ff-e25dc7bf6fed

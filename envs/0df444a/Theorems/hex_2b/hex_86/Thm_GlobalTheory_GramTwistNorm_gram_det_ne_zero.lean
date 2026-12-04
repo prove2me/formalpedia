@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_86.Thm_GlobalTheory_GramTwistNorm_gram_det_ne_zero
 -- name    : GlobalTheory.GramTwistNorm.gram_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:13.246842+00:00
 -- url     : https://prove2.me/theorems/2b863ce1-df41-52fc-99c8-e4e944704333

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_96.Thm_GlobalTheory_FockDensity_hasDerivAt_line
 -- name    : GlobalTheory.FockDensity.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:32:05.167829+00:00
 -- url     : https://prove2.me/theorems/f996108e-d55e-589a-a67d-2b5dffc80b92

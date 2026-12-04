@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a2.Thm_GlobalTheory_LatCongImage_exists_nat_mul_mem_family
 -- name    : GlobalTheory.LatCongImage.exists_nat_mul_mem_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:07:31.171212+00:00
 -- url     : https://prove2.me/theorems/e8a27da4-0205-5129-b2c6-f9efee39f60e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_GlobalTheory_Mem_Col2_TwAtStd_diaPt_deco
 -- name    : GlobalTheory.Mem.Col2.TwAtStd.diaPt_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:18.406143+00:00
 -- url     : https://prove2.me/theorems/b3785d99-d09d-59f7-91aa-193ff592cd8e

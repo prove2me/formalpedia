@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7c.Thm_GlobalTheory_T_div_pow_mem_sections_of_mul_pow_mem_twisted
 -- name    : GlobalTheory.T.div_pow_mem_sections_of_mul_pow_mem_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:01.493628+00:00
 -- url     : https://prove2.me/theorems/c37c828c-924f-5c0a-b93a-923ec03df1a1

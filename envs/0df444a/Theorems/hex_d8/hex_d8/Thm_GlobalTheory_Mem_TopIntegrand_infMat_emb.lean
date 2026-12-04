@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d8.Thm_GlobalTheory_Mem_TopIntegrand_infMat_emb
 -- name    : GlobalTheory.Mem.TopIntegrand.infMat_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:14.866905+00:00
 -- url     : https://prove2.me/theorems/d8d8c204-27d3-5c78-a42b-1bffcecf77eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fc.Thm_GlobalTheory_DivPtLocal_exists_isIotaAt
 -- name    : GlobalTheory.DivPtLocal.exists_isIotaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:55.586091+00:00
 -- url     : https://prove2.me/theorems/56fcecd1-2473-5f24-9286-7b6e801ce9ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e5.Thm_GlobalTheory_Pst_ResLetter_toRes_weilD
 -- name    : GlobalTheory.Pst.ResLetter.toRes_weilD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:07.488325+00:00
 -- url     : https://prove2.me/theorems/b2e5ee29-3496-58ab-b367-6960c5274e62

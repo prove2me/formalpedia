@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_37.Thm_GlobalTheory_HolDict_TransvGroup_exists_skew
 -- name    : GlobalTheory.HolDict.TransvGroup.exists_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:03:38.474446+00:00
 -- url     : https://prove2.me/theorems/e837061d-b7b0-57a2-b723-31724d375f14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_12.Thm_GlobalTheory_T_fockActions_lie_rationalWeights_commute
 -- name    : GlobalTheory.T.fockActions_lie_rationalWeights_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:18:30.30695+00:00
 -- url     : https://prove2.me/theorems/ad1284b1-b58b-5cde-b0b1-9fd9d570e3de

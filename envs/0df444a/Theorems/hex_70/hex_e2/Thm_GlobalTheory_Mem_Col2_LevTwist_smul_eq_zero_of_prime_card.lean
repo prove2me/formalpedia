@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e2.Thm_GlobalTheory_Mem_Col2_LevTwist_smul_eq_zero_of_prime_card
 -- name    : GlobalTheory.Mem.Col2.LevTwist.smul_eq_zero_of_prime_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:43.308709+00:00
 -- url     : https://prove2.me/theorems/70e261a0-01e7-53fc-a275-f8b8c65a93d4

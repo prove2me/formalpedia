@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_33.Thm_GlobalTheory_RankCoinv_boxFn_unip_row_sub_mem_twistSpan
 -- name    : GlobalTheory.RankCoinv.boxFn_unip_row_sub_mem_twistSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:14:42.71362+00:00
 -- url     : https://prove2.me/theorems/7333830d-b8c7-501b-ad71-36cbda0784f0

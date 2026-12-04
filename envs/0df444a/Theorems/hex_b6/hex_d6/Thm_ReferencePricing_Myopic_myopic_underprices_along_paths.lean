@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d6.Thm_ReferencePricing_Myopic_myopic_underprices_along_paths
 -- name    : ReferencePricing.Myopic.myopic_underprices_along_paths
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T09:47:43.032164+00:00
 -- url     : https://prove2.me/theorems/b6d6e097-d701-4fe2-bc08-52b9dce2b6d4

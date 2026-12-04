@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_62.Thm_GlobalTheory_T_hermitianDoubleCoset_mass_le_and_finite
 -- name    : GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:13:20.607354+00:00
 -- url     : https://prove2.me/theorems/1362af1d-5922-4a01-b26c-0723ead9d237

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_73.Thm_GlobalTheory_CompanionTheory_GoodHerm_isCompact_Rv
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.isCompact_Rv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:36.010974+00:00
 -- url     : https://prove2.me/theorems/d1735d51-4031-5863-b4cc-0a7622359614

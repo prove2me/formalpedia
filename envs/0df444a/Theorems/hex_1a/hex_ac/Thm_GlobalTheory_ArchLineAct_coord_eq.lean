@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ac.Thm_GlobalTheory_ArchLineAct_coord_eq
 -- name    : GlobalTheory.ArchLineAct.coord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:10.916151+00:00
 -- url     : https://prove2.me/theorems/1aac9a03-b75c-5523-a2fc-9d40e2abe038

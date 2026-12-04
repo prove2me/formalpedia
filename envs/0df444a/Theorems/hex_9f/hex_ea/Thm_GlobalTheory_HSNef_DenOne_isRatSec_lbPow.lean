@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ea.Thm_GlobalTheory_HSNef_DenOne_isRatSec_lbPow
 -- name    : GlobalTheory.HSNef.DenOne.isRatSec_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:08.967376+00:00
 -- url     : https://prove2.me/theorems/9feae645-f1d1-5e05-bfdb-bd5538a274ba

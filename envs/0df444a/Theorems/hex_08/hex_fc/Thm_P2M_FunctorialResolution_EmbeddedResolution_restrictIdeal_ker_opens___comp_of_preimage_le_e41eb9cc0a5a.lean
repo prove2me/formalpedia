@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fc.Thm_P2M_FunctorialResolution_EmbeddedResolution_restrictIdeal_ker_opens___comp_of_preimage_le_e41eb9cc0a5a
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_restrictIdeal_ker_opens___comp_of_preimage_le_e41eb9cc0a5a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:20.510599+00:00
 -- url     : https://prove2.me/theorems/08fcfb08-e3d8-5092-acd9-4e2faad824b0

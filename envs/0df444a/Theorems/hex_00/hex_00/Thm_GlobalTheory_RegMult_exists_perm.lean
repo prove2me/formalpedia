@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_00.Thm_GlobalTheory_RegMult_exists_perm
 -- name    : GlobalTheory.RegMult.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:54.509343+00:00
 -- url     : https://prove2.me/theorems/00004120-e9b4-5fbd-a0a6-4ed935138886

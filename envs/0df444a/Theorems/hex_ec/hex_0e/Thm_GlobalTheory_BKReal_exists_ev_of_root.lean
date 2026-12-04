@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0e.Thm_GlobalTheory_BKReal_exists_ev_of_root
 -- name    : GlobalTheory.BKReal.exists_ev_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:20.050453+00:00
 -- url     : https://prove2.me/theorems/ec0e7626-2c67-5319-9331-dd4b4e42c424

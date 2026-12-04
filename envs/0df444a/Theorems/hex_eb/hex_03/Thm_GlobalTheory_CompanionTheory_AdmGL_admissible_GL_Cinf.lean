@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_03.Thm_GlobalTheory_CompanionTheory_AdmGL_admissible_GL_Cinf
 -- name    : GlobalTheory.CompanionTheory.AdmGL.admissible_GL_Cinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:36:49.125106+00:00
 -- url     : https://prove2.me/theorems/eb032be0-7ed8-55d3-b9a5-752d809caeb3

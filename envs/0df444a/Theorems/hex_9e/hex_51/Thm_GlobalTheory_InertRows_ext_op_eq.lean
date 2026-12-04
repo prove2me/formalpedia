@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_GlobalTheory_InertRows_ext_op_eq
 -- name    : GlobalTheory.InertRows.ext_op_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:59:31.894713+00:00
 -- url     : https://prove2.me/theorems/9e5190de-d25c-5197-b961-eac5446a5fa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_GlobalTheory_DefectShare_mass_defect_order_le
 -- name    : GlobalTheory.DefectShare.mass_defect_order_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:45:38.302138+00:00
 -- url     : https://prove2.me/theorems/1e31df5e-5bd2-55d2-ae09-f0e1d3c15bb9

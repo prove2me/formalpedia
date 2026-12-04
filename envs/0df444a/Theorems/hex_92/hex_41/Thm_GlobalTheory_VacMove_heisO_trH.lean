@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_41.Thm_GlobalTheory_VacMove_heisO_trH
 -- name    : GlobalTheory.VacMove.heisO_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:53:38.919395+00:00
 -- url     : https://prove2.me/theorems/9241b42c-1562-5143-84bf-b52b03541b39

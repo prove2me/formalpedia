@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5a.Thm_ManIAL_eq_3_31
 -- name    : ManIAL.eq_3_31
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:12:58.640984+00:00
 -- url     : https://prove2.me/theorems/2f5af21d-c8be-4b38-b9b2-1c980105c4d8

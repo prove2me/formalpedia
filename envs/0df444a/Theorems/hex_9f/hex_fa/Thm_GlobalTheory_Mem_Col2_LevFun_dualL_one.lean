@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fa.Thm_GlobalTheory_Mem_Col2_LevFun_dualL_one
 -- name    : GlobalTheory.Mem.Col2.LevFun.dualL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:16.037637+00:00
 -- url     : https://prove2.me/theorems/9ffabd0e-3c4f-52d7-9802-6e7dd07e87dd

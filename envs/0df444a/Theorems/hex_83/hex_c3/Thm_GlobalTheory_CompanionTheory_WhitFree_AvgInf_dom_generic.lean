@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c3.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_dom_generic
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.dom_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:18:07.816845+00:00
 -- url     : https://prove2.me/theorems/83c314b4-5f8d-5e82-938e-32da42a6a4dd

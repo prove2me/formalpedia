@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ae.Thm_PositivityTheory_jumpWindows_WeilJacquetShalikaLaw_sd_eq
 -- name    : PositivityTheory.jumpWindows.WeilJacquetShalikaLaw.sd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:37.831869+00:00
 -- url     : https://prove2.me/theorems/7baeeaba-10bf-5f52-a58e-d74d559c51e4

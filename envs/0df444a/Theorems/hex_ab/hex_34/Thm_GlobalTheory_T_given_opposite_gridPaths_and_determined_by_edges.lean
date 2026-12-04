@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_34.Thm_GlobalTheory_T_given_opposite_gridPaths_and_determined_by_edges
 -- name    : GlobalTheory.T.given_opposite_gridPaths_and_determined_by_edges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:20:54.923484+00:00
 -- url     : https://prove2.me/theorems/ab34590d-24c2-5898-83dd-5b5cb0543301

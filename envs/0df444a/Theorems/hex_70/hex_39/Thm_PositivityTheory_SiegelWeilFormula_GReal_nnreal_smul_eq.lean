@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_39.Thm_PositivityTheory_SiegelWeilFormula_GReal_nnreal_smul_eq
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.nnreal_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:08.073389+00:00
 -- url     : https://prove2.me/theorems/7039e45d-41a9-5ab5-8d1f-a753c7bbf530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_46.Thm_GlobalTheory_UnitaryTriSplit_idemSet_mul_self
 -- name    : GlobalTheory.UnitaryTriSplit.idemSet_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:29:36.627598+00:00
 -- url     : https://prove2.me/theorems/df4644d9-f744-5682-84c8-7a90d1d1daa6

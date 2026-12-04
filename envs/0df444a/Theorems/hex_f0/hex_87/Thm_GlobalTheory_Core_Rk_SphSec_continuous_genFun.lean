@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_87.Thm_GlobalTheory_Core_Rk_SphSec_continuous_genFun
 -- name    : GlobalTheory.Core.Rk.SphSec.continuous_genFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:37:05.355125+00:00
 -- url     : https://prove2.me/theorems/f0874913-df98-5437-a0b7-0ced3d469943

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e9.Thm_GlobalTheory_LiftIdeal_conjI_liftI
 -- name    : GlobalTheory.LiftIdeal.conjI_liftI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:25:14.485476+00:00
 -- url     : https://prove2.me/theorems/7be9058f-0ce0-55ec-857c-499a38fb17f7

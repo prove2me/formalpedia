@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b2.Thm_GlobalTheory_FunObjModel_isAt_unique
 -- name    : GlobalTheory.FunObjModel.isAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:28:43.325361+00:00
 -- url     : https://prove2.me/theorems/03b2a299-c79e-5063-b0a1-ceefe00538fe

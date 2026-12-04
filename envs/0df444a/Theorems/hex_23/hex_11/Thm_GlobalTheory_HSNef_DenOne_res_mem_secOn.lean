@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_11.Thm_GlobalTheory_HSNef_DenOne_res_mem_secOn
 -- name    : GlobalTheory.HSNef.DenOne.res_mem_secOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:45.717904+00:00
 -- url     : https://prove2.me/theorems/2311147f-848a-5201-8dab-6d2f2f016691

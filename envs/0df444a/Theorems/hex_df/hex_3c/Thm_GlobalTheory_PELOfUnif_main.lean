@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3c.Thm_GlobalTheory_PELOfUnif_main
 -- name    : GlobalTheory.PELOfUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:18:13.616986+00:00
 -- url     : https://prove2.me/theorems/df3caa26-43f5-5de5-9be5-c3f79c27015b

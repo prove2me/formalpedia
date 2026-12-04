@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_10.Thm_GlobalTheory_Core_Rk_FockBox_heisO_delta
 -- name    : GlobalTheory.Core.Rk.FockBox.heisO_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:35:33.092762+00:00
 -- url     : https://prove2.me/theorems/b2105bae-cada-5279-8b4c-581872551f73

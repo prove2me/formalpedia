@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4e.Thm_GlobalTheory_WachRoots_exists_perm_of_map_eq
 -- name    : GlobalTheory.WachRoots.exists_perm_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:25.909948+00:00
 -- url     : https://prove2.me/theorems/ba4e9f5f-d580-5b72-a0ca-a32fcba03687

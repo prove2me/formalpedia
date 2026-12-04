@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ff.Thm_GlobalTheory_GoodThetaBound_scalar_cases
 -- name    : GlobalTheory.GoodThetaBound.scalar_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:46.498181+00:00
 -- url     : https://prove2.me/theorems/34ff9452-7a52-5ae2-b4e9-43e0a14cee87

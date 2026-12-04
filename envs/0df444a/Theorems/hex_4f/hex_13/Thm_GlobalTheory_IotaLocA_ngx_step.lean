@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_13.Thm_GlobalTheory_IotaLocA_ngx_step
 -- name    : GlobalTheory.IotaLocA.ngx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:55.314274+00:00
 -- url     : https://prove2.me/theorems/4f13cb35-4813-54ea-a79d-76c8eec4cb74

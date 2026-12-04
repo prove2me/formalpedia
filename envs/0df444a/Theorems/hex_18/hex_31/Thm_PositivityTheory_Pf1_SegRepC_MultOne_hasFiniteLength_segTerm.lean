@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_31.Thm_PositivityTheory_Pf1_SegRepC_MultOne_hasFiniteLength_segTerm
 -- name    : PositivityTheory.Pf1.SegRepC.MultOne.hasFiniteLength_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:40:30.113703+00:00
 -- url     : https://prove2.me/theorems/1831c08b-36f5-589c-80b3-e0ae753cc21e

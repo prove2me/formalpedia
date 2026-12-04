@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f5.Thm_GlobalTheory_IndependentInfimum_main
 -- name    : GlobalTheory.IndependentInfimum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:10:07.649586+00:00
 -- url     : https://prove2.me/theorems/14f5e803-6133-5275-b1ad-a4f6c753244e

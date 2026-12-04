@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4c.Thm_GlobalTheory_CompactLine_exists_line_in_kInf
 -- name    : GlobalTheory.CompactLine.exists_line_in_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:10:18.731258+00:00
 -- url     : https://prove2.me/theorems/314c0a11-55cd-58c5-9aea-04360048822f

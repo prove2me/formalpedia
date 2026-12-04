@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_T_exists_topological_iso_parahoric_chart_split_place
 -- name    : GlobalTheory.T.exists_topological_iso_parahoric_chart_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:29:51.84339+00:00
 -- url     : https://prove2.me/theorems/348f39bb-a5c2-5fc3-bcff-36d72cafa37b

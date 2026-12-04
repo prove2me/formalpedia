@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f3.Thm_Formalism_L2_SG_Pf_StabIntLat_unitCons
 -- name    : Formalism.L2.SG.Pf.StabIntLat.unitCons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:38.858479+00:00
 -- url     : https://prove2.me/theorems/bef3be33-5d0c-5aff-9a53-09fd3abaea26

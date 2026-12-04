@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4e.Thm_GlobalTheory_ParPairArrows_gap_parPi
 -- name    : GlobalTheory.ParPairArrows.gap_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:11.812663+00:00
 -- url     : https://prove2.me/theorems/894e485b-57b8-579d-9630-2e1c945fee01

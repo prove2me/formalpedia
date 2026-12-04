@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0a.Thm_GlobalTheory_CompanionTheory_LeviConj_conj_into_levi
 -- name    : GlobalTheory.CompanionTheory.LeviConj.conj_into_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:30:08.074729+00:00
 -- url     : https://prove2.me/theorems/4f0ad843-3677-5931-b8e0-cd5c74e99c40

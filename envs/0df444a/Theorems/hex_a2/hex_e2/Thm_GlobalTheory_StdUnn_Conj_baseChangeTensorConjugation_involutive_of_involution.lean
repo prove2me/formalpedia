@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e2.Thm_GlobalTheory_StdUnn_Conj_baseChangeTensorConjugation_involutive_of_involution
 -- name    : GlobalTheory.StdUnn.Conj.baseChangeTensorConjugation_involutive_of_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:44.87555+00:00
 -- url     : https://prove2.me/theorems/a2e22a51-c397-5d87-a031-9fdc8228e552

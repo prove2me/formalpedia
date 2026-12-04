@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fe.Thm_Formalism_L2_KerInert_RepFrame_rankTie_of
 -- name    : Formalism.L2.KerInert.RepFrame.rankTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:39.370154+00:00
 -- url     : https://prove2.me/theorems/57fe228f-337a-54b5-a729-8413d6118bce

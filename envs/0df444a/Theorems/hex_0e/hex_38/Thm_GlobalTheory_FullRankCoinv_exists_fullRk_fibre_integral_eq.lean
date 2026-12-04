@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_38.Thm_GlobalTheory_FullRankCoinv_exists_fullRk_fibre_integral_eq
 -- name    : GlobalTheory.FullRankCoinv.exists_fullRk_fibre_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:04.799671+00:00
 -- url     : https://prove2.me/theorems/0e38d961-e3b5-5d70-a824-7015e2ea9ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_58.Thm_GlobalTheory_Core_Int_Model_perIntOn_shift_iff
 -- name    : GlobalTheory.Core.Int.Model.perIntOn_shift_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:14:03.534379+00:00
 -- url     : https://prove2.me/theorems/5d58bfcb-aa0e-5cf1-a3b8-0d7f432cd94c

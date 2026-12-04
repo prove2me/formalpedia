@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b9.Thm_GlobalTheory_CommonQuot_common_quotient
 -- name    : GlobalTheory.CommonQuot.common_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:41:46.113485+00:00
 -- url     : https://prove2.me/theorems/9bb9ed6b-2389-5fbc-bd86-d738bdf65584

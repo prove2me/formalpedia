@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_27.Thm_GlobalTheory_StdUnn_exists_siegel_mul_Tm
 -- name    : GlobalTheory.StdUnn.exists_siegel_mul_Tm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:53.563704+00:00
 -- url     : https://prove2.me/theorems/5e270808-2cf7-517b-b9d9-772d318bafeb

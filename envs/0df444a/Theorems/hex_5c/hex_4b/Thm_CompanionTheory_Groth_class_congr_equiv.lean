@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4b.Thm_CompanionTheory_Groth_class_congr_equiv
 -- name    : CompanionTheory.Groth.class_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:52:15.380334+00:00
 -- url     : https://prove2.me/theorems/5c4ba468-5ba1-56a5-b621-a2d1091d83ce

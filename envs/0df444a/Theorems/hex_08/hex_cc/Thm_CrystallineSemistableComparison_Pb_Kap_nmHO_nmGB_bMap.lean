@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cc.Thm_CrystallineSemistableComparison_Pb_Kap_nmHO_nmGB_bMap
 -- name    : CrystallineSemistableComparison.Pb.Kap.nmHO_nmGB_bMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:19:50.999316+00:00
 -- url     : https://prove2.me/theorems/08ccd34b-9248-5b3a-ab22-7579f7beffec

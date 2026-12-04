@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b5.Thm_GlobalTheory_KFinLinkPort_kFiniteVectors_irreducibleUnitary_unitaryGroupPQ
 -- name    : GlobalTheory.KFinLinkPort.kFiniteVectors_irreducibleUnitary_unitaryGroupPQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:20.559575+00:00
 -- url     : https://prove2.me/theorems/27b5bf80-19e1-53d5-8f6e-5216dada1c9b

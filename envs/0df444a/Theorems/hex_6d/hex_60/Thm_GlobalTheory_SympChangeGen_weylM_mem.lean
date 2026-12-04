@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_60.Thm_GlobalTheory_SympChangeGen_weylM_mem
 -- name    : GlobalTheory.SympChangeGen.weylM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:40.878381+00:00
 -- url     : https://prove2.me/theorems/6d602061-36df-5113-81ee-c8ef89deaabe

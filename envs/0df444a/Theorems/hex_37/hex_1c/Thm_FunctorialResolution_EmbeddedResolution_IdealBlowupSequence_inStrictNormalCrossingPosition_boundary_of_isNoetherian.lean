@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1c.Thm_FunctorialResolution_EmbeddedResolution_IdealBlowupSequence_inStrictNormalCrossingPosition_boundary_of_isNoetherian
 -- name    : FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.inStrictNormalCrossingPosition_boundary_of_isNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:51:04.109488+00:00
 -- url     : https://prove2.me/theorems/371ceed9-4d42-5c82-9e8f-a43f8d192717

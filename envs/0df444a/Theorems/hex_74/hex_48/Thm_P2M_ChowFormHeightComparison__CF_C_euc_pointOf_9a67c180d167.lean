@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_48.Thm_P2M_ChowFormHeightComparison__CF_C_euc_pointOf_9a67c180d167
 -- name    : P2M_ChowFormHeightComparison__CF_C_euc_pointOf_9a67c180d167
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:26.635896+00:00
 -- url     : https://prove2.me/theorems/74480259-7065-5527-afbd-82e6cab2799c

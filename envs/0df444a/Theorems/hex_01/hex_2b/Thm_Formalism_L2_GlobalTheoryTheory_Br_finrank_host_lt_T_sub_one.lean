@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2b.Thm_Formalism_L2_GlobalTheoryTheory_Br_finrank_host_lt_T_sub_one
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.finrank_host_lt_T_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:02:56.693615+00:00
 -- url     : https://prove2.me/theorems/012b2004-cec5-557f-95d5-16c724ccb140

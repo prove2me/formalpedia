@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b9.Thm_GlobalTheory_ProductJets_coordL_apply
 -- name    : GlobalTheory.ProductJets.coordL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:23.205587+00:00
 -- url     : https://prove2.me/theorems/3eb9ad73-13f6-5b4e-b8f7-7be44b94927b

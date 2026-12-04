@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_61.Thm_GlobalTheory_KJInf_VnStable_cspan_fd
 -- name    : GlobalTheory.KJInf.VnStable.cspan_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:30.428985+00:00
 -- url     : https://prove2.me/theorems/ca616e1a-3bd5-538d-b180-606611f5b1c9

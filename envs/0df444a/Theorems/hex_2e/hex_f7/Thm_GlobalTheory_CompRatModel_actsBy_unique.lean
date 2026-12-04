@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f7.Thm_GlobalTheory_CompRatModel_actsBy_unique
 -- name    : GlobalTheory.CompRatModel.actsBy_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:52.195624+00:00
 -- url     : https://prove2.me/theorems/2ef774e1-34fa-5b2d-8c1c-5f0710c0f8f1

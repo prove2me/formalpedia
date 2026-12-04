@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f8.Thm_GlobalTheory_Chain_FockTDec_sub_mem
 -- name    : GlobalTheory.Chain.FockTDec.sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:08.0673+00:00
 -- url     : https://prove2.me/theorems/a5f8e301-0433-5978-addd-5631a6dc89ce

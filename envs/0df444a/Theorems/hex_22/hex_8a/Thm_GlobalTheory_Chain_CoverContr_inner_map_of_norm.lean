@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_GlobalTheory_Chain_CoverContr_inner_map_of_norm
 -- name    : GlobalTheory.Chain.CoverContr.inner_map_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:54.744601+00:00
 -- url     : https://prove2.me/theorems/228a737e-3220-51c2-b9b5-5574211b0ced

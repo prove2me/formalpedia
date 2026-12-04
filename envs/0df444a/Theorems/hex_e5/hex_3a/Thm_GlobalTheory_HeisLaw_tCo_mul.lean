@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3a.Thm_GlobalTheory_HeisLaw_tCo_mul
 -- name    : GlobalTheory.HeisLaw.tCo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:24:30.38461+00:00
 -- url     : https://prove2.me/theorems/e53a0aaa-6393-5fd0-ab68-bf7a0bcd3d10

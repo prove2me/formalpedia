@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f6.Thm_Formalism_L2_KerInert_weak_approximation_places
 -- name    : Formalism.L2.KerInert.weak_approximation_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:54:16.878623+00:00
 -- url     : https://prove2.me/theorems/e2f64cb9-6029-53ca-ba93-294871ca70ee

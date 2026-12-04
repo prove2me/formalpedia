@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_60.Thm_GlobalTheory_NormIndCap_qdet_block_levi
 -- name    : GlobalTheory.NormIndCap.qdet_block_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:20.759429+00:00
 -- url     : https://prove2.me/theorems/af601ed4-52ce-5305-b230-62ee2cd30fc9

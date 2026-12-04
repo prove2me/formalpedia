@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ba.Thm_GlobalTheory_Mem_R3_Model_mem_level_of_local_depth
 -- name    : GlobalTheory.Mem.R3.Model.mem_level_of_local_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:47.29983+00:00
 -- url     : https://prove2.me/theorems/36ba41c1-ba07-58da-8376-0b0f0b54f8e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_99.Thm_CompanionTheory_Groth_SegJ_jmL_seg
 -- name    : CompanionTheory.Groth.SegJ.jmL_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:03:56.563105+00:00
 -- url     : https://prove2.me/theorems/be99e5e1-2506-535a-a4b5-c5a560796132

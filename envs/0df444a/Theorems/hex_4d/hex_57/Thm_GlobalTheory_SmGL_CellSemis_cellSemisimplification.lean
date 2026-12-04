@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_57.Thm_GlobalTheory_SmGL_CellSemis_cellSemisimplification
 -- name    : GlobalTheory.SmGL.CellSemis.cellSemisimplification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:45:23.91837+00:00
 -- url     : https://prove2.me/theorems/4d572397-a84a-5c34-9db9-9f349829508b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5e.Thm_GlobalTheory_RowsOrb_Uniq_gam_inj
 -- name    : GlobalTheory.RowsOrb.Uniq.gam_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:40.415917+00:00
 -- url     : https://prove2.me/theorems/185e8dc4-d299-582b-9a7b-00beee92f82f

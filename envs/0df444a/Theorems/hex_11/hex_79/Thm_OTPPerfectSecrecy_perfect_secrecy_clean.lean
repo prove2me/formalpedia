@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_79.Thm_OTPPerfectSecrecy_perfect_secrecy_clean
 -- name    : OTPPerfectSecrecy.perfect_secrecy_clean
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T19:42:50.440738+00:00
 -- url     : https://prove2.me/theorems/1179fb4b-7b46-57ca-8037-cbead9814fe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b0.Thm_P2M_PositivityTheory_Pf1_SegRepC_PiLocalization__isSubquotient_jac_of_le_3235ebe0751e
 -- name    : P2M_PositivityTheory_Pf1_SegRepC_PiLocalization__isSubquotient_jac_of_le_3235ebe0751e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:10:15.482867+00:00
 -- url     : https://prove2.me/theorems/bab0268b-f638-5f0c-af28-31b2e9f4366e

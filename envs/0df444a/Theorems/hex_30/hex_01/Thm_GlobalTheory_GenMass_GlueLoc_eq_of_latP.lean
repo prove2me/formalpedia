@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_01.Thm_GlobalTheory_GenMass_GlueLoc_eq_of_latP
 -- name    : GlobalTheory.GenMass.GlueLoc.eq_of_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:34:19.941968+00:00
 -- url     : https://prove2.me/theorems/30010d4d-b91f-5ea3-91b5-df4fb08247cf

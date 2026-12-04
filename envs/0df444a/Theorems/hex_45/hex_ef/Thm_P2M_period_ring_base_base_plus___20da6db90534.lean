@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ef.Thm_P2M_period_ring_base_base_plus___20da6db90534
 -- name    : P2M_period_ring_base_base_plus___20da6db90534
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:57.894968+00:00
 -- url     : https://prove2.me/theorems/45ef3a6a-59bd-5058-b0cd-12ae84a7e103

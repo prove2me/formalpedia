@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b9.Thm_GlobalTheory_Eis_Conv_summable_hgt
 -- name    : GlobalTheory.Eis.Conv.summable_hgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:52.893489+00:00
 -- url     : https://prove2.me/theorems/0ab907a3-7335-547e-9d68-9fbcb6c42ad2

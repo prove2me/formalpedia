@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a0.Thm_GlobalTheory_TwOrbUnimod_PhiU_mem
 -- name    : GlobalTheory.TwOrbUnimod.PhiU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:01.192997+00:00
 -- url     : https://prove2.me/theorems/4ea090c0-266a-5a0b-8213-f9a98ec6b563

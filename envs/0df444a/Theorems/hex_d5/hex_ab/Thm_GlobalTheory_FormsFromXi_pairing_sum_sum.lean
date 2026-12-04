@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ab.Thm_GlobalTheory_FormsFromXi_pairing_sum_sum
 -- name    : GlobalTheory.FormsFromXi.pairing_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:46.095796+00:00
 -- url     : https://prove2.me/theorems/d5abc545-0a66-5c2f-853c-141d8bec827b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_07.Thm_GlobalTheory_LatCountGauss_card_latCount
 -- name    : GlobalTheory.LatCountGauss.card_latCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:10.893363+00:00
 -- url     : https://prove2.me/theorems/14073246-197f-52ef-84f4-2302b9cb0b34

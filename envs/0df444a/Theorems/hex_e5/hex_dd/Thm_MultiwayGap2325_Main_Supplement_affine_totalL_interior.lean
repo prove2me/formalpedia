@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_dd.Thm_MultiwayGap2325_Main_Supplement_affine_totalL_interior
 -- name    : MultiwayGap2325.Main.Supplement.affine_totalL_interior
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-22T23:02:07.056798+00:00
 -- url     : https://prove2.me/theorems/e5ddf503-e58d-4ea5-bf92-bf4d8eda7fef

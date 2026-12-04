@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_46.Thm_GlobalTheory_HoweR_sym_negT_swap
 -- name    : GlobalTheory.HoweR.sym_negT_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:54:15.002962+00:00
 -- url     : https://prove2.me/theorems/4946e903-b74c-5768-a2aa-3e485707439b

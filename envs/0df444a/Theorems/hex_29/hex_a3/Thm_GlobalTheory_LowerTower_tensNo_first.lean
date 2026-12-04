@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a3.Thm_GlobalTheory_LowerTower_tensNo_first
 -- name    : GlobalTheory.LowerTower.tensNo_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:41:37.032085+00:00
 -- url     : https://prove2.me/theorems/29a333ea-65ff-512d-8cca-c3ba90db6cee

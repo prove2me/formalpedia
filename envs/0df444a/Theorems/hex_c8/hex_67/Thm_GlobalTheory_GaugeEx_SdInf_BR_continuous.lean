@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_GlobalTheory_GaugeEx_SdInf_BR_continuous
 -- name    : GlobalTheory.GaugeEx.SdInf.BR_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:07.90358+00:00
 -- url     : https://prove2.me/theorems/c867e6dd-8fcd-5de8-abfd-1a96fd20887d

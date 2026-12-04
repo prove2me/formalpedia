@@ -96538,7 +96538,7 @@
 {"parent": "FowlerLSQC.GateDistance.gateDist_phase_invariant", "child": "FowlerLSQC_GateDistance_phaseShift", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_triangle", "child": "FowlerLSQC_GateDistance_gateDist", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Shor.factor_extraction", "child": "FowlerLSQC_Shor_period", "via": ["solution", "statement"]}
-{"parent": "FowlerLSQC.Shor.measurementProb_of_dvd", "child": "FowlerLSQC_Shor_measurementProb", "via": ["statement"]}
+{"parent": "FowlerLSQC.Shor.measurementProb_of_dvd", "child": "FowlerLSQC_Shor_measurementProb", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Shor.useful_convergent", "child": "FowlerLSQC_Shor_binaryLength", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Shor.useful_convergent", "child": "FowlerLSQC_Shor_period", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Steane.stabilizer_fixes_logical_states", "child": "FowlerLSQC_Steane_logicalOne", "via": ["statement"]}
@@ -97768,7 +97768,7 @@
 {"parent": "FrechetNearLinear.Main.lemma_4_5", "child": "FrechetNearLinear_Main_Machine", "via": ["statement"]}
 {"parent": "FrechetNearLinear.Main.lemma_4_7", "child": "FrechetNearLinear_Main_FreeSpace", "via": ["statement"]}
 {"parent": "FrechetNearLinear.Main.lemma_4_7", "child": "FrechetNearLinear_Main_Machine", "via": ["statement"]}
-{"parent": "FrechetNearLinear.Main.lemma_5_10", "child": "FrechetNearLinear_Main_Recurrences", "via": ["statement"]}
+{"parent": "FrechetNearLinear.Main.lemma_5_10", "child": "FrechetNearLinear_Main_Recurrences", "via": ["solution", "statement"]}
 {"parent": "FrechetNearLinear.Main.lemma_7_1", "child": "FrechetNearLinear_Main_Recurrences", "via": ["statement"]}
 {"parent": "FrechetNearLinear.Main.lemma_A_2", "child": "FrechetNearLinear_Main_Frechet", "via": ["statement"]}
 {"parent": "FrechetNearLinear.Main.lemma_A_2", "child": "FrechetNearLinear_Main_FreeSpace", "via": ["statement"]}

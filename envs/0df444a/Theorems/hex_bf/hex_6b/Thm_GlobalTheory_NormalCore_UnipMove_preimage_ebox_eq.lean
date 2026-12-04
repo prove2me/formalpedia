@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6b.Thm_GlobalTheory_NormalCore_UnipMove_preimage_ebox_eq
 -- name    : GlobalTheory.NormalCore.UnipMove.preimage_ebox_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:57:02.76725+00:00
 -- url     : https://prove2.me/theorems/bf6b1acb-0f78-5213-9186-cd9e7afe6b11

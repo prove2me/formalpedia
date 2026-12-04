@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6c.Thm_FunctorialResolution_EmbeddedResolution_restrictIdeal_strictTransform_congr
 -- name    : FunctorialResolution.EmbeddedResolution.restrictIdeal_strictTransform_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:50.993407+00:00
 -- url     : https://prove2.me/theorems/8f6ca6d4-28e7-54b3-86a2-6c5397c3c58e

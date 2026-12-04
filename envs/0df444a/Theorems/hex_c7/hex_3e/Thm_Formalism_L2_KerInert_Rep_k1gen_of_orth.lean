@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3e.Thm_Formalism_L2_KerInert_Rep_k1gen_of_orth
 -- name    : Formalism.L2.KerInert.Rep.k1gen_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:35.095688+00:00
 -- url     : https://prove2.me/theorems/c73eece0-df8b-5e73-959f-9f52a0c359c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_55.Thm_GlobalTheory_Mem_RayDiscr_exists_intTrace_not_mem
 -- name    : GlobalTheory.Mem.RayDiscr.exists_intTrace_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:09.72532+00:00
 -- url     : https://prove2.me/theorems/ec55cbcf-925b-5309-85e9-4f06b191b6d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7b.Thm_GlobalTheory_Published_ChernDegreeComplexModel_point
 -- name    : GlobalTheory.Published.ChernDegreeComplexModel.point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:44:02.145839+00:00
 -- url     : https://prove2.me/theorems/d67bb3ff-4194-5e4a-8023-0d2c0885ff0f

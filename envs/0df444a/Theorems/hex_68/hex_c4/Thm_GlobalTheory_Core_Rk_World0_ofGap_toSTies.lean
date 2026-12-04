@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c4.Thm_GlobalTheory_Core_Rk_World0_ofGap_toSTies
 -- name    : GlobalTheory.Core.Rk.World0.ofGap_toSTies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:34:59.905112+00:00
 -- url     : https://prove2.me/theorems/68c4ede3-5524-5811-a322-79ee92f0405b

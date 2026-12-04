@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f9.Thm_GlobalTheory_ArchRec_JointTransfer_trace_eq_zero_of_isPC
 -- name    : GlobalTheory.ArchRec.JointTransfer.trace_eq_zero_of_isPC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:38.818584+00:00
 -- url     : https://prove2.me/theorems/17f9381e-edfe-5525-b9bb-73bd1f764113

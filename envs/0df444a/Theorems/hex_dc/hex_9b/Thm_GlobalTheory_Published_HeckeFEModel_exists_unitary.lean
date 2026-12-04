@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9b.Thm_GlobalTheory_Published_HeckeFEModel_exists_unitary
 -- name    : GlobalTheory.Published.HeckeFEModel.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:25.495674+00:00
 -- url     : https://prove2.me/theorems/dc9beb8d-3a08-5025-b059-7e4c1c332b48

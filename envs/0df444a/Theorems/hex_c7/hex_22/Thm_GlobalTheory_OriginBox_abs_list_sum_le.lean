@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_22.Thm_GlobalTheory_OriginBox_abs_list_sum_le
 -- name    : GlobalTheory.OriginBox.abs_list_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:25:13.863453+00:00
 -- url     : https://prove2.me/theorems/c722bb0d-8fe7-5097-969d-2a9e92e75b58

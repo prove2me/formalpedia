@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ae.Thm_GlobalTheory_InvFormBdd_exists_isInvForm
 -- name    : GlobalTheory.InvFormBdd.exists_isInvForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:37:52.595761+00:00
 -- url     : https://prove2.me/theorems/49ae2d42-3a83-5843-8fed-1cbe0182a873

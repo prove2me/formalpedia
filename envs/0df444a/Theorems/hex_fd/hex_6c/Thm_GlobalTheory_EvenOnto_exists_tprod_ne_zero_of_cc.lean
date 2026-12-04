@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6c.Thm_GlobalTheory_EvenOnto_exists_tprod_ne_zero_of_cc
 -- name    : GlobalTheory.EvenOnto.exists_tprod_ne_zero_of_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:43.893891+00:00
 -- url     : https://prove2.me/theorems/fd6c2a33-0862-5ca1-9a6e-8c7b756ce2ee

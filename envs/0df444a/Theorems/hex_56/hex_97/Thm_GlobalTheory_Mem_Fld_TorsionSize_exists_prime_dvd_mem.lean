@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_97.Thm_GlobalTheory_Mem_Fld_TorsionSize_exists_prime_dvd_mem
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.exists_prime_dvd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:29.173365+00:00
 -- url     : https://prove2.me/theorems/5697f84b-6c4c-5702-a339-8ff838e2bdef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0f.Thm_P2M_FunctorialResolution_EmbeddedResolution_support_ker_opens___comp_f8d2d0a7a3cd
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_support_ker_opens___comp_f8d2d0a7a3cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:08.904824+00:00
 -- url     : https://prove2.me/theorems/3a0fbaa8-4457-5b95-bc39-cec78566c6ed

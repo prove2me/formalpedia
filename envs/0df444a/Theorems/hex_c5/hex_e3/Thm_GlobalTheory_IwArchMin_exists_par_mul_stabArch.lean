@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e3.Thm_GlobalTheory_IwArchMin_exists_par_mul_stabArch
 -- name    : GlobalTheory.IwArchMin.exists_par_mul_stabArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:03:32.380594+00:00
 -- url     : https://prove2.me/theorems/c5e37840-4658-573b-82dd-4686724f0eed

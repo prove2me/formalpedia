@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_88.Thm_GlobalTheory_T_hermitian_family_conj_invariant
 -- name    : GlobalTheory.T.hermitian_family_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:51:28.361089+00:00
 -- url     : https://prove2.me/theorems/ce884cb2-588d-516e-b8c4-098a15b2dcdc

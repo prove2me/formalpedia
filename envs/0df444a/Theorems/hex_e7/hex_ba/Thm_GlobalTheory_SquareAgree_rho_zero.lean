@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ba.Thm_GlobalTheory_SquareAgree_rho_zero
 -- name    : GlobalTheory.SquareAgree.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:31:35.88519+00:00
 -- url     : https://prove2.me/theorems/e7ba6833-d2ea-58a2-a23b-03c9183dfe3d

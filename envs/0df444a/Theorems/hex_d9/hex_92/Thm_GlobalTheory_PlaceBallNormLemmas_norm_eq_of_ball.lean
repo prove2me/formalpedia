@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_92.Thm_GlobalTheory_PlaceBallNormLemmas_norm_eq_of_ball
 -- name    : GlobalTheory.PlaceBallNormLemmas.norm_eq_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:16:59.436783+00:00
 -- url     : https://prove2.me/theorems/d9924895-2081-5456-9268-c998192a042f

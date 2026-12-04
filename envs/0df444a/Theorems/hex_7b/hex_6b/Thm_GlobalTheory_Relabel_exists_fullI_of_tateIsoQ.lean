@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6b.Thm_GlobalTheory_Relabel_exists_fullI_of_tateIsoQ
 -- name    : GlobalTheory.Relabel.exists_fullI_of_tateIsoQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:22:44.205755+00:00
 -- url     : https://prove2.me/theorems/7b6b2e35-ccaa-5684-85fd-9877f90d76ac

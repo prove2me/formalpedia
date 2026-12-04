@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_97.Thm_GlobalTheory_HSNef_nu_shiftA
 -- name    : GlobalTheory.HSNef.nu_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:56.42803+00:00
 -- url     : https://prove2.me/theorems/f597b7dc-ae59-5910-8a29-a731b998f3ae

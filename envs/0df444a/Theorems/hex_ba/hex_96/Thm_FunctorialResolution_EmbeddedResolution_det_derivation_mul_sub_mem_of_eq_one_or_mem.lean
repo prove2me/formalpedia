@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_96.Thm_FunctorialResolution_EmbeddedResolution_det_derivation_mul_sub_mem_of_eq_one_or_mem
 -- name    : FunctorialResolution.EmbeddedResolution.det_derivation_mul_sub_mem_of_eq_one_or_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:31.699436+00:00
 -- url     : https://prove2.me/theorems/ba96aaf2-5199-5d74-8bf3-ac7dad08ac7d

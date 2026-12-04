@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_25.Thm_GlobalTheory_LiftAgrees_levAgrees_mul
 -- name    : GlobalTheory.LiftAgrees.levAgrees_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:25:00.181029+00:00
 -- url     : https://prove2.me/theorems/fa25ff8d-240e-5ab7-938c-35f38e8e0870

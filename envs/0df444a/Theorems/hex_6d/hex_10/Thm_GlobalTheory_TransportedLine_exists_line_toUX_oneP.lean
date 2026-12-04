@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_10.Thm_GlobalTheory_TransportedLine_exists_line_toUX_oneP
 -- name    : GlobalTheory.TransportedLine.exists_line_toUX_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:48:49.851206+00:00
 -- url     : https://prove2.me/theorems/6d109c96-0184-5788-a130-75b9a3302377

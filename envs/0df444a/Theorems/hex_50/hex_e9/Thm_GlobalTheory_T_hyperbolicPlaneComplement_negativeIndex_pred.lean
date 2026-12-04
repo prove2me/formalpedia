@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e9.Thm_GlobalTheory_T_hyperbolicPlaneComplement_negativeIndex_pred
 -- name    : GlobalTheory.T.hyperbolicPlaneComplement_negativeIndex_pred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:41.056074+00:00
 -- url     : https://prove2.me/theorems/50e9a58e-8232-5939-85f6-2da94e9a0a0a

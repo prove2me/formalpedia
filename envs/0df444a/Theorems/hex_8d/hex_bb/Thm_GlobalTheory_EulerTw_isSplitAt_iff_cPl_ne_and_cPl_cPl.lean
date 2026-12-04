@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_GlobalTheory_EulerTw_isSplitAt_iff_cPl_ne_and_cPl_cPl
 -- name    : GlobalTheory.EulerTw.isSplitAt_iff_cPl_ne_and_cPl_cPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:13.573482+00:00
 -- url     : https://prove2.me/theorems/8dbb242f-ab95-5541-9c40-c2b2e40dcb67

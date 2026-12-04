@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a9.Thm_PositivityTheory_KRealA_i_tensirr
 -- name    : PositivityTheory.KRealA.i_tensirr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:38:55.170454+00:00
 -- url     : https://prove2.me/theorems/f7a9358f-7643-5a50-96f9-d5131719b88e

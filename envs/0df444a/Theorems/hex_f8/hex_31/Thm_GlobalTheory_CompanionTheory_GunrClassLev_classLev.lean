@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_31.Thm_GlobalTheory_CompanionTheory_GunrClassLev_classLev
 -- name    : GlobalTheory.CompanionTheory.GunrClassLev.classLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:12:11.870157+00:00
 -- url     : https://prove2.me/theorems/f83112fd-927f-5ab4-a6c3-6adffb84fee6

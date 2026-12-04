@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_de.Thm_GlobalTheory_EvenOnto_ChainVal_chainPar_twist
 -- name    : GlobalTheory.EvenOnto.ChainVal.chainPar_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:18:16.737551+00:00
 -- url     : https://prove2.me/theorems/6bdeda06-c16d-56e4-8b51-e28488f1bcab

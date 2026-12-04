@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b5.Thm_GlobalTheory_DivPtLocal_Count_ker_red
 -- name    : GlobalTheory.DivPtLocal.Count.ker_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:25.95106+00:00
 -- url     : https://prove2.me/theorems/28b5ec51-2c6e-54f3-92be-c0c841287f1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_50.Thm_GlobalTheory_Core_Rk_SplitIota_exists_iota
 -- name    : GlobalTheory.Core.Rk.SplitIota.exists_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:07:37.199732+00:00
 -- url     : https://prove2.me/theorems/fa50cf16-990d-5fc4-8a72-382403dc5f9a

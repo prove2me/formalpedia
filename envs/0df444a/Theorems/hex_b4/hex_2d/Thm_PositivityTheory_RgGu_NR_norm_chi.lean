@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2d.Thm_PositivityTheory_RgGu_NR_norm_chi
 -- name    : PositivityTheory.RgGu.NR.norm_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:21.863632+00:00
 -- url     : https://prove2.me/theorems/b42d05cb-30e9-5baf-b90d-5ca96641e8c0

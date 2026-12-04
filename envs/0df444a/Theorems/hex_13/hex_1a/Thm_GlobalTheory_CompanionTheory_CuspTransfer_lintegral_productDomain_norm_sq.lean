@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1a.Thm_GlobalTheory_CompanionTheory_CuspTransfer_lintegral_productDomain_norm_sq
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.lintegral_productDomain_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:16:23.359936+00:00
 -- url     : https://prove2.me/theorems/131aa6c5-5708-5601-9a22-16f9d2e741fb

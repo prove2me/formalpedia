@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_GlobalTheory_Mem_GroupLoc_Dual_coords
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:21.382484+00:00
 -- url     : https://prove2.me/theorems/3f771d92-88d7-5bfb-a81b-175ed7ee17a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_33.Thm_GlobalTheory_OriginBoxVac_unit_mul_mem_integer_iff
 -- name    : GlobalTheory.OriginBoxVac.unit_mul_mem_integer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:58.676256+00:00
 -- url     : https://prove2.me/theorems/9a330a31-b9ea-5cba-b34e-162a191226a9

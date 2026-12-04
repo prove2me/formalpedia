@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_25.Thm_GlobalTheory_InertCellLocal_keeps_of_int
 -- name    : GlobalTheory.InertCellLocal.keeps_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:12.826099+00:00
 -- url     : https://prove2.me/theorems/c525050e-e03a-51b8-8476-11c4b1e2a344

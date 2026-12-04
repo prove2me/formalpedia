@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_48.Thm_GlobalTheory_T_pushforward_haar_realPoints_times_level
 -- name    : GlobalTheory.T.pushforward_haar_realPoints_times_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:29:07.884484+00:00
 -- url     : https://prove2.me/theorems/bc48a603-326f-5633-84f0-2f608b23db5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a4.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_isTotDef
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.isTotDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:23.356025+00:00
 -- url     : https://prove2.me/theorems/6fa483da-15f9-5885-882b-6a5bec3499cc

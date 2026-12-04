@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5c.Thm_GlobalTheory_SemilinTransport_semi_tprod
 -- name    : GlobalTheory.SemilinTransport.semi_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:45.811214+00:00
 -- url     : https://prove2.me/theorems/085c9a4b-57ea-546e-be21-f7e4443f7489

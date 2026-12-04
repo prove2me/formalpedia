@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_79.Thm_GlobalTheory_DblVacFlip_flipPt_mem_KD
 -- name    : GlobalTheory.DblVacFlip.flipPt_mem_KD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:43:39.70007+00:00
 -- url     : https://prove2.me/theorems/12798614-9b3e-5fcd-ba5f-06291eafa860

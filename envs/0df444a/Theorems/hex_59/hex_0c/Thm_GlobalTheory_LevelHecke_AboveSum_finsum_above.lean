@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_LevelHecke_AboveSum_finsum_above
 -- name    : GlobalTheory.LevelHecke.AboveSum.finsum_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:31:18.798621+00:00
 -- url     : https://prove2.me/theorems/590cf605-4019-5d19-8ccc-af47b3904afa

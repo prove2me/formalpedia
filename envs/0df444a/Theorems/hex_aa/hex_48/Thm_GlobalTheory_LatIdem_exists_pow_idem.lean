@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_48.Thm_GlobalTheory_LatIdem_exists_pow_idem
 -- name    : GlobalTheory.LatIdem.exists_pow_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:48:40.619993+00:00
 -- url     : https://prove2.me/theorems/aa484a82-6a77-53ca-aa2c-4bf1b32725ed

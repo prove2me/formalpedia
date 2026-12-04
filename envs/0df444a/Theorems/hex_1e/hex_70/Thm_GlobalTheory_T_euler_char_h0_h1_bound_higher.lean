@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_70.Thm_GlobalTheory_T_euler_char_h0_h1_bound_higher
 -- name    : GlobalTheory.T.euler_char_h0_h1_bound_higher
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:39.998033+00:00
 -- url     : https://prove2.me/theorems/1e70611b-c080-533c-a619-e77738a7f8fe

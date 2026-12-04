@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d3.Thm_GlobalTheory_PlaceBallNormLemmas_compl_dense
 -- name    : GlobalTheory.PlaceBallNormLemmas.compl_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:11.647275+00:00
 -- url     : https://prove2.me/theorems/f4d35b24-c2ae-5d98-aa25-2bca1938e029

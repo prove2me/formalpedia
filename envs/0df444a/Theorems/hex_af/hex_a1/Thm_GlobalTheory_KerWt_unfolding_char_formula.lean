@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a1.Thm_GlobalTheory_KerWt_unfolding_char_formula
 -- name    : GlobalTheory.KerWt.unfolding_char_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:23.762204+00:00
 -- url     : https://prove2.me/theorems/afa1318f-06de-5e96-ae70-a82e520d85fc

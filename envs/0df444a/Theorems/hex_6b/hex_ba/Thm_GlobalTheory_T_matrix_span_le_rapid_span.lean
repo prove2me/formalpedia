@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ba.Thm_GlobalTheory_T_matrix_span_le_rapid_span
 -- name    : GlobalTheory.T.matrix_span_le_rapid_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:43:15.76843+00:00
 -- url     : https://prove2.me/theorems/6bba2f33-57ec-5485-9fbf-625423bd3bc9

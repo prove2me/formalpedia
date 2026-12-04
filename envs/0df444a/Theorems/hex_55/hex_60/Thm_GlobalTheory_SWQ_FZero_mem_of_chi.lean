@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_60.Thm_GlobalTheory_SWQ_FZero_mem_of_chi
 -- name    : GlobalTheory.SWQ.FZero.mem_of_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:23:14.241765+00:00
 -- url     : https://prove2.me/theorems/5560da52-0ed6-5291-82cf-84a49a1246e3

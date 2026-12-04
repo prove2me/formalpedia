@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_de.Thm_GlobalTheory_RealUnipFrame_colspan_iff
 -- name    : GlobalTheory.RealUnipFrame.colspan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:16.257284+00:00
 -- url     : https://prove2.me/theorems/01de70e8-82c7-5693-baf4-aeade3796118

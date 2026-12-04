@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e8.Thm_GlobalTheory_KerBaseChange_mem_span_of_sum_smul
 -- name    : GlobalTheory.KerBaseChange.mem_span_of_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:41:07.009509+00:00
 -- url     : https://prove2.me/theorems/77e800a0-2dc3-5396-962e-d8ea05d981ab

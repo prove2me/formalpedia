@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8d.Thm_GlobalTheory_CompanionTheory_QSplitPf_integral_term
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.integral_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:37:48.221491+00:00
 -- url     : https://prove2.me/theorems/c68d2716-5445-57dd-9eb4-211e0e527274

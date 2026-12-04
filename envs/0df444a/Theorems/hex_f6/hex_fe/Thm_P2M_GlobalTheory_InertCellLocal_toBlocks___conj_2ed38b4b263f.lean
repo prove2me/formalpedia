@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fe.Thm_P2M_GlobalTheory_InertCellLocal_toBlocks___conj_2ed38b4b263f
 -- name    : P2M_GlobalTheory_InertCellLocal_toBlocks___conj_2ed38b4b263f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:06:53.984632+00:00
 -- url     : https://prove2.me/theorems/f6fe93de-c9de-53ca-baa2-61b89c21c22a

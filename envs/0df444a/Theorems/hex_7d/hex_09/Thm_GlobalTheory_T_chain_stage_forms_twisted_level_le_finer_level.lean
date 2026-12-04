@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_09.Thm_GlobalTheory_T_chain_stage_forms_twisted_level_le_finer_level
 -- name    : GlobalTheory.T.chain_stage_forms_twisted_level_le_finer_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:16:18.231746+00:00
 -- url     : https://prove2.me/theorems/7d097bb6-bda6-5673-81e3-a8e3337330ed

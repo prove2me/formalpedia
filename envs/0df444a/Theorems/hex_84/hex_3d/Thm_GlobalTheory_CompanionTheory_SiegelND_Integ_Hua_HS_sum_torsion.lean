@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3d.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_sum_torsion
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.sum_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:53:21.5384+00:00
 -- url     : https://prove2.me/theorems/843d4932-abe1-59a2-a3e3-bf63c828cf97

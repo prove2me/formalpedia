@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7d.Thm_GlobalTheory_FieldPair_Model_simple_pole
 -- name    : GlobalTheory.FieldPair.Model.simple_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:48:52.131721+00:00
 -- url     : https://prove2.me/theorems/a57def46-e930-5a27-8cbc-bbafae52f60e

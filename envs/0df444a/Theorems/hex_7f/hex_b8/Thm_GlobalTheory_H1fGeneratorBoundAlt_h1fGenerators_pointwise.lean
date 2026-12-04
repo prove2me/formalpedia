@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b8.Thm_GlobalTheory_H1fGeneratorBoundAlt_h1fGenerators_pointwise
 -- name    : GlobalTheory.H1fGeneratorBoundAlt.h1fGenerators_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:18:35.828955+00:00
 -- url     : https://prove2.me/theorems/7fb8fb81-0727-5fac-9c75-364d953433eb

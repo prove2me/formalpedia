@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_43.Thm_GlobalTheory_Core_Deg_degRow_mono
 -- name    : GlobalTheory.Core.Deg.degRow_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:20.571568+00:00
 -- url     : https://prove2.me/theorems/5f436161-fb66-5236-a68a-066be780dd56

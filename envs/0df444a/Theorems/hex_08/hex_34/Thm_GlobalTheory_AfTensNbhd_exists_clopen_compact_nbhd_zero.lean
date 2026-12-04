@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_34.Thm_GlobalTheory_AfTensNbhd_exists_clopen_compact_nbhd_zero
 -- name    : GlobalTheory.AfTensNbhd.exists_clopen_compact_nbhd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:06:01.424158+00:00
 -- url     : https://prove2.me/theorems/0834a40e-b4af-5fc2-9c53-e374aa9e10b6

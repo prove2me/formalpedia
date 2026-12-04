@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_de.Thm_GlobalTheory_ThetaDens_WeilCompact_mt_mul_eq
 -- name    : GlobalTheory.ThetaDens.WeilCompact.mt_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:15.32213+00:00
 -- url     : https://prove2.me/theorems/64dea475-2d6a-5d3d-ad5a-567bc3b4c942

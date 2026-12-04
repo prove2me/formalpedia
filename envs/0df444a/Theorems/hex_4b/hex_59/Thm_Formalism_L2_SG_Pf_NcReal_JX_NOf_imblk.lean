@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_59.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_imblk
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.imblk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:17:57.629233+00:00
 -- url     : https://prove2.me/theorems/4b59ee06-9145-5748-af7d-8216cea713e0

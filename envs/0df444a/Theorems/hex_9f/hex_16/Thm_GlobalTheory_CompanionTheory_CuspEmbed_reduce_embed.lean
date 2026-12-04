@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_16.Thm_GlobalTheory_CompanionTheory_CuspEmbed_reduce_embed
 -- name    : GlobalTheory.CompanionTheory.CuspEmbed.reduce_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:25.145147+00:00
 -- url     : https://prove2.me/theorems/9f16c8f2-30ae-5cea-848f-df03c37b8bba

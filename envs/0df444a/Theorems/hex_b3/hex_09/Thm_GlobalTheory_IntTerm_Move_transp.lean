@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_09.Thm_GlobalTheory_IntTerm_Move_transp
 -- name    : GlobalTheory.IntTerm.Move.transp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:23:36.116826+00:00
 -- url     : https://prove2.me/theorems/b30998a4-7a60-5667-b05d-6fbdab0efaac

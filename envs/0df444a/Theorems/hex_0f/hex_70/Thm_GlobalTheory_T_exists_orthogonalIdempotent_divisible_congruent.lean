@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_GlobalTheory_T_exists_orthogonalIdempotent_divisible_congruent
 -- name    : GlobalTheory.T.exists_orthogonalIdempotent_divisible_congruent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:47:52.743795+00:00
 -- url     : https://prove2.me/theorems/0f70effe-47b9-5e0d-b511-b5c2c178ae87

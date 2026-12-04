@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_GlobalTheory_Mem_LevZero_inJ_iff
 -- name    : GlobalTheory.Mem.LevZero.inJ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:13.236+00:00
 -- url     : https://prove2.me/theorems/e5d0124c-8db9-5b56-8748-27ba9e73d52f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f0.Thm_GlobalTheory_LevelClosure_tendsto_cutIdem_smul
 -- name    : GlobalTheory.LevelClosure.tendsto_cutIdem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:39:25.369674+00:00
 -- url     : https://prove2.me/theorems/53f04f64-3000-5066-ba00-f34905d5756c

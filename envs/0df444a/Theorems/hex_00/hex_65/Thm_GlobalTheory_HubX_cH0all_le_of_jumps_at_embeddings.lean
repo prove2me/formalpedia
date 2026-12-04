@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_65.Thm_GlobalTheory_HubX_cH0all_le_of_jumps_at_embeddings
 -- name    : GlobalTheory.HubX.cH0all_le_of_jumps_at_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:28.240487+00:00
 -- url     : https://prove2.me/theorems/006579df-d191-57f8-af46-84d422256eab

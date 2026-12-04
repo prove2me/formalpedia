@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6f.Thm_GlobalTheory_T_side_multiplicity_character
 -- name    : GlobalTheory.T.side_multiplicity_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:21:23.721562+00:00
 -- url     : https://prove2.me/theorems/176f573d-00d3-59a1-bd41-78bf94b86e7e

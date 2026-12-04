@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f2.Thm_GlobalTheory_RestrSchA_isClosedEmbedding_extend
 -- name    : GlobalTheory.RestrSchA.isClosedEmbedding_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:54.864204+00:00
 -- url     : https://prove2.me/theorems/47f21182-ec70-5ed7-ac0a-0efb321fc417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d9.Thm_CrystallineSemistableComparison_Pb_Kap_homPull_rHof_good
 -- name    : CrystallineSemistableComparison.Pb.Kap.homPull_rHof_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:06.033921+00:00
 -- url     : https://prove2.me/theorems/78d9f75b-042a-5f00-9ad6-63b353164b62

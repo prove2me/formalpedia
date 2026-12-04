@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c4.Thm_GroundTheory_PAdicHodge_WABridge_ainfTilde_mem_allRad
 -- name    : GroundTheory.PAdicHodge.WABridge.ainfTilde_mem_allRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:52:02.069537+00:00
 -- url     : https://prove2.me/theorems/ffc4809e-4f4f-587f-8b57-402b70575e63

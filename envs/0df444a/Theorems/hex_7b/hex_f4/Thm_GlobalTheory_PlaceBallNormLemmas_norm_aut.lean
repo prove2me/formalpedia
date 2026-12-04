@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f4.Thm_GlobalTheory_PlaceBallNormLemmas_norm_aut
 -- name    : GlobalTheory.PlaceBallNormLemmas.norm_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:36.173516+00:00
 -- url     : https://prove2.me/theorems/7bf4eab0-14d4-54bb-9583-d9976624f59b

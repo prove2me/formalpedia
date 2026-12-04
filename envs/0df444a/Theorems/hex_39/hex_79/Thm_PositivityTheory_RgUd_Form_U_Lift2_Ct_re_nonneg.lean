@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_79.Thm_PositivityTheory_RgUd_Form_U_Lift2_Ct_re_nonneg
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.Ct_re_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:51.060012+00:00
 -- url     : https://prove2.me/theorems/39798c49-8cf6-5865-8100-815354321274

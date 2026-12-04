@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_GlobalTheory_StdUnn_bc_idemGlue_of_one
 -- name    : GlobalTheory.StdUnn.bc_idemGlue_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:21:20.438579+00:00
 -- url     : https://prove2.me/theorems/a86fcb53-6af2-5a3a-82b3-10eabd056c28

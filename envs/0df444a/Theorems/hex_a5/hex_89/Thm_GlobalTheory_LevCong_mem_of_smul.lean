@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_89.Thm_GlobalTheory_LevCong_mem_of_smul
 -- name    : GlobalTheory.LevCong.mem_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:22.986064+00:00
 -- url     : https://prove2.me/theorems/a5896d2e-4519-5d75-a2bf-68cbcd0801d8

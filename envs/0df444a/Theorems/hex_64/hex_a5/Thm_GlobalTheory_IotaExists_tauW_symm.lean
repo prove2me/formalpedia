@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_GlobalTheory_IotaExists_tauW_symm
 -- name    : GlobalTheory.IotaExists.tauW_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:06.133748+00:00
 -- url     : https://prove2.me/theorems/64a54ea5-704c-5a39-88f8-045de0038f87

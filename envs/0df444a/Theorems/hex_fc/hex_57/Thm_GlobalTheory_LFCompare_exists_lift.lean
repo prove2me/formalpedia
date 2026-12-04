@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_57.Thm_GlobalTheory_LFCompare_exists_lift
 -- name    : GlobalTheory.LFCompare.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:44:02.087613+00:00
 -- url     : https://prove2.me/theorems/fc57cf00-bd28-5063-871a-fad8d7177bb8

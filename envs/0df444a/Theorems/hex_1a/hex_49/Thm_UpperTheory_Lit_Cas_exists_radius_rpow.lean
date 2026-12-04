@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_49.Thm_UpperTheory_Lit_Cas_exists_radius_rpow
 -- name    : UpperTheory.Lit.Cas.exists_radius_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:14:05.72579+00:00
 -- url     : https://prove2.me/theorems/1a49e255-c39f-5d74-a3d6-cc5681c05405

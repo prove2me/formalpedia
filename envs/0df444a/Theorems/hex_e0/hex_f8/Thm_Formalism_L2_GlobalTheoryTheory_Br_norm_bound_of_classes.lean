@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f8.Thm_Formalism_L2_GlobalTheoryTheory_Br_norm_bound_of_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.norm_bound_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:34:19.904043+00:00
 -- url     : https://prove2.me/theorems/e0f8197d-8b68-5b1e-955b-6bdce9f61cbb

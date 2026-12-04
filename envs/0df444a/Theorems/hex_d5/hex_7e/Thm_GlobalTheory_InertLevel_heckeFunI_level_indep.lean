@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7e.Thm_GlobalTheory_InertLevel_heckeFunI_level_indep
 -- name    : GlobalTheory.InertLevel.heckeFunI_level_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:58.286117+00:00
 -- url     : https://prove2.me/theorems/d57e3bfc-84cf-53c2-b38a-b1ab7d1a0aa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b3.Thm_GlobalTheory_T_integral_hermitian_invariance
 -- name    : GlobalTheory.T.integral_hermitian_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:48.258621+00:00
 -- url     : https://prove2.me/theorems/53b36dde-c33a-5471-afaf-8c8cd2fc2dd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_GlobalTheory_Mem_Fld_adjoin_weberSet_one
 -- name    : GlobalTheory.Mem.Fld.adjoin_weberSet_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:41:29.709924+00:00
 -- url     : https://prove2.me/theorems/36a3f925-0aba-55e9-955a-55b8dbf250e8

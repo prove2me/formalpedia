@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2f.Thm_PositivityTheory_Pf1_SegRepC_Lift_isSmooth_multiProd_segTerm
 -- name    : PositivityTheory.Pf1.SegRepC.Lift.isSmooth_multiProd_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:11:53.152922+00:00
 -- url     : https://prove2.me/theorems/d82fa10d-6cc5-574d-bcba-23fb60360f8c

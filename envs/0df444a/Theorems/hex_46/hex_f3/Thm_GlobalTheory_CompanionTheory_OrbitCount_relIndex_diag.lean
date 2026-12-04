@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f3.Thm_GlobalTheory_CompanionTheory_OrbitCount_relIndex_diag
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.relIndex_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:46.392126+00:00
 -- url     : https://prove2.me/theorems/46f3da8e-8043-5226-8e9d-93ef348b0efb

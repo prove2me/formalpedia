@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_GlobalTheory_CompanionTheory_ClassBij_exists_out
 -- name    : GlobalTheory.CompanionTheory.ClassBij.exists_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:48.16613+00:00
 -- url     : https://prove2.me/theorems/c95839f7-8043-5915-baf7-28df1094a3a5

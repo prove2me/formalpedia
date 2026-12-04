@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_GlobalTheory_T_doubledSiegelParabolic_diagonal_action_integral
 -- name    : GlobalTheory.T.doubledSiegelParabolic_diagonal_action_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:20:02.019374+00:00
 -- url     : https://prove2.me/theorems/b7774195-03d5-574b-a29f-109820dfd833

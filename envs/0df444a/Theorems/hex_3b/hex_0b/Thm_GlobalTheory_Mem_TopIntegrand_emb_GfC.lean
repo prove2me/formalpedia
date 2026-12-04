@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_GlobalTheory_Mem_TopIntegrand_emb_GfC
 -- name    : GlobalTheory.Mem.TopIntegrand.emb_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:03:27.534875+00:00
 -- url     : https://prove2.me/theorems/3b0bba0b-4662-5b74-b731-84b6376d8ce7

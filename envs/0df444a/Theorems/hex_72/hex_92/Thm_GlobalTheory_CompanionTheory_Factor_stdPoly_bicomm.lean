@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_92.Thm_GlobalTheory_CompanionTheory_Factor_stdPoly_bicomm
 -- name    : GlobalTheory.CompanionTheory.Factor.stdPoly_bicomm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:23:41.432774+00:00
 -- url     : https://prove2.me/theorems/72929c4c-fd44-5a44-a22d-9f527fffd51c

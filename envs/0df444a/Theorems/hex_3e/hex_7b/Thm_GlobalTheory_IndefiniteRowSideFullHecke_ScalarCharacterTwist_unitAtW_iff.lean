@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7b.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ScalarCharacterTwist_unitAtW_iff
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.ScalarCharacterTwist.unitAtW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:10:23.845808+00:00
 -- url     : https://prove2.me/theorems/3e7b4533-fd30-5524-9af1-74ba98710533

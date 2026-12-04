@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_37.Thm_CompanionTheory_Pf1_SegRepC_MultOne_isIrreducible_piTensor_segTerm
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.isIrreducible_piTensor_segTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:56.469531+00:00
 -- url     : https://prove2.me/theorems/fc372229-ae84-59b6-b387-96776bd9be9f

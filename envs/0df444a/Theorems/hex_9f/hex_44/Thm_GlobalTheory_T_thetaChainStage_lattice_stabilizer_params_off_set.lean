@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_44.Thm_GlobalTheory_T_thetaChainStage_lattice_stabilizer_params_off_set
 -- name    : GlobalTheory.T.thetaChainStage_lattice_stabilizer_params_off_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:18:02.542332+00:00
 -- url     : https://prove2.me/theorems/9f4408cc-481f-5772-9db1-2544368d2bb8

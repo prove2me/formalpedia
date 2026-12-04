@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1f.Thm_GlobalTheory_IotaLocA_gS_typed
 -- name    : GlobalTheory.IotaLocA.gS_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:54:28.497491+00:00
 -- url     : https://prove2.me/theorems/ef1fa830-eed7-5339-bac9-306aa74b521b

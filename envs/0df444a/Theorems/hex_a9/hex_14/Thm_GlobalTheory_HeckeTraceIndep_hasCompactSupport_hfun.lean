@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_HeckeTraceIndep_hasCompactSupport_hfun
 -- name    : GlobalTheory.HeckeTraceIndep.hasCompactSupport_hfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:36:46.576426+00:00
 -- url     : https://prove2.me/theorems/a9146674-f15c-5a6d-857d-7ef6cf509564

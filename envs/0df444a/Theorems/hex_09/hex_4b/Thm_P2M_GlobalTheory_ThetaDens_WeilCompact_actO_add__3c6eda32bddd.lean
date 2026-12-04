@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4b.Thm_P2M_GlobalTheory_ThetaDens_WeilCompact_actO_add__3c6eda32bddd
 -- name    : P2M_GlobalTheory_ThetaDens_WeilCompact_actO_add__3c6eda32bddd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:16.837622+00:00
 -- url     : https://prove2.me/theorems/094b7ab8-e948-5b10-9f80-1a66390a8ea2

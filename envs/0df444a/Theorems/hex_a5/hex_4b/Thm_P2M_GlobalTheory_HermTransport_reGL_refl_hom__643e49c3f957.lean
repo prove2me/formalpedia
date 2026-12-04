@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4b.Thm_P2M_GlobalTheory_HermTransport_reGL_refl_hom__643e49c3f957
 -- name    : P2M_GlobalTheory_HermTransport_reGL_refl_hom__643e49c3f957
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:52:22.691955+00:00
 -- url     : https://prove2.me/theorems/a54b820d-8531-5f99-af85-b54739b958ef

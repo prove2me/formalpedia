@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_13.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_Decomp_delta_add
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.Decomp.delta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:53:53.085093+00:00
 -- url     : https://prove2.me/theorems/8e13a56e-87fe-5f5d-a0f8-e1cfdbc7c949

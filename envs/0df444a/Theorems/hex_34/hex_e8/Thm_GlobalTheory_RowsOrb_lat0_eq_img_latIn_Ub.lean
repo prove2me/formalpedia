@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e8.Thm_GlobalTheory_RowsOrb_lat0_eq_img_latIn_Ub
 -- name    : GlobalTheory.RowsOrb.lat0_eq_img_latIn_Ub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:11.245598+00:00
 -- url     : https://prove2.me/theorems/34e8b5fc-02ce-538d-a4c6-2815ad44a7bf

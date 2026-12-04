@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_ReadingEquivGood_coe_chiC
 -- name    : GlobalTheory.ReadingEquivGood.coe_chiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:59.606694+00:00
 -- url     : https://prove2.me/theorems/3cb5412d-cdf7-5f46-99ce-4f2167aeee7e

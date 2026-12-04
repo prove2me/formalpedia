@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f7.Thm_PositivityTheory_Rg_Rs_JExpNegGlue_dec_translate
 -- name    : PositivityTheory.Rg.Rs.JExpNegGlue.dec_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:20.478804+00:00
 -- url     : https://prove2.me/theorems/a3f70263-384c-55f1-8f79-7ac718655264

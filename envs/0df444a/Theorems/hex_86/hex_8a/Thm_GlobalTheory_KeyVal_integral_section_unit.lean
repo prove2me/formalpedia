@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8a.Thm_GlobalTheory_KeyVal_integral_section_unit
 -- name    : GlobalTheory.KeyVal.integral_section_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:54.775905+00:00
 -- url     : https://prove2.me/theorems/868a3792-44c1-5708-a1e9-ab540d53c089

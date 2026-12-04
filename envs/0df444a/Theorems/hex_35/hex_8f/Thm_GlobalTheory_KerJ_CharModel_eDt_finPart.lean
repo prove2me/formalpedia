@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8f.Thm_GlobalTheory_KerJ_CharModel_eDt_finPart
 -- name    : GlobalTheory.KerJ.CharModel.eDt_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:03:34.093618+00:00
 -- url     : https://prove2.me/theorems/358f15e8-5386-59e7-b8ed-35127073cd3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_67.Thm_GlobalTheory_CompanionTheory_QSplitPf_rr_mul_right
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.rr_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:38:17.008485+00:00
 -- url     : https://prove2.me/theorems/1d67e43b-d870-56e8-8af1-65dc6e114908

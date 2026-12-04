@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c5.Thm_GlobalTheory_InertConjSq_mkS_conj
 -- name    : GlobalTheory.InertConjSq.mkS_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:46:12.118334+00:00
 -- url     : https://prove2.me/theorems/f6c5562d-3bce-59f8-9919-47955935fa3d

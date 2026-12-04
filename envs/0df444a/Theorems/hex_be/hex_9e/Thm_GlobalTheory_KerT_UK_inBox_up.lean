@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9e.Thm_GlobalTheory_KerT_UK_inBox_up
 -- name    : GlobalTheory.KerT.UK.inBox_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:28:06.11448+00:00
 -- url     : https://prove2.me/theorems/be9e1dda-933a-535a-8586-d9b547594836

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_77.Thm_GlobalTheory_T_lintegral_eq_of_heisenbergInvariant_norms
 -- name    : GlobalTheory.T.lintegral_eq_of_heisenbergInvariant_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:47.960262+00:00
 -- url     : https://prove2.me/theorems/037796d2-457e-5b36-9855-0db0bb470531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7e.Thm_PositivityTheory_Rg_DzCount_B_TorusConjugationFixed_inv_val_torusElt
 -- name    : PositivityTheory.Rg.DzCount.B.TorusConjugationFixed.inv_val_torusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:07.39379+00:00
 -- url     : https://prove2.me/theorems/8f7ec15a-f73f-55e1-a300-e8d85bbdc29a

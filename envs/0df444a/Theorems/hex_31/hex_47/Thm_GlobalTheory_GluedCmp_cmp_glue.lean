@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_GlobalTheory_GluedCmp_cmp_glue
 -- name    : GlobalTheory.GluedCmp.cmp_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:10.816517+00:00
 -- url     : https://prove2.me/theorems/3147e5a1-e3df-5a3e-b887-b8653e592137

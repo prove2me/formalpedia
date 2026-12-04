@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_54.Thm_GlobalTheory_ThetaIrred_integrable_star_mul
 -- name    : GlobalTheory.ThetaIrred.integrable_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:37.060786+00:00
 -- url     : https://prove2.me/theorems/d454be5d-ebba-55ff-ad30-b4dfc6cd8ce9

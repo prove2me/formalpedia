@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0b.Thm_GlobalTheory_FockMove_isFockVec_om
 -- name    : GlobalTheory.FockMove.isFockVec_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:08:54.480483+00:00
 -- url     : https://prove2.me/theorems/b90bf573-6758-57da-8d32-1a8db946d50e

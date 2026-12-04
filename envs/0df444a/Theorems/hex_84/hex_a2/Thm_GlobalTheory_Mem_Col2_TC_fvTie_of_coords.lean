@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a2.Thm_GlobalTheory_Mem_Col2_TC_fvTie_of_coords
 -- name    : GlobalTheory.Mem.Col2.TC.fvTie_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:58.033795+00:00
 -- url     : https://prove2.me/theorems/84a205d6-a01c-5d37-ad7b-33cd4a574f00

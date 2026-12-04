@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_eb.Thm_PositivityTheory_SiegelWeilFormula_Avac_j_K
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.j_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:13.877512+00:00
 -- url     : https://prove2.me/theorems/1ceb1b12-f247-5713-ad8c-26ba8b86e1eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f3.Thm_GlobalTheory_Mem_SymChar_EdgeReindex_inner_eq
 -- name    : GlobalTheory.Mem.SymChar.EdgeReindex.inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:56.208943+00:00
 -- url     : https://prove2.me/theorems/b3f338e5-85cb-5f42-b4cf-5620088b16df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_22.Thm_GlobalTheory_RunIn_fg_of_trivAt_even
 -- name    : GlobalTheory.RunIn.fg_of_trivAt_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:15.701704+00:00
 -- url     : https://prove2.me/theorems/952251b1-e608-5302-91bf-cae8e995eb21

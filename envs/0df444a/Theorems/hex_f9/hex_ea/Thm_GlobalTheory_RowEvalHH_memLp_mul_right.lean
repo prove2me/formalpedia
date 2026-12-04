@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ea.Thm_GlobalTheory_RowEvalHH_memLp_mul_right
 -- name    : GlobalTheory.RowEvalHH.memLp_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:35.70698+00:00
 -- url     : https://prove2.me/theorems/f9ea4460-57b3-5445-9bee-2b0a81b94daf

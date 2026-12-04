@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_46.Thm_PositivityTheory_Rg_BcB_G8_termOf_holds
 -- name    : PositivityTheory.Rg.BcB.G8.termOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:37:15.470393+00:00
 -- url     : https://prove2.me/theorems/a5460e4b-1e84-5007-854a-cc198ae4bb9f

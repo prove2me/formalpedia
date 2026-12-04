@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b0.Thm_PositivityTheory_Pf1_SegRepC_Lift_perm_eq_one_of_lt_succ
 -- name    : PositivityTheory.Pf1.SegRepC.Lift.perm_eq_one_of_lt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:10:55.863647+00:00
 -- url     : https://prove2.me/theorems/d6b0ca09-403c-57e5-894b-f6d5387bc341

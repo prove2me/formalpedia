@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ed.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_psi_cosets
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.psi_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:19.823361+00:00
 -- url     : https://prove2.me/theorems/99ed7018-4f82-5b6f-9aa4-5c33a9b333da

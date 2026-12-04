@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d6.Thm_GlobalTheory_HeckeInj_eq_of_hkRelFr_frBor
 -- name    : GlobalTheory.HeckeInj.eq_of_hkRelFr_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:48.662422+00:00
 -- url     : https://prove2.me/theorems/a9d61bbe-ba2f-57f5-8613-99526a78ed1a

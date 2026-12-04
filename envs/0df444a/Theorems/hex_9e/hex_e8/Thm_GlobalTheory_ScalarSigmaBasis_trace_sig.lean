@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e8.Thm_GlobalTheory_ScalarSigmaBasis_trace_sig
 -- name    : GlobalTheory.ScalarSigmaBasis.trace_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:30:02.354914+00:00
 -- url     : https://prove2.me/theorems/9ee87019-cdc3-59a5-8e50-f01f5eec8723

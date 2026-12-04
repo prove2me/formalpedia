@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_AdviceBonus_lemma_2
 -- name    : AdviceBonus.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:45:41.209737+00:00
 -- url     : https://prove2.me/theorems/c5c64005-c1b0-445e-93d7-bd8dcc8e371c

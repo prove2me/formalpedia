@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9d.Thm_GlobalTheory_FlatTors_torsionIso_holds
 -- name    : GlobalTheory.FlatTors.torsionIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:36:48.247724+00:00
 -- url     : https://prove2.me/theorems/259d0a45-61a3-5d6a-8633-1364fddaa3cc

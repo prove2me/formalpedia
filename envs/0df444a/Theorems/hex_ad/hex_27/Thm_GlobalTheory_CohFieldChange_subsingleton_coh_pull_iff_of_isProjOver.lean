@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_27.Thm_GlobalTheory_CohFieldChange_subsingleton_coh_pull_iff_of_isProjOver
 -- name    : GlobalTheory.CohFieldChange.subsingleton_coh_pull_iff_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:09.977302+00:00
 -- url     : https://prove2.me/theorems/ad276a63-d17d-50a0-828c-4a71fe1fc8a2

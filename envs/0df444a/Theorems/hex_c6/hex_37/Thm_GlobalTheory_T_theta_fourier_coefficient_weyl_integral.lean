@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_37.Thm_GlobalTheory_T_theta_fourier_coefficient_weyl_integral
 -- name    : GlobalTheory.T.theta_fourier_coefficient_weyl_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:02:40.480274+00:00
 -- url     : https://prove2.me/theorems/c637c339-0d26-553c-8291-7c8a7d995f55

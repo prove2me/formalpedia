@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_61.Thm_GlobalTheory_RowOnto_adjA_add
 -- name    : GlobalTheory.RowOnto.adjA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:42:59.242592+00:00
 -- url     : https://prove2.me/theorems/d861079b-27bd-5bc5-a3f0-9340a221dcaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5f.Thm_NetworkVolatility_Robust_lamMax_eq_norm_of_symm
 -- name    : NetworkVolatility.Robust.lamMax_eq_norm_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T16:18:19.220982+00:00
 -- url     : https://prove2.me/theorems/385f1e03-58a5-4e1f-b04b-a8d75fc3864c

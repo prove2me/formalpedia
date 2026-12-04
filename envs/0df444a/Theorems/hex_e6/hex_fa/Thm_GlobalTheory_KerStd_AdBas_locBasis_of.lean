@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fa.Thm_GlobalTheory_KerStd_AdBas_locBasis_of
 -- name    : GlobalTheory.KerStd.AdBas.locBasis_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:27.189138+00:00
 -- url     : https://prove2.me/theorems/e6faa3e5-8312-5627-9b18-61437e2afad4

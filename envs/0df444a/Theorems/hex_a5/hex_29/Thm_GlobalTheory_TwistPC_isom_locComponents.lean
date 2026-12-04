@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_29.Thm_GlobalTheory_TwistPC_isom_locComponents
 -- name    : GlobalTheory.TwistPC.isom_locComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:11:38.479468+00:00
 -- url     : https://prove2.me/theorems/a5294f37-b385-5992-9212-13ae606e91e7

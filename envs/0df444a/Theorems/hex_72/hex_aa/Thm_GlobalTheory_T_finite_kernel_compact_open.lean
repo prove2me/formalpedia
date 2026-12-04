@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_aa.Thm_GlobalTheory_T_finite_kernel_compact_open
 -- name    : GlobalTheory.T.finite_kernel_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:43:54.427391+00:00
 -- url     : https://prove2.me/theorems/72aaf241-4d10-5171-a919-a1386fff4e1b

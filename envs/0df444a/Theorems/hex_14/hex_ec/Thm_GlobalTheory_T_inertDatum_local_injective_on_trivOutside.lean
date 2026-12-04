@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ec.Thm_GlobalTheory_T_inertDatum_local_injective_on_trivOutside
 -- name    : GlobalTheory.T.inertDatum_local_injective_on_trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:15:21.316477+00:00
 -- url     : https://prove2.me/theorems/14ec000e-8dc5-5dcc-8c2e-353c46577594

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_de.Thm_GlobalTheory_IntegralGerm_sval_secLin
 -- name    : GlobalTheory.IntegralGerm.sval_secLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:54:07.690616+00:00
 -- url     : https://prove2.me/theorems/d0de6b19-488e-5d0e-bd7e-ea1ec436d412

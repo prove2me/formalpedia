@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_GlobalTheory_TwLatInj_herm_crd
 -- name    : GlobalTheory.TwLatInj.herm_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:51:23.63995+00:00
 -- url     : https://prove2.me/theorems/3f77d285-b3df-56f6-ac4e-b26bc11d2e91

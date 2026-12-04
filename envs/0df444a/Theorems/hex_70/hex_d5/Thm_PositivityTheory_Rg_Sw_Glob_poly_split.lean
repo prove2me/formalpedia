@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d5.Thm_PositivityTheory_Rg_Sw_Glob_poly_split
 -- name    : PositivityTheory.Rg.Sw.Glob.poly_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:23.997255+00:00
 -- url     : https://prove2.me/theorems/70d5a9b7-c92f-54e9-a281-0fb16631532d

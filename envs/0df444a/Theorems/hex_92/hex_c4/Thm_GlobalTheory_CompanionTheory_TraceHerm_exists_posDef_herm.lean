@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c4.Thm_GlobalTheory_CompanionTheory_TraceHerm_exists_posDef_herm
 -- name    : GlobalTheory.CompanionTheory.TraceHerm.exists_posDef_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:24.760488+00:00
 -- url     : https://prove2.me/theorems/92c47fdf-c59e-51e5-8cb1-fb7adebd9fc9

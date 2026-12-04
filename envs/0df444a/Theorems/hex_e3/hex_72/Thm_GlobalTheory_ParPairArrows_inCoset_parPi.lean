@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_72.Thm_GlobalTheory_ParPairArrows_inCoset_parPi
 -- name    : GlobalTheory.ParPairArrows.inCoset_parPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:56.163429+00:00
 -- url     : https://prove2.me/theorems/e372ac52-da34-57d1-83aa-14242cc85833

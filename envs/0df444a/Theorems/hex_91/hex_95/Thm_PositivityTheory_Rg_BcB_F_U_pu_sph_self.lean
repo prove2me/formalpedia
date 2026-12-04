@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_95.Thm_PositivityTheory_Rg_BcB_F_U_pu_sph_self
 -- name    : PositivityTheory.Rg.BcB.F.U.pu_sph_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:59.41969+00:00
 -- url     : https://prove2.me/theorems/91951b52-b043-5a6b-a5b4-a9634958d4f8

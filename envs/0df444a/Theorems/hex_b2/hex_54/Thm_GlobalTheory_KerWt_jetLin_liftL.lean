@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_54.Thm_GlobalTheory_KerWt_jetLin_liftL
 -- name    : GlobalTheory.KerWt.jetLin_liftL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:57.132532+00:00
 -- url     : https://prove2.me/theorems/b254df40-c87f-5dde-99d1-97c52bd91473

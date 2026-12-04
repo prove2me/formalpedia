@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5c.Thm_GlobalTheory_TriMoveConst_ker_move
 -- name    : GlobalTheory.TriMoveConst.ker_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:16:47.230292+00:00
 -- url     : https://prove2.me/theorems/725c83b1-927c-55d5-bde7-c192d158c430

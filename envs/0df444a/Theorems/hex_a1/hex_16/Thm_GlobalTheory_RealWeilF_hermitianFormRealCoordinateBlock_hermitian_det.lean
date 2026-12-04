@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_16.Thm_GlobalTheory_RealWeilF_hermitianFormRealCoordinateBlock_hermitian_det
 -- name    : GlobalTheory.RealWeilF.hermitianFormRealCoordinateBlock_hermitian_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:07.656572+00:00
 -- url     : https://prove2.me/theorems/a116b019-3b31-51ae-b342-be5fcbd55eeb

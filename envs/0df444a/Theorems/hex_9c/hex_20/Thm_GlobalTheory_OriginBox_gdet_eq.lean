@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_20.Thm_GlobalTheory_OriginBox_gdet_eq
 -- name    : GlobalTheory.OriginBox.gdet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:04:11.332689+00:00
 -- url     : https://prove2.me/theorems/9c209658-54ca-56fa-ab60-877d7630e06c

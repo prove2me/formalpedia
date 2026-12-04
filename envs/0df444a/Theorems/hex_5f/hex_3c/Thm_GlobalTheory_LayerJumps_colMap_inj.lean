@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3c.Thm_GlobalTheory_LayerJumps_colMap_inj
 -- name    : GlobalTheory.LayerJumps.colMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:13.445292+00:00
 -- url     : https://prove2.me/theorems/5f3c1830-bbf6-57cf-8c35-4ad315c7749a

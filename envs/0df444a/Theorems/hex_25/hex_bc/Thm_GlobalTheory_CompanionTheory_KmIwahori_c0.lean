@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bc.Thm_GlobalTheory_CompanionTheory_KmIwahori_c0
 -- name    : GlobalTheory.CompanionTheory.KmIwahori.c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:55.759404+00:00
 -- url     : https://prove2.me/theorems/25bc3038-0eb9-511e-8128-be94208cd902

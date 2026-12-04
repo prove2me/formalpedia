@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7f.Thm_GlobalTheory_TestFamTr_conv_mul_left
 -- name    : GlobalTheory.TestFamTr.conv_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:28.339592+00:00
 -- url     : https://prove2.me/theorems/057f934c-0919-50f9-b41a-778c01eb3a9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_24.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_wt_pos
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.wt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:56.373705+00:00
 -- url     : https://prove2.me/theorems/c524ee67-ccbf-5f09-84d2-fae8ae9b9a5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_GlobalTheory_Katz_ExtCoeff_up_pull2_cob1
 -- name    : GlobalTheory.Katz.ExtCoeff.up_pull2_cob1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:43:12.670761+00:00
 -- url     : https://prove2.me/theorems/b9791ad0-a838-5bcc-8697-7f83b5d99772

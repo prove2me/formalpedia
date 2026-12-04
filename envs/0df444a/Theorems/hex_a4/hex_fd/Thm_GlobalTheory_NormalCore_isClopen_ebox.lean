@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fd.Thm_GlobalTheory_NormalCore_isClopen_ebox
 -- name    : GlobalTheory.NormalCore.isClopen_ebox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:56:42.321262+00:00
 -- url     : https://prove2.me/theorems/a4fd8ba7-0790-58b8-99a9-c5571e841b45

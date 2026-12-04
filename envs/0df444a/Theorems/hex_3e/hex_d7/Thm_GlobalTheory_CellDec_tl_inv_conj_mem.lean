@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d7.Thm_GlobalTheory_CellDec_tl_inv_conj_mem
 -- name    : GlobalTheory.CellDec.tl_inv_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:51.658309+00:00
 -- url     : https://prove2.me/theorems/3ed7b917-b21b-5e5d-ae62-3f8bf0255c67

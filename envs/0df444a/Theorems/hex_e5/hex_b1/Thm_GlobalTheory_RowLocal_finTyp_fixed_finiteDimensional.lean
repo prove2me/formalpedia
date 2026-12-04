@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b1.Thm_GlobalTheory_RowLocal_finTyp_fixed_finiteDimensional
 -- name    : GlobalTheory.RowLocal.finTyp_fixed_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:43:35.89466+00:00
 -- url     : https://prove2.me/theorems/e5b1057d-a832-5d30-8774-e11a012a5372

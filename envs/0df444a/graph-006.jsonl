@@ -45822,7 +45822,7 @@
 {"parent": "DilatableEntropy.gamma_le_MQ", "child": "DilatableEntropy_gamma", "via": ["statement"]}
 {"parent": "DilatableEntropy.one_le_gamma", "child": "DilatableEntropy_gamma", "via": ["solution", "statement"]}
 {"parent": "DilatableEntropy.one_le_weight", "child": "DilatableEntropy_weight", "via": ["solution", "statement"]}
-{"parent": "DilatableEntropy.relint_mem_Ioc", "child": "DilatableEntropy_seqFormPolytope", "via": ["statement"]}
+{"parent": "DilatableEntropy.relint_mem_Ioc", "child": "DilatableEntropy_seqFormPolytope", "via": ["solution", "statement"]}
 {"parent": "DilatableEntropy.sum_parent_le_MQ", "child": "DilatableEntropy_MQ", "via": ["solution", "statement"]}
 {"parent": "DilatableEntropy.sum_parent_le_MQ", "child": "DilatableEntropy_seqFormPolytope", "via": ["solution", "statement"]}
 {"parent": "DilatableEntropy_MQ", "child": "DilatableEntropy_seqFormPolytope", "via": ["statement"]}
@@ -56637,7 +56637,7 @@
 {"parent": "DynMaxMatchEC_Main_Model", "child": "DynBrooks_Machine", "via": ["statement"]}
 {"parent": "DynMaxMatchEC_Main_Model", "child": "DynBrooks_Protocol", "via": ["statement"]}
 {"parent": "DynMaxMatchEC_Main_PathState", "child": "DynMaxMatchEC_Main_Model", "via": ["statement"]}
-{"parent": "DynMomentum.ShortHorizon.eq_A13_A1", "child": "DynMomentum_ShortHorizon_Model", "via": ["statement"]}
+{"parent": "DynMomentum.ShortHorizon.eq_A13_A1", "child": "DynMomentum_ShortHorizon_Model", "via": ["solution", "statement"]}
 {"parent": "DynMomentum.ShortHorizon.eq_A13_A2", "child": "DynMomentum_ShortHorizon_Model", "via": ["solution", "statement"]}
 {"parent": "DynMomentum.ShortHorizon.eq_A14_omegaHat_pos", "child": "DynMomentum_ShortHorizon_Model", "via": ["solution", "statement"]}
 {"parent": "DynMomentum.ShortHorizon.eq_A9_solves_A8", "child": "DynMomentum_ShortHorizon_Model", "via": ["solution", "statement"]}
@@ -57894,8 +57894,8 @@
 {"parent": "EarlyInspect.Align.Supplement.theorem_3_part_2", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.Supplement.theorem_3_part_3", "child": "EarlyInspect_Align_Model", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.Supplement.theorem_3_part_3", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
-{"parent": "EarlyInspect.Align.eq_9", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
-{"parent": "EarlyInspect.Align.eq_9", "child": "InventoryControl_newsboy", "via": ["statement"]}
+{"parent": "EarlyInspect.Align.eq_9", "child": "EarlyInspect_Align_Model", "via": ["solution", "statement"]}
+{"parent": "EarlyInspect.Align.eq_9", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.lemma_1", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
 {"parent": "EarlyInspect.Align.lemma_1", "child": "InventoryControl_newsboy", "via": ["statement"]}
 {"parent": "EarlyInspect.Align.newsvendor_optimum", "child": "EarlyInspect_Align_Model", "via": ["statement"]}

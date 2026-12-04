@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_GlobalTheory_PureTransc_isIntegral_of_isPullback
 -- name    : GlobalTheory.PureTransc.isIntegral_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:27.731584+00:00
 -- url     : https://prove2.me/theorems/49e41b61-f1e7-59ae-b1f6-8841a132cd93

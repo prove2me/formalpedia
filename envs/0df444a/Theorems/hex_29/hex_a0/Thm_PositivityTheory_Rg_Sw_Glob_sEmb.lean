@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_PositivityTheory_Rg_Sw_Glob_sEmb
 -- name    : PositivityTheory.Rg.Sw.Glob.sEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:49:43.214325+00:00
 -- url     : https://prove2.me/theorems/29a088d5-9ffe-5ffb-801b-264646e870b2

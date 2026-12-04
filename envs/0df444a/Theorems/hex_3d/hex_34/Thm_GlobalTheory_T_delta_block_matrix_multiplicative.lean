@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_34.Thm_GlobalTheory_T_delta_block_matrix_multiplicative
 -- name    : GlobalTheory.T.delta_block_matrix_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:29:01.244571+00:00
 -- url     : https://prove2.me/theorems/3d340c29-1789-51f2-9bae-a5f6a2df927e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d8.Thm_GlobalTheory_uniqGap_and_besselOfW
 -- name    : GlobalTheory.uniqGap_and_besselOfW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:12:27.632322+00:00
 -- url     : https://prove2.me/theorems/15d829ea-85d5-5370-986a-11776ea066c0

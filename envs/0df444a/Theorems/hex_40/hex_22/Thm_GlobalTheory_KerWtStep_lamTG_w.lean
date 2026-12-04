@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_22.Thm_GlobalTheory_KerWtStep_lamTG_w
 -- name    : GlobalTheory.KerWtStep.lamTG_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.323755+00:00
 -- url     : https://prove2.me/theorems/4022fd46-17f3-5060-bb7b-125accf504ed

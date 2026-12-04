@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d5.Thm_GlobalTheory_LeviSign_commute_union
 -- name    : GlobalTheory.LeviSign.commute_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:17:14.329669+00:00
 -- url     : https://prove2.me/theorems/9ad5730d-1761-5c20-8ab9-26176e530937

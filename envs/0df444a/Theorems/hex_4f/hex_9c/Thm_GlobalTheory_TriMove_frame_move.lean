@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9c.Thm_GlobalTheory_TriMove_frame_move
 -- name    : GlobalTheory.TriMove.frame_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:57:51.954282+00:00
 -- url     : https://prove2.me/theorems/4f9c6639-9227-51b1-bdeb-380189077d56

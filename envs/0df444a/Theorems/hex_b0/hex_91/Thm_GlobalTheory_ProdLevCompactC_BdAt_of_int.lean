@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_91.Thm_GlobalTheory_ProdLevCompactC_BdAt_of_int
 -- name    : GlobalTheory.ProdLevCompactC.BdAt.of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:25.516567+00:00
 -- url     : https://prove2.me/theorems/b091e88c-fa14-56d1-83e7-4c9c55bd51e8

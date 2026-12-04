@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_93.Thm_GlobalTheory_InertUmaxInt_loc_integral_of_mem_Umax
 -- name    : GlobalTheory.InertUmaxInt.loc_integral_of_mem_Umax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:46.282634+00:00
 -- url     : https://prove2.me/theorems/0d937701-0d55-5024-88f8-2c7b73d5b25e

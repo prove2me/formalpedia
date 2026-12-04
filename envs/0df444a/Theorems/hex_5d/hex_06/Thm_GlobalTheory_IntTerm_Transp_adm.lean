@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_GlobalTheory_IntTerm_Transp_adm
 -- name    : GlobalTheory.IntTerm.Transp.adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:21:29.583145+00:00
 -- url     : https://prove2.me/theorems/5d069264-a669-52c4-a5eb-7e217d87d357

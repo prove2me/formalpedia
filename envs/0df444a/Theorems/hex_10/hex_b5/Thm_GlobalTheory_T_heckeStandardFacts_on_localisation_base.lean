@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b5.Thm_GlobalTheory_T_heckeStandardFacts_on_localisation_base
 -- name    : GlobalTheory.T.heckeStandardFacts_on_localisation_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:38:59.56217+00:00
 -- url     : https://prove2.me/theorems/10b559a9-2a19-52ae-b455-8e2653bfa9b5

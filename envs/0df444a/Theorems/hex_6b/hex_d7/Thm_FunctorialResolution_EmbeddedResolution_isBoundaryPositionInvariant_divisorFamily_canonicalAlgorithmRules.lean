@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d7.Thm_FunctorialResolution_EmbeddedResolution_isBoundaryPositionInvariant_divisorFamily_canonicalAlgorithmRules
 -- name    : FunctorialResolution.EmbeddedResolution.isBoundaryPositionInvariant_divisorFamily_canonicalAlgorithmRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:12.886686+00:00
 -- url     : https://prove2.me/theorems/6bd77a99-23fd-5eb1-bbb6-a83a4f5307b6

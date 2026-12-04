@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_GlobalTheory_T_exists_fockMap_of_canonicalCommutationRelations
 -- name    : GlobalTheory.T.exists_fockMap_of_canonicalCommutationRelations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:07:54.193206+00:00
 -- url     : https://prove2.me/theorems/f25b2aac-666e-55bd-a16a-d62998ca42f2

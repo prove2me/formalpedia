@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6a.Thm_GlobalTheory_PosBaseChange_isNef_baseChange
 -- name    : GlobalTheory.PosBaseChange.isNef_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:31:29.182057+00:00
 -- url     : https://prove2.me/theorems/516aca5e-5e34-5b9f-9821-21b829d04af2

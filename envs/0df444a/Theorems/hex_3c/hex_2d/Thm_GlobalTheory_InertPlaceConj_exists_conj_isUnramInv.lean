@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2d.Thm_GlobalTheory_InertPlaceConj_exists_conj_isUnramInv
 -- name    : GlobalTheory.InertPlaceConj.exists_conj_isUnramInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:35:59.999519+00:00
 -- url     : https://prove2.me/theorems/3c2d23d0-1581-590e-a9e3-18240dd7beee

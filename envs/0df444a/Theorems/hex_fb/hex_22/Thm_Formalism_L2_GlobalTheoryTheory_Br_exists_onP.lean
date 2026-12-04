@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_Br_exists_onP
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.exists_onP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:54:21.701909+00:00
 -- url     : https://prove2.me/theorems/fb2218c7-80f3-5b20-9844-e769b9dd14c8

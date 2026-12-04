@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_10.Thm_P2M_ChowFormHeightComparison__CF_C_volume_univ_zero_e6294ba7d0ad
 -- name    : P2M_ChowFormHeightComparison__CF_C_volume_univ_zero_e6294ba7d0ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:47.199691+00:00
 -- url     : https://prove2.me/theorems/cf10d5d9-864c-5cfa-b815-460bf5e324ed

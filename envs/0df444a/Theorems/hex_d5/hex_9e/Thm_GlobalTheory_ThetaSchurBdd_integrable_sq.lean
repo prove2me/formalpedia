@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9e.Thm_GlobalTheory_ThetaSchurBdd_integrable_sq
 -- name    : GlobalTheory.ThetaSchurBdd.integrable_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:38:06.544578+00:00
 -- url     : https://prove2.me/theorems/d59e778b-ca6e-5635-8f85-08143b9da79a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d4.Thm_GlobalTheory_DerClosedSmooth_prodP_laws
 -- name    : GlobalTheory.DerClosedSmooth.prodP_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:47.746822+00:00
 -- url     : https://prove2.me/theorems/ded48114-ce7a-5bce-8d12-2000d14d9d5e

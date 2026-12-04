@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_12.Thm_GlobalTheory_HilbertLevels_sign_eq
 -- name    : GlobalTheory.HilbertLevels.sign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:30:47.714258+00:00
 -- url     : https://prove2.me/theorems/6a124b35-049c-57b7-8b58-6dbc9fe2aa22

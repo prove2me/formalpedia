@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_05.Thm_GlobalTheory_T_blockData_of_congruent_heckeSystem
 -- name    : GlobalTheory.T.blockData_of_congruent_heckeSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:00.927735+00:00
 -- url     : https://prove2.me/theorems/1f05dadb-68e1-5133-94fc-d6e6dd159e54

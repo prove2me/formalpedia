@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c1.Thm_GlobalTheory_WtInterlace_one_pow_not_mem_height_one_asIdeal
 -- name    : GlobalTheory.WtInterlace.one_pow_not_mem_height_one_asIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:57:30.18749+00:00
 -- url     : https://prove2.me/theorems/bdc1ef17-1ce3-59f0-ae4a-13c9337c2215

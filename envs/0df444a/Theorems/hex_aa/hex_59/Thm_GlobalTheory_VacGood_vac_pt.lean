@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_59.Thm_GlobalTheory_VacGood_vac_pt
 -- name    : GlobalTheory.VacGood.vac_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:22.203474+00:00
 -- url     : https://prove2.me/theorems/aa598515-8973-5768-b70c-724444060b6a

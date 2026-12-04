@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a9.Thm_CompanionTheory_Rg_Fl_B_stCartanU
 -- name    : CompanionTheory.Rg.Fl.B.stCartanU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:25:29.754329+00:00
 -- url     : https://prove2.me/theorems/18a96e0d-2b97-5786-82b7-89d972085abb

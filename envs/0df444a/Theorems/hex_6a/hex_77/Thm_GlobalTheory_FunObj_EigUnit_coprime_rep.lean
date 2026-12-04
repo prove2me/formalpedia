@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_77.Thm_GlobalTheory_FunObj_EigUnit_coprime_rep
 -- name    : GlobalTheory.FunObj.EigUnit.coprime_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:37:29.503487+00:00
 -- url     : https://prove2.me/theorems/6a776656-1717-577a-81e1-891ec9209980

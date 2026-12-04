@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e4.Thm_GlobalTheory_NL_LowLevel_pullback_span
 -- name    : GlobalTheory.NL.LowLevel.pullback_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:55:15.695961+00:00
 -- url     : https://prove2.me/theorems/08e4c925-118b-5701-899e-72c864658cda

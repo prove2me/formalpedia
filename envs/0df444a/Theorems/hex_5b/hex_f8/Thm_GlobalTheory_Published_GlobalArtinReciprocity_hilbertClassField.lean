@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f8.Thm_GlobalTheory_Published_GlobalArtinReciprocity_hilbertClassField
 -- name    : GlobalTheory.Published.GlobalArtinReciprocity.hilbertClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:51:05.196478+00:00
 -- url     : https://prove2.me/theorems/5bf8851e-f3ec-5f5a-85e1-7db8079e2ea7

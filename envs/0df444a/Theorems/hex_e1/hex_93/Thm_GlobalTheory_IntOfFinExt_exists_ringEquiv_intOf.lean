@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_93.Thm_GlobalTheory_IntOfFinExt_exists_ringEquiv_intOf
 -- name    : GlobalTheory.IntOfFinExt.exists_ringEquiv_intOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:29.717554+00:00
 -- url     : https://prove2.me/theorems/e1939cdf-bdd7-57bb-b2a5-6d1ddd588845

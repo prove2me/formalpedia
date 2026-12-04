@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_25.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_strictTransformComparison_strictTransformToBase
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullback_strictTransformComparison_strictTransformToBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:43:13.808367+00:00
 -- url     : https://prove2.me/theorems/a72567ec-d25b-5239-9199-057d0e2d5306

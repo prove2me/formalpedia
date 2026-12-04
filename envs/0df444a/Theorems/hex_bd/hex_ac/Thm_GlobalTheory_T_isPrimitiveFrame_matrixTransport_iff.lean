@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ac.Thm_GlobalTheory_T_isPrimitiveFrame_matrixTransport_iff
 -- name    : GlobalTheory.T.isPrimitiveFrame_matrixTransport_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:29:31.491596+00:00
 -- url     : https://prove2.me/theorems/bdacfab5-dd9f-592b-b15d-2f2f261b3b30

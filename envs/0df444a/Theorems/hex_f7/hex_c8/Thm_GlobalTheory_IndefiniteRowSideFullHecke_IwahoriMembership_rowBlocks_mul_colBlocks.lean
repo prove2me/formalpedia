@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c8.Thm_GlobalTheory_IndefiniteRowSideFullHecke_IwahoriMembership_rowBlocks_mul_colBlocks
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.IwahoriMembership.rowBlocks_mul_colBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:30.757481+00:00
 -- url     : https://prove2.me/theorems/f7c8add4-d21a-5157-b9c0-89770229ab4e

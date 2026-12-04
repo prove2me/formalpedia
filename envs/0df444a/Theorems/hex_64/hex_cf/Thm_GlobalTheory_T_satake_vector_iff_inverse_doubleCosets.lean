@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cf.Thm_GlobalTheory_T_satake_vector_iff_inverse_doubleCosets
 -- name    : GlobalTheory.T.satake_vector_iff_inverse_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:51:28.556485+00:00
 -- url     : https://prove2.me/theorems/64cf204f-9abb-56f3-b13e-cac20bc229f7

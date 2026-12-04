@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_30.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_kappa_eq
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.kappa_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:35.395193+00:00
 -- url     : https://prove2.me/theorems/6430f32d-01bd-5264-9df2-50232296f0b7

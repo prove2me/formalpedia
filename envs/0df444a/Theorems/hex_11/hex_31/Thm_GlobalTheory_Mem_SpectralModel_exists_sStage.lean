@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_31.Thm_GlobalTheory_Mem_SpectralModel_exists_sStage
 -- name    : GlobalTheory.Mem.SpectralModel.exists_sStage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:09:28.94557+00:00
 -- url     : https://prove2.me/theorems/1131c54a-6a9f-52e6-bb98-36f58baa27fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_86.Thm_GlobalTheory_T_ebox_isClopen
 -- name    : GlobalTheory.T.ebox_isClopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:21.449486+00:00
 -- url     : https://prove2.me/theorems/7f86330e-385b-5a0d-8b8b-0f57ac201cd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_27.Thm_GlobalTheory_KFixIrr_LowStable_omE_mem
 -- name    : GlobalTheory.KFixIrr.LowStable.omE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:46.91999+00:00
 -- url     : https://prove2.me/theorems/8c271ba4-7dba-55dd-83db-b7e1c61eace4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_af.Thm_GlobalTheory_T_geometricDegree_pull_birationalModel
 -- name    : GlobalTheory.T.geometricDegree_pull_birationalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:20:41.698197+00:00
 -- url     : https://prove2.me/theorems/beaf4273-4e31-57be-9097-118c410d3b84

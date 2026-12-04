@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_96.Thm_GlobalTheory_DefiniteEnd_end_definite
 -- name    : GlobalTheory.DefiniteEnd.end_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:38.353987+00:00
 -- url     : https://prove2.me/theorems/db966e93-3846-51ad-8f7d-c05205d495b3

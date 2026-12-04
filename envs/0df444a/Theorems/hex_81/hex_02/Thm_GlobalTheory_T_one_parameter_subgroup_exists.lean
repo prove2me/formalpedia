@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_02.Thm_GlobalTheory_T_one_parameter_subgroup_exists
 -- name    : GlobalTheory.T.one_parameter_subgroup_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:10:44.630031+00:00
 -- url     : https://prove2.me/theorems/8102d273-8d57-57b5-9dcc-639b81c4556a

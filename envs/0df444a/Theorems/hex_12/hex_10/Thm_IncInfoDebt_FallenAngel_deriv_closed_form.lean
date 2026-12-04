@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_10.Thm_IncInfoDebt_FallenAngel_deriv_closed_form
 -- name    : IncInfoDebt.FallenAngel.deriv_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T16:18:31.605147+00:00
 -- url     : https://prove2.me/theorems/1210a8ff-e6e8-48b6-8da8-f27938066ec3

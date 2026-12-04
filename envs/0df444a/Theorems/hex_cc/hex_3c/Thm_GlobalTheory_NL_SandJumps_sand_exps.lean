@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3c.Thm_GlobalTheory_NL_SandJumps_sand_exps
 -- name    : GlobalTheory.NL.SandJumps.sand_exps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:24:22.211548+00:00
 -- url     : https://prove2.me/theorems/cc3ca112-6210-523d-b315-b0dbacf7eed6

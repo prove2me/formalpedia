@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9a.Thm_GlobalTheory_SelfDualFirstProj_exists_finite_residues
 -- name    : GlobalTheory.SelfDualFirstProj.exists_finite_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:36.895103+00:00
 -- url     : https://prove2.me/theorems/899a8050-7c63-50cb-8963-78c1cf0cb01e

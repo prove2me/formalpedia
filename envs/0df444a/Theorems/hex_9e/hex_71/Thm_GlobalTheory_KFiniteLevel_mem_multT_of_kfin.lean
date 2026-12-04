@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_71.Thm_GlobalTheory_KFiniteLevel_mem_multT_of_kfin
 -- name    : GlobalTheory.KFiniteLevel.mem_multT_of_kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:42:02.170338+00:00
 -- url     : https://prove2.me/theorems/9e719d7c-d7a4-51ed-97f4-73eb5bf4d068

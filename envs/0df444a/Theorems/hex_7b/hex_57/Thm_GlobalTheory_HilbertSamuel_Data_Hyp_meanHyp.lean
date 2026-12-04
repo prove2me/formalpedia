@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_57.Thm_GlobalTheory_HilbertSamuel_Data_Hyp_meanHyp
 -- name    : GlobalTheory.HilbertSamuel.Data.Hyp.meanHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:01.577849+00:00
 -- url     : https://prove2.me/theorems/7b57bb9d-d1fb-58c0-8055-ea4f2e585d45

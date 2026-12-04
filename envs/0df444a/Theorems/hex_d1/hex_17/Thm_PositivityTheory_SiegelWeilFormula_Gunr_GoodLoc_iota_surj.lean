@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_17.Thm_PositivityTheory_SiegelWeilFormula_Gunr_GoodLoc_iota_surj
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.GoodLoc.iota_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:12:38.698482+00:00
 -- url     : https://prove2.me/theorems/d1177855-0c6d-5a8a-9144-25ab5de67407

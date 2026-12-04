@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c7.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_step
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:54.398624+00:00
 -- url     : https://prove2.me/theorems/90c7c6e9-bb79-5dc4-ab6d-27eee4e6243b

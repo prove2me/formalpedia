@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e2.Thm_GlobalTheory_LastPeriod_coefOpLe_brAt
 -- name    : GlobalTheory.LastPeriod.coefOpLe_brAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:59.058831+00:00
 -- url     : https://prove2.me/theorems/57e27c19-f09d-502f-8104-04969bb9f63c

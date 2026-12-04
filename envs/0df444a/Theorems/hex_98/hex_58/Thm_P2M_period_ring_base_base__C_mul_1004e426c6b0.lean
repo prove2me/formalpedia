@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_58.Thm_P2M_period_ring_base_base__C_mul_1004e426c6b0
 -- name    : P2M_period_ring_base_base__C_mul_1004e426c6b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:37.817209+00:00
 -- url     : https://prove2.me/theorems/9858640a-d240-5774-9ed2-6422b2d7dc9d

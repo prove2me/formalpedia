@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f1.Thm_GlobalTheory_ThetaGLLayer_layer_bound_of_cover
 -- name    : GlobalTheory.ThetaGLLayer.layer_bound_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:28:25.678036+00:00
 -- url     : https://prove2.me/theorems/66f1ef93-5eed-5d04-a197-4a74337c6a95

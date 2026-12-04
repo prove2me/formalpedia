@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_27.Thm_TDApprox_Sampling_mean_recursion
 -- name    : TDApprox.Sampling.mean_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T19:24:34.560242+00:00
 -- url     : https://prove2.me/theorems/53272fb6-6676-495d-9898-57abfc077033

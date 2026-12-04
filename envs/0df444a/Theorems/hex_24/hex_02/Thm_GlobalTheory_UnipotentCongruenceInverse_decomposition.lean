@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_02.Thm_GlobalTheory_UnipotentCongruenceInverse_decomposition
 -- name    : GlobalTheory.UnipotentCongruenceInverse.decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:30:03.755997+00:00
 -- url     : https://prove2.me/theorems/24022989-5a97-514c-890e-be72f628d9d8

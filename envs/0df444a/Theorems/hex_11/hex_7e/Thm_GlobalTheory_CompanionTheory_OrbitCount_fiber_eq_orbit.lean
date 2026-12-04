@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7e.Thm_GlobalTheory_CompanionTheory_OrbitCount_fiber_eq_orbit
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.fiber_eq_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:55:57.541676+00:00
 -- url     : https://prove2.me/theorems/117ed690-2dad-5162-ada6-aecb5f68270c

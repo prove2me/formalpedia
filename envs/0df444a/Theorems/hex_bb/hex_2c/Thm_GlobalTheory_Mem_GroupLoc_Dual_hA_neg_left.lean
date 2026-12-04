@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2c.Thm_GlobalTheory_Mem_GroupLoc_Dual_hA_neg_left
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.hA_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:10.594004+00:00
 -- url     : https://prove2.me/theorems/bb2c27da-2689-5de2-813a-4df512ad5290

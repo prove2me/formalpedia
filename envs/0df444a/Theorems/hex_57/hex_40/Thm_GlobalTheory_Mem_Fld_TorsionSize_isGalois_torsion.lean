@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_40.Thm_GlobalTheory_Mem_Fld_TorsionSize_isGalois_torsion
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.isGalois_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:18:44.083404+00:00
 -- url     : https://prove2.me/theorems/5740d3a6-47e6-504f-a237-69c718f1ecf9
